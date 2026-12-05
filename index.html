@@ -24,6 +24,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .kartk{position:relative;background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:13px 12px 12px;cursor:pointer}
 .kartk b{display:block;font-size:.88rem;line-height:1.35;word-break:break-word;padding-right:26px}
 .kartk small{display:block;margin-top:6px;color:var(--ikinci);font-size:.65rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kartk small.kaynak{color:var(--vurgu);font-weight:800;font-size:.68rem;margin-top:8px}
 .fav{position:absolute;top:8px;right:8px;border:0;background:none;font-size:1.05rem;color:var(--ikinci);padding:2px}
 .fav.dolu{color:var(--vurgu)}
 .satir{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 2px;border-bottom:1px solid var(--cizgi);font-size:.85rem}
@@ -146,7 +147,10 @@ function ciz(){
  });
  $('izge').innerHTML=GORUNEN.map(function(i){
   var k=KANALLAR[i];
-  return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button><b>'+k.ad+'</b><small>'+kisalt(k.grup)+'</small></div>';
+  var par=k.grup.split(' | ');
+  var kaynak=par[0]||'Bilinmeyen kaynak';
+  var kat=par.length>1?par.slice(1).join(' › '):k.grup;
+  return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button><b>'+k.ad+'</b><small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small><small>'+kat.replace(/</g,'&lt;')+'</small></div>';
  }).join('')||'<p class="bilgi">Sonuç yok</p>';
  Array.prototype.forEach.call($('izge').children,function(el){
   el.onclick=function(e){
@@ -175,7 +179,7 @@ function cipsCiz(){
 var SECMELI=null;
 function ac(i){
  var k=KANALLAR[i];SECMELI=k;
- $('yAd').textContent=k.ad;$('yGrup').textContent=kisalt(k.grup);
+ $('yAd').textContent=k.ad;$('yGrup').textContent='📡 Kaynak: '+(k.grup.split(' | ')[0]||'?')+'  ·  Grup: '+k.grup;
  $('yLink').value=k.url;
  $('yaprak').style.display='flex';
 }
