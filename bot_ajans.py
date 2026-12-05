@@ -80,8 +80,13 @@ def bir_tur():
         tar.dosyalari_yaz()
     # TÜM kanallar (ülke filtresiz) — CDN'e tum.m3u olarak gider
     try:
-        tum_kan = [{"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
-                    "url": e["url"]} for e in tum_ent]
+        tum_kan = []
+        for e in tum_ent:
+            k = {"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
+                 "url": e["url"]}
+            if e.get("embed"):
+                k["embed"] = 1
+            tum_kan.append(k)
         with open(os.path.join(CIKTI, "tum.json"), "w", encoding="utf-8") as f:
             json.dump({"olusturma": datetime.now().isoformat(timespec="seconds"),
                        "toplam": len(tum_kan), "kanallar": tum_kan},
