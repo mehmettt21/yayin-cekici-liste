@@ -129,6 +129,10 @@ def filmleri_cek(log=print):
                 "grup": "🎬 Filmler | geil VOD",
                 "tvg": "", "url": ss[0].get("url"),
                 "poster": poster, "yil": yil, "kalite": kal,
+                "kaynak": "geil.to",
+                "puan": (im.get("ratings") or {}).get("imdb")
+                        or (im.get("ratings") or {}).get("tmdb"),
+                "ozet": (im.get("description") or "").strip(),
                 "diller": dil,
                 "sunucular": [{"ad": s.get("name") or "Server",
                                "url": s.get("url"),
@@ -194,6 +198,10 @@ def dizileri_cek(log=print):
                     "grup": "📺 Diziler | %s (%s)" % (ad, yil or "----"),
                     "tvg": "", "url": ss[0].get("url"),
                     "poster": poster, "yil": yil, "kalite": kal,
+                    "kaynak": "geil.to",
+                    "puan": (it.get("ratings") or {}).get("imdb")
+                            or (it.get("ratings") or {}).get("tmdb"),
+                    "ozet": (it.get("description") or "").strip(),
                     "diller": dil,
                     "sunucular": [{"ad": x.get("name") or "Server",
                                    "url": x.get("url"),
