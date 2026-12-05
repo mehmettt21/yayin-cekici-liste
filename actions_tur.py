@@ -144,10 +144,24 @@ def ntv_tur(url):
     print("✔ ntv.m3u + ntv.json hazır —", len(ent), "kanal", flush=True)
 
 
+def hdf_tur(url):
+    """hdfilmcehennemi özel turu: TR dublajlı filmler → hd.json/hd.m3u +
+    filmler.json'a TR-dublaj grubu olarak merge."""
+    import hd_fetcher
+    kaynak_ekle(url)
+    print("🎬 HDFilmCehennemi özel turu:", url, flush=True)
+    n = hd_fetcher.cek(ROOT, log=print)
+    print("✔ HDFilmCehennemi tamam —", n, "film", flush=True)
+
+
 def hizli_tur(url):
     """Yeni eklenen kaynak SADECE bu kaynak taranır, mevcut listeye eklenir."""
-    if "ntv.cx" in url.lower():
+    u = url.lower()
+    if "ntv.cx" in u:
         ntv_tur(url)
+        return
+    if "hdfilmcehennemi" in u:
+        hdf_tur(url)
         return
     kaynak_ekle(url)
     print("⚡ HIZLI TUR — kaynak:", url, flush=True)
@@ -183,7 +197,11 @@ def tam_tur():
     # ntv.cx özel: SPA — klasik tarayıcı değil ntv_fetcher ile çekilir
     ntv_siteler = [s for s in siteler if "ntv.cx" in s.lower()]
     siteler = [s for s in siteler if "ntv.cx" not in s.lower()]
-    print("▶ TAM TUR:", siteler, "+ ntv özel:", ntv_siteler, flush=True)
+    # hdfilmcehennemi özel: TR dublaj filmler — hd_fetcher ile çekilir
+    hdf_siteler = [s for s in siteler if "hdfilmcehennemi" in s.lower()]
+    siteler = [s for s in siteler if "hdfilmcehennemi" not in s.lower()]
+    print("▶ TAM TUR:", siteler, "+ ntv özel:", ntv_siteler,
+          "+ hdfilm özel:", hdf_siteler, flush=True)
     tar = yc.Tarayici(siteler, cikti_klasor="/tmp/cikti", log_fn=log)
     ent, rapor = tar.tara()
     if ntv_siteler:
@@ -192,6 +210,12 @@ def tam_tur():
         ent = ent + nent
         rapor = rapor + nrap
         ntv_fetcher.yaz_cikti(ROOT, nent)
+    if hdf_siteler:
+        try:
+            import hd_fetcher
+            hd_fetcher.cek(ROOT, log=log)
+        except Exception as e:
+            print("⚠ HDFilmCehennemi turu atlandı:", e, flush=True)
     try:
         import vod_fetcher
         vod_fetcher.cek(ROOT, log=log)
