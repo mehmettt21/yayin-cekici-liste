@@ -160,6 +160,24 @@ def hdf_tur(url):
     print("✔ HDFilmCehennemi tamam —", n, "film", flush=True)
 
 
+def beyaz_tur(url):
+    """beyazelma78 özel turu: canlı maç + kanal embed yayınları → mevcut
+    listelere merge (grup: beyazelma78 | …)."""
+    import beyaz_fetcher
+    kaynak_ekle(url)
+    print("⚽ Beyazelma özel turu:", url, flush=True)
+    ent = beyaz_fetcher.cek(log=print)
+    eski_tum = m3u_oku("tum.m3u")
+    urlset = {e["url"] for e in eski_tum}
+    eklenen = [e for e in ent if e["url"] not in urlset]
+    tum_ent = eski_tum + eklenen
+    tr_ent = ba.turkiye_filtresi(tum_ent)
+    print("🇹🇷 Yeni eklenen: {} kanal → listelerde toplam: TR={}, TÜM={}"
+          .format(len(eklenen), len(tr_ent), len(tum_ent)), flush=True)
+    ciktilari_yaz(tr_ent, tum_ent)
+    print("✔ Beyazelma tamam —", len(ent), "yayın", flush=True)
+
+
 def hizli_tur(url):
     """Yeni eklenen kaynak SADECE bu kaynak taranır, mevcut listeye eklenir."""
     u = url.lower()
@@ -168,6 +186,9 @@ def hizli_tur(url):
         return
     if "hdfilmcehennemi" in u:
         hdf_tur(url)
+        return
+    if "beyazelma" in u:
+        beyaz_tur(url)
         return
     kaynak_ekle(url)
     print("⚡ HIZLI TUR — kaynak:", url, flush=True)
@@ -206,8 +227,12 @@ def tam_tur():
     # hdfilmcehennemi özel: TR dublaj filmler — hd_fetcher ile çekilir
     hdf_siteler = [s for s in siteler if "hdfilmcehennemi" in s.lower()]
     siteler = [s for s in siteler if "hdfilmcehennemi" not in s.lower()]
+    # beyazelma78 özel: canlı maç/kanal embed — beyaz_fetcher ile çekilir
+    beyaz_siteler = [s for s in siteler if "beyazelma" in s.lower()]
+    siteler = [s for s in siteler if "beyazelma" not in s.lower()]
     print("▶ TAM TUR:", siteler, "+ ntv özel:", ntv_siteler,
-          "+ hdfilm özel:", hdf_siteler, flush=True)
+          "+ hdfilm özel:", hdf_siteler, "+ beyaz özel:", beyaz_siteler,
+          flush=True)
     tar = yc.Tarayici(siteler, cikti_klasor="/tmp/cikti", log_fn=log)
     ent, rapor = tar.tara()
     if ntv_siteler:
@@ -222,6 +247,14 @@ def tam_tur():
             hd_fetcher.cek(ROOT, log=log)
         except Exception as e:
             print("⚠ HDFilmCehennemi turu atlandı:", e, flush=True)
+    if beyaz_siteler:
+        try:
+            import beyaz_fetcher
+            bent = beyaz_fetcher.cek(log=log)
+            urlset = {e["url"] for e in ent}
+            ent = ent + [b for b in bent if b["url"] not in urlset]
+        except Exception as e:
+            print("⚠ Beyazelma turu atlandı:", e, flush=True)
     try:
         import vod_fetcher
         vod_fetcher.cek(ROOT, log=log)
