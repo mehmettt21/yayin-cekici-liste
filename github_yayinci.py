@@ -115,6 +115,21 @@ def _xtream_dosyalari():
     if TR_FILTRE:
         kanallar = [k for k in kanallar if _tr_mi(k.get("grup"))]
     m3u = _m3u_plus(kanallar)
+    # VOD ekle: film + dizi (TR Dublaj) — her playlist URL'inde görünsün
+    # (_vod_hazirla daha önce çalışır; filmler.m3u/diziler.m3u taze + filtreli)
+    vod_satir = []
+    for ad in ("filmler.m3u", "diziler.m3u"):
+        p = os.path.join(CIKTI, ad)
+        try:
+            with open(p, encoding="utf-8") as f:
+                for s in f.read().splitlines():
+                    s = s.strip()
+                    if s and not s.startswith("#EXTM3U"):
+                        vod_satir.append(s)
+        except Exception:
+            pass
+    if vod_satir:
+        m3u = m3u + ("\n".join(vod_satir) + "\n").encode("utf-8")
     login = json.dumps({
         "user_info": {"username": "yayin", "password": "cekici6703",
                       "message": "", "auth": 1, "status": "Active",
@@ -148,6 +163,25 @@ def _vod_hazirla():
         dub.sort(key=anahtar)
         return dub
 
+    def kaynak_tahmin(u):
+        u = str(u or "").lower()
+        if "hdfilmcehennemi" in u:
+            return "hdfilmcehennemi.nl"
+        if "ntv.cx" in u:
+            return "ntv.cx"
+        if "tvvoo" in u or "stremio-italia" in u:
+            return "tvvoo"
+        if "92.5.19.59" in u:
+            return "92.5.19.59"
+        if "geil" in u or "sunshine" in u or "fu8oefd4v2dvlmaarur6crfp" in u:
+            return "geil.to"
+        try:
+            from urllib.parse import urlparse
+            h = urlparse(u).hostname or ""
+            return h.replace("www.", "")
+        except Exception:
+            return "bilinmeyen"
+
     for ad in ("filmler", "diziler"):
         p = os.path.join(CIKTI, ad + ".json")
         try:
@@ -156,6 +190,8 @@ def _vod_hazirla():
         except Exception:
             continue
         kan = filtre(d.get("kanallar", []))
+        for k in kan:
+            k["kaynak"] = kaynak_tahmin(k.get("url"))
         d["kanallar"], d["toplam"] = kan, len(kan)
         d["olusturma"] = time.strftime("%Y-%m-%dT%H:%M:%S")
         with open(p, "w", encoding="utf-8") as f:
