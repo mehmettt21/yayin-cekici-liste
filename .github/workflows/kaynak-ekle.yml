@@ -35,6 +35,8 @@ jobs:
         run: |
           git config user.name "yayin-botu"
           git config user.email "bot@yayincekici.local"
+          git fetch origin main
+          git reset --soft origin/main
           git add -A
           git diff --cached --quiet || git commit -m "bot turu $(date -u +%FT%TZ)"
           git push
