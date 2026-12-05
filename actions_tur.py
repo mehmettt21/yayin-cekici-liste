@@ -1,36 +1,27 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-actions_tur.py — GitHub Actions içinde tarama turu (PARALEL + BÜTÇELİ).
+actions_tur.py — GitHub Actions içinde tarama turu (PARALEL + BÜTÇELİ + TAM).
 
 İki mod:
   python actions_tur.py <URL>   → HIZLI TUR: sadece bu kaynak taranır, mevcut
-                                  listelere birleştirilir (~2-4 dk). Eklediğin
-                                  sitenin kanalları hızlıca listelere düşer.
+                                  listelere birleştirilir (~2-4 dk).
   python actions_tur.py         → TAM TUR: tüm kaynaklar PARALEL taranır
                                   (saatlik cron tazelemesi).
 
-Sağlamlaştırma (asılı tarama probleminin tekrar etmemesi için):
-  1. TAM TUR'da tüm kaynaklar AYRI SÜREÇLERDE ve EŞZAMANLI çalışır —
-     toplam duvar süresi toplamın değil, EN YAVAŞ kaynağın süresidir (~5-9 dk).
-  2. Her kaynağın ayrı süre bütçesi vardır; aşılırsa terminate+kill ile
-     ZORLA durdurulur — tek bir asılı istek tüm turu asla bloklayamaz.
-  3. Tüm tur için toplam bütçe TAM_BUTCE (varsayılan 900 sn = 15 dk).
-     Job'un timeout-minutes sınırına asla dayanılmaz.
-  4. Bu turda çekilemeyen kaynakların eski kanalları önceki tum.m3u'dan
-     TAŞINIR — bütçe hatası listelerin boşalmasına yol açmaz.
-  5. TR kanal sayısı 0'a düşerse çıktılar ESKİ SÜRÜMDE bırakılır (exit 2);
-     "Yayinla" adımı if: always() olduğu için yine de koşar ama boş liste
-     push edilmez.
-
-Üretir (repo köküne):
-  liste.m3u       → SADECE TÜRKİYE kanalları
-  tum.m3u         → TÜM kanallar (her ülke)
-  get.php         → TR liste (Xtream form, kullanıcı+şifre gömülü)
-  player_api.php  → Xtream login yanıtı (25 bağlantı)
-  yayinlar.json   → TR kanallar (Pages okur)
-  tum.json        → tüm kanallar
-  guncellik.json  → zaman damgası
+Sağlamlaştırma kuralları:
+  1. Her kaynak (klasik siteler dahil, SİTE BAŞINA) AYRI SÜREÇTE ve
+     EŞZAMANLI çalışır — duvar süresi = en yavaş kaynağın süresi.
+  2. Her kaynağın ayrı süre bütçesi; aşılırsa terminate+kill ile ZORLA
+     durdurulur. Bir site asılı kalsa bile DİĞERLERİNİN sonucu korunur.
+  3. Bu turda çekilemeyen kaynakların eski kanalları önceki tum.m3u'dan
+     TAŞINIR (host+grup eşleşmeli, port-tolerant) — liste asla boşalmaz.
+  4. ntv.cx ayrı dosya (ntv.m3u/ntv.json); ana listelerle karışmaz.
+  5. Tur sonunda hepsi.m3u + VOD-append'li get.php/liste.m3u +
+     kaynak_durum.json yeniden üretilir (github_yayinci altyapısıyla).
+  6. VOD (film/dizi+TMDB) her 3 saatte bir tam yenilenir; aradaki turlarda
+     mevcut (repoda kayıtlı) veriyle hepsi/get.php yine tazelenir.
+  7. TR kanal 0'a düşerse çıktılar ESKİ SÜRÜMDE bırakılır (exit 2).
 """
 import json
 import multiprocessing as mp
@@ -54,12 +45,18 @@ except RuntimeError:
 TAM_BUTCE = int(os.environ.get("TUR_BUTCE_SN", "900"))   # tüm tur: 15 dk cap
 TUR_BAS = time.time()
 KAYNAK_BUTCESI = {
-    "klasik": 540,   # Tarayici (geil/tvvoo/92.5/dizilla/freedomx)
-    "ntv": 540,      # ntv.cx (önbellekli; iyi günde ~40 sn)
-    "hdf": 240,      # hdfilmcehennemi (embed modu)
+    "ntv": 300,      # ntv.cx (önbellekli; iyi günde ~40 sn)
+    "hdf": 180,      # hdfilmcehennemi (WAF: Actions'tan 451 — hızlı biter)
     "beyaz": 240,    # beyazelma78
-    "vod": 420,      # film/dizi + TMDB zenginleştirme (idempotent)
+    "vod": 720,      # film/dizi + TMDB (sadece %3==0 saatlerde tam çalışır)
     "hizli": 600,    # hızlı turda tek kaynak
+}
+KLASIK_BUTCESI = {
+    "geil": 600,     # 978 kanalın stream çözümü ~10 dk sürer; aşarsa eski taşınır
+    "tvvoo": 300,
+    "92.5.19.59": 240,
+    "dizilla": 150,  # WAF 403 — hızlı başarısız
+    "freedomx": 240, # kök M3U direkt gelir
 }
 HIZLI_TAM_BUTCE = int(os.environ.get("HIZLI_BUTCE_SN", "900"))
 
@@ -111,8 +108,10 @@ def guvenli_cek(ad, hedef, butce_sn, *args):
 
 
 def _host(u):
+    """URL hostname'i — port ve www OLMADAN (92.5.19.59:1907 → 92.5.19.59)."""
     try:
-        return (urlparse(u).netloc or "").lower()
+        h = (urlparse(u).netloc or "").split(":")[0].lower()
+        return h[4:] if h.startswith("www.") else h
     except Exception:
         return ""
 
@@ -124,18 +123,28 @@ def _embed_tahmin(url):
 
 # Bu turda çekilemeyen kaynakların eski entryleri tum.m3u'dan bunlarla taşınır
 TASINABILIR = [
-    ("ntv.cx",      lambda u, g: "ntv.cx" in _host(u) or g.startswith("ntv.cx")),
+    ("ntv.cx",      lambda u, g: _host(u) == "ntv.cx" or g.startswith("ntv.cx")),
     ("beyazelma78", lambda u, g: "beyazelma" in _host(u) or "beyazelma" in g),
     ("freedomx",    lambda u, g: "freedomx" in _host(u) or "freedomx" in g),
-    ("geil.to",     lambda u, g: "geil" in _host(u)),
-    ("tvvoo",       lambda u, g: "tvvoo" in _host(u) or "elfhosted" in _host(u)),
-    ("92.5.19.59",  lambda u, g: _host(u) == "92.5.19.59"),
+    ("geil.to",     lambda u, g: "geil" in _host(u) or g.startswith("geil")),
+    ("tvvoo",       lambda u, g: "tvvoo" in _host(u) or "elfhosted" in _host(u)
+                                  or g.startswith("tvvoo")),
+    ("92.5.19.59",  lambda u, g: _host(u) == "92.5.19.59"
+                                  or g.startswith("92.5.19.59")),
     ("dizilla",     lambda u, g: "dizilla" in _host(u) or "dizilla" in g),
 ]
-# klasik siteler URL'inden taşıma-adı eşleme
-KLASIK_TASIMA = {"geil": "geil.to", "tvvoo": "tvvoo", "elfhosted": "tvvoo",
-                 "92.5.19.59": "92.5.19.59", "dizilla": "dizilla",
-                 "freedomx": "freedomx"}
+# klasik site URL'inden taşima-adı + bütçe-adı eşleme
+KLASIK_ESLE = [("geil", "geil.to"), ("tvvoo", "tvvoo"),
+               ("92.5.19.59", "92.5.19.59"), ("dizilla", "dizilla"),
+               ("freedomx", "freedomx")]
+
+
+def klasik_esle(site):
+    sl = site.lower()
+    for ana, ad in KLASIK_ESLE:
+        if ana in sl:
+            return ana, ad
+    return None, None
 
 
 def eski_tasimalar(basarisiz):
@@ -190,7 +199,7 @@ def kaynak_ekle(url):
         return False
     mevcut.append(url)
     with open(liste_dosya, "w", encoding="utf-8") as f:
-        f.write("# bot kaynak listesi (bot_ajans.py bu dosyayı okur)\n")
+        f.write("# bot kaynak listesi (bot_ajans.py/actions_tur.py bu dosyayı okur)\n")
         f.write("\n".join(mevcut) + "\n")
     print("➕ Kaynak eklendi:", url)
     return True
@@ -267,6 +276,37 @@ def ciktilari_yaz(tr_ent, tum_ent):
         "guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S")}).encode("utf-8"))
 
 
+def cikti_tazele(tr_ent):
+    """cikti/ tazeleyip hepsi.m3u + VOD-append'li get.php/liste.m3u +
+    kaynak_durum.json üretir ve köke kopyalar (kullanıcı kuralları)."""
+    try:
+        os.makedirs(os.path.join(ROOT, "cikti"), exist_ok=True)
+        with open(os.path.join(ROOT, "cikti", "yayinlar.m3u"), "wb") as f:
+            f.write(gy._m3u_plus(tr_ent))
+        for ad in ("yayinlar.json", "tum.json"):
+            src = os.path.join(ROOT, ad)
+            if os.path.exists(src):
+                with open(src, "rb") as a, \
+                     open(os.path.join(ROOT, "cikti", ad), "wb") as b:
+                    b.write(a.read())
+        gy._vod_hazirla()  # filmler.m3u/diziler.m3u + hepsi.m3u (cikti/)
+        h = os.path.join(ROOT, "cikti", "hepsi.m3u")
+        if os.path.exists(h):
+            with open(h, "rb") as a, open(os.path.join(ROOT, "hepsi.m3u"), "wb") as b:
+                b.write(a.read())
+        for yol, icerik in gy._xtream_dosyalari().items():
+            yaz(yol, icerik)  # get.php/liste.m3u/player_api.php — VOD append'li
+        kd = gy._kaynak_durumu()
+        icerik = json.dumps(kd, ensure_ascii=False).encode("utf-8")
+        for base in (ROOT, os.path.join(ROOT, "cikti")):
+            with open(os.path.join(base, "kaynak_durum.json"), "wb") as f:
+                f.write(icerik)
+        print("✔ hepsi.m3u + VOD-append get.php/liste.m3u + kaynak_durum.json",
+              flush=True)
+    except Exception as e:
+        print("⚠ cikti tazeleme atlandı:", type(e).__name__, e, flush=True)
+
+
 def _log_pref(pref):
     def log(m):
         print("[%s] %s" % (pref, m), flush=True)
@@ -302,11 +342,11 @@ def hdf_tur(url):
     print("🎬 HDFilmCehennemi özel turu:", url, flush=True)
     ok, sure, n = guvenli_cek("hdf", lambda: hd_fetcher.cek(ROOT, log=_log_pref("hdf")),
                               butce_ayir("hdf", HIZLI_TAM_BUTCE))
-    if ok and isinstance(n, int) and n >= 0:
+    if ok and isinstance(n, int) and n > 0:
         print("✔ HDFilmCehennemi tamam —", n, "film / %.0f sn" % sure,
               flush=True)
     else:
-        print("⚠ hdf turu başarısız (%s) — eski hd.json dokunulmadı" % n,
+        print("⚠ hdf turu sonuç vermedi (%s) — eski hd.json dokunulmadı" % n,
               flush=True)
 
 
@@ -330,6 +370,7 @@ def beyaz_tur(url):
     print("🇹🇷 Yeni eklenen: {} kanal → listelerde toplam: TR={}, TÜM={}"
           .format(len(eklenen), len(tr_ent), len(tum_ent)), flush=True)
     ciktilari_yaz(tr_ent, tum_ent)
+    cikti_tazele(tr_ent)
     print("✔ Beyazelma tamam —", len(ent), "yayın / %.0f sn" % sure,
           flush=True)
 
@@ -372,6 +413,7 @@ def hizli_tur(url):
     print("🇹🇷 Yeni eklenen: {} kanal → listelerde toplam: TR={}, TÜM={}"
           .format(len(eklenen), len(tr_ent), len(tum_ent)), flush=True)
     ciktilari_yaz(tr_ent, tum_ent)
+    cikti_tazele(tr_ent)
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
 
 
@@ -387,22 +429,32 @@ def tam_tur():
     siteler = [s for s in siteler if "hdfilmcehennemi" not in s.lower()]
     beyaz_siteler = [s for s in siteler if "beyazelma" in s.lower()]
     siteler = [s for s in siteler if "beyazelma" not in s.lower()]
+
+    # VOD tam yenileme: her 3 saatte bir (UTC), yoksa mevcut veriyle devam
+    vod_tam = (int(time.gmtime().tm_hour) % 3 == 0) or \
+              os.environ.get("VOD_ZORLA") == "1"
+
     print("▶ TAM TUR (PARALEL):", siteler, "+ ntv:", ntv_siteler,
-          "+ hdf:", hdf_siteler, "+ beyaz:", beyaz_siteler, flush=True)
-    print("⏱ Bütçeler: toplam %s sn | kaynak: %s" % (TAM_BUTCE, KAYNAK_BUTCESI),
-          flush=True)
+          "+ hdf:", hdf_siteler, "+ beyaz:", beyaz_siteler,
+          "+ vod:", "TAM" if vod_tam else "ATLA (mevcut veri)", flush=True)
+    print("⏱ Bütçeler: toplam %s sn | klasik: %s | özel: %s"
+          % (TAM_BUTCE, KLASIK_BUTCESI, KAYNAK_BUTCESI), flush=True)
 
-    sonuc = {}  # ad → (ok, sure, r)
+    sonuc = {}
+    isler = []
 
-    isler = []  # (ad, fn, butce)
+    # ── klasik siteler: HER SİTE kendi bütçeli sürecinde ────────────────
+    for s in siteler:
+        ana, ad = klasik_esle(s)
 
-    if siteler:
-        def _klasik_is():
-            tar = yc.Tarayici(siteler, cikti_klasor="/tmp/cikti",
-                              log_fn=_log_pref("klasik"))
+        def _site_is(sit=s):
+            tar = yc.Tarayici([sit], cikti_klasor="/tmp/cikti",
+                              log_fn=_log_pref("klasik:" + ana_kisa(sit)))
             e, rapor = tar.tara()
             return e
-        isler.append(("klasik", _klasik_is, butce_ayir("klasik")))
+        b = max(30, min(KLASIK_BUTCESI.get(ana or "", 300),
+                        _kalan(TAM_BUTCE) - 60)) if ad else 300
+        isler.append(("klasik:" + (ad or s), _site_is, b))
 
     if ntv_siteler:
         def _ntv_is():
@@ -424,10 +476,14 @@ def tam_tur():
             return beyaz_fetcher.cek(log=_log_pref("beyaz"))
         isler.append(("beyaz", _beyaz_is, butce_ayir("beyaz")))
 
-    def _vod_is():
-        import vod_fetcher
-        return vod_fetcher.cek(ROOT, log=_log_pref("vod"))
-    isler.append(("vod", _vod_is, butce_ayir("vod")))
+    if vod_tam:
+        def _vod_is():
+            import vod_fetcher
+            return vod_fetcher.cek(ROOT, log=_log_pref("vod"))
+        isler.append(("vod", _vod_is, butce_ayir("vod")))
+    else:
+        print("ℹ VOD bu saatte atlanıyor — repodaki güncel filmler/diziler"
+              " kullanılacak (her 3 saatte bir tam yenileme)", flush=True)
 
     # ── hepsi EŞZAMANLI başlat; duvar süresi = en yavaş kaynak ─────────
     def _koy(ad, fn, butce):
@@ -441,38 +497,42 @@ def tam_tur():
         t.join(TAM_BUTCE + 60)
     print("⏱ Kaynak taramaları bitti (%.0f sn)" % (time.time() - TUR_BAS),
           flush=True)
-    for ad in ("klasik", "ntv", "hdf", "beyaz", "vod"):
-        if ad in sonuc:
-            ok, sure, r = sonuc[ad]
-            print("  • %-7s %s / %.0f sn" % (ad, "✅" if ok else "⚠ " + str(r)[:60], sure),
-                  flush=True)
+    for ad in sorted(sonuc):
+        ok, sure, r = sonuc[ad]
+        print("  • %-18s %s / %.0f sn" % (
+            ad, "✅" if ok else "⚠ " + str(r)[:52], sure), flush=True)
 
     ent, basarisiz = [], set()
 
-    ok, sure, r = sonuc.get("klasik", (False, 0, "yok"))
-    if ok and isinstance(r, list) and r:
-        ent = r
-        print("✅ Klasik tarama: %s kanal" % len(r), flush=True)
-    else:
-        basarisiz |= {ad for s in siteler
-                      for ana, ad in KLASIK_TASIMA.items() if ana in s.lower()}
-        print("⚠ Klasik tarama başarısız — eski veriler taşınacak", flush=True)
+    # klasik merge: site bazında başarılı olanların kanalları eklenir
+    for s in siteler:
+        ana, ad = klasik_esle(s)
+        anahtar = "klasik:" + (ad or s)
+        ok, sure, r = sonuc.get(anahtar, (False, 0, "yok"))
+        if ok and isinstance(r, list) and r:
+            ent = ent + r
+            print("✅ %s: %s kanal" % (ad or s, len(r)), flush=True)
+        else:
+            if ad:
+                basarisiz.add(ad)
+            print("⚠ %s başarısız — eski kanallar taşınacak" % (ad or s),
+                  flush=True)
 
     ok, sure, r = sonuc.get("ntv", (False, 0, "yok"))
     if ok and isinstance(r, list) and r:
-        ent = ent + r
+        # ntv AYRI dosyada kalır (ntv.m3u/ntv.json) — ana listeler değişmez
         print("✅ ntv.cx: %s kanal — ntv.m3u/ntv.json yenilendi" % len(r),
               flush=True)
     else:
         if ntv_siteler:
-            basarisiz.add("ntv.cx")
-        print("⚠ ntv.cx başarısız — eski kanallar taşınacak", flush=True)
+            print("⚠ ntv.cx başarısız — eski ntv.m3u korundu", flush=True)
 
     ok, sure, r = sonuc.get("hdf", (False, 0, "yok"))
-    if ok and isinstance(r, int) and r >= 0:
+    if ok and isinstance(r, int) and r > 0:
         print("✅ HDFilmCehennemi: %s film" % r, flush=True)
     else:
-        print("⚠ HDFilmCehennemi atlandı — eski hd.json kalır", flush=True)
+        print("⚠ HDFilmCehennemi sonuç vermedi — eski hd.json/filmler kalır",
+              flush=True)
 
     ok, sure, bent = sonuc.get("beyaz", (False, 0, None))
     if ok and isinstance(bent, list) and bent:
@@ -487,10 +547,12 @@ def tam_tur():
         print("⚠ Beyazelma atlandı — eski kanallar taşınacak", flush=True)
 
     ok, sure, r = sonuc.get("vod", (False, 0, "yok"))
-    if ok:
-        print("✅ VOD turu tamam", flush=True)
-    else:
-        print("⚠ VOD turu atlandı — eski VOD verileri kalır", flush=True)
+    if "vod" in sonuc:
+        if ok:
+            print("✅ VOD turu tamam (%.0f sn)" % sure, flush=True)
+        else:
+            print("⚠ VOD turu atlandı (%s) — eski VOD verileri kalır" % r,
+                  flush=True)
 
     # ── çekilemeyen kaynakların eski kanallarını taşı ───────────────────
     if basarisiz:
@@ -515,7 +577,12 @@ def tam_tur():
     print("🇹🇷 Türkiye filtresi: {} → {} kanal (tur süresi %.0f sn)".format(
         len(tum_ent), len(tr_ent), time.time() - TUR_BAS), flush=True)
     ciktilari_yaz(tr_ent, tum_ent)
+    cikti_tazele(tr_ent)
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
+
+
+def ana_kisa(url):
+    return (urlparse(url).hostname or url).replace("www.", "")
 
 
 def main():
