@@ -1,0 +1,1423 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Yayın Çekici — site(ler)deki tüm yayın linklerini player açmadan otomatik toplar,
+M3U + TXT üretir ve indirme seçeneği sunar.
+
+Kullanım:
+  python yayin_cekici.py                                  → web arayüzü (http://127.0.0.1:8099)
+  python yayin_cekici.py http://site1 http://site2 ...    → komut satırı taraması
+  python yayin_cekici.py http://site -u KULLANICI -p SIFRE
+
+Tarama stratejileri (otomatik, sırayla dener):
+  1) Doğrudan M3U listesi      → / , /index.m3u, /playlist.m3u, /get.php ... yollarını dener
+  2) Xtream Codes API          → player_api.php ile oturum açıp tüm canlı yayınları çeker
+  3) Otomatik giriş + tarama   → JSON/form login dener, sonra kanal sayfalarını kendisi gezer
+  4) Anonim tarama             → giriş gerekmeyen sitelerde sayfaları gezer, .m3u8/.mpd/.mp4/.ts toplar
+
+Sadece Python standart kütüphanesi kullanır; kurulum gerektirmez.
+Uyarı: Yalnızca erişimine/auth olan ve kullanmaya yetkili olduğun içerik için kullan.
+"""
+
+import argparse
+import gzip
+import json
+import os
+import re
+import sys
+import threading
+import time
+from datetime import datetime
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from html import unescape
+from html.parser import HTMLParser
+from http.cookiejar import CookieJar
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib import request as urlreq
+from urllib.error import HTTPError
+from urllib.parse import urljoin, urlparse, urlencode, quote, unquote_plus
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36")
+
+STREAM_RE = re.compile(
+    r"https?://[^\s\"'<>`\\]+?\.(?:m3u8|mpd|mp4|ts|flv|webm|mkv|m4v|mov|mp3|aac)"
+    r"(?:\?[^\s\"'<>`\\]*)?", re.I)
+AKIS_RE = re.compile(
+    r"\b(?:rtmpe?|rtsp|udp|rtp|mms)s?://[^\s\"'<>`\\]+", re.I)
+REL_STREAM_RE = re.compile(
+    r"""["'](/[^\s"']*?\.(?:m3u8|mpd)(?:\?[^\s"']*)?)["']""", re.I)
+HREF_RE = re.compile(r"""href\s*=\s*["']([^"']+)["']""", re.I)
+PASS_RE = re.compile(r"""type\s*=\s*["']?password""", re.I)
+TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
+CHAN_HINT = re.compile(r"(izle|kanal|canli|watch|channel|stream|yayin|live|video|play|tv)", re.I)
+SKIP_WORDS = re.compile(r"(login|giris|register|kayit|hesap|logout|cikis|admin|signin|signup|oauth|cikis-yap)", re.I)
+SKIP_EXT = (".css", ".js", ".mjs", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".ico",
+            ".woff", ".woff2", ".ttf", ".webp", ".pdf", ".zip", ".rar", ".xml", ".txt")
+
+M3U_PATHS = [
+    "/", "/index.m3u", "/index.m3u8", "/playlist.m3u", "/playlist.m3u8",
+    "/playlist", "/channels.m3u", "/channel.m3u", "/kanallar.m3u",
+    "/list.m3u", "/liste.m3u", "/m3u", "/all.m3u", "/live.m3u", "/tv.m3u",
+    "/stream.m3u", "/yayinlar.m3u", "/api/m3u", "/api/playlist",
+    "/api/channels.m3u", "/api/live.m3u", "/get.php?type=m3u_plus", "/enigma2.php",
+]
+
+LOGIN_PATHS = ["/login", "/giris", "/auth", "/auth/login", "/api/login",
+               "/oturum", "/account/login", "/user/login"]
+
+CIKTI_KLASOR = "cikti"
+
+
+# ---------------------------------------------------------------- yardımcılar
+
+def hget(headers, name):
+    for k in headers:
+        if k.lower() == name.lower():
+            return headers[k] or ""
+    return ""
+
+
+def decode(body):
+    for enc in ("utf-8", "cp1254", "latin-1"):
+        try:
+            return body.decode(enc)
+        except (UnicodeDecodeError, LookupError):
+            continue
+    return body.decode("utf-8", "replace")
+
+
+def fetch(opener, url, data=None, headers=None, timeout=15):
+    h = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "tr,en;q=0.8"}
+    if headers:
+        h.update(headers)
+    req = urlreq.Request(url, data=data, headers=h)
+    try:
+        with opener.open(req, timeout=timeout) as r:
+            body = r.read()
+            if "gzip" in hget(dict(r.headers), "Content-Encoding"):
+                try:
+                    body = gzip.decompress(body)
+                except Exception:
+                    pass
+            return r.status, dict(r.headers), body
+    except HTTPError as e:
+        try:
+            body = e.read()
+        except Exception:
+            body = b""
+        return e.code, dict(e.headers or {}), body
+    except Exception as e:
+        return 0, {}, str(e).encode()
+
+
+def make_opener():
+    return urlreq.build_opener(urlreq.HTTPCookieProcessor(CookieJar()))
+
+
+def origin_of(url):
+    p = urlparse(url)
+    scheme = p.scheme or "http"
+    return f"{scheme}://{p.netloc}"
+
+
+def looks_m3u(text, ctype=""):
+    head = text[:400].lstrip().lower()
+    if head.startswith("#extm3u"):
+        return True
+    ct = ctype.lower()
+    if ("mpegurl" in ct) and ("extinf" in text.lower() or "#extm3u" in head):
+        return True
+    return False
+
+
+def extinf_fields(line):
+    name = ""
+    if "," in line:
+        name = line.split(",", 1)[1].strip()
+    g = re.search(r'group-title="([^"]*)"', line)
+    t = re.search(r'tvg-name="([^"]*)"', line)
+    return name, (g.group(1) if g else ""), (t.group(1) if t else "")
+
+
+def parse_m3u(text):
+    """(üst meta satırları, entry listesi) döndürür."""
+    meta, entries = [], []
+    cur = None
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.upper().startswith("#EXTINF"):
+            cur = {"extinf": line}
+            entries.append(cur)
+        elif line.startswith("#"):
+            if not entries:
+                meta.append(line)
+        else:
+            if cur is not None:
+                cur["url"] = line
+                cur = None
+    out = []
+    for e in entries:
+        url = e.get("url")
+        if not url:
+            continue
+        name, group, tvg = extinf_fields(e["extinf"])
+        if not name:
+            name = os.path.splitext(urlparse(url).path)[-1].lstrip("/") or urlparse(url).netloc
+        out.append({"extinf": e["extinf"], "url": url, "name": name,
+                    "group": group, "tvg": tvg or name})
+    return meta, out
+
+
+def mk_entry(name, group, url, tvg=None):
+    name = re.sub(r"\s+", " ", (name or "").strip()) or "Kanal"
+    name = name.replace('"', "'")
+    group = (group or "").strip().replace('"', "'")
+    if tvg is None:
+        tvg = name
+    tvg = str(tvg).replace('"', "'")
+    extinf = f'#EXTINF:-1 tvg-name="{tvg}" group-title="{group}",{name}'
+    return {"extinf": extinf, "url": url, "name": name, "group": group, "tvg": tvg}
+
+
+# ------------------------------------------------------ strateji 0: Stremio
+
+def stremio_tabani(url):
+    url = re.sub(r"^stremio://", "https://", url.strip(), flags=re.I)
+    p = urlparse(url)
+    if not p.path.lower().endswith("manifest.json"):
+        return None
+    return url.split("?")[0][: -len("manifest.json")]
+
+
+def manifest_mu(body):
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return None
+    if isinstance(d, dict) and d.get("id") and \
+            "stream" in [str(x) for x in (d.get("resources") or [])]:
+        return d
+    return None
+
+
+def try_stremio(base, opener, timeout, log, limit=1200):
+    """Stremio eklenti manifesti → catalog → meta → stream zinciri."""
+    st, hd, body = fetch(opener, base + "manifest.json", timeout=timeout)
+    mf = manifest_mu(body)
+    if not mf:
+        return []
+    ad = str(mf.get("name") or "Stremio").replace('"', ' ').replace("|", ' ').strip() or "Stremio"
+    log(f"  ✓ Stremio eklentisi: {ad} (v{mf.get('version', '?')})")
+    metalar = []
+    for k in mf.get("catalogs") or []:
+        if any(x.get("isRequired") for x in (k.get("extra") or [])):
+            log(f"  … katalog atlandı (arama/param gerektiriyor): {k.get('name') or k.get('id')}")
+            continue
+        kt = str(k.get("type") or "tv")
+        kurl = base + f"catalog/{quote(kt)}/{k.get('id')}.json"
+        st, hd, body = fetch(opener, kurl, timeout=timeout)
+        try:
+            ms = json.loads(decode(body)).get("metas") or []
+        except Exception:
+            ms = []
+        if not ms:
+            jenerler = ([x for x in (k.get("extra") or []) if x.get("name") == "genre"] or [{}])[0].get("options") or []
+            for g in jenerler[:10]:
+                st, hd, body = fetch(opener, kurl + "?genre=" + quote(g), timeout=timeout)
+                try:
+                    ms = ms + (json.loads(decode(body)).get("metas") or [])
+                except Exception:
+                    pass
+                if ms:
+                    break
+        log(f'  ✓ Katalog "{k.get("name") or k.get("id")}" → {len(ms)} kanal')
+        for m in ms:
+            jener = ((m.get("genres") or [""])[0]) if m.get("genres") else ""
+            metalar.append((kt, m.get("id"), m.get("name") or m.get("id") or "Kanal", jener))
+    if not metalar:
+        return []
+    metalar = metalar[:limit]
+    log(f"  → {len(metalar)} kanalın stream adresleri çözülüyor…")
+    gorulen, out = set(), []
+
+    def isci(m):
+        kt, mid, mad, jener = m
+        sid = str(mid).replace("|", "%7C")
+        st, hd, body = fetch(opener, base + f"stream/{quote(kt)}/{sid}.json", timeout=timeout)
+        try:
+            d = json.loads(decode(body))
+        except Exception:
+            return None
+        for s in d.get("streams") or []:
+            u = s.get("url")
+            if isinstance(u, str) and re.match(r"^(https?|rtmp|rtsp)://", u, re.I):
+                grup = f"{ad} | {jener}" if jener else ad
+                return mk_entry(mad, grup, u)
+        return None
+
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        for i, r in enumerate(ex.map(isci, metalar), 1):
+            if i % 100 == 0:
+                log(f"  … {i}/{len(metalar)} kanal çözüldü")
+            if r and r["url"] not in gorulen:
+                gorulen.add(r["url"])
+                out.append(r)
+    return out
+
+
+# ----------------------------------------------------- strateji 0b: mHub v2
+
+def mhub_manifest_mu(body):
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return None
+    if not isinstance(d, dict) or not d.get("id"):
+        return None
+    if isinstance(d.get("addons"), list) and d["addons"]:
+        return {"repo": d}
+    if isinstance(d.get("catalogs"), list) or \
+            "catalog" in [str(x) for x in (d.get("resources") or [])]:
+        return {"addon": d}
+    return None
+
+
+def try_mhub(site, opener, timeout, log, limit=1000, sayfa_limit=15):
+    """mHub Addon Protocol v2: depo → addon → katalog (nextCursor) → resolve."""
+    p = urlparse(site if "://" in site else "http://" + site)
+    kok = f"{p.scheme or 'http'}://{p.netloc}/"
+    st, hd, body = fetch(opener, kok + "mhub-addon.json", timeout=timeout)
+    mf = mhub_manifest_mu(body)
+    if not mf:
+        return []
+    gorulen, cikti = set(), []
+    cozulen = 0
+    if "repo" in mf:
+        log(f"  ✓ mHub manifesti: depo — {mf['repo'].get('name') or mf['repo'].get('id')}")
+        addonlar = []
+        for a in mf["repo"].get("addons") or []:
+            if a.get("enabled") is False:
+                continue
+            u = a.get("url") or ""
+            addonlar.append(urljoin(kok, u))
+        if not addonlar:
+            return []
+    else:
+        log(f"  ✓ mHub manifesti: addon — {mf['addon'].get('name') or mf['addon'].get('id')}")
+        addonlar = [kok]
+    for adres in addonlar:
+        if cozulen >= limit:
+            break
+        abase = adres if adres.endswith("/") else adres + "/"
+        st, hd, body = fetch(opener, abase + "mhub-addon.json", timeout=timeout)
+        amf = mhub_manifest_mu(body)
+        if not amf or "addon" not in amf or not (amf["addon"].get("catalogs") or []):
+            continue
+        ad = str(amf["addon"].get("name") or amf["addon"].get("id") or "mHub")
+        log(f"  ✓ mHub addon: {ad} → {len(amf['addon']['catalogs'])} katalog")
+        for c in amf["addon"]["catalogs"]:
+            if cozulen >= limit:
+                break
+            if any(x.get("isRequired") for x in (c.get("extra") or [])):
+                continue
+            tur = c.get("type") or "video"
+            cat = abase + f"catalog/{quote(tur)}/{c.get('id')}.json"
+            metalar, imle, onceki, sayfa = [], None, None, 0
+            while True:
+                cu = cat + (("&" if "?" in cat else "?") + "cursor=" + quote(str(imle)) if imle else "")
+                st, hd, body = fetch(opener, cu, timeout=timeout)
+                try:
+                    d = json.loads(decode(body))
+                except Exception:
+                    break
+                items = d.get("items") or []
+                if not items:
+                    break
+                metalar.extend(items)
+                onceki, imle, sayfa = imle, str(d.get("nextCursor")) if d.get("nextCursor") else None, sayfa + 1
+                if sayfa == 1:
+                    log(f'  ✓ Katalog "{c.get("name") or c.get("id")}" → {len(items)} öğe (sayfa 1)')
+                if not imle or imle == onceki or sayfa >= sayfa_limit or len(metalar) >= limit:
+                    break
+            if sayfa > 1:
+                log(f"  → {sayfa} sayfa gezildi (nextCursor), toplam {len(metalar)} öğe")
+            for it in metalar:
+                if cozulen >= limit:
+                    break
+                kanal_ad = str(it.get("name") or it.get("id") or "Kanal")
+                akis = None
+                for s in it.get("sources") or []:
+                    u = s.get("url") if isinstance(s, dict) else None
+                    if isinstance(u, str) and re.match(r"^(https?|rtmp|rtsp)://", u, re.I):
+                        akis = u
+                        break
+                if not akis and isinstance(it.get("url"), str):
+                    st, hd, body = fetch(opener, abase + "resolve?url=" + quote(it["url"], safe=""),
+                                         timeout=timeout)
+                    cozulen += 1
+                    if cozulen % 150 == 0:
+                        log(f"  … {cozulen}/{limit} stream çözüldü")
+                    try:
+                        rd = json.loads(decode(body))
+                        if isinstance(rd.get("url"), str):
+                            akis = rd["url"]
+                    except Exception:
+                        pass
+                if not akis or not re.match(r"^(https?|rtmp|rtsp)://", akis, re.I) or akis in gorulen:
+                    continue
+                gorulen.add(akis)
+                etiket = (it.get("tags") or [""])[0] if it.get("tags") else ""
+                grup = f"{ad} | {etiket}" if etiket else ad
+                tvg = ((it.get("ids") or {}).get("tvg")) or kanal_ad
+                cikti.append(mk_entry(kanal_ad, grup, akis, tvg))
+        if cikti:
+            log(f"  ✔ {len(cikti)} yayın hazır")
+    return cikti
+
+
+# ------------------------------------------------------------- strateji 1: M3U
+
+def try_direct_m3u(base, opener, timeout, log):
+    o = origin_of(base)
+    candidates = [base.rstrip("/"), o + "/"]
+    for p in M3U_PATHS:
+        candidates.append(o + p)
+    seen, ordered = set(), []
+    for c in candidates:
+        if c not in seen:
+            seen.add(c)
+            ordered.append(c)
+    for url in ordered:
+        st, hd, body = fetch(opener, url, timeout=timeout)
+        text = decode(body)
+        if st == 200 and looks_m3u(text, hget(hd, "Content-Type")):
+            meta, ent = parse_m3u(text)
+            if ent:
+                log(f"  ✓ Doğrudan M3U bulundu: {url} → {len(ent)} yayın")
+                return meta, ent, url
+    return None, None, None
+
+
+# --------------------------------------------------------- strateji 2: Xtream
+
+def try_xtream(base, user, password, opener, timeout):
+    o = origin_of(base)
+    api = f"{o}/player_api.php?username={quote(user or '')}&password={quote(password or '')}"
+    st, hd, body = fetch(opener, api, timeout=timeout)
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return None
+    if not str(d.get("user_info", {}).get("auth", "0")).lower() in ("1", "true"):
+        return None
+    cats = {}
+    st, hd, body = fetch(opener, api + "&action=get_live_categories", timeout=timeout)
+    try:
+        for c in json.loads(decode(body)):
+            cats[str(c.get("category_id"))] = c.get("category_name", "")
+    except Exception:
+        pass
+    entries = []
+    st, hd, body = fetch(opener, api + "&action=get_live_streams", timeout=timeout)
+    try:
+        streams = json.loads(decode(body))
+    except Exception:
+        streams = []
+    for s in streams if isinstance(streams, list) else []:
+        name = s.get("name", "Kanal")
+        grp = cats.get(str(s.get("category_id")), "")
+        sid = s.get("stream_id")
+        if not sid:
+            continue
+        url = f"{o}/live/{quote(user)}/{quote(password)}/{sid}.m3u8"
+        entries.append(mk_entry(name, grp, url, tvg=s.get("name", name)))
+    if entries:
+        return entries
+    st, hd, body = fetch(opener, f"{o}/get.php?username={quote(user)}&password={quote(password)}"
+                                 f"&type=m3u_plus&output=ts", timeout=timeout)
+    text = decode(body)
+    if looks_m3u(text, hget(hd, "Content-Type")):
+        meta, ent = parse_m3u(text)
+        if ent:
+            return ent
+    return None
+
+
+# -------------------------------------------------------- strateji 3: giriş
+
+class FormParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.forms = []
+        self.cur = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        tag = tag.lower()
+        if tag == "form":
+            self.cur = {"action": a.get("action") or "",
+                        "method": (a.get("method") or "get").lower(),
+                        "inputs": []}
+            self.forms.append(self.cur)
+        elif tag == "input" and self.cur is not None:
+            self.cur["inputs"].append({"name": a.get("name") or "",
+                                       "type": (a.get("type") or "text").lower(),
+                                       "value": a.get("value") or ""})
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "form":
+            self.cur = None
+
+
+def form_login_attempts(page, base_url, u, p):
+    fp = FormParser()
+    try:
+        fp.feed(page)
+    except Exception:
+        return []
+    out = []
+    for f in fp.forms:
+        if not any(i["type"] == "password" for i in f["inputs"]):
+            continue
+        data, uname, pasw = {}, None, None
+        for i in f["inputs"]:
+            nm = i["name"].lower()
+            if i["type"] == "password":
+                pasw = i["name"]
+            elif i["type"] in ("submit", "button", "hidden", "checkbox", "radio"):
+                if i["name"]:
+                    data[i["name"]] = i["value"]
+            elif (i["type"] == "email" or "mail" in nm or "user" in nm or
+                  "kullan" in nm or nm in ("u", "username", "login", "nick", "adi")):
+                if uname is None:
+                    uname = i["name"]
+            elif i["name"]:
+                data[i["name"]] = i["value"]
+        if pasw and uname:
+            data[uname] = u
+            data[pasw] = p
+            action = urljoin(base_url, f["action"] or base_url)
+            if f["method"] == "get":
+                out.append((action + ("&" if "?" in action else "?") + urlencode(data),
+                            "get", None))
+            else:
+                out.append((action, "form", urlencode(data)))
+    return out
+
+
+def try_login(opener, origin, u, p, timeout, log):
+    """Oturum açmayı dener. Başarılıysa True döner."""
+    st0, _, b0 = fetch(opener, origin + "/", timeout=timeout)
+    page0 = decode(b0)
+    if not (st0 == 200 and PASS_RE.search(page0.lower())):
+        return True  # giriş sayfası yok; taramaya devam
+    attempts = []
+    for path in LOGIN_PATHS:
+        attempts.append((origin + path, "json", {"u": u, "p": p}))
+        attempts.append((origin + path, "json", {"username": u, "password": p}))
+        attempts.append((origin + path, "form", {"u": u, "p": p}))
+        attempts.append((origin + path, "form", {"username": u, "password": p}))
+    for action, kind, payload in form_login_attempts(page0, origin + "/", u, p):
+        attempts.append((action, kind, payload))
+    logged = False
+    for action, kind, payload in attempts:
+        if kind == "json":
+            data = json.dumps(payload).encode()
+            hdrs = {"Content-Type": "application/json"}
+        elif kind == "get":
+            data, hdrs = None, {}
+        else:
+            data = payload.encode()
+            hdrs = {"Content-Type": "application/x-www-form-urlencoded"}
+        st, hd, body = fetch(opener, action, data=data, headers=hdrs, timeout=timeout)
+        if st == 0:
+            continue
+        okflag = st in (301, 302, 303)
+        try:
+            d = json.loads(decode(body))
+            if isinstance(d, dict):
+                okflag = okflag or bool(d.get("ok")) or bool(d.get("success")) \
+                    or bool(d.get("token")) or bool(d.get("redirect"))
+        except Exception:
+            pass
+        if not okflag:
+            continue
+        st2, _, b2 = fetch(opener, origin + "/", timeout=timeout)
+        page2 = decode(b2)
+        if st2 == 200 and not PASS_RE.search(page2.lower()):
+            logged = True
+            log(f"  ✓ Otomatik giriş başarılı: {action} ({kind})")
+            break
+    if not logged:
+        log("  ✗ Otomatik giriş denemeleri başarısız; anonim tarama deneniyor")
+    return logged
+
+
+# --------------------------------------------------------- strateji 4: tarama
+
+def collect_links(base, html_text):
+    base_p = urlparse(base)
+    out, seen = [], set()
+    for m in HREF_RE.finditer(html_text):
+        href = unescape(m.group(1)).strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:", "tel:", "data:")):
+            continue
+        url = urljoin(base, href).split("#")[0]
+        p = urlparse(url)
+        if p.scheme not in ("http", "https") or p.netloc != base_p.netloc:
+            continue
+        path = p.path or "/"
+        low = path.lower()
+        if low.endswith(SKIP_EXT) or low.rstrip("/") == "":
+            continue
+        if SKIP_WORDS.search(low):
+            continue
+        segs = [s for s in low.split("/") if s]
+        if not (CHAN_HINT.search(low) or len(segs) >= 2):
+            continue
+        if url.rstrip("/") == base.rstrip("/"):
+            continue
+        if url not in seen:
+            seen.add(url)
+            out.append(url)
+    return out
+
+
+def extract_streams(text, page_url):
+    text = text.replace("\\/", "/")
+    found = [m.group(0).replace("&amp;", "&") for m in STREAM_RE.finditer(text)]
+    found += [m.group(0).replace("&amp;", "&") for m in AKIS_RE.finditer(text)]
+    found += [urljoin(page_url, m.group(1)) for m in REL_STREAM_RE.finditer(text)]
+
+    def rank(u):
+        low = u.lower()
+        if low.startswith(("rtmp", "rtsp", "udp", "rtp", "mms")):
+            return 1
+        for i, k in enumerate(("m3u8", "mpd", "ts", "mp4")):
+            if f".{k}" in low:
+                return i
+        return 9
+
+    uniq, seen = [], set()
+    for u in sorted(found, key=rank):
+        if u not in seen:
+            seen.add(u)
+            uniq.append(u)
+    return uniq
+
+
+def page_name(html_text, page_url):
+    m = TITLE_RE.search(html_text)
+    name = ""
+    if m:
+        name = unescape(m.group(1)).strip()
+        for sep in (" | ", " – ", " — ", " - "):
+            if sep in name:
+                name = name.split(sep)[0].strip()
+                break
+    if not name:
+        segs = [s for s in urlparse(page_url).path.split("/") if s]
+        name = segs[-1] if segs else urlparse(page_url).netloc
+    return re.sub(r"\s+", " ", name)
+
+
+def crawl_site(base, opener, timeout, max_pages, workers, log):
+    st, hd, body = fetch(opener, base, timeout=timeout)
+    page = decode(body)
+    entries = []
+    inline = extract_streams(page, base)
+    links = collect_links(base, page)
+    if inline and len(inline) >= 3 and not links:
+        nm = page_name(page, base)
+        for u in inline[:100]:
+            entries.append(mk_entry(nm, "", u))
+        return entries
+    if not links:
+        return entries
+    log(f"  → {len(links)} kanal sayfası bulundu; player sayfaları otomatik geziliyor…")
+    to_crawl = links[:max_pages]
+    results = {}
+
+    def work(u):
+        s, _, b = fetch(opener, u, timeout=timeout)
+        if s != 200 or not b:
+            return (u, [], "")
+        t = decode(b)
+        return (u, extract_streams(t, u)[:1], page_name(t, u))
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        futs = {ex.submit(work, u): u for u in to_crawl}
+        done_n = 0
+        for fut in as_completed(futs):
+            done_n += 1
+            if done_n % 25 == 0:
+                log(f"  … {done_n}/{len(to_crawl)} sayfa tarandı")
+            try:
+                u, streams, nm = fut.result()
+            except Exception:
+                continue
+            if streams:
+                results[u] = (streams[0], nm)
+    for u in to_crawl:
+        if u in results:
+            url, nm = results[u]
+            entries.append(mk_entry(nm, "", url))
+    return entries
+
+
+# ---------------------------------------------------------------- orkestrasyon
+
+class Tarayici:
+    def __init__(self, siteler, user="", password="", cikti_klasor=CIKTI_KLASOR,
+                 timeout=12, max_pages=350, workers=12, log_fn=print):
+        self.siteler = [s.strip() for s in siteler if s and s.strip()]
+        self.user = user or ""
+        self.password = password or ""
+        self.cikti_klasor = cikti_klasor
+        self.timeout = timeout
+        self.max_pages = max_pages
+        self.workers = workers
+        self.log_fn = log_fn or (lambda m: None)
+        self.entries = []
+        self.rapor = []
+        self.dosya_m3u = None
+        self.dosya_txt = None
+
+    def log(self, msg):
+        try:
+            self.log_fn(msg)
+        except Exception:
+            pass
+
+    def site_tara(self, site):
+        opener = make_opener()
+        o = origin_of(site)
+        # 0) Stremio eklenti manifesti
+        stab = stremio_tabani(site)
+        if stab:
+            ent = try_stremio(stab, opener, self.timeout, self.log)
+            if ent:
+                return ent, "Stremio eklenti (manifest)"
+            self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
+        ent = try_mhub(site, opener, self.timeout, self.log)
+        if ent:
+            return ent, "mHub eklenti (manifest)"
+        # 1) doğrudan M3U
+        meta, ent, url = try_direct_m3u(site, opener, self.timeout, self.log)
+        if ent:
+            return ent, "Doğrudan M3U listesi"
+        # 2) Xtream API
+        if self.user:
+            ent = try_xtream(site, self.user, self.password, opener, self.timeout)
+            if ent:
+                self.log(f"  ✓ Xtream API yanıt verdi → {len(ent)} yayın")
+                return ent, "Xtream API"
+            # 3) otomatik giriş + tarama
+            if try_login(opener, o, self.user, self.password, self.timeout, self.log):
+                ent = crawl_site(o, opener, self.timeout, self.max_pages,
+                                 self.workers, self.log)
+                if ent:
+                    return ent, "Giriş + otomatik tarama"
+        # 4) anonim tarama
+        ent = crawl_site(o, opener, self.timeout, self.max_pages, self.workers, self.log)
+        if ent:
+            return ent, "Anonim otomatik tarama"
+        return [], ""
+
+    def tara(self):
+        tumu, rapor = [], []
+        tek_site = len(self.siteler) == 1
+        for i, site in enumerate(self.siteler, 1):
+            if not urlparse(site).scheme:
+                site = "http://" + site
+            self.log(f"[{i}/{len(self.siteler)}] {site} taranıyor…")
+            try:
+                entries, yontem = self.site_tara(site)
+            except Exception as e:
+                entries, yontem = [], ""
+                self.log(f"  ✗ Hata: {e}")
+            if entries and not tek_site:
+                host = urlparse(site).netloc
+                for e in entries:
+                    e["group"] = f"{host} | {e['group']}" if e["group"] else host
+                    e["extinf"] = re.sub(r'group-title="[^"]*"',
+                                         f'group-title="{e["group"]}"', e["extinf"])
+            tumu.extend(entries)
+            rapor.append({"site": site, "yontem": yontem or "bulunamadı",
+                          "kanal": len(entries)})
+            if entries:
+                self.log(f"  ✔ {len(entries)} yayın eklendi (yöntem: {yontem})")
+            else:
+                self.log("  ✗ Yayın bulunamadı")
+        seen, son = set(), []
+        for e in tumu:
+            if e["url"] in seen:
+                continue
+            seen.add(e["url"])
+            son.append(e)
+        self.entries = son
+        self.rapor = rapor
+        if son:
+            self.dosyalari_yaz()
+        return son, rapor
+
+    def dosyalari_yaz(self):
+        os.makedirs(self.cikti_klasor, exist_ok=True)
+        self.dosya_m3u = os.path.join(self.cikti_klasor, "yayinlar.m3u")
+        self.dosya_txt = os.path.join(self.cikti_klasor, "yayinlar.txt")
+        self.dosya_json = os.path.join(self.cikti_klasor, "yayinlar.json")
+        with open(self.dosya_m3u, "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
+            for e in self.entries:
+                f.write(e["extinf"] + "\n" + e["url"] + "\n")
+        gruplar = {}
+        for e in self.entries:
+            g = e["group"] or "Diğer"
+            gruplar.setdefault(g, []).append(e)
+        with open(self.dosya_txt, "w", encoding="utf-8-sig") as f:
+            f.write(f"TOPLAM {len(self.entries)} YAYIN — {time.strftime('%d.%m.%Y %H:%M')}\n")
+            f.write("=" * 60 + "\n\n")
+            for g in sorted(gruplar, key=lambda x: (-len(gruplar[x]), x)):
+                f.write(f"### {g} ({len(gruplar[g])} yayın)\n")
+                for e in gruplar[g]:
+                    nm = e["name"].replace("|", "/")
+                    f.write(f"{nm}  |  {e['url']}\n")
+                f.write("\n")
+        with open(self.dosya_json, "w", encoding="utf-8") as f:
+            json.dump({
+                "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                "toplam": len(self.entries),
+                "gruplar": {g: len(v) for g, v in gruplar.items()},
+                "kaynaklar": self.rapor,
+                "kanallar": [{"ad": e["name"], "grup": e["group"],
+                              "tvg": e["tvg"], "url": e["url"]} for e in self.entries],
+            }, f, ensure_ascii=False, indent=2)
+        self.log(f"  💾 Kaydedildi: {self.dosya_m3u} + {self.dosya_txt} + {self.dosya_json}")
+
+
+# ------------------------------------------------------------------ web arayüz
+
+PAGE = r"""<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yayın Çekici</title><style>
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 15% 0%,#2c2330 0,transparent 50%),radial-gradient(ellipse at 100% 100%,#1f2035 0,transparent 45%),#0a0b12;color:#f4f1ec;font-family:system-ui,'Segoe UI',Roboto,sans-serif;padding:28px 16px}
+.wrap{width:min(100%,860px);margin:0 auto}
+header{display:flex;gap:14px;align-items:center;margin-bottom:26px}
+.logo{width:52px;height:52px;display:grid;place-items:center;background:linear-gradient(145deg,#f2d8ac,#ad7e4a);border-radius:15px;color:#20170f;font-size:22px;box-shadow:0 10px 34px #c08c4d33}
+h1{font-size:26px;margin:0;letter-spacing:-.03em}
+header p{margin:4px 0 0;color:#a9a6b0;font-size:13px}
+.card{background:linear-gradient(145deg,rgba(30,30,41,.96),rgba(18,18,27,.98));border:1px solid rgba(232,203,163,.14);border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 24px 70px #0008}
+label{display:block;font-size:12px;font-weight:700;color:#d1cbd0;margin:0 0 7px}
+textarea,input{font:inherit}
+textarea{width:100%;padding:13px;background:#11121a;border:1px solid #ffffff17;border-radius:11px;color:#fff;outline:0;resize:vertical;font-size:13px;line-height:1.6}
+textarea:focus,input:focus{border-color:#c5a36f;box-shadow:0 0 0 3px #d7b07b1a}
+input{width:100%;padding:12px 13px;background:#11121a;border:1px solid #ffffff17;border-radius:11px;color:#fff;outline:0;font-size:14px}
+.row{display:flex;gap:12px;margin-top:14px}.row>div{flex:1}
+button{cursor:pointer;border:0;border-radius:11px;background:linear-gradient(110deg,#f0d6aa,#c69d69);color:#21170e;font-weight:800;font-size:14px;padding:14px 22px;margin-top:18px}
+button:hover{filter:brightness(1.07)}button:disabled{opacity:.55;cursor:wait}
+.stats{display:flex;gap:12px;margin-bottom:16px}
+.stat{flex:1;background:#11121a;border:1px solid #ffffff12;border-radius:13px;padding:14px 16px}
+.stat b{display:block;font-size:24px;color:#f4d9ac}.stat span{font-size:11px;color:#a9a6b0;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+pre{background:#0c0d15;border:1px solid #ffffff10;border-radius:11px;padding:14px;font-size:12px;line-height:1.7;max-height:260px;overflow:auto;color:#bfb9c4;margin:0 0 14px;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:16px}
+th{text-align:left;color:#9d99a6;font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:8px 10px;border-bottom:1px solid #ffffff14}
+td{padding:9px 10px;border-bottom:1px solid #ffffff0a}
+td.ok{color:#a9d9bb;font-weight:700}
+.dl{display:flex;gap:12px;flex-wrap:wrap}
+.dl a{display:inline-block;text-decoration:none;font-weight:800;font-size:14px;padding:13px 22px;border-radius:11px}
+.dl a.on{background:linear-gradient(110deg,#f0d6aa,#c69d69);color:#21170e}
+.dl a.off{background:#1a1b26;color:#6f6c78;pointer-events:none;border:1px solid #ffffff10}
+.badge{display:inline-block;background:#1c2436;color:#9fc0e8;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px}
+</style></head><body><div class="wrap">
+<header><div class="logo">▶</div><div><h1>Yayın Çekici</h1><p>Player açmadan tüm yayınları otomatik bulur · M3U + TXT üretir</p></div></header>
+<section class="card">
+ <label for="siteler">Site adresleri — her satıra bir site</label>
+ <textarea id="siteler" rows="4" placeholder="http://92.5.19.59:1907
+http://diger-panel.com"></textarea>
+ <div class="row">
+  <div><label for="u">Kullanıcı adı (giriş gerekiyorsa)</label><input id="u" autocomplete="off" placeholder="boş bırakılabilir"></div>
+  <div><label for="p">Şifre</label><input id="p" type="password" autocomplete="off" placeholder="boş bırakılabilir"></div>
+ </div>
+ <button id="btn">Taramayı Başlat</button>
+</section>
+<section class="card" id="sonuc" style="display:none">
+ <div class="stats">
+  <div class="stat"><b id="sSite">0</b><span>Site</span></div>
+  <div class="stat"><b id="sKanal">0</b><span>Yayın</span></div>
+  <div class="stat"><b id="sGrup">0</b><span>Grup</span></div>
+ </div>
+ <table id="raporTab"><thead><tr><th>Site</th><th>Yöntem</th><th>Yayın</th></tr></thead><tbody></tbody></table>
+ <pre id="log"></pre>
+ <p id="botNot" style="font-size:12px;color:#9fc0e8;margin:0 0 12px"></p>
+ <div class="dl">
+  <a id="dlm3u" class="off" href="/indir/m3u" download="yayinlar.m3u">⬇ M3U İNDİR</a>
+  <a id="dltxt" class="off" href="/indir/txt" download="yayinlar.txt">⬇ TXT İNDİR</a>
+  <a id="dljson" class="off" href="/indir/json" download="yayinlar.json">⬇ JSON İNDİR</a>
+ </div>
+</section>
+</div>
+<script>
+let timer=null,grupSay=0;
+const $=id=>document.getElementById(id);
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+async function poll(){
+ try{
+  const r=await fetch('/api/durum');const d=await r.json();
+  if(d.calisiyor||d.log.length){$('sonuc').style.display='block'}
+  $('log').textContent=d.log.join('\n');
+  $('sSite').textContent=d.rapor.length;
+  $('sKanal').textContent=d.toplam;
+  let g=0;if(d.rapor.length&&d.bitti&&d.toplam>0){try{const t=await (await fetch('/indir/txt')).text();g=(t.match(/^### /gm)||[]).length}catch(e){}}
+  $('sGrup').textContent=g;
+  const tb=$('raporTab').querySelector('tbody');
+  tb.innerHTML=d.rapor.map(r=>'<tr><td>'+esc(r.site)+'</td><td><span class="badge">'+esc(r.yontem)+'</span></td><td class="'+(r.kanal?'ok':'')+'">'+r.kanal+'</td></tr>').join('');
+  const hazir=!d.calisiyor&&(d.toplam>0||(d.dosya&&d.dosya.kanal>0));
+  $('dlm3u').className=hazir?'on':'off';$('dltxt').className=hazir?'on':'off';$('dljson').className=hazir?'on':'off';
+  $('botNot').textContent=d.dosya&&d.dosya.kanal?('🤖 Son otomatik güncelleme: '+d.dosya.zaman+' — '+d.dosya.kanal+' kanal hazır (bot düzenli yeniler)'):'';
+  $('btn').disabled=d.calisiyor;
+  $('btn').textContent=d.calisiyor?'Taranıyor…':(d.bitti?'Tekrar Tara':'Taramayı Başlat');
+ }catch(e){}
+}
+$('btn').onclick=async()=>{
+ $('btn').disabled=true;$('btn').textContent='Taranıyor…';
+ await fetch('/api/tara',{method:'POST',headers:{'content-type':'application/json'},
+  body:JSON.stringify({siteler:$('siteler').value,u:$('u').value,p:$('p').value})});
+ if(!timer)timer=setInterval(poll,1200);
+};
+timer=setInterval(poll,1200);poll();
+</script></body></html>"""
+
+
+# ------------------------------------------------ yeni nesil arayüzler + kumanda
+from arayuz import APP_HTML, KUMANDA_HTML  # telefon uygulaması + kumanda sayfası
+
+RELAY_KEY = "6703ebd9c619"
+KUMANDA_KUYRUK = {"tv": [], "telefon": []}
+KUMANDA_LOCK = threading.Lock()
+
+MANIFEST = {
+    "name": "Yayın Çekici",
+    "short_name": "YayınÇekici",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0a0b12",
+    "theme_color": "#0a0b12",
+    "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192",
+               "type": "image/png", "purpose": "any"},
+              {"src": "/icons/icon-512.png", "sizes": "512x512",
+               "type": "image/png", "purpose": "any maskable"}],
+}
+
+SW_JS = """const CACHE='yc-v1';
+const CEKIRDEK=['/','/kumanda','/manifest.webmanifest','/icons/icon-512.png'];
+self.addEventListener('install',function(e){
+ e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(CEKIRDEK)}).then(function(){return self.skipWaiting()}));
+});
+self.addEventListener('activate',function(e){
+ e.waitUntil(caches.keys().then(function(k){
+  return Promise.all(k.filter(function(x){return x!==CACHE}).map(function(x){return caches.delete(x)}))
+ }).then(function(){return self.clients.claim()}));
+});
+self.addEventListener('fetch',function(e){
+ var u=new URL(e.request.url);
+ if(u.pathname.indexOf('/api/')===0||u.pathname.indexOf('/indir/')===0||u.pathname.indexOf('/relay/')===0)return;
+ if(e.request.method!=='GET')return;
+ e.respondWith(caches.match(e.request).then(function(h){
+  return h||fetch(e.request).then(function(r){
+   var k=r.clone();caches.open(CACHE).then(function(c){c.put(e.request,k)});return r;
+  }).catch(function(){return caches.match('/')});
+ }));
+});
+"""
+
+
+# ------------------------------------------------ Xtream Codes API emülatörü
+XTREAM_KULLANICI = "yayin"
+XTREAM_SIFRE = "cekici6703"
+
+
+def _json_kanallar():
+    try:
+        jp = os.path.join(CIKTI_KLASOR, "yayinlar.json")
+        with open(jp, encoding="utf-8") as f:
+            return json.load(f).get("kanallar", [])
+    except Exception:
+        return []
+
+
+def _grup_map(kanallar):
+    gruplar = sorted({(k.get("grup") or "Diğer") for k in kanallar})
+    return gruplar, {g: str(i + 1) for i, g in enumerate(gruplar)}
+
+
+def xtream_m3u_uret():
+    """m3u_plus tarzı liste — DOĞRUDAN stream URL'leri (native oynatıcı için)."""
+    kan = _json_kanallar()
+    satir = ["#EXTM3U"]
+    for k in kan:
+        ad = (k.get("ad") or "Kanal").replace('"', "'")
+        g = (k.get("grup") or "Diğer").replace('"', "'")
+        tvg = k.get("tvg") or ""
+        satir.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
+                     'group-title="%s",%s' % (tvg, ad, g, ad))
+        satir.append(k.get("url") or "")
+    return ("\n".join(satir) + "\n").encode("utf-8")
+
+
+def xtream_api_yanit(sorgu):
+    kan = _json_kanallar()
+    gruplar, gid = _grup_map(kan)
+    kullanici = (sorgu.get("username") or [""])[0] or XTREAM_KULLANICI
+    sifre = (sorgu.get("password") or [""])[0] or XTREAM_SIFRE
+    aksiyon = (sorgu.get("action") or [""])[0]
+    if aksiyon == "get_live_categories":
+        return [{"category_id": gid[g], "category_name": g, "parent_id": 0}
+                for g in gruplar]
+    if aksiyon == "get_live_streams":
+        cik = []
+        for i, k in enumerate(kan):
+            cik.append({
+                "num": str(i + 1), "name": k.get("ad") or "",
+                "stream_type": "live", "stream_id": str(i + 1),
+                "stream_icon": "", "epg_channel_id": k.get("tvg") or "",
+                "added": "0", "category_id": gid.get(k.get("grup") or "Diğer", "0"),
+                "custom_sid": "", "tv_archive": 0,
+                "direct_source": k.get("url") or "", "tv_archive_duration": 0,
+            })
+        return cik
+    if aksiyon in ("get_vod_streams", "get_series", "get_series_categories",
+                   "get_vod_categories", "get_subcategory_categories",
+                   "get_simple_data_table", "get_short_epg", "get_epg"):
+        if aksiyon.startswith("get_short_epg") or aksiyon == "get_epg":
+            return {"epg_listings": []}
+        return []
+    return {
+        "user_info": {
+            "username": kullanici, "password": sifre, "message": "",
+            "auth": 1, "status": "Active", "exp_date": None,
+            "is_trial": "0", "active_conns": "0", "created_at": "0",
+            "max_connections": "25",
+            "allowed_output_formats": ["m3u8", "ts"],
+        },
+        "server_info": {
+            "url": "raw.githubusercontent.com", "port": "443",
+            "https_port": "443", "server_protocol": "https",
+            "rtmp_port": "0", "timezone": "Europe/Istanbul",
+            "timestamp_now": int(time.time()), "time_offset": "0",
+        },
+    }
+
+
+class Durum:
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.reset()
+
+    def reset(self):
+        self.calisiyor = False
+        self.bitti = False
+        self.loglar = []
+        self.rapor = []
+        self.toplam = 0
+        self.hata = ""
+
+    def log_ekle(self, msg):
+        with self.lock:
+            self.loglar.append(str(msg))
+
+
+DURUM = Durum()
+
+
+def arka_tarama(siteler, user, password):
+    try:
+        tar = Tarayici(siteler, user=user, password=password,
+                       cikti_klasor=CIKTI_KLASOR, log_fn=DURUM.log_ekle)
+        entries, rapor = tar.tara()
+        with DURUM.lock:
+            DURUM.rapor = rapor
+            DURUM.toplam = len(entries)
+            DURUM.bitti = True
+            if entries:
+                DURUM.loglar.append("BİTTİ ✓ — indirme butonları hazır.")
+            else:
+                DURUM.loglar.append("BİTTİ — hiç yayın bulunamadı.")
+    except Exception as e:
+        with DURUM.lock:
+            DURUM.hata = str(e)
+            DURUM.loglar.append(f"HATA: {e}")
+            DURUM.bitti = True
+    finally:
+        with DURUM.lock:
+            DURUM.calisiyor = False
+
+
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+    def _send(self, code, ctype, body, extra=None):
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
+        self.end_headers()
+        try:
+            self.wfile.write(body)
+        except Exception:
+            pass
+
+    def do_HEAD(self):
+        self.do_GET()
+
+    def do_GET(self):
+        yol, _, qs = self.path.partition("?")
+        sorgu = {}
+        for parca in qs.split("&"):
+            if "=" in parca:
+                k, v = parca.split("=", 1)
+                sorgu.setdefault(unquote_plus(k), []).append(unquote_plus(v))
+        if yol in ("/", "/index.html"):
+            self._send(200, "text/html; charset=utf-8", APP_HTML.encode("utf-8"))
+        elif yol == "/tara":
+            self._send(200, "text/html; charset=utf-8", PAGE.encode("utf-8"))
+        elif yol == "/kumanda":
+            self._send(200, "text/html; charset=utf-8", KUMANDA_HTML.encode("utf-8"))
+        elif yol == "/tv":
+            try:
+                tv = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                  "samsung_wgt", "index.html")
+                with open(tv, "rb") as f:
+                    self._send(200, "text/html; charset=utf-8", f.read())
+            except Exception:
+                self._send(404, "text/plain; charset=utf-8", b"tv uygulamasi yok")
+        elif yol == "/manifest.webmanifest":
+            self._send(200, "application/manifest+json; charset=utf-8",
+                       json.dumps(MANIFEST, ensure_ascii=False).encode("utf-8"))
+        elif yol == "/sw.js":
+            self._send(200, "application/javascript; charset=utf-8",
+                       SW_JS.encode("utf-8"))
+        elif yol.startswith("/icons/") and yol.split("/")[-1] in (
+                "icon-512.png", "icon-192.png"):
+            try:
+                ikon = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                    "icons", yol.split("/")[-1])
+                with open(ikon, "rb") as f:
+                    self._send(200, "image/png", f.read(),
+                               {"Cache-Control": "public, max-age=86400"})
+            except Exception:
+                self._send(404, "image/png", b"")
+        elif yol == "/api/kanallar":
+            jp = os.path.join(CIKTI_KLASOR, "yayinlar.json")
+            if not os.path.exists(jp):
+                self._send(404, "application/json; charset=utf-8",
+                           b'{"toplam":0,"kanallar":[]}')
+                return
+            try:
+                with open(jp, encoding="utf-8") as f:
+                    j = json.load(f)
+                zaman = datetime.fromtimestamp(
+                    os.path.getmtime(jp)).strftime("%d.%m %H:%M")
+                d = {"toplam": j.get("toplam", len(j.get("kanallar", []))),
+                     "zaman": zaman, "kanallar": j.get("kanallar", [])}
+                self._send(200, "application/json; charset=utf-8",
+                           json.dumps(d, ensure_ascii=False).encode("utf-8"))
+            except Exception as e:
+                self._send(500, "application/json; charset=utf-8",
+                           json.dumps({"hata": str(e)}).encode("utf-8"))
+        elif yol == "/api/bot":
+            siteler_liste = []
+            try:
+                bp = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                  "bot_siteler.txt")
+                with open(bp, encoding="utf-8") as f:
+                    ham = f.read()
+                siteler_liste = [l.strip() for l in ham.splitlines()
+                                 if l.strip() and not l.strip().startswith("#")]
+            except Exception:
+                pass
+            son = {}
+            try:
+                gp = os.path.join(CIKTI_KLASOR, "bot_gecmis.json")
+                with open(gp, encoding="utf-8") as f:
+                    g = json.load(f)
+                if g:
+                    son = {"zaman": g[0].get("zaman", "").replace("T", " "),
+                           "kanal": g[0].get("kanal")}
+            except Exception:
+                pass
+            self._send(200, "application/json; charset=utf-8",
+                       json.dumps({"siteler": siteler_liste, "son_tur": son},
+                                  ensure_ascii=False).encode("utf-8"))
+        elif yol == "/player_api.php" or yol == "/player_api":
+            d = xtream_api_yanit(sorgu)
+            self._send(200, "application/json; charset=utf-8",
+                       json.dumps(d, ensure_ascii=False).encode("utf-8"))
+        elif yol == "/get.php" or yol == "/enigma2.php":
+            self._send(200, "audio/x-mpegurl; charset=utf-8", xtream_m3u_uret())
+        elif yol.startswith("/live/"):
+            parca = yol.split("/")
+            dosya = parca[-1] if parca[-1] else parca[-2]
+            try:
+                sid = int(dosya.split(".")[0])
+            except Exception:
+                self._send(400, "text/plain; charset=utf-8", b"kotu kanal id")
+                return
+            kan = _json_kanallar()
+            if sid < 1 or sid > len(kan):
+                self._send(404, "text/plain; charset=utf-8", b"kanal yok")
+                return
+            hedef = kan[sid - 1].get("url") or ""
+            self.send_response(302)
+            self.send_header("Location", hedef)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+        elif yol == "/xmltv.php":
+            bos = (b'<?xml version="1.0" encoding="UTF-8"?>'
+                   b'<tv source-info-name="yayin-cekici"></tv>')
+            self._send(200, "application/xml; charset=utf-8", bos)
+        elif yol == "/api/kumanda/oku":
+            if (sorgu.get("key") or [""])[0] != RELAY_KEY:
+                self._send(403, "application/json; charset=utf-8",
+                           b'{"hata":"gecersiz key"}')
+                return
+            hedef = (sorgu.get("hedef") or ["tv"])[0]
+            if hedef not in KUMANDA_KUYRUK:
+                hedef = "tv"
+            with KUMANDA_LOCK:
+                liste = KUMANDA_KUYRUK[hedef]
+                KUMANDA_KUYRUK[hedef] = []
+            self._send(200, "application/json; charset=utf-8",
+                       json.dumps({"komutlar": liste},
+                                  ensure_ascii=False).encode("utf-8"))
+        elif yol == "/api/durum":
+            with DURUM.lock:
+                d = {"calisiyor": DURUM.calisiyor, "bitti": DURUM.bitti,
+                     "log": DURUM.loglar[-400:], "rapor": DURUM.rapor,
+                     "toplam": DURUM.toplam, "hata": DURUM.hata}
+            try:
+                jp = os.path.join(CIKTI_KLASOR, "yayinlar.json")
+                if os.path.exists(jp):
+                    with open(jp, encoding="utf-8") as f:
+                        j = json.load(f)
+                    d["dosya"] = {"kanal": j.get("toplam", 0),
+                                  "zaman": datetime.fromtimestamp(
+                                      os.path.getmtime(jp)).strftime("%d.%m %H:%M")}
+            except Exception:
+                pass
+            self._send(200, "application/json; charset=utf-8",
+                       json.dumps(d, ensure_ascii=False).encode("utf-8"))
+        elif self.path == "/indir/m3u":
+            self._dosya("yayinlar.m3u", "application/vnd.apple.mpegurl")
+        elif self.path == "/indir/txt":
+            self._dosya("yayinlar.txt", "text/plain; charset=utf-8")
+        elif self.path == "/indir/json":
+            self._dosya("yayinlar.json", "application/json")
+        else:
+            self._send(404, "text/plain; charset=utf-8", b"404")
+
+    def _dosya(self, name, ctype):
+        path = os.path.join(CIKTI_KLASOR, name)
+        if not os.path.exists(path):
+            self._send(404, "text/plain; charset=utf-8",
+                       "Önce tarama yapın.".encode("utf-8"))
+            return
+        with open(path, "rb") as f:
+            body = f.read()
+        self._send(200, ctype, body,
+                   {"Content-Disposition": f'attachment; filename="{name}"'})
+
+    def do_POST(self):
+        yol, _, qs = self.path.partition("?")
+        sorgu = {}
+        for parca in qs.split("&"):
+            if "=" in parca:
+                k, v = parca.split("=", 1)
+                sorgu.setdefault(unquote_plus(k), []).append(unquote_plus(v))
+        if yol == "/api/kumanda":
+            if (sorgu.get("key") or [""])[0] != RELAY_KEY:
+                self._send(403, "application/json; charset=utf-8",
+                           b'{"hata":"gecersiz key"}')
+                return
+            ln = int(self.headers.get("Content-Length") or 0)
+            try:
+                d = json.loads(self.rfile.read(ln).decode("utf-8"))
+            except Exception:
+                d = {}
+            hedef = d.get("hedef") if d.get("hedef") in ("tv", "telefon") else "tv"
+            komut = {"komut": str(d.get("komut") or "")[:32],
+                     "deger": d.get("deger"),
+                     "ts": time.strftime("%H:%M:%S")}
+            with KUMANDA_LOCK:
+                kuyruk = KUMANDA_KUYRUK.setdefault(hedef, [])
+                kuyruk.append(komut)
+                if len(kuyruk) > 50:
+                    del kuyruk[:-50]
+            self._send(200, "application/json; charset=utf-8", b'{"ok":true}')
+            return
+        if yol == "/api/bot":
+            ln = int(self.headers.get("Content-Length") or 0)
+            try:
+                d = json.loads(self.rfile.read(ln).decode("utf-8"))
+            except Exception:
+                d = {}
+            ham = str(d.get("siteler") or "")
+            satirlar = []
+            for l in ham.replace(",", "\n").splitlines():
+                l = l.strip()
+                if not l or l.startswith("#"):
+                    continue
+                if l.lower().startswith(("http://", "https://", "stremio://")):
+                    satirlar.append(l)
+            if not satirlar:
+                self._send(400, "application/json; charset=utf-8",
+                           b'{"hata":"gecerli adres yok (http/https ile baslamali)"}')
+                return
+            bp = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                              "bot_siteler.txt")
+            with open(bp, "w", encoding="utf-8") as f:
+                f.write("# bot_ajans.py site listesi (arayuzden guncellendi "
+                        + time.strftime("%d.%m %H:%M") + ")\n")
+                f.write("\n".join(satirlar) + "\n")
+            self._send(200, "application/json; charset=utf-8",
+                       json.dumps({"ok": True, "adet": len(satirlar)}).encode("utf-8"))
+            return
+        if yol == "/api/bot/ekle":
+            """Tek link ekle + botu HEMEN tetikle (kullanıcı isteği: eklediğim
+            linkin yayınları otomatik çekilip kullandığım listeye eklesin)."""
+            ln = int(self.headers.get("Content-Length") or 0)
+            try:
+                d = json.loads(self.rfile.read(ln).decode("utf-8"))
+            except Exception:
+                d = {}
+            ham = str(d.get("url") or "").strip()
+            if not ham.lower().startswith(("http://", "https://", "stremio://")):
+                self._send(400, "application/json; charset=utf-8",
+                           b'{"hata":"gecerli link yok (http/https ile baslamali)"}')
+                return
+            bp = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                              "bot_siteler.txt")
+            mevcut = []
+            try:
+                with open(bp, encoding="utf-8") as f:
+                    mevcut = [l.strip() for l in f
+                              if l.strip() and not l.strip().startswith("#")]
+            except Exception:
+                pass
+            zaten = ham in mevcut
+            if not zaten:
+                mevcut.append(ham)
+                with open(bp, "w", encoding="utf-8") as f:
+                    f.write("# bot_ajans.py site listesi (arayuzden guncellendi "
+                            + time.strftime("%d.%m %H:%M") + ")\n")
+                    f.write("\n".join(mevcut) + "\n")
+            try:
+                with open(os.path.join(CIKTI_KLASOR, "bot_tetikle"), "w") as f:
+                    f.write(time.strftime("%H:%M:%S"))
+            except Exception:
+                pass
+            self._send(200, "application/json; charset=utf-8",
+                       json.dumps({"ok": True, "adet": len(mevcut),
+                                   "zaten": zaten}).encode("utf-8"))
+            return
+        if yol == "/api/bot/tetikle":
+            tp = os.path.join(CIKTI_KLASOR, "bot_tetikle")
+            try:
+                with open(tp, "w") as f:
+                    f.write(time.strftime("%H:%M:%S"))
+                self._send(200, "application/json; charset=utf-8", b'{"ok":true}')
+            except Exception as e:
+                self._send(500, "application/json; charset=utf-8",
+                           json.dumps({"hata": str(e)}).encode("utf-8"))
+            return
+        if yol != "/api/tara":
+            self._send(404, "application/json", b'{"err":"bilinmeyen yol"}')
+            return
+        ln = int(self.headers.get("Content-Length") or 0)
+        try:
+            d = json.loads(self.rfile.read(ln).decode("utf-8"))
+        except Exception:
+            d = {}
+        siteler = d.get("siteler") or []
+        if isinstance(siteler, str):
+            siteler = siteler.replace(",", "\n").splitlines()
+        siteler = [s.strip() for s in siteler if s and s.strip()]
+        if not siteler:
+            self._send(400, "application/json", b'{"err":"site adresi gerekli"}')
+            return
+        with DURUM.lock:
+            if DURUM.calisiyor:
+                self._send(409, "application/json", b'{"err":"tarama suruyor"}')
+                return
+            DURUM.reset()
+            DURUM.calisiyor = True
+        threading.Thread(target=arka_tarama,
+                         args=(siteler, d.get("u", ""), d.get("p", "")),
+                         daemon=True).start()
+        self._send(200, "application/json", b'{"ok":true}')
+
+
+# ------------------------------------------------------------------------ CLI
+
+def konsol_tarama(args):
+    tar = Tarayici(args.siteler, user=args.kullanici, password=args.sifre,
+                   cikti_klasor=args.cikti, timeout=args.timeout,
+                   max_pages=args.max_pages, log_fn=print)
+    entries, rapor = tar.tara()
+    if entries:
+        gruplar = {}
+        for e in entries:
+            g = e["group"] or "Diğer"
+            gruplar[g] = gruplar.get(g, 0) + 1
+        print("\nTOPLAM: {} yayın".format(len(entries)))
+        print("Gruplar:")
+        for g in sorted(gruplar, key=lambda x: (-gruplar[x], x)):
+            print(f"  - {g} ({gruplar[g]})")
+        print("\nKaydedildi:")
+        print("  " + str(tar.dosya_m3u))
+        print("  " + str(tar.dosya_txt))
+        if tar.dosya_json:
+            print("  " + str(tar.dosya_json))
+    else:
+        print("Hiç yayın bulunamadı.")
+        for r in rapor:
+            print(f"  {r['site']} → {r['yontem']}")
+
+
+def main():
+    global CIKTI_KLASOR
+    if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+            sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+    ap = argparse.ArgumentParser(
+        description="Yayın Çekici — site(ler)deki yayınları M3U + TXT yapar")
+    ap.add_argument("siteler", nargs="*", help="taranacak site adresleri")
+    ap.add_argument("-u", "--kullanici", default="", help="kullanıcı adı (gerekirse)")
+    ap.add_argument("-p", "--sifre", default="", help="şifre (gerekirse)")
+    ap.add_argument("--cikti", default=CIKTI_KLASOR, help="çıktı klasörü (varsayılan: cikti)")
+    ap.add_argument("--port", type=int, default=8099, help="web arayüzü portu (varsayılan: 8099)")
+    ap.add_argument("--timeout", type=int, default=12, help="istek zaman aşımı (sn)")
+    ap.add_argument("--max-pages", type=int, default=350, help="gezedilecek maks. kanal sayfası")
+    args = ap.parse_args()
+    CIKTI_KLASOR = args.cikti
+    if args.siteler:
+        konsol_tarama(args)
+        return
+    sunucu = ThreadingHTTPServer(("0.0.0.0", args.port), Handler)
+    print(f"Yayın Çekici hazır → http://127.0.0.1:{args.port}")
+    print("(Durdurmak için Ctrl+C)")
+    try:
+        sunucu.serve_forever()
+    except KeyboardInterrupt:
+        print("\nKapatıldı.")
+
+
+if __name__ == "__main__":
+    main()
