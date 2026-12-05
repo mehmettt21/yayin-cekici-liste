@@ -33,15 +33,24 @@ input{flex:1;padding:12px 14px;background:var(--kart2);border:1px solid var(--ci
 </style></head><body>
 <header><div class="logo">▶</div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div></header>
 <div class="dl">
- <a class="btn" id="dlm3u" href="liste.m3u" download="yayinlar-liste.m3u">⬇ M3U İNDİR (listeye ekle)</a>
+ <a class="btn" id="dlm3u" href="liste.m3u" download="yayinlar-liste.m3u">⬇ M3U İNDİR (🇹🇷 TR)</a>
+ <a class="btn btn2" id="dltum" href="tum.m3u" download="tum-liste.m3u">⬇ TÜMÜ (🌍 tüm ülkeler)</a>
  <a class="btn btn2" href="get.php" download="yayinlar-liste.m3u">⬇ m3u_plus</a>
- <a class="btn btn2" href="yayinlar.json" download="yayinlar.json">⬇ JSON</a>
 </div>
 <div class="ara"><input id="ara" placeholder="🔍 Kanal ara…"></div>
+<div class="cips" id="modcips" style="margin-bottom:6px">
+ <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
+ <button class="cip" id="mTum">🌍 Tümü</button>
+</div>
 <div class="cips" id="cips"></div>
 <div class="izge" id="izge"></div>
-<p class="bilgi">💡 Bu sayfa <b>sonsuz sabittir</b> (GitHub CDN) — tünel gerekmez. İzleme için M3U'yu TV/telefondaki IPTV uygulamasına bir kez ekle; bot her saat içeriği tazeler.
+<p class="bilgi" id="durumSatir">💡 Bu sayfa <b>sonsuz sabittir</b> (GitHub CDN) — tünel gerekmez. İzleme için M3U'yu TV/telefondaki IPTV uygulamasına bir kez ekle; bot her saat içeriği tazeler.
 ▶︎ Chrome'da http yayınlar güvenlik kuralı gereği bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç.</p>
+<div class="ara" style="max-width:860px">
+ <input id="ySite" placeholder="➕ Yeni kaynak linki yapıştır — GitHub botu tarayıp listeye ekler" autocomplete="off" style="flex:1">
+ <button class="btn" id="yEkle" style="width:auto;padding:0 18px;margin:0">Ekle</button>
+</div>
+<p class="bilgi" id="ekleNot" style="margin-top:0">İlk eklemekte GitHub anahtarın sorulur (ghp_…, Settings→Developer settings→Tokens, ☑repo) — cihazında saklanır, sadece kendi depona yazma yetkisi kullanılır.</p>
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
  <input id="yLink" readonly>
@@ -106,10 +115,42 @@ $('yKopyala').onclick=function(){
 $('yDene').onclick=function(){window.open($('yLink').value,'_blank')};
 $('yKapat').onclick=function(){$('yaprak').style.display='none'};
 $('ara').oninput=ciz;
-fetch('guncellik.json').then(function(r){return r.json()}).then(function(d){$('ust').textContent='Sabit adres · bot güncellemesi: '+d.guncelleme}).catch(function(){});
-fetch('yayinlar.json').then(function(r){return r.json()}).then(function(d){
- KANALLAR=d.kanallar||[];$('ust').textContent+=' · '+(d.toplam||KANALLAR.length)+' kanal (TR)';
- cipsCiz();ciz();
-}).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
+var KANALLAR=[],GORUNEN=[],GRUP='',FAV={},MOD='tr',JSONAD='yayinlar.json';
+try{FAV=JSON.parse(localStorage.getItem('web_fav'))||{}}catch(e){}
+function modDegistir(m){
+ MOD=m;JSONAD=(m==='tr')?'yayinlar.json':'tum.json';
+ document.getElementById('mTr').classList.toggle('aktif',m==='tr');
+ document.getElementById('mTum').classList.toggle('aktif',m==='tum');
+ document.getElementById('dlm3u').href=(m==='tr')?'liste.m3u':'tum.m3u';
+ document.getElementById('dlm3u').textContent=(m==='tr')?'⬇ M3U İNDİR (🇹🇷 TR)':'⬇ M3U İNDİR (🌍 TÜMÜ)';
+ yukle();
+}
+function yukle(){
+ fetch(JSONAD).then(function(r){return r.json()}).then(function(d){
+ KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(MOD==='tr'?' (TR)':' (TÜM ülkeler)');
+ GRUP='';cipsCiz();ciz();
+ }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
+}
+$('mTr').onclick=function(){modDegistir('tr')};
+$('mTum').onclick=function(){modDegistir('tum')};
+$('yEkle').onclick=function(){
+ var u=$('ySite').value.trim();
+ if(u.indexOf('http')!==0){toast('⚠ http(s) ile başlayan link yapıştır');return}
+ var tk='';
+ try{tk=localStorage.getItem('gh_token')||''}catch(e){}
+ if(!tk){tk=prompt('GitHub anahtarın (ghp_…) — github.com → Settings → Developer settings → Tokens (classic) → ☑repo. Cihazında saklanır:');if(!tk)return;try{localStorage.setItem('gh_token',tk.trim())}catch(e){}}
+ var btn=$('yEkle');btn.disabled=true;btn.textContent='…';
+ fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/dispatches',{
+  method:'POST',headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'},
+  body:JSON.stringify({ref:'main',inputs:{url:u}})
+ }).then(function(r){
+  if(r.status===204){$('ySite').value='';toast('✔ Kaynak eklendi — GitHub botu tarıyor (~10 dk). Liste kendiliğinden güncellenecek.')}
+  else if(r.status===401){toast('✗ Anahtar geçersiz — temizleyip yeniden dene');try{localStorage.removeItem('gh_token')}catch(e){}}
+  else if(r.status===403){toast('✗ Yetki yok — anahtarda ☑repo işaretli mi?')}
+  else toast('✗ Gönderilemedi (HTTP '+r.status+')');
+ }).catch(function(){toast('✗ Ağ hatası')}).then(function(){btn.disabled=false;btn.textContent='Ekle'});
+};
+fetch('guncellik.json').then(function(r){return r.json()}).then(function(d){if(!$('ust').textContent.includes('kanal'))$('ust').textContent='Sabit adres · bot güncellemesi: '+d.guncelleme}).catch(function(){});
+yukle();
 </script>
 </body></html>
