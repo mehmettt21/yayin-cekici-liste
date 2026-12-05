@@ -96,6 +96,15 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <button class="btn btn2" id="yDene">▶ Bu tarayıcıda dene</button>
  <button class="btn btn2" id="yKapat">Kapat</button>
 </div></div>
+<div id="tokmodal" style="position:fixed;inset:0;background:#000000e6;display:none;align-items:center;justify-content:center;z-index:70;padding:24px">
+ <div class="pencere" style="background:var(--kart);border:1px solid var(--cizgi);border-radius:18px;padding:22px;max-width:420px;width:100%">
+  <h3 style="margin:0 0 6px;font-size:1rem">🔑 GitHub anahtarı gerekli</h3>
+  <p class="bilgi">github.com → Ayarlar → Geliştirici ayarları → Kişisel erişim belirteçleri → Belirteçler (klasik) → ☑repo + ☑iş akışı. Anahtar cihazında saklanır, bir daha sorulmaz.</p>
+  <input id="tokGir" placeholder="ghp_…" autocomplete="off">
+  <button class="btn" id="tokTamam">Kaydet ve Devam</button>
+  <button class="btn btn2" id="tokIptal">İptal</button>
+ </div>
+</div>
 <div id="toast"></div>
 <script>
 var KANALLAR=[],GORUNEN=[],GRUP='',FAV={},MOD='tr',JSONAD='yayinlar.json';
@@ -104,12 +113,28 @@ var $=function(i){return document.getElementById(i)};
 function toast(m){var t=$('toast');t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2600)}
 function kisalt(g){var p=g.split(' | ');return p.length>1?p[p.length-1]:g}
 function token(){try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
-function tokenSor(){
+var PENDING=null;
+function tokenIste(cb){
  var tk=token();
- if(tk)return tk;
- tk=prompt('GitHub anahtarın (ghp_…) — github.com → Ayarlar → Geliştirici ayarları → Kişisel erişim belirteçleri → ☑repo + ☑iş akışı:');
- if(tk&&tk.indexOf('ghp')===0){try{localStorage.setItem('gh_token',tk.trim())}catch(e){}return tk.trim()}
- return '';
+ if(tk){cb(tk);return}
+ PENDING=cb;$('tokmodal').style.display='flex';
+ setTimeout(function(){try{$('tokGir').focus()}catch(e){}},150);
+}
+$('tokIptal').onclick=function(){$('tokmodal').style.display='none';PENDING=null;toast('İptal edildi — anahtar olmadan ekleme/silme yapılamaz')};
+$('tokTamam').onclick=function(){
+ var v=$('tokGir').value.trim();
+ if(v.indexOf('ghp')!==0){toast('⚠ Anahtar ghp_ ile başlamalı');return}
+ try{localStorage.setItem('gh_token',v)}catch(e){}
+ $('tokGir').value='';
+ $('tokmodal').style.display='none';
+ toast('🔑 Anahtar kaydedildi');
+ var c=PENDING;PENDING=null;if(c)c(v);
+};
+$('tokGir').addEventListener('keydown',function(e){if(e.key==='Enter')$('tokTamam').click()});
+if(location.protocol==='content:'||location.protocol==='file:'){
+ var _b=document.createElement('div');_b.className='kart';_b.style.borderColor='#e8b96f';
+ _b.innerHTML='<h2>⚠ Bu İNDİRİLMİŞ kopya — güncel sayfayı aç</h2><p class="bilgi">Bu dosya eski bir kopya; kanallar ve kaynaklar güncellenmez. Gerçek sabit sayfa:</p><a class="btn" href="https://mehmettt21.github.io/yayin-cekici-liste/">Gerçek sayfayı aç →</a>';
+ var _h=document.querySelector('header');_h.parentNode.insertBefore(_b,_h.nextSibling);
 }
 /* ---------- kanallar ---------- */
 function ciz(){
@@ -195,7 +220,7 @@ function kaynakCiz(){
  }).join('')||'<p class="bilgi">Kaynak yok</p>';
  Array.prototype.forEach.call($('kaynaklar').children,function(el){
   var b=el.querySelector('[data-sil]');
-  if(b)b.onclick=function(){kaynakSil(SITELER[+b.dataset.sil])};
+  if(b)b.onclick=function(){kaynakSil(SITELER[+b.dataset.sil],b)};
  });
 }
 function kaynakYukle(){
@@ -206,40 +231,42 @@ function kaynakYukle(){
   kaynakCiz();
  }).catch(function(){$('kaynaklar').innerHTML='<p class="bilgi">Kaynak listesi alınamadı</p>'});
 }
-function kaynakSil(url){
- var tk=tokenSor();if(!tk)return;
- var btn=event&&event.target;if(btn){btn.disabled=true;btn.textContent='…'}
- fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/bot_siteler.txt',{
-  headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'}})
- .then(function(r){return r.json()})
- .then(function(f){
-  var satir=atob(f.content.replace(/\n/g,'')).split(/\r?\n/)
-   .filter(function(l){return l.trim()&&l.trim()!==url});
-  return fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/bot_siteler.txt',{
-   method:'PUT',
-   headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
-   body:JSON.stringify({message:'kaynak silindi: '+url,
-    content:btoa(unescape(encodeURIComponent(satir.join('\n')+'\n'))),
-    sha:f.sha,branch:'main'})});
- })
- .then(function(r){
-  if(r.status===200||r.status===201){toast('🗑 Silindi — bot bundan sonra taramaz');kaynakYukle()}
-  else toast('✗ Silinemedi (HTTP '+r.status+')');
-  if(btn){btn.disabled=false;btn.textContent='Sil'}
- })
- .catch(function(){toast('✗ Ağ hatası');if(btn){btn.disabled=false;btn.textContent='Sil'}});
+function kaynakSil(url,btn){
+ tokenIste(function(tk){
+  if(btn){btn.disabled=true;btn.textContent='…'}
+  fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/bot_siteler.txt',{
+   headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'}})
+  .then(function(r){return r.json()})
+  .then(function(f){
+   var satir=atob(f.content.replace(/\n/g,'')).split(/\r?\n/)
+    .filter(function(l){return l.trim()&&l.trim()!==url});
+   return fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/bot_siteler.txt',{
+    method:'PUT',
+    headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+    body:JSON.stringify({message:'kaynak silindi: '+url,
+     content:btoa(unescape(encodeURIComponent(satir.join('\n')+'\n'))),
+     sha:f.sha,branch:'main'})});
+  })
+  .then(function(r){
+   if(r.status===200||r.status===201){toast('🗑 Silindi — bot bundan sonra taramaz');kaynakYukle()}
+   else toast('✗ Silinemedi (HTTP '+r.status+')');
+   if(btn){btn.disabled=false;btn.textContent='Sil'}
+  })
+  .catch(function(){toast('✗ Ağ hatası');if(btn){btn.disabled=false;btn.textContent='Sil'}});
+ });
 }
 function tetikle(url,msj){
- var tk=tokenSor();if(!tk)return;
- fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/dispatches',{
-  method:'POST',headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'},
-  body:JSON.stringify({ref:'main',inputs:{url:url||''}})
- }).then(function(r){
-  if(r.status===204){toast(msj);runDurum()}
-  else if(r.status===401){toast('✗ Anahtar geçersiz — temizlendi, tekrar dene');try{localStorage.removeItem('gh_token')}catch(e){}}
-  else if(r.status===403){toast('✗ Yetki yok — anahtarda ☑repo+☑iş akışı gerekli')}
-  else toast('✗ Gönderilemedi (HTTP '+r.status+')');
- }).catch(function(){toast('✗ Ağ hatası')});
+ tokenIste(function(tk){
+  fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/dispatches',{
+   method:'POST',headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'},
+   body:JSON.stringify({ref:'main',inputs:{url:url||''}})
+  }).then(function(r){
+   if(r.status===204){toast(msj);runDurum()}
+   else if(r.status===401){toast('✗ Anahtar geçersiz — temizlendi, tekrar dene');try{localStorage.removeItem('gh_token')}catch(e){}}
+   else if(r.status===403){toast('✗ Yetki yok — anahtarda ☑repo+☑iş akışı gerekli')}
+   else toast('✗ Gönderilemedi (HTTP '+r.status+')');
+  }).catch(function(){toast('✗ Ağ hatası')});
+ });
 }
 $('yEkle').onclick=function(){
  var u=$('ySite').value.trim();
