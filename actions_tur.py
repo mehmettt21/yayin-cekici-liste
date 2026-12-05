@@ -1,23 +1,27 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-actions_tur.py — GitHub Actions içinde bir tarama turu çalıştırır.
+actions_tur.py — GitHub Actions içinde tarama turu.
 
-Kullanım:
-  python actions_tur.py              → bot_siteler.txt'teki kaynakları tara
-  python actions_tur.py <URL>        → URL'i kaynak listesine EKLE, sonra tara
+İki mod:
+  python actions_tur.py <URL>   → HIZLI TUR: sadece bu kaynak taranır, mevcut
+                                  listelere birleştirilir (~2-4 dk). Eklediğin
+                                  sitenin kanalları hızlıca listelere düşer.
+  python actions_tur.py         → TAM TUR: tüm kaynaklar yeniden taranır
+                                  (saatlik cron tazelemesi).
 
-Üretir (repo köküne — raw CDN + Pages aynı adreslerden servis eder):
-  liste.m3u       → SADECE TÜRKİYE kanalları (m3u_plus)
-  tum.m3u         → TÜM kanallar (her ülke, m3u_plus)
+Üretir (repo köküne):
+  liste.m3u       → SADECE TÜRKİYE kanalları
+  tum.m3u         → TÜM kanallar (her ülke)
   get.php         → TR liste (Xtream form, kullanıcı+şifre gömülü)
   player_api.php  → Xtream login yanıtı (25 bağlantı)
   yayinlar.json   → TR kanallar (Pages okur)
-  tum.json        → tüm kanallar (Pages okur)
+  tum.json        → tüm kanallar
   guncellik.json  → zaman damgası
 """
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime
@@ -64,6 +68,30 @@ def kaynak_ekle(url):
     return True
 
 
+def m3u_oku(yol):
+    """Mevcut m3u_plus dosyasını entry listesine çevirir (birleştirme için)."""
+    ent, bek = [], None
+    try:
+        with open(os.path.join(ROOT, yol), encoding="utf-8") as f:
+            satirlar = f.read().splitlines()
+    except Exception:
+        return ent
+    for s in satirlar:
+        s = s.strip()
+        if s.startswith("#EXTINF"):
+            ad = s[s.rfind(",") + 1:] or "Kanal"
+            m = re.search(r'group-title="([^"]*)"', s)
+            g = m.group(1) if m else "Diger"
+            m2 = re.search(r'tvg-id="([^"]*)"', s)
+            tvg = m2.group(1) if m2 else ""
+            bek = {"name": ad, "group": g, "tvg": tvg, "url": ""}
+        elif s and not s.startswith("#") and bek:
+            bek["url"] = s
+            ent.append(bek)
+            bek = None
+    return ent
+
+
 def kanal_listesi(ent):
     return [{"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
              "url": e["url"]} for e in ent]
@@ -74,32 +102,7 @@ def yaz(yol, icerik):
         f.write(icerik)
 
 
-def main():
-    url = sys.argv[1] if len(sys.argv) > 1 else ""
-    kaynak_ekle(url)
-
-    def log(m):
-        print("   " + str(m), flush=True)
-
-    siteler = []
-    with open(os.path.join(ROOT, "bot_siteler.txt"), encoding="utf-8") as f:
-        siteler = [l.strip() for l in f
-                   if l.strip() and not l.strip().startswith("#")]
-    print("▶ Tarama:", siteler, flush=True)
-    tar = yc.Tarayici(siteler, cikti_klasor="/tmp/cikti", log_fn=log)
-    ent, rapor = tar.tara()
-    if not ent:
-        # GÜVENLİK: boş tarama mevcut iyi listeleri EZMESİN —
-        # dosyaları eski halinde bırak ve hatayla bitir (workflow failure).
-        print("✗✗ TARAMA 0 KANAL DÖNDÜRDÜ — çıktılar ESKİ SÜRÜMDE BIRAKILDI."
-              " (Kaynaklar çalıştırıcıdan erişilemedi olabilir)", flush=True)
-        sys.exit(2)
-    tum_kan = kanal_listesi(ent)
-    ent_tr = ba.turkiye_filtresi(ent)
-    tr_kan = kanal_listesi(ent_tr)
-    print("🇹🇷 Türkiye filtresi: {} → {} kanal".format(
-        len(tum_kan), len(tr_kan)), flush=True)
-
+def ciktilari_yaz(tr_ent, tum_ent):
     login = json.dumps({
         "user_info": {"username": "yayin", "password": "cekici6703",
                       "message": "", "auth": 1, "status": "Active",
@@ -112,22 +115,101 @@ def main():
                         "rtmp_port": "0", "timezone": "Europe/Istanbul",
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
-
-    yaz("liste.m3u", gy._m3u_plus(tr_kan))
-    yaz("get.php", gy._m3u_plus(tr_kan))
-    yaz("tum.m3u", gy._m3u_plus(tum_kan))
+    yaz("liste.m3u", gy._m3u_plus(tr_ent))
+    yaz("get.php", gy._m3u_plus(tr_ent))
+    yaz("tum.m3u", gy._m3u_plus(tum_ent))
     yaz("player_api.php", login)
     yaz("yayinlar.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
-        "toplam": len(tr_kan), "kanallar": tr_kan,
+        "toplam": len(tr_ent),
+        "kanallar": kanal_listesi(tr_ent),
     }, ensure_ascii=False).encode("utf-8"))
     yaz("tum.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
-        "toplam": len(tum_kan), "kanallar": tum_kan,
+        "toplam": len(tum_ent),
+        "kanallar": kanal_listesi(tum_ent),
     }, ensure_ascii=False).encode("utf-8"))
     yaz("guncellik.json", json.dumps({
         "guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S")}).encode("utf-8"))
-    print("✔ Tüm çıktılar repo köküne yazıldı —", datetime.now(), flush=True)
+
+
+def ntv_tur(url):
+    """ntv.cx özel turu: SPA sitenin kendi API'si ile 1300+ kanal →
+    ntv.m3u + ntv.json (ana TR/TÜM listeler değişmez)."""
+    import ntv_fetcher
+    kaynak_ekle(url)
+    print("📡 NTVSTREAM özel turu:", url, flush=True)
+    ent, rapor = ntv_fetcher.cek(log=print)
+    ntv_fetcher.yaz_cikti(ROOT, ent)
+    print("✔ ntv.m3u + ntv.json hazır —", len(ent), "kanal", flush=True)
+
+
+def hizli_tur(url):
+    """Yeni eklenen kaynak SADECE bu kaynak taranır, mevcut listeye eklenir."""
+    if "ntv.cx" in url.lower():
+        ntv_tur(url)
+        return
+    kaynak_ekle(url)
+    print("⚡ HIZLI TUR — kaynak:", url, flush=True)
+
+    def log(m):
+        print("   " + str(m), flush=True)
+
+    tar = yc.Tarayici([url], cikti_klasor="/tmp/cikti", log_fn=log)
+    ent, rapor = tar.tara()
+    eski_tum = m3u_oku("tum.m3u")
+    if not ent:
+        print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı, listeler"
+              " dokunulmadı; saatlik turlar yeniden deneyecek.", flush=True)
+        return
+    urlset = {e["url"] for e in eski_tum}
+    eklenen = [e for e in ent if e["url"] not in urlset]
+    tum_ent = eski_tum + eklenen
+    tr_ent = ba.turkiye_filtresi(tum_ent)
+    print("🇹🇷 Yeni eklenen: {} kanal → listelerde toplam: TR={}, TÜM={}"
+          .format(len(eklenen), len(tr_ent), len(tum_ent)), flush=True)
+    ciktilari_yaz(tr_ent, tum_ent)
+    print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
+
+
+def tam_tur():
+    def log(m):
+        print("   " + str(m), flush=True)
+
+    siteler = []
+    with open(os.path.join(ROOT, "bot_siteler.txt"), encoding="utf-8") as f:
+        siteler = [l.strip() for l in f
+                   if l.strip() and not l.strip().startswith("#")]
+    # ntv.cx özel: SPA — klasik tarayıcı değil ntv_fetcher ile çekilir
+    ntv_siteler = [s for s in siteler if "ntv.cx" in s.lower()]
+    siteler = [s for s in siteler if "ntv.cx" not in s.lower()]
+    print("▶ TAM TUR:", siteler, "+ ntv özel:", ntv_siteler, flush=True)
+    tar = yc.Tarayici(siteler, cikti_klasor="/tmp/cikti", log_fn=log)
+    ent, rapor = tar.tara()
+    if ntv_siteler:
+        import ntv_fetcher
+        nent, nrap = ntv_fetcher.cek(log=log)
+        ent = ent + nent
+        rapor = rapor + nrap
+        ntv_fetcher.yaz_cikti(ROOT, nent)
+    if not ent:
+        print("✗✗ TARAMA 0 KANAL DÖNDÜRDÜ — çıktılar ESKİ SÜRÜMDE BIRAKILDI.",
+              flush=True)
+        sys.exit(2)
+    tum_ent = ent
+    tr_ent = ba.turkiye_filtresi(ent)
+    print("🇹🇷 Türkiye filtresi: {} → {} kanal".format(
+        len(tum_ent), len(tr_ent)), flush=True)
+    ciktilari_yaz(tr_ent, tum_ent)
+    print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
+
+
+def main():
+    url = sys.argv[1] if len(sys.argv) > 1 else ""
+    if url:
+        hizli_tur(url)
+    else:
+        tam_tur()
 
 
 if __name__ == "__main__":
