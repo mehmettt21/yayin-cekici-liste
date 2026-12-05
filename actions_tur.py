@@ -88,6 +88,12 @@ def main():
     print("▶ Tarama:", siteler, flush=True)
     tar = yc.Tarayici(siteler, cikti_klasor="/tmp/cikti", log_fn=log)
     ent, rapor = tar.tara()
+    if not ent:
+        # GÜVENLİK: boş tarama mevcut iyi listeleri EZMESİN —
+        # dosyaları eski halinde bırak ve hatayla bitir (workflow failure).
+        print("✗✗ TARAMA 0 KANAL DÖNDÜRDÜ — çıktılar ESKİ SÜRÜMDE BIRAKILDI."
+              " (Kaynaklar çalıştırıcıdan erişilemedi olabilir)", flush=True)
+        sys.exit(2)
     tum_kan = kanal_listesi(ent)
     ent_tr = ba.turkiye_filtresi(ent)
     tr_kan = kanal_listesi(ent_tr)
