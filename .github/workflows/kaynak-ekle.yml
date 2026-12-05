@@ -1,0 +1,40 @@
+name: Kaynak ekle ve tazele
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Eklenecek site/liste linki (bos birakilirsa sadece tazeleme)'
+        required: false
+        default: ''
+  schedule:
+    - cron: '0 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tarama
+  cancel-in-progress: false
+
+jobs:
+  tazele:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Tarama turu
+        run: python actions_tur.py "${{ github.event.inputs.url }}"
+
+      - name: Yayinla (commit + push)
+        run: |
+          git config user.name "yayin-botu"
+          git config user.email "bot@yayincekici.local"
+          git add -A
+          git diff --cached --quiet || git commit -m "bot turu $(date -u +%FT%TZ)"
+          git push
