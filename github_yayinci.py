@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+github_yayinci.py — Yayın listelerini GitHub'a (global CDN) yayınlar.
+
+Ne verir?
+  SONSUZ SABİT adres: https://raw.githubusercontent.com/<kullanici>/<repo>/main/yayinlar.m3u
+  → Bu URL hiçbir zaman değişmez; bot her tazelemede İÇERİĞİ günceller.
+  → Tüm IPTV uygulamaları (Smart IPTV, VLC, TiviMate, TV oynatıcıları…)
+     bu tek URL'yi bir kez ekler, sonsuza kadar kullanır.
+
+Token:
+  GH_TOKEN ortam değişkeni  →  veya  /tmp/gh_token dosyası
+  (Sadece 'repo' yetkili classic token; istenildiği an GitHub'dan iptal edilebilir.)
+
+Kullanım:
+  python github_yayinci.py --test    → token + bağlantı testi
+  python github_yayinci.py           → cikti/yayinlar.* dosyalarını CDN'e pushlar
+"""
+
+import base64
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+CIKTI = os.path.join(KLASOR, "cikti")
+AYAR = os.path.join(KLASOR, ".github_yayin.json")
+
+REPO_ADI = "yayin-cekici-liste"
+API = "https://api.github.com"
+
+
+def token_oku():
+    t = os.environ.get("GH_TOKEN", "").strip()
+    if t:
+        return t
+    try:
+        with open("/tmp/gh_token", encoding="utf-8") as f:
+            t = f.read().strip()
+        if t:
+            return t
+    except Exception:
+        pass
+    try:
+        with open(AYAR, encoding="utf-8") as f:
+            t = json.load(f).get("token", "").strip()
+        if t:
+            return t
+    except Exception:
+        pass
+    return ""
+
+
+def api(method, yol, token, data=None):
+    req = urllib.request.Request(
+        API + yol,
+        method=method,
+        headers={
+            "Authorization": "Bearer " + token,
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "yayin-cekici",
+            "Content-Type": "application/json",
+        },
+        data=json.dumps(data).encode("utf-8") if data is not None else None,
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            govde = r.read()
+            return r.status, json.loads(govde) if govde else {}
+    except urllib.error.HTTPError as e:
+        govde = e.read()
+        try:
+            j = json.loads(govde)
+        except Exception:
+            j = {"mesaj": govde.decode("utf-8", "replace")[:200]}
+        return e.code, j
+
+
+TR_FILTRE = True  # Sadece Türkiye yayınları (kullanıcı isteği)
+
+
+def _tr_mi(grup):
+    g = (grup or "").lower()
+    return ("turkey" in g or "türkiye" in g or "turkiye" in g
+            or "| tr |" in g or g.endswith("| tr")
+            or "tvvoo" in g or "elfhosted" in g)
+
+
+def _m3u_plus(kanallar):
+    satir = ["#EXTM3U"]
+    for k in kanallar:
+        ad = (k.get("ad") or "Kanal").replace('"', "'")
+        g = (k.get("grup") or "Diger").replace('"', "'")
+        tvg = k.get("tvg") or ""
+        satir.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
+                     'group-title="%s",%s' % (tvg, ad, g, ad))
+        satir.append(k.get("url") or "")
+    return ("\n".join(satir) + "\n").encode("utf-8")
+
+
+def _xtream_dosyalari():
+    """TR-filtreli Xtream uyumluluk dosyaları üretir.
+    Döndürür: get.php/liste.m3u (m3u_plus) + player_api.php (login)."""
+    jp = os.path.join(CIKTI, "yayinlar.json")
+    kanallar = []
+    try:
+        with open(jp, encoding="utf-8") as f:
+            kanallar = json.load(f).get("kanallar", [])
+    except Exception:
+        pass
+    if TR_FILTRE:
+        kanallar = [k for k in kanallar if _tr_mi(k.get("grup"))]
+    m3u = _m3u_plus(kanallar)
+    login = json.dumps({
+        "user_info": {"username": "yayin", "password": "cekici6703",
+                      "message": "", "auth": 1, "status": "Active",
+                      "exp_date": None, "is_trial": "0",
+                      "active_conns": "0", "created_at": "0",
+                      "max_connections": "25",
+                      "allowed_output_formats": ["m3u8", "ts"]},
+        "server_info": {"url": "raw.githubusercontent.com", "port": "443",
+                        "https_port": "443", "server_protocol": "https",
+                        "rtmp_port": "0", "timezone": "Europe/Istanbul",
+                        "timestamp_now": int(time.time()), "time_offset": "0"},
+    }, ensure_ascii=False).encode("utf-8")
+    # liste.m3u: uzantısı .m3u — TÜM IPTV programlarının direkt kabul ettiği form
+    return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login}
+
+
+def yayinla():
+    """cikti/yayinlar.m3u + .json + Xtream dosyaları → GitHub repo."""
+    token = token_oku()
+    if not token:
+        raise RuntimeError("GitHub token yok — /tmp/gh_token veya GH_TOKEN")
+
+    kod, ben = api("GET", "/user", token)
+    if kod != 200:
+        raise RuntimeError("Token geçersiz (HTTP %s): %s" % (kod, ben.get("mesaj", "")))
+    kullanici = ben["login"]
+
+    repo_yolu = "/repos/%s/%s" % (kullanici, REPO_ADI)
+    kod, repo = api("GET", repo_yolu, token)
+    if kod == 404:
+        kod, repo = api("POST", "/user/repos", token, {
+            "name": REPO_ADI,
+            "description": "Yayin Cekici — otomatik tazelenen IPTV listesi (bot yayini)",
+            "private": False,
+            "auto_init": True,
+        })
+        if kod not in (200, 201):
+            raise RuntimeError("Repo olusturulamadi: %s" % repo.get("mesaj", ""))
+        print("☁ GitHub deposu olusturuldu: %s/%s" % (kullanici, REPO_ADI), flush=True)
+    elif kod != 200:
+        raise RuntimeError("Repo erisilemedi: %s" % repo.get("mesaj", ""))
+
+    dal = repo.get("default_branch") or "main"
+    taban = "/repos/%s/%s/contents/" % (kullanici, REPO_ADI)
+    gonderilecek = {}
+    for yerel, yol in (("yayinlar.m3u", "yayinlar.m3u"),
+                       ("yayinlar.json", "yayinlar.json"),
+                       ("tum.json", "tum.json")):
+        p = os.path.join(CIKTI, yerel)
+        if os.path.exists(p):
+            with open(p, "rb") as f:
+                gonderilecek[yol] = f.read()
+    gonderilecek.update(_xtream_dosyalari())
+    # TÜM kanalların m3u'su (tum.json varsa üret)
+    tp = os.path.join(CIKTI, "tum.json")
+    if os.path.exists(tp):
+        try:
+            with open(tp, encoding="utf-8") as f:
+                tum_kan = json.load(f).get("kanallar", [])
+            gonderilecek["tum.m3u"] = _m3u_plus(tum_kan)
+        except Exception:
+            pass
+
+    sonuc = {}
+    for yol, icerik in gonderilecek.items():
+        kod, eski = api("GET", taban + yol, token)
+        veri = {
+            "message": "bot yayini %s" % time.strftime("%d.%m.%Y %H:%M"),
+            "content": base64.b64encode(icerik).decode("ascii"),
+            "branch": dal,
+        }
+        if kod == 200 and isinstance(eski.get("sha"), str):
+            veri["sha"] = eski["sha"]
+        kod, yaz = api("PUT", taban + yol, token, veri)
+        if kod not in (200, 201):
+            raise RuntimeError("Dosya yazilamadi %s: %s" % (yol, yaz.get("mesaj", "")))
+        sonuc[yol] = len(icerik)
+
+    # güncellik bilgisi (opsiyonel küçük dosya)
+    bilgi = json.dumps({"guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S")}).encode()
+    kod, eski = api("GET", taban + "guncellik.json", token)
+    veri = {"message": "guncellik", "content": base64.b64encode(bilgi).decode("ascii"),
+            "branch": dal}
+    if kod == 200 and isinstance(eski.get("sha"), str):
+        veri["sha"] = eski["sha"]
+    api("PUT", taban + "guncellik.json", token, veri)
+
+    url = "https://raw.githubusercontent.com/%s/%s/%s/yayinlar.m3u" % (
+        kullanici, REPO_ADI, dal)
+    print("☁ CDN push OK — " + ", ".join(
+        "%s %s B" % (k, v) for k, v in sorted(sonuc.items())), flush=True)
+    return url
+
+
+def main():
+    if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+    if "--test" in sys.argv:
+        token = token_oku()
+        if not token:
+            print("✗ Token yok — GH_TOKEN ortam değişkeni veya /tmp/gh_token")
+            sys.exit(1)
+        kod, ben = api("GET", "/user", token)
+        if kod == 200:
+            print("✓ Token geçerli — GitHub kullanıcısı:", ben["login"])
+        else:
+            print("✗ Token geçersiz (HTTP %s): %s" % (kod, ben.get("mesaj", "")))
+            sys.exit(1)
+        return
+    try:
+        url = yayinla()
+        print("📌 SABİT LİSTE ADRESİ:", url)
+    except Exception as e:
+        print("✗ Yayinlama hatası:", e)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
