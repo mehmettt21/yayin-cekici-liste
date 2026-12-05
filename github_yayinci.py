@@ -168,7 +168,9 @@ def yayinla():
                        ("filmler.m3u", "filmler.m3u"),
                        ("filmler.json", "filmler.json"),
                        ("diziler.m3u", "diziler.m3u"),
-                       ("diziler.json", "diziler.json")):
+                       ("diziler.json", "diziler.json"),
+                       ("hd.m3u", "hd.m3u"),
+                       ("hd.json", "hd.json")):
         p = os.path.join(CIKTI, yerel)
         if os.path.exists(p):
             with open(p, "rb") as f:
