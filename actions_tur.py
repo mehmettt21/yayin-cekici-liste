@@ -52,8 +52,8 @@ KAYNAK_BUTCESI = {
     "hizli": 600,    # hızlı turda tek kaynak
 }
 KLASIK_BUTCESI = {
-    "geil": 600,     # 978 kanalın stream çözümü ~10 dk sürer; aşarsa eski taşınır
-    "tvvoo": 300,
+    "geil": 780,     # 1000 stream çözümü ~11 dk; aşarsa eski taşınır (drain kurtarır)
+    "tvvoo": 360,
     "92.5.19.59": 240,
     "dizilla": 150,  # WAF 403 — hızlı başarısız
     "freedomx": 240, # kök M3U direkt gelir
@@ -88,7 +88,22 @@ def guvenli_cek(ad, hedef, butce_sn, *args):
     p = mp.Process(target=_cocuk, daemon=True)
     t0 = time.time()
     p.start()
-    p.join(butce_sn)
+    # Sonucu BEKLERKEN yakala: süreç işi bitirip takılı kalırsa bile kuyruğa
+    # düşen hazır sonucu hemen kurtar (bütçenin tamamını beklemeden).
+    sonuc = None
+    son = time.time() + butce_sn
+    while time.time() < son:
+        try:
+            sonuc = q.get(timeout=5)
+            break
+        except Exception:
+            if not p.is_alive():
+                break
+    if sonuc is None and p.is_alive():
+        try:
+            sonuc = q.get(timeout=10)   # son şans: bütçe doldu, sonuç az önce geldi
+        except Exception:
+            sonuc = None
     if p.is_alive():
         for f in (p.terminate, p.kill):
             try:
@@ -98,13 +113,10 @@ def guvenli_cek(ad, hedef, butce_sn, *args):
             p.join(5)
             if not p.is_alive():
                 break
-        return False, time.time() - t0, (
-            "SÜRE BÜTÇESİ AŞILDI (%d sn) — zorla durduruldu" % int(butce_sn))
-    try:
-        durum, r = q.get(timeout=10)
-    except Exception:
-        return False, time.time() - t0, "süreç çıktı vermeden sonlandı"
-    return (durum == "ok"), time.time() - t0, r
+    if isinstance(sonuc, tuple) and len(sonuc) == 2:
+        return (sonuc[0] == "ok"), time.time() - t0, sonuc[1]
+    return False, time.time() - t0, (
+        "SÜRE BÜTÇESİ AŞILDI (%d sn) — sonuç üretilmedi" % int(butce_sn))
 
 
 def _host(u):
@@ -258,9 +270,10 @@ def ciktilari_yaz(tr_ent, tum_ent):
                         "rtmp_port": "0", "timezone": "Europe/Istanbul",
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
-    yaz("liste.m3u", gy._m3u_plus(tr_ent))
-    yaz("get.php", gy._m3u_plus(tr_ent))
-    yaz("tum.m3u", gy._m3u_plus(tum_ent))
+    kl_tr, kl_tum = kanal_listesi(tr_ent), kanal_listesi(tum_ent)
+    yaz("liste.m3u", gy._m3u_plus(kl_tr))
+    yaz("get.php", gy._m3u_plus(kl_tr))
+    yaz("tum.m3u", gy._m3u_plus(kl_tum))
     yaz("player_api.php", login)
     yaz("yayinlar.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
@@ -282,18 +295,23 @@ def cikti_tazele(tr_ent):
     try:
         os.makedirs(os.path.join(ROOT, "cikti"), exist_ok=True)
         with open(os.path.join(ROOT, "cikti", "yayinlar.m3u"), "wb") as f:
-            f.write(gy._m3u_plus(tr_ent))
+            f.write(gy._m3u_plus(kanal_listesi(tr_ent)))
         for ad in ("yayinlar.json", "tum.json"):
             src = os.path.join(ROOT, ad)
             if os.path.exists(src):
                 with open(src, "rb") as a, \
                      open(os.path.join(ROOT, "cikti", ad), "wb") as b:
                     b.write(a.read())
+        gy.TR_FILTRE = False  # tr_ent zaten filtreli — eski _tr_mi kayıpları önle
         gy._vod_hazirla()  # filmler.m3u/diziler.m3u + hepsi.m3u (cikti/)
-        h = os.path.join(ROOT, "cikti", "hepsi.m3u")
-        if os.path.exists(h):
-            with open(h, "rb") as a, open(os.path.join(ROOT, "hepsi.m3u"), "wb") as b:
-                b.write(a.read())
+        # VOD çıktılarını köke tazele (repo kökündeki filmler/diziler güncel kalsın)
+        for ad in ("filmler.json", "filmler.m3u", "diziler.json",
+                   "diziler.m3u", "hepsi.m3u"):
+            p = os.path.join(ROOT, "cikti", ad)
+            if os.path.exists(p):
+                with open(p, "rb") as a, \
+                     open(os.path.join(ROOT, ad), "wb") as b:
+                    b.write(a.read())
         for yol, icerik in gy._xtream_dosyalari().items():
             yaz(yol, icerik)  # get.php/liste.m3u/player_api.php — VOD append'li
         kd = gy._kaynak_durumu()
