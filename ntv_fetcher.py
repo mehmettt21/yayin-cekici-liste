@@ -112,7 +112,8 @@ def cek(log=print, max_workers=12):
             gorulen.add(url)
             ad = str(c.get("channel_name") or "Kanal").replace('"', "'")
             grp = "ntv.cx | NTVSTREAM | %s" % (c.get("server") or "dlhd")
-            out.append({"name": ad, "group": grp, "tvg": "", "url": url})
+            out.append({"name": ad, "group": grp, "tvg": "", "url": url,
+                        "kaynak": "ntv.cx"})
     rapor = [{"site": "https://ntv.cx", "yontem": "NTVSTREAM API (embed)",
               "kanal": len(out)}]
     log("   ✔ ntv.cx: %d kanal hazir (%.0f sn)" % (len(out), time.time() - t0))
