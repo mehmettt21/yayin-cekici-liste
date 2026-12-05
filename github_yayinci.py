@@ -164,7 +164,11 @@ def yayinla():
                        ("yayinlar.json", "yayinlar.json"),
                        ("tum.json", "tum.json"),
                        ("ntv.m3u", "ntv.m3u"),
-                       ("ntv.json", "ntv.json")):
+                       ("ntv.json", "ntv.json"),
+                       ("filmler.m3u", "filmler.m3u"),
+                       ("filmler.json", "filmler.json"),
+                       ("diziler.m3u", "diziler.m3u"),
+                       ("diziler.json", "diziler.json")):
         p = os.path.join(CIKTI, yerel)
         if os.path.exists(p):
             with open(p, "rb") as f:
