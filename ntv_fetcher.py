@@ -57,28 +57,39 @@ def tum_kanallari_cek(log=print):
     return kanallar
 
 
+BUSY = {"hata": 0, "kilitli": False}
+
+
 def kanal_baglantisi(c):
-    """Kanal için en iyi bağlantı: m3u8 (çözülürse) → embed → player."""
+    """Kanal için en iyi bağlantı: m3u8 (çözülürse) → embed → player.
+    Resolver 'upstream_busy' verirse 3 denemeden sonra devre kesilir ve
+    bu turda sadece embed ucu kullanılır (rate-limit dostu)."""
     server = c.get("server") or "dlhd"
     cid = quote(str(c.get("channel_id") or ""))
     ad = quote(str(c.get("channel_name") or ""))
     kod = quote(str(c.get("channel_code") or "us"))
-    try:
-        d = istek("/api/get-watch-streams?server=%s&match=%s&source=0" % (server, cid), sn=12)
-        if d.get("success"):
-            for k in ("url", "stream", "streamUrl"):
-                if isinstance(d.get(k), str) and d[k].startswith("http"):
-                    return d[k]
-            sts = d.get("streams")
-            if isinstance(sts, list) and sts:
-                u = (sts[0] or {}).get("url")
-                if isinstance(u, str) and u.startswith("http"):
-                    return u
-    except Exception:
-        pass
+    if not BUSY["kilitli"]:
+        try:
+            d = istek("/api/get-watch-streams?server=%s&match=%s&source=0" % (server, cid), sn=6)
+            if d.get("success"):
+                BUSY["hata"] = 0
+                for k in ("url", "stream", "streamUrl"):
+                    if isinstance(d.get(k), str) and d[k].startswith("http"):
+                        return d[k]
+                sts = d.get("streams")
+                if isinstance(sts, list) and sts:
+                    u = (sts[0] or {}).get("url")
+                    if isinstance(u, str) and u.startswith("http"):
+                        return u
+            elif d.get("upstream_busy"):
+                BUSY["hata"] += 1
+                if BUSY["hata"] >= 3:
+                    BUSY["kilitli"] = True
+        except Exception:
+            pass
     try:
         d = istek("/api/channel-embed?server=%s&id=%s&name=%s&code=%s" % (
-            server, cid, ad, kod), sn=12)
+            server, cid, ad, kod), sn=8)
         if d.get("success") and isinstance(d.get("embedUrl"), str):
             return TABAN + d["embedUrl"]
     except Exception:
@@ -86,18 +97,37 @@ def kanal_baglantisi(c):
     cu = c.get("channel_url")
     return cu if isinstance(cu, str) and cu.startswith("http") else None
 
+def eski_url_oku(ROOT):
+    """Mevcut ntv.json'dan ad→url haritası (yeniden çözmemek için)."""
+    for base in (ROOT, os.path.join(ROOT, "cikti")):
+        try:
+            with open(os.path.join(base, "ntv.json"), encoding="utf-8") as f:
+                ks = json.load(f).get("kanallar", [])
+            return {k["ad"]: k["url"] for k in ks if k.get("ad") and k.get("url")}
+        except Exception:
+            continue
+    return {}
 
-def cek(log=print, max_workers=12):
+
+def cek(log=print, max_workers=16, ROOT=None):
     """ntv.cx kanal listesini çeker → (entries, rapor) döndürür.
-    entries: yayin_cekici Tarayici formatı (name/group/tvg/url)."""
+    Önbellek: önceki ntv.json'daki ad→url eşlemeleri anında kullanılır;
+    sadece eksik kanallar çözülür (rate-limit + hız için şart)."""
     t0 = time.time()
     kanallar = tum_kanallari_cek(log)
     if not kanallar:
         return [], [{"site": "https://ntv.cx", "yontem": "NTVSTREAM API", "kanal": 0}]
-    log("   → %d kanal alındı; oynatıcı bağlantıları çözülüyor…" % len(kanallar))
+    cache = eski_url_oku(ROOT) if ROOT else {}
+    cozilecek = len([c for c in kanallar
+                     if str(c.get("channel_name") or "") not in cache])
+    log("   → %d kanal alındı (%d önbellekten hazır); %d çözülecek…" % (
+        len(kanallar), len(cache), cozilecek))
     gorulen, out = set(), []
 
     def isi(c):
+        ad = str(c.get("channel_name") or "Kanal")
+        if ad in cache:
+            return c, cache[ad]
         try:
             return c, kanal_baglantisi(c)
         except Exception:
@@ -112,13 +142,11 @@ def cek(log=print, max_workers=12):
             gorulen.add(url)
             ad = str(c.get("channel_name") or "Kanal").replace('"', "'")
             grp = "ntv.cx | NTVSTREAM | %s" % (c.get("server") or "dlhd")
-            out.append({"name": ad, "group": grp, "tvg": "", "url": url,
-                        "kaynak": "ntv.cx"})
+            out.append({"name": ad, "group": grp, "tvg": "", "url": url})
     rapor = [{"site": "https://ntv.cx", "yontem": "NTVSTREAM API (embed)",
               "kanal": len(out)}]
     log("   ✔ ntv.cx: %d kanal hazir (%.0f sn)" % (len(out), time.time() - t0))
     return out, rapor
-
 
 def yaz_cikti(ROOT, ent):
     """ntv.m3u + ntv.json üretir (repo köküne / cikti klasörüne)."""
