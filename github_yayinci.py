@@ -131,6 +131,72 @@ def _xtream_dosyalari():
     return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login}
 
 
+def _vod_hazirla():
+    """VOD listelerini KULLANICI KURALI'na göre hazırlar:
+    - SADECE 'TR Dublaj' grupları kalır (altyazılı/yabancı-dilliler arşive)
+    - öncelik: en yeni (yıl desc), sonra puan desc
+    - hepsi.m3u = TR canlı yayınlar + filmler + diziler (TEK link)
+    """
+    def filtre(kan):
+        dub = [k for k in kan if "TR Dublaj" in (k.get("grup") or "")]
+
+        def anahtar(k):
+            yil = k.get("yil") or "0"
+            puan = k.get("puan")
+            return (-(int(yil) if str(yil).isdigit() else 0),
+                    -(puan if isinstance(puan, (int, float)) else 0))
+        dub.sort(key=anahtar)
+        return dub
+
+    for ad in ("filmler", "diziler"):
+        p = os.path.join(CIKTI, ad + ".json")
+        try:
+            with open(p, encoding="utf-8") as f:
+                d = json.load(f)
+        except Exception:
+            continue
+        kan = filtre(d.get("kanallar", []))
+        d["kanallar"], d["toplam"] = kan, len(kan)
+        d["olusturma"] = time.strftime("%Y-%m-%dT%H:%M:%S")
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False)
+        sat = ["#EXTM3U"]
+        for e in kan:
+            sat.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="%s" '
+                       'group-title="%s",%s' % (e.get("tvg", ""),
+                                                e["ad"].replace('"', "'"),
+                                                e.get("poster", ""),
+                                                e["grup"], e["ad"]))
+            sat.append(e["url"])
+        with open(os.path.join(CIKTI, ad + ".m3u"), "w", encoding="utf-8") as f:
+            f.write("\n".join(sat) + "\n")
+    # hepsi.m3u — TEK link: canlı + film + dizi
+    try:
+        with open(os.path.join(CIKTI, "yayinlar.m3u"), encoding="utf-8") as f:
+            canli = f.read().splitlines()
+    except Exception:
+        canli = []
+    par = ["#EXTM3U"]
+    for s in canli:
+        s = s.strip()
+        if not s or s.startswith("#EXTM3U"):
+            continue
+        par.append(s)
+    for ad in ("filmler", "diziler"):
+        try:
+            with open(os.path.join(CIKTI, ad + ".m3u"), encoding="utf-8") as f:
+                sat = f.read().splitlines()
+        except Exception:
+            continue
+        for s in sat:
+            s = s.strip()
+            if not s or s.startswith("#EXTM3U"):
+                continue
+            par.append(s)
+    with open(os.path.join(CIKTI, "hepsi.m3u"), "w", encoding="utf-8") as f:
+        f.write("\n".join(par) + "\n")
+
+
 def yayinla():
     """cikti/yayinlar.m3u + .json + Xtream dosyaları → GitHub repo."""
     token = token_oku()
@@ -159,6 +225,11 @@ def yayinla():
 
     dal = repo.get("default_branch") or "main"
     taban = "/repos/%s/%s/contents/" % (kullanici, REPO_ADI)
+    try:
+        _vod_hazirla()
+        print("✔ VOD hazir: TR-dublaj filtre + hepsi.m3u", flush=True)
+    except Exception as e:
+        print("⚠ VOD hazirlama atlandi:", e, flush=True)
     gonderilecek = {}
     for yerel, yol in (("yayinlar.m3u", "yayinlar.m3u"),
                        ("yayinlar.json", "yayinlar.json"),
@@ -170,7 +241,8 @@ def yayinla():
                        ("diziler.m3u", "diziler.m3u"),
                        ("diziler.json", "diziler.json"),
                        ("hd.m3u", "hd.m3u"),
-                       ("hd.json", "hd.json")):
+                       ("hd.json", "hd.json"),
+                       ("hepsi.m3u", "hepsi.m3u")):
         p = os.path.join(CIKTI, yerel)
         if os.path.exists(p):
             with open(p, "rb") as f:
