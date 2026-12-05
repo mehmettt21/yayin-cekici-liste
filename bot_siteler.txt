@@ -3,4 +3,4 @@ https://geil.to
 http://92.5.19.59:1907
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://www.hdfilmcehennemi.nl
-https://dizibol.org/
+https://dizilla.la/
