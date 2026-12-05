@@ -50,14 +50,17 @@ def siteler():
 def turkiye_filtresi(ent):
     """Sadece TÜRKİYE yayınlarını alır (grup başına site öneki eklenebilir):
     - 'turkey/türkiye/turkiye' içerir (GEIL.TO Live TV | Turkey)
-    - '| TR |' içerir veya '| TR' ile biter (92.5.19.59 paneli)
-    - 'tvvoo' / 'elfhosted' içerir (cfg-tr Türkçe paketi; önek: site | TvVoo …)
+    - '| TR |' içerir, '| TR' ile biter veya 'tr ' ile başlar (panel/freedomx)
+    - 'tvvoo' / 'elfhosted' içerir (cfg-tr Türkçe paketi)
+    - 'beyazelma' içerir (beyazelma78 canlı maç/kanal — TR içerik)
     """
     def tr(k):
         g = (k.get("group") or "").lower()
-        return ("turkey" in g or "türkiye" in g or "turkiye" in g
+        return (g.startswith("tr ") or g.startswith("tr |")
+                or "turkey" in g or "türkiye" in g or "turkiye" in g
                 or "| tr |" in g or g.endswith("| tr")
-                or "tvvoo" in g or "elfhosted" in g)
+                or "tvvoo" in g or "elfhosted" in g
+                or "beyazelma" in g)
     return [e for e in ent if tr(e)]
 
 
