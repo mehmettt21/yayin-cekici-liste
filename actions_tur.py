@@ -93,8 +93,14 @@ def m3u_oku(yol):
 
 
 def kanal_listesi(ent):
-    return [{"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
-             "url": e["url"]} for e in ent]
+    cik = []
+    for e in ent:
+        k = {"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
+             "url": e["url"]}
+        if e.get("embed"):
+            k["embed"] = 1
+        cik.append(k)
+    return cik
 
 
 def yaz(yol, icerik):
