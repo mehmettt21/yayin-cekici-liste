@@ -306,7 +306,8 @@ function ac(i){
  if(k.ozet){oz.textContent='📖 '+k.ozet;oz.style.display='block'}else{oz.style.display='none'}
  $('yLink').value=k.url;
  sunucuCiz(k);
- oynat(k.url);
+ if(k.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=k.url;$('yNot').style.display='block'}
+ else oynat(k.url);
  $('yaprak').style.display='flex';
 }
 $('yKopyala').onclick=function(){
@@ -354,20 +355,34 @@ $('hepsiCopy').onclick=function(){kop('https://raw.githubusercontent.com/mehmett
 /* ---------- kaynaklar ---------- */
 var SITELER=[];
 function kaynakCiz(){
+ function say(s){
+  var l=String(s).toLowerCase();var n=0;
+  Object.keys(KDUR).forEach(function(d){
+   if(l.indexOf(d)>-1||d.indexOf(l.replace(/^https?:\/\//,'').replace(/\/.*$/,''))>-1)n+=KDUR[d];
+  });
+  return n;
+ }
  $('kaynaklar').innerHTML=SITELER.map(function(s,i){
-  return '<div class="satir"><div class="ad">'+s.replace(/</g,'&lt;')+'</div><button class="btn kucuk kirmizi" data-sil="'+i+'">Sil</button></div>';
+  var n=say(s);
+  var durum=n?(' · <b style="color:var(--vurgu)">'+n+' yayın</b>'):' · <span class="bilgi">bekleniyor</span>';
+  return '<div class="satir"><div class="ad">'+s.replace(/</g,'&lt;')+durum+'</div><button class="btn kucuk kirmizi" data-sil="'+i+'">Sil</button></div>';
  }).join('')||'<p class="bilgi">Kaynak yok</p>';
  Array.prototype.forEach.call($('kaynaklar').children,function(el){
   var b=el.querySelector('[data-sil]');
   if(b)b.onclick=function(){kaynakSil(SITELER[+b.dataset.sil],b)};
  });
 }
+var KDUR={};
 function kaynakYukle(){
  fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/bot_siteler.txt?t='+Date.now())
  .then(function(r){return r.text()})
  .then(function(t){
   SITELER=t.split(/\r?\n/).map(function(s){return s.trim()}).filter(function(s){return s&&!s.startsWith('#')});
-  kaynakCiz();
+  fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/kaynak_durum.json?t='+Date.now())
+  .then(function(r){return r.json()}).then(function(d){
+   KDUR={};(d.kaynaklar||[]).forEach(function(x){KDUR[String(x.site||'').toLowerCase()]=x.kanal||0});
+   kaynakCiz();
+  }).catch(function(){kaynakCiz()});
  }).catch(function(){$('kaynaklar').innerHTML='<p class="bilgi">Kaynak listesi alınamadı</p>'});
 }
 function kaynakSil(url,btn){
