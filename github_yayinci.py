@@ -85,9 +85,11 @@ TR_FILTRE = True  # Sadece Türkiye yayınları (kullanıcı isteği)
 
 def _tr_mi(grup):
     g = (grup or "").lower()
-    return ("turkey" in g or "türkiye" in g or "turkiye" in g
+    return (g.startswith("tr ") or g.startswith("tr |")
+            or "turkey" in g or "türkiye" in g or "turkiye" in g
             or "| tr |" in g or g.endswith("| tr")
-            or "tvvoo" in g or "elfhosted" in g)
+            or "tvvoo" in g or "elfhosted" in g
+            or "beyazelma" in g or "ntv.cx" in g)
 
 
 def _m3u_plus(kanallar):
