@@ -171,7 +171,7 @@ def parse_m3u(text):
     return meta, out
 
 
-def mk_entry(name, group, url, tvg=None):
+def mk_entry(name, group, url, tvg=None, embed=False):
     name = re.sub(r"\s+", " ", (name or "").strip()) or "Kanal"
     name = name.replace('"', "'")
     group = (group or "").strip().replace('"', "'")
@@ -179,7 +179,49 @@ def mk_entry(name, group, url, tvg=None):
         tvg = name
     tvg = str(tvg).replace('"', "'")
     extinf = f'#EXTINF:-1 tvg-name="{tvg}" group-title="{group}",{name}'
-    return {"extinf": extinf, "url": url, "name": name, "group": group, "tvg": tvg}
+    e = {"extinf": extinf, "url": url, "name": name, "group": group, "tvg": tvg}
+    if embed:
+        e["embed"] = 1
+    return e
+
+
+EMBED_IFRAME_RE = re.compile(
+    r'<iframe[^>]+(?:data-src|src)="((?:https?:)?//[^"]+)"', re.I)
+EMBED_VIDEO_RE = re.compile(
+    r'<(?:video|source)[^>]+(?:data-src|src)="((?:https?:)?//[^"]+)"', re.I)
+EMBED_KIRLI = ("histats", "googletag", "doubleclick", "adservice",
+               "sendbeacon", "recaptcha", "youtube.com/embed")
+
+
+def extract_embeds(text, page_url):
+    """Sayfadaki gömülü oynatıcıları (iframe/video) topla — herhangi bir
+    siteden 'tarayıcıda oynar' yayın yakalama."""
+    text = text.replace("\\/", "/")
+    aday = [m.group(1).replace("&amp;", "&")
+            for m in EMBED_IFRAME_RE.finditer(text)]
+    aday += [m.group(1).replace("&amp;", "&")
+             for m in EMBED_VIDEO_RE.finditer(text)]
+    out, gor = [], set()
+    for u in aday:
+        u = u.strip()
+        if u.startswith("//") and not u.startswith("http"):
+            u = "https:" + u
+        if not u or u in gor or u.startswith("#"):
+            continue
+        dusuk = u.lower()
+        if any(x in dusuk for x in EMBED_KIRLI):
+            continue
+        gor.add(u)
+        try:
+            mutlak = urljoin(page_url, u)
+        except Exception:
+            continue
+        if not mutlak.startswith("http"):
+            continue
+        out.append(mutlak)
+        if len(out) >= 40:
+            break
+    return out
 
 
 # ------------------------------------------------------ strateji 0: Stremio
@@ -636,6 +678,13 @@ def crawl_site(base, opener, timeout, max_pages, workers, log):
             entries.append(mk_entry(nm, "", u))
         return entries
     if not links:
+        emb = extract_embeds(page, base)
+        if emb:
+            nm = page_name(page, base)
+            for i2, u2 in enumerate(emb, 1):
+                ad2 = nm if len(emb) == 1 else f"{nm} {i2}"
+                entries.append(mk_entry(ad2, "", u2, embed=True))
+            log(f"  ✓ {len(emb)} gömülü oynatıcı bulundu (tarayıcıda oynar)")
         return entries
     log(f"  → {len(links)} kanal sayfası bulundu; player sayfaları otomatik geziliyor…")
     to_crawl = links[:max_pages]
@@ -644,9 +693,15 @@ def crawl_site(base, opener, timeout, max_pages, workers, log):
     def work(u):
         s, _, b = fetch(opener, u, timeout=timeout)
         if s != 200 or not b:
-            return (u, [], "")
+            return (u, [], "", False)
         t = decode(b)
-        return (u, extract_streams(t, u)[:1], page_name(t, u))
+        akis = extract_streams(t, u)[:1]
+        if akis:
+            return (u, akis, page_name(t, u), False)
+        emb = extract_embeds(t, u)
+        if emb:
+            return (u, emb[:1], page_name(t, u), True)
+        return (u, [], "", False)
 
     with ThreadPoolExecutor(max_workers=workers) as ex:
         futs = {ex.submit(work, u): u for u in to_crawl}
@@ -656,15 +711,23 @@ def crawl_site(base, opener, timeout, max_pages, workers, log):
             if done_n % 25 == 0:
                 log(f"  … {done_n}/{len(to_crawl)} sayfa tarandı")
             try:
-                u, streams, nm = fut.result()
+                u, streams, nm, emb_bayrak = fut.result()
             except Exception:
                 continue
             if streams:
-                results[u] = (streams[0], nm)
+                results[u] = (streams[0], nm, emb_bayrak)
     for u in to_crawl:
         if u in results:
-            url, nm = results[u]
-            entries.append(mk_entry(nm, "", url))
+            url, nm, emb_bayrak = results[u]
+            entries.append(mk_entry(nm, "", url, embed=emb_bayrak))
+    if not entries:
+        emb = extract_embeds(page, base)
+        if emb:
+            nm = page_name(page, base)
+            for i2, u2 in enumerate(emb, 1):
+                ad2 = nm if len(emb) == 1 else f"{nm} {i2}"
+                entries.append(mk_entry(ad2, "", u2, embed=True))
+            log(f"  ✓ alt sayfalarda yayın yok; ana sayfada {len(emb)} gömülü oynatıcı alındı")
     return entries
 
 
