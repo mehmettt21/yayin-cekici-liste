@@ -63,6 +63,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <div class="dl">
   <a class="btn" id="dlm3u" href="liste.m3u" download="yayinlar-liste.m3u">⬇ M3U İNDİR (🇹🇷 TR)</a>
   <a class="btn btn2" href="tum.m3u" download="tum-liste.m3u">⬇ TÜMÜ (🌍)</a>
+  <a class="btn btn2" id="dlNtv" href="ntv.m3u" download="ntvstream-liste.m3u">⬇ NTVSTREAM (📡)</a>
   <a class="btn btn2" href="get.php" download="yayinlar-liste.m3u">⬇ m3u_plus (TR)</a>
  </div>
 </div>
@@ -86,6 +87,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 <div class="cips" id="modcips" style="max-width:860px;margin:0 auto 6px">
  <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
  <button class="cip" id="mTum">🌍 Tümü</button>
+ <button class="cip" id="mNtv">📡 NTVSTREAM</button>
 </div>
 <div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
 <div class="izge" id="izge" style="max-width:860px"></div>
@@ -194,20 +196,23 @@ $('ara').oninput=ciz;
 /* ---------- modlar ---------- */
 function yukle(){
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
- KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(MOD==='tr'?' (TR)':' (TÜM ülkeler)');
+ KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(MOD==='tr'?' (TR)':(MOD==='ntv'?' (📡 NTVSTREAM — kanallar ntv.cx oynatıcısında açılır)':' (TÜM ülkeler)'));
  GRUP='';cipsCiz();ciz();
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
 function modDegistir(m){
- MOD=m;JSONAD=(m==='tr')?'yayinlar.json':'tum.json';
+ MOD=m;JSONAD=(m==='tr')?'yayinlar.json':((m==='ntv')?'ntv.json':'tum.json');
  $('mTr').classList.toggle('aktif',m==='tr');
  $('mTum').classList.toggle('aktif',m==='tum');
- $('dlm3u').href=(m==='tr')?'liste.m3u':'tum.m3u';
- $('dlm3u').textContent=(m==='tr')?'⬇ M3U İNDİR (🇹🇷 TR)':'⬇ M3U İNDİR (🌍 TÜMÜ)';
+ $('mNtv').classList.toggle('aktif',m==='ntv');
+ var dl=$('dlm3u');
+ if(m==='ntv'){dl.href='ntv.m3u';dl.textContent='⬇ M3U İNDİR (📡 NTVSTREAM)';}
+ else{dl.href=(m==='tr')?'liste.m3u':'tum.m3u';dl.textContent=(m==='tr')?'⬇ M3U İNDİR (🇹🇷 TR)':'⬇ M3U İNDİR (🌍 TÜMÜ)';}
  yukle();
 }
 $('mTr').onclick=function(){modDegistir('tr')};
 $('mTum').onclick=function(){modDegistir('tum')};
+$('mNtv').onclick=function(){modDegistir('ntv')};
 /* ---------- kopyalama ---------- */
 function kop(metin,msj){
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(metin).then(function(){toast(msj)})}
