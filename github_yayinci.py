@@ -147,7 +147,17 @@ def _xtream_dosyalari():
 
 
 def _kaynak_durumu():
-    """Her kaynağın kaç yayın indirdiğini çıktılardan sayar."""
+    """Her kaynağın kaç yayın indirdiğini çıktılardan sayar.
+    Sıra: açık kaynak alanı → grup öneki → URL hostname eşleşmesi."""
+    from urllib.parse import urlparse
+
+    def hostname(u):
+        try:
+            h = (urlparse(str(u)).hostname or "").lower().replace("www.", "")
+            return h
+        except Exception:
+            return ""
+
     say = {}
     for ad in ("tum.json", "ntv.json", "filmler.json", "diziler.json"):
         try:
@@ -156,9 +166,15 @@ def _kaynak_durumu():
         except Exception:
             continue
         for k in ks:
-            src = (k.get("kaynak")
-                   or (k.get("grup") or "").split(" | ")[0]
-                   or "bilinmeyen").strip()
+            u = str(k.get("url") or "")
+            h = hostname(u)
+            src = k.get("kaynak")
+            if not src:
+                gr = (k.get("grup") or "").split(" | ")[0].strip()
+                if gr and "tr |" not in gr.lower()[:4] and gr.lower() != "tr":
+                    src = gr
+                else:
+                    src = h or "bilinmeyen"
             say[src] = say.get(src, 0) + 1
     return {"guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S"),
             "kaynaklar": [{"site": s, "kanal": n}
