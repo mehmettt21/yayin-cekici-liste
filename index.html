@@ -59,6 +59,9 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <p style="margin-top:8px">🌐 <b>Tüm kanallar (tüm ülkeler):</b></p>
  <div class="kod">https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/tum.m3u</div>
  <div class="dl" style="margin-top:6px"><button class="btn kucuk" id="tumCopy">📋 TÜM kanallar URL kopyala</button></div>
+ <p style="margin-top:8px">⭐ <b>HEPSİ tek link (🇹🇷 canlı + 🎬 film + 📺 dizi, TR dublaj):</b></p>
+ <div class="kod">https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/hepsi.m3u</div>
+ <div class="dl" style="margin-top:6px"><button class="btn kucuk" id="hepsiCopy">📋 HEPSİ URL kopyala</button></div>
  <p style="margin-top:8px" class="bilgi">ℹ "Xtream API" girişinde sunucu=<b>https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main</b> yazan uygulamalar login alır ama kategori listesini statik CDN veremez — o uygulamada <b>"Playlist URL / M3U URL"</b> modunu seç (yukarıdaki get.php linki). Kalıcı tam-API sunucusu istersen sana 1 adımda Cloudflare Worker kurarım.</p>
 </div>
 
@@ -71,6 +74,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
   <a class="btn btn2" id="dlFilm" href="filmler.m3u" download="filmler-liste.m3u">⬇ FİLMLER (🎬)</a>
   <a class="btn btn2" id="dlDizi" href="diziler.m3u" download="diziler-liste.m3u">⬇ DİZİLER (📺)</a>
   <a class="btn btn2" href="get.php" download="yayinlar-liste.m3u">⬇ m3u_plus (TR)</a>
+  <a class="btn" id="dlHepsi" href="hepsi.m3u" download="hepsi-liste.m3u">⬇ HEPSİ (📡🎬📺 tek link)</a>
  </div>
 </div>
 
@@ -102,6 +106,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
+ <p id="yOzet" class="bilgi" style="display:none;text-align:left;max-height:7em;overflow:auto;line-height:1.45"></p>
  <video id="yPlayer" controls playsinline style="display:none"></video>
  <iframe id="yFrame" style="display:none;border:0;height:48vh" allow="autoplay; fullscreen; encrypted-media" referrerpolicy="no-referrer"></iframe>
  <p class="bilgi" id="yNot" style="display:none;text-align:left">ℹ Gömülü sunucu oynamıyorsa (bazıları sayfa içine girmeyi engeller) <b>Tarayıcıda aç</b> butonunu kullan.</p>
@@ -164,7 +169,8 @@ function ciz(){
   var par=k.grup.split(' | ');
   var kaynak=par[0]||'Bilinmeyen kaynak';
   var kat=par.length>1?par.slice(1).join(' › '):k.grup;
-  var orta=(k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>';
+  var orta = k.puan ? ('<small class="kaynak">⭐ '+k.puan+(k.yil?' · '+k.yil:'')+(k.kalite?' · '+k.kalite:'')+'</small>')
+   : ((k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>');
   return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small></div>';
  }).join('')||'<p class="bilgi">Sonuç yok</p>';
  Array.prototype.forEach.call($('izge').querySelectorAll('img.pstr'),function(im){im.onerror=function(){im.style.display='none'}});
@@ -251,6 +257,8 @@ function sunucuCiz(k){
 function ac(i){
  var k=KANALLAR[i];SECMELI=k;
  $('yAd').textContent=k.ad;$('yGrup').textContent='📡 Kaynak: '+(k.grup.split(' | ')[0]||'?')+'  ·  Grup: '+k.grup;
+ var oz=$('yOzet');
+ if(k.ozet){oz.textContent='📖 '+k.ozet;oz.style.display='block'}else{oz.style.display='none'}
  $('yLink').value=k.url;
  sunucuCiz(k);
  oynat(k.url);
@@ -297,6 +305,7 @@ function kop(metin,msj){
 $('kCopy').onclick=function(){kop('Kullanıcı adı: yayin\nŞifre: cekici6703\nBağlantı: 25','🔑 Giriş bilgileri kopyalandı')};
 $('urlCopy').onclick=function(){kop(document.getElementById('geturl').textContent.replace(/&amp;/g,'&'),'📋 Playlist URL kopyalandı')};
 $('tumCopy').onclick=function(){kop('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/tum.m3u','📋 TÜM kanallar URL kopyalandı')};
+$('hepsiCopy').onclick=function(){kop('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/hepsi.m3u','📋 HEPSİ URL kopyalandı (canlı+film+dizi)')};
 /* ---------- kaynaklar ---------- */
 var SITELER=[];
 function kaynakCiz(){
