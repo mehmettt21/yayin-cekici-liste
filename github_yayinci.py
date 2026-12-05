@@ -146,6 +146,26 @@ def _xtream_dosyalari():
     return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login}
 
 
+def _kaynak_durumu():
+    """Her kaynağın kaç yayın indirdiğini çıktılardan sayar."""
+    say = {}
+    for ad in ("tum.json", "ntv.json", "filmler.json", "diziler.json"):
+        try:
+            with open(os.path.join(CIKTI, ad), encoding="utf-8") as f:
+                ks = json.load(f).get("kanallar", [])
+        except Exception:
+            continue
+        for k in ks:
+            src = (k.get("kaynak")
+                   or (k.get("grup") or "").split(" | ")[0]
+                   or "bilinmeyen").strip()
+            say[src] = say.get(src, 0) + 1
+    return {"guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S"),
+            "kaynaklar": [{"site": s, "kanal": n}
+                          for s, n in sorted(say.items(),
+                                             key=lambda x: -x[1])]}
+
+
 def _vod_hazirla():
     """VOD listelerini KULLANICI KURALI'na göre hazırlar:
     - SADECE 'TR Dublaj' grupları kalır (altyazılı/yabancı-dilliler arşive)
@@ -266,6 +286,13 @@ def yayinla():
         print("✔ VOD hazir: TR-dublaj filtre + hepsi.m3u", flush=True)
     except Exception as e:
         print("⚠ VOD hazirlama atlandi:", e, flush=True)
+    try:
+        with open(os.path.join(CIKTI, "kaynak_durum.json"), "w",
+                  encoding="utf-8") as f:
+            json.dump(_kaynak_durumu(), f, ensure_ascii=False)
+        print("✔ kaynak_durum.json yazildi", flush=True)
+    except Exception as e:
+        print("⚠ kaynak_durum atlandi:", e, flush=True)
     gonderilecek = {}
     for yerel, yol in (("yayinlar.m3u", "yayinlar.m3u"),
                        ("yayinlar.json", "yayinlar.json"),
@@ -278,7 +305,8 @@ def yayinla():
                        ("diziler.json", "diziler.json"),
                        ("hd.m3u", "hd.m3u"),
                        ("hd.json", "hd.json"),
-                       ("hepsi.m3u", "hepsi.m3u")):
+                       ("hepsi.m3u", "hepsi.m3u"),
+                       ("kaynak_durum.json", "kaynak_durum.json")):
         p = os.path.join(CIKTI, yerel)
         if os.path.exists(p):
             with open(p, "rb") as f:
