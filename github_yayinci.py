@@ -162,7 +162,9 @@ def yayinla():
     gonderilecek = {}
     for yerel, yol in (("yayinlar.m3u", "yayinlar.m3u"),
                        ("yayinlar.json", "yayinlar.json"),
-                       ("tum.json", "tum.json")):
+                       ("tum.json", "tum.json"),
+                       ("ntv.m3u", "ntv.m3u"),
+                       ("ntv.json", "ntv.json")):
         p = os.path.join(CIKTI, yerel)
         if os.path.exists(p):
             with open(p, "rb") as f:
