@@ -27,6 +27,10 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .kartk small.kaynak{color:var(--vurgu);font-weight:800;font-size:.68rem;margin-top:8px}
 .fav{position:absolute;top:8px;right:8px;border:0;background:none;font-size:1.05rem;color:var(--ikinci);padding:2px}
 .fav.dolu{color:var(--vurgu)}
+.kartk img.pstr{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;margin-bottom:8px;background:#111;display:block}
+#yaprak .pencere{max-width:480px}
+#yPlayer,#yFrame{width:100%;border-radius:10px;background:#000;margin-bottom:10px;display:block;max-height:48vh}
+.suncip{flex:0 0 auto;border-radius:14px}
 .satir{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 2px;border-bottom:1px solid var(--cizgi);font-size:.85rem}
 .satir:last-child{border-bottom:0}
 .satir .ad{word-break:break-all;flex:1}
@@ -64,6 +68,8 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
   <a class="btn" id="dlm3u" href="liste.m3u" download="yayinlar-liste.m3u">⬇ M3U İNDİR (🇹🇷 TR)</a>
   <a class="btn btn2" href="tum.m3u" download="tum-liste.m3u">⬇ TÜMÜ (🌍)</a>
   <a class="btn btn2" id="dlNtv" href="ntv.m3u" download="ntvstream-liste.m3u">⬇ NTVSTREAM (📡)</a>
+  <a class="btn btn2" id="dlFilm" href="filmler.m3u" download="filmler-liste.m3u">⬇ FİLMLER (🎬)</a>
+  <a class="btn btn2" id="dlDizi" href="diziler.m3u" download="diziler-liste.m3u">⬇ DİZİLER (📺)</a>
   <a class="btn btn2" href="get.php" download="yayinlar-liste.m3u">⬇ m3u_plus (TR)</a>
  </div>
 </div>
@@ -88,15 +94,21 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
  <button class="cip" id="mTum">🌍 Tümü</button>
  <button class="cip" id="mNtv">📡 NTVSTREAM</button>
+ <button class="cip" id="mFilm">🎬 Filmler</button>
+ <button class="cip" id="mDizi">📺 Diziler</button>
 </div>
 <div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
 <div class="izge" id="izge" style="max-width:860px"></div>
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
+ <video id="yPlayer" controls playsinline style="display:none"></video>
+ <iframe id="yFrame" style="display:none;border:0;height:48vh" allow="autoplay; fullscreen; encrypted-media" referrerpolicy="no-referrer"></iframe>
+ <p class="bilgi" id="yNot" style="display:none;text-align:left">ℹ Gömülü sunucu oynamıyorsa (bazıları sayfa içine girmeyi engeller) <b>Tarayıcıda aç</b> butonunu kullan.</p>
+ <div id="ySunucular" style="display:none;flex-wrap:wrap;gap:6px;margin-bottom:10px"></div>
  <input id="yLink" readonly>
  <button class="btn" id="yKopyala">📋 Linki Kopyala</button>
- <button class="btn btn2" id="yDene">▶ Bu tarayıcıda dene</button>
+ <button class="btn btn2" id="yDene">▶ Tarayıcıda aç</button>
  <button class="btn btn2" id="yKapat">Kapat</button>
 </div></div>
 <div id="tokmodal" style="position:fixed;inset:0;background:#000000e6;display:none;align-items:center;justify-content:center;z-index:70;padding:24px">
@@ -152,8 +164,10 @@ function ciz(){
   var par=k.grup.split(' | ');
   var kaynak=par[0]||'Bilinmeyen kaynak';
   var kat=par.length>1?par.slice(1).join(' › '):k.grup;
-  return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button><b>'+k.ad+'</b><small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small><small>'+kat.replace(/</g,'&lt;')+'</small></div>';
+  var orta=(k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>';
+  return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small></div>';
  }).join('')||'<p class="bilgi">Sonuç yok</p>';
+ Array.prototype.forEach.call($('izge').querySelectorAll('img.pstr'),function(im){im.onerror=function(){im.style.display='none'}});
  Array.prototype.forEach.call($('izge').children,function(el){
   el.onclick=function(e){
    var f=e.target&&e.target.dataset&&e.target.dataset.f;
@@ -179,10 +193,67 @@ function cipsCiz(){
  });
 }
 var SECMELI=null;
+/* ---------- medya player (tüm formatlar) ---------- */
+var HL=null,DASH=null;
+function oynatDur(){
+ try{var v=$('yPlayer');v.pause();v.removeAttribute('src');v.load()}catch(e){}
+ $('yFrame').src='about:blank';
+ if(HL){try{HL.destroy()}catch(e){}HL=null}
+}
+function scr(u,cb){
+ var s=document.createElement('script');s.src=u;s.onload=cb;s.onerror=cb;document.head.appendChild(s)
+}
+function medyaTuru(u){
+ var alt=String(u||'').toLowerCase();
+ if(/dood|voe\.|supervideo|filemoon|vidsonic|veev\.|mixdrop|mdy48|md3b0|m1xdrop|miixdrop|d000d|vidply|myvidplay|playmogo|myplyvid|dooodster|ds2video|doply|vide0\.net|poophq|doods\.to|vidsonic|ntv\.cx\/embed|\/embed(\?|$)/.test(alt))return 'embed';
+ if(/\.mpd(\?|$)/.test(alt))return 'dash';
+ if(/\.m3u8(\?|$)/.test(alt)||alt.indexOf('m3u8')>-1||/\/manifest(\?|$)/.test(alt))return 'hls';
+ return 'dosya'
+}
+function oynat(u){
+ oynatDur();
+ var v=$('yPlayer'),f=$('yFrame'),tur=medyaTuru(u);
+ if(tur==='embed'){
+  v.style.display='none';f.style.display='block';f.src=u;$('yNot').style.display='block';return
+ }
+ $('yNot').style.display='none';f.style.display='none';f.src='about:blank';v.style.display='block';
+ if(tur==='dash'){
+  if(window.dashjs){DASH=dashjs.MediaPlayer().create();DASH.initialize(v,u)}
+  else scr('https://cdn.jsdelivr.net/npm/dashjs@4.7.4/dist/dashjs.min.js',function(){
+   if(window.dashjs){DASH=dashjs.MediaPlayer().create();DASH.initialize(v,u)}else{v.src=u}
+  });
+  return
+ }
+ if(tur==='hls'){
+  if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=u;v.play().catch(function(){}) ;return}
+  scr('https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js',function(){
+   if(window.Hls&&Hls.isSupported()){HL=new Hls({maxBufferLength:20});HL.loadSource(u);HL.attachMedia(v);v.play().catch(function(){})}
+   else{v.src=u}
+  });
+  return
+ }
+ v.src=u;
+ var yeniden=function(){if(!HL&&window.Hls&&Hls.isSupported()){HL=new Hls();HL.loadSource(u);HL.attachMedia(v)}};
+ v.onerror=yeniden;
+ v.play().catch(function(){scr('https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js',yeniden)})
+}
+function sunucuCiz(k){
+ var sb=$('ySunucular'),sun=k.sunucular||[];
+ if(sun.length>0){
+  sb.innerHTML=sun.map(function(s,idx){
+   var dil=(s.diller&&s.diller.length)?(' · 🔊 '+s.diller.join('/').toUpperCase()):'';
+   return '<button class="cip suncip" data-su="'+idx+'" style="padding:6px 10px;font-size:.66rem">'+String(s.ad||'Server').replace(/</g,'&lt;')+(s.kalite?' · '+s.kalite:'')+dil+'</button>'
+  }).join('');
+  sb.style.display='flex';
+  Array.prototype.forEach.call(sb.children,function(b){b.onclick=function(){oynat(sun[+b.dataset.su].url)}})
+ } else { sb.innerHTML=''; sb.style.display='none' }
+}
 function ac(i){
  var k=KANALLAR[i];SECMELI=k;
  $('yAd').textContent=k.ad;$('yGrup').textContent='📡 Kaynak: '+(k.grup.split(' | ')[0]||'?')+'  ·  Grup: '+k.grup;
  $('yLink').value=k.url;
+ sunucuCiz(k);
+ oynat(k.url);
  $('yaprak').style.display='flex';
 }
 $('yKopyala').onclick=function(){
@@ -191,28 +262,33 @@ $('yKopyala').onclick=function(){
  else{$('yLink').select();try{document.execCommand('copy');toast('📋 Kopyalandı')}catch(e){}}
 };
 $('yDene').onclick=function(){window.open($('yLink').value,'_blank')};
-$('yKapat').onclick=function(){$('yaprak').style.display='none'};
+$('yKapat').onclick=function(){oynatDur();$('yaprak').style.display='none'};
 $('ara').oninput=ciz;
 /* ---------- modlar ---------- */
 function yukle(){
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
- KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(MOD==='tr'?' (TR)':(MOD==='ntv'?' (📡 NTVSTREAM — kanallar ntv.cx oynatıcısında açılır)':' (TÜM ülkeler)'));
+ var etik={tr:' (TR)',tum:' (TÜM ülkeler)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)'};
+ KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
  GRUP='';cipsCiz();ciz();
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
+var MODLAR={tr:{j:'yayinlar.json',m:'liste.m3u',d:'⬇ M3U İNDİR (🇹🇷 TR)'},
+ tum:{j:'tum.json',m:'tum.m3u',d:'⬇ M3U İNDİR (🌍 TÜMÜ)'},
+ ntv:{j:'ntv.json',m:'ntv.m3u',d:'⬇ M3U İNDİR (📡 NTVSTREAM)'},
+ film:{j:'filmler.json',m:'filmler.m3u',d:'⬇ M3U İNDİR (🎬 FİLMLER)'},
+ dizi:{j:'diziler.json',m:'diziler.m3u',d:'⬇ M3U İNDİR (📺 DİZİLER)'}};
 function modDegistir(m){
- MOD=m;JSONAD=(m==='tr')?'yayinlar.json':((m==='ntv')?'ntv.json':'tum.json');
- $('mTr').classList.toggle('aktif',m==='tr');
- $('mTum').classList.toggle('aktif',m==='tum');
- $('mNtv').classList.toggle('aktif',m==='ntv');
- var dl=$('dlm3u');
- if(m==='ntv'){dl.href='ntv.m3u';dl.textContent='⬇ M3U İNDİR (📡 NTVSTREAM)';}
- else{dl.href=(m==='tr')?'liste.m3u':'tum.m3u';dl.textContent=(m==='tr')?'⬇ M3U İNDİR (🇹🇷 TR)':'⬇ M3U İNDİR (🌍 TÜMÜ)';}
+ MOD=m;JSONAD=MODLAR[m].j;
+ var kim={tr:'mTr',tum:'mTum',ntv:'mNtv',film:'mFilm',dizi:'mDizi'}[m];
+ ['mTr','mTum','mNtv','mFilm','mDizi'].forEach(function(id){$(id).classList.toggle('aktif',id===kim)});
+ var dl=$('dlm3u');dl.href=MODLAR[m].m;dl.textContent=MODLAR[m].d;
  yukle();
 }
 $('mTr').onclick=function(){modDegistir('tr')};
 $('mTum').onclick=function(){modDegistir('tum')};
 $('mNtv').onclick=function(){modDegistir('ntv')};
+$('mFilm').onclick=function(){modDegistir('film')};
+$('mDizi').onclick=function(){modDegistir('dizi')};
 /* ---------- kopyalama ---------- */
 function kop(metin,msj){
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(metin).then(function(){toast(msj)})}
