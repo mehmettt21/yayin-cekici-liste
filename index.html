@@ -103,6 +103,8 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 </div>
 <div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
 <div class="cips" id="cipsyil" style="max-width:860px;margin:0 auto"></div>
+<div class="cips" id="kaynakcips" style="max-width:860px;margin:0 auto"></div>
+<h2 id="kaynakBaslik" style="display:none;max-width:860px;margin:18px auto 10px;font-size:1.05rem;text-align:center"></h2>
 <div class="izge" id="izge" style="max-width:860px"></div>
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 <div id="yaprak"><div class="pencere">
@@ -164,12 +166,17 @@ function ciz(){
   if(GRUP&&k.grup!==GRUP)return;
   if(a&&(k.ad||'').toLocaleLowerCase('tr').indexOf(a)<0)return;
   if(YIL&&String(k.yil||'')!==YIL)return;
+  if(KAYNAK&&kayn(k)!==KAYNAK)return;
   GORUNEN.push(i);
  });
+ if(KAYNAK){
+  $('kaynakBaslik').textContent='📡 '+KAYNAK+' — '+GORUNEN.length+' içerik';
+  $('kaynakBaslik').style.display='block';
+ } else $('kaynakBaslik').style.display='none';
  $('izge').innerHTML=GORUNEN.map(function(i){
   var k=KANALLAR[i];
   var par=k.grup.split(' | ');
-  var kaynak=par[0]||'Bilinmeyen kaynak';
+  var kaynak=kayn(k);
   var kat=par.length>1?par.slice(1).join(' › '):k.grup;
   var orta = k.puan ? ('<small class="kaynak">⭐ '+k.puan+(k.yil?' · '+k.yil:'')+(k.kalite?' · '+k.kalite:'')+'</small>')
    : ((k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>');
@@ -197,10 +204,28 @@ function cipsCiz(){
   return '<button class="cip'+(akt?' aktif':'')+'" data-g="'+i+'">'+o[1].replace(/</g,'&lt;')+'</button>';
  }).join('');
  Array.prototype.forEach.call($('cips').children,function(c){
-  c.onclick=function(){var o=liste[+c.dataset.g];GRUP=o[0];YIL='';cipsCiz();cipsYil();ciz();window.scrollTo(0,0)};
+  c.onclick=function(){var o=liste[+c.dataset.g];GRUP=o[0];YIL='';KAYNAK='';cipsCiz();cipsYil();cipsKaynak();ciz();window.scrollTo(0,0)};
  });
 }
 var YIL='';
+var KAYNAK='';
+function kayn(k){return k.kaynak||String(k.grup||'').split(' | ')[0]||'Bilinmeyen kaynak'}
+function cipsKaynak(){
+ var sb=$('kaynakcips');if(!sb)return;
+ var say={};
+ KANALLAR.forEach(function(k){var s=kayn(k);say[s]=(say[s]||0)+1});
+ var src=Object.keys(say).sort(function(a,b){return say[b]-say[a]});
+ if(src.length<2){sb.innerHTML='';return}
+ var liste=[['','📥 Kaynak']];
+ src.forEach(function(s){liste.push([s,s.replace(/</g,'&lt;')+' ('+say[s]+')'])});
+ sb.innerHTML=liste.map(function(o,i){
+  var akt=(o[0]===''&&!KAYNAK)||(o[0]!==''&&KAYNAK===o[0]);
+  return '<button class="cip'+(akt?' aktif':'')+'" data-k="'+i+'">'+o[1]+'</button>';
+ }).join('');
+ Array.prototype.forEach.call(sb.children,function(c){
+  c.onclick=function(){var o=liste[+c.dataset.k];KAYNAK=o[0];cipsKaynak();ciz();window.scrollTo(0,0)};
+ });
+}
 function cipsYil(){
  var sb=$('cipsyil');if(!sb)return;
  if(MOD!=='film'&&MOD!=='dizi'){sb.innerHTML='';return}
@@ -276,7 +301,7 @@ function sunucuCiz(k){
 }
 function ac(i){
  var k=KANALLAR[i];SECMELI=k;
- $('yAd').textContent=k.ad;$('yGrup').textContent='📡 Kaynak: '+(k.grup.split(' | ')[0]||'?')+'  ·  Grup: '+k.grup;
+ $('yAd').textContent=k.ad;$('yGrup').textContent='📡 Kaynak: '+kayn(k)+'  ·  Grup: '+k.grup;
  var oz=$('yOzet');
  if(k.ozet){oz.textContent='📖 '+k.ozet;oz.style.display='block'}else{oz.style.display='none'}
  $('yLink').value=k.url;
@@ -297,7 +322,7 @@ function yukle(){
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
  var etik={tr:' (TR)',tum:' (TÜM ülkeler)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)'};
  KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
- GRUP='';YIL='';cipsCiz();cipsYil();ciz();
+ GRUP='';YIL='';KAYNAK='';cipsCiz();cipsYil();cipsKaynak();ciz();
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
 var MODLAR={tr:{j:'yayinlar.json',m:'liste.m3u',d:'⬇ M3U İNDİR (🇹🇷 TR)'},
