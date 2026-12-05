@@ -145,7 +145,7 @@ def ntv_tur(url):
     import ntv_fetcher
     kaynak_ekle(url)
     print("📡 NTVSTREAM özel turu:", url, flush=True)
-    ent, rapor = ntv_fetcher.cek(log=print, ROOT=ROOT)
+    ent, rapor = ntv_fetcher.cek(log=print)
     ntv_fetcher.yaz_cikti(ROOT, ent)
     print("✔ ntv.m3u + ntv.json hazır —", len(ent), "kanal", flush=True)
 
@@ -237,7 +237,7 @@ def tam_tur():
     ent, rapor = tar.tara()
     if ntv_siteler:
         import ntv_fetcher
-        nent, nrap = ntv_fetcher.cek(log=log, ROOT=ROOT)
+        nent, nrap = ntv_fetcher.cek(log=log)
         ent = ent + nent
         rapor = rapor + nrap
         ntv_fetcher.yaz_cikti(ROOT, nent)
