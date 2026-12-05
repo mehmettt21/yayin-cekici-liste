@@ -102,6 +102,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <button class="cip" id="mDizi">📺 Diziler</button>
 </div>
 <div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
+<div class="cips" id="cipsyil" style="max-width:860px;margin:0 auto"></div>
 <div class="izge" id="izge" style="max-width:860px"></div>
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 <div id="yaprak"><div class="pencere">
@@ -162,6 +163,7 @@ function ciz(){
  KANALLAR.forEach(function(k,i){
   if(GRUP&&k.grup!==GRUP)return;
   if(a&&(k.ad||'').toLocaleLowerCase('tr').indexOf(a)<0)return;
+  if(YIL&&String(k.yil||'')!==YIL)return;
   GORUNEN.push(i);
  });
  $('izge').innerHTML=GORUNEN.map(function(i){
@@ -195,7 +197,25 @@ function cipsCiz(){
   return '<button class="cip'+(akt?' aktif':'')+'" data-g="'+i+'">'+o[1].replace(/</g,'&lt;')+'</button>';
  }).join('');
  Array.prototype.forEach.call($('cips').children,function(c){
-  c.onclick=function(){var o=liste[+c.dataset.g];GRUP=o[0];cipsCiz();ciz();window.scrollTo(0,0)};
+  c.onclick=function(){var o=liste[+c.dataset.g];GRUP=o[0];YIL='';cipsCiz();cipsYil();ciz();window.scrollTo(0,0)};
+ });
+}
+var YIL='';
+function cipsYil(){
+ var sb=$('cipsyil');if(!sb)return;
+ if(MOD!=='film'&&MOD!=='dizi'){sb.innerHTML='';return}
+ var say={};
+ KANALLAR.forEach(function(k){var y=String(k.yil||'');if(y&&/^\d{4}$/.test(y))say[y]=(say[y]||0)+1});
+ var yil=Object.keys(say).sort(function(a,b){return b-a});
+ if(yil.length<2){sb.innerHTML='';return}
+ var liste=[['','📅 Yıl']];
+ yil.forEach(function(y){liste.push([y,y+' ('+say[y]+')'])});
+ sb.innerHTML=liste.map(function(o,i){
+  var akt=(o[0]===''&&!YIL)||(o[0]!==''&&YIL===o[0]);
+  return '<button class="cip'+(akt?' aktif':'')+'" data-y="'+i+'">'+o[1]+'</button>';
+ }).join('');
+ Array.prototype.forEach.call(sb.children,function(c){
+  c.onclick=function(){var o=liste[+c.dataset.y];YIL=o[0];cipsYil();ciz();window.scrollTo(0,0)};
  });
 }
 var SECMELI=null;
@@ -277,7 +297,7 @@ function yukle(){
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
  var etik={tr:' (TR)',tum:' (TÜM ülkeler)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)'};
  KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
- GRUP='';cipsCiz();ciz();
+ GRUP='';YIL='';cipsCiz();cipsYil();ciz();
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
 var MODLAR={tr:{j:'yayinlar.json',m:'liste.m3u',d:'⬇ M3U İNDİR (🇹🇷 TR)'},
