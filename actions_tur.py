@@ -192,6 +192,11 @@ def tam_tur():
         ent = ent + nent
         rapor = rapor + nrap
         ntv_fetcher.yaz_cikti(ROOT, nent)
+    try:
+        import vod_fetcher
+        vod_fetcher.cek(ROOT, log=log)
+    except Exception as e:
+        print("⚠ VOD turu atlandı:", e, flush=True)
     if not ent:
         print("✗✗ TARAMA 0 KANAL DÖNDÜRDÜ — çıktılar ESKİ SÜRÜMDE BIRAKILDI.",
               flush=True)
