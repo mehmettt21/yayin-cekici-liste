@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-05T11:14:23",
-  "toplam": 1475,
+  "olusturma": "2026-12-05T11:27:20",
+  "toplam": 1474,
   "gruplar": {
     "geil.to | GEIL.TO Live TV | Turkey": 179,
     "92.5.19.59:1907 | TR | ULUSAL 4K • RAW": 15,
@@ -8,12 +8,12 @@
     "92.5.19.59:1907 | TR | HABER": 55,
     "92.5.19.59:1907 | TR | BELGESEL": 33,
     "92.5.19.59:1907 | TR | BEIN SPORTS": 35,
-    "92.5.19.59:1907 | TR | BEIN SPORTS FEED": 10,
+    "92.5.19.59:1907 | TR | BEIN SPORTS FEED": 9,
     "92.5.19.59:1907 | TR | S SPORT": 24,
     "92.5.19.59:1907 | TR | TABII SPOR": 22,
     "92.5.19.59:1907 | TR | EXXEN SPOR": 23,
-    "92.5.19.59:1907 | TR | TIVIBU SPOR": 20,
-    "92.5.19.59:1907 | TR | SPOR SMART": 10,
+    "92.5.19.59:1907 | TR | TIVIBU SPOR": 19,
+    "92.5.19.59:1907 | TR | SPOR SMART": 11,
     "92.5.19.59:1907 | TR | SPOR KANALLARI": 43,
     "tvvoo.stremio-italia.eu | TvVoo   ElfHosted | Sport": 142,
     "tvvoo.stremio-italia.eu | TvVoo   ElfHosted": 723,
@@ -26,12 +26,12 @@
     {
       "site": "https://geil.to",
       "yontem": "mHub eklenti (manifest)",
-      "kanal": 998
+      "kanal": 1000
     },
     {
       "site": "http://92.5.19.59:1907",
       "yontem": "Doğrudan M3U listesi",
-      "kanal": 312
+      "kanal": 311
     },
     {
       "site": "https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json",
@@ -41,1078 +41,1078 @@
   ],
   "kanallar": [
     {
+      "ad": "⚜ ⚜ NETFLIX MOVIES ⚜ ⚜ (1)",
+      "grup": "geil.to | GEIL.TO Live TV | Turkey",
+      "tvg": "NetflixMovies.tr",
+      "url": "http://31.43.191.202:8008/sunshine/zVLrMkhAUs_KNYPOBjveZ6a9787POEfpm3LKav8SWYR-LtBA_vJlRaQ5DW-D2mHmffYV-5s694ZVt7ClUA0mVL8TZoHtYW-yGCm9w_2SbfU9UH5twsswaVOrPVFDF62zPF9DBNhcft39vlUq2U_50uk5p90Hth3gs1TBXvDJC6rUYFABwBPlt4rbiNcXEwJlPiIqqpo6WKyhxw6-NF42k218Z1inoD4H176ZWZ9cU57xb-9V9REKYtqzSC3wb67d/hls/index.m3u8"
+    },
+    {
       "ad": "24 (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "24.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/39sWe5DrYurw8KeqCQvy9zSpzEmnX-tOfRsgWywPhAjkdsUdQM1ExRxwdx_Hs-to0_YCmv-_c6ZZZjzoj_Pi-p1gy4ahsi2DFxtCpd6fLKmorYZYVKUfSlSGfv63G4PxdoVaACz0kEZ52Q0_C8CeCczlN_w2H7lCaI9uMCAKi0XOUkIwEV_-O697zB4MiC0TSEfnBjfhs0R-2vdlvcpJJNxaTZt-fJZLQIeVqwu-M2iuvEUOqq7guvN4mYCQm8O3/hls/index.m3u8"
-    },
-    {
-      "ad": "24 HABER HD+ SD (1)",
-      "grup": "geil.to | GEIL.TO Live TV | Turkey",
-      "tvg": "24Haber.tr",
-      "url": "http://31.43.191.140:8008/sunshine/OfqrF516HVbFd6cztrDpdV1M2BOUFmizCSJ5rEwEQ8TeZyqJ1QtRvjTOmSpqVAf4hvutVaXmt53nnFD8tCJ2nnGFvwVyDO852MVgHw1WCDr0gqbmmvcXNUiefajPptyBJywFEJFipTbWGuTDVZyuTF6hUZxy4VUCNlUWTq_53jyj-34o-aLX4KlMEEZkBIE8uLilcoNlnDp9TfmgNCpqdO1DUwsERiYiquTJThqs0XjIxvRKsx6PwNO7AhBsI1GC/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WBV_gEOHmiA3aXh6syNA44Bm-jXiAMtUdG4uiS0TTtW9JqAwpsRrIOPG_MWy-y7MBZVm9uzf4wdEemdZXHt7jDbt5wHrQW0bdyqKXmfF1DuNbKnAuh85DvLKuHWllS_cp29u3_NgYXj26VYzoQGZVkNLZbK62frfvaYTYbmbdeMYc1dXyP9UumO-6ub6lD-wkpIFdsfXnIrgVx508H7ZhpFKSQfc-Unzlo7_43ARC0lmfZD5Tacbi8JRc83dJBbg/hls/index.m3u8"
     },
     {
       "ad": "24 KITCHEN (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "24Kitchen.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mmGhc3x_AyNwqTbvl0LbsEKLGK4HYYiMquol9XYBxIhyNoIc0v8g2bh3ogy0WhoK66TeK-z8aX6zbbGzMv-APnT4sfkKYXTJbTGli6Bq6TaWtqxyeXBKTCL6uNUiig18M7fN0spWHWIgkdwJuTRuxmP3fQwLcRrH7to5eDv18MdAt0mCBH6fZrmCoLHQXEpDY5zSy-YPCn6eRDJpCkPELWRr3_dmsuTr1LdAf_Cklf6iH64A7sddsA7W-2NMzArP/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/O22cTn8pDDumAlQSFTRzuWcJ7dOP-T9RSx3aYEmMG6Dxidciaq1u7tE6xC8cV8SU8bCks08hF2pCsbRUffFQJOj4ZAqRSXWEQTb6Qi546WQcfAQVXVwkKZC8T3qG6xEprYLCrtO6ySzP_lqWCC8136HTKFf4GOr_RQuYv9tb4Y4gW0XZq1eSB85vWDOhfjnlDPkvSxtGxGnxPvpNRv4DjeQvyUset-imD_fYBnyt1icD1bdqMnJqVDSd5h-ONa7R/hls/index.m3u8"
     },
     {
       "ad": "24 KITCHEN (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "24Kitchen.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-JiH19wDvZnHOEkx9aadeKMJuUsf1K-llmwEIaxJ9ESKdPFWD5qNhR-xIRctK4ontghF_JnVCv2FtyWG_ybSrwmU-3PlhkMs13F0hExBXA9gK230CSeOoUewOfgBmCp4PuYwzmFwG5kTcpccC7Vjp6r_uKILWbwqa45j8q3cQi4sPpoaHem1IwkkgzPaRdXtw9mJzCK78Jj1n0TFyoiOYhsuFWqmdbeju0jHh1VfAqeOvLqIbfHPGydj9uZKzF-W/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PRNusqD3oq3HNuyx0fHwgGRWBDJhG19Y6DobknrItYXlTfBpPlCnJxu5L2TMNE0hkT6XeBsjBy_Kxboz-9PJ4dTJiCk0Jpgn1W5Lu6K09iiFH-2guDDMU5AbheSKLGIxvwqcmXc-ma0qSdpw0mZnOaXNWUKmD5Tb6JstxkcNP3hHxdBYXm1PJgmQ1NtHG40QU2CL-oS0Wx6ALf6QcMuhmHwcdeDVJvioq9NmewNNxqK4jZpjUAhGwY_UUSgEJGc-/hls/index.m3u8"
     },
     {
       "ad": "24 KITCHEN HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "24Kitchen.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/i8y2yfAHnlv33FzECHM26Qcal3qz9xpElBbFeDGN2dtfghn9xCsSzKm-p12dkm7O4ME-Y_xMgGp6ZQsewlegap82ZzVMU-dFiyzBD-MNLVLx67spR7k5gTEpbhaNxVTj5y3DCtAUTCyq3oJg5Wh7Ut4QOv6aoVMZkUH9WYAgUdfsTbg0xex8wBHMRzHPw78JOBaFdf1tzKmbB318PmyKtFnPKYrEjsQgR9-a05h_ZFaKoHbfRtr4Uv-iUu9PbCAi/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cIOqLutb7uccEkwQUYot9ws7agkbxJN_6UcrtfEPrBWN5V16JUgWHL367dnSbp5BMQSLNXy3ZhQl2W-8wzDtYN63gRBxI6vZgvbzOauBC-EcPaXYJXbaPMMIdb5JHDxvMLagfRQInxvbFClW75-gieNQub_XHdvNy0SDHHx4eEaxqFz8Yj6q48Op34vRgU-VtO4ecbAq_tOC0uFnQMHMbrrKyJWy7AvFlCZn3bsv-ynDtZldjeLLJO0X9MtFRbAA/hls/index.m3u8"
+    },
+    {
+      "ad": "24 RAW (1)",
+      "grup": "geil.to | GEIL.TO Live TV | Turkey",
+      "tvg": "24Raw.tr",
+      "url": "http://31.43.191.202:8008/sunshine/oIIbiMRlbo0whMn5tNK_278PPmn_uAUEgDqbImnccOyQzYhoYfbVKcsbYllYUJzbmYZa0_ueQjOmnREWK2VGNUjxWwItl0G_H7vJENrxgA572nwPdLOxwvxEPNG__RW5hczImV2eV_9wZW2PaLfSsrbb4y5H96PiHJ8nCzPk_r5F4UKkYVXD6ppEyCd6X_1sNC8Za83JHSDrq9NSV3o1cckwFe9a4z1GPyAq2YfG4jWCOy2fpCtJQaCkWmnxEUNE/hls/index.m3u8"
     },
     {
       "ad": "24 TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "24TV.tr",
-      "url": "http://109.205.187.150:8008/sunshine/l0lSmnl5cE3pSFcHzA341uaEca87WJYyqMB5KYhZpghjUyBByk5i5FnEAVDm-U35Pu-m5zaMXamXe1sxqcAFDfAoT1CY5C8UzveAxlN-Vlab6fRdpnd-wN9lubgq4oJ-118V2zgR86uCqqS_GWMzAuq6ND8pKoTHY2Bx61gpc9mNXJzrFd2vbcoga8iQNvx0MesUegeUJSqdkFso2Cz88XKxDFuanbd4z-cOoGdCQ82bjxl5r9IA6tQ-y1km4Sqa/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/SjUsNxY-WNuRtaJ0Era2KmmeLCPIW4s2mAGq9lc3qX6nrZyTr4jpw3oqRaGrHkS-Doq0Knhlso1IdeA2jAtPr60lIbCIH0fxCjk1LONlUNiQ5-G3s5V1GZHq3qAKcLfXRzln8Hp_FNsSHCqLaAdg_naz59h_yLPrifMrRAW-wQco2dd4T83jYFuhXpovykgHW1__7vZP_OjJTfZZcmhJnC2rLyQabMQ1fyXLaUQoFEIHnQzT2P77XbP1IT32OIB3/hls/index.m3u8"
     },
     {
       "ad": "360 (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "360.tr",
-      "url": "http://31.43.191.140:8008/sunshine/i4MI3Wj_z-ihx8YcTI1nGjNUHaFzUaGoYZ4TyM9ZvKoATn6BWJ2huwjKJDXZb_16lV5jyBWgUIPsGzKoc_h1ogIzzUNB1OhFg-dloAJAQlZ6UrDesoOiO6lA7sLOxNBoELk9oelUemz3DvxMgqiLjrTp4ZtqvEU4mbp07NxPXXQ_23V0aL8mUBFQ2LNaexen589wafkVI4dohZKLT-84B8s6iJoVHV8mqs4KQh3lWS9yyhbKuG9nl1h9NBs9KXhm/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/BeoeBVBOWhmxI2Wwj8x0Qtqek6CUSkz4MSedy3DqQp843ek3sarSaSnBk2oW5BGdl1EjifiU6FfiUqL8DUrV7QDQpmqFWWYpdtaB-vGpXJ_YoQPZi23BDYq51KZIEYEaLWLu3vaoEqbxDv79kIGwm0-lDfO4fw0wNU9Yc0lZku2D4RblMnFzlYjzp9icWzir4TD8uB9NceEIBNduhSd7es43Er7TjIpDGGSO9Kfu_uQ256p3k8tYPme1WtZavzlb/hls/index.m3u8"
     },
     {
       "ad": "360 (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "360.tr",
-      "url": "http://185.244.37.56:8008/sunshine/kFEJRre_HhDjqdhjcSMc_iXOGhr-aBJUWd1YxepJALA8lQbYgGmIZDZ0dP9d0_yprt3fqXwVPTHcjiaZjPiQnf98ajf-lrpCWAQYieDj_EsnDspn01YVJe7-4N5hPuMi5pTmRWyil6spxcqwjS-79HhyFZVb8xJbAJJwwb8jz_mjtz2xacGPxpZ_oMa9a0IPIqld4B4tEmFAVHKjjSMN3CXcn4aJ05ALEk7bgUOzw-T5mQ6Wc6AJWMv29GQWRG-i/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/nEBfwNqG-eMB9od6TzwLjVkj5NrEaoO72ndNNsHoRHC3kkIaTSlRgi2Tag4TCvjYcGwBcwN0VO81NGmj_3T07OzJVBqJS7tHSEQ36YuVdIHyAtuOGlUklI1uRHwDEMcD7VCJ_gxFu34YPWwhwGnO3H-tp0c3uuW0SCNSbMg-9t8dhnCT0kZbJ1jg45V1SGpY6s8e_NFIMB-kEW_GZlj1ef-hNZTwCB3Mc0JdrpBiiUXWFL3SkJ4ZjkVahr615CfB/hls/index.m3u8"
     },
     {
       "ad": "360 PLUS (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "360Plus.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/h_TZl4qV6h0MCJHbC-J5iDLIXwiFnG06thd95TLasTeXa0eiGs8yVeNWJUvpTOaQ47tjGK2nYqGpBwvtBFxB-5FLn_EyS10txUfZKXaHlgaw1DtpTNU56ZLjDqBWxKt9GIaIwby7e1A9Wwv4mG2KAA1AmMd_fk0AhFYHuQq6c8jyyyLKSo8fdUsyBMLODpc6c7J2nw8Xx4-u3ehbdPgVA3QuYn-UIgfMtPIQkkt0lAvQ7vin84OF20JbKcgDtSEa/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lfSFJxE3dad5bNSeztYmik-I5WwvIrCFq2gK94t6W59kBDMVSZzwcusTFdbHZlLeO7lcx1uIcjKvfj1uyBnG284rRjzUDdeLMNi_3jVPuV1SfZmpLqGMmv4Cfy1BDd3oEL9GznGteGMu3K5JLlzZ_DZ6kjnhpJ9cWPz7_oReWD4C0NoA9-zAxEnf6KPUhoHifoubgpVL9Q8huxgKjY_iv4Bgew116YwXI-yfPeAVgJ9HGB6yqWMDihy2MXowPq91/hls/index.m3u8"
     },
     {
       "ad": "360 RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "360.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fnfqyc3lS2VfxYsngKvz6NNFEpelW5XrRMvabZrDb0Lc5Sa8Pau4QpZwKGBQ5qar1luMHRmRKQDHwveG6t10jkk3J_wZsN0DXNK6mDTs5DqrgsCummY7m4RVS_7elnmlJSJpherYv8ik2MgSq62VXLs72jl_qITj2Za-Lc1UgydjAgD8ryyQVQJy3u5cYEGsThTK7JmrDEeVLI_MPYljAkG3sAihnFo2zhmDpQtahXUcq4VDe9cRuhC6QFxM7lBP/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KJCnnhPW6Y9s5VBOVBg_hPJ1UVN3XDWPP7CvmoPaAqvNV-ze7a2DC676byJ7SB4L1gjhK4PTZaoSeb-znijIRQELfR5cgR6QYb8AU8Eip9l0NxKIbQO5KvXG-uQFh-KWGAQqWFhX7euhND8Mhp6Z3t0q5kLj7T5pTj_jLYV74jqogsoHOF-LB9UnOR6N69M4fNilfbs23U7DnWkfERlZ-ndxMFP4G0ryw4wea9gSGTuVLhZeR-zmueDXH7qgS8ve/hls/index.m3u8"
     },
     {
       "ad": "4K TR: 24 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Tr24.tr",
-      "url": "http://109.205.187.150:8008/sunshine/7KGVhFJwDQq7qXNS-T5WytgAkGKJPxS8izH6AFU-DcjY0EHA8MbLaTyLvdMUWYVbJLjklprrlJQkNfj6fk00qd5Hkx1PScuGQwq-j2Loga-zotM4yj0w6ve7D7MkkrGxLuw7chvsYHmVmBGTnpnL0iSGubotdCL5zNofrOdI5lcEUo6veKExOq0ejd68sbH-bdJqSySshGXRkJsPmq8vIKRBzr5AT0ffXuywpikCf34YJhFTYwAykPJ71wLblQUn/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/tYQRMJm8-Yn8iuxJucj-LY8eYRXyer2LIOBPIYQB3MJb14hBpb-fEgp-m-bWH38hZuM4f0cK1s7fjQYBaq-Wn0T5cSeCPkLkz6F1-248QF09lGL-G5lSdn3whX4yyd56SXJ2cl_1J9a_DgmTQXvwXlcTyN7hnj5HDH981GFR8UGUFU6CLIGLySfC2xYgbNbVNxEqz4kUCZOjpvuZ-cQGRVp2h2eOqxPHbudOYi8OXaCxy1snprMywLYZhI0kxFO2/hls/index.m3u8"
     },
     {
       "ad": "4K TR: 360 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Tr360.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RqoJrSO-gIdEsSJyQsJXegJ1KcgStYd92ZowCZNLnXMGpP2yA5MDyMCMt8mdNCLL8X4Hn_S1BCq5W8P3nMVAhUHEQtKVsRmZOKgAlosHJvPU9SqAGQxwSKEXlPG6Wf5jiDedgoDPxLD6hUG3GictYNcOZ9jFavQMLwrdqRcWjOzDc8O6Rw7LCSxUAOGiothLTSMo6EHW_TbMnQfPRwpCLA87wnLaJT0lGx197rWb93N6nxvbLHOx2qqDt1HHi39G/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cNJflROyPMGhFAShQQfx_Ko0yfYblzIsx-uHIwltI0i31WJ1dgBZ3fMrIv28Nn_E1wQo76I-jraScKb5LsK4LcQTgDc3KteYOTRZinOE0aYr_sCANf4lSE2YA8EK0E7qp_QphzC1ZXbzlkpnsOwYitKHgDpgfPTG03kKnWIzfSXigCf1h93Zk2ZbaegX9b5v2pvF2ZgYIWVY8oEoihaZusvsZTpBKF_E7BMujjW0-twp-X-XKpnD8vDzCTkLulCf/hls/index.m3u8"
     },
     {
       "ad": "4K TR: A HABER HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrAHaber.tr",
-      "url": "http://31.43.191.140:8008/sunshine/ya_cJZNlX7C6mZoJ8YKE8A1Al6f4ZEvw7aC9AMzVgMOvl_fuRco2ar8JmylOQryFuIdWzdpbh5Y25MuxqGoUOC8PqSypkc7-H5L-wZmG15S_vqntR49AXMjsK0gDDrvK32w2oPIMZ9ZLFg0_c4Fx00uuLtvedaUq3X_-s54D-sx_MIOYkXF6vGKqzbeB4YV2ioUlVyfrGo5zIxpl5Ivkf4VpNawGHZMVlGn_Y2WEHN3A4ffEslo9FxXnlS-AZ_79/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/jjbjklru5d2smiqVF6IeFtgudBke6Jx7xRl7ABMznQoZ3e7KzgJp4w2M2IYpGh-AIJGm4Cjdw-cdueFG7NZjrNdyTsh7V_xvBxSbeLJu6BWvaoYyMnidA0_6ZuLxKjumIRZc3LVmGyasg9w556vc8xr5_iSMKl1ML9SL7gRKHhtIFGxKrYaPBOcmzbmWEflYg9GazDQ1TSnA7BBgI0sByDwvUGDRl2I7AeAoZw4vl8vIUh_oEXcPhVvSoHrciTU_/hls/index.m3u8"
     },
     {
       "ad": "4K TR: A SPOR HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrASpor.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vlmhZfv9q-W2V-uNmz0iGddj9H4bG9avkxBSz177TWscxtaoRP03ZhZwfcl7oiydFFTA0jYm6iK1NTLz5Q89_G3yEKvoTJWAamSNkdKJt-BFZGc6BEIjSKzAOaB4Fl6PJqztZUIbpqY0eg58U3ol6mMYK70fLoO4ECYB-A3ZRE_mf4VloV15O8FtYZmUio15M8SHhR0nNVt4IYf3TGxuEfLobmHBi0ChQUoxqeJdDxBM5RMX2iA9-ISFLpBAy2hV/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/tGeqXMwju9cvAQtLsUMAdaw13LuRyEqWWgX6d4iG6XHKju0zm47ebnbtXv61CsZRqCL2aePv24CEd6zk0KRSsDhfxgv2L8psRB6zQU8-SkviUTxcufpxI5gIZ2g5A70VTkZ9gApBZHO9grodw22u8WRs6kG4qRKPV2NRr-csGUYThPI9PJx0abSTRtH5ynADtZzIbIw3oyzzi7Eqgfil3husIM2YJYCjt3cdzERkbhViwdRd2RICnzqSptMZFRUS/hls/index.m3u8"
     },
     {
       "ad": "4K TR: A2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrA2.tr",
-      "url": "http://31.43.191.140:8008/sunshine/FyQdcY6gwzZLcGl3pjqi6_fSuKf2szfX4w4v89MQvP-I4B_4HLhiNYPmgsjXNCmjBWZ489HlmN4bAmvuivAXJpwslU6YBcoNFJxJwk08dZzPo8_xo-15CPal7Z0CEd9G7_iTVhZVHprjI4LqjpvoMZnyKTfmwvNZUcZlxMVbo4iysBxy-IXt_PzMk4fwmnr320kUki_TEnAzBN8p-1oOUOa7ItBmpLY1z0grlQ-mJZ2Rd8n34MgxF69heEUpEL3L/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/2K4br3biOwZwZBEZ9D35qOh9zTYLLnPBTOWr-PaduiaOzYaRUovNTjhsFEuB8YB5ozBP65d-3bl8rNzJImrMUMQYuQJXlbuFS5l9W_1TfpOt67zOdPzWQ8rDkmfAz8GVxCBHDFdQvE3bteBDqsnxcb2DHG-roqgRyevVGZtmHsZ2d7ZUsPSUT7zy7UseESsNUlpPm4ATgx1rGuI0jOMoImAkgAgNAB9_g_fnY1nT8p0YmOy_sXdli1I9sj1fnrVb/hls/index.m3u8"
     },
     {
       "ad": "4K TR: AK T TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrAkTTv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cgvVAjzZE3euNTiZIqSdaZ5oesGkCfT0InuPfNBX5WPHYdT20g_ixfVukXJIWp4gqQbIfc5CvLJLpqpbbws2JkrtQPv5Lp8U999qqyk7Qgxkezz9LhQmR-GoK8ftlb_UHU8Ip8eRfuwwt3tOK9Zz5jnUD4Q31Dk4tu2Y8DxcGCdJ2gU2aImdCXMuJxoY7CU5zpf8E09b28R1rln_KNhwdWZI11vLZ0Pwy3Zxu-GRwfbPiK6hnayJTARJHxasykn3/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/6uwGmvh-AniWQS6Pytq3GDwJgX74uBrsCg3j6xLZ8M6rq6OfvRBOJU3P11LCHZjJwDVOyg27RgJULXo02C3csrnI0VeuK1i-GTjEvJE_HZQoRdkoJ5U02IDjVoJ6ZnWdZuMYTYd576UwexRDOxD87svjJs5kFBcpih7-lhI5BNAyObBXtyYKPPPzfmqGtEz2T8U15lTt3-4TdKKKf2BYrTF1a4KSStG0bYPMB0-EGQixvdXxA7oV3toSLOyQHlx1/hls/index.m3u8"
     },
     {
       "ad": "4K TR: ATV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "atv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/NrJKIERBw0oJoqBW_eNx6LX4aBfCJr5mV-xaXQYH697yY_wAoLG5GZgTwTA_jQxaB2G67BDZnhXK6gZRDTt7FaS17PNhJbBxgnUByRfubGoIU4_oqGTV95GaSKVMoKisRy_OEB5y9_DRll_FZq0lHIEEDbQNpVlctVfp-swvus8VdgwznLKR-wO1J207Yif4t-ex6VTVsazuTvWVo_i0G_q2V-XOkAJtIxxmrQOSHSUV04l_zo5rruEJckSibMbz/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/gJAqD4FLAqVwcsd2xRNhKUck9ggmK1vnlh_x3GrIp01cODfXw4oe7pEMMA_-wukKXuG8rfeg89r-9IQGdtUmws6XbZffN_fKrr4s2sD1_0nfZdkzgWwDUV78LwLN1rehzxBZnE1dnGL8Wa7YeVyWLeY5fwxos84eBAgchuUrItvpBm1XIntbdofETbrir0ikQ7wSkunGWv-0DwQEPJ3nu1ql_TmVGcxgW_GS43wXK0owDMV_6RHwevSq77e02lqe/hls/index.m3u8"
     },
     {
       "ad": "4K TR: BABYTV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrBabytv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_X3fh4RXBYCXvxluoGb8W0U_6NEqmHjWJzqIOs9PsYsapw4VtI5vZTPFUs5xB08D-0hs6bOm_gSU0eVxufvwvEAr7Ugk4bbtmlOUKYeZASiiTLbEqEhMR5IMwGsM5i21IKjGHwuw8nK5uliIQv2R6L3tpPK3j1Dc2wX5WTgfUgyxhGiHEJLPgmVbTa988meamtqGMM00Q6UJuOPiWYstcToA-M32WJU8OkETqr5XhyCtZBR2bNLMQikkKo1ulLXk/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_4PYjFVimO9xgZN1us1deBcI_rrB8iLjVyejT2SY-5Ujk876y4PDqgLn4i8U5m75v5ptn9c6GIK8jl9Yh6ymjMLAwC-DzAGk2iFaQEF7dgDWPots9gCVidRituXFi2wmD01SCpIagjc90vQis6QRu0KQQ_tpkAnPdb5MI65ufkhnWQy6xR8yF8XCFL8UEM1dQx62fk01mzhhLMVx_fTPHVBkQQWWlGEEp2D8pfvhqsqI6e5lK8Rx4CbaBFPHW2fm/hls/index.m3u8"
     },
     {
       "ad": "4K TR: BENG T RK (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrBengTRk.tr",
-      "url": "http://31.43.191.140:8008/sunshine/rDBFkmaTQQV5vrN5Mx6soFpWBpJUf-FUJ5h9uelh2f9halPvoWRLIaiLYGERSJByAoybh8zAKRlZYp58qwuC4s9Kqw1_39LJbsPPZsuUqLT6Y5uZKhmEt-Nf3HEFPzX50mnO4Bfe0TsvkxieUmPajE0u9dvuA0DJDcZS5XzVA1ee8bQgkg5SYWA_adDhOqBseZZK1UZNFEat8tWGc62vF8D-BaPkH7GMwoCB9LYUL3CqSW91seNtmpbjeWjY5Ac8/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/68-aUvMYHx_LgVmZb8d2QRImZK0kXDGnenC9bc8XJ9B21S0TvmyKtcWjjJe6eYDqV5_G1LF-uymeCkQlIByC5xnW6JBdnRH_fKeQoLx3baPdI7PuaiU6rBJt0P2OAD7gKtDOZPQMK8v18YGf2C3p-pZIVyRRYTLi4yPYdResZz5NrePSUSygovuFv7KOzj6KVKnzr9eff3y6xHA5ToIlYPgzSeC6BmoN2A0ZGxIgawEvkGyjj-xF8Xl6V0GFojlz/hls/index.m3u8"
     },
     {
       "ad": "4K TR: BEYAZ TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrBeyazTv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/gpyGC6mrU4FdXCvxkDaauZAaYNDbzL3-qT97DTy68HDfOvxfCnwIYACnKNpKCPktd5y-hU2sxGV7FTVFvMEVoKJj9SMqzE6hkC2fos-lKUyvpQvS5vkzmEinP6YYclX5gCL2F9ti41JLH6W5BljaFXVHH7egIfwgQHIuR5w1zBat8mLwLBCd8FJiDG5mlarhTE9pLCEr2kUHPnQ9lJ0HucKyTQ5hxFBBqD3ecLPbjD0c06QRJo_OVt5tmVk5p-9w/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/FEHW6aclfpt2mlZjcs0AjvhyYNX3LodyCjLk3zKjGgWsj0VXGT_mKhFg9rSaeTgu0pHmiKSkfNMIY3RE5YAaqEKJY4Z2y8ksNTveGPxVHUAZjD8ca9GA3oHtjg583CZLrUtGGd8debqIRe3v9jr7nFrFwS5OjJwcQD0jKrmOaXbSZm6h3qoiEGRFXhBm6rt30xOCfUMM0Nn1p8Xavie1dO4LM5quQgvBwK7WtISfuGNOeeZ5AMK1vB4aOckJ-2yb/hls/index.m3u8"
     },
     {
       "ad": "4K TR: BLOOMBERG HT HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrBloombergHt.tr",
-      "url": "http://109.205.187.150:8008/sunshine/ZzQgdwIbcHMZYfxY4sIEl7yCDrIbmjBoi5lbd7oWXvjo0TxLivzUtkmjWpFFlGIwUGDgV0GacxLyumOhmYZshuiEPKmggAShPIhOcrks5BmoPdG9nkMlXt-aXbvdEZSuRtoXstLnc1i46gFrMyHsZAGsLq-PbgwZT6mlU6D-WWY6lCGBEa28zvcpOPTk2skN-6e3L-zvGF-ktwAYxtsIGChYvZnblJREVkIoAkvmKOikFQwdAQnhzgX053CVFPmp/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/Y-aJ5zNul4TmbLtDjvcgBCPlY7_SHmxduNIM6uhSUNel_w4tLEuChnVeD5iX5Pa3dY7Ozl8yyRc4kL9dWvJouRIMLJfYb3Ncxizfu-uy_E5pAtnbKnQXn_uoIrb4hCmzI9TOtIndcc7eOdBP2CyacdQ-npXkXm_PZJC7pSUleqESGMC_eni78C--TJ8eQZilOhqdkybJfKSmrdbObJRP6k06BTQSwEab7wIitoaLmyKbz4Z0_s-_ZTZTyVLmpOxp/hls/index.m3u8"
+    },
+    {
+      "ad": "4K TR: BOOMERANG (1)",
+      "grup": "geil.to | GEIL.TO Live TV | Turkey",
+      "tvg": "TrBoomerang.tr",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vfZtFAMjUwXoFDzRrfyfwx9sQngUu4RUl0rRocwV2eTavMQRfoX6kvobAd37_sNw7ORuHEdkiqyk0nHIfZEKP26twjGo1ZFG2LWzOAXDDoPM9UGs5w0zwj4xFxlZ6N-vuNw1tGHAp1Lf-QaVQymG9phNKRCbAtKEMxW2V7R7f5vFuMvucGFUJwJNigCikSEaiQlcmgMBU3M0Dt_QCFkCQqZU_RkY-I-A-q7mDAgXfQSSk2NB7LwOISUCcxEzayOf/hls/index.m3u8"
     },
     {
       "ad": "4K TR: CARTOON NETWORK (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrCartoonNetwork.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XA4t__ZV-urmlMEPipI8m__6i-ZyD3bsW-SQiddfDEZadcixfo3Lvqwc8TIw4l17ngYbObXxS_eXPsJi2xg1uoOIy9llAJ6Jo28e-Aod52bLGvcuWq8tO12UvTD36pIfoHz_SeVnZFq_GWqjDjZbhP84HC9tItCW-KO8lHlUvrUH9e3mA96aD72ir0_QAWpFQvAop3KxaG4GNZWn3rcpm4NEEpnY0mURCUYv-lB3LtY2uSL_lT4P7rSur_bfurV2/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ZRHo61WpK1F9IVBh1HGK98kuaqa0zG8PwrN5sKb91-Gd5ID4OSt0t-nY35EUGdyImW1HTakNFUKm4G6V_QcU3cX5dNTFcX9E_67K6VXEJpgS5FtWbvdFwYZp-sFlElD7WZ9Fi_PH3nh7Bb8qdgVvreBxTORdf0FDOut7E2F3n_79ybcjbqTnmkc_fqYCUTnXT2Hb_qOSXL5-5cLH381TtlonDRA8ly0ei2aO8gLxJZT3ghdeLEbGsMP8fepGS7LV/hls/index.m3u8"
     },
     {
       "ad": "4K TR: CNN T RK HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrCnnTRk.tr",
-      "url": "http://31.43.191.140:8008/sunshine/Uwy_8aPEMRX9cnGwHwKLsdKrNYqSsvcDYZYLABaSn5mYaVFN8xCwM5FTZZ-G_ySEWMEUiNsv_GYXTjZahTAVjyRuc0kmGkL5ipZjs-lBVKl-a1yrpaGq8oTNU2bQyU92PG97VANeE5wlcYK5SxRj6N6ztuQGo0BlHLJn6UFoZRkAYunh2m1MlJeRTA7MuRMlciGzoYlL2Ma2n_JmnRnE6QaNEGGNXtOXNIkXQQUB62MsP2LOgeav-AqvbEUXSCtI/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/dRg-oB70wQT4xsNoheyCwumbl2HpSNcI1sRICb3yI9r386RgA586WlFfzWVzVxgPx-x7EqCwXMYt98auSsXXB-EmURQvyZknNOfqhV9U4bsnWjbIX_p5zHM6sWLKwry4dfRb0ovouy03w0vjx2K-1yxKNG6XhcIDYp0NSs15kQDC5WtCEK-XEJPbiRX9FKtcJdZtajauQuR5mFJhP0awiMZtYE1Ii7zs8blGuHS6ghW0-kWnI6i1TH73WrKEMlKS/hls/index.m3u8"
     },
     {
       "ad": "4K TR: DA VINCI (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrDaVinci.tr",
-      "url": "http://31.43.191.140:8008/sunshine/MfnFRvi3Tun27-6RiBsTP7nEIusANz3Sl9uUmvlZ3vSXr5nBYIYz14urR7N8MdM8ijqDaPcBvGAEdk3BWUOFR3disQRRJeblhr4h3rnBegjkrCU3HwAJIhipxkWKR6CQZ2_Ml9rprzDoJeT1SYAoTFUF2gRjAzBkOOE2FLZAZ3W_EYY3GBUKauTAxL3CmBCj7sF0-bvd0913E5igjE4DRoSas38xPQy3_u2ErMU4_2YFuYi20T6xvYYGFjfz67LI/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/OUj3fuoI9UioZ0cz1I5pgDHJfXv9Kw87OP5IkhTa3E3197rGa5G5_QW43gTeIpX92OMbI3_ohiaklOqEN-ji_5auBYpad9m1nJ7BhcvAaRvgZr6cDuCnpDhwIJj0w_fQTfwzXCrFQ9CIoNXFjAY9vu0SvrihGJ9kod890z-4gC9lWQdzNf7bWwx2kvkCJi7iJOBukmQms14G-lanZTvxZAM0HyduJkTaL0Bd6GvadkB8CbafwwMfBL5Vtimr8DFh/hls/index.m3u8"
     },
     {
       "ad": "4K TR: DISCOVERY CHANNEL HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrDiscoveryChannel.tr",
-      "url": "http://109.205.187.150:8008/sunshine/5Sa9EqdNWKDcD6F4Tp-EniQbLPltt33aT8CgJ_GuB7jXQtrU2zpYabKt3oZ2EP5kDZGVOwiWoJBaQgorbVtDpDfLFRE_LUp3nFeHjVDag7IsBEfP5T7cJjUp-fVZ-TR9mwoz-0xKR4JY3y0V2Z6ZD5HyS8fKE5gIqv6eGhulLWwMMDhrgRbm78yipQwpGBrjwTrE-BatzMqrZAvRUxCOBDP004KjpNodjQIZdccpeyRaGHyPkJzjYe4CcPtU9GDN/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/YIhMApM25gt4zFx9wmcOvvFGVWD1dHW-Xvah1IyDTUUM7xZLfJR1dDItp7MxDZ164psdvmy-ANHSD-6W0mMgTg67051MLZPl9efgh-YBFcpJIn8pLLpl8PAvsJGShaYl_iyrVJ7PqChJqYRnl1VHWE51xCKE-YGna1IJFFlIwPvrjVw_6Iy_YMooxxQihQWlNJxFdzi6rE4LeRT_uRduPl-4zqC6dDWxd79QCinW7bw44oOspbmETKDYDAXoSUZV/hls/index.m3u8"
     },
     {
       "ad": "4K TR: DISNEY JUNIOR (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrDisneyJunior.tr",
-      "url": "http://31.43.191.154:8008/sunshine/3yvH_M7eAt28tRSGtY6zFtNhedTZJ2AZmH8GfdvmZdXxIuzELDohcwF5vfFwFsrIvyYFKOb4jcOpX1SYVVUMbc7XORyR3e8NrEuWPdxNppRSY42WvRQHWm4Yr7JRQgSuX5cZDuOAtLMNova578vvemOIDyDC4YcR80PLto7qd087Xschk-XpbXKuVz-jD_qVJRW0RU3OGbPVZckP4i8TLFKUOWCH0G8ZTF1H4pyLbgIfpPa16TDVUYlYu80f0_c8/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/P_Civ2qtB8l8ywoeG8rqmA8oTowHQ-SIvg9OxsjJgVOViZB2l5BaB4Zgxn0DYYnXquYmmdS-gQEMUuB1xVFGmF9oafYfsb1CaBbA2zZbbdy6tPBR2JV7BurrkrGbMdGiakpNIVwfx8tWyCDRv-EskOxW6Bv9cPELiP3S1kzk7zF2W_BUVn50cJs8WTA5usw-M86A_H5dNa8NBAUgpj-MG6I9Y2rl9Qeq5rOPmDawp5P0KNUi8zEQftdfj4D2F_TF/hls/index.m3u8"
     },
     {
       "ad": "4K TR: DMAX HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrDmax.tr",
-      "url": "http://109.205.187.150:8008/sunshine/-GIXPDlhGiKvG5DmRfjMC50hhowcvsidaQ9IpDKEUPIKRmeakRGIgjQybfDtf-41cNtFv6Ob8a9e829XAo1btQyGLS_r5ywbMTI91r4aFHw-_Hn1FdKLyacds8CtaKkiBnDZnCoX5nlKD_43gsSq_9d6vTuSSV8crQYKGP2qhYSzJynU3z_FlOaPJ3KSW9KPS9rq0cHQ3_ubGjOD1j8E6jkPusmzmTPOmouszi5oOCcPcI2gz6ALI4V73t-fzO0Q/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/UeD1s3ytvUTEFk-MmYl_mca9QyVnFU9boEW78yck6mmDFSVmarC9RXUvWCCwxm9UZ6MTyJ3wPiTTj6EnW69oxJTwTtsY9OR5l35qHNLxlUIdFwNBpafFqIHct8RdzEdvBwh_vtmMaA-Z9iHiCoQXlwWJuFOjIwTK9sAwBc5sGQ3smKZ-P73O8BHM_jQopXXRfV3dSe0q5yEWzGh-A8bAMI_OKDOvfHgYFpwqWwDOaJ1o6DkNLCki3beKm_LTurj3/hls/index.m3u8"
     },
     {
       "ad": "4K TR: DREAM T RK (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrDreamTRk.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Med0_03mZybQ3VhmWwL7u0-41McR162EOQJ3-dEPo24zikkOjAHoLGFOJfjnZSUtGyYu10OoLlNHb69oIYVh9FYsAN6Lo_FoEJo9hN7IHQ3VaWfcr7vBRUdBIS9NAndsey3YfRAJ5s03ZGzkObY46sI6ql6jDc7GG0ZFmVH2sZZMb3w9nXxJln3i8CStFMlbypLy_MR9LMSC-T5YJUhjPoWONp07dBZ1PU7qsC1LRmptUs4igXRJuZr7iDE5Ns77/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q_XlEkIRH4ywNn_iUSrUi5efGocu1x8kco9VXQHU__gTC-fnP1J7EClxdY2HGXdpNNPIoXkHBoYGDzgghuDFZp5Ve66X321hWsA1KBygwsjasD7vHOe87kRjdVEe3TcxwJIL_j4ELAijMTAnTJV6lBzbwoM5E7lRmDVRBufQnXHFK0NzDCYJsSkuMnIXluYEvitxEuZoOZSq9KNOjw9CwA9gmqUyn6fwdOjwz-eDbzLitlSZhVi5b3jjvCbE1DTY/hls/index.m3u8"
     },
     {
       "ad": "4K TR: DUCK TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrDuckTv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/pGMDR4TT7wM_XzDo1whwd7izP9_NW3EMP8lLpB8bQF4Ta_wvteBOifrGr0cNUSKWpnpsyOqQ1XJkw9MxQYw-Ayh7lFYKajqAUt7Su1sKVDEPLhEcRcZZ7wbJrSEw0eq5zJy5J87EUqUPY0hCPoM2wqAlMnpHaCE4abIM6oOEeXYus-XEuCST1C4yv9c3kw-AVQ-buYqxzlYN1foRJMskSc4nSVeJcRI4fftQd95Hmt4ZuzPr0yLRNRKhHl7_nZ2f/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/YQDacAXu-yt9oPGqo9A36penTikEDBrCTYgfHCDAzXdVaQyEx8Ds7TZBNiPPw6gMOgCir4l-bPtMkvwL71korfDXoWbZHVP2l9j30PNtYUm2t073YeRBA961-J1OymTaozcjyy5h-FxXzyqwwgtuAq7RdX0l5scPSBq59YOBoLHEKgj_f2S5RphXNuYuBfNqCSXu2rfPr_7q7LJYnbrm9R9ABkHE4eZQ9XIsxm-AO1O64_LMQhzTzglvOt7FRmVJ/hls/index.m3u8"
     },
     {
       "ad": "4K TR: EKOL TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrEkolTv.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jUFmQ19H-mcHHKexK45pBUVIBllhdLATRjuNQVt4DyAn_ehTq9PxA6Q5d4TM2kpRGqwBWYpAlKo005FpIAnk5ZRnBnxt2JjWBEhsdIjcuVZMY4_lYoXARfajrD1Ugbt-Dbm1NwIDd5HsePvXS5kxVi0723j8VWgqJH_wmZi3XLt2OEFaGzMMNFjTxUohkIcxVTqxGVbYu3hEAcTEtIUwV6n3Ab28fbZQN2rrP2Gl85WAPZoLwgzeToVsyTicwXW-/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/EWwRPJcZlEW_2UmCHzeeVzsgJTf3vdvtF8iE8rIgvGZPMS2BOoYMmJlY0yzM9gu9dWt6uOJrGj2yUxFN3y-zRp-VGYlZq6yQdYtkKCmsHaLTWGto2I-lfm_z7nCtwvuvTxxuzRYVvBHalUEt5gGWbqEbEdYR5GJDNaMlq4EyUw7a5FV_0uwaImyTpozHICSCFxz_Gb5047d0gEASGNUPE5xK1X7YiXfBKnnCE_3j1rZOb1yp8ZocMbVAqEcDLGEd/hls/index.m3u8"
     },
     {
       "ad": "4K TR: ENGLISH CLUB TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrEnglishClubTv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/pChkDgukAGg1ZftxSXSik7kLA1AwVoRwOBiKfky3Qotk1C4H4JPcpiVmD1Uo0VWvxCitEODsoG9luZ_xc5qqHejQtpg3VpBU5IRU7y6abmrvrPtc5FRSSfbGDqgM88keBUhlePSFpqJHF_M69l6O0vf_-mQ9kSI4muuov58_al4FNxebJmD01bS2MXxqlPjUOD7evEHOhiLhtSxvdnRT1fWTSl_3kHIR3yW1M5tZbDJU-GqBekmEPXDBP5eaBehB/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/sa5ux1b4dOdF36WxjrFE5UevtWP4iYJBmpy0ID1h7HEBOy9pOCLHnIWFMUDY8Jv-4s0sAVuAgrvy9AiSl5ENVGPafEGbuPkSLIaNWl8Qq1LkO3zJm5u6FF5bK3jK0gQjPuVhqbzarTC4kuLRPKaKGl7R3usUA5JHQt_Lqc5ec7OMEF6SyVxwgbOljuLY3bVi-kPFM_MhpkcAitWaODMcMI2aSHNAAnT89OfdXbG_wXyhPAOvPcRvGig28TUR8DB3/hls/index.m3u8"
     },
     {
       "ad": "4K TR: EPIC DRAMA (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrEpicDrama.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/B6aCFvT0wu9XBxhPFOO-z9XAZviM5lFx46xTuAtbZ4bmKv4IzjewF4l9rPJzRe5WF_AWF2OeQOzLT41g_KYcfdwzF61zjRX3TXaB7mSMuTJYBGlvUFiRI831ObiTVGvPIRwAty5t2Ytp65mXGsDM5Q4bTbbCMhiS_TXidodTFrne5NOSvhic2HhX7-_colYP_1hu5iglpv8gftqJl28IowAaltfqH_2XYJWq1YU8JxCfmoSfBSvC1M5RdFRhqEGy/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/dDxUkhgJd_KzMmqvRwlcGuzoOXjMxlN5cZf5trE31Nj2fibBkGd9ZXJO7f-nSI7ZDIHkpy4IglrSsVrlM5XzjSps5ZWevbANAU0CJtpfDElF4ECGwli8nWy6QVBYPGb3s2BFJwTj7xT9e_DEKrGrMVrtql-xTFjvvUibTVkMR-YuEA-JG7KT2R5-wVoQdaGWFJhbprKPpw1kblUkaouCbnRTcJi7pgMZuA5guJ9jwDk8D4wPUH1Jxq9T02B8tCJa/hls/index.m3u8"
     },
     {
       "ad": "4K TR: EUROSPORT 1 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrEurosport1.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dLfpxTZQ3JNkN6PwdaCTJickqFwmfU8EsII9a_qtRwWmLfWrAdutEnoTKyfUJ3uYviM8FDq7Nh-Zt-VcQ_m7hAj2DG0BlOw6bUCmTYyrdg1SFqHZF1A_s--6X4bVvkhs5DhhPgvyLa8D4RCOi-d_ApNm1-n2Bkzz6nXVG6Rx-lrjp2K92hIW-ggZMcsDUDrNhcT-Aq0DId5DF9oinXNzV7x5if2iJoV-C-2zURv5p58GOJMaR-pB9koDD3rr4w0-/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/R9Mv-JBAixJDwunRcbignVHpE_Byqja_CO8UNNrxN450CayROabpBg2RZB0nNaQ8UA23DlmDOWEH6_2SVlHwI0Q9LbdWXb5s6AkS5-8krcdoWx9PAda472VXMst5gs3Uq_qHvyOkLxQlbfJED8gQ4CVEry-jBPn3YFYCXjBuRTsZnlYaQRBeBk2z0Y1oRpCz1sTTnaxyY7tknxeflL2CGL3ZZCRbLJPv_KwX4cuVvMPgbE52Ys3URqtV5ntKbcdy/hls/index.m3u8"
     },
     {
       "ad": "4K TR: EUROSPORT 2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrEurosport2.tr",
-      "url": "http://185.244.37.56:8008/sunshine/jYSjqbDk6hsckJv84MzN3i7fFzdmqkoJXrzAHddhJ0bRusnAPwVnpIhhmRxP4zA_cQ4QHcVEvr6zXTirKuUGnnem79gtqG1X1tt9GGY2vnQHpfOFN7bSjnU_zNdZgJQXQ4R9sSC6EB6RY7LcxewKA6IR5ESs6PEJdEUlfzaA2n9X4LAdDeml8f56aNn8wRJDVkqndzNteI6x66cVCY02S_3mDhQLvgqxPcLl2eRKEnXKloDV9dwa7TwCB5yd-W0S/hls/index.m3u8"
-    },
-    {
-      "ad": "4K TR: EXXEN TV (1)",
-      "grup": "geil.to | GEIL.TO Live TV | Turkey",
-      "tvg": "TrExxenTv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UG5_4HVGqIcQGrmThyoSesS41LG7UaywKMXGMp-l5SDmicFPv3mmIpT_D8AB9qwVuXCo7qlhEViG1t3NCwQo8WnTLg1ZDsP58zAjmwMfdCnCr_HRBVYsQGw4X-QfbDVc2ufBDTF3Pt2bova-ycPDLx4mbkV13sMRXLojvkhtxK800VASFc4lJFWOIScxdEMAJy0QrkP8lJlQp5AKQTFl_1VwF0C-FTHqPn2FC2GanSEJfsGAsbMdlBotuwWlEhpU/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/600NrCMScvG_S6-cUaluS2d7bumGKkl2Ug7kHCwcdPkcI2xrQRecNY9xMVITvWhTig6Irv5xavl6HsOA8rgjF1lxLCN00v3G6ZlCUO33zQpx7w2FUiCPFGd8es3YB8duh5j4e3O1uSoMCzCNDlTwiYTw1S51ABg5fJgAWMwCqy0t1MXlZbt24YgBzcrh2dcBiLLuiRm2ui7pwenYB_ZeqFY2Sm3z-S3ggsnREaUHeXl6Sz4G9O32Tu3CQP1f4hZh/hls/index.m3u8"
     },
     {
       "ad": "4K TR: FB TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrFbTv.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tCHr94bSsEsyhj8XOAoSB4yQc5bMFrgrGJ0iv7r6XRx12c9FAwjfSxn28e4v1tElPny--_keflGeiKFqGBKbPLEUnhrTwZ7Qes19egOjN789FjhVFWcMOK9YpBVEHcbHKG5J4YgP6CZJSiSW2nEOv7rDWBtZETQihHYtIdbiffFWudPfjdPAWAYG-VXW11NbxR6ssEUXHHfxHYt-bX8EFpMJAugxGyzqhvxYnFNxTBiuOXSR_79Z8AYbEEYnBosY/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/r2pzqsAGjwTC2N1alLLeNEthwNLqFhUQm37ylLaNnIDdHo4cGpinPOCRwEesg_2BD89j5H7lOrIc5k4lbGt7aU1rlzWZ9jnEXTknZdlzUAtjFuXnInfGQ8eKrQW-z4dqhwGDeKa3tLzaAJ63mdyM3Wq20_3_kUtSRDmIo_yzF1m_QEF-cpA4WWnSvifyQMO8K8uCr2gFfuvwrhy5PEaBwCN5JE9iRrrtWyieoOpg_NrOvqkWW_syPScKJFBXRdvv/hls/index.m3u8"
     },
     {
       "ad": "4K TR: FLASH TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrFlashTv.tr",
-      "url": "http://31.43.191.140:8008/sunshine/AZwBupwrzdb4SdPfY9UmabrweGZBK7_k5MaDYOpR22VepYEmxIk-57t3embv7kH1SRRkkB52uFDeSkO81eLDSLxHgnNTHUejxCgXs6Oa57cVF5drptrndweowveP9FbYPm3HIgA5HhSBVViQVl2BeR76muFzmz_XzVoeYO6YlMX_um97NM_rA_hIEDoeVzRopRpjNpGpS1-agw4Bgw8ja2buaQtQQTEh21cWq9Xub4-nVPl0Mgi34bbOql0LuIef/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/kOpmEU6Z5EAvbbwYACUU3OCvMCeImrXcsIGhiVCerXOx6XVeFNdOMeBJwn3xl5yfOiUTfTi6ByVkjgAcPW9-z3CkbM4voZEJLmtF_zn2g7R8L5eThj2p2MmtBG7PakXdAvYUJoMq_YNnK43mzZeho4Eu4EjGlD7BZ6d2K0m5B9Mw1weLgp5vB0bs7jppyIBCXvcDOVpIdGWP6tRNS6gbmMY0bPE_brL81vzpOtF2zkBteD1HNr_pUGjem44toU7i/hls/index.m3u8"
     },
     {
       "ad": "4K TR: FX HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrFx.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/DuSLD6NxJHmxCGJcU_nqcKYC1wBrxIweH_9KB2rUZSqPxret7aJKhdVI6pydpnCl5OBJiIsXRIxCKvqfLAp1IqIYlay9ulkMVFROc_-M8KPNNYDQyO_pZmaMExqb30YSqWw49WWP3w1EqKo1K3kwc6WI3I2O7QztCOrfP7sFV72xP88WiR7lE7E5gQNUcCEHdTVzHaV352d35191CyRTLpzYRzLLAZYOhsUxgFnfFPewTzEvUjN2W8a8gtIHmllE/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-8PzPn8eOiBZVIkRUANmEeDXWyv6c2H0HYue09p-HtKjcu4NE2O3TbQvMlA1ICV37uAlUaVUQ38rTq0wcbQMvYI10ZJ19ynfGH3o_WPzK-4p4TcEAX48uj2JlhCE992LJmJ-khQy0i6PzlG5H0Insot7KFwCs28PZDR9xKVpmAwSrTTtd6e-HfKu5AJb1GsL--bqRs74ZVfViPlNw072OzyKx90dh1V4ddtKnxCa69DVVng2L8of25xHeWeEZu4s/hls/index.m3u8"
     },
     {
       "ad": "4K TR: HABER GLOBAL HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrHaberGlobal.tr",
-      "url": "http://185.244.37.56:8008/sunshine/H-XgCteXPWu0ui-gMsg0ve20zzzlL3xnui-H53K4n0MhbBCilQBF65VrtOIhzEtNiFZVIMd71VJhLw_TLF2hayFbD3ysnLxvkB54oASvnRbR6pQMc49GbEFaZu-sqOxJbQkh0M6v6Ec7STC_2NkPvzrjPRpq3ANp6VpoWPc1ejj7-2DCrwsBF6hMnLBr-45WqotLFSyEgqQvBvGwKErh4BwT8C213ecgH7qj_mcAEVrnECVdTXxr4w0RPBmXC_Pb/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/ltN40lSJ2KoJVhtRMl_FCnYCk7_a8ga-8TgEbwsQB43wQem-Um-NymLm-Jwu2FD4NX_TBevkOgu8eU1PjgcyV4eM27v5OtSTliT-lNrAXiaKrrm8tQ6aqm_uVk3WW84J2sZtFv27ZKMR4dhz7qfyNWe0oyfEOxjAYeQpVxedHBUkpy5dfUYp3owAG-c5XFywvlTE-NB-4jTgwynsXX5Mo-cnshlgdIOeoG-DfIPd4vK-N1ToKh1NpL3UzQu4UzE9/hls/index.m3u8"
     },
     {
       "ad": "4K TR: HABERT RK HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrHabertRk.tr",
-      "url": "http://31.43.191.154:8008/sunshine/tVhK9aUL1estwo31qXTNHl_B6JohFGRnMKlBjdMmJLWoZHsbGRxTVLFGbImiud7mBZ-gfVouyF4I2Vnb52O3HIJLqruKVrblDFKOUxJbTu6wU7GrUnj3ucI9RXRdTOIVa6-4eZ9Zp_RUV6AHc51-EXQr62TdNYpEqOfa63LvKXAsMNOkPNsODQZx3D01lJS1uiSOHKCKsEZuOZJv0XjukEqM5q3wLr_hhx1TCoMz0F842a1XVI8Z7RDgy6jvtRlh/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/Wjgj692EJbpXgow3H598bV3e6-ISgJO7I1Wq4DAC3ZGtL6JhmU65jfa00towGghQ53Gs0K2REjYuhHAD4YTu35-1v6qtcj9sEvmT54gH1-ykJImS55UBd6WtT7ReizUiX1S0fdtA3jVHA4H2irDzlF2v-ph1a4eP_7yslR6xCfnnDOp5gBD1rm7HGsjFRenysnihMV2VRTHEpSkmnrRzle1FVLuB1LFpI0mzUAIdHiwKZJ3D81MlZ_wagjMaKawO/hls/index.m3u8"
     },
     {
       "ad": "4K TR: KANAL 7 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrKanal7.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jArO-SIAsAFe9KaiVsrSurebNTL_T6zsoFCi5vqgJ8BEOYrKCA4t-lClPq88OAfXjBs7j_9ykF3pGv2--meV-Nbyt76W79rzXW-zaRYq3b_EOvd51a8f4wEho47-iAo0-Sd_s3oSsyrdAVQU-meR6xJXl6-vF0RiPekU79h-xZFmyMrO6rVf9qzxzuGNkTve5U1_0xNqLzC9KhOYctQnuBH8PqWXIyQDPF_Gow11KQV4XGTIEoeGJyLyIE3yvHQ4/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1K64zVOBlw-NQRtK3bmo78iqdlvUvHj0VxCxFCWwmkEqCtKKoJNTqWnsW3ZfmuKhnbkiGRFf9XTJqzQk2apOlO4G8UsA2GRpnPPa5Pc2kTzDfREgmDyBjliKPqnmqw2iCJsHOZS0x-tX3j0w8KaQdmNXt_OQYlJpC5oUvgk5vTPwPQf-wYlfp9JcfX1CXhamWRrkfGTl89cYPUmezAfvPPIVK-IqoYFbPttXROmM3fcJw_fU5R0nUWg3O9uXFhkh/hls/index.m3u8"
     },
     {
       "ad": "4K TR: KANAL D HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "kanald.tr",
-      "url": "http://185.244.37.56:8008/sunshine/kRItIywn-T-p8DHYqYA0-zzybykNqOJ6W74Wp8vMGq_njXn9iIqVbf531dtmevrjFHazBXobJdaguoZYIjlwskTT7ZQIjoYM0tu2u80HFwjt3YHVevNqJv6vI21rn7QRFKII0rq7I49VvLh6AEAptNFe0_leYNI0y_ewXCkeDNFc1iCMER3ro1WSuJGn78xfxSFkOdOOLarH4RTrwiwH7sHDBpkbaf9mk4KrGGXa9FwSurEVxNRh1reRlRA23pSB/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/_vQZ9iDpzMBF4tkil8aAWlT4Bd1RLxy67moe96nPdoN_kAkBM-oPRegEdYVdd5-wUiYfo1R3IlxFpEnNpqW4UMzDBLwMHSYUQdar8_JnG2ovWeR8Bke3zo-pByvz6lGCitrcon3dYgbNfESylbRFRClqPC8Kt55mPiRcmj2gp0PNpvC1xoyZMgPBEaT9vJyt_j1MdolMv-1jxQV0DmuUATcBeLOziV6tA6jwLK2wQn9SBIoFgOta8-QI6owiKKS2/hls/index.m3u8"
     },
     {
       "ad": "4K TR: KOZA TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrKozaTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/mrFA7Q03zMt2XzDT1AUM8W-fFyDVF5qbAzq7_haEDUBCvVZ1bPl2MTgGOgWxn5stOug43j8hFk_HyaIjK1Sk4qhFcYnTK9RYmS8pGFL26tnRmYb7QkkYArLmfj1uGqkUUtY4IKKJGd4pwauwc2hKCuHUJTrj6d8N6Jb2MVbR__HJKq0VmruBOTzKCeoDjfTso-RtlSB3ZAyFgQfKAbmGUoK_OkJIFPM55XXo9AacBAM7rZZ7n9S7BeWvvn98Yfis/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/u5iOhDP7K-hFgVsrdzjTMQHPxDre4VAu7i4aTFmTbapciFg2sDQoy6gGhzs6ikGAl5is82DXQBhhYEiP4Fi-IefjYCmyK9XcYjRCm0onXV-SkvHsHAJxTYEsd9liOYRcJnGAkHuBv801lQyzQN_4_sQOdR6nu8cykxDxDQcoslWc6PREghsBUGcpGwUu-wlyETzHMig7jZxqCxhXMid3MvGSR3rdcP9eah4N7qVbzWTnS_kEzS112aJy9ILoQyQV/hls/index.m3u8"
     },
     {
       "ad": "4K TR: KRT TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrKrtTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/KaMBnp83FkyXOiBV2ZyatWBJhpX5BeS1mjPjHVL5fb9DouTCnIZM3OzlIwiZtTW2s2Xfv5mHgcWi023j2yhTCmfN0GmTXUhfAO4Cj9miR7cf8ybfh0xc2jjGYvHOEevjtIl6mmZhKr3Fr3KzubpagUezRRtWcycFSOTxQrRVV6MPuD_emWRb0HcAsLTn4YLAPMUddtBQisDiZrnWXPjmA7DFLJ0aydKng9fPKnRc-YIKsCuRoUK_igMXGJzQ5WK4/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/dV6m6U7sMfal-UnqvLDwuyWyaWyQZOFy3GNzHeIDJcCmD44gcaNmrtNNkVliu90YnMPXeyTr0KZQdksS5qlxeUh5VKJRwghQq4UepEoFipn9MZ422FHcquDqGFo3Zq7LLd0mESbIeUZzK7F64ruRANVB35gXOnNugoDiH3yjiLGJkj-vmofL2l6-SaW2lCYL6fAqGAWiRewCfnfqPFzhSdALxeU-dXaBClHSXBBEjN73hfYZzIXhjzG-ldg3lLtN/hls/index.m3u8"
     },
     {
       "ad": "4K TR: LKE TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrLkeTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/u8gE0Qy69gubnBo8o7pMikZE19Fbkyn7rNyF-da-s8B3BBT1XrsgevgD5H5rEsPYCQGdE677IRA6iSuc4O_QFt5qH586XI-OLHzPb40yAI7SB629ogxXFCm2K6nMvdzGKO1pWPNGN5LU80VJU3aNGxPhZV2qPyWlZEvZH_l5_-61sjb5IIPFh1-GueBGJY8HoHBCI3cCv1oGNbICyk-lM9RLV_sD0R0SpUYHkpCVrMKm4VvqOkcS4P7iSwM7IBOU/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/pgoeFopbDD4UufeYQ26Kqqn1PC1w8tOBm2wE1cN4vSSnldLMN6LgwFuZ_8VRmjV0vx40ZsBD-WfCoplKw4FJUygSsKPX8_95Yerg0xWC9G6YceX08_U23EjAzMkZuRyoaVhjGqaEe2uofV3mtmB9GoYJ3V-ecGdm2jHQyu-MvDwotnmOFowHfmHNbUepifITfXTFQXETISQ88Wtp47NphDrErBL5XC1Qni5ZGaNItUnhuG1P2xGdAXBdCRcASTl7/hls/index.m3u8"
     },
     {
       "ad": "4K TR: LOVE NATURE HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrLoveNature.tr",
-      "url": "http://31.43.191.154:8008/sunshine/690PdSxlsXNlXBJ_y5ZJskt0BOp4FfHcjt8_FBmiI_ONsv26usHW4Y9qSSM3hIJd0fsk_UaehP9zRvIVE-FaggvDrrf_7VmR6vvKU1bebEMu6SjB5FGIiqntI8MUY1IbLq0qcacMJx7TelWTGyKF36kEAyWgBRalP0GA4SxVNhiCD7_iOOhORoTc8d_StnOIzmHWHFfieWbIUGAPjhN37yXZi-WJS_OEIKd_Bnm1k6XRSaL1wh5WlZdVZZytzptM/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/-v5CQSPo52ElaAbg-Od6osl7mSbuVMZodMZB_eD_bWj3yDB5z25OoiC58x3K1feXI9OUu-3uEGifILnMQjRnc_gQGjuQqmaLqy-_3uQ1kMd3VfcXZQMy0wkxtKOVaYH6PaHDhiJPThYAn7qIVOj7fhmyMdyq8Weg5Mym0yBGJIGGt4jM8JTyVF7ceiFW7uoOSS9tCmb0ycmx022DBiVecDFWQD3RV5ID-vV_cNPY30YuvTqn4SErx-97Dp85xRmK/hls/index.m3u8"
     },
     {
       "ad": "4K TR: M N KA GO (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrMNKaGo.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9J3mfHgsAwVKze--nh9w-63a7gxuyyveLkm-g-Bwb1O22_dUCdvMN6onCvoXMCxVdMK1Vaj0Gxz8UXIdCllNHvCexR5xWzH9kf6Z8p2HrVXnoLjb3iWVqz1FqpaTmCsMJ-3vMO5EdpKslmEncx5mV3ndA1K7zGz-wsC4j0LHPKYNOaNKRXeydumxK9kmJRvyXxNXk3LW0UEzM_4PJKhKLx-EMevEvEWi6i1JEj_GKRWLiw8phZ9a-AfsU476CFmV/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nwB8BnwuKZGFkhs1AVWnejRtgHWRiPmWtAmlHA9avLWkZkwzNJKNlfxeX984frhhRqUeZbN9bQ0SzjXxoI7z3GM14bvKrW4g7mzMQ2mROaRuQ2uD7mltfMwJz5ZzUuimQQ8ZqP1iV8CXHivkZBdbNnmv8ja98MgtTE84yX_igxOA2U99GqKLu5dgYnCeLZzeQsrRra7xlDA-PmN8qO32b19dHgdFRWaMeZ8RD7O-Sf8tBUUf44ZkY920l8NZZYVm/hls/index.m3u8"
     },
     {
       "ad": "4K TR: M N KA OCUK (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrMNKaOcuk.tr",
-      "url": "http://31.43.191.154:8008/sunshine/6Y8eUDo_Rh8gPhfRikm5PObRIy-dqyhJv6P_I-bLzQnvSiA0hbyMPnBmSwh7iaaU_QhGgxjDCcVSSJUgq09_-L73AgG_w53k24l1xHEdyOXHEwZrOl-dSYgLIk763jr9MFt1lcnLOAt5qBdG8RKMt38t9n1J0ATS8jvd-p4BO8VfYffYc_Q57oRLzePFUxsz9LqazFpOXJlIlwcwq3y995JvT5KDa_7ipl_4CgbFjQcvoxg54I-lt2t7pEGsMzfz/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/iO7PGr5FeX8teMJqQp72Ir4FKn5_TDTaNcw3gr_-fVKZhYviFnMQkP2SzFso47DjBIpT-Q4UMRiAObnGJXmncI-kqkf5ERIgYFAoqqpGyqabgjIngcFLaWhvfhaBcJbNCKZsRztVuNWjb9McpSrEINwMiYOG8esy5Spdu0qiIgs48U5lgsRex-YpCpJ3s5b13MkQXN7U3MbPU5Mi1ld35d3P9VRE6x2jZSVLgOn-OSnNkn74NDWmtS0tuKy_yzsn/hls/index.m3u8"
     },
     {
       "ad": "4K TR: MELTEM TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrMeltemTv.tr",
-      "url": "http://185.244.37.56:8008/sunshine/aCaV_mcWIK5A7gK_hRJy4_yCAx9iai6woaxnV6rXiPiLB9SIn5fVNqjG7_W4JkWLi5CWWEpgiwkUK_gJHdS7QdT7kRhp5G2gRv41unE_cmOS_l4nkQNUmDCO5ygygys3zlsdzg_cN1icOd7mEyaLFB_OrLJCpbtQyNzsRAyp9xpXSkH1zRW-fgWbnX0C8vlmQ2cXbK-fDqqmAsYVIJHgYUfWPc8uZsyl8ALQgkme247URP_VcyExkzcd9TLGS-3f/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/TmoIzhZt3x5fsHMAMjNJstFhxOp25u4md8eu-BkIhaiUw56W-RRkSBkf6Eiwv0IGXFQe8N2aOGLe0w9sRKzIgRgzvFt1z43fpWU-Z4qHyLJ7z2ovH7TQzEb3Rjwq-fv7_geBBTofOt2FDqf587DMsdr9VTk8jcTO2I-rJbCf1ftl_20RPCbCHIAtdkA2qCwqS3KlVRLUPElYhACZXnlgoDQGLyUartR0a22GswhAHa68ePfLNsb_3qT55le3JlHc/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NATIONAL GEOGRAPHIC HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNationalGeographic.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wJZICklxlw2dSDcpVrnhuxVu1rXMCWig5NB84ja6GUyFKlHYO9Y_nKLTb5mQwaJHR5IBKdhFQjbhhCWivvp7d-P2sz2pGnN4jENJcVXI6FaRjniQff63XYNYp9cBnQYVrkK8Qi3orgCk5zM4NulHw6subzu7MM5Ypw4---T7XGbyj2cUL19WfHU-pIwioLR3n1VGUTOE_U3UtTw69zhY-oucD93DJCMsbdhTFAJkY4cShzk06sdt7qc-ulSQ_DdG/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JV9GkXJOCtZXHcHkFvFP5tV9Mkg3e8txjP47TIEszFhdEXJs-fIxIg3voMThplq2axsh-oTTBAP6OhIZNsUNmrKiDLmGSAVyX49sEBL_rXn1kU-pAIqrl7s5WG_TeEk7b5HvvJOEfe63Lts-h8cu1QE5f33nHq3CMKPvjpOxzlHra3xpz7FiXuDCpfPV0zwJOzB_mFjEOSDdjBNR82STR4bbmWZPh9XUym_kPjsP1h_-MBRPyqoS3EyTTFVAH0Hp/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NATIONAL GEOGRAPHIC WILD HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNationalGeographicWild.tr",
-      "url": "http://185.244.37.56:8008/sunshine/OOsMvJ1tjQtnJho7DzK2DgZnVVAejuyAxaskWRpGKembmw3MOOAwysEZ6T9sp65aNtan3UVkprqWCLTAUbkRlnUh31VB60_I1yJg__oaXf_R3ZBlTj62H7uhsANHluNRdQqJgyTZjl8QAbV5xrh3tJXL4dKHT60T5bXMMSe5A1A-E1wsqXyw1Pqwj-68TKVphDb4_H4iwEBwWmug1QmLikQkLEc5onhcx_ourlfe8gqFIFMoikRsMA1p-eYIdtpw/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/bqOWuZrenojzRYp4D9HoiYRJAY5yRh98jHlvwosv_niFPQ-M2C18ij5Ifk21rZrH1hZV0X7csLLphdAr5fMLgki56AVP8LyEHvXtrJfUvJSQjaslYa2Og30ugc7dIMwkI639uybroZ7dqUU0NtY9Mbg7JFMngxpu-0qOI9oapeO3PLxH_52Vu6Nfq9aHHelkpBl7oFvmRM8pJzxQ4PTOdOC_fFgBj-7rf7nuE8VgYGEHyMe5y7OxLrQBD5AqwKCZ/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NBA TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNbaTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/CfG6zvpDAxqJwnoOxUoI--oNqSJa3hdcVm_fnZ_RDjA6Sk64hDtVNfAnT7z4CEF9-CF3LFkB109UBIJcKNWzR7w6G3OlyyZm5932zRIhhlHM4KWqMFgAykXl75CaI-66MfEuSlV4N-9s0NVS6xDjw8BFjfP7Ivffqnz6bydtGjlXIygWdIHCQE-rRzyYLtItPgrGsTbWnBcXDS7Mq1txBqU_JZPyuhR9pFwXYhKzxhsrDbI0IzWM03WSoYCbpcqs/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/UCl-w96QN0M4FkpFDe2TLFdW_3DJh8vP-SO11EWVF1JsP7TiEaDpbNB6kxM_gA68C3-kcbofgcURV1P4K5wtb_EWP7uMOptzVEZdsxWYp-d_EpzWKeUNoxODqtC4lpjdkgy1Sr4ev6TcocYxSWNmhDPyZ37puA1p80dwn2fU2O9iFukgLgQ9w65VOcNFI9sIR0F_CzgXZU8oSp3d21O6331OjnUDU22R2H7svI88jvJpKejyEzC5DzX0vHfTw2_b/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NICKTOONS (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNicktoons.tr",
-      "url": "http://31.43.191.140:8008/sunshine/dscRq7hY-43fVFuSzksMv_fHvxpRwBoNPzjPpF8g6BoGY-IVggjPoJEhUJAIE1wrYbjsstORTn8MimTOgQ7gogccth0WPEn1ghU-hoDyNal16h5RV2YRoXRAJ_CghTkhWccRv0CGsqQ--2yQf_YumqiGsnjM-ThoJB2mk7DPz9N9AlLzVPeASwrJJngEbqOVSGYcA9AhjC0P5tqVvmuIqmyXwpfeMG2UJ3f8jDgXvhkbmBOKsmKnrZF3c_u_tQuK/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/-e1aXmHLxLavHeCq110vG-BTQ3pXfoy2Was0aYjkKGmTTOhtT8yCxIi2plixHRZl1etUTjEozxYyPi42UWNQjKfSJ6IN3oNa1ewI0RQCmSFlpv9XznFLbdmGZUaMY3cJ0I5dUxaK8TWaLiQ20mLIFTYJQjGZqC9vcu1dEANBJ_J8kc83TXOI2Keuq0dJfQt6Lw9D0iWk9XxHN-755pu6RTku8yJzKPWwc9IkcUfXp88Yo5vuJ06WaLuFPRaX-QAG/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NOW HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "now.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xynMLRviX7LM1FYywJb6ITq2-ajvZUt2qZcwltRacLTydDNDar4b6h7UGCRK9NiWL54ExL7KWL-kFLeVWEqz5nPjYAoT9QkDPJQm8vA1yY0DyARtwKIQk4A5kUoQCY8n098kW4a7nIwFjgKUzM_t6R0eANvSyUOUvjIKK4OEhQHfIMjZcJM7-HhTOH01vLHdR1DiQvY-xMjMo7SZ0zM4EiyTS39a_LOcuGpFgkFYDMyp4b69-vRDJZImP8D6DbPC/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ji0ZXftjMQR1Tmjmyz1g0bObFuYGcqStVPkaqOtqdT2vRwV0xeJcIss5S35n4RgDx4J7DnLX_WDKdpbLjN4CzSy7afKqSZOujQLYsU6wGSBJbymR4074iA3RuvWhEcJj6G4UEB9OOtZUQrewTQqMxZHucX-yp5CBB5rBHkbAnHkeEv4L8bRzlDSK6Wqh3NV9RK1pBZaDM6JBqxwNVmsVrC8I33UukuYY7uvMfkZyJwIO5NGrUCBzgUi1l3Suy7t1/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NR1 DAMAR HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNr1Damar.tr",
-      "url": "http://109.205.187.150:8008/sunshine/4l1ysZTZQ6YSiYvCLk7sztRhbh-OCpe3pE0vw4iIbFG-UEqfBu21Sr0l8PYUQ85zqHqkRkkZ_M_oBAb28F-9P9XJZ-re70d1D86zQo7md8axAIN5iLh1taXswC6uw5EeIXq8Sru2XYhp9q2_JJV2TXNozCvZHEUyGUUhu7HNieBpko-KYivzaUMlO0WpCsAxzRm1TUJhTmogXcbUn9LAsIaM9xGhMj3fk7VKdWPaqqMQBcrdeu5g7vniA1oNub4K/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/Z8BMA7w4yD0KWGudyHm0C5YHzs2XPB6tpS687LUSO399_e1ypP0zb80QwSxUZnefoC3xDtX8xo7726xBg4gxywV31TR7tKyz0GXj482-DOPabaZ1o1TD3YO9L77ZKinZ9SDzwpXCBL7656x24vS7Jhwn8EEZChcWW0YfYMW2DB5IzTjmMinhLjfUp3GaaYUWJXRBW7gykG6tSm3nKaaLoxj-HNlAo_RhyKWeCxKZIYjn0ocSd8SwnhLgeIU_qO9S/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NTV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNtv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/p6xFjfV6dZX58jRUk0tyDNDV-FXS6OwmLyjt2AzMYC-4AKXzsB51Ddc79y1I8DLX0XyRX8_Vi9fbhefnDyyGT7hmWO-aUtOQ68u58wIaAl_1Kipsu7mTOM4ut6_kVRbLsTnKa-KBNoJ58eEDVIQWJpAvaCTrBnlrACn5EAD_LEs4U-zXpL_KL0dG4TNCUGtvjWSLR-VfaSVPRpvOjNh_yl3mSRumBTZfT9Qj9Im6H4Ber5DRkezZ8CJQX_QIMLKa/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/UwvtZvGn2F7re9l2F0heWNoiHM5JjsNhHZ4GDW1uAODV6B7kRI9BrbsDrIdogJ1n3-V_ljRcBFi3ygoqaKvhV3qEKSNQb0yPf_2tCIRVNG0QFiOBwNoHzxo_2OCjNDY7l6dlSc4DHYdH66c1KQd7zRD4N2zlJMA1XmdJ1JK-mgfv8Y5SuuArJAG80QTUnRbD2gpvwRpXpOxnIrIQvGdK_M_CmHekl0AsTnitsmKREDEc1hlERKuuMncB8ijuWEEN/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NUMBER1 TURK HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNumber1Turk.tr",
-      "url": "http://109.205.187.150:8008/sunshine/G_11GIZZjTq-v5pa-GT4I4M295qQmFohKVSwIBw8YcEMp3eWwHeqsS0l7buHUxwIUj0NwUF60r3nCrRP_2ya2DlWEa2r2mHYfqqsca13ZsdORd1LTwQSHYzkxpDZfYHhn06mj7nS4Ym3WWFoYz6YbdXjL4Lb8HH8dxULnXvlldrBsH9T0b6yTSD6w9fBbu4BoF47IDCDqNjriCgN8ZsQPuh40FY278XUYC7WZv_KrY3oWcHCLcMgGjtP4-Q79d5f/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/wZlH3fTcMZeGbI-LnBEJt11a9UzjcK3_K9QTsWjTFCrmaUUoIEId3TcEV7ndaNOh94ViFv9NgAsmNsosQnNTBptH8rpMQHWAncD6Vur_NLnQfq7ccH5_86Mb9cryOJWgNv4LyPCbT6VqftNGYWyUEPc0psQXUBFwHZ-JGL4KUyMQVHHDWok_j2GpsCoIyO5hfffcYP0Wygylshx6svBk1ssv6J56yFsgCDC5OO5j_P5Q_Ge9-c7sk7E9-_1Im5ST/hls/index.m3u8"
     },
     {
       "ad": "4K TR: NUMBER1 TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrNumber1Tv.tr",
-      "url": "http://185.244.37.56:8008/sunshine/0jWM-DOpuT0GXicuVjgh0dWWypR_18FIQHQzj0MZ75qsLk7XoEl5Jd3UKnESguLaM7m5eWWYZqibnGvQVGYwYZVn8XNdS308SWEwOQ_LqxXH9pzA0N5LgHcBSyHUNTuf8vf3l2CuRgp9Ca-OPoSVLSjeMZ2k1P5BUju85BIkgNV266ovUhBs4Y8e-6g7X7TiKZogjRymqsOTjeOZYKPhIL689y_RK_5oKvkhUyS8JbytvulhuGd_P_7z2paRfQFg/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/Bxluvz8Pg9Ek1xeg9q1kU6LMmhCkPV9D15Vn_Ti7pwzImDuvoOQuyZQajfI6gLt3IKxc6txJKdi7po96dONiiKJwN5323KsVNjvRubAOz8aVgzkyLg8InzrIzo_MMobgbijcHh-u38RQ5Zg4qlNizfx-r9Somdm7-0q4w0yA7pvZRpCNYS8vLzc1AfPdDf1OUlPBZxmvufDhXzT23qEFEGFxtcs8hHJuH3pMXgVNLUkwz8NH_dUz1ZWmqBIbxpUV/hls/index.m3u8"
     },
     {
       "ad": "4K TR: POWER TURK HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrPowerTurk.tr",
-      "url": "http://185.244.37.56:8008/sunshine/d8OsiDJF4hStrcZcqsj4BtbAIrFpzhA_-Ca3_tYICzzhI274v2DYhAETw4XEd2iblqaB1PCPK20z_lgpeZWvhcPG1P30HXZoxzt0KMMxHhHd_w5BNCvpaeBfHYt5wWF35Gp9PysFbfk9H6g6-6l5InF_jOHn98x0XYIoYp7797kl5PQGFsSNdinSfSWBIT8owNHY_x1WpmpFvbi8YuHCWlqya2yJYuzrDQMRoEK8RCMWIttsfI3_C07DhcfGJUpa/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/k150wklLPeVWa1hTFWffONCWiBnqN3DmsskdfZqabFDrt0RCoV4KTdQStcbtHWa_vCLD8dO_gtNFJyqbDqPZCx1vGMMFJwk8TR7-szVtCGAknzJGOac9OyJrZNW5kwiSUKTxlXvkQ_kmZvnoZq_u5H8b0srz3Yw_YsCWhwwfdDTorj0wwPe0pnpPXj3X6xTGYY4Ua8NG0qGJze8vpCLtkmnft1iHbvG2ZcyHqy4uiE7A-yfJinJk3Fwb2XdsLgum/hls/index.m3u8"
     },
     {
       "ad": "4K TR: POWER TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrPowerTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/6mbqh31wuC7q2DeUZL9fypFDsDQivh1BzFqhL7POnjkpWvUCVcb4G0ybvbSp4RMsmtsmrEcf1Ts4JKr4T-XIAOfP01N4P1IiAEzGpfC7Wp5tpi6Sw8-BDsvKX25NvGW-7XsRiUBPO036e1X3Hkv391I4g6Sv15zrVEwdX6zNqqPkRtrJJgfv_8wIfDyslrhM19358lpnkSKJT5e99bGecyceYzS4lk1jvtCM5-8XnrqWFzsB0jXHRENg5UiebIua/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/nASHssRW1R3UqPCG7i4NworpRyJ8EQaS_ITJUg4-51_ZsfoK5jbMbGpPrZ4e-xARhCpCe1D-8S_R6bW3OSfkv0cTwkQyE-9hXxJIYCbeQl5OV2vqJ6yx9Mo5i-pFcRNh08MdZEjzLtjeFGEZ2PE_Egj41p_cTsEl2QOsQ8XkMrQwCQjJ98CBai6x8dKRILFSVhqUfl0nm3ME_rnl-L1OyENOYs0QIq4dDKFRMju163Ypg8MgyxUMzYoFMl_ez6vS/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA 1002 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNema1002.tr",
-      "url": "http://109.205.187.150:8008/sunshine/tvp5QS04AM6EBajhNaX23IfuTxc3o5IBIRk2Unz3RsAb7Hn-TvUmrJQxy_6soh5NP7LQREKWaYvd1cisMBCj0c3e3USIlwmnHv8BfU2D2Q9GKyydM0EuqJ2Do1IXxp2eukRjXkj9KpHov3idw7DM-XrLynMIUIHl1u9KfkQ_4tVLGIp4Z4-24abDzgrplOvJy8LWKKVozsgWoTrf_tYUHpy-z-F_nHTaAF3YO19_NkIEIcsbRzERVL5ChTj9ne_b/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/1Z2iFzdqCr3ivGwEWEfZiGm7Ne_7uDQBArKoxNQQx_HCElp-FuSHfsp8zjDxYxB_j1ZFY89PwO8IYevNqgQAicqpZwC1qYSYAqZ1-bsU0t04qkHEf3iEqHp4hXDu-4qjErk5sKQF_bQKZPXn4YfW9nBKfGWTU0SGTv_ySyOdLO3Biw2_VxtntFpyFEsLF7HIh73XXJsOaVmfAEGOWVmzpBXyE7brLLX1tc5LQEhFqfpCqn9fCwUOmM1f0KcgI_g8/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA A LE 2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaALe2.tr",
-      "url": "http://31.43.191.154:8008/sunshine/K8zWS_78iFu2zDow4zYSIFA2bt1j6a9CmuqxQBqr6wSYuV3OSpPyRHVGxKSQViKhcMi-HI1m4YfxkmL9KtyeHFuDpXujGbT2qMmwD0hHxv9-4xKbxuEPtfxq-gZJ4sCXIpp5I8_-_ZPN0mloXj-ekI7HizotC1sQSSlE6DpQ-yHRTuhPTwUeZxCnakHLamZE3lkO43Y4zdUHTGoEFWmFTMHbDeIaziuDqjGCF0kXx-sQBnKsEX9Dv_zc0bpxGzI_/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/bwYGOi9eR_QhHEF6Fp5FU4oFnxPVGWKKeKTvhflMrDQEWulqhk5hWDJ5CglQbnVd-xz1wQKRMYFcNjzkLjfQ07L_B_iCmPsQ-zb49OJrB6-s94oziPLpni4QDa4d4CNJ9sPL49TD7dV0lGMj8oh6WfOFb_pnI3cepjFNLQv9L5tlYJ52qtPIoaSO8f9Wq1uib2tFimjzldNo9IxVr3zh02bIddSoNpq7PDDgHMRPzhwmgh5Dxh5qNqThXVOfOIBE/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA A LE HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaALe.tr",
-      "url": "http://185.244.37.56:8008/sunshine/wr53XXwZZaI5gWN1r2pVvapIgaoo-AIlONyMen7aD0FwLdh0yqNSOMRrCgk2Qixb7GNXH-YnwMJmeiDGCCN0eEui0LEhCJUzh9rFO8gNv6tMqx3Z7tyDhF6XuQ2I96Q6efd--L0fF18gepAI5Cmn9wjSKDqbgzWdZxU8agXwwbnHxZVtpYH9PAXPPwHb2WuF-Vu_6Ve5Fku8sdLZV-z8eUEOAS02rSdEqgOFNKCl5-fthUJYlueZ3mGLyMDOWizA/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/jRfEvQhQYKYxGt_s3QqzAzCWDv_pMbWweh6qUI8_kgV_TQGmfcmKrW6oE3apGM4lXuHGXFnLzELawoWSyJXLRHTao68LLvquYH6XcISI-o6tp-6ZpgBfzJAGHI1CFwC1P5LKSl9LIJP5snNmINSmU3Sdsf5LV15yTW_YfhZmA_jOxpd_xH36wu_B7HCneC6EUT58tKAQboSfsjth4Wto5N_5qBZY-cXjYUU7IzSHKi-5F8P0nuKiKTD-fX9zQc0x/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA AKS YON 2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaAksYon2.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uJK5tEGB5e5710bnv6WlpmE0aat0otqd-zs6qduBrC9pmSUYUEgdezhDIr97t6bzzREbdnFfOkfcK4kujyB4EIjfX450fAQK6bXeA4B6agpkrO-0u9wx6mtTB2fNi8-xZuQ-S99daKyg70GKYmILZ73w8L6TolxlC_LxRyL83qsqOGT5vi2c6yMXQIkBHK6NsW8C5CLW9heKUdxQIMvkNt7EDJqkocJMOwc4yGoJvizBAJiMWXDaPga5BqrPHXJy/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/XYxA9XnhzWBSwwAhnhI18dFpwu91ZbNxqWpHG9AgAVWSM0OoUlFcCPJ9xJ--KaZi_YMFtKHWxhtKyrIB8XPccI_LwXKPGiS0e70uziA6uPF66CdQX80aaBw9TDPpsZojxb0na7Sh9PPZns0R1m2Wm97OBVC7JVbqRgPU8rxQiQKkba4ZgyLGAWSQw8d9-NBkfb5S88qrVHIZnoxw5POmvIayOH_oRZ_ZeMF5HBr6PR84Mk1goV0TM6ajDiLCK8H8/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA KOMED HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaKomed.tr",
-      "url": "http://109.205.187.150:8008/sunshine/EzrTW35eOqvpP8zEpIy6p1ySrIwEw_dv7kABgndIpfCXljg9CwEliUedqK9MXOdntETZwZVGDosLNGRyrrMfUqRqhdPPV5v3jVw7JKlpKN-KmP6WxFvFKzdVo9937cURfNux3o6tmzdUfthWbN7EB5BbvWtoOLFy9DjROcphmK3lOhU4Ot4o1v6EAP1CNaL8Bkj-uV2IF0zl1sXX7VGO1p6KvPbHIMChBtvY_Rsx_WoOa2vyNWyVMIGFrj5ISKvf/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/gUR1uoAgmZSz8XzV6XrMHi9KX6Wmdb-R7_PC5zBhrezb49SkDEy1oR8EcyZwCmXHS6lvNqHvKmHWp52j2DZXpQpLTk9iq1J8pmmeeZBzBV3xjfg3_YhnZVRf-2WyClXa8Di3NhE4R8Oe3Sek_0Iua4eARF08RhkCnBQYxxQYWUMtfwAM-t__QnPD-T_HgYmk0-NWKQNwb4rfTRyZrTyQRPzZ0pRh4WBXxSf9LNB0Nxq5g0Vrwr0waAsujfU_cXBm/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA TV 1001 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaTv1001.tr",
-      "url": "http://31.43.191.154:8008/sunshine/1hA1kslit3TwZLXp8CDn2JXCXgc1HXdOH-xCmbW-RJLUrUA2PZjR-9C6OY8R8sFl7UJxoT6UBZNSmWqVJpwrOvjONDcJTI1eXqXLHvSjGlSUxMASb8MpTB_9CgT9bRHm0OOyBD3foFGquN2oOzA6FiRzZamilnFN9fkG0f9OPpIrVpVSD3kCM5T5TkCv-h9M7Gx9kfBs7ck0_4MlTWnumhFYDbpSHbYp77zIA15mQeXv8rjv_1hz9c7HBRcsz6Cn/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/AlxC9zQHEgm9kjCgt5QVr5BkTuNMOe7IwLVfoW-bxynvx0eN0nbUZNCMrdSIy14mVHrYCMooTphOynTTka224uuxKMLWJjEsdPpIEP-MfN_vuc6ke4Tvls4MCvyenfZE3LI3oR33OSO8-tIHcEjslq3C2hQVodBEoMsun3KQ-NzAXocE17ANy-veL2VbGeZkGrmJ6F7sSVFh32VKHI8EMF9FU5S4VoXqPbwOm09GOhOJOD0EXprQcIxuc3Y3v8tx/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA TV 2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaTv2.tr",
-      "url": "http://185.244.37.56:8008/sunshine/uIwiRRPpT8PrtKjxDRzeTLguzoMqZ5AtlTh0W0HIrNMlyDqLeIbViaFRjr9LQ8Vn4n6wKI8R45zSBBBjwarpK_p3NPO7hyNKnt54j8YEyGJDLOvQfxFhGPcO4OHiU41yyQ5zNRaSpW-wRtEg-W-Dm6e3fjAdG4Y8YfJNK9_YqgJI4X_JB4oBcTF4o_Zu0UpENKtkckWC4lZRSjgTlsY9ZfVt_N_1oBSKFSDq3U6PS9v31pajl77ogAP1pjse0CBd/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/_qAy6MbNUGa9BqYs3WTg8e0gMV9sojj5t6EHclPrYYq1ugazxJYMy4lhaHlFVxCs0jNYIYz-igmo5zlePPoCqo4_fprHWqv-NIZ4H0cNt00YxU_0Z7X9kEeR5ChZakwQggSpvEJc0GbH7J7chpZkH7J5HRsWZ6QyK4uphkthGeMa-UsAxsMy7DoBcwbQS8LmWoVfOM1I7M2EssVK2-5B3jXWAQcPxzKvyzonU_Mej36qGep1oA3D9XeELT0AjKSJ/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA TV AKS YON HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaTvAksYon.tr",
-      "url": "http://185.244.37.56:8008/sunshine/zS8FLY9gm6_O6D3yQsY7T3OfpDIGmrkfkkWev2oprTEZBhmHriH5cdyV6o5EIf8-KJj6qk8LZdRV1wPPh7lKOFRlnlTUQQrK3vIk2sM0hkKVUnA6tCSiGyFRZvuofMoSuR27QBP4AunCn7HV0fMTBQHBStpXVWMW7cE6cPNQOuClCiZRMXI7fRNEbYjd5q9_DwY2FIcmnRolMlInTGMcW0wlnsiaGcL7s4mOSG4e73bK5Z_g75hN3uWVflSfvaQq/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/rnzvposW5NVT2HB_15XsQWynrjJx_DWpWvUn6SHLiag2gK5rRR2Ha3ebBbtghz4bfQEgFB8iZgqMdAx0aM4lUmS6XSw6W5jMCih1-qCucZFkRC32aeuYZYluUedG8PJ0mzVx9LbxQY3k9d61VYfAxxneq0hsJnOcdUVA2gfJdDVRj3npRJCD-YASWy0Mr7-oo1wHmDhA-KAJCU6TWXZcnp9w-H38Knnm2E-8BcnnTFvV28oV_yuowmVPLgnwtvJA/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaTv.tr",
-      "url": "http://185.244.37.56:8008/sunshine/DSlHCbuoCe6hxSoL_A_PYHiEiztqnitHmCr4PfvkC_TBKPCXI9uCJZQlRz_kG9Va_l629F7ymcMLwjwZQpp9RPVRFPt22_s6RGdNB_7xCwcMf_htKVrACrU-Kf4NDChwHBN-o1vHtZBzF798RzSXo23ZsOLCzzehlAXWXqe6A975qX6TPWn9PhWS0kNz8XBqvD-ducYGDLUdNSGefUp0McgzQhxO8JOZarwMnPzEXPD7nB6TKh_sETCxnuPt-cFi/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/SX2Hxs6TTqUXYQrrbXTh9_PF4BMEbQC2ZPpqBn1tuYTIQRmoQOKrzAgFC3DnULx3_9YMKycIbOLrQO6q6Twaz8no8xwpyTkPtuMozlK43En83tnveRKaNX297iefURMKWI1fg4KBQGAQNHomsQSghBl1-nElHCTlb0eVCdSmofVgS4iNL151WbuHJJHflYNRZ6_vG7su4hT3UTXnxn3FOwQZdETolcfFdF1YvM1UVTf3_wYr1SeA4dxI23F56XHF/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA YERL 2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaYerl2.tr",
-      "url": "http://185.244.37.56:8008/sunshine/SyST1_39NdxRZ7EjUHM-djwNYf4FrK1kVZNTSsZuyBa8mix1hrfy4HsfzvRDNcqxAqU6p3XegWWa-tllHb3ogSRwatYXRvlP_R6HZRVMJW76D_CTRlPUoFWhg5_BszYDiWxRDEaigdd0bCUKPQ2IjwB0G5oRu9B0AYPyV-xKw-rqEKx0yRvIUsfvf_m-eCrpUiyJrem72kIeanaSk-wDcjClGzVL9Ts0FKUCWszm9RbWYU84hDHmust-KDxab1_5/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/3PCApQkUSMb3se5TEbv1suT0f5G6m2m17PhBy_Zmg1xG_kgJvONAtpuisakD-VUW5XeCMfmqTDUw1e6mc3Tq3TQJWhJop_ua2xojc6Baa6LjQD1btwEOhkbDR-kRWmtQ6mNg8Xld3gm72k7r3mJPQY3qlKgZmXqtYM7sSTouEeWLUPsFLFZ7RYTM3gQEOjlH0Dg8GvqGFqppJBNJfr50NPIM8ysRz890tShaoPQEKrS3vklQvyRbF8S846F0MiCa/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S NEMA YERL HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSNemaYerl.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4hLSTqkLCXZh5yHdBMfoApstLyc418K_oMOKZBKuu2lLWG8xVgir-xauEfyMFb2onbKsvWB_51P7ECBHIzzooY_GJIQFB_OKLphlqrnWUzYytYNiu-E7lB3qBSbNM8906gq-NQyG34qBq42NVkWx8cftL3A49xJcA4kv4NxF36wf_zeRucMTauoNdrcSuDtIiHOlT6fTy-aGesAyFhW6fY6jz-ekBm2_6vnh-66agHsfNoqSiLm77ZQCDbEiweJq/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eEWB7_A6u4B8e6yLvRyibS4WL7pQ8NUaO65vsOFM1PK9N6rp7fQhP78ChBMp_VeWfzOf_ddKG_LdqZmJFJtIRknLYl_MqomeLTYvjFRy4vSRMi2rpcJflMvN2MENaGsZFydxvPFrwiLpy23NeUc5f7YwPwNZyS2Zx6nQiee2-oJEEN9679Pw2fHgkX0GXDBfcvyhTbmj15cCGp_Qwxkz77PhpFZNyG25zSe6Mm9QcaTZT91CJHGXbTVZomP1mM47/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S SPORT (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSSport.tr",
-      "url": "http://31.43.191.140:8008/sunshine/UKB-SIwmC86ha-1YqpCJFfU9lByAMhYLK0YllmqYd8apmZp9MJ2UntDQukn1VujZiWW1I6dXu0uKD-cbKnExLVC8k4R25eZa812P5rdyp5rYkfo3WPX_ffh-lacWLXiiCgZb-U2OUtRb1M0OqhD5RAy-K861gJywvaAStCxg_M7q08kZIOnX6uUrwimBkX45T9EIf7jGvoRMKEA2-gtz_NAbV4S1AShnn7nkjj3DRbLJ7HKMwi1XbFgEmVVPKIUG/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/2Vrgj_P7hSgaXQ805ST-BzCIT3mLhMnwd0gLss0mzWuND4OPj5NTfhYHBiZOqeO0tGCoLtfPapCVALtN_JzvDoWtPGaHZZRngmGkIBQWimd_cD_kH8-xesDHQJ3OgRlHswaowgJzuldtjxoGbcLvebNxvJvjU8jNfOM-4REsqXrkZCwpFDqa94AxRTvRmMzsyul-Oyk5BeliOTaUuf_YAFRfJId9juzsmslP6vY28zvVsN3bGL_xCB9KDGsnNYfC/hls/index.m3u8"
     },
     {
       "ad": "4K TR: S SPORT 2 (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSSport2.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ouGEWKFvQUhvtAiy1ywdymYthqZNKqsCm6fsQ9tp2o22ToHDO64P1fw5BUfu10VOQ5tgStfZUy8BFK5CkM6sjd15hnoROlmlYOvfGdYVigNiu6NSLNziEHs5KiPgUBCIefeKE3IQoMqKgk-x11Aj8wiNxdcnatzu_GFM_nEWpsiFCge3Jv3JgsAeQJ676wEqOubgMvkQ1feoWft8iEmsj-TECVe4loHp00EBe-oqDf6K0AWRvKC7E_AOlmNUejv-/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6rzWRbUq4md1Qz0RgmqBlxGe8vWYvMIT6mY-nc4Ps1Ri2LrNbVGxw1UIqvnT134JRVqOvIsCqM-KDNeo1Z9qg1XuGlJKV5fXHMpDeW4j0qfxgupisi_cs3MlgtYOPcfJBj5uhci6zpbf8JG97HOT7cF44Dm_3141eesRu1PQll_gyVkh08Ac1SN0248O55IrwqEz6_T_AMyT7BWRrsKSdAKN9tFekxo3-X_hI25oRQ_oG1LQ21KLo6qbar7-eQzu/hls/index.m3u8"
     },
     {
       "ad": "4K TR: SHOW TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "showtv.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xCJWmML1URXQYChFOEt__udxBzq5AMqpw0tJ-grdfw19JIxzdbMGcqxjfvD12gJd_9m0AbHUvqOa2Nvc1DseAQYhCcWwKDWnsPP2ip5Tsj8W7eygDDY3LNw67m0CSD031KkKhw4O3QWab5AKEY-5XuLecbJKGHZsUsflMOxeCYUr6A9LaZ8u0O6FGNPTS8bpybWXEXw-3AIJRGgaxRJtR27uS3_-sIBtq4hzbCdqHfmKWcaAjDhGl9x_g6qqiu_l/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/UYniCeeR2Az5LisCcCSi4W8RgGJnTvX1FdaQ9qpGesOFus7HJYbJxjlym-CrgSh-Jy14xzmcTWqiQUD38DOmm9CwVHUp5Xeql0BLgjbkjhlwjmRTeUORkCMTjb4Jpyt_XtWv381IoWIFG5LcBsj4sn8DcEwhhBaHsrMRNIVWS0pW1UrldeNyYFGm1O97cRs23Sy8R4F29MQc1uObnG8kJq8iOgclR3KfQElRnr3dtQ36dsURWemvD4wGpkUPjWqz/hls/index.m3u8"
     },
     {
       "ad": "4K TR: SOZCU TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSozcuTv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-1gIsElhPeAM6JC58sRMPcIFjpLBWYVMXETJ57ueCf4IlrdrCu7ioqa_s4OXqM5TsBJxTKGzNFtpRYRHQ_bGmEQeFdICbPK-bOjZZt8vYP0dYQ3xVo4xj-S89aOA_5AUir3Cykn4Cjk3vFixjdN6QWBouYVwlzy8HEEQOIx19Z8qJBDuQ0bm1vYieSpnDfP0YXF_z3qW8BCSh90CrntjBZqnE1iJBypR5_RcEFGXwACsFBCCJ7y8ALN6z08m5S_c/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/n09MeCxvcjFZpybRamyf47iouDuWcmGvFs1SA4C7LMgCNpktuxLn_FZ8Spv7do5uqNT3v4-CTgD5ORJZ1-W-bBmVpDWE75fchSW9_yL2PXB4-tpq0fjpaLERs_sd0azwKkrh9X8t2ioGHKM-BhKWUOO7sM-4JdCJsE19csPl78DDZm42jcccXxWD30_1OB1tVbANNs-ppnRd75D8lDtRwn_D658z69gSIDOnict-eK6GJp9PPNzygwnBoAMIZ5vU/hls/index.m3u8"
     },
     {
       "ad": "4K TR: SPOR SMART (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSporSmart.tr",
-      "url": "http://31.43.191.154:8008/sunshine/yZmNGDCS9gfT5wZyjdqzk8o-5BsMIpWFJWfdCsH6NdJ7cQr7c9RgmuFof3UkZDLqX8cxK2h459AvnrRy4NRkcsEBLMjSShQp-BfjQ_vCBKS-FNwzwx4G7z8aor2n2RjaCvCu-4jfyWrP-3yAtVt4PMwIy83fbGMQhQuBkVJJDOGUlayZ3IPWqoNOpG0sA0hF0hW8WdRD0XpXw2Ml0GacRRKgnym-pKSHV8Jk09tv-zwc9UZHbL55hMEYExDW9Lgx/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/MZlE7vGszzWsrC_IWPbtOLjWpKHKL9yqkbyrtBQjDON6I2pMjuTrxryAt2wLwqR4zERNBK5qWYUDI_V9zPU8y8YUsByNOKpaRsmYB2qxKbbB7T-F4_wHWab2oO9Q93SSEh8n0DosZkOI5wXchjc5iSLhFU4Fafkvhyayh4BK4Rm8QQUhJ58obmJsc0gYkQSYx1cwzQXr1vVSN8b2bnK9yibqtAHxo4uIn-UqoussFMZHVqfwmecBKc7i-I8JYkbC/hls/index.m3u8"
     },
     {
       "ad": "4K TR: SPORTS TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrSportsTv.tr",
-      "url": "http://185.244.37.56:8008/sunshine/IiVOMgMC14bQ92wqHj8JWGOAssJM4VIVblMNp_Wg5r4PdIFE35fJghrbKR89YKVRJgERhqJeaUNZWq304pzz-_Muv9vzCbvWMMssAgobvR48_PUAEDDIio70AqK6g_Qesv8WBoICPnWrtjcN-cW-yqkXvEsf6k8L0SflAuFdJpnc3Qndwgm5vWw8GJAqyaYduOt4wXXn_EHBHLWuMvqpxUu85AtgOFkdkm80mjiJ1uDWOZnUEEmTcWOw1sl_IykW/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/dUJNBvGbndOyyrsR-ur55gcZgaZrz8p6GpAa9vglNfYUKi3t_deMUICoJkPVLYh_TD-s1p6VSTXi9QzVd2boisOnmou9sJJh5FXNZs7rW-Xm_bWZg_G6WI8lFBpe9qhPUuK1xYchqB1L4pYrMSMRtaBQAAOz2qVVLxzDhPSRbnxrFgB6y2xJKruuz0vUbO-dG-J5eQl9jD1k5_YxHCft9Z9YjIsYu28d_BX8wiJ6UxOXzz91oqMq3JH7_y4Y2FRp/hls/index.m3u8"
     },
     {
       "ad": "4K TR: STAR TV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "startv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/elF1_3kBnEtz2OnlsE7263mlpEVudjnf4gbzgN2e1j5PyMHKfdXGiWABLJk30jBp8pzH046BfxT0KVJEyITsjMUdmBqlnJaFtutkge7Y_c0qKozWQpa_1Yv-KaEQI_FqRB9UuojyXfFTdGY67ezq-CccsDZXTgWAQgKbtoK_zs8IGEZOFzJ0Ly9zgosF3CZxrGcdYUweaZUzaE0qXALYSiS7tlI1oarm7Hnan2dsl8PpzuqnYHCzV4M8Nx27PFcp/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/El20-QLV1I7S-qG_x_weMTSDIJRNdzmExDvuntm-czYAbiEGixh06tHI38RCdgXNbFO6pGMVrcwybtLXS4ySsdksp6JijQiJbm1wAsG2IrDXyWlsAfBmDUKUYZN8rnoAJTC74ME5Aaoyv_P7qXu8-DiDTit5hu6uNOWheMkNuhUtOKaS19jTCkmRayBgQDt2V1TYKrbVuGUOvQHU6Gl2aVWbUQ87gbYa3jUorHdN1IMi0drHJlP7FOe6Tsujzmpg/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TEVE2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTeve2.tr",
-      "url": "http://109.205.187.150:8008/sunshine/5O9Z5GOc9gH3RhiUE3kKmkhcPzSZnTAphuSQMV1sqfU-TlkwS2_-3ULOoa21gjRi5KAVraUnfuLw9RvEpQCZfua16KDtdE29HG1OXp0gjsBj2HLZzo7emK_VNfHJAKJLA2EC8ALBRmLMNUlqGC2fOsqWjQdIlU7YSl0pbST1u-0mW3uOn0HJOgeaKDbCB2jAl0ZA8Muk-REZ8QOiMuOUSbCvMjJa7yDPElnhN3ISlCw6vMpYQ5eq7t4VUQYLaFU3/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/xNkRPUr23LpEKA6wOm5FWfhXsFZPSw1M5j7MwBol_bqUvLVnjE9GAhsThGkMq0lnQV_xzJpLqxpeg_2jrormbRG6MtURoY3UpVohjnNYbmRyahXGyFNOE93r5LjCgM2SIp24gNXp_u3qrycinkwSfsO0TIkyJTe08qKjItNuWTFJsUIJtd3-3qte0ppJkx61ykfQd23gfPZ1c7zGR_ClKcDXchxiSbyCzCzs8bdAeU3WRrwtPGr-8qPF5KEdtq_M/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TGRT HABER HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTgrtHaber.tr",
-      "url": "http://31.43.191.154:8008/sunshine/bppZboJ-HoWTeF6ioR7v58VKLLgHOtwJB11BpEWy4GOJGNwUVCTDS7HikeT_fHIB3jdOd4V3Mbo0eF7z50chjeWTKD1FaGvXX08f4c5WYqlBuNQOUxL-nv53y7hlJHXBFUKHrqEqxKt3-DEgEUNwp3YrBY7wTnUjv4rzxql7VjITmJWG5TRr1rMU1AzbyhpG5KLEKaiQsfEhwT4VCPHhlXfWREYnoDvf7I7aXTasS4yw0N8ZVG_G6nZ_hjcExMXz/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/qoDuCb7BufyWEQGyrdocgL0aAfBajxxrWkP3doc4IKzksR_z3N93eBmKfFYAguRd3sDVZ58errD-iHYAExRhQSq00EWrSls-1UxjLgUSbLrajwidVQqfSNSQWQnbHOm532qL3Zo0Jl1rQP75BcuM6jRTRllXgo9-h9OULa03ZCoUF8SeyBTfshG8uBxTmrch6JKC-pIMVkJ6ERNWuIc1kZ5BQjFDSbucxQs7DJ1FXv0oautDL9JZrFJkBmFOeG2z/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TJK TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTjkTv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RPe-XRdXnwjZiaQtOj9D2kEtAdwCPamIXJ72y8Hn8hCXrCLdsWje-qe6I20CpUbVgzAWBU6cZKQHi2E_2wurq2SwMHyhbYfui6LkeUw5QGW38Z1DVAvVlBk73lreGWDwiPlKQGmqtJP_k5x4ohyHYncm-yo0IzMTwXtrF9MrZNT1XvieKZtl-qQfhAbW6hK567nGabTkuSivWSQSdR-emGje3juagTr3uAWv1_9xu92PJe6HEem-7d6ctp6EdpSa/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_B5zZLECbMgxxJiuoQY7MbZhE2sUwumToAg4cfMDRydmO0CE-Dtg9vJrRlvw1WlV7WkgeWqsMWgeh5Pn-yD47nZaIfFfiCuFZ3xflysrMHY5UQiw72oyaR5XRZujeSF5UB1RVIToLHwVVhP7IvUPCAee01KmZj2CUOKgZ3vaQWW92iig1JpN76SUEdWOxHdYjkDXbfKPUOwmSLj3WKS0jlMnxxxIUaImI1QPC3vXE8E1H8jSX-Vgkilm1RaLvBh2/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT 2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrt2.tr",
-      "url": "http://31.43.191.154:8008/sunshine/xJn3Qug5zOx4n_cCISFzlv6iEgu-HCqqaZr9ClDH1Y42VjjjztDa5I_zh0IQc8lz3-4KBZXXMsgDWMFzlyDKHhJSPte2GM3j4LqcWqoKqD7oCKhCgZlxZQZjs5K7YoExYEcbd_U_aMG4cS71WOBguV5rADafDTv41i0yaTQ4dvs3Vv2v_AzGrEfwDYZwJ1b7QPdDb2Lrr2I5MElY666Nflo2uxfVvPaFL0PaeFfapcKOOkAGorOLon3ExyQsyMC8/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/vlxpYdB8-zwum0qru6DXPhaabIVWcK85AT_EXPyEAoEiVRzTCjaybUnXJ0SaJnZv7mvJ5O1c-032uc_WdoKTUubn-nmKgL6qxR2TPgZThm1H-i_B-eWPbLqdhvSUo1HwJTU3wcWKRojwPjklY_M9MOB8atwrkY-GAJ3Aio6Hn39dgqXWJ5RPkvNWtb9ocET33--YUpxBXTOYgoRlcIAx9D0K58AHhG87jYw39xrCXaNXQgdlHYjf3TZanNU0wVJT/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT 3 (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrt3.tr",
-      "url": "http://31.43.191.140:8008/sunshine/hdS5vATB710l3hdXx9AuC_Cd2i6ZIG5HXTv25jvEm0-1LtPxdx6qW_kSM_bC5OBAD7U0DS6qL6A9oityuzXcoeWVZ1OxClHokquOlyH0YcTz9BTD6UvDsEfdL-I-mqLDcyxVCcOUBI1HTOHU6h5xsq9jDaP0MoYf1Tgxy0wqQZp82OnAEMaLQovm5Zv3gP1IukrS34kTLCC6YQftDIx1YvQ0Hrk8AB-TLzICfWuAJp7soP3dOPgS32tiTOA5Rt9j/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/_8IuIHGJxBuOyduuoNDhSnDJDLsuyLKlUK4n1Ed41ibG6iTACC0q7vDm2Y07RVvx5IPwQVU5AwqEnBYX4Nzu7S19MpbdKgTNSdTalSNCJo--PGKegH2H47l6a6FsET3B9F1ugLRPYxZNtFCBEWyTtppDfmmCnFcndKofNdwe0BAo32vpnpYIZIm5GIfzPC7zhFGNGJxm9iwoNF2H1oyvolrfB9lU-a1_g0A_2359CeCgKGS8SjsM_85sAFB6GWAu/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT AVAZ (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtAvaz.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/evTObqfrY5tjj-1AlMLEsgoHV7VxrHds_sxiHDUf1drWjKxU8gLOx_H-_nB1qAcfHVEJnutyluXBmTmWOoX60cduNh38jtzSL1oNd1KzSl3jSUwb5MJ4jo2p6j6pv_oRcwBmewpVgc9IRLtjrtQWSiXUxcCxxHtEennKXSMXCZh3T9vY7bwD7hG7QsbiVFUnkKbo8bkqU9xX_rviVc8CxLqIAZwiqVuT73fxdKaC5HJ49CPE8r7XxJBC6NRW69Kg/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mR9LSfswChgECDEXdKmFJDNe-WEQTdDUFs7fx7nLzEo2_wDnnu6jgaFCGoBB3W-VaBucKNMgboq1P9pmWNDLnwncU0f7fFwu-DgYcGopmKjSRJNU4-YvAUCG4DANBRj97GvaDrbIFj9097zQWI5RVoXm96ZYXqlyswfZV9Ffr8gt1qg9ztdMHnAtsfF5Zsq9fhGguYkU7xLeLOGJayntmQtXSgtR8J70USWzBJYE-3rS4jC1XOHYc8wBwtqLqR7-/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT BELGESEL HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtBelgesel.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sGhrZ4GnGTsP4O1t7sxsLkEHtHQAlbAhgJ0pP7uogeaK_oCnjsYGYldQmXm5sQua8rCVZXT4nYPravj3ff7mid6Ea8hlsq1kT1lAKgh49tbJAn9RSDJkWLKI82Lh4M1QKsu70j4FSRznKiDkS2xlnm5dqpJ5-gbL64SL3POvxPI7VBguHMBZjE_bWe0MFScHUXvbUhvt-b_otjb3UGiDNkn9zxDJd4xC1F4i49CmJBgGfjJrKTZFce6p0u4nC3L8/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TCp8N4psZxlTxfJxPb-2dB05P2J-WVqfr_0wKRAsvq27HPNkLmYF_o0bYTBsz7pcEoXI86NIfuhujyy6VIoNX0xGrWjORSzjc6VSxWU40QMz-ce1VpG4YL_LZMwn4e_XYvQaf4XwEdCof6TRTtuIPoLFprdJbwKVfr2w9j29eyI6QPOdGRR2pybYbUjUH5xhqqbIByZvjQ5wH-XjvLAlQTLl0DknJkTsuU-G5NBD63_2Q2P4ecJOP54AfnyVoMG0/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT HABER HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtHaber.tr",
-      "url": "http://31.43.191.154:8008/sunshine/dRGor6zBUqHkieXRsT9NDwvPqsPG10hmyWTBZ6t4m8pa-Cn0Srx5My2Sj20LUGASawR4aNRnbBJmzM5cERtmCDGzblo9bSEPOibvsSLNDWRPnOUx5H7SlCAxsla-sa3-jOI5FutlRvdgdvaqyySug5MPz6P8sZ8wPjzFF6t4ttmB7DpC3TFwlsM4lWOVI14sceSHd2I544puZrWCk9oaAS9QLFepiSB4DPduit-FJTwoMY_Fl1rJAHqFlNkJUQx2/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/iTKfXoytyzm0AeoQcx6AQhzTPQs9ii7uwmL3cQUIT8so8TV4L9rFARqMFkZb4xL0br6t_6KhxdPB81BYxutam32rdnoU_WpPvKH2CxLWAjigOj5gzSmLcR8yY5pJmQHGu42t8WcYQrhoPdBqQ26Wm4HVYs6oCkcJQciIQ1EW3tMwRh3zi1ic-WwgHEPhvheGXYz0DsofjVLDFgBSsgoGP-FufKi-Qsj8zqekgqpxABtJmY9Wf2y4Z4e1ErEZMvsR/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT KURD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtKurd.tr",
-      "url": "http://109.205.187.150:8008/sunshine/82yychjIIMpAmeSUU79vABZUSVByXGMert9JzZZ5IJQLflHX-nLacMFsiJPBPbs2bqNrqois7DhY5dLh3v_gIs1C_o48l_Z0Nb8d3D74icjmUaz9gvyMBdsNOIIboWVnUlurp3LJ2DxXqtPNofW1Hc9P-pAnvy2-tTwlR-OuAyKnGcOFAijH4yXA9wWN2eAykzm-jVYwRT0PZkzs8A65rTy2OkNhhY4gudJc0VIuRhrx2js4Jaox4BGSc8txORAl/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/Jrap8th9FkJOTjeSwwQTC_9338AyCSukW6ZBMOd41Ju1er01aOd8FsLEAFZ2Uh81peX7slv6ulE4x_5jeflMzkrH_LEhiJL1GRFt7e3he3jCu-S2ClQ_KWq6WkAhRmf8OAgPWu6FUxFCDHCTI__LQQ96Xv-WEY2yCzboSh361YcJp8Fc5do_Z1c2frr7g-A3pkkZ3RrwhEUiptdwivlnKCSNL-MkoqB7jQCPGo02qWNlCkCgz1b-SVOJpu9VUgDs/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT M Z K (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtMZK.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/snIgN4jej-tZghmHm2BWXNxi4MMYkNmHUuBcpEatajgUEHaK-cisJDBIb-ffGBdsIps2crQwVtGmSoHuUPpS0btAfJITLQB7S8H_m9zxKnGBT36t3dyNH2r5vmgy5r3-a8KMAgyl-AuOsjpnYi_3KDOtcsF7euI3RuDGBVF96iM_G0hWELo8IOOAlsLNVxCgEG_1QMbOn9VkaMWqi6EU4l-NdWvd18XMtXOtp3TYY7-yBHY6lCaDe7Jl23YMEO0x/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/E6egQiqq9q2BleTcmC11bDCpD4ljuJ4zUx_Hfe9JlRiqjlUuC0v--uQf9FBfaPzkI_2ML7I2V_T1JJA_MFtM4O2PkHEkuPJAjhwRwCFNvFAv0eJ0NPMWT_9MmuHmaGUQwXLmH-zb5RPjvHiIubjLVxJgs76aaAPlcwkveDP9kOv2pnFIvFUjs0or6xkeOag_Zg5Gbqk6dhGdPKqbIuceC521MdYrjv1FCgCU1YJ-kzsFZoZhJu6aZN_Hl9KbEB0a/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT OCUK HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtOcuk.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/N1TaEOLloCd7QjXEj9xX8At47S-OrDlsM2BzH032w9DnlcrQIrEWAbtAMNjFxsXVn0iOUWaszQoA0kBwtWZmWXf-Eu1v9fe9mhHRpjDHph6KcS2B9eR2XGas0e4T0dBGFHQsUg3uIMjnwHnE1uOTgC_xgi2qGsLMd9Tx1ph4v7uN7rCo0zB77BowvCYElyBqDQnSAZK2J-ArE-lHNI3AtefZ6ovt8SxHuBZXOcUDcu5mdRT8oQDySPBR345knLzk/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/5bh-gKOdFUHQFf3eelbM0ahBs4eBP2Swo5YpJ86Y4khMVVwNrQBoM9HsxdZ1hLbZ-i15k7HDtffUoQvig4ed0SWUYgpnLzvg5ZLBewEdiVpRFxE0dBpcJKjmMMN2_8Ou4beX5rBvJmPMqdyLGdmqpDhWwdKjqBCGeSW3rSqGNvcsF79oISokT5bVRSw0CFY3qCagh4m2VTQmR0H1er1Xps_fFmGOEOHyBG1yI3ij8N6qXI5MtHss45sVmF_kmi0P/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT SPOR HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtSpor.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/INgWngACTKusTb9l8aWNWD9YHQCvNqko8k31VqyxH9gANB6PBYFWqqKcra62CJvQxHJrlVEqVa4cgCOWQQMjvNE3fvxN4T-cx0awVCKPWdKmSN-7y34WJ5O8FtDVrqgJnFVJhDYXBAOcA7OW5X0bPOybFFnEqkzuQhhJSrujNsOLb4DEfgWf1dGTeoAqmGiYFygpji4aMWfa-zoH1tuqYC0vWzimLc0rSHhH_mYN9UFoPcxfrLcvsmrWysqOvyi-/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/ys3P6sBWFRSNZDu3bZbmf7o0RzNP6HiAtsxAVrBEEexHU6TrLYDK0DDAzreDHPVAJRxMX0eKkUFnjpQeKiZejg80clCTBjwdVxskFvEKsmh35GTaW_3Y0MV0VO7Cgkhg7qoMPDHR73NTRFc8GfDzCZjzQCnEtAklofT5DYLq3yJ24YDKFzoVSJfNxbs4ZlmQC_wXySngvdTaghgrIzCBl1pNYBM7R2ZaVaMw2_6e-bqpB-1yLjwhRy41VOHIXEnW/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT SPOR YILDIZ (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtSporYildiz.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JlGGOErfnMpnmbE7hp_FxG1mJL_e-kNt1fAQSGovVAqZYo_ldLChGE0f6IXaHPxgXt6untOea7Z6mi0Ev331Tt-Tfd210ig_3I_gxBJ0VWC0z8CQMg1bPJH6WxOkCJhH2c5Z4jYyOMcVYBualteRPPvplc-ZIsiQP3CYD_klt0qam0RltdL60OB-J4By-FuseaPbYRpnlai2LywTIWFxacgilF8gPSzAdqvrwH5VjIW1r4ZG7YEgg653aGKJvpx5/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2JTdpSwZBoTaMMthSvYzKGL5-QW_aXcEOIurkihfo6KI_W7bfwO85ZSJNkGIyG9dDN-dgxz-gb4KUlYjy-hxxzarYDSvc8_sJPjo6xC_ub5De9QNm0kJeyby1MmzZfVTPgA3Vhbv2RF7tn1DtO6rdgbEow6FsJkgV_YOQ-UwcSP3CCCdx2_7mjuCoGrC8DWcNtxM6XLXvRfkrU3B7dgitokDceGuSTQgEr4h2pl9W9hoRsaISjmGhJh_yJZx6rlN/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TRT T RK (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTrtTRk.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hA39GxsS_fufY0FV1igcFWZR47obohrXAlgN6Ra5jyQp2VptqqLgRGaR0HqrWT6CmQd7-9DbqUb7JtUhTYpVR0TzBD0xRYMNL7CxbgJl6GKK4xw5V5NtB3IyNXklwPsyOAUV1K6gNjNjnyWvPxT4cCZwh0VCgOFMKbgpXhVkMAuN5jiQP68ra0ZdLqV2ZX3aF__8H_2_lmEmUzRr848mysozn330vhe3CPYtqgHMVzRw3yW7_dUejrlHh03JS5Ga/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xXaVy04meCrxSbGk0KevR_Ca1pgFkbmBUx0YiD-1Ba8-pr6q7hb43OJM5FNzSZJuvgco3SwJxv_3ZugeovsW698KFcKosrU9kA2UTYScKyRRDyGBggBagODnxiLsK-irn4H7mMTvFu2eHtZB5_4RkzQSPjtjTHH8O_mMHs8AkApLSPogdgXXkRvLO48YPGviFNEp7ZGWCrcQet72hezg3BI3qxbLKN5WMH9XvWSqiWyusGB1EprY7YXMt5aF_m1W/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TV 100 (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTv100.tr",
-      "url": "http://31.43.191.140:8008/sunshine/kXoQas7w4XX3qAbywkBPZ7Gomem4tFwgArRZLg9Q5hEAY-mCTpiMYzkyOQvvT-npCU-57vzCgQ8Fl2HnJYfsV6MWPQmXqMZO6w7KDugkQ3zwNcTFfDJs5LYAO8xGD7a1dvtaIJ_V6RiFZ-JMInERr-EaRpxX8YtAn_KIcUHlfFvA6Czn0U2dGb9AWlKTNpx2tIdb9lRyCBzyncSxuxDT70xVmabRRYs3V4oWe5WRwoWIIx4eJQmCvsxTA-SW31tC/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/qnFvTfNRXHrlchu0LoX_mEqFMrXQxYdtZJihWOd5f-OGCc09EvH9OZIty0V8Rd9SE7BmR48y9049WAz4gB16b-MeaJEs7yaf5GPDIzzHI1kLLgec8YunECXpnsn4KaRqQ4JvzgUGCCyz9dAr8p-cBgWrAdDkiebBTayQvRNMISvBMj2fwAYdwqM6qKGQS8Mb5i8drFmbJEhfZYX7z6s4dodppNz5H6m_XK6DxTHxbAZglf5KM1nQGZNQXYYabqd2/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TV 4 (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTv4.tr",
-      "url": "http://185.244.37.56:8008/sunshine/YnxkSuf5jnR1QIk_FToj10-f_ACqsIaFZcjcS1U-F92ZLb8YomjU7KCTF1KStWLIMZeSeMV1xA0MCG0qNmDD8hgPW7ns8RWYgN3xET45l0JQBpXJrKfGLK2rzGGTaVZAlcUI9K09s0wibm-GHLaN6-mN3Tp_KQmSqdl8k97jlPmyd-Dpx8mDsEs1SE6fpGKLrA5ayIx1pxwUZibw8k2W5ioyIpxQ-X0LIraD_rWJVXc0lEANrlp3tpWYPYt_3Ich/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/7KMjV0rFPXlPmNdvDshH1sosvOf3eKMDPH5P9dARU9er1pMw_RUFYdzGCu7d85ulPPvGWRmBpv5F-UzW46fF8guAlo-QmUeLOPOC23WfC8Pp67DO_vnQ_JgGUnEE8rLT0paNdCc-FF7ePu8b7iSAsrkoWludGOnSuaJ7ABadR78hL3MiEv7YUFpnNV6Uqt_rKTQ8wtMWJUQ56WjIRk30R5WUQiK16zM-KRLK5lpJUTDDbZk3m9AYk4KgmXoESulj/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TV8 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "tv8.tr",
-      "url": "http://185.244.37.56:8008/sunshine/km1GiKSv0kqlDMeLA_fYnfGDqayj_3dbnanjXjw6XN6V1emRqUch92DU6mXgTs-Oc78DCxT_nKtLc5txUCSwvsAEhTjVbw2S6Fpc_h0QW-emlnDDwGSywSEhtAu5ZALvPXJmvG0Xktme8KzogY8fk5N_b1ilhq093qmgYyxEPa1V2uQfX1d4jfHO4OwQWHIxm2TjCRobxO29eJDx26I1RoYEzW6YqubGcbtqvuH0oe9zep68SkIxV0RqWUbeR42l/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/a9zAwDd5uAfyvT-wzXtShqZXBSFIhdAncx2kUsXPX-jsCDIZD38R38GQTCRgT8bvJFxibBNJvjVE-eWaDKrXjZXjUMk_5ExTOeFrM17Zb4ZEVgVgce7ZtwOnQfNvES1GP5VcTakslJJbnq9Oopxqv4-uD6735xCl29nQmo6B45fbIGMZhQgaOzoLfvECKJYN-yW6y2Om0sGX6WpJNHKtz_ww_i3mNKFEploh0Ll3Adv9l0VBXRmRuEnUYQDi1-Sx/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TV8,5 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTv85.tr",
-      "url": "http://31.43.191.154:8008/sunshine/2C1XNKmfG_8jYAw6f-ucHq6uYYfqBP4f7Rl30J1TaRXrPJAiYzcFSzs5FYs9m_xvUMYWqi-0_30kHWrbAk4zHvx4VjQKktbaV1xDzXRNHM-Lb_1DmZwfXS0gmNFvgYCLgRRl5KqrzyfQfuSgZxB7fdZRs0dUcroQMjcReJaC_DyM6LgCcdW2K7yx4a994gt3XFdLozz0OdzRJDZ_n6XJDWp3DAufAIyfQN-t-dW0lqD_XOdgwi1Hn0Jpdzqayzdc/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/58v9WLu_C75r7JyHVMKTjyzwuKG9dwbnksXigVuUaofrRdzKuS-MuWgxR7raSLYyY1BhipnlPHcnFUMx8xN_i8rzNA92LNJfEIdy715Y2lImfQXQeuqSd6zP0OnPOBErR1u5xFFFPd1XAn3NLQSon4jdNP7izQYG_BofdwfaIDsqv2Lq2ufa_qc7ad6X09KKg4GOEyVhLnFeiMSr2qSNHLQ2iR0LvVKk5Yho1o-GLCUu5_p6e1p65Few-vUpKDGD/hls/index.m3u8"
     },
     {
       "ad": "4K TR: TVNET HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrTvnet.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mfxM5uETRxuTaloR3onBxwKHhullzLW1jd79QtEMK0V5PZCd0SE2UsXMTDn2oVesHOz1CFZ8MJvGkrhEZHs8PF15igZ7CYIZCp2Z1xb9zuXTy5bXUprEh9XKxx87mgNrc37NKA3NeYtc6MnorLdo_FHIPbObJi5EQLDaDiBHfyLaZPOan-1VcooyTMHE-tt05KHiiZXECz2wiVQ6jgFxWnYj98TwzwggNqOVz_1bSF05RHQzle5xYRBtQBzK6yPH/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LLjUqYoVYJZcuQdfKzsRoQdKAXhoQluFgeL73WtCBrd5WGlH3yBWXVA5jIhOFr9BVYrUB9bXr5ZlRtQNkrAHj3fqEI69uR6B6WHI352CIcNurCcd3JR06lPkGg3PRp7dcdFR7B6MM8wgEkY-pOynufeOGyVmM39daF6rDhJSq0ycEHIqHX_tIwVDkjEkr3xKpLGoYQWWnKelHta7IZOo0PNozJywtus0SzIs-B4Vgs8GUQA4VMTBEQaTfHwXxk-y/hls/index.m3u8"
     },
     {
       "ad": "4K TR: VIASAT HISTORY HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "TrViasatHistory.tr",
-      "url": "http://185.244.37.56:8008/sunshine/qAhabSCQd-1kzJwwh94_PHWxkEDO5DhfxuY6weZGuuyE--v4WGvzuebrwkCcQVAOTE-BrqwG0LoHM5X1kyKnY4zb9BRv8z7MgjHTrfI3bj9plbA2HyJ4jr-b7xLbFds--8ZxBPp6TihJ2DiYcstaz6wgsBP2-04D3YMVTQqTGZ4bj3eKuzW4j9-PF-k8GY9AFb8D3JlAJRcd8JNA_AiTQ9qaeWqxxNxsBbjGvIVVCLOtpTmKHwB9Tf8X1REi49fA/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/fz7SdaJgzfQexUdeVpITiCjITDAiSfLDoKYsqcv78X86OGzcwyhhCopNGftkrl8d9Gkp6rzCqwZ0GND6JPCRdw7TWvPEgD3st9bFCn-E3nENn109Z0Pqo5zzXyx7HLb0f-XuLDMIVTNx_nrooiGQgFSDBO6v5EX5niS-pXBHz3oZLmCIZGNLCuZ-djfzNfVGZ2uoZfMFsfqbf8ziRLtKeAkeB6zpQFUj8AiUbcfC8VPICNtScOuIAIS_taoaylJR/hls/index.m3u8"
     },
     {
       "ad": "90 LAR (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "90Lar.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5vpyBDuOrIcrfwTHTVYx5pglyv4k0EeOj4rXg753B7NvoQuQknDywtkFYLFiJc5-a7tzUy6ak1tqjZc5gP7-iFV_D4oaX-4E33X_d6Ue7LVQ-J-qgqyzw51z__6_v7t4D51uuJwYs7S8G-XJ9Z0qvkszpI2QtPBBlAyB_I2WeajylkYBWe4sLKpK43Jpv4PuAAXiDegitZzdrp3xU5T8nLx7nS6BmPdEZI7iKLh1x2LkJKYIcH9bDHPVBcg3f6JL/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9XyH48G5n9aMpe1_-zqrAYXeaStovvT5uLGadgdmIguTorYLVqMY3VTT9dnEudn01GaWSdH_Xb1iOpxAYCmUNs6mlLayVlGXVZQwrYifNKCT7uU2jqDzNFORMvtVxxioGNojf_2FaQ5DhPhMEFMEZD-eMYxLGPqmX5IX8gVLciEO0HJK30I5heEMX9P9BmPM5f2A_Zl8LDZu0evuNx0dbACp0g0i3TVAB-8oofB_Hdf06ZLMSMNgkrYpTVJAA7Ha/hls/index.m3u8"
     },
     {
       "ad": "A HABER (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AHaber.tr",
-      "url": "http://109.205.187.150:8008/sunshine/iAgAFo2_F5K0UkieehX8M9Mp-paK-ggq5t-yAKsU6cMn9XPzORRLA4xiKK2NyHX0E3vmpx_rzuvbLEjXZYHm2O40zmr2OJ-6PHX8dCr1UgfX_KP2apwf48MKLrz5keycC8gm9LbnwW5s_9d7luE-a1cbLRo5nT_xHEy1P0X-O-zTQx5sPDZ80JeKHo2TqbHDd0BMTWw4KfR1aN3rbgfzTaZa0V6jQCr_3UnLI-nCLkqj_5QIJzEeLp-uC1nb9eSA/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/yCad7zMAKq70DqNdYH3nwwTKP9LK7F51twIcIo61IvauU-1eh5j3MjF6BpBDbWUHWftoeGkbO2iVfN0IZxrVneVVnZ2Srh6cz323gg5TKh1szNtmsmoCm5-5lbI8H5MJ1NFqiMTO6qS5DwGomlwAr__E-qnDTiNurSjMV2ZVKp1MsO0PV1MOjfUmDFSFXpx6eRIDRXARkxnSwsv6PLVVDhntik4t4eDlevz4_L9V1ghOOkz8QlIQ_8Ehz51i2u7j/hls/index.m3u8"
     },
     {
       "ad": "A HABER (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AHaber.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8EWU3N6YZUNku23s41h0yo43aW2ayRw0SAHRXVRqqpKyUzJHXlzRhoPte9OhWmQ6Xoe4iDMZiXz9GmGNliWfnwumX8LQW2NMUXZM1Cq92MxtqErTrfXP2gs8KFZP3CshrsXXEIe0aqN0_WCiQdFSkk7Y-z7cZNNUmR9X9a85_9eiJvbjOzuBlDHZ_xPxAHQLjP8JeAi-nG-XraO56ysiObNtePrLkAfN2fKDPz_mJwHPtMG0AQC9YwXu97jqyGbA/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/p-UUgqtHgsxXWefYGyjgNqPVK9WShXQFv1czAN3Sg-YcEbTP1qgF9bJEMS0j_goGmfCHq-YwQqKArH29uRCW71ySQUqyk6MJx6z7rNWKcnJf69UyVz3BX7JxS0uhEWYiEY3W7iJDDk-1R9T5m1SL05h_8bTaYOzI3UDAPPhxZgby_mRn6iPGPqV90MkY15gLKVAogMKijSXm6rmdPMeF44XpAl8kXx04WUO_J1KHShenD49nApmf4M7IIse9u0Q-/hls/index.m3u8"
     },
     {
       "ad": "A HABER HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AHaber.tr",
-      "url": "http://31.43.191.140:8008/sunshine/OxxeGOpVwoEWrHMo0IBO4Ht2pQfEZ_hcY_y3qpcMXjRQ2BEWqY8pOtN6IgHqoTEqO0iPisopGksxu-QW9HD2dBT2KIL1DvzFDC1mvYfsLC5x-yA-vzFXouuJKbCWwt_CUMNC_KdnrGhHVHkPPx1k4IRkdHVN4mk1alV9cReUyo0UHm6OtPBn2t2wTYEtrdos2S9rpAO9GdBT_T9gRaWY4u1neLvamgxUAoF5hv-L809s3bZ0qepP399-87mNN--D/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/vwn6bTZXUutqFCcAc4q1QuV4U6wulZEu_uNJeRDH1ihDWUfmJAs_uq1jo8kXIoARerWlHvXbZvxKP7Pf4UGkdAU2H4dCHt1WP_p9BMs7DtDPhQ8X4-oBn7fXGQxwxxAyMA1zSpVo324AGzzZrWeSbospO-9lbjWkMa2vTDzoah_gr4uycgAHlknrGwzv-PT1tffs7pX-etFBMJLq6uPMnepHGNi2h9RaFBSoiJth0JCA62QByK_-6rAJ4Iq7_QlZ/hls/index.m3u8"
     },
     {
       "ad": "A HABER HEVC (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AHaber.tr",
-      "url": "http://109.205.187.150:8008/sunshine/u2I10YDgYaaoXfIezFXMYoWrOEE10DTusF-vzgudGix9YrF25JN27M5rn-L3Q6Hi3IFuqEogzNwi2DPgNOSrOFFrI2OrBZZBfODfR43ww-xM4J5w3qzsZOkgJXz0lB9kcDgOzR3qdVcETXEmLkiv7jZwHOU1h3T9CaBivYGFIb_L0vHTGo9bqK9i4DnYJPjGPE8j6ypAHUX6a7ICI2gFJmdpqBhhHHjacIcf29VYYQI0mxc_DotcZ4DauCJmK_xb/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/cQvQ9zLHeYqz2b8FTiiE_8gY0CGCEYKPQDrHo4FbTEt1zXpkscZFvi9-yd0x2jDoA7vVco4ulhBivMx-QKOtHfG1KJAkf96ej84zRgoJHIdgQmcKOoHs9pFvzb3qh42T0ilGr9yv09k7srHH3G2QKZ2chNWakrV7cfWpr4ONvTwNv-j1UvO_0_mx90Rht_wVTJyCAgnZCZQqRMbjk7mtao9YlvvB2LeNGnMNs9UdalW0yNbOv6_4R8EHsSoM4b2n/hls/index.m3u8"
     },
     {
       "ad": "A HABER RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AHaber.tr",
-      "url": "http://31.43.191.140:8008/sunshine/zIWlQRnXfMNOP9gIsqI-rGr41YxTfKWn2CGT1qTUI_hsvi57I9eVxfCjdPaqr5j8-ZCu70VqJv2dYkJAHn1t6G46wU-7Rc4r3oYypkDfUJjS-n8NCNQMYFaZAgph1Wo2_QyYpPOl6l07b3zw6ckpbvA06h9--3jAgM5yJ_Ex2KoWHk9EBa6W5B80djZ5nCFoam9qwgs_tGPih0STbOgueoNWS0CgO9JQatVHYjaLsWMsEwc9wzU4-UpPgAkifdzh/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/lV4J95G6ixjW4SY6GcAQN78-XyFuVG_1tceqDONSvgqfDIhI-yPDDExL0J-ufBubT-4v6uX0pgC0s69zASu1FR3W7qchB2Z0oAIn_PCEJHLlkUvSJekdLyewx05B4S36zQE9Z3D4b5duIBS_Zi_PxZPl95TLbx0K7bIVt8hKyRtEUY5WhRecW_K-5NyhkBjLL0pf9GqYBLCSRY2Mkk_gn2-1UmFei_3XK3oTZHZlYYuYdXbtjh21XagOqU4y7aOS/hls/index.m3u8"
     },
     {
       "ad": "A NEWS (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ANews.tr",
-      "url": "http://109.205.187.150:8008/sunshine/hBp1fGQzEPW6IH3xzBoaHeQ4fWWKy54RgkqHq-sZkmhjdq8GOvZHGpp7FbDUV546rDwFlIw6bPrUQLtlhwtyiQgviHERwDOiL_uZ-8VSvKlIuCyWZ3qKjzO4T0dwceCG5ANsn_yG-0LH3I7FBe8JISd1HhNAZe13lrDNSwfoxNMXOEO_Jg-ysM1sf7wG4CnRZVuG8oJzVTO6G7fpXdbl3IayhQbMSq17tcnHG4Lpu7EcA9gUDDcSABs_DxTArIrt/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/un86zcyzXz3JLcdQ-pa-UBzmhGTZYGpq0h6s4xKxWADUnmTMXf-B4bq3BLmzNMPqhuT3zALBCrZTswX-dPk1jOIGXHF5gwKGWEQzzwCear4tLq9k-NaW6AJ28H04VaMIT61LYPVdfhnQ8mt5vZ6PnCx1NT3-CcXJW_vokmmZILRGLqroMe4zpF0xM4gcziIeTwbi5FnmK8fnvZTljuzOF9fBrju48kI13amlfWqJ6gcFh1hJSDIbtrceFFKoulqp/hls/index.m3u8"
     },
     {
       "ad": "A NEWS (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ANews.tr",
-      "url": "http://31.43.191.140:8008/sunshine/SMZ2XY2nMznOkcJduxT3R2gxGjVbemYNP7zWeRaEozqIyjY1xVYwenwYuiD-v3h0-3VKRRsvBJK6XrbVzlBdVpX-Pvz7QMeGY30lSkiqBp0bwcghHSp6QOOrOiYzDeEtI_7RYx19nlXYoNx64rODYlkPJDAQAo54_PxPNYoMgeRdD3aSuIJr-A9u3VxuyfUir_97qo5HNKhEUaLk7uinNi4rPXaT3Dtr3bK4hrWfMow91pBK_h4p1qFMPR-sR2Ou/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/LY76qEyQAZ2lnH1qBvHUH9kpc3ROY4H95d8rarNZWwGt5jap2uE-5FsvT8GJzTvtTMfyxRRgzCCg0Tkrnf24OFKKCTwB5lGipYH2nX9scMPI2nrZ4FVt2vC_k1PMGNAE2rKxpJ9lA1mLiN9KkDoWfhlGuWyXXMLm9QvpXMnX9o8H0sbxUiEoHp7HO6PSW0_xbUZzwI11PReKm39k3EzAyJSarS0jRaKY9bBdWuTLjlAO1i46iIH6Lwee_eDEGBcl/hls/index.m3u8"
     },
     {
       "ad": "A NEWS HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ANews.tr",
-      "url": "http://185.244.37.56:8008/sunshine/f1PTJfd1Ub2Ed_Ohq1Av_Ld29jSFZhJzw6mv9E4qKqaXlI4-lJCeY0ZWKYRqZ3F0yRoQ7UwzlxTPQCNFUwyos1FtNovY9QRW-QpNATOrz7Yn6A8BEP8UQfnwixxt_93D-5EKhXtqbQlwPiY1_5vGUsPKoQ27nAjGHa0FgzXe8il68zbKvRBAmh5OQeF_4-nYsatGhK27TFAKS5trVQS4XR2gndG7PRpn4jyZKyKNSvNtuvd3ZgsKACUn8Qivk4JM/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/HUKWHrg6JIxwx6ybQSYoVJQIqrA9Xv_vJl-Zrd9zvloLmR4I8mr6u-UuMG-_QxpwhdE9BhR9vFfEJOv2MYCSupLsTl9_Q1FXK6Ppnzw1HrZWxAan5SwPtULkH2Bwnnmj_l-mrCEYTEu-soXaqo2Jkw3M3IXVlAA-ii3S48lSSDj6j0jQg-VKrn7Jt1Q60UXP_KPZGmFd1nNwEKMwACF2gdmazyzKKOZkCCu5gV8dA5GTVpVuJh3gxL8155WHDcvB/hls/index.m3u8"
     },
     {
       "ad": "A NEWS RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ANews.tr",
-      "url": "http://185.244.37.56:8008/sunshine/zCs1Yqycn6eO1d35jofIKGA6Gz1d40_tneZvi_v_XZJT_VHebEDyqnuioAAQsD4hhIaDMDuwe0SEp9NKQVsM-vjBLU_XKqWTr640-tjnmfsy0V_zn-b0io3WQnk9XJ6RsGMNooTMGZd5D0RVYRoXTLydATV-DfqLbrneuYrUi3Qc3GVqt6N4Iw8daIo4ekTghIaeIQN89TLuwtdihZUFOHnC9EM8Jqr6DU-qwIbSVdCsFN9R2cD1jbUryFiEJB0c/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/aRMaFejviB2k2gjCrKCKKFEsxq0NFEJ3joGqUavJ2vDXmcm_cPE7a9x6L1BijH7uD9XPCr06CbSal1f5PwnEixXjE-0wHZ6VVIfuwFS5wd1g3fQy0zUUNKQxO205uDSORtHbCyigF9UdyJmm6T_eP7LTWb6Sx5SuAS_I5CQeZ01KkAVCoiyIHUkN6LTF8DZkWxsg_SYk1S67yIaK9EPoiipLXZttUcEFPcvW6MfQUiXzXzhQOytmdGgn7GtW77kv/hls/index.m3u8"
     },
     {
       "ad": "A PARA (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "APara.tr",
-      "url": "http://31.43.191.140:8008/sunshine/I2Hnqsc_DxClsQHf7VoQ9uFtjH7lyBO512hR-3ScFQ1Y-STbnF-pEnPnZ_akihgwUFLj2tPJjp-jfLu_28Ri-HPFsKLs9vx4gmpGChYBszmJFo27RTyxIqA8n-IiBtZhZpIjd7VPsf02SWw_VCMEny7vnr4SXAPzYs_JwnbI06XOPbTc4nEex-QDdmaOsoiJtHd3Q0FO2qHeme124WExKS6JKPV-gvyILQe7UHkMEvQv2pygMOsw2GLSi7yg0K1K/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/GPWZ0t-oZ_2K-E7iH2RH7ot8hGeELKVMAU5pQna9K-qd0yP9nJquhG5tQmZigN7CV0-lFwwOMQtSfIn8rOwBAq3HQ-b_tGDWckeJqc4LBWhJLNlsQ0LVJkn4Oiez3NolpwwYNru9Hk2frPnFC61WzdJPZJw3m9UqzJAeUy19814yJvhbIZfhgnCFaYjAlbF0G5j1NZagMDBjxhbrC98FovHFjB1bvNIajIMl8zzxQ68Nu4OgRrYkA0a-uombl7QX/hls/index.m3u8"
     },
     {
       "ad": "A PARA (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "APara.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Gin-Demo1Ky6ZHLl5hf_aIiuiYky7tsFhjrGfaTypCcTq5bo48ZCQyR_J5se-aOjByahUWYUitlB6PPbqx3jy5P5lofCQRc8EIsJYKouZhAPSawCLzyFlOYPawyGd9wo5uisIgRAKDLJCCAc70JEZwcEkB6SGTvlS5O4VBFk8UqhIBVuucNWrQtlcF0ofF5saSPZiFLB9V67hgbALoCtp75T2U_XXo-V9Q_2wNRcaBRM7U1kT7Ulmisy6Fuba6GX/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/ncv-wdvFP4X7ZOsV0GypjfzLnZny_yvnVi46UAxgbDakXbbUjI0JbpISWW9LQCRV2wwK1VblWOtg01rmZYgHCy9hKLVH29TH9P5ZYd4NQv9laQ3nTUOCaHFjc7-Co8OZX09QxsY-e7o4SuQh-lhAAEK4Dyenq-r3m0ciqkcew0u6Cqn-LUCOXmbJ16kAs_iZyVXsC6tCbbavYVz6QPlEmtlBdkfhJSmrC6zbJ9T-oeEitiuEjETZ3fzRPBZbdkRE/hls/index.m3u8"
     },
     {
       "ad": "A PARA RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "APara.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bSadrHu8hsvkJnPDwAGVqhBc5xKMIjS9qCL2ycw9BkohKeLAhsqZJKFlxT3OYiOgE5EvZF-5e7nTsM8y1YlCFedUrxX4IYVGB49RyWQT_JhySANw1IuqRUiMD0NuV1CTFv9K9YVBs5iH7kDU_NfK4jLHUvqpPqv15G4zSIDWkOEuzTmuziyOAvebg419PRTZExKCkMjSBe0HfwNKYfB32mTLTS8L3FWYRTGWuufuJOv2324RjYW9pYI2aRi2Kboe/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eYGaR72JvFfkv5XKUvMb5omHO-BlzvGV-JudWndwtjEDkt6dj5k2NVxsN0WEW-OAMuCQLgFSISyyntse3Zy8MtBRm_K-J4KnFcWpbwJXoSXtuDCHoCOfiI9vSgTm983Q35bG6YursyTKL8RhIxFAkXhFMzGZhSvCN6769GQoKemN3Ores8fqttpfa_fDDwmKQgpRuVqfj439cNmFfawRg6je3W7oOv1nJAvjhkxTGr2N5FyUp1uvq8SIJEZrhAGs/hls/index.m3u8"
     },
     {
       "ad": "A SPOR (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ASpor.tr",
-      "url": "http://109.205.187.150:8008/sunshine/NgwufTPe61juJOjk-JsQC57Aitl14ULF0ZaVsiLzSLXNfUfMNePPkQpEJOOFK9uZp7HxZ9ozgF3Jv7ddKiBqE3yzLea9svuypukIo3HHnaDpS-gXkKChikS-i9AMFX-qHkCnvh7wwT6XXp0ZCkAej65qwVEhkCeJ-Cl3pP4rh0l1_Y5zG_kbx3E7dajgA8lSRkwM5iBTJ0yFfx0GgYmXSng8PWLElo6XgcS-1c3guNhpU3RaqRty3RUluGAYQWgo/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/YYzNXul8Vznj6p7zpC1PUEnq3JMqwzrMN_imT8r9lPsmJThPPqJnEPlewC-h0yEvjpNXdopCt859xb613rM0xgYt62MfUH6u3RKKy_BLcQIcBbwtuZhx373NIeexOplhRzfB8BfagxXnDS9gk0Be-I3leCOQylN6lsnLoGpEcyLkoTGBCfudsxXi8AI-KDWbFFH5ga6PJWriX34WaizgGqvkxJsvZ1UONZS_xbgQ9kYYVW2Q7ZXzmaytoC0j7zDd/hls/index.m3u8"
     },
     {
       "ad": "A SPOR (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ASpor.tr",
-      "url": "http://31.43.191.154:8008/sunshine/Ewseex3hnlM99AqjT9FrecfH-PuKC_Z-1b3w9Zo3UJsagrgTLYlv6x4vraaG0qbYDuIo9sVvL2FaGp3NKjc53SxiPU5v7BDHauOKWK9s49uBGSmB-SF-dB7P-B-vivfstFNaqg4NGfWUpkPwdkCQadxV71KbitSDowVGc_N0gM71Q5QAjI_fwDUgxLvVyusEDfEuPpFBuXBjCAkPUGrTVqJqn17YzygT5L4e-cX_nHnomM7ZjNrj-tQ950T8nqAL/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/LWAPiuAKUnVMrKRSid01FfGgobOWsJt75WGAfuk5vd-MUBNN5kxAKP3AO0SV4160WYSfYnsuZwm10tOXmVWvAVfDSMIXEJG41ld8aFtIICkr9LgcDAQpnze_dlGeswr8I0mwVnUWZKwiQJf3iTe0FvCiZ5PqK6ane46ur57oxnf8s_0Hu1onv4OEspa3LbBP3BDXTOEI98nHLZjrYhXJnnZwOTRpONPwuMHSBZYg7TfTLqZX2diRnsLzS5Cjjw6p/hls/index.m3u8"
     },
     {
       "ad": "A SPOR FHD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ASpor.tr",
-      "url": "http://185.244.37.56:8008/sunshine/vffbvQ2vqK0Xk-PvzKQaSRGkPCOesD6LxNGOEwxbY8me5aRUMBPtsFNIjsG9a2Qwd9kAOw3pnZ81IElcM5Cx9eS9XUMoROfSZyZgx6WPBv7s-5wAegoaoT2p8ONOMgIBeCxge3iziPuWaKA0uTpT6YfJ2zaBFCwl1_sfN1DBwk1WNJZHksPhjfoqGHgIhYnzDTNmELU0yS9JPBkqz0JOTVJs6olTuadd-9JCd2wy4cyY8vYSiXRU6HwwTWwcgGGc/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/TiDEyn5SfzQFkrkN3CI1bDzeb6GK-mLVIi5QJxIUEKuRn_mNonmR8kcQMonXoWgZlW5Hd1FGThtv65xT68B-jGu4k9xOiMFvofetBmlUwa5jL2xIERQH9lHMnLMDkyb178C3_-pVOw7QnXKyouCsjv3r8LDGpTfCOeJPwcV3I74z9bYsXAMzVfVQyzmnvWJGJGEQNgtQCmyzPQVAIGADhxIk4k-jt7o4pweKH6E3WauPvlg6B0nYlCbTAEPsrjRr/hls/index.m3u8"
     },
     {
       "ad": "A SPOR HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ASpor.tr",
-      "url": "http://185.244.37.56:8008/sunshine/rJ3U_7Tc_qHglG29oWYIr8neQPNSK8EJjLjCZkKe9CWlHYRxlrljlsQkap3Ee76T6xhrZb1hr2hnVx_uGWvOtBCyVPNZdB-fvohSkdnnu0SBK9h9Rn5oFb20pKEO-FB0qpMQ9dRitK87IAn-pi4ZRwqizc4ugu4Ac7iauP4CRHpzMsNYyR90P6LQSOvjpO5f2qIXWhKqp-_YHkp1T8bA9NVEhtHZXeS7H_lCArwADGoRCF4K9wwKDWC-x782Yq3z/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/J4WHroywDl7qWju-Ddj76IPu1xpxz7rDtP0itQ77ZXllf4dyzYr4_wyV24vsjJdIJeRLg5mlbGvSBZxHclQaNMqM6XQjRkY_P8d6pg-09S7vZ_SvMEgyyPm2FXKb3-vEcZn4xezkUF4rAuu8L7BsfwnSBUIV_fxzJQkMGC8bplnsmfdQB-WVZzLXh38J999riGZAjvKlLWICyuDJyt05m-kcV78p84kwPOk8i6LSrEjlw6uNXiX3s1pdoWtEBveW/hls/index.m3u8"
     },
     {
       "ad": "A SPOR HEVC (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ASpor.tr",
-      "url": "http://31.43.191.140:8008/sunshine/jbUAbZx0T450i7sInN2XdSFC9bWbiiwT7QYi-_BtzWJK4R_4pLaXinZ0fl_Am6XhT-OjhtdP3968aRt4TZlggZaXkFMXFJQIv2ZaFsRRKKsGaH81pjXH8-j5WYPvzda5KfLStW6WzGkoYaof-mX8AqXVHAgWBhvMwV4B2vE4sqKuKP1VcQne5ABuUUeyDOGwv6X0jGcJAKqyHgDdtqekdTwYp321jG47vG_QCpspmycXVp1113dYHy1b9Qa0B46s/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/R8IrDPQ7hT6UPCCobpQZnZka7G483D-YuOa-TpzhFz2s2M8oXACJ9GtffMdXTknAFfW_BCbmcc3oGA7uBz-7XsDRzfyIl9W7yyDrBqsc_W7iDIDF3ZdhfPR-lCFhRt22J_XX_2Jnat2UryczwmBTelhmHg8AOmKHvwk3ftbAP5k90syj714xq3lZhlUwXigkvlHnQbwXKsXogKgIVRY2gXQdMDnx5kB-M8v12ZmKF1TsmqTm7ShP0Y40f7kOb7EZ/hls/index.m3u8"
     },
     {
       "ad": "A SPOR RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ASpor.tr",
-      "url": "http://185.244.37.56:8008/sunshine/csc-2gRTgxpd0hJ5tADxSFMb46XCXZVo5e4WRPcyt1IbJWyY5-8egSDOyUZekvwdH-ZE06pGAdrQGL19pYM3lldZ6d03to4H9_QUOi8fUGM_Lo7DolCc5ZksaTapGeRiEhi3OmzAsuOiIY_7-5Bas09UxEb26tXyMLTGGr5nxwpgGls5isLIoh3_2D7Me8VmU-2CvMFikMNBg4w0ti76XCZ4hp1Ne14byWypMD_ks69jFztO21aFaaWDspltye76/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/nRUNJeUbUb1J6g5b7Y5H3VpwEr5EikwmTKUCjjkCz2sG1C7sS-XUW2tAGOYLqPvASjZKQhJYutWSw-qZGeIL527sQsCT4KNf-cgA34pkPnbJgfwx49LHoaf8Oc5LUsJtwIEmp6IyDpTAoWOTvi6tnQSdCYpNlddnv4-0LwgdA04awXJUbFrxuYdaewvnM9eOJGaI7ge-cVQyMfTImgAIluDt-B31nmwszTps6q0oh-kZLkA0iaAyv0Hb6YZ-mBWv/hls/index.m3u8"
     },
     {
       "ad": "A2 (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "A2.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-DvgzVtF84Oqfc2aQeg2jV1jN32YyXfWTRWnjXSnv1Jjz3gxOv6B75x_tmkeiztom4qK_IZJlw3q0VuMc85L7s9VrkgMp8itHZR9fjTbiU44MGrdvWIjAwU7LNzvgqgxoar8IJIRPhMHADMtVFOy552v2LIEfOZWHsHL3IbkrJFF8eBYCmpx37pGRPdNvcJaV-LFsMdxz2c-dKE9GTHqaUzFqP7V5sKx5Bu3we9h13iMqTPAx4ED3SCNSySX1gqg/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wh8FlyQHiOJRdIyxaAAB9SskpqFvZsD8drH0JH3cNMHiFp_iG3tZ3q6iP_Qxbi2sG7Fijw0aSpR-JMHf1YIBFhsNk3fwtqiZ_HlAS0AxMmW_3q0DOVSFqUtZF0YHt_Av_oYQ8R8ETHdTfpExrmLnqM6axz2JGlAunft44IQRAidb9rTGm1hqXsv_PVF4layfzq5e3-q0oCv8jHn78XdIIHhol7PLZGv5I-u-w-gtdDB7yL_2vWFIuAm0OhLmnOoq/hls/index.m3u8"
     },
     {
       "ad": "A2 (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "A2.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/G_2PtbRRzw7uaqonJpO47AWynMbM6ssSXYz2sJgwkmWyPCEXkHxQff3TgvJBvszIgk_FvwXpkTrPdcsp-zwgbzcWgzio1TMNb73y6jO4Y9BbvKPXWNS86BSyAv-hTwh8cdVh987ZeLmEZSX_fmwgpi2Jx98sJJ70i-k0auHRAiYyejMj3be-p_yqHj39atJ9KWNwnM3DBvusFe9V2vzusojylfqiioYjTaPzUeL_8RlrtoVLS9GLP_t4k9P6A0sl/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2P88m5dyYxYXHkNmr_4E-S3DVqJ8a8azD-Uptk5CuX9YFaofhOFrQ3rGiXUonQ6IH9fYz8SN9OvICgUHL8wuK5uKwmgWBgTnnz0hizwJXkrLiz9t30kCtjokUlL7c6Gcow7Wd63dUxZGQ5c5pt7MO3Z_6W3Sctv7LT6WCDcAWo8KoSMu3YIXqML8LEseVc7s60E5EobTTfqSyUmM0uNrF7fMvsa49lc-8Rcr6rZoQiV0GrU_JZzWcMguaVaYXoAN/hls/index.m3u8"
     },
     {
       "ad": "A2 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "a2tv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/rRFsKe72iS_pM6UybUMUdjk-8MbVOyqZDS-fSB843xVAxh5gEoToYeqZE6bl5HUhm4HTbMZgxR_bsDMY-ZLQU-MOPC5930Hfm1t0ryKPQ9CvYDLZXw3nScmGObEuUniszVduHsUoY9ZdBf4MdN8qLqNDLDXFVtyK8AN__U2ZAUjl2k9Nv7GN4BqK9eonFjv3A60gf2XsQUObZh_xSQNK4daMiPHeAPmKNcV3MWWqwYfo-Kt0UCzwKGVXnpr4k7OM/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/bBqYx_Y6Lk91Bc35fKRADd2h6vlIQby_x5cszFqL7I95yF_8ogkndYtbqs317N5pVkcsjg__f-NQsvSZ2UHwD_XbAgZTtELSJWuxqCsplG867b4d1DEw7xlE0X18dBrTEnsrg60icMxzJhMg7iq1IFCWFHS6rq5BjVjMCGIL6bLTNdIv-e9xfdvV1mvQ5Wcs5pZ00xaDIo8hhKwnB-JQBYlKEh1cQ4oduJC_Hci7mAO5mG-WcQUnO0v4kUgzZUx5/hls/index.m3u8"
     },
     {
       "ad": "A2 HEVC (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "A2Hevc.tr",
-      "url": "http://31.43.191.154:8008/sunshine/bHu3mG2SIAvM0Ts1pthp0B6G__mjAmshBUS34E6hle0tIoUSjwTruhJdL83pRvicwor4bof4ND6om339_hSU0iz_XIEjiJb4mkndGZGIhK5gb9ZkYKOnrPHK0-PsJUqUMH421MJGxevIedVWEdl-5UcMTGulbi1n70IssYPhurPEFaC-ii3TfslnW2ITFdb4B_KLV595E_RsyThUR0o7gNPbcXMK6j4qIINTRURo2jUAJskQAs2SshD27l4p3eJL/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/1TY-a2PQq0Xvg0lU0bTEHeavUHHBNAGNH3TGrm2KqGzoFQzeSjCgQS8dTEF6flYeHGyWEI81yfi2GupU7F0w33uvddG1BOASszTY51FHGLkZNxkVIWwZLIzsZSVLOz0y06-kkHsGr7OLrWqOGSqo06cyMUS0kpapiYLiI1net0M96w7gkrzW8tRUDvdYt5gr0Sgo92jPALCUjdJNPN5aD5zJ-5PhHCJMcATnfI6uKnFEsmX3445XIflJnA2aAdJk/hls/index.m3u8"
     },
     {
       "ad": "A2 RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "a2tv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/auOhHpUnfH_YiPXK70JAWqskUn9FTqsU9j6gn5jeuo65RBB8NGw1JTkDMO50sKWXQPTUGMjizOFlnJsrJgatfX1CKBeWTbtl4koo1hd0ThJhHsQD7CP-yViVbPxOj3IKdndDiWH387L58BNobTHWQyangTspKHi4MqhWxOh0FLgqw1XH1tz8YCx_DSEo-SBijQ4AuOTtKxnTqBhwGl-WE5nFfAYbS_wimFjfCDwNSRdC-6wWhKiQzRys2L_5v_GB/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/MqOVtN5tUnK37jqpAuqS3bxEeFsTN_sLAmdlawpEksisphdoQRujot1_-kRM4TKANImfph2nBaUdjIqxaXGLHBIF6nnw-olx0XeJWKJvzS05G2IHyGVl_4SSDd4MsKa1hiBRupKQGuFvieDOf6c2YNkocmyCB6p7kWswviPxunn82PmkwIqeXo8_gWlbYr4H4J2t6IOg09feZaVS2Q_BsiXyJzqBFkOP2Is02rjStatb6N42cZ2oaOjR06G1OrqR/hls/index.m3u8"
     },
     {
       "ad": "A2 TV SD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "A2TV.tr",
-      "url": "http://185.244.37.56:8008/sunshine/Kk_GahGLVsHRl-WDedIdIHse1Gatw7FbuxHDPFYW3SxtYxWE__zpMMtvZDyrp5aTM9K8LYKZU-21bh74ldvfgd2IalVd1NVoJVrXpvoGDQCq58CLRQCIKaToJYnQbZuqr4D_ybkqP4zCVp2Dwb4VRiZ3RJeMYyQGC7BXvg7OMPPZ3PFN9r5-EbMHpaCXD5bt7KebSiD3UsxqeVE2uOv0XRPjXKEoqmCpBF5qa-hMMIiguo7uC6EAxUh1eHUre1tQ/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/WkhV6RaexRr7_uVKDX6hvysK_qmEdmdCNmdgAzjMEY2djTn5uYPgcqLyCG9KZUJQMRepmjG8dQoe83fl64Xpfks08MxK56u6o44wrXoR5BItXNKZgen23xBUuqgjRDI243K7XYd2mkuuNCCDFntOcXDpfNvLN6n6xIdHZdoDRGmXIV9htL0sUwZT2X46XJo2UtZMbkMaxHK1w-zvaHKo9_7LrC4XJtLAEM_agSA1bCKvW3UzJ0hWKAunIwRtnaDa/hls/index.m3u8"
     },
     {
       "ad": "ADA TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AdaTv.tr",
-      "url": "http://31.43.191.140:8008/sunshine/DOut0gTwp5KMUfwp-OVQj-zhGpowVafu3L8skCFyH1Z-anWz5t63Flpj90pKDmv1a2WBGe_tsSBU6jx7Trf3aiUOOv_vbUA55tim6cvyWW6kC3OpU2VQFMMEPA1Xpq0n53nZ154KbhfTtU6TsS7r15cNLX2RvUDtLDN4bCWTBR-eJWgjj8gkQr8Gi8WbKAOipQ6EBH4-TraGi3HaNjdSeEMHOil97Cxm9fqDq-CUpnJ9ksABENH7r5V2Sc4-5gnF/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/9cPHPGcyJ276fX9NxQ6GYbvo34veEkn9s213VPhahtJ4RRY6y7P1tLuMx97psXYEIMi41WOHM4g5KzoRlfcfPZ4lhlYFDWLWTY-K7CsEqKNu5XgI3YgAp6Ork3I4iCaRDedS4O9fk7OJMppHdZHrYD9vYWNI1Sr1L_jLaai9Y86i7HGZhCcCxhkmIWmG2cpn2YTtuE7WoD7iBl6yG9WHlnWt01DdSClK34L9bCx7Q6XkNEnrC9uAzT9G2WcAc1Da/hls/index.m3u8"
     },
     {
       "ad": "ADA TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AdaTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/4PUowbUgY43YDYYWY-gBam_VRaH--fhSjJ77_armU4-n6Z7HWOjYwMusGX0uWPI9TmEXrX7A8tXRbdtRO21vCNXZhtpkHZIZfcm1ghe0WZwDzXxtCH1SQ5E2SwT0IlvBov4w6zfAu9zRSwvUBfFhwBUbs6E8W6VOV1XmQLj6nGxMfZzydQ4u6sL8PcZcOMByhW8pL0FpbBI-ENm-LUNvB54-61GJKEYRmFtIxBHbiVyCb-NdHpaOA0klIIPlfi2_/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/F03OUkYUewNZzaqXsAz4Tqqhu1HW1Hqb_0KTBcitkOyOlKSK1NFJ34XZaNhQUYRV5v7X0W5TmfSaCA5V2WEj9kNWgfWxnqtIKIHhsq2NLHU6Ph-dvbxJa2uuHI6PHA_gVeqeDDe5aTDzqLFKqgf7-_ZI3GOyJAHbgIQMfdvWf2_6N53kP4-hMRM9HtSPypWaDHaKyVLYfQ6-BWfGX0LpwAvbGabCzhxcoQq39PCvYXf_eDnnnYvhYnyx2gDvY3T-/hls/index.m3u8"
     },
     {
       "ad": "ADANA TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AdanaTv.tr",
-      "url": "http://31.43.191.140:8008/sunshine/o4e-lukhpmaLY9S4CREbRzdbuGFe5LVwkG2k2OLqfXaoeZxXYkn1nN7Ht2gloYL8YmYt3ZG05WRigQFvPzBNB8iqC49UxBvZzd1j9hethFbRLu8HLi6VbmJcTh49P54MOXQkrCBm7rjQoTvpsyOodSi0ryU45ZPe7NSKX18uwHhweZdObmESzjZdJcdWaJCnvkuTCmboFkqq1NEmO7niPVEEfQ1d8jet_PSExMVRYPF-ajs-zFDAiugBalRScF46/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/40SEQrPJ9-zi-jEvYPLyTKq6UvVTXCcBV5948ygR_j7LBvUUvcO66sx52qoMmdJe9RfHn_mbRj1uTum-GRj2kKxP61wWvPN-aM4bif9p4LhPMbPautV3CWxHNAfnr8ENj_0Rdx4xmriRLZziLNwVwD4ySWmvBLy-3ATPQ5Sv2E0YMeeHlxO2fcWk8Q7qBh3Vxs18d8SYo11s9URM_Mq1VKIumdz0RhdwdutHcj7kzKPTE3Bi2YhjKuuUlmwyCq43/hls/index.m3u8"
     },
     {
       "ad": "ADIYAMAN MERCAN TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AdiyamanMercanTv.tr",
-      "url": "http://31.43.191.140:8008/sunshine/LWOXenB0VhCDs4FWqrApy34t-yoWj_SdLNV3mVpHfiYndKpXSuppj4nUEoy7-xO2xSv82SxLdRhJWTAbniVw4sbVth9nm7F7Kz_FxTApbIFl_VCykR2fF0rBy0s1e8o7DO1adZmeohSV12RYQJqJX_uNe_gR4taieDZEBdDlfOUqhDQK_J12gYi8ogibbdHEfm2AXEWWn0_2rsUsF0133owoshk01-sHG0N_gXoAs4La2h3T9YPjpea0fpBsH-5P/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/Fj4H8JAn_Qb4WUtYW0PMaihw-YXZF9USYOqsjWN-g0fhMMPeQ-H9K1uqSUV6hlwFv6I3mDzGXKlB1Fi8kgb1rzcMbRqf-dzVqpi2b6wM1-_B5QUvepMW0s4ekbcCTBEhpUOFjfS50dqrIp1ooS4MnsYubaI7EUtLRW0V9OzDoxp836VfELaoIFDN82BBF8rpBkaHHBGQzFDSC0b0b6J7h8jK_GEDCMulKbvXELmUOZjms33fHLK7W8BcXOMNNcm3/hls/index.m3u8"
     },
     {
       "ad": "AFROTURK TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AfroturkTV.tr",
-      "url": "http://31.43.191.140:8008/sunshine/RUTW7-gR30-b3FwHOC-Aq3BRe0jPUl0Bbz9Em7aeuypJlNR95jq0PucdHEXaZDXHyOAyth5PGBLIhazsjuM6mwrDvPDzcarW6BY69NiHPmCEgZEL0JWEbWQocpUA8PprYFXFKvqG3NEGoDwVJYjSQtzf5u7zIVzdW1iXXPHXv9__3nJ4q3L78sTTy9b2gLmD-UmRI55JftPI-ve6ZKJ8dLmXsLSaM_e4hB5MSokr8jQG5lx-i8h3YzxNM60anMaF/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/yCjzJemH97MRFw2GL-q89-0Q3y89b0C1hNo76D9NaNzz97G3R17feG360A1i6kBe5yZU51sSN3lF5G4DIfxN5_c9oXSkDGvJmFtV69zpA_nFa-ex72ZjzCQzxsUTCZJPERonrTPlIp73EyXwtqLDqWt6nVHOK5dazhpWSjI4Ly3803xUMKz80Pv2fxl6fGMWvg5yVm4XKEQdPdrhgbq0q9gSD4UWEytC7gJsLxxynYkXR9Ajrn8G88-6WFYibKI8/hls/index.m3u8"
     },
     {
       "ad": "AFYON T RK TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AfyonTRkTv.tr",
-      "url": "http://31.43.191.154:8008/sunshine/muKI50llnQAvHBgmcp1sklO0yIl3Zpdc5cIz_DAY2Jomzvqy7t9dO8NLe3K5lO__5ucNggT4CBejAzRV-GPmwT6csebz85bWocTqtDbixv1ZCHbWTjpiajDhAbkMnJAIwMStqL3goAXdYdPDyRBwA7UizbK3th-JrC4LLFeS3kNL0OVfSGdruBjRpQ9uOy2NQhIeiEZ2LQ9udcWSiWibglV4_glmx19-sN48uuWjyZUjduqf-sSsQYnTFJJFTKN2/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/mJYObQkC5mc0ZeYvbfH4_gqldByVbyBGJBQQ_c3RibZISkgJEOinZmAcXHfAscJHgNLigP5wURS9M9vkRbvd5IcMzGygmrpeH9wKlcZXgkPsesO-4L4f1HRdo96sIfxOLi01YMFlM88B-MLqxzZKqR57El3Cw6SXbB0RJ3RsCbrRuqJIuCEPCra0G7QEhmgjHCWCxhc_chiARSSY4pDUSrFc3e0x0cLbxt22MS9RCRPECpetEXUCg8DJvPFomsEY/hls/index.m3u8"
     },
     {
       "ad": "AFYON TURK (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AfyonTurk.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4QYYf3N7VXfr_6GqPQfygpgx-WPmQ2PRN9Qq90x4V9ikZBDEjUtU7QrDi_z6rOIS8Fly2ww39Eqwh3qzwoVEmwOfdxD0yn76I42d1rlF3NO5SPDBUHNHOICWO8O_u98KyY_cFbGX-NJAWE-jbIVDeeHBeIG6k7sLyMKmMxBIPiAWNdnGp3STjYWAHxl54BnGwHjNqOMfb-3Ilrde5hmK9NJFpdt49HLO7fSPFXkGSlisZnI9ouEDqHm_X7NtOkpN/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/SoMsSmt6FXpeUkx1O6scVFOooRFgCMAsz7ytUrTWKkP6TaKuRu7KYa8oEZqmDuWGbmaj0peQKZH40d-PsuK0FLTc5vlEfZJhxRsbqjMHZAu98O6v8Zzja3SXH_9kJeRflmOd_o9882VkctoxI2Dnv5RokWGgSDUcjlOZnq091Txjm69F-7t5TV81Sc4igos55EHksfPXT_t54ww9n-ERLQNT2-ec3dyxSaI7Kbpnt6WC4m9OGAae7NWKMouN0dAD/hls/index.m3u8"
     },
     {
       "ad": "AGRO TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AgroTV.tr",
-      "url": "http://31.43.191.140:8008/sunshine/7IcghA79i3cys9A1soW2-j5379UZs3sUdNxB6sTHfmUKXlX_QBlC98H7fZ4R8NDhGU_jGFihTVRC03Ey58il6bif6tGFLJHFHuX6cXhomyleVBMI1s8fIDSFyTgD3IWwCWZJn3YoZ--V2mqYnHmfy7RjtaexHZKc2gZEOcEYG3FjbDmtUHzWGB8U-EU50COq_4NJ-kdVblYqZ6WeCmna9YOsDbqN3qQmS9d8cQikjIib6nTqWhjH7fCWZyxrT6Pl/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/cYEb7u1RA9icjOD9d8cC34Yk3xl1cdDIwRyWIaXINfsMoiGp9ya1G94DwkGvbFsV_D0PhnxD3p5WUHUfnOaIoRZjkXWNFal4X4veKi32BmQXz-iXHIsAhbq3jCrvuFcedPwe2ybHsVzwkVhbDVYCQC6t9qmKHK9nphGQkL8TNdIr1wGl2dubywayFZyrkOZhslJv63MQEj5D0Pxz3z1ZQ4ER6kvqnQ1tQrtx3PA8U38uXXhTYgte9XwA6lHdeetq/hls/index.m3u8"
     },
     {
       "ad": "AHMET KAYA (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AhmetKaya.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ivdCyZH_FhGelyTquC6irR9rrnsyKS56-GsAJ72LSA5jKhH8KY0uYA7AmUu41lzhWunG_9uoLyhP0gmqGmFN54FfbcdWPux_Hz6MAto0qtR_4EVU4jFPSRdKV0xtbemScSrrgButXSzrhYF1PQF_5Gl89rcbZfa4VA6s_OYvCWMOF5ACq5xXNRZ6U7QkmcvItnFIs5eYjLd4OFlOhqc3QYfKKnIBB8y9gHCgTAhn3bG3ghBPmeg8AJeBqLUahWOi/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/tIpENDJWBF-Z_pObRM8hfasZuxV1oWIk9Zu6tamX7jf6InZMj9ljgLV76WS4uKN-HiONcd5qBxJi_w5sdwNqscyQGesyxIeATc0Z0d-2BWlWhJwzKbys0M3FM5dk7MQt2FfvKSUDW-AALbPoawOkfDBZ00ZRe9KKOTVm2xSVTGRYmI3RZpgA3zY71jfbpQLuAi9iLl9DH-oGoJCctCa5vC-l3XLVXYlNUF_x9qQ0xKPfBUL1N3hocIGIj9-90XVu/hls/index.m3u8"
     },
     {
       "ad": "AKILLI TAVSAN MOMO (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AkilliTavsanMomo.tr",
-      "url": "http://31.43.191.154:8008/sunshine/qrgAkc2QtDGMT8G0pJrMXDlQYseDd4ubK34fKVM_p75BZNhDvhn7NbN28hoM97MV5WevdaZG_o6fOYtPxun9H6svu-kFYKVSqatSpLdfM_xzuXIT1NBHFuStY8VVcxSNj6bRNsD3J8rjhnfUFFT0ST5JbQZMa_l-wkLhaf_2H8R6wTni5nCuEz2njnxNNC7GS7nkFgbDXBO4_C2SjoARYXIewMq0Quc7SO6782hTIIscdmM6D69bFkVJpMH5ZdvQ/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/VSZTLYE0pwX1-3VdSdDiFQcfecyBUF63_xqunaiGEoJGV3QfbiMf7CQwvyVBxa-JqoJf4a9UsMKVN4XyGLLTXf7PWCW5ytvMGWC8IkdvYOXfCS1fQYC-dhYWR5s7lAMHH1hc7J_dNgmSne_5XA2BQeTZMCBiBM0E2M3B0o7lVuSwx9xyWkIc55fx-uqLeypmEsDhsRX0eIovROwD7XYGjbb2_d_jzMA1SX6Sy-mKv33liPdv4KH-YATS1pb6BU1H/hls/index.m3u8"
     },
     {
       "ad": "AKIT TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AkitTV.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7GWRz1m-0nIAUVoK0f1n5Ax9yf4yDrPX4znV-Yg3H61cv6y6GzVxU28GKrjMlt3Hgas8APGMb9PaB2C9WGNNYnEs8WnnvmLTq2lJF1DoynpIbsiihMa78q5PeJxOWfF53RCYdGHCMVmAg765AomJ-4y9B2_deNsjyqSx2INkjVENuT48OK5Qsj6RmJ-qTOX1GjhNZLYWKnwxWnc96dnZcavlLr1tGZElAUNq6JdeIKdyr2o9T8kSX7apxsBJb6In/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/fBk9cqIsaZLHy3yH_HjwKiXCp6mckGx23TvZlAD-LiNUrMO6a97GAJzPPZa-mpjbOX7YB7re5zetPOKbHUMiyoXAHrUWlbjjnw5JHGMPjDzAjS5XbEdezwmU8JbT96NtK201vl5LmzRpaMwKy1pi34MjaVH7WGHi5So1xKrEa2sOlahHwSZ_gm0ao3-tBtFjEx76X8NqWFCDEJ2DkZ8Sl50gAMRGW3yh1qXdnrI5j9kJvErw6AsKoOfsl5ezDWFj/hls/index.m3u8"
     },
     {
       "ad": "AKIT TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AkitTV.tr",
-      "url": "http://31.43.191.154:8008/sunshine/FBZW9egH3ZeT46eVjKb2N_gooYrlLappSCPBRtv9MRdP7orqZ7ECKbE9mVxXzxwXsn5bJSjk9NxZmq-BNKYhlBcNmWD1xE2-HrsR-x2X1WLJ5Ul882-CKECpnsi9j_bk1HSdueyNAkpGaabcFic1dcAEO5DMcT79Cbu8uRz7kynRJeiaO6ehcQcjEIb3KU8PRbFiraJr_oj7b1vNakxZCEoajo1k6rVe8gbW2hU-JBkmtka-n26r2qSwDUg3yl9u/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/doK8aRkG13CXMmHUUUHbA_ziNF1Knf4FUbClKBidV0-zBkfRO5cxyDqeid5UMr5e4oClBCA4JCQe7ent8JJ31bsreal8E-hLeBN6K0VGm77lG-joylEFSQDFIibfkXrAtwkiFWmwfeGRqXF8lrsoWf5qUkGUpGt93sk0P9TwF591C1o2294cQcTlOkIZwls1ZoIJTiCkFd8YnCeUAzuPXPtquE0WgQOBeIkMA96ZGet3XQ9RKJtQfKWPfc7kHS24/hls/index.m3u8"
     },
     {
       "ad": "AKIT TV (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AkitTV.tr",
-      "url": "http://31.43.191.154:8008/sunshine/cfr4M2BQ-YLtzZOb4yu8n_4LpZmloM-2oPEM0cZcERfbFgMs2jTldqhVGVLNezEFXEcTJcJW5aZLm6jzArmHjarKuLorMU9-u0jVUvc_ojoFxMYWBrj-OOsftpdp12kpMCOHyK9_LgLw7Kr2lqYFfzm_-FHPMudQCRPHpEDdS96Kt_CHKyeAG-AcBm2IrkNdienKGTIr-bAV5-Og2hWpdwrjuOiFJEeRnVP46Z_1ImU0rvA8hGZiWeOirjUOVONh/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/HZF6K8I-q363PKkN6kbwDnODQ8mLiCm_nFrHwbTwLe7BKqyg_wMznqs3fK3CGCu9pFkTx56B35a_saTDnTCGjW2AARyqpTyN6w3RY0QijdTHxudBRJA5JthOnurGA9uTa3D683bjTqjfphrbNNp1kb7N9Rb3TWE3NgaPqyn7T15h2MBKsqYrTHKdYpZ3bz3KElHWvN4TmBdLGeRoejMEPUyARNvu73jFj_qRnBNujbyurGHsLR8Ssf6AAV3xmh2P/hls/index.m3u8"
     },
     {
       "ad": "AKLILI TV (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AkliliTv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/C5AV4L2nhJ9bMycrCQ5GG487PiolPlSXEd47nm6J2Je2OBVtlT2zCTv3pUv6quI74aapBtEdOX4tQVr3I5vx2jKkcsgB5S90PP45qWmbWI8P-fmfQyQ6zepYlPUKPspKyBRvlH3uN2hz9jE60fgOWoZAHoJbAK2ys-6u5HFi2-r1-GPQmWBYUhoJT8-uh9i_bpbEzbBYzlDUit_RFB2h7BXY5GpQgpypIRjTx5Ax83NUbpcPP0unGo9ASJN2L1_w/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/Fhjz3oV11wP0p1JV3-6euNqly2iO-BBqcencE_fmOt_oJvWwlTtxYDLV74To3eVR8HPt2l7ZJj77nIHY97uQU135JBqVuuuW8DVExfoWcvoAfgAfLd1i2RT-l1hfMpAIHXvb9JMLbH7zLAt5vHo3nsVrou_GyIgAb471cmRZ-duwcQ1Y7tay3x0DFufr51NSZgUVMTB6_5N3slr1kCYCgdMVneXIcksdjmvtCXlDdJQgoN80vbNx3zcw6foIHEAA/hls/index.m3u8"
     },
     {
       "ad": "AKSARAY KANAL 68 (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AksarayKanal68.tr",
-      "url": "http://185.244.37.56:8008/sunshine/hwAUVBB-9_HNAyx-fxCp9Lid75eoU6uwYq_EPv7AM5h0AsF2TVEpJhKAhK0g1LnAsnxa9QTmmviMlPN7nJpMCCudG1BV4BUQsNgrxPSvEzAdqFAc2TID3Zl_c3zfqd_f2yh90ZBplRhfDr9cziC6DkB0pUGmwdKuU-9UbQ951bvoMvY9hUYpbwS8jmfhx7JMEZjYvvVFiKyFp5SzU-CrMc4Xu87sP42Idg3FZ5w8VLqckpmzjOqRA6erjhAFsmxi/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/0eB5p3W3KgNslwCPyiE9c8fnfJB26zlk2W4Z7E-tjB28ANUZtIQeOK_IFc8cMyZKYF5xTxrXD6DOzN47SCB05-IS6QLgZL7S8A7BqSWYildS6BGaN0BH7M7T1rCtDsugyD5_vtRMIsOxfuf1JMXy3LSa7_-GLo7B2gURGx9s32rXeZpnA8DUOpt6LuGwyVMfSioGu4ckCmBkL9I25BKs-uAYDnacvCqANqEL2wGz1rU-XG8J_lhk-dDECKKeUPN4/hls/index.m3u8"
     },
     {
       "ad": "AKSU TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AksuTV.tr",
-      "url": "http://31.43.191.154:8008/sunshine/CKPozTpLSKW9u94AJq-jRR8YjXLowroNXa3T1P2gJ3-p8kj0MoclzhadVsW_kFzjHhGDXKVwj0I0OyYLE1vtD9iyB0umY4mxjUXlPvR6uhtY-l-NL4U_jzHwFcIk_kyjf1dI9LSzXJKWmtEB9XpEe_B_ub1NzMcKvAbvlwbD9PNGPA_8mQQDEdkYvlm8YrK1hzNZj1dfC6O-LVKMWJ0i7sAYzko8PRbM7hKAwEFHtIMvuzzBf1_CcQ5VBY60YiL0/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/CZ4NUuc1Ree0eHxtKlxHneyOw_o7LmFlaU1m2e0KS_N-mUXGd_0FJVXp-QqjJpLQK8ROX4TkNgzeZqeR1f0txhr864GNKhCM5idutfq_oC0EaYB7WTX3wmq7eOP4qDqydUXrT2oiNnlKJ4gQGwHueOdTZcs7I--q9Mqx1duk1G5RLNDpf-QXVbJ09bDab1ZQCFwlirPvf4XTgfCTJ202WNcz22Vhn-6WBUPydgLbDN5m7axXhfTv9iHEXzZEnn9h/hls/index.m3u8"
     },
     {
       "ad": "AKSU TV K MARAS (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AksuTvKMaras.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LlIDSZxmYiCIcD1hZlyHZGB7Ag28cPYmcE8m_nsS-UHamVCyyitSLyCOW6ruD8auJHTV0k7pjFerV1SmPqqnSZy-h-M5UNiNcAhCiOmR8X8qvN4Jg2jo65TdH8EK9lNe_ss5Gvw4C0348cKdCricD8NTc_HeoNELQLWzkhH9cON5TJEe92MBtrr9R594r_fZ1_FM6GLmDWGnYWeW-qro1CFAWRQK5a-zR5a_6BN9hwkD_mncoGYZJ0ztOVqclma-/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/djFbXgZnf9itOvmPxk4TxvyM-HQH9VfTTXWYegxkxpAxNgyArXxjWemJ30c7ICxOiKPNh_ZA5RigBBpoXZAUh-HEGNk3mTs8w_BU-bXhwVoeqfPUunzF3MSdW4robkwzUW-Q02BjE4hm6NSfZ9FRTmlRVTzNv18GfCnLAWLhMRlhW5g1U-tFSv9n3DxF2sz0tYn5eq9CMbzmTIdosdxafb75GRoZtmxIAbnQUFPt7PWEvOrOHDJGIqTrsDc2Wog8/hls/index.m3u8"
     },
     {
       "ad": "AKUSTIK (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Akustik.tr",
-      "url": "http://31.43.191.154:8008/sunshine/m4EAnsTHjk7sP_SWqCXLAurDGvCAcqg4QiVHv8FgfGrTufEBs6fVTbAXk3s1WV96Q7pC8SD0zDBjCbv50A8AqFIYRcD9wlAu1AYym0BvVddIlV7aI8oNMRRMeE-Hno86P4oMv4XTq02suEm1Pt0e1ZkkQsrVQhZhjp1LbAh8AKdwzN884BkDi-h-hfx7Ear49bqL65X7Y6lEF5yh0SXr08tvnmvTlyVhfojGoEzczmsTMqfSRzIqSXa6mLOb-Obd/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/nQ4CN3-UktwM6uomwH8Ckiffm-ISAR-_HE3L-jsFJaZuAvSHAJQJlU1V4WSpb4_sR4ZVXhvWy2dfrUW2p7liN-iJ3NVOPPlM1LlKTlWnSusAmNwICqdYGwcYX4UuBhVkkJW2oOgQoZ7HUUtfS8_tHYklRxjpD4sttG7T5ZaPdotIE_p7gT0p7W2En2EZEtuxaJuwgX-h3hJ4FMaMkbElqL_byq9vsOSxQc8EWkP_YPQbDDPU-JSBeWvMK0AC_dMp/hls/index.m3u8"
     },
     {
       "ad": "AL ZAHRA TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AlZahraTv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/sWdpL25SeSVUWcYxxzUz718OtuWUrXNMTVlY1ngT2TwHluV2uSbOeP7M6f2mGmNOb1aE0MtExcHDl8YGbnVSoh3Fsx1HYOlxot7ovx6IeqG__OkXqqLHMAsSHPERBY5PUJCTo27Z-CFBjsX_T9kD-y3ek4MthlqKoTcXsppALgoJ37fsqiFPUWIKC0jkkM9h4NUyT9jVr05zLX9IYKvhq7GtkwTKY5A_r8sUBphoPFtqkd_HDDREKci0MRsMmbHZ/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/PuDBuOSgDRLoDEzrfgmY2Y-4zEtuoA0EON4AebDYXorfUkSehIC_FNDp2768tXx2MylpPZG5QEl7S902rafDsNfxDm1ZlxBKLpRuAfbn-Nqcee37QqqIhbtn9t67zR9PTuvTu4d4hPECGRCoWRnyC9dveiE9xiDSfSAfZVAhJeUNxJlVxIppIlw9fVt0CwMH8CLTnzTPgLjO3r7e9V6av6rpmjdTQvjIaxT0n8q-gTEH__0KyVU1VgxLPkpeq9S_/hls/index.m3u8"
     },
     {
       "ad": "ALANYA POSTA TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AlanyaPostaTV.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/R3SLVJfM3U4IyjcEvf2fhah8EGW6ZgTsWdX6Pi_cehM4BzA_tq91oGTkHuRHS6DcR4NOUMOrnab-O7P3M3ovEZ0884Xm3H0o4d7iDVNUiENPVzZyin2Tba9bSZ3P_BTTT54WNslALn4b0OwnAHavBgSazOrfycEfw5EIyFRyc78lSQwG6yDrvO_swmv1XyWmqngNYN1ZFI6mqDgi0uEMJsQTQ8PYZaKAo5cwByEgG-XqG-F1s2ijl--uylLpVedr/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/hpNEdednxp3cmOsUMtXjF-RLAVWTc6iwEs8skWfHWC_8_LnsoOT7Qg898FkNxW1aHpR24ugVvvBfokzn_v9TIULDHKSwhrWO0PQvb4ltPjoSH7b6k91eV4fszET2R3WEIH0el4-sLD9RO40In61xlyr92hIbj-Gm3JP_Qrj8AopaFfR5XLpNJ5WIyy6NFfoMNciPkdPM0EpFu9BR3CsZwEMYpzgXSz3UzEpA4cSmm3cKzuMYPWwdFHsAyJS1EFOv/hls/index.m3u8"
     },
     {
       "ad": "ALEM FM RADYOLAND (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AlemFmRadyoland.tr",
-      "url": "http://31.43.191.154:8008/sunshine/1-eY-xGViv_x-u09g2sgm3d2l5tQUtmnTCy55UnlarRmm8Le2QKtWAdfkUlw6yNv0SNNJUm1B4UEInqLdWiKkQcv3se8H2hk5TZy7cTqEkI4cUWVJGJ2mJ5imFx7s4OPUBFfZEGOPipdY9vbPw10NyoPlz9rja5vSso7ePuAuC56EcQU9N2am06twIP2B83QYIiYIklo3koFCwYXn6or3aHihUv6GzFtxdpL9Ky0tavWGPLtPMukpFZ8VRCfxT1q/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/a_XK6gqcDydHGIGmoYqGwQUmrpA9sSFvNmx5W0aKHCDUbZYpNmbkFNJ1Zx20ZC9chnTymCuR1rYmkHdKQlteHNrmlRotNboiFBA5l0wJS6of4kswtAK08WMu40B-3W1vpcio0Qydc8H0mwbwe688XLPG4rNnztINEQ6dgOmtclnUQguIKIWyniylMALSHk-1h4CmsTdDXpBultKlHO4ytlebKv-FBa_KA66BE3G2vrcdC1BhG4l8zUJ3lxSetYjU/hls/index.m3u8"
     },
     {
       "ad": "ALEM RADYO (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AlemRadyo.tr",
-      "url": "http://31.43.191.154:8008/sunshine/D37hyF7iXsTFYyQGGDVZn6EUpZIHWe0_JX-0GxByzsZiusw4YsSZcyDDkOCqbsvLI1p3_nWS1ml7AmnnQmlMZFPbFO7HGeH7KBTn8Vge_aRtX3Jjdh_sejD43Xj1O6fdumd6YTR8MHiKghun0ZPl9kw3VgRnuhxyTWJZYNaYZy3NczI3iVYyul_4a1jJmC3nq4HuzEquVSfsdBXeuR19b0oGID4whH9fLhgflMnT3pWE1ULhU2WNEXOMpx4AIHbL/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/ncPDptCFT9-dQO7ugqiOyQ0MH8DhXzpvJJuei7T1II67RUKga7pAO2hIUJqiPjOaOG1IDC978holfbgilA3EhXNUbHCSyCgCDvQGtpRJ3Gu1y_rDvZmEQUfFnnGa-pK6uTKD9eQv60Gw57dj8z2YZ9MiwUKSCHPeTTwguv_BGkLB4XwRfWvkoVgk1foIe9IYE8QF74Q7J2HVhXwNO3OrNAYwKFI_ohWPdUroXITwtb9IWFGsvZ0BiF-Gg8dtEadx/hls/index.m3u8"
     },
     {
       "ad": "ALTAS TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AltasTV.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vTSvhFdS-J8IkVzmd5lDUUt5ZK-f3Rm9t_O_lZu_5ZiNLM1dDpBaT2SX85ApGfl6v9zRw6yr1MYbRvHk4S2wLqYwpN1wXoot5JiUm0j3lFEQKzU2YNPGCB8b8WgVbGoen4D3YgW9abCJ_q7Do949gZiLAmi_zVc_cevnRAIYr5hwpdUMBur86Uga3fOa0lYMiFZskNc2pzN-TElkMgWrkK6lTbqM0I__AA9tv1VIDWHFEiF1WWgMnRcHOfAjITD3/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_xC1SQhvB-UKhuIht_5m6BA0VuKqldXFO3nwoBNjznU58WRmjmCAEbcurMSKrTuyW41Ly0vm0E9MANdTMzwhzBwiQ6_u2pcvL1szdTpm-NysPMnPkcGvCX14feVf_rdSJrWKogv0toFHEu93dTH31V0QJrPZCBwxa5pM-1zAlo8VcT-QBfXEiDeDP5DN5zSDYHo7g_RVYGAog-t-R0pdO9_1GThqHCOF2WxunR_ZtfaV3AT7dd1Ra5Xxf7RckZ78/hls/index.m3u8"
     },
     {
       "ad": "ALTAS TV ORDU (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AltasTvOrdu.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nCPPNQL1pzsmrxbLZPOeiYiDoHGWVoL18obLXvyCzxXakBYY5BYt5u4nUQF16RbtcEyCOZNsWq0T4Fpn0lp8qWyNIxOkMCwoeJLzxmNBZfj-KIHkoHjJvenHKlGOFrf3iR8EsjwOkK04SgICSiWRO1FJLOoy5QPOZPu0lxuFWpwKD9ayvFG38sIauKCNL098dyvG98-HFMYlyHFC7u6CK0ZXDfKFwvmpy3MjMMH2wiuKQNVML9zGmY1fKSSnCzYa/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YEUO9RTtbThWd0GEONLpTrJLHwgMon0qJ4qQy7QsPNZo3is1WKNkMAF0l3Wm09zchnHi4WfH7SOpuYpaVEeD4GQ7uBZSvO7aB8619DHMZLKzDFC90g9B1GNq27xRYcWOAqF4PX_AvSwps5lnrKR5xqV1aZCHnxDwJdewAZnfb7AtDx2OT9LbXwa6yiyTOD-X1Vi1Mxj0hTGdk_8TxHrLwrGVFCFNDcH9r0sbWrTLCM6p5FnfL4n1Bzme5E11vVQh/hls/index.m3u8"
     },
     {
       "ad": "ANADOLU DERNEK (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnadoluDernek.tr",
-      "url": "http://31.43.191.202:8008/sunshine/NikCIbTSdquaAJYV9mEaPiYL-kR-pjEBZCVsE_SSaLLqb0PrTJo5YJUhHz2x6vQGSa9zmICWVxocoHLyzBvwq3r-DPXylHOsQ-j2vSOA2VYhSfa66iENDr1EQ2zOWER9qS5LzDcgQDJvJmLAccu3dCI1_94TSxY7uIyTkR-ZRumqJKSNq-5acY2ZkvMHYCVe6tIrxHmwyqq1MU2JJTxBQ0SiNyxe6cBdjKNTFRt9ud9dg68i25gtxtjXbzdnVrtm/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/LCCWKCuUZRI4x6-wW_beO8c0uatHuRQ1WmSZqxw1BVEg0Zxv1k2qaN1CONxAscIsbuk1Gy-wfgE7K4HWAVFWpY3U3ydalwNpBbyfGMQUHuZ0EBCYbfy_uMdQVPc4hmHysk__ZjXtCpCdawWrGAlxmfxvhWs8cjgFcoSO-Pl0ZFCQVPK0Wg_4w6-dW79vCRSstuSkefo-wYO0-Kn4vox2JOlDKvB67W4f-6Tn3mj4kgZA3Ondx6bd7Z_SuvPRifBp/hls/index.m3u8"
     },
     {
       "ad": "ANADOLU DERNEK TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnadoluDernekTV.tr",
-      "url": "http://109.205.187.150:8008/sunshine/LoGuane6A2QEs586EPHV5yR-OT1SFqGTmZcP78IoAR5jm2i7Drqq4unZNvn1LkvN5qehu6UtI3v38Dcy51_huO6xSBiY7RgWY_WjrFENQ_58fmhOmRXGlbfRCbR5YKE8L7cSUxd9LXXgnd4zipzvhk0EAViXY2FVMxxodkDi7FumkK82R5CB0wr55tHrvlXW3V4o4Dyr3Abo68xCBdhF0xVGwsioCjIAlvSLxzrCqZE0OQ8Uj8YjTpcHkLfdqYRx/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/nsHnCs-8KbYnJN-yCKrrtxLRzgZ8FqXrbULiBX9MfLTAF9k0D3KUBHZPgaWd6__1KtmFmOsqkcL98-W_l-8leUlpgRSlQxoNGYqnHKWJ5ceSdhlZaMWd7LN2uWU6Ejka5C8fObPfWGhNOAfYYge86N5nZB8BTx__P-B7V2B-DsqfJ-WkfGDAlqxDUI2H0co7IZdb3y2adBkhp38uPLtto5P70lfnahoiG4qq68Vh7zd0H5u3DtLvt8rutqjetrXG/hls/index.m3u8"
     },
     {
       "ad": "ANADOLU DERNEK TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnadoluDernekTV.tr",
-      "url": "http://31.43.191.140:8008/sunshine/19OOuRcmuwLGv70cUCPExT37CXM5Dw_Ababl2H_06cjd3fMK9b3h_-tbjZULk8xIeg6aVP5S3U1ihgeOSgQ7-zRfiWhYnCJhZolo4WBZg4dx66CRO75RpdAoFz7aEOL6mH3R21OUkLG7WIxxGVlsSxK9Fze5Z8ov_ZugHupTDKyk7I3MVKGJrH4fbV1j2YELJivdx_kncyfs9Nwens5cFlqdOp0I7akXb_I8o3xZbdYPaWkBG1Xi6APrQTEmEgXq/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/pCWsK0EGug8dCM4w_XHjIz4oezv72fLfSCCTbkguy7KO82Az5YyXK8sCi5-MRzLdRZpGFKmoqTK3tKrg0ntExAcwn2K9L_PPnQk8PZKbCOemzghx84Ao7LTz5Xks8fJ5bxkXSiDBqxyRQsKeris_8j1I7JQC9ptQGclgXL71ZuI6TA4_NHunofvbauunhXaVHTyw-0kjxHQgGqTKEQzC8bIyUM12yU6Txrj_FxEUDfSvBok_wkYRIaguwrBHiMrp/hls/index.m3u8"
     },
     {
       "ad": "ANADOLU TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnadoluTv.tr",
-      "url": "http://185.244.37.56:8008/sunshine/Vsri7oxePnVt8HErzT4yDfq8B7DhQxZycZavEkOSNVNuoZX5SLLj6oYumGFy6FN3-vKI6AEcuK1_dNOHR1ejwteLvYdj0-OM0ZW6taaT9FT3q8dnQulcdVpiwpzzsG9sUXknXdgTu7VA-nr1hT-0Da8xaSL69k-TV3s1qoViknWivMg7i4D6CzELQbwGa73oTiHzuJvN-6-Qu7GzmMElGyozQzOSyty8zzV4BtzUvdjHg5IrIMpFpb16KDueLmpC/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/kjeWSfR939BCiyLJAuAHWFcnNo_uiHHGkEjHFvveshgE54ZjlsuQqDMDzsNikHF0uBecjz0Zl1QZ3wftJ3Qx7eS6gVD8bfOFYmO6KdVGmNRPvIM2JnQ7XbCOcDbCWuHfCB0hkily8P6t449ut3wg3h7ARGhBtKzoJ_JKrAt6RPRw3QZmYIUFh3q2KJXnCtej6jIdSryl3nE4xLSaCiuAM-6hM3-sce5dJwINROtgFYARhRYTBLvQLUSHlcPbtC6j/hls/index.m3u8"
     },
     {
       "ad": "ANAKKALE BOĞAZ TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnakkaleBoazTv.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/O-b_DZOnJQObJi4ivxpt8Q16Wh83dsN8b5Hq3ICsRrF_aIxadyo3yKBYmQcaaYkUNM91ifTLuJ56Vh4F81rAj3van9e8juwjgnPqPAVOaYDUBdRaABKfKZpEDgicgK0V09o9vhh11P974F2_KGNURfiCzFGSL-0fJt9OgRV25qfBtc8oFSiT1loYPNukcIeFr8p8NsurevWt_Wvf_xiqmtxpttmGf5cVG0b5FAds_eHPfk3E4p87Ps_38qg_74u_/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ossZ8cAS6LoWc4T7Au2ASdItq-tbNtkfO0kMNA3VMCGFRqO0SVM0SO43O5zai-Tm0YfxHV9InbdYiHwc1GuXIyUXrt4W4dfVEpw40PzAy1lKeRXUrUxqlottOLVOt9XJkflKACg_pxGPLhHz048-qkxs8drVSPPMcVdB8-TGpC6spUXvTrQr9qq7hFlaAemifMs1DbCANKEdxfjurDOOqBmkrKQp1DwK7V2cEOANJEUgEOrwBz6VkS0OGezvNDAF/hls/index.m3u8"
     },
     {
       "ad": "ANAKKALE TON TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnakkaleTonTv.tr",
-      "url": "http://109.205.187.150:8008/sunshine/8JTpLghk1q8vwRt7qBPHyFGjJiM2jbh3nO6A_z-HhFUq2N4ItQpoQpIdUymR09eIJ14rt_rIUgjztTxCvetJjFy1L5NhIEI-mpxkKtpCpq_hzglBeDWcaGu7tsOLd-4U5i6n9RQ_ZlNjp4skgIm13DKJTVOhcNkBlbnhzHb_CXGlKWP7aGMqnzAZ7O9UBUdD1q62Cmj9KXe6LEHFNmDxUirr5GScSarS6S8mrpRFo3vFA_JQBAkjmmDULcyI3PS-/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/n_ULvgDRWHCRoY1u_NJU9QU2o2GdEupJuYFrTWe2Lpdonh5Vmd75RZcBppzRgmxlRghvooY215v2Eg7bnd0VpkWtzjaGCJDPjR3i4dWwPPvD0MR5txczQdHNgofuUlTVkCy8wHRCKH1dtRlktPfxpuZtjKv9d2mca45o9v9LzICi7jhYvig-tk_YcgwvA5NxaK3lgFuRXPUsEP1ZRWUV-xzcKbo7en76VKxKIzTzraeevQfUV1B6kgXzhsVkhjvr/hls/index.m3u8"
     },
     {
       "ad": "ANIMAL PLANET (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnimalPlanet.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_Xbl0OhvuGj1fWUuHn1KAAlWb7IJ_6dzAyvVtW5To3uoAGYMEZuuftIbMezG9UaRTUYwmQfmh-8UuU86UHSrOcjFbQ8YKSaPjWcZNO__wN8uLmK_WZ0cn-fyg_NjTgz6ufHPrusDVjIrB7WdWD-12rNJczPJAmJwL9aOxW6NP7MW40hy4AurqmusO7BlsCsjq4xFluoPrBqputIa99dR05msJM53WgKCeAjuslQFVS_aDcsEH8aB8pL7R_eWMSn-/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/W5seNYYV64dST1E0E72DelTURpBHTff82jqNXET1JHFFvtMklIN7fAwUiJUhxQ3Pyc-GjK_b7PxivGtxCpJ2UEs9X2QmebELzPhGijLTWeebceg0Xo5fpCAajmCyZzRbVM1rxov7NWbjGEaapn65DvwCl9rwiwuaX6D5XS7Cu_6sPEbPbScr9Wr3bRURRaIuCWLfGD2SfAuNwJhVRQF7FoNevTOpSJhTuf3-veu6SvnupPAR4Cmj1CW2RkAVyf23/hls/index.m3u8"
     },
     {
       "ad": "ANIMAL PLANET HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnimalPlanet.tr",
-      "url": "http://109.205.187.150:8008/sunshine/k3-urWtQfn8qu1kv6hbVEs0i-6MwWMopZLKNjRIWDpXqQReUFCUiNMTQ9QL_YaCx53KSaSjaMIo6JVqwiFT_VVQiBMxQ-4SzO7QFdCr4kedzYtDt98lH3uJaE3UX1ykET7Lvfzn7SrUzXFXrf9m79yI53gZjCQfZ6FK0wSdAlIpqVjPxIYukmpP13E8uyWqnp0YlI7HgSrZj-Ef2mRrwDkpmU38_FefvlZ-vDtcJvCT4BB0FkOA33j74uBW-wlbD/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/_LXuZnOfS37Eg1A2QSN1yM9s3B66trMg_ZNsnz9gY9R5_bZS7wcPsods4lpswqMUy739zrTUGMjEFB0NAANXgTGOGSDJhcSxCVDIC-Vuk-5SO5OkWuSaHGKdouMB_gev1wY70tkSQtKndMkwm7Gm6MeaN__ZqpE6vvtrW9JVwxibXbhqCy0jgXNM88KpvKSkoOSW5QeNnrXEhB2nVkDYYXIt0QaiPf4vxo9XR5zNMwA06RS1497Db8Tp7NQpdpbB/hls/index.m3u8"
     },
     {
       "ad": "ANIMATION 1 HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Animation1.tr",
-      "url": "http://31.43.191.154:8008/sunshine/YHbsGs58ZDiYq-vUmUEfR7YNFp-Ho3FIr3kxdKWV9rb03arEM8UoJ55q8_4WUL7L4ZEOGLrq8m2f49ZWsxnmk-K5q2kWvX3hwJOPbIMYbjWeBP9mUHDea63OhxW7HlMJSzu9Itm2QVjkrkfpGNPGvuYsyzYRz5EnZnWS7-hTm2wahZiLr5BSggb_p87pJMBVscCeVeMmkWRbjBvkBwUcLtKacThDR1U0pBHP_-jOc9veKdZJgWxxksIqe2ApUVmN/hls/index.m3u8"
+      "url": "http://31.43.191.154:8008/sunshine/tV_LdFFkoxtcsbi6_d69fKi6ksC6Ytt23NgWvCDhqcRxMTIAvha3t6fbRSOsNMeVWboCMPaNip34qqpc1xU2-1jXWwuT3L1c4vtt23FROuqpEj0SNHJZC0SnO2bLChtJR1ux2RZRZvtvkV2rFloQi6pYVSIXsLj9NsnPxWUAQ042bnDblgMuyKI6lEuihkALJyWNJjTE7tHw4ijxlA03KFbWMQPS8cxJ5UdHSRg2s3g3PkeczysmRocZgbonGlIK/hls/index.m3u8"
     },
     {
       "ad": "ANIMAUX (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Animaux.tr",
-      "url": "http://185.244.37.56:8008/sunshine/aeguBnDb7qLgJT-wtPLXg528fkxsawj4_Sgw-LUxyF7GQtG0bbdkkolXNF6hmLdixZ3A7lgQa0f4zJEIavx1bg3nVKFTqITH8mBwzSBypCmbxffR7JFvi5qk-nU1giIdOpJYpTiMkl5s0SsxL063x5y8v3buBa-x4-fPqBE0qP-n-cJEFzorEyLSu0l1jmxLwdJdxL6fPNUKdVDFr1k7VJRyNEdJTrkLdNvMp8DXgsYbZEc2SlrHnp8d6o6N_pTE/hls/index.m3u8"
-    },
-    {
-      "ad": "ANKARA T RKIYEM TV (1)",
-      "grup": "geil.to | GEIL.TO Live TV | Turkey",
-      "tvg": "AnkaraTRkiyemTv.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ryctk26zmltYRXEf8It-XJf4ZqBEtMw2XWC5CBZ-b836rXJj6gq_ycss8tjSmvBgrJGYfqQv2K_OsocXhwpHhrMTE4Xme3SUeiZ04cNF4LZwsfxy-h1f3_pZDldyDwX5O98xWgfgcxxzgohosUpTG1giOTfozoZB2KeAv5r9OCw5xV0hQAnAm1yj2zniVq_xyUA2bUp9rIGM3hura6eibc160olapwJJ08VQ0Ixu1DAQdSGEXZwXc8V0QOwDJjLR/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/OIh0-djQgBuP6CmrQ61Cea1Mw9Sx7EvBlVvOPY9Rhld7lu9T-oFzAYOwIyTqpV9AwSFIg0iPk3EGUd0LlY3eUEH0nuHInEqh3FbpGJw-4Msj0hTTbIOxNpbe7X_K8cqVr6P-LmBevpFSTfNWKRGLuEiQeLUyg3SaRjA4-o-ARmUK7SozqxuFOETkng9uR9Ll3JDvVDKHIrDFAcTjSf7vCrAu_umwqGmgejEV5xviZZPZsnyjMCBB-TtoUMhWJUzu/hls/index.m3u8"
     },
     {
       "ad": "ANLIURFA KANAL URFA (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AnliurfaKanalUrfa.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GYbqlCTQjwPlxdvCUuEv7QMB74v-nsvCLSQkenSv7lLjyfJ8qcFS53LUG5fckuVGScGtAoNQ04jD7_Tuke9OM1HvxvD_Xm6_Lh2bmRz5SGYKY0HnoWucwTsYbxSmqhsm8BbIZFmdPld2mnd2SEY2QxsNvzhavUfj-msahtNyaZdfQnlavnxpggfiyNf3NSl_wv3I1NDlS22QlZgIU7M5p8JpUF58H_WO-9Sv_pmeqhutiNohxr7eBTJVDYrtY6Rx/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/U7d2Tzjo86qFHvMQuTMqsJVdDJvqS621VQT03B-eZOm3mYi8SAM1pIY3KVwofMleKJMXggxLV5Buph-iibQ_9NV9EgHK_WmYU1PJuOwcYF37Vlc-4nxsrR-YydB-_kYOXyHYAQ-4zuuBfA4KM2LiWb9IGYXg2yYGaxY15pGxMyEJTs-Y7qdAbizRV30sy8J6pcvtzkg5lwG7mizW5JnccD81FRk3mdgW1HFvEtKZsAa5sKRmPJzQZr7zlsjpIrcX/hls/index.m3u8"
     },
     {
       "ad": "ANTALYA KANAL V (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AntalyaKanalV.tr",
-      "url": "http://31.43.191.154:8008/sunshine/Dkt2vmJzx4OuZO2fOntnwP2vsyp7uQfezTjeugMtqENZNGHfA3kRHx3TgC2dA7_1Tf8XkJHAoLsgYlh2GN6x4_oSF-fHfXHImwhAT9WEUuqRBsH43PI1WE7pHOB8lwh2eKQhYBtJURul79rqIC-brtEDBvvxxxX3wQrnqp_CBjtlAYyZyp6qeehQ9b8c0ZxdqiQ7pbE3SZMU9YHViS30fKjkoAbbmnB1rXITyzUFqT9I3yzl_fmwf-zlKSd75SH7/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/nEM5oSg5vLAsKJ4P5iqvq9Nkqm6tMWcp-Nxfrq37h_hB73Z1ggexb0OnoHSIVkMUZn4VE2CXmViEgeBUXL7EDrqeyu1vgcAvw5UA0Dc2kvhM0fkewMem9yhKL4-ZU2_3hNpY3oJojqMYg1aJ9TI5Xv08hwIkbRq_sMj-hlZRUrzH6z164ec3-LZ9zlUAec7qE1WFAyFyrN2wevSboWxoroBnEaReu3iWZ6Oj0CkrhwgWRYQUg2UcqYfqCZj4wFyF/hls/index.m3u8"
     },
     {
       "ad": "APARA HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "APara.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iKyWJMUzvJAZ5sOBsAh-TsxQc0tt5lUoWBBOpSzv-RjWGvobTkwgj9HY5yvrPzM31jiGvk6tnQNmw4zpiKj2M-kRxave6eWzeSotTtafPJEdKJa1BfjrIoDeus871-tQJgpOrE2Ki0xo0dAl-aJtxgCYbnxMUzUksTAKsHQ9PBhY718w6RD6zEpKlvwf9C8kFpNKr1wiEldwSoh79rPIhZONmkFXi8tSpffOXkoWj5wCk_htPvbgZkBtrTgn_vYF/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/u5cvhU7kuZDUso3Ek8dOB_dqOvaoCsGI2ExRUFCnKZYpoVXnDa-UbIzSeQ44GCoNPAkwKPsPf_KIIHyXrBLe9l1eovSglOlPiq95603l4g3jCvafW53ULF_Cty3iSb3uxRyvVYrMoe4687-Jb3dGF5XIA-mevEC0YtgsKQ5vGzcu9a1B8tT4I7-Bihgku0F1PuXgkNUkmoIrgBe9J_5EnoVlWJ9ynJRqA6ix7t7JJ0kP9aFFt3WqykA_rYs75VWY/hls/index.m3u8"
     },
     {
       "ad": "ARAS TV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ArasTV.tr",
-      "url": "http://109.205.187.150:8008/sunshine/C1-4h396qNt2PI2nm3mwqaDeLfQeNZ4_noSrmocv0_qe6n9JzsvhrdKgQAHsPdj7M3nzZzQPiXdrfgwoCpWNmgX0LQdA2i56M7q6L_c4rCrgyrTjpLpbxZOPIMioCcHDvQRZNcyLUMtYOcOkPdtUSS218tjMoaHCD89j2shTJ1M2nfzBNhO0MKFBdFnIMvsfadNRDNovNciShKB3Cdsc5LSwhwxAfFYluddXFcj28La_uaDKoLMFBcFPyT5YXf63/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/0F7S5iaSoMkKAxBKBMXRSjEAr4zsvsxfkOtQ97nDBtU_mylfImfWcuFOJdeVX-5CEyBhKgi_-a-sdwbGgle3ROjsKT93zReSGFW2LlA32xvzqyzNMJ1JxnCjx6m_w5TVyK8obQlFd1w86mD_Ac6vo59tLDW5rt7sZPW6dET2D231NvySOYJP6blbELzljJQWWaeCv2W_cjzQ0QH7fnqI0h0Sa-IJIyItZwN7rg8N2OWFtsx7u3fXdNoS8oib7SIX/hls/index.m3u8"
     },
     {
       "ad": "ARENA BOX ACTION (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ArenaBoxAction.tr",
-      "url": "http://185.244.37.56:8008/sunshine/wtHMETe-B6NqzBZ4eColGuweAPbvvVcSd8uL8oXYVJp2sh-_ARnG9sSFPr4kvqS_kNlOHkpt4GAX8PE-_N9-ECzzvRQo5Uy0tEgP1q8uVdqQqDGVrcALfeFKAQCI70ZEDHhBgANoqxZF2ox7BB6cyd8XjrfDVng8BUQlzHMRQiRAhRt3VeHT4NaplDqpLJFKFfH6Ihz2s9zt99UGP1i2onPVwnxs6YExm4tRpU1z10WEld_udK9BleWD_AU2XLT9/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/5v_JXkevHeZtI1PIxgVF2_zrv8NjXz8XdskquBbS2JRNHQ1I3tFzEIi3Q8I4KFXmJWRd666pdAhADoLoMJnmbAUZ3wGavnSbGgHrCNSJv03W-1nWuVowWWvDD7qyuwZMKd636bZaVq5D6vXNMsYXaZTfLNn7Wjqgqpkhc90_E9T_LMynYz-L5Lzj5n408fq5KMaoTmVN8UimD7x9V80OcnMFAOfW5fWO0lSarjlLn0jIclr0WOOdo98WRAtLVZZK/hls/index.m3u8"
     },
     {
       "ad": "ARKADAG (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Arkadag.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5bjv06-NhS7-TWTcC8n3HWPxs3BE_WXCdi4Lye6szlyL3Gn4V8EIeujBBS41kU_T7cq2MkY_t3OSpH41nHCd9hGy3usvbe3kQw8cK1WYcS3NabnNJhK-2Mhz3RY9oHnRGNAdQIPknRXVgxVu7rGwgqwE_JEgrUSDi80XaNCmByQwT_CS66VSM4ZJEIViNI3tn_DLWjShxeKRRmz3uOpsfcjOwezUib_guKnf-aU9OnswJacfRaLu3ieRpE4GaQec/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/mucVknrTnFtdzHW9TAz9GT9gvkEM4ZphZ-w6yqW5fEKRNLm9DzSoHJtu3-1UzSmudLhBgpghxUTHv2MwBwhPVkrmrQOEzpsaMl3MH4hWzZGghfKrQZucB7uS909YsPIrTI7AQkBmyJCdUPpa0GttQj4oPDc9L3ieIiPC3ZQU-8H92Svo0Gm4cFpd9MBmcEFLA3vT-Bc1uHVXXzhmyuBKCd_kEQtpkKIdwfLkgzO2QTq1cBIfSzBMSiDKk7NO6YfZ/hls/index.m3u8"
     },
     {
       "ad": "ARTI TV (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ArtiTv.tr",
-      "url": "http://31.43.191.202:8008/sunshine/IjADS4kLVUaCUDhGlxWSryuzqLWh_gOwyY8FU9CgI5PXjD9m1tX9m4xNfA1iloMh-Yow5_gBUEhWJn3y4IYyXjMC4Vryb1bymg-3O6ODqOVReP_jfPosMtNzsFikZbbnE7wF94jNUGUwhb3qRuHlhmc0XG2JG3NLTyhHgOXYYOOWg_BYtl_bJ-6rXl_cE0JuQsy98aF7wwpOmOhpkkrRPh1PQR0iOwl7Uuzn6pEQAunschgLQBDm6vtWxeo1kAFj/hls/index.m3u8"
+      "url": "http://138.226.249.33:8008/sunshine/HiwbjzezXddP1O5a5FtfxqCgVK2ngX3Lfi9EO84ME_t1XrVLxYYRgt6aii4BHQHf7ETYQ-jGEZtZD0EdvtPRXh29PGqO_CeA9_CoBaFs9wOz7NnIi7FKKuRqeQcXaojHebhUF-mpr4HyyitaDab9rt2i_jslDvKzU-1O_lmuzDcGzpVN1eFN-ymE69X1Vs6PB3OOZw2Hu6JLzpRvSAd52VehxRdlQvonkaWMxVjzNPa9QLgnid3L3XrgohNT9V2g/hls/index.m3u8"
     },
     {
       "ad": "AS TV BURSA (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AsTvBursa.tr",
-      "url": "http://31.43.191.202:8008/sunshine/h2n8GVw7BUWD5S9KmD6Fi0xPo-gEwmYMuYRE5IfLPQSCdXNZZCjJPaGn1dFbigXzYSaAzAvf11v2Bn5edfQ5DwYamzuI18sc2tVMl4DVzEoX-hlR4qiMEu0zipkTtQN4_35eXfpUPU8zNSBkYyS6HQmrJ19Wgr8hhHHMFJtVCxvRIzcRf0yAmNuq8Jr5Isut9jU2czRtG6-ww4m6oMGTvQt0lkz5OGeE-MZ4ziN-YvvvTei9tyJUJnv_nbOnKNX4/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/tfH_1wGQ6I89nGrtD09DkL4wIaWjzO2R_6FNb8ibUMPKNB7UvYCJ-raI_qFRYKi4Yw_OdIsU-Sn1GmTM2fna4M17uuYwWR9SEbC54MZWr_hX6yJK8e2o254tXZxzN_wqfvrv_shDF6JYyum_2c9gxxdznUrSgvkBKS08GezCJC1p0qHkkupsU2VM2YLEOflbRvitoqI9JNgaRxRaLqAGzfhnahC0HFx5ck7J0zUU0kZL_CKH4pgE7WRFsWMQg5zv/hls/index.m3u8"
     },
     {
       "ad": "ASHABI KEHF (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AshabiKehf.tr",
-      "url": "http://109.205.187.150:8008/sunshine/saFMm--ij9siUBCnxELsExFW6uwvsJl5LQHDn-8dpIkfvihkwm6fgaMB1qKyWl-uUdgUwT5TIFPDISp1Qnq-l62dLlwyvFM8-hpYS34_AxH8CuqCnQVTgRGd9EKz5W6nAm0vj6oOkvpUK9SqztWUv65CnLLgTsXP48EnRdO-ntnwus3w7OQcqSkR0NOhe3yYwWdEsTJYTStS7wGzGFmSIs8hPOonCbGclJhMBlqnVTgD1vXWj82ZsczLdWm1cJ_l/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/KqFI_NSH0hthTfHAnK7yuRupiTWTc2lSwnQ_-a6STrXOowiId-GSawuaLOgWS2dW-QogcOPt2VYXQh_9KR55rbhbZv88Ciu6aOTFR5Z2n3r9G245hYcvL8bdB4OO7H9gn_ogiHCOoElNLQrp6-OKvFv7lRgw5FTfuj3wFpKzLqUiWUqW10p11ujEeG901DUPHTTtN8CaPQZ_9BGB8qaK8Jn_m6Ohu0cU-LgMXpWISWQEVwsLVY4XewOHcFgd5LIP/hls/index.m3u8"
     },
     {
       "ad": "ATV (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "http://31.43.191.202:8008/sunshine/T5DmjDDul-v6THwPLRP8p7yUhGWiVmjK1kcH6zTSKbgkoZGQ7k0kPFF1LfAG1-Rtk2e5wxOTRp90Zq3ArdnB7bTIteRbIk15WsMac9iN06PkToMeYdPmcPHrF6MzW5Grg-QyTQ3B2sBNAuoDRkvqShPF7FeEROOaJmLZ8WdCMlXTIoNOCB6F6rV90oOCARakJJtFRFrsEoW2Jb1Fro4bfm__ycXuUWILJxY2j3LmgMi2dXhRhNQFiYCZm1LBx6av/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/17wo8s4B6lbPV2oLFfiYzwi0j35wDySHQlbt0WKaglVbGwdQyd_aTN1G-__SzHC29k-3w-k-9eZqNTyNIGXVlsVNAkJAU0S9LobP4qQ00Bkds5h_zFhkJmrZyfQYLhB7bAlkVSAyUVipfGmEkGMUDGlK2hdkXlCDTy7Io7WTGW46z76mmzs1MVqDuNlvW7DrpxTSDXH5-uaC-URgTGEugZWcnZw5Z8TAdGLDgZPP-OiKhcS8afZHQB_BW0HpP5xq/hls/index.m3u8"
     },
     {
       "ad": "ATV (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "http://31.43.191.202:8008/sunshine/CfTZPejlUmDK4Ux7wru-be4FQGTOv0t0Tx7NkDrClMvOzIeKGBmIpe741h5I2QflhLWNGnsj-4gcZrGas8oYtC531Z_s4_SnptTa4SQCLhkXo1Ha1kwFtGqWsiTWW_y6ZsLrRsNq1kXLO987MiWFbl9ArP7eGCumu-4FHJxTcKZhNxT9Is29r9nUcOcGHyvjLi1OC65U4zFozY9tdDnMpkaFc1BwxEG6wSvoimn2Vu7HYNGjFOIYtLGx49Tr-GER/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/2OQM6yR5ZyR2hM-A9KLapRfhKsDGIksFJVTJnYNapEyhYcaW7OlFKISsZma62lW0nJXIZdsRPfrC5QTH6zvbyiPtAmMt4_lPnzK3vthkwnJrMv5lEZqzGgKLm8SGYyj2xy_o5YQRH5bedtNn5IinoHYHSA-gd6Sigg2GAM288vfTF_YQkkwtE1crxcHGgn6_YDfnvdGYRBOuukwe3R0K8FjHqHNcxN3RBzf_vf2mruHPNk2DqiTU4g8SfeGg_JpY/hls/index.m3u8"
     },
     {
       "ad": "ATV AVRUPA (6)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATVAvrupa.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RHf-FuuOXgYGgb_9vONKGPGr9KYXYlZHMsLCLZTiGkLJKrmaTFcCEHHuJqlup60jYUEkNHLsTOQTKv0hHnCzEccc7mKzfvk3FFONfN6efd0b6aq8gtzUAcNahR_k4Q-bvltXPmeonRD3iZ6GyNd4sjRo9TYUrqwb7shTg5xlv_LQ13Xd8Q4du8ixD5kaBpplcJlL8wrDph2GBUlDfnU1QP90sy-LRF08CAfXK8DXtA1cHimEPDoHHMh02-pJ0Iyr/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6uL1RPK-godmiPJMFJjRNC_IzRO6GqYsPA1mufTqBqQoRsCHIDfAg_b8hhP2VNqECXd-mgGudEeE5MR3D-5LHYUe1GZTDwHDkycRoOtU4cK-0xLoNqQFOEzB_1bA5Jtdi06lh0YjUxNE7JshBLoD3-DxMGOpLvCH9QyjuJpOb1jI0k6hi_j-yStjZgMKNsK5QgjSf4TSj7PJ6uMjfLApYXgRSbnHviyCaEYppPtxTVju7hdkT68EcUh2-1l0Do9T/hls/index.m3u8"
     },
     {
       "ad": "ATV EUROPA (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "atv.tr",
-      "url": "http://185.244.37.56:8008/sunshine/cu9iq9cHpgvbmOVURECt1rLzCYGe6l2PXtdLv1Gu24QVTXkAa0tkFC7CVYNWU3p-GhlJ5GIfmh_YZjnRwcIEHrrsB95u2tmgP_0PUCNcVTDpa6OjwCsx_VJmFA9eEdo6OjXlBatNtKrTZSYu6D1vC6Pq9pva25XAQlAV9e9M6RCJAnWmCTt00E1p5yrrzMmbTJCZfGgPffsqc8bUm1bStVqRwCOiXfDAm4yCMRU7CsHxa2hwTs7Yg-jkh5cJ8TT4/hls/index.m3u8"
+      "url": "http://185.244.37.56:8008/sunshine/fuI_wX8bjoGgklLCthNz2iIs_hXV3mURVwY2iV42_wHOaNe7rK1nWXVbsVhP6UKinIJnhpnmVG-uT_qEv8vdZ5s65eB54cdDoSpqbsMWnHBmLEuCBadTut8gHFA5F3AXquq8Aa-5L4HzpvvXkUVj3MLPUGDtMOlrIR5oLrM_KUIJdcbfyw8WrB5tvBDT5qhJe51hgtVR4tENE2-vs1fnYF-1GTEQLR4QgIOuUeuaYYB05Jeee3AzeeuNQGGGp6mE/hls/index.m3u8"
     },
     {
       "ad": "ATV FHD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "http://31.43.191.202:8008/sunshine/kptjlwB9brcYDu4-gcXfZah1YSL94GCxtQCFp-r8OG_7Fmgf1j-3xhGG44_KTZf-GupnxDRBw4q3Z-Rkvvv3ac32FjKW9uvuAFZBK-OSM7oQlcsuBqWrxrRJSizbJ463MagtqVtT0jq8Bs_zptNmqNqchtEh8QIQeiaMCVChfRu5VSbSVdJvP8MOZjPDd3Xq4Tq3QrpQTB6Ersys7SY0QgGWaBdkP6goqlg7pcgJcwMfrSg3Z33dwrW-D0K2eNXH/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/MRVd4oCiUgwxxcSyvktE3WeeaMGkzWMBthio-2s0nHTxLxzqluoSDf-Acf49lQHRc5iqdnM9Vo-MPau0MC4P9o0yDq-bEGf8bkm0nqwkxqigFlWIWfpW393Jx6_I4huhR5A4sh7SeHS1q6PEbyjr5IlUXQTXGt9HJKHepoXweJIq8U4p_XTQ5FgQT04D-PdFQUAZIwIhKHHh3MEv8wJ5i1QUW5Na53TmMmMSj4mK2XEyiIPDYMKz6eEiw4LUJrn4/hls/index.m3u8"
     },
     {
       "ad": "ATV HD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KTZe80iKZkKOlvKHMQv-sY-KofF10E6HjWRlladC43yiNQ3Hxf-gZ7EYNxK7StKHFyQFH4lRGWRgTQY5TDnbV91p08CBRqbl6iTeO6P6CBAO18ieUcWmf0SyrRGjtpA-uLVq-ULyJcVdMPZ7YopuSKHpunP5XGS_O_Wr0XTCb86QRIpoi2-PVrt8_vmCuhk17US8eO8_ShkKFAMEwMtnDGkjSEdxRFx_5O0pczsEGVxrBkZs78YwKCHckaMA2uoR/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jhkRym_NttNGJKCPgFcayrWX3ZCR3EwkDmB6U3vtzBw4wI7lkvEE2Ue9WumFSkREocD3fD66moGjb8ewo09oCR3Tg-QRNGvF2C3DHbswQYyya4kehv375kKkIHST5k5szNOagNeGsqzlKqNE4RRYGpf9e2ous3MZx7LPTSfb2PLRKNfDL0s8pe8E5zqKCDSKPdMJg3MZA8yQ3I_6FEOVKuHyEXUnA7SWYCKs2u9PPumDsRd1K7HHfzUOkO1qGmxA/hls/index.m3u8"
     },
     {
       "ad": "ATV HD (H265) (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "http://31.43.191.140:8008/sunshine/CVbkAd3-T2U2BwFZo3s6o2ju4y_dlw_yUe5_7ESn4YfoXSsLP9k8OgYt4bKhzHt5woY1oL1pO6Rjf0l6_-0LiwwuGyJT7lsgYqKyP1A_HGbQ9g0GkFU_NknrOe4YPiHz6Ac8CPmbRkXqDqtUn197rdBBMDL_VtdAevjo1_598SLHIQpbIb28BSl-xOh_UF4gX8Kcvm1nR-IwiaspyJjxZ3kwsIRZgvCbpx_jD0cU93eoQq3DCbvQa4ZJG5uJKTI0/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/K5AvIm2W8PrxDZLK0VFXW90x6jd5xKOpAujWctN7ltNkos5ZgoAAVfl5naMCkB0K6pRPp4CATf5GNyUg2TipZG1dTWOjAjktT8nqWyRQzssA5rtI_ls2C03tk3gtkceMCQ-RviF5dmAY5dm2vdVksbJYLZHIjGXLDqg6VtKVxGzj4rGhkS3-jlxfPv96HTnTl4tQvGvA6PlSrM9eTk7GOGTHITGhyBD6jeiYMmLof_Ep-rH0Gc4IWNaRi7IaLc-L/hls/index.m3u8"
     },
     {
       "ad": "ATV HEVC (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "http://31.43.191.202:8008/sunshine/3GbV0xNERYY9nj7-XebuoRwTTez1_GVXCY_uuDVbqkvn6-vwe2iPhveW1aNRua5-REpCWjS4sssFKY9LrZbv8qqyAQ5sDS_ifNkJaJ4xM2cYBSsxdQAeJS60hAG3DhdJd91SRx8h5Vmn5aHISpmlxhQ0pGTDnyY7nDtKhCYs619rpTGrsXo_LV7f_uZKnMpTiOJEit8Gr5eG146m3gMppQBwAId5IW0PjPN0wVjvTlbHnMmYs1yrCeg7knQeDfnk/hls/index.m3u8"
+      "url": "http://31.43.191.202:8008/sunshine/wsW5bPFN9o8DbZckTMHyVQLJA7pUOYpa-3nfo0E94uMr8O7kU7hUBW3Ws4EV1RIoYffgobyhBHQveNpsPB7vo3wjhDO7pLhXRG7nPXtwXzwQCrsDcHT0pB7KmxDYus8BqowoJRcXpJwoZ1qmGEDfILFn3cQxDkEHOyrjpdKbvQjyskwQFkVurbolIPiI35DEEjUsvxu7gEpxbXWAl6NALxBAdLPLj5EIubrVVvI8pBMmyRWCKuxj3oHN6IeXXZ-x/hls/index.m3u8"
     },
     {
       "ad": "ATV RAW (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "http://31.43.191.140:8008/sunshine/34jd24Ztb4J7EYucJ5sTOt1ExIYPxgY6bUcfm9uhYRinYXziyapmR1t4NVj055PrW-RVMmDEsRRTVwAHq2nzouQIA4xXSx_2PxL7QzY_6HDambn1_lVcnVdtfSF_JIR_Dai7kbHbCfh0gRD2EDyqMgQj_-_uIGlwO0G_40qL4iVH5k77RcUQi65BK6eEwB69DB3pb21eA2swR9rMJLL73AA_pX5vRyLgiB5xuDDGftv7lV0PckLlRcfE0wV9Abz3/hls/index.m3u8"
+      "url": "http://31.43.191.140:8008/sunshine/npdfUnxyLgvT4RibOUca3U2LifG0C3M0sHnGANhf3Heogif7mWw2m7teBbF06l5irA302rdKLTqQjrO65WpMGOF5AnmbBwpyUl18wwedQ6-KL52kcNuhVk0cAAKo4Soee0e6O4a3xuUb-90Wg2kGd5fBLtmYpU3t40tEp3NJ_y5GunKvd_uPF42e-ZmAXzSL1usmFlrzDTmjwpX9-Hz2NZ5uoTAMGhtSQzGMFYposubQ3z1WDqDG62vJA9Yvs9Sz/hls/index.m3u8"
     },
     {
       "ad": "ATV SD (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "ATV.tr",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/SFSRtxScKXnwXOZu69yl54BiMOeG7jE3uue7tbv5rncLDW33NRvbsE2Lrq2EoQB5x5oBs1G0D6Hsvszm66hQpc6kkPjt7JoMEl17wmyiV8ulZ6BDdtg5PjJrbOLIaffwgUg7jfZPbyF0QcJMFT01C_eCVVF7Hjohxl_9W0muGjQZIZR9auaG7SKZC_a8lMAuYfFU_l2WQfjKqBD7aWrslAZ80Ad917ZqYHqta_fgIXAl4iMA6ROz78NMi5ASRHaR/hls/index.m3u8"
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eo8dZHkN2zRoIk3vY3x0xGvyUclzNiQp_BVZyeOVSr3ngedvC1DBPq0yR8u4liuXxlYc1OkPNEWTwFEFzGvedAzkJQdinuvu1tOzvPhA1N8KoHQfidiMeU3quzgNpnj2_wTrjjfKh7iDo8JJQcyJZM_bOUR7saw7Iqml7AF0c6TTDHVm-4CIbHlOSa2-0iihUanzwR_xAwmX4njBKVHB1AOlaMadV8eZy2DjrTfUAAoATJuIX40b0tVYY-9DBUs7/hls/index.m3u8"
     },
     {
       "ad": "AUTOMOTO (FR) (7)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "Automoto.tr",
-      "url": "http://109.205.187.150:8008/sunshine/g76STYpzia8ge4j8dFaxVRVSneVlsryvhA_zNykjK6up_5wapTTDlK9q5mDG0S-wrh91vBi7M1CBQheu8ywygj-k1G9MrWlcXd1RgbEdMt4GUNGBxw8VVhiu1WJ7C6AChOfU4XaTBgmwnHOvUmVYh7ChFT7pIUlvYFM7uTq4tmJfu2G5pv5peC2VhdoB9_WWU8E-3jeXk1u3FunyJSj7oXInYHcAT7hecWSIkuAil90Af0e5xWu9l4qH9o0VLYMn/hls/index.m3u8"
+      "url": "http://109.205.187.150:8008/sunshine/DxrXCSBRcuuWi1OPB1kq5kOV9Q9jbWarNUPKoB6JJo6QetIiwy-voGJos5FxnIQaaAT0zwP_zuCDyA2uUGMnGE8QJTBlYdn3KHlhl_sQrNs4Li7CCOcijTMNE6bScF7EVWb7KDvDlAPLYFbQwL8N10ASpnb6oZvR4OqPA2l5Oz3lkD3ALgJ-PMkUcfg_iratBS1nOpWb3i-m_j9BKRaYM2HurOXLu623DuQteCy5rieklL7_Wx_akO-3sdTvZbdc/hls/index.m3u8"
     },
     {
       "ad": "AV TV (1)",
       "grup": "geil.to | GEIL.TO Live TV | Turkey",
       "tvg": "AvTv.tr",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/utj00GGR_YAw32iiwVXZL6TH8thMBW9zurWjU_Xww-OzoZyvyX6FJz4uLDinCr-avrwA7jcmh8Cqe-3jHoRZaCuNinMHzTDJBQ50ZIfv96xfz70Pbme5F-uKodeqEY-mPb3S4nPc9Ci7sj3M6PvCsRSp6c-2_GXiAGZeGOi2VTs3bMAzNe8007IrOAscE9piLzZCBTCpH-FmWt8pyznz2sFYQPdxsUyjl6CTce3dktYy8nHJBa_4CpdmqN5yjB-L/hls/index.m3u8"
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fe8bi8FrdagdiqY1oF7Y0oldPPF0_yqACpbeOfb80CMvSPclb3YYPalq_MqIgw0AaLy0Fggo-JgxUVhMb_glgkjGNas91rG-9AZbRjlL1jKOZk2DQgOMG8x8VR4pX6r8UVtCrNowfvzwBJyfvytQaywR46J8wKTqBRw5kTAcTJvwaMZRVfN7WxWz3bPN9ucop0yo0V3Hp-fLO9p-EhI7cuAqWa3NjK8jOwCe9sKI_rs_VwQxZmTgh4K9tIm6jFwh/hls/index.m3u8"
     },
     {
       "ad": "ATV 4K (1080p 25fps)",
@@ -2096,12 +2096,6 @@
       "ad": "BEIN SPORTS 1 FEED FHD (1080p 25fps)",
       "grup": "92.5.19.59:1907 | TR | BEIN SPORTS FEED",
       "tvg": "BEIN SPORTS 1 FEED FHD",
-      "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2233066433.m3u8"
-    },
-    {
-      "ad": "BEIN SPORTS 1 FEED FHD (1080p 25fps)",
-      "grup": "92.5.19.59:1907 | TR | BEIN SPORTS FEED",
-      "tvg": "BEIN SPORTS 1 FEED FHD",
       "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1352421053.m3u8"
     },
     {
@@ -2411,6 +2405,12 @@
       "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F270984838.m3u8"
     },
     {
+      "ad": "EXXEN TV",
+      "grup": "92.5.19.59:1907 | TR | EXXEN SPOR",
+      "tvg": "EXXEN TV",
+      "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8"
+    },
+    {
       "ad": "EXXEN SPOR 1 UHD",
       "grup": "92.5.19.59:1907 | TR | EXXEN SPOR",
       "tvg": "EXXEN SPOR 1 UHD",
@@ -2433,12 +2433,6 @@
       "grup": "92.5.19.59:1907 | TR | EXXEN SPOR",
       "tvg": "EXXEN SPOR 1 FHD",
       "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1208369995.m3u8"
-    },
-    {
-      "ad": "EXXEN SPOR 1 HD",
-      "grup": "92.5.19.59:1907 | TR | EXXEN SPOR",
-      "tvg": "EXXEN SPOR 1 HD",
-      "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1204200801.m3u8"
     },
     {
       "ad": "EXXEN SPOR 1 SD",
@@ -2612,12 +2606,6 @@
       "ad": "TIVIBU SPOR 2 HD (720p 25fps)",
       "grup": "92.5.19.59:1907 | TR | TIVIBU SPOR",
       "tvg": "TIVIBU SPOR 2 HD",
-      "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4151534486.m3u8"
-    },
-    {
-      "ad": "TIVIBU SPOR 2 HD (720p 25fps)",
-      "grup": "92.5.19.59:1907 | TR | TIVIBU SPOR",
-      "tvg": "TIVIBU SPOR 2 HD",
       "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3746683810.m3u8"
     },
     {
@@ -2709,6 +2697,12 @@
       "grup": "92.5.19.59:1907 | TR | SPOR SMART",
       "tvg": "SPOR SMART 1 SD",
       "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F660246670.m3u8"
+    },
+    {
+      "ad": "SPOR SMART 1",
+      "grup": "92.5.19.59:1907 | TR | SPOR SMART",
+      "tvg": "SPOR SMART 1",
+      "url": "http://92.5.19.59:1907/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3278735965.m3u8"
     },
     {
       "ad": "SPOR SMART 2 FHD (1080p 25fps)",
