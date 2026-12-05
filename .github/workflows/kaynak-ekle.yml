@@ -13,9 +13,12 @@ on:
 permissions:
   contents: write
 
+# Aynı grupta bekleyen/sürüyen eski tur, yeni tur başlarken İPTAL edilir:
+# kuyruk tıkanmasını (eski kodlu cron run'ının 20+ dk beklemesi) engeller.
+# İptal edilen turun veri kaybı olmaz: publish if:always() + taşima korumasi.
 concurrency:
   group: tarama
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   tazele:
