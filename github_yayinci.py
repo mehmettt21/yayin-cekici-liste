@@ -93,29 +93,113 @@ def _tr_mi(grup):
             or "beyazelma" in g or "ntv.cx" in g or "bigbull" in g)
 
 
-def kategori_grubu(grup):
-    """Üst-kategori dağılımı (tek URL'de ayrı kategoriler):
-    📡 Canlı Yayınlar | <alt> · 📺 Diziler | <alt> · 🎬 Filmler | <alt>"""
-    g = (grup or "").strip()
+KAYNAK_GORUNUR = {
+    "ntv.cx": "NTV", "tvvoo": "TvVoo",
+    "freedomx.alwaysdata.net": "FreedomX", "bigbullapp.com": "BigBull",
+    "beyazelma78.com": "Beyaz TV", "92.5.19.59": "92.5",
+    "hdfilmcehennemi.nl": "HD Cehennemi", "geil.to": "Geil",
+}
+KAYNAK_RANK = {"TvVoo": 0, "NTV": 1, "FreedomX": 2, "BigBull": 3,
+               "Beyaz TV": 4, "92.5": 5, "HD Cehennemi": 0, "Geil": 1,
+               "Diğer": 7, "Arşiv": 9}
+BASLIK_DUS = ("tvvoo   elfhosted", "tvvoo elfhosted", "bigbullapp katalog",
+              "beyazelma78", "beyazelma", "tr", "ntv", "92.5")
+
+
+def _hostname(u):
+    try:
+        from urllib.parse import urlparse
+        return (urlparse(str(u)).hostname or "").lower().replace("www.", "")
+    except Exception:
+        return ""
+
+
+def _kaynak_gorunur(u, g):
+    an = _bilinen_kaynak(u, _hostname(u), g)
+    if an in KAYNAK_GORUNUR:
+        return KAYNAK_GORUNUR[an]
+    return an if an and an != "bilinmeyen" else "Diğer"
+
+
+def kategori_grubu(k):
+    """Profesyonel kaynak-başlığı: her yayın kendi kaynak sitesinin başlığı
+    altında, sabit öncelik sırasıyla listelenir.
+    📡 Canlı Yayınlar | TvVoo | Sport · 📡 Canlı Yayınlar | FreedomX | BEIN SPORTS
+    🎬 Filmler | HD Cehennemi | TR Dublaj · 🎬 Filmler | Arşiv | Aksiyon | TR Dublaj"""
+    g = (k.get("grup") or "").strip()
+    u = str(k.get("url") or "")
     if "Diziler" in g:
-        alt = g.split("Diziler", 1)[1].strip(" |")
-        return "📺 Diziler | " + alt if alt else "📺 Diziler"
-    if "Filmler" in g:
-        alt = g.split("Filmler", 1)[1].strip(" |")
-        return "🎬 Filmler | " + alt if alt else "🎬 Filmler"
-    if g:
-        return "📡 Canlı Yayınlar | " + g
-    return "📡 Canlı Yayınlar"
+        baslik = "📺 Diziler"
+    elif "Filmler" in g:
+        baslik = "🎬 Filmler"
+    else:
+        baslik = "📡 Canlı Yayınlar"
+    parca = [p.strip() for p in g.split("|")]
+    if baslik != "📡 Canlı Yayınlar":
+        # VOD: ilk parça üst-etiket ('🎬 VOD Filmler'/'Filmler'…) → at
+        while parca:
+            p0 = re.sub(r"^[^A-Za-zÇĞİÖŞÜçğıöşü0-9]+", "", parca[0]).strip()
+            if p0 in ("VOD Filmler", "VOD Diziler", "Filmler", "Diziler"):
+                parca = parca[1:]
+            else:
+                break
+        if "HD Cehennemi" in g:
+            kaynak = "HD Cehennemi"
+            if parca and parca[0].startswith("HD Cehennemi"):
+                parca = parca[1:]
+        else:
+            kk = _kaynak_gorunur(u, g)
+            kaynak = kk if kk in KAYNAK_GORUNUR.values() else "Arşiv"
+        alt = " | ".join(p for p in parca if p)
+    else:
+        kaynak = _kaynak_gorunur(u, g)
+        while parca and parca[0].lower() in BASLIK_DUS:
+            parca = parca[1:]
+        alt = " | ".join(p for p in parca if p)
+    return "%s | %s" % (baslik, kaynak) if not alt else "%s | %s | %s" % (baslik, kaynak, alt)
 
 
 def _satir_kategori(satir):
-    """EXTINF satırının group-title'ını üst-kategoriye çevirir."""
+    """EXTINF satırının group-title'ını üst-kategoriye çevirir (VOD satırları)."""
     if satir.startswith("#EXTINF"):
         m = re.search(r'group-title="([^"]*)"', satir)
         if m:
-            yeni = kategori_grubu(m.group(1))
+            yeni = kategori_grubu({"grup": m.group(1), "url": ""})
             return satir[:m.start()] + 'group-title="%s"' % yeni + satir[m.end():]
     return satir
+
+
+def m3u_profesyonel(kanallar, vod_cift=None):
+    """Profesyonel playlist: kategori + KAYNAK BAŞLIĞI + sabit öncelik sırası.
+    (EXTINF, URL) çiftleri üretir; URL-dedup; aynı başlık içinde orijinal sıra."""
+    satirlar = []
+    for k in (kanallar or []):
+        ad = (k.get("ad") or "Kanal").replace('"', "'")
+        gg = kategori_grubu(k)
+        satirlar.append(('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
+                         'group-title="%s",%s' % (k.get("tvg") or "", ad, gg, ad),
+                         k.get("url") or ""))
+    for cift in (vod_cift or []):
+        satirlar.append(cift)
+    gor = set()
+
+    def _sira(t):
+        m = re.search(r'group-title="([^"]*)"', t[0])
+        gg = m.group(1) if m else ""
+        kat = 0 if gg.startswith("📡") else (1 if gg.startswith("📺") else 2)
+        bolum = gg.split(" | ")
+        kr = KAYNAK_RANK.get(bolum[1] if len(bolum) > 1 else "", 6)
+        return (kat, kr, gg)
+
+    satirlar.sort(key=_sira)
+    out = ["#EXTM3U"]
+    for e, u in satirlar:
+        if u and u in gor:
+            continue  # URL-dedup (çift üretim yolları korunur)
+        gor.add(u)
+        out.append(e)
+        out.append(u)
+    return ("\n".join(out) + "\n").encode("utf-8")
 
 
 def _m3u_plus(kanallar):
@@ -142,27 +226,22 @@ def _xtream_dosyalari():
         pass
     if TR_FILTRE:
         kanallar = [k for k in kanallar if _tr_mi(k.get("grup"))]
-    canli_kat = []
-    for k in kanallar:
-        k2 = dict(k)
-        k2["grup"] = kategori_grubu(k2.get("grup"))
-        canli_kat.append(k2)
-    m3u = _m3u_plus(canli_kat)
-    # VOD ekle: canlı → diziler → filmler sırası (üst-kategori dağılımı;
-    # TR Dublaj; _vod_hazirla daha önce çalışır, filmler.m3u/diziler.m3u taze)
-    vod_satir = []
+    # VOD çiftleri: canlı → diziler → filmler (TR Dublaj; _vod_hazirla önce çalışır)
+    vod_cift = []
     for ad in ("diziler.m3u", "filmler.m3u"):
         p = os.path.join(CIKTI, ad)
         try:
-            with open(p, encoding="utf-8") as f:
-                for s in f.read().splitlines():
-                    s = s.strip()
-                    if s and not s.startswith("#EXTM3U"):
-                        vod_satir.append(_satir_kategori(s))
+            sat = [s.strip() for s in open(p, encoding="utf-8").read().splitlines()]
         except Exception:
-            pass
-    if vod_satir:
-        m3u = m3u + ("\n".join(vod_satir) + "\n").encode("utf-8")
+            continue
+        i = 0
+        while i + 1 < len(sat):
+            if sat[i].startswith("#EXTINF") and sat[i + 1] and not sat[i + 1].startswith("#"):
+                vod_cift.append((_satir_kategori(sat[i]), sat[i + 1]))
+                i += 2
+            else:
+                i += 1
+    m3u = m3u_profesyonel(kanallar, vod_cift)
     login = json.dumps({
         "user_info": {"username": "yayin", "password": "cekici6703",
                       "message": "", "auth": 1, "status": "Active",
