@@ -49,7 +49,7 @@ def sayfadan_cek(yol, tur):
             "url": KOK + m.group(0), "embed": True}
 
 
-def cek(log=print, mac_limit=45, kanal_limit=60):
+def cek(log=print, mac_limit=400, kanal_limit=400):
     """Ana sayfa + /kanallar → maç + kanal embed entry'leri."""
     t0 = time.time()
     gor, yollar = set(), []
