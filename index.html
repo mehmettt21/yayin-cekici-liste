@@ -44,6 +44,9 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--vurgu);color:var(--vyazi);font-weight:800;padding:10px 18px;border-radius:12px;display:none;z-index:60;font-size:.85rem;max-width:88%;text-align:center}
 .bilgi{color:var(--ikinci);font-size:.74rem;line-height:1.7}
 .kod{background:var(--kart2);border:1px dashed var(--vurgu);border-radius:10px;padding:10px 12px;font-size:.78rem;word-break:break-all;color:#e8d5b0;margin-top:6px}
+.kartk .oynat-ica{position:absolute;right:9px;bottom:9px;width:30px;height:30px;border-radius:50%;background:#000000b3;color:#ffd98a;display:flex;align-items:center;justify-content:center;font-size:.85rem;pointer-events:none}
+#yAlt{display:none;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 2px}
+#yAlt .cip{padding:6px 10px;font-size:.66rem}
 </style></head><body>
 <header><div class="logo">▶</div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div></header>
 
@@ -127,6 +130,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <iframe id="yFrame" style="display:none;border:0;height:48vh" allow="autoplay; fullscreen; encrypted-media" referrerpolicy="no-referrer"></iframe>
  <p class="bilgi" id="yNot" style="display:none;text-align:left">ℹ Gömülü sunucu oynamıyorsa (bazıları sayfa içine girmeyi engeller) <b>Tarayıcıda aç</b> butonunu kullan.</p>
  <div id="ySunucular" style="display:none;flex-wrap:wrap;gap:6px;margin-bottom:10px"></div>
+ <div id="yAlt"></div>
  <input id="yLink" readonly>
  <button class="btn" id="yKopyala">📋 Linki Kopyala</button>
  <button class="btn btn2" id="yDene">▶ Tarayıcıda aç</button>
@@ -181,7 +185,7 @@ function kartHTML(i){
  var kat=par.length>1?par.slice(1).join(' › '):k.grup;
  var orta = k.puan ? ('<small class="kaynak">⭐ '+k.puan+(k.yil?' · '+k.yil:'')+(k.kalite?' · '+k.kalite:'')+'</small>')
   : ((k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>');
- return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small></div>';
+ return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small>'+(katOf(k)==='canli'?'<span class="oynat-ica">▶</span>':'')+'</div>';
 }
 function izgeTik(e){
  var hedef=e.target;
@@ -376,6 +380,7 @@ function oynat(u,meta,zorla){
  WSG=setTimeout(function(){
   if(!OYNADI)durumYaz('⚠ Yayın 12 sn içinde başlamadı — sunucu yavaş olabilir.',[
    {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
+   {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
    {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
   ]);
  },12000);
@@ -435,6 +440,7 @@ function oynat(u,meta,zorla){
  v.onerror=function(){
   durumYaz('⚠ Bu format tarayıcıda açılamadı.',[
    {etiket:'↻ HLS ile dene',fn:function(){oynat(u,meta,'hls')}},
+   {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
    {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
   ]);
  };
@@ -462,6 +468,7 @@ function hlsKurtar(data,u,meta){
  if(HL_RETRY_A+HL_MEDIA_A<6){oynat(u,meta);return}
  durumYaz('✗ Yayın açılamadı (sunucu yanıt vermiyor).',[
   {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
+  {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
   {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
  ]);
 }
@@ -483,13 +490,106 @@ function sunucuCiz(k){
   Array.prototype.forEach.call(sb.children,function(b){b.onclick=function(){oynat(sun[+b.dataset.su].url)}})
  } else { sb.innerHTML=''; sb.style.display='none' }
 }
+/* ---------- ALTERNATİF KAYNAK MOTORU: kanal açılmazsa aynı kanalın
+   başka kaynaklardaki kopyaları bulunup sırayla denenir ---------- */
+var HEPSI_TUMU=null,HEPSI_BEKLEYEN=null,ALT_LISTE=[],ALT_SIRASI=null;
+function hepsiGetir(cb){
+ if(HEPSI_TUMU){cb(HEPSI_TUMU);return}
+ if(HEPSI_BEKLEYEN){HEPSI_BEKLEYEN.push(cb);return}
+ HEPSI_BEKLEYEN=[];
+ fetch('hepsi.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  HEPSI_TUMU=d.kanallar||[];var bek=HEPSI_BEKLEYEN;HEPSI_BEKLEYEN=null;cb(HEPSI_TUMU);
+  bek.forEach(function(f){f(HEPSI_TUMU)});
+ }).catch(function(){var bek=HEPSI_BEKLEYEN;HEPSI_BEKLEYEN=null;cb([]);(bek||[]).forEach(function(f){f([])})});
+}
+function normAd(s){
+ return String(s||'').toLowerCase()
+  .replace(/[\u{1F300}-\u{1FAFF}\u{2190}-\u{27BF}\u{2B00}-\u{2BFF}\uFE0F]/gu,'')
+  .replace(/[^\p{L}\p{N}]+/gu,' ').replace(/\s+/g,' ').trim();
+}
+function aliaslar(n){
+ var c=[],m;
+ if((m=n.match(/^mor spor (.+)$/)))c.push('bein sports '+m[1]);
+ if((m=n.match(/^yeşil (.+)$/)))c.push('tabii '+m[1]);
+ if((m=n.match(/^turuncu (.+)$/)))c.push('tivibu spor '+m[1]);
+ if((m=n.match(/^sarı (.+)$/)))c.push('exxen '+m[1]);
+ return c;
+}
+function alternatifler(k,liste){
+ var liste=liste||[];var hedef=normAd(k.ad);if(!hedef)return [];
+ var adlar=[hedef].concat(aliaslar(hedef));
+ var kendi=kayn(k);var cik=[];var gord={};gord[k.url]=1;
+ liste.forEach(function(x){
+  if(!x||gord[x.url]||!x.url)return;
+  var na=normAd(x.ad);if(!na)return;
+  var eslesme=adlar.indexOf(na)>=0||adlar.some(function(a){return a&&na.indexOf(a)===0});
+  if(!eslesme)return;
+  gord[x.url]=1;
+  cik.push({ad:x.ad,url:x.url,grup:(String(x.grup||'').split(' | ')[1])||kayn(x),embed:!!x.embed});
+ });
+ cik.sort(function(a,b){return (a.grup===kendi?1:0)-(b.grup===kendi?1:0)});
+ return cik.slice(0,10);
+}
+function ac_alt(a){
+ $('yLink').value=a.url;otoDeneDur();
+ if(a.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=a.url;$('yNot').style.display='block'}
+ else oynat(a.url,{ad:a.ad});
+}
+function alternatifCiz(k){
+ var d=$('yAlt');d.innerHTML='';d.style.display='none';
+ hepsiGetir(function(liste){
+  if(SECMELI!==k)return;
+  var alt=alternatifler(k,liste);ALT_LISTE=alt;
+  if(!alt.length)return;
+  var s=document.createElement('span');s.textContent='🔁 Aynı kanal başka kaynaktan:';
+  s.style.cssText='font-size:.7rem;color:#e8d5b0';d.appendChild(s);
+  alt.forEach(function(a){
+   var b=document.createElement('button');b.className='cip';
+   b.textContent=(a.grup||'Kaynak')+' · '+String(a.ad||'').replace(/</g,'&lt;');
+   b.onclick=function(){ac_alt(a)};d.appendChild(b);
+  });
+  if(alt.some(function(a){return !a.embed})){
+   var b2=document.createElement('button');b2.className='cip';
+   b2.style.cssText='padding:6px 10px;font-size:.66rem;font-weight:800;color:#ffd98a';
+   b2.textContent='⏩ Otomatik dene';
+   b2.onclick=function(){otoDene(alt)};d.appendChild(b2);
+  }
+  d.style.display='flex';
+ });
+}
+function otoDeneDur(){if(ALT_SIRASI){try{clearInterval(ALT_SIRASI)}catch(e){}ALT_SIRASI=null}}
+function otoDene(alt){
+ otoDeneDur();
+ var adaylar=alt.filter(function(a){return !a.embed});if(!adaylar.length)return;
+ var i=0,t0=0;
+ var siradaki=function(){
+  if(OYNADI)return;
+  if(i>=adaylar.length){
+   otoDeneDur();
+   durumYaz('✗ Alternatifler açılmadı — 📋 Linki kopyalayıp IPTV/VLC uygulamasında deneyin.',[
+    {etiket:'↻ Bu kaynağı tekrar dene',fn:function(){if(YENIDEN)oynat(YENIDEN.u,YENIDEN.meta)}}]);
+   return;
+  }
+  var a=adaylar[i++];
+  $('yLink').value=a.url;
+  durumYaz('⏩ ('+i+'/'+adaylar.length+') '+a.grup+' deneniyor…');
+  oynat(a.url,{ad:a.ad});
+  t0=Date.now();
+ };
+ siradaki();
+ ALT_SIRASI=setInterval(function(){
+  if(OYNADI){otoDeneDur();return}
+  if(Date.now()-t0>7500)siradaki();
+ },500);
+}
 function ac(i){
- var k=KANALLAR[i];SECMELI=k;
+ var k=KANALLAR[i];SECMELI=k;ALT_LISTE=[];otoDeneDur();
  $('yAd').textContent=k.ad;$('yGrup').textContent='📡 Kaynak: '+kayn(k)+'  ·  Grup: '+k.grup;
  var oz=$('yOzet');
  if(k.ozet){oz.textContent='📖 '+k.ozet;oz.style.display='block'}else{oz.style.display='none'}
  $('yLink').value=k.url;
  sunucuCiz(k);
+ alternatifCiz(k);
  if(k.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=k.url;$('yNot').style.display='block'}
  else oynat(k.url);
  $('yaprak').style.display='flex';
