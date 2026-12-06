@@ -74,21 +74,57 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .stat span{display:block;margin-top:3px}
 footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikinci);font-size:.68rem}
 .btn:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+/* ---- 64: ana-ekran profesyonel restyle ---- */
+header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;padding:10px 14px;border:1px solid var(--cizgi);border-radius:16px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 10px 34px #00000059}
+.logo svg{display:block}
+.hbas p{background:var(--kart2);border:1px solid var(--cizgi);border-radius:20px;padding:3px 11px;font-size:.64rem;letter-spacing:.3px;margin-top:0;display:inline-block}
+.hero{max-width:884px;margin:2px auto 4px;border:1px solid var(--cizgi);border-radius:20px;padding:22px 20px;background:radial-gradient(560px 200px at 12% -60%,color-mix(in srgb,var(--vurgu) 14%,transparent),transparent 60%),var(--kart);box-shadow:0 10px 34px color-mix(in srgb,var(--vurgu) 7%,#00000014);position:relative;overflow:hidden}
+.hero h2{margin:0;font-size:1.42rem;font-family:var(--fontb);letter-spacing:.3px;line-height:1.25;color:var(--yazi);background:none;-webkit-text-fill-color:initial}
+.hero h2 b{background:linear-gradient(100deg,var(--vurgu),var(--vurgu2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{margin:7px 0 0;color:var(--ikinci);font-size:.8rem}
+.hero-cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.ist{background:transparent;border:0;box-shadow:none;gap:9px;padding:0 2px;margin-top:10px}
+.stat{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;box-shadow:0 4px 16px color-mix(in srgb,var(--vurgu) 6%,transparent)}
+.stat .sicn{display:block;margin-bottom:4px;color:var(--vurgu);opacity:.85}
+.stat .sicn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.stat b{font-size:1.3rem}
+.stat span{letter-spacing:1.4px}
+.vbaslik{display:flex;align-items:center;gap:8px;font-family:var(--fontg);font-weight:800;font-size:.7rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--ikinci);margin:20px auto 9px}
+.vbaslik::before{content:'';width:3px;height:13px;border-radius:2px;background:linear-gradient(180deg,var(--vurgu),var(--vurgu2));flex:0 0 auto;display:inline-block;vertical-align:-1px}
+.vitrin{scroll-snap-type:x proximity;padding-bottom:10px}
+.vcard{flex-basis:118px;scroll-snap-align:start;overflow:hidden;border-radius:14px;padding:0}
+#vitCanli .vcard{flex-basis:152px}
+#vitFilm .vcard{flex-basis:106px}
+.vcard .vyuz{position:relative;aspect-ratio:16/9;background:linear-gradient(155deg,color-mix(in srgb,var(--vurgu) 20%,var(--kart2)),var(--kart2) 78%);display:grid;place-items:center}
+#vitFilm .vcard .vyuz{aspect-ratio:2/3}
+.vcard .vyuz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#111}
+.vcard .vyuz::after{content:'';position:absolute;inset:auto 0 0 0;height:46%;background:linear-gradient(180deg,transparent,#0000008c)}
+.vcard .vyuz .mono{font-family:var(--fontb);font-size:1.5rem;color:var(--vurgu);letter-spacing:1px}
+.vcard .vyuz .canli-etiket{position:absolute;top:6px;left:6px;z-index:2;font-style:normal;font-size:.48rem;font-weight:800;letter-spacing:1px;background:#e5533c;color:#fff;border-radius:6px;padding:2px 5px}
+.vcard .vmeta{padding:8px 9px 9px;position:relative;background:var(--kart)}
+.vcard .vmeta b{font-size:.72rem;display:block;line-height:1.3;font-family:var(--fontb);word-break:break-word}
+.vcard .vmeta small{display:block;margin-top:4px;color:var(--vurgu);font-weight:800;font-size:.6rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kart h2{font-family:var(--fontg);font-weight:800;font-size:.72rem;letter-spacing:1.7px;text-transform:uppercase;color:var(--ikinci);display:flex;align-items:center}
+.cip{border-radius:22px;padding:8px 15px;font-size:.76rem}
+.cip.aktif{box-shadow:0 4px 14px color-mix(in srgb,var(--vurgu) 40%,transparent)}
+#ara{border-radius:14px}
 </style></head><body>
-<header><div class="logo">▶</div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div><span class="pro-rozet">PRO</span></header>
+<header><div class="logo"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div><span class="pro-rozet">PRO</span></header>
+
+<section class="hero"><h2>Tüm yayınlar <b>tek linkte</b></h2><p>Canlı TV · Film · Dizi — Xtream uyumlu, uygulama kurulumu gerektirmez</p><div class="hero-cta"><button class="btn" id="heroList">📋 Playlist URL kopyala</button><a class="btn btn2" href="hepsi.m3u" download="hepsi-liste.m3u">⬇ HEPSİ .m3u indir</a></div></section>
 
 <div class="ist">
- <div class="stat"><i>📊</i><b id="stTop">—</b><span>KANAL</span></div>
- <div class="stat"><i>📡</i><b id="stKaynak">—</b><span>KAYNAK</span></div>
- <div class="stat"><i>🕒</i><b id="stTaze">—</b><span>SON TAZELEME</span></div>
+ <div class="stat"><i class="sicn"><svg viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 3.5 12 6.5l3.5-3"/></svg></i><b id="stTop">—</b><span>KANAL</span></div>
+ <div class="stat"><i class="sicn"><svg viewBox="0 0 24 24"><circle cx="12" cy="11" r="2"/><path d="M8.5 14.5a5 5 0 0 1 0-7M15.5 7.5a5 5 0 0 1 0 7M5.6 17.4a9 9 0 0 1 0-12.8M18.4 4.6a9 9 0 0 1 0 12.8"/></svg></i><b id="stKaynak">—</b><span>KAYNAK</span></div>
+ <div class="stat"><i class="sicn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></i><b id="stTaze">—</b><span>SON TAZELEME</span></div>
 </div>
-<h2 class="vbaslik" id="vitCanliB" style="display:none">🔥 Popüler Canlı — dokun &amp; izle</h2>
+<h2 class="vbaslik" id="vitCanliB" style="display:none">Popüler Canlı</h2>
 <div class="vitrin" id="vitCanli" style="display:none"></div>
-<h2 class="vbaslik" id="vitFilmB" style="display:none">🆕 Son Filmler</h2>
+<h2 class="vbaslik" id="vitFilmB" style="display:none">Son Eklenen Filmler</h2>
 <div class="vitrin" id="vitFilm" style="display:none"></div>
 
 <div class="kart">
- <h2>🔑 IPTV BAĞLANTISI — Xtream giriş</h2>
+ <h2>IPTV BAĞLANTISI — Xtream giriş</h2>
  <p>Uygulaması <b>"Xtream / Kullanıcı adı-Şifre"</b> soruyorsa — Playlist URL isteyen uygulamalarda alttaki bağlantıyı kullan:</p>
  <div class="satir"><div class="ad">👤 Kullanıcı adı: <b id="kAd">yayin</b> · 🔒 Şifre: <b id="kSifre">cekici6703</b> · 👥 Bağlantı: <b id="kBag">25</b></div>
   <button class="btn kucuk" id="kCopy">📋 Kopyala</button></div>
@@ -113,7 +149,7 @@ footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikin
 </div>
 
 <div class="kart">
- <h2>⬇ LİSTELERİ İNDİR / CİHAZA AL</h2>
+ <h2>Listeleri İndir / Cihaza Al</h2>
  <div class="dl">
   <a class="btn" id="dlm3u" href="liste.m3u" download="yayinlar-liste.m3u">⬇ M3U İNDİR (🇹🇷 TR)</a>
   <a class="btn" id="dljson" href="hepsi.json" download="yayin-cekici.json">⬇ JSON İNDİR</a>
@@ -127,7 +163,7 @@ footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikin
 </div>
 
 <div class="kart">
- <h2>📡 KAYNAKLAR &amp; TARAMA (eklediğim siteler)</h2>
+ <h2>Kaynaklar &amp; Tarama</h2>
  <p>Bot şunları düzenli tarayıp yayınları listelere ekler:</p>
  <div id="kaynaklar"><p class="bilgi">Yükleniyor…</p></div>
  <div class="etik" style="margin-top:12px">🔗 Bağlantı ekle — site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk</div>
@@ -152,7 +188,7 @@ footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikin
 </div>
 
 <div class="kart">
- <h2>🎨 GÖRÜNÜM — tema &amp; yazı &amp; relay</h2>
+ <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
  <p>20 premium tema · 20 yazı tipi · yazı rengi — cihazında saklanır:</p>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
@@ -867,7 +903,7 @@ $('yKapat').onclick=function(){
 $('ara').oninput=ciz;
 /* ---------- modlar ---------- */
 function istKur(){
- try{$('stTop').textContent=KANALLAR.length||'—'}catch(e){}
+ try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
  try{fetch('bot_siteler.txt?t='+Date.now()).then(function(r){return r.text()}).then(function(t){
   var n=t.split(/\r?\n/).filter(function(s){return s.trim()&&!s.trim().startsWith('#')}).length;
   $('stKaynak').textContent=n||'—';
@@ -892,7 +928,12 @@ function vitrinKur(){
   if(!idxs.length){el.style.display='none';baslik.style.display='none';return}
   el.innerHTML=idxs.map(function(i){
    var k=KANALLAR[i];
-   return '<div class="vcard" data-vi="'+i+'">'+(posterlu&&k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'" style="width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:9px;margin-bottom:7px;background:#111;display:block">':'')+'<b>'+String(k.ad||'').replace(/</g,'&lt;')+'</b><small>'+kayn(k).replace(/</g,'&lt;')+'</small></div>';
+   var ad2=String(k.ad||'').replace(/</g,'&lt;'),kg2=kayn(k).replace(/</g,'&lt;');
+   var mono=(k.ad||'?').trim().split(/\s+/).map(function(w){return w.charAt(0)}).join('').slice(0,2).toUpperCase().replace(/</g,'&lt;');
+   var yuz;
+   if(posterlu&&k.poster)yuz='<img loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">';
+   else yuz='<i class="canli-etiket">● CANLI</i><span class="mono">'+mono+'</span>';
+   return '<div class="vcard" data-vi="'+i+'"><div class="vyuz">'+yuz+'</div><div class="vmeta"><b>'+ad2+'</b><small>'+kg2+'</small></div></div>';
   }).join('');
   el.style.display='flex';baslik.style.display='block';
   Array.prototype.forEach.call(el.children,function(c){c.onclick=function(){ac(+c.dataset.vi)}});
@@ -1413,6 +1454,7 @@ function dosyaEkle(f){
   });
  });
 }
+$('heroList').onclick=function(){try{$('kCopy').click()}catch(e){toast('📋 Playlist URL kutusundan kopyala')}};
 $('tazele').onclick=function(){tetikle('','⚡ Tazeleme turu başladı — ~1-2 dk içinde listeler güncellenir')};
 function runDurum(){
  var tk=token();if(!tk)return;
