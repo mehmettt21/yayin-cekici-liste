@@ -337,7 +337,7 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
             continue
         u = (ist.get("url") or "").strip()
         tur = ist.get("tur") or ("sil" if os.path.basename(d).startswith("sil-") else "ekle")
-        if not u and tur != "kimlik":
+        if not u and tur not in ("kimlik", "dosya"):
             os.remove(d)
             continue
         if tur == "sil":
@@ -347,6 +347,25 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
                     purge_cb(u)
                 except Exception:
                     pass
+            os.remove(d)
+            continue
+        if tur == "dosya":
+            ham = ist.get("kanallar") or []
+            urlset = {e.get("url") for e in ent}
+            yeni = []
+            for k in ham:
+                if not isinstance(k, dict):
+                    continue
+                ku = (k.get("url") or "").strip()
+                if not ku.startswith("http") or ku in urlset:
+                    continue
+                urlset.add(ku)
+                yeni.append(yc.mk_entry(str(k.get("ad") or "Yayın"),
+                                        str(k.get("grup") or "Dosya"), ku))
+            yeni = yeni[:5000]
+            ent = ent + yeni
+            print("📁 Dosya-istek: %s → %d kanal (cihazdan-paket-ici-cekim)"
+                  % (str(ist.get("dosya") or "?")[:40], len(yeni)), flush=True)
             os.remove(d)
             continue
         if tur == "kimlik":
