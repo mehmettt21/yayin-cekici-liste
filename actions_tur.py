@@ -373,6 +373,13 @@ def cikti_tazele(tr_ent):
                 b.write(bayt)
             with open(os.path.join(ROOT, "cikti", "hepsi.m3u"), "wb") as b:
                 b.write(bayt)
+        # hepsi.json → cikti/ kopyası (JSON format desteği)
+        hjp = os.path.join(ROOT, "hepsi.json")
+        if os.path.exists(hjp):
+            with open(hjp, "rb") as a:
+                bayt = a.read()
+            with open(os.path.join(ROOT, "cikti", "hepsi.json"), "wb") as b:
+                b.write(bayt)
         kd = gy._kaynak_durumu()
         icerik = json.dumps(kd, ensure_ascii=False).encode("utf-8")
         for base in (ROOT, os.path.join(ROOT, "cikti")):
