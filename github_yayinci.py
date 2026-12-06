@@ -103,7 +103,7 @@ KAYNAK_GORUNUR = {
 KAYNAK_RANK = {"TvVoo": 0, "NTV": 1, "FreedomX": 2, "BigBull": 3,
                "Beyaz TV": 4, "92.5": 5, "WioSpor": 6, "HD Cehennemi": 0,
                "Geil": 1, "Diğer": 7, "APK": 7, "Nuvio": 7, "Cloudstream": 7,
-               "Arşiv": 9}
+               "Dosya": 7, "Arşiv": 9}
 BASLIK_DUS = ("tvvoo   elfhosted", "tvvoo elfhosted", "bigbullapp katalog",
               "beyazelma78", "beyazelma", "tr", "ntv", "92.5")
 
@@ -165,9 +165,12 @@ def kategori_grubu(k):
             paket = "Nuvio"
         elif g.lower().startswith("cloudstream"):
             paket = "Cloudstream"
+        elif g.lower().startswith("dosya"):
+            paket = "Dosya"
         if paket:
             parca = [p for p in parca
-                     if p.lower() not in ("apk", "📦 apk", "nuvio", "cloudstream")]
+                     if p.lower() not in ("apk", "📦 apk", "nuvio",
+                                          "cloudstream", "dosya", "📁 dosya")]
             alt = " | ".join(p for p in parca if p)
             return ("%s | %s | %s" % (baslik, paket, alt)) if alt else ("%s | %s" % (baslik, paket))
         kaynak = _kaynak_gorunur(u, g)
