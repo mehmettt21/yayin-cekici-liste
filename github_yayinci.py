@@ -89,7 +89,7 @@ def _tr_mi(grup):
             or "turkey" in g or "türkiye" in g or "turkiye" in g
             or "| tr |" in g or g.endswith("| tr")
             or "tvvoo" in g or "elfhosted" in g
-            or "beyazelma" in g or "ntv.cx" in g)
+            or "beyazelma" in g or "ntv.cx" in g or "bigbull" in g)
 
 
 def _m3u_plus(kanallar):
@@ -151,6 +151,7 @@ def _xtream_dosyalari():
 BILINEN_HOST = [("ntv.cx", "ntv.cx"),
                 ("freedomx", "freedomx.alwaysdata.net"),
                 ("beyazelma", "beyazelma78.com"),
+                ("bigbull", "bigbullapp.com"),
                 ("92.5.19.59", "92.5.19.59"),
                 ("elfhosted", "tvvoo"),
                 ("tvvoo", "tvvoo"),
