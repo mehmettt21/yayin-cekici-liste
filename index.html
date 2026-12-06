@@ -277,7 +277,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
   <button class="btn btn2" id="relTest">🩺 Relay-Testi</button>
   <span class="bilgi" id="relTestDurum" style="align-self:center"></span>
  </div>
- <p class="bilgi" style="margin-top:6px"><b>☁️ Tek-Tık-Deploy</b> (2dk, ücretsiz-plan-günde-100k-istek, senin-hesabında-<b>ömürlük</b>): buton-Cloudflare-deploy-sayfası-açar → <b>Begin-deploy → GitHub-giriş → Create</b> → adres <b>https://yayin-relay.&lt;hesabın&gt;.workers.dev</b> çıkar → alttaki-alana-yapıştır-Kaydet. CLI/token-YOK — bot-CORS'luları-otomatik-relayden-aşar.</p>
+ <p class="bilgi" style="margin-top:6px"><b>✅ HESABIN-YOK? SORUN-DEĞİL:</b> genel-relay-zinciri-<b>ZATEN-KURULU</b> (repoda, ömürlük-BENİM-bakımımda — servis-düşerse-yenisini-repoya-eklerim; sen-hiçbir-şey-yapmazsın). ⚡Dene-CORS'luları-otomatik-zincirden-aşar. <b>🩺 Test</b>-ile-senin-cihazından-sağlığıni-gör.</p>
+ <p class="bilgi"><b>☁️ Tek-Tık-Deploy (İSTEĞE-BAĞLI-garanti-katmanı)</b> (2dk, ücretsiz-plan-günde-100k-istek, senin-hesabında-<b>ömürlük</b>): buton-Cloudflare-deploy-sayfası-açar → <b>Begin-deploy → GitHub-giriş → Create</b> → adres <b>https://yayin-relay.&lt;hesabın&gt;.workers.dev</b> çıkar → alttaki-alana-yapıştır-Kaydet. CLI/token-YOK — bot-CORS'luları-otomatik-relayden-aşar.</p>
  <div class="ara" style="margin-top:8px">
   <input id="relayGir" placeholder="🌐 Relay-adresin — https://yayin-relay.hesabın.workers.dev" autocomplete="off" style="flex:1">
   <button class="btn btn2" id="relayKayit" style="width:auto;padding:0 14px">Kaydet</button>
@@ -889,13 +890,31 @@ $('ySes').onclick=function(){try{var v=$('yPlayer');v.muted=false;var p=v.play()
 try{$('relayGir').value=(localStorage.getItem('ozelRelay')||'')}catch(e){}
 $('relDeploy').onclick=function(){window.open('https://deploy.workers.cloudflare.com/?url=https://github.com/mehmettt21/yayin-cekici-liste','_blank');toast('☁️ Cloudflare-deploy açıldı — Begin→Create → workers.dev adresini alıp Kaydet')};
 $('relTest').onclick=function(){
+ var el=$('relTestDurum');if(!el)return;
+ el.textContent='⏳ Test…';
+ var metin='';
+ function yaz(){el.textContent=metin}
  relayAdresAl(function(ad){
-  var el=$('relTestDurum');
-  if(!ad){if(el)el.textContent='✗ Relay-adresi-girilmemiş';return}
-  if(el)el.textContent='⏳ Test…';
-  fetch(ad.replace(/\/+$/,'')+'/ping',{mode:'cors'}).then(function(r){return r.json()}).then(function(d){
-   if(el)el.textContent=d&&d.ok?('✔ SAĞLIKLI · sürüm-'+(d.surum||'?')+(d.https?' · HTTPS':'')):'✗ Yanıt-bozuk';
-  }).catch(function(){if(el)el.textContent='✗ Erişilemez (adres/https/ağ)'});
+  function genel(){
+   var i=0,canli=0,top=GENEL_RELAY.length;
+   function dene(){
+    if(i>=top){metin+=' · 🌐 Genel-zincir: '+canli+'/'+top+' canlı';yaz();return}
+    var g=GENEL_RELAY[i++],a=g.mk('https://example.com');
+    var ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+    var tid=ctl?setTimeout(function(){try{ctl.abort()}catch(e){}},7000):null;
+    fetch(a,{mode:'cors',signal:ctl?ctl.signal:undefined})
+    .then(function(r){if(tid)clearTimeout(tid);if(r.ok)canli++;dene()})
+    .catch(function(){if(tid)clearTimeout(tid);dene()});
+   }
+   dene();
+  }
+  if(ad&&!(location.protocol==='https:'&&ad.indexOf('https:')!==0)){
+   fetch(ad.replace(/\/+$/,'')+'/ping',{mode:'cors'}).then(function(r){return r.json()}).then(function(d){
+    metin=(d&&d.ok)?('✔ SAĞLIKLI · sürüm-'+(d.surum||'?')):'✗ Kişisel-relay-yanıt-bozuk';yaz();genel();
+   }).catch(function(){metin='✗ Kişisel-relay-erişilemez';yaz();genel()});
+  }else{
+   metin='ℹ Kişisel-relay-yok — gerek-de-yok: genel-zincir-ömürlük-kurulu';yaz();genel();
+  }
  });
 };
 $('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
@@ -1392,21 +1411,30 @@ function onizleBitir(t){
   }
  }else toast('ℹ Liste-içi-yayın-yok — bot-paralel-işliyor');
 }
+/* OMURLUK-GENEL-RELAY ZINCIRI (hesap-gerekmez; repo-bakimli — servis-olurse
+   yeni-servis-eklenir, kullanici-hicbir-sey-yapmaz). Canli-test: allorigins
+   200+ACAO:* (raw+get), codetabs/cors.lol yedek. */
+var GENEL_RELAY=[
+ {ad:'allorigins',mk:function(u){return 'https://api.allorigins.win/raw?url='+encodeURIComponent(u)}},
+ {ad:'allorigins-json',json:'contents',mk:function(u){return 'https://api.allorigins.win/get?url='+encodeURIComponent(u)}},
+ {ad:'codetabs',mk:function(u){return 'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u)}},
+ {ad:'cors-lol',mk:function(u){return 'https://api.cors.lol/?url='+encodeURIComponent(u)}}
+];
 function genelRelayCek(u,cb){
- /* GENEL-relay zinciri (deploy-gerekmez): sırayla dener, 9sn-her biri */
- var adaylar=[
-  'https://api.allorigins.win/raw?url='+encodeURIComponent(u),
-  'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u)
- ];
  var i=0;
  function dene(){
-  if(i>=adaylar.length){cb(null);return}
-  var a=adaylar[i++];
+  if(i>=GENEL_RELAY.length){cb(null);return}
+  var g=GENEL_RELAY[i++],a=g.mk(u);
+  toast('🌐 Genel-relay-zinciri: '+g.ad+'…');
   var ctl=(typeof AbortController!=='undefined')?new AbortController():null;
   var tid=ctl?setTimeout(function(){try{ctl.abort()}catch(e){}},9000):null;
   fetch(a,{mode:'cors',signal:ctl?ctl.signal:undefined})
-  .then(function(r){if(tid)clearTimeout(tid);if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})
-  .then(function(t){cb(t||null)})
+  .then(function(r){
+   if(tid)clearTimeout(tid);
+   if(!r.ok)throw new Error('HTTP '+r.status);
+   return g.json?r.json().then(function(j){return String((j&&j[g.json])||'')}):r.text();
+  })
+  .then(function(t){if(t&&t.length>10)cb(t);else dene()})
   .catch(function(){if(tid)clearTimeout(tid);dene()});
  }
  dene();
