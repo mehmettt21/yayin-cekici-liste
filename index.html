@@ -1077,7 +1077,7 @@ function yukle(){
  /* hepsi.json: profesyonel sıralı TEK json (canlı→diziler→filmler) — direkt fetch */
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
  var etik={tr:' (TR)',tum:' (TÜM ülkeler + VOD)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)',hepsi:' (⭐ canlı+film+dizi)'};
- KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
+ KANALLAR=d.kanallar||[];onizleBirlestir();$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
  GRUP='';YIL='';KAYNAK='';KAT='';cipsCiz();cipsYil();cipsKaynak();kategoriCiz();ciz();
  vitrinKur();istKur();
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
@@ -1157,17 +1157,31 @@ function kaynakCiz(){
   });
   return n;
  }
- $('kaynaklar').innerHTML=SITELER.map(function(s,i){
+ function sayNedir(s){
   var n=say(s);
-  var durum=n?(' · <b style="color:var(--vurgu)">'+n+' yayın</b>'):' · <span class="bilgi">bekleniyor</span>';
-  return '<div class="satir"><div class="ad">'+s.replace(/</g,'&lt;')+durum+'</div><button class="btn kucuk kirmizi" data-sil="'+i+'">Sil</button></div>';
+  if(n>0)return{n:n,durum:' · <b style="color:var(--vurgu)">'+n+' yayın</b>'};
+  var tam=String(s).toLowerCase();
+  for(var i=ISTEK_SONUC.length-1;i>=0;i--){
+   if(String(ISTEK_SONUC[i].url||'').toLowerCase()===tam){
+    var nd=String(ISTEK_SONUC[i].neden||'yayın bulunamadı').replace(/</g,'&lt;');
+    if(nd.length>72)nd=nd.slice(0,72)+'…';
+    return{n:0,durum:' · <span style="color:#e5533c">✗ '+nd+' — yeniden ekleyebilirsin</span>'};
+   }
+  }
+  return{n:0,durum:' · <span class="bilgi">'+(window.BOT_CALISIYOR?'⏳ bot ŞİMDİ tarıyor (2-3dk)':'⏳ bot-sırasında — ⚡ Cihazda dene')+'</span>'};
+ }
+ $('kaynaklar').innerHTML=SITELER.map(function(s,i){
+  var d=sayNedir(s);
+  return '<div class="satir"><div class="ad">'+s.replace(/</g,'&lt;')+d.durum+'</div><button class="btn kucuk btn2" data-dene="'+i+'">⚡ Dene</button><button class="btn kucuk kirmizi" data-sil="'+i+'">Sil</button></div>';
  }).join('')||'<p class="bilgi">Kaynak yok</p>';
  Array.prototype.forEach.call($('kaynaklar').children,function(el){
   var b=el.querySelector('[data-sil]');
   if(b)b.onclick=function(){kaynakSil(SITELER[+b.dataset.sil],b)};
+  var d2=el.querySelector('[data-dene]');
+  if(d2)d2.onclick=function(){onizleCek(SITELER[+d2.dataset.dene])};
  });
 }
-var KDUR={};
+var KDUR={},ISTEK_SONUC=[];
 function kaynakYukle(){
  fetch('bot_siteler.txt?t='+Date.now())
  .then(function(r){return r.text()})
@@ -1178,6 +1192,9 @@ function kaynakYukle(){
    KDUR={};(d.kaynaklar||[]).forEach(function(x){KDUR[String(x.site||'').toLowerCase()]=x.kanal||0});
    kaynakCiz();
   }).catch(function(){kaynakCiz()});
+  fetch('istek_sonuc.json?t='+Date.now())
+  .then(function(r){return r.json()}).then(function(d){ISTEK_SONUC=(d&&d.istekler)||[];kaynakCiz()})
+  .catch(function(){ISTEK_SONUC=[]});
  }).catch(function(){$('kaynaklar').innerHTML='<p class="bilgi">Kaynak listesi alınamadı</p>'});
 }
 function kaynakSil(url,btn){
@@ -1297,6 +1314,43 @@ function sekDegistir(ad){
 });
 (function(){var s='izleme';try{s=localStorage.getItem('sekme')||'izleme'}catch(e){}
  if(['izleme','baglanti','kaynak','ayar'].indexOf(s)<0)s='izleme';sekDegistir(s)})();
+/* ---- ANINDA-ÇEKİM: cihaz-direkt-yayın-çıkarma (bekleme-YOK) ---- */
+function onizleYukle(){try{return JSON.parse(sessionStorage.getItem('onIzleme')||'[]')||[]}catch(e){return []}}
+function onizleKaydet(kan){
+ try{
+  var eski=onizleYukle(),gor={};
+  eski.forEach(function(k){gor[k.url]=1});
+  var yeni=kan.filter(function(k){return k.url&&!gor[k.url]}).slice(0,300);
+  sessionStorage.setItem('onIzleme',JSON.stringify(yeni.concat(eski).slice(0,300)));
+ }catch(e){}
+}
+function onizleBirlestir(){
+ var on=onizleYukle();if(!on.length)return;
+ var bot={};KANALLAR.forEach(function(k){bot[k.url]=1});
+ var taze=on.filter(function(k){return !bot[k.url]});
+ if(taze.length)KANALLAR=taze.map(function(k){return{ad:k.ad,grup:'⚡ Anında | '+(k.grup||'Önizleme'),url:k.url,tvg:k.ad||''}}).concat(KANALLAR);
+}
+function onizleCek(u){
+ toast('⚡ Cihaz-direkt-çekim deneniyor…');
+ fetch(u,{mode:'cors'}).then(function(r){
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  return r.text();
+ }).then(function(t){
+  var tt=t.replace(/^\s+/,'');
+  if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
+   toast('ℹ Stremio-addon manifesti — katalog-addonları yayın-VERMEZ (bot-de-bilgi-verir)');return;
+  }
+  var kan=metinKanallar(t,'Önizleme');
+  if(kan.length){
+   onizleKaydet(kan);onizleBirlestir();
+   try{ciz()}catch(e){}
+   try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
+   toast('⚡ '+kan.length+' yayın ANINDA cihazda çekildi — İzleme-sekmesinde!');
+  }else toast('ℹ Cihaz-direkt-çekim: liste-içi-yayın-yok — bot-paralel-işliyor');
+ }).catch(function(){
+  toast('ℹ Cihaz-direkt-çekilemedi (CORS/engel) — bot-paralel-tarıyor (2-3dk)');
+ });
+}
 function tetikle(url,msj,sil){
  var ts=Date.now();
  if(ts-SON_TETIK<8000){toast('⏳ Bir tarama az önce tetiklendi — 8 sn bekle (üst-üstü tetikleme öncekini İPTAL eder)');return}
@@ -1335,6 +1389,7 @@ $('yEkle').onclick=function(){
     kaynakYukle();
     SON_EKLE={u:u,z:Date.now()};
     tetikle(u,'⚡ Hızlı tur başladı — sonuçlar ~1-2 dk içinde listelere düşer');
+    onizleCek(u);
     setTimeout(istekSonucYukle,95000);
    }else{
     b.disabled=false;
@@ -1622,6 +1677,7 @@ function runDurum(){
  .then(function(r){return r.json()})
  .then(function(d){
   var r=(d.workflow_runs||[])[0];
+  window.BOT_CALISIYOR=!!(r&&(r.status==='in_progress'||r.status==='queued'));
   if(r)$('runDurum').textContent='Son tarama: '+r.status+(r.conclusion?' ('+r.conclusion+')':'…');
  });
 }
