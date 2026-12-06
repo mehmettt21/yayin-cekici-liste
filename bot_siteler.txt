@@ -1,9 +1,8 @@
-# bot kaynak listesi (bot_ajans.py bu dosyayı okur)
+# bot kaynak listesi (bot_ajans.py bu dosyayÄ± okur)
 https://geil.to
 http://92.5.19.59:1907
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://www.hdfilmcehennemi.nl
-https://dizilla.la/
 https://freedomx.alwaysdata.net/izle
 https://beyazelma78.com/
 https://ntv.cx
