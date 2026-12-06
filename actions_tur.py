@@ -236,10 +236,91 @@ def kaynak_ekle(url):
         return False
     mevcut.append(url)
     with open(liste_dosya, "w", encoding="utf-8") as f:
-        f.write("# bot kaynak listesi (bot_ajans.py/actions_tur.py bu dosyayı okur)\n")
+        f.write("# bot kaynak listesi — profesyonel sira\n")
         f.write("\n".join(mevcut) + "\n")
     print("➕ Kaynak eklendi:", url)
     return True
+
+
+def kaynak_sil(url):
+    """bot_siteler.txt'den kaynağı çıkar (sunucu-tarafı, append-safe)."""
+    if not url:
+        return False
+    liste_dosya = os.path.join(ROOT, "bot_siteler.txt")
+    try:
+        with open(liste_dosya, encoding="utf-8") as f:
+            mevcut = [l.strip() for l in f
+                      if l.strip() and not l.strip().startswith("#")]
+    except Exception:
+        return False
+    kalan = [x for x in mevcut if x.strip() != url.strip()]
+    if len(kalan) == len(mevcut):
+        return False
+    with open(liste_dosya, "w", encoding="utf-8") as f:
+        f.write("# bot kaynak listesi — profesyonel sira\n")
+        f.write("\n".join(kalan) + "\n")
+    print("🗑 Kaynak listeden çıkarıldı:", url, flush=True)
+    return True
+
+
+def istekleri_isle(ent, butce_sn=150):
+    """istekler/*.json kuyruğu — UI'dan gelen ekle/sil istekleri (KAYIP-SIZ).
+    UI dosyayı eski-kopya-yazması yerine TEKİL istek-dosyası bırakır; burada
+    işlenir: ekle → kaynak_ekle + tarama (kanallar ent'e girer); sil → kaynak_sil.
+    Başarılı istek dosyası silinir (git add -A ile repo'dan da düşer);
+    0-kanal istek 3 denemeye kadar saatlik turlarda yeniden denenir."""
+    import glob as _glob
+    qp = os.path.join(ROOT, "istekler")
+    if not os.path.isdir(qp):
+        return ent
+    dosyalar = sorted(_glob.glob(os.path.join(qp, "istek-*.json"))) + \
+        sorted(_glob.glob(os.path.join(qp, "sil-*.json")))
+    if not dosyalar:
+        return ent
+    print("📥 İstek kuyruğu: %d dosya" % len(dosyalar), flush=True)
+    for d in dosyalar:
+        try:
+            ist = json.load(open(d, encoding="utf-8"))
+        except Exception:
+            os.remove(d)
+            continue
+        u = (ist.get("url") or "").strip()
+        tur = ist.get("tur") or ("sil" if os.path.basename(d).startswith("sil-") else "ekle")
+        if not u:
+            os.remove(d)
+            continue
+        if tur == "sil":
+            kaynak_sil(u)
+            os.remove(d)
+            continue
+        deneme = int(ist.get("deneme") or 0) + 1
+        kaynak_ekle(u)
+
+        def _is(uu=u):
+            tar = yc.Tarayici([uu], cikti_klasor="/tmp/cikti",
+                              log_fn=_log_pref("istek"))
+            e, rapor = tar.tara()
+            return e
+        ok, sure, r = guvenli_cek("istek:" + (_host(u) or "x"), _is, butce_sn)
+        if ok and isinstance(r, list) and r:
+            urlset = {e.get("url") for e in ent}
+            yeni = [x for x in r if x.get("url") not in urlset]
+            ent = ent + yeni
+            print("✅ İstek kaynağı %s kanal verdi: %s" % (len(yeni), u[:70]),
+                  flush=True)
+            os.remove(d)  # işlendi — kuyruktan düş
+        else:
+            if deneme >= 3:
+                print("⚠ İstek 3 denemede sonuç vermedi — kuyruktan düşüyor: %s"
+                      % u[:70], flush=True)
+                os.remove(d)
+            else:
+                ist["deneme"] = deneme
+                with open(d, "w", encoding="utf-8") as f:
+                    json.dump(ist, f, ensure_ascii=False)
+                print("ℹ İstek deneme %d boş döndü — saatlik tur yeniden dener: %s"
+                      % (deneme, u[:70]), flush=True)
+    return ent
 
 
 def m3u_oku(yol):
@@ -671,6 +752,9 @@ def tam_tur():
             print("♻ Çekilemeyen kaynaklardan %s eski kanal taşındı: %s"
                   % (len(ekle), ", ".join(sorted(basarisiz))), flush=True)
 
+    # ── İstek kuyruğu: UI ekle/sil istekleri (kayıpsız işleme) ──────────
+    ent = istekleri_isle(ent)
+
     # ── URL dedup: aynı kaynak iki kez listelenmişse (veya iki site aynı
     #    kanalı vermişse) sadece ilk kopya kalır ──────────────────────────
     gorulen, tek = set(), []
@@ -711,6 +795,7 @@ def temizle_tur(url):
     if not u:
         return
     print("🗑 SİLME TURU:", u, flush=True)
+    kaynak_sil(u)
     h = _host(u)
     ul = u.lower()
 
