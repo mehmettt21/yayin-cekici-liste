@@ -923,18 +923,21 @@ def crawl_site(base, opener, timeout, max_pages, workers, log):
 def json_playlist_ayristir(d):
     """JSON playlist → entry listesi. Desteklenen biçimler:
     • kendi şemamız: {"kanallar":[{ad,grup,url,…}]} (hepsi.json dahil)
-    • IPTV-JSON: {"channels"/"items"/"streams"/"data"/"list":[…]}
+    • IPTV-JSON: {"channels"/"items"/"streams"/"data"/"list"/"entries":[…]}
+    • Xtream-benzeri bölümler: {"live"/"movie"/"series"/"movies"/"tv":[…]}
     • iç-içe bir seviye: {"data":{"channels":[…]}}
-    • üst-seviye dizi: [{name|title|ad, url|src|stream|link|file, group|grup|category}]"""
+    • üst-seviye dizi: [{name|title|ad|channel, url|src|stream|stream_url|…}]"""
     kay = None
     if isinstance(d, list):
         kay = d
     elif isinstance(d, dict):
         for an in ("kanallar", "channels", "items", "streams", "data", "list",
-                   "entries", "canallar"):
+                   "entries", "canallar", "live", "tv", "movie", "movies",
+                   "series", "playlist"):
             v = d.get(an)
             if isinstance(v, dict):
-                for an2 in ("channels", "items", "kanallar", "list", "streams"):
+                for an2 in ("channels", "items", "kanallar", "list", "streams",
+                            "live", "tv", "movie", "series"):
                     if isinstance(v.get(an2), list):
                         kay = v[an2]
                         break
@@ -942,6 +945,15 @@ def json_playlist_ayristir(d):
                 kay = v
             if kay is not None:
                 break
+        if kay is None:
+            # derin tarama: dict içindeki İLK büyük liste (esnek şema)
+            for v in d.values():
+                if isinstance(v, list) and v and isinstance(v[0], dict) \
+                        and any(isinstance(x.get("url") or x.get("src") or "", str)
+                                and (x.get("url") or x.get("src")).startswith("http")
+                                for x in v[:5] if isinstance(x, dict)):
+                    kay = v
+                    break
         if kay is None:
             return []
     else:
@@ -951,22 +963,42 @@ def json_playlist_ayristir(d):
         if not isinstance(x, dict):
             continue
         url = x.get("url") or x.get("src") or x.get("stream") or x.get("link") \
-            or x.get("file") or ""
+            or x.get("file") or x.get("stream_url") or x.get("direct_url") or ""
         if isinstance(url, list):
             url = next((u for u in url if isinstance(u, str)
                         and u.startswith("http")), "")
         if not isinstance(url, str) or not url.startswith("http"):
             continue
         ad = (x.get("name") or x.get("title") or x.get("ad") or x.get("kanal")
-              or "Kanal")
+              or x.get("channel") or "Kanal")
         g = (x.get("group") or x.get("group_title") or x.get("grup")
-             or x.get("category") or x.get("kategori") or "JSON")
+             or x.get("category") or x.get("kategori") or x.get("genre")
+             or "JSON")
         tvg = x.get("tvg") or x.get("tvg-id") or ""
         e = {"name": str(ad), "group": str(g), "tvg": str(tvg), "url": url}
         lg = x.get("logo") or x.get("tvg-logo") or x.get("icon")
         if isinstance(lg, str) and lg.startswith("http"):
             e["logo"] = lg
         ent.append(e)
+    return ent
+
+
+def _m3u_metin_ayristir(metin):
+    """#EXTM3U metni → entry listesi (JSON içinde gömülü playlist için)."""
+    ent, bek = [], None
+    for s in metin.splitlines():
+        s = s.strip()
+        if s.startswith("#EXTINF"):
+            ad = s[s.rfind(",") + 1:] or "Kanal"
+            g = ""
+            m = re.search(r'group-title="([^"]*)"', s)
+            if m:
+                g = m.group(1)
+            bek = {"name": ad, "group": g or "JSON", "tvg": "", "url": ""}
+        elif s and not s.startswith("#") and bek:
+            bek["url"] = s
+            ent.append(bek)
+            bek = None
     return ent
 
 
@@ -986,6 +1018,14 @@ def try_json_playlist(site, opener, timeout, log):
     except Exception:
         return []
     ent = json_playlist_ayristir(d)
+    if not ent and isinstance(d, dict):
+        # m3u-içinde-JSON: string alanlarda gömülü #EXTM3U ara
+        for v in d.values():
+            if isinstance(v, str) and "#EXTM3U" in v:
+                ent = _m3u_metin_ayristir(v)
+                if ent:
+                    log("  ✓ JSON içinde gömülü M3U → %d yayın" % len(ent))
+                    return ent
     if ent:
         log("  ✓ JSON playlist → %d yayın (kanallar/channels şeması)" % len(ent))
     return ent
