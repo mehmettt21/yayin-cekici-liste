@@ -1,9 +1,9 @@
-http://92.5.19.59:1907
+# bot kaynak listesi — profesyonel sira (TvVoo > NTV > FreedomX > 92.5 > BigBull > Beyaz TV > HD Cehennemi)
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
-https://www.hdfilmcehennemi.nl
-https://freedomx.alwaysdata.net/izle
-https://beyazelma78.com/
 https://ntv.cx
-https://repo.bigbullapp.com/repo.json
+https://freedomx.alwaysdata.net/izle
+http://92.5.19.59:1907
 https://katalog.bigbullapp.com/manifest.json
-https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json
+https://repo.bigbullapp.com/repo.json
+https://beyazelma78.com/
+https://www.hdfilmcehennemi.nl
