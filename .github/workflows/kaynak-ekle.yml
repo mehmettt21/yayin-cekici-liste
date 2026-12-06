@@ -21,7 +21,6 @@ on:
 permissions:
   contents: write
 
-# Aynı grupta bekleyen/sürüyen eski tur, yeni tur başlarken İPTAL edilir:
 # SIRALI: tur birbirini iptal ETMEZ (istek-kuyruğu dosyaları repoda beklediği
 # için ekleme/silme istekleri asla kaybolmaz; sıradaki tur hepsini işler).
 concurrency:
