@@ -21,6 +21,7 @@ Kullanım:
 import base64
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -92,6 +93,31 @@ def _tr_mi(grup):
             or "beyazelma" in g or "ntv.cx" in g or "bigbull" in g)
 
 
+def kategori_grubu(grup):
+    """Üst-kategori dağılımı (tek URL'de ayrı kategoriler):
+    📡 Canlı Yayınlar | <alt> · 📺 Diziler | <alt> · 🎬 Filmler | <alt>"""
+    g = (grup or "").strip()
+    if "Diziler" in g:
+        alt = g.split("Diziler", 1)[1].strip(" |")
+        return "📺 Diziler | " + alt if alt else "📺 Diziler"
+    if "Filmler" in g:
+        alt = g.split("Filmler", 1)[1].strip(" |")
+        return "🎬 Filmler | " + alt if alt else "🎬 Filmler"
+    if g:
+        return "📡 Canlı Yayınlar | " + g
+    return "📡 Canlı Yayınlar"
+
+
+def _satir_kategori(satir):
+    """EXTINF satırının group-title'ını üst-kategoriye çevirir."""
+    if satir.startswith("#EXTINF"):
+        m = re.search(r'group-title="([^"]*)"', satir)
+        if m:
+            yeni = kategori_grubu(m.group(1))
+            return satir[:m.start()] + 'group-title="%s"' % yeni + satir[m.end():]
+    return satir
+
+
 def _m3u_plus(kanallar):
     satir = ["#EXTM3U"]
     for k in kanallar:
@@ -116,18 +142,23 @@ def _xtream_dosyalari():
         pass
     if TR_FILTRE:
         kanallar = [k for k in kanallar if _tr_mi(k.get("grup"))]
-    m3u = _m3u_plus(kanallar)
-    # VOD ekle: film + dizi (TR Dublaj) — her playlist URL'inde görünsün
-    # (_vod_hazirla daha önce çalışır; filmler.m3u/diziler.m3u taze + filtreli)
+    canli_kat = []
+    for k in kanallar:
+        k2 = dict(k)
+        k2["grup"] = kategori_grubu(k2.get("grup"))
+        canli_kat.append(k2)
+    m3u = _m3u_plus(canli_kat)
+    # VOD ekle: canlı → diziler → filmler sırası (üst-kategori dağılımı;
+    # TR Dublaj; _vod_hazirla daha önce çalışır, filmler.m3u/diziler.m3u taze)
     vod_satir = []
-    for ad in ("filmler.m3u", "diziler.m3u"):
+    for ad in ("diziler.m3u", "filmler.m3u"):
         p = os.path.join(CIKTI, ad)
         try:
             with open(p, encoding="utf-8") as f:
                 for s in f.read().splitlines():
                     s = s.strip()
                     if s and not s.startswith("#EXTM3U"):
-                        vod_satir.append(s)
+                        vod_satir.append(_satir_kategori(s))
         except Exception:
             pass
     if vod_satir:
