@@ -102,7 +102,8 @@ KAYNAK_GORUNUR = {
 }
 KAYNAK_RANK = {"TvVoo": 0, "NTV": 1, "FreedomX": 2, "BigBull": 3,
                "Beyaz TV": 4, "92.5": 5, "WioSpor": 6, "HD Cehennemi": 0,
-               "Geil": 1, "Diğer": 7, "Arşiv": 9}
+               "Geil": 1, "Diğer": 7, "APK": 7, "Nuvio": 7, "Cloudstream": 7,
+               "Arşiv": 9}
 BASLIK_DUS = ("tvvoo   elfhosted", "tvvoo elfhosted", "bigbullapp katalog",
               "beyazelma78", "beyazelma", "tr", "ntv", "92.5")
 
@@ -156,6 +157,19 @@ def kategori_grubu(k):
             kaynak = kk if kk in KAYNAK_GORUNUR.values() else "Arşiv"
         alt = " | ".join(p for p in parca if p)
     else:
+        # APK / Nuvio / Cloudstream paket-kanalları: kendi kaynak-başlıklarıyla
+        paket = None
+        if g.startswith("APK") or "📦 apk" in g.lower() or "| apk |" in g.lower():
+            paket = "APK"
+        elif g.lower().startswith("nuvio"):
+            paket = "Nuvio"
+        elif g.lower().startswith("cloudstream"):
+            paket = "Cloudstream"
+        if paket:
+            parca = [p for p in parca
+                     if p.lower() not in ("apk", "📦 apk", "nuvio", "cloudstream")]
+            alt = " | ".join(p for p in parca if p)
+            return ("%s | %s | %s" % (baslik, paket, alt)) if alt else ("%s | %s" % (baslik, paket))
         kaynak = _kaynak_gorunur(u, g)
         while parca and parca[0].lower() in BASLIK_DUS:
             parca = parca[1:]
