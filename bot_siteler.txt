@@ -6,4 +6,3 @@ https://beyazelma78.com/
 https://ntv.cx
 https://repo.bigbullapp.com/repo.json
 https://katalog.bigbullapp.com/manifest.json
-https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/main/wiocinema/manifest.json
