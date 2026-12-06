@@ -920,6 +920,77 @@ def crawl_site(base, opener, timeout, max_pages, workers, log):
 
 # ---------------------------------------------------------------- orkestrasyon
 
+def json_playlist_ayristir(d):
+    """JSON playlist → entry listesi. Desteklenen biçimler:
+    • kendi şemamız: {"kanallar":[{ad,grup,url,…}]} (hepsi.json dahil)
+    • IPTV-JSON: {"channels"/"items"/"streams"/"data"/"list":[…]}
+    • iç-içe bir seviye: {"data":{"channels":[…]}}
+    • üst-seviye dizi: [{name|title|ad, url|src|stream|link|file, group|grup|category}]"""
+    kay = None
+    if isinstance(d, list):
+        kay = d
+    elif isinstance(d, dict):
+        for an in ("kanallar", "channels", "items", "streams", "data", "list",
+                   "entries", "canallar"):
+            v = d.get(an)
+            if isinstance(v, dict):
+                for an2 in ("channels", "items", "kanallar", "list", "streams"):
+                    if isinstance(v.get(an2), list):
+                        kay = v[an2]
+                        break
+            elif isinstance(v, list):
+                kay = v
+            if kay is not None:
+                break
+        if kay is None:
+            return []
+    else:
+        return []
+    ent = []
+    for x in kay:
+        if not isinstance(x, dict):
+            continue
+        url = x.get("url") or x.get("src") or x.get("stream") or x.get("link") \
+            or x.get("file") or ""
+        if isinstance(url, list):
+            url = next((u for u in url if isinstance(u, str)
+                        and u.startswith("http")), "")
+        if not isinstance(url, str) or not url.startswith("http"):
+            continue
+        ad = (x.get("name") or x.get("title") or x.get("ad") or x.get("kanal")
+              or "Kanal")
+        g = (x.get("group") or x.get("group_title") or x.get("grup")
+             or x.get("category") or x.get("kategori") or "JSON")
+        tvg = x.get("tvg") or x.get("tvg-id") or ""
+        e = {"name": str(ad), "group": str(g), "tvg": str(tvg), "url": url}
+        lg = x.get("logo") or x.get("tvg-logo") or x.get("icon")
+        if isinstance(lg, str) and lg.startswith("http"):
+            e["logo"] = lg
+        ent.append(e)
+    return ent
+
+
+def try_json_playlist(site, opener, timeout, log):
+    """JSON-format kaynak: .json uçlarını playlist olarak okur (girdi-desteği)."""
+    try:
+        bayt = fetch_bytes(opener, site, timeout)
+    except Exception:
+        return []
+    if not bayt:
+        return []
+    bas = bayt[:64].lstrip()
+    if not (bas.startswith(b"{") or bas.startswith(b"[")):
+        return []
+    try:
+        d = json.loads(bayt.decode("utf-8", "replace"))
+    except Exception:
+        return []
+    ent = json_playlist_ayristir(d)
+    if ent:
+        log("  ✓ JSON playlist → %d yayın (kanallar/channels şeması)" % len(ent))
+    return ent
+
+
 class Tarayici:
     def __init__(self, siteler, user="", password="", cikti_klasor=CIKTI_KLASOR,
                  timeout=12, max_pages=350, workers=12, log_fn=print):
@@ -975,6 +1046,13 @@ class Tarayici:
         ent = try_mhub(site, opener, self.timeout, self.log)
         if ent:
             return ent, "mHub eklenti (manifest)"
+        # 1a) JSON playlist (kendi şemamız / IPTV-JSON / üst-seviye dizi)
+        try:
+            ent = try_json_playlist(site, opener, self.timeout, self.log)
+            if ent:
+                return ent, "JSON playlist"
+        except Exception:
+            pass
         # 1) doğrudan M3U
         meta, ent, url = try_direct_m3u(site, opener, self.timeout, self.log)
         if ent:
