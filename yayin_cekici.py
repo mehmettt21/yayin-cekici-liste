@@ -250,7 +250,7 @@ def manifest_mu(body):
     return manifest_dict_mu(d)
 
 
-def try_stremio(base, opener, timeout, log, limit=1200):
+def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None):
     """Stremio eklenti manifesti → catalog (TÜM sayfalar) → meta → stream.
     Direkt erişim engellenirse proxy-hop zinciri devreye girer."""
     hop = {"log": log}
@@ -321,11 +321,30 @@ def try_stremio(base, opener, timeout, log, limit=1200):
     log(f"  → {len(metalar)} içeriğin stream adresleri çözülüyor…")
     gorulen, out, kalan = set(), [], []
 
+    def _isci_direkt(u):
+        """Stream-JSON DİREKT çekilir: proxy-zinciri stream-fazında bütçeyi
+        yakıyordu (her ölü-hop ~22 sn asılı-bekleme). Yanıt yoksa None."""
+        try:
+            _st, _hd, body = fetch(opener, u, timeout=min(timeout, 8))
+            if not body:
+                return None
+            d = json.loads(decode(body))
+            if isinstance(d, dict) and isinstance(d.get("contents"), str) \
+                    and len(d) <= 3:
+                try:
+                    ic = json.loads(d["contents"])
+                    if isinstance(ic, dict):
+                        d = ic
+                except Exception:
+                    pass
+            return d if isinstance(d, dict) else None
+        except Exception:
+            return None
+
     def isci(m):
         kt, mid, mad, jener = m
         sid = str(mid).replace("|", "%7C")
-        d = fetch_json_hops(opener, base + f"stream/{quote(kt)}/{sid}.json",
-                            timeout, hop)
+        d = _isci_direkt(base + f"stream/{quote(kt)}/{sid}.json")
         if not d:
             return None
         for s in d.get("streams") or []:
@@ -335,7 +354,9 @@ def try_stremio(base, opener, timeout, log, limit=1200):
                 return mk_entry(mad, grup, u)
         return None
 
-    with ThreadPoolExecutor(max_workers=24) as ex:
+    t0 = time.time()
+    ex = ThreadPoolExecutor(max_workers=24)
+    try:
         for i, r in enumerate(ex.map(isci, metalar), 1):
             if i % 100 == 0:
                 log(f"  … {i}/{len(metalar)} çözüldü")
@@ -343,15 +364,25 @@ def try_stremio(base, opener, timeout, log, limit=1200):
                 gorulen.add(r["url"])
                 out.append(r)
             elif r is None:
-                kalan.append(m)
-    # TEKRAR GEÇİŞİ: ilk geçişte hata/boş dönenler için tek retry (ağ titremesine dayanıklı)
+                kalan.append(metalar[i - 1])
+            if max_sn and i < len(metalar) and (time.time() - t0) > max_sn:
+                log(f"  ⏱ süre doluyor — {len(out)} yayınla KISMİ teslim ({i}/{len(metalar)})")
+                break
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
+    # TEKRAR GEÇİŞİ: ilk geçişte hata/boş dönenler için tek retry — retry hatası ASLA ana sonucu yok edemez
     if kalan and len(kalan) <= len(metalar) // 2:
         log(f"  … retry geçişi: {len(kalan)} içerik")
-        with ThreadPoolExecutor(max_workers=24) as ex:
-            for r in ex.map(isci, kalan):
+        ex2 = ThreadPoolExecutor(max_workers=24)
+        try:
+            for r in ex2.map(isci, kalan):
                 if r and r["url"] not in gorulen:
                     gorulen.add(r["url"])
                     out.append(r)
+        except Exception as _re:
+            log(f"  ⚠ retry geçişi atlandı: {type(_re).__name__}")
+        finally:
+            ex2.shutdown(wait=False, cancel_futures=True)
     return out
 
 
@@ -1037,7 +1068,8 @@ def try_json_playlist(site, opener, timeout, log):
 
 class Tarayici:
     def __init__(self, siteler, user="", password="", cikti_klasor=CIKTI_KLASOR,
-                 timeout=12, max_pages=350, workers=12, log_fn=print):
+                 timeout=12, max_pages=350, workers=12, log_fn=print,
+                 max_sn=None):
         self.siteler = [s.strip() for s in siteler if s and s.strip()]
         self.user = user or ""
         self.password = password or ""
@@ -1046,6 +1078,7 @@ class Tarayici:
         self.max_pages = max_pages
         self.workers = workers
         self.log_fn = log_fn or (lambda m: None)
+        self.max_sn = max_sn
         self.entries = []
         self.rapor = []
         self.dosya_m3u = None
@@ -1063,7 +1096,7 @@ class Tarayici:
         # 0) Stremio eklenti manifesti
         stab = stremio_tabani(site)
         if stab:
-            ent = try_stremio(stab, opener, self.timeout, self.log)
+            ent = try_stremio(stab, opener, self.timeout, self.log, max_sn=self.max_sn)
             if ent:
                 return ent, "Stremio eklenti (manifest)"
             self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
