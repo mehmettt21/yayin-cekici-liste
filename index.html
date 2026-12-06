@@ -272,12 +272,18 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <div class="etik">Yazı kalınlığı</div>
  <div class="cips" id="agcips" style="margin-top:8px"></div>
  <div class="etik">Kişisel relay (gelişmiş)</div>
- <div class="ara" style="margin-top:10px">
-  <input id="relayGir" placeholder="🌐 Kişisel relay (isteğe bağlı) — http://IP:8899" autocomplete="off" style="flex:1">
+ <div class="dl">
+  <button class="btn" id="relDeploy">☁️ Tek-Tık Relay-Deploy (önerilen · ömürlük)</button>
+  <button class="btn btn2" id="relTest">🩺 Relay-Testi</button>
+  <span class="bilgi" id="relTestDurum" style="align-self:center"></span>
+ </div>
+ <p class="bilgi" style="margin-top:6px"><b>☁️ Tek-Tık-Deploy</b> (2dk, ücretsiz-plan-günde-100k-istek, senin-hesabında-<b>ömürlük</b>): buton-Cloudflare-deploy-sayfası-açar → <b>Begin-deploy → GitHub-giriş → Create</b> → adres <b>https://yayin-relay.&lt;hesabın&gt;.workers.dev</b> çıkar → alttaki-alana-yapıştır-Kaydet. CLI/token-YOK — bot-CORS'luları-otomatik-relayden-aşar.</p>
+ <div class="ara" style="margin-top:8px">
+  <input id="relayGir" placeholder="🌐 Relay-adresin — https://yayin-relay.hesabın.workers.dev" autocomplete="off" style="flex:1">
   <button class="btn btn2" id="relayKayit" style="width:auto;padding:0 14px">Kaydet</button>
  </div>
- <p class="bilgi">PC/Termux'ta <b>python relay.py</b> çalıştırıp adresini girersen başlık-kilitli yayınlar da tarayıcıda denenir (kendi IP'n + başlıklar).</p>
- <p class="bilgi">🔒 <b>Sertifika-modu (v3)</b>: relay bozuk/süresi-geçmiş sertifikalı yayın-sunucularını otomatik bypass-eder — bu-yayınlar-relayden-geçince her-playerde-açılır. <b>python relay.py --sertifika</b> ile relay'in-kendi-HTTPS'i açılır (self-signed; tarayıcı ilk-açılışta uyarır: Gelişmiş→devamlı-ilerle) — adresi <b>https://IP:8899</b> gir.</p>
+ <p class="bilgi">ℹ Adres-cihazında-<b>kalıcı</b> saklanır. Alternatif (PC/Termux-ayaktayken): <b>python relay.py --port 8899 --key ANAHTAR --sertifika</b> → https://IP:8899 gir.</p>
+ <p class="bilgi">🔒 <b>Sertifika-modu (v3)</b>: relay bozuk/süresi-geçmiş sertifikalı yayın-sunucularını bypass-eder — her-playerde-açılır. (Workers-relay'de-platform-kuralı: sadece-yukarı-taraf-sertifikası-zaten-geçerli-olanlar; bozuklar-için-Termux-relayı.)</p>
 </div>
 
 
@@ -881,6 +887,17 @@ $('yCanli').onclick=function(){
 $('yHiz').onchange=function(){try{$('yPlayer').playbackRate=parseFloat($('yHiz').value)||1}catch(e){}};
 $('ySes').onclick=function(){try{var v=$('yPlayer');v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){});$('ySes').style.display='none'}catch(e){}};
 try{$('relayGir').value=(localStorage.getItem('ozelRelay')||'')}catch(e){}
+$('relDeploy').onclick=function(){window.open('https://deploy.workers.cloudflare.com/?url=https://github.com/mehmettt21/yayin-cekici-liste','_blank');toast('☁️ Cloudflare-deploy açıldı — Begin→Create → workers.dev adresini alıp Kaydet')};
+$('relTest').onclick=function(){
+ relayAdresAl(function(ad){
+  var el=$('relTestDurum');
+  if(!ad){if(el)el.textContent='✗ Relay-adresi-girilmemiş';return}
+  if(el)el.textContent='⏳ Test…';
+  fetch(ad.replace(/\/+$/,'')+'/ping',{mode:'cors'}).then(function(r){return r.json()}).then(function(d){
+   if(el)el.textContent=d&&d.ok?('✔ SAĞLIKLI · sürüm-'+(d.surum||'?')+(d.https?' · HTTPS':'')):'✗ Yanıt-bozuk';
+  }).catch(function(){if(el)el.textContent='✗ Erişilemez (adres/https/ağ)'});
+ });
+};
 $('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
 function sunucuCiz(k){
  var sb=$('ySunucular'),sun=k.sunucular||[];
