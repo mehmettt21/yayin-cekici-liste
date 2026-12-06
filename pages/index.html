@@ -147,6 +147,22 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <div class="kod">https://mehmettt21.github.io/yayin-cekici-liste/hepsi.m3u</div>
  <div class="dl" style="margin-top:6px"><button class="btn kucuk" id="hepsiCopy">📋 HEPSİ URL kopyala</button></div>
  <p style="margin-top:8px" class="bilgi">ℹ Bu linkler sayfanın kendi alanından (GitHub Pages) servis edilir — bot push'undan <b>~1 dk</b> sonra tazelenir (5 dk CDN bekleme yok). "Xtream API" girişinde kategori listesi boş gelirse uygulamada <b>"Playlist URL / M3U URL"</b> modunu seç (yukarıdaki get.php linki).</p>
+ <div class="ayrac" style="margin:14px 0 0"></div>
+ <div class="etik" style="margin-top:12px">✂ Ayrı listeler — film/dizi canlıdan ayrı: uygulamaya tek-tek ekle</div>
+ <div class="dl">
+  <a class="btn btn2" href="canli.m3u" download="canli.m3u">📡 Sadece Canlı</a>
+  <a class="btn btn2" href="filmler.m3u" download="filmler.m3u">🎬 Sadece Filmler</a>
+  <a class="btn btn2" href="diziler.m3u" download="diziler.m3u">📺 Sadece Diziler</a>
+ </div>
+ <p class="bilgi" style="margin-top:6px">URL-formu: <b>…/yayin-cekici-liste/canli.m3u</b> · filmler.m3u · diziler.m3u — hepsi.m3u içinde de bölümler <b>=== CANLI === / === DİZİLER === / === FİLMLER ===</b> başlıklarıyla ayrılmıştır.</p>
+ <div class="ayrac" style="margin:14px 0 0"></div>
+ <div class="etik" style="margin-top:12px">🌍 Aynalar — github.io açılmayan ağlarda da çalışır (her yerde kullanım)</div>
+ <div class="kod" id="cdnurl">https://cdn.jsdelivr.net/gh/mehmettt21/yayin-cekici-liste@main/get.php</div>
+ <div class="dl" style="margin-top:6px">
+  <button class="btn kucuk" id="cdnCopy">📋 jsDelivr ayna-kopyala (Xtream linki)</button>
+  <button class="btn kucuk" id="rawCopy">📋 raw ayna-kopyala</button>
+ </div>
+ <p class="bilgi" style="margin-top:6px">ℹ Ayna-deseni: <b>cdn.jsdelivr.net/gh/mehmettt21/yayin-cekici-liste@main/DOSYA</b> ya da <b>raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/DOSYA</b> — DOSYA yerine hepsi.m3u / canli.m3u / filmler.m3u / diziler.m3u / tum.m3u yaz. Kimlik-bare-da çalışır: get.php?username=yayin&amp;password=cekici6703 bilgileri olmadan da default-açılır.</p>
 </div>
 
 <div class="kart">
@@ -1060,6 +1076,8 @@ $('kKaydet').onclick=function(){
 $('urlCopy').onclick=function(){kop(document.getElementById('geturl').textContent.replace(/&amp;/g,'&'),'📋 Playlist URL kopyalandı')};
 $('tumCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/tum.m3u','📋 TÜM kanallar URL kopyalandı')};
 $('hepsiCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/hepsi.m3u','📋 HEPSİ URL kopyalandı (canlı+film+dizi)')};
+$('cdnCopy').onclick=function(){kop('https://cdn.jsdelivr.net/gh/mehmettt21/yayin-cekici-liste@main/get.php','📋 jsDelivr ayna-kopyalandı — her ağda çalışır')};
+$('rawCopy').onclick=function(){kop('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/get.php','📋 raw ayna-kopyalandı')};
 /* ---------- kaynaklar ---------- */
 var SITELER=[];
 function kaynakCiz(){
