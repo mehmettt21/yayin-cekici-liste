@@ -4659,6 +4659,8 @@ https://css.d6e1ess9e06542.help//ss2/tracks-v1a1/mono.m3u8
 https://anthology-live.duckdns.org/live/trtspor.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="TRT Spor Yıldız HD" tvg-name="TRT Spor Yıldız HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TRT Spor Yıldız HD
 https://anthology-live.duckdns.org/live/trtsporyildiz.m3u8?username=anthology&password=falsisdevwashere&source=backup
+#EXTINF:-1 tvg-id="A Spor HD" tvg-name="A Spor HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",A Spor HD
+https://anthology-live.duckdns.org/live/aspor.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="HT Spor HD" tvg-name="HT Spor HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",HT Spor HD
 https://anthology-live.duckdns.org/live/htspor.m3u8?username=anthology&password=falsisdevwashere&source=kool7
 #EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TV8.5 HD
@@ -4668,15 +4670,23 @@ https://anthology-live.duckdns.org/live/fbtv.m3u8?username=anthology&password=fa
 #EXTINF:-1 tvg-id="Sports TV HD" tvg-name="Sports TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Sports TV HD
 https://anthology-live.duckdns.org/live/sportstv.m3u8?username=anthology&password=falsisdevwashere&source=kool1
 #EXTINF:-1 tvg-id="CBC Sport HD" tvg-name="CBC Sport HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",CBC Sport HD
-https://anthology-live.duckdns.org/live/cbcsport.m3u8?username=anthology&password=falsisdevwashere
+https://anthology-live.duckdns.org/live/cbcsport.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="iDMAN Tv HD" tvg-name="iDMAN Tv HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",iDMAN Tv HD
-https://anthology-live.duckdns.org/live/idmantv.m3u8?username=anthology&password=falsisdevwashere
+https://anthology-live.duckdns.org/live/idmantv.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="TJK TV HD" tvg-name="TJK TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TJK TV HD
 http://tjktv.ercdn.net/tjktv.m3u8
+#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",NBA TV HD
+https://anthology-live.duckdns.org/live/nbatv.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="BeIN Sports 1 HD" tvg-name="BeIN Sports 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 1 HD
 https://anthology-live.duckdns.org/live/beinsports1.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="BeIN Sports 2 HD" tvg-name="BeIN Sports 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 2 HD
 https://anthology-live.duckdns.org/live/beinsports2.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
+#EXTINF:-1 tvg-id="BeIN Sports 3 HD" tvg-name="BeIN Sports 3 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 3 HD
+https://anthology-live.duckdns.org/live/beinsports3.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
+#EXTINF:-1 tvg-id="BeIN Sports 4 HD" tvg-name="BeIN Sports 4 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 4 HD
+https://anthology-live.duckdns.org/live/beinsports4.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
+#EXTINF:-1 tvg-id="BeIN Sports 5 HD" tvg-name="BeIN Sports 5 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 5 HD
+https://anthology-live.duckdns.org/live/beinsports5.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="BeIN Sports Max 1 HD" tvg-name="BeIN Sports Max 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports Max 1 HD
 https://anthology-live.duckdns.org/live/beinsportsmax1.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="BeIN Sports Max 2 HD" tvg-name="BeIN Sports Max 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports Max 2 HD
@@ -4698,10 +4708,10 @@ https://anthology-live.duckdns.org/live/tivibuspor3.m3u8?username=anthology&pass
 #EXTINF:-1 tvg-id="Tivibu Spor 4 HD" tvg-name="Tivibu Spor 4 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Tivibu Spor 4 HD
 http://138.226.249.33:8008/sunshine/VfIvi00tMqkEjccvpULrKScfy9hmjB0aS9JUuVvoJpMsimgbFzfEZCfG5zl2u-3XDJwZLy6W3ICOtZBDWMkv13KOexD6uxwUeoQC1vd7GlcaNTlVWsl2294thHqjmiyqqqIxfS8SS-226qOmEafxw8zQOt3jYsoXOpRqWUVjpwU8Pm80Eo-2uiQxYP0PoDitHm72ThPyqvkizoR9Q-Aysnu758-fMzb_jyKuxCHCNKLB5vgYvD6gL3s8d5HTfe1C/hls/index.m3u8
 #EXTINF:-1 tvg-id="Smart Spor 1 HD" tvg-name="Smart Spor 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Smart Spor 1 HD
-https://anthology-live.duckdns.org/live/smartspor1.m3u8?username=anthology&password=falsisdevwashere&source=kool7
+https://anthology-live.duckdns.org/live/smartspor1.m3u8?username=anthology&password=falsisdevwashere&source=alemdarsport
 #EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Spor 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Smart Spor 2 HD
 http://138.226.249.33:8008/sunshine/sucY0WQK6VRxDiUZ5FDweih4TTVa-qvxuDa7r3dJNhln-2QECUA_smhHYOiw4h1mCcgpXbuxrObdn0jwxHMES_UgrymOAka27Hg8C2VWbBTnPfHWm0MQvaNfBN1DvKFJ8q88BhGcRakMSqF_6KNCETbLcWPn5LH76TMYgpyG9Enh_wNezPcsLVqATFqwwNZ3JJaP3pVqt_OFHPQe2IcvAv8vK_LHjkbsNxDxY8SQ28DB_L458kk7sZKJuBqsiM-0/hls/index.m3u8
 #EXTINF:-1 tvg-id="Euro Sport 1 HD" tvg-name="Euro Sport 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Euro Sport 1 HD
-https://anthology-live.duckdns.org/live/eurosport1.m3u8?username=anthology&password=falsisdevwashere
+https://anthology-live.duckdns.org/live/eurosport1.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="Euro Sport 2 HD" tvg-name="Euro Sport 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Euro Sport 2 HD
 http://185.156.74.190:8008/sunshine/JjdxlIlRwFBrAJpia6jYamohYjJZYnvFQw7AYGvR2yivW6AuajUhjbpE8dMHB0xT139mR6D-Fo4W3CiDK93w-qM_1gFAKvTgJs1r62fvVukoEVObNPCH9FSr9jJ3U6qhWoZ_YEjeLP5k2ari7YD9zivU7SFNVdtgWxiiicCb0yzHS3lZA0VrK9uShsQXGv3F0xzcRi5agL4T4CZUqXMnUvrdOZ4GDfozLtU2ExSR3sjvtnkAUwZi4X5fxma-I6Io/hls/index.m3u8
