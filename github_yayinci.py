@@ -267,31 +267,16 @@ def _vod_hazirla():
             sat.append(e["url"])
         with open(os.path.join(CIKTI, ad + ".m3u"), "w", encoding="utf-8") as f:
             f.write("\n".join(sat) + "\n")
-    # hepsi.m3u — TEK link: canlı + film + dizi
-    try:
-        with open(os.path.join(CIKTI, "yayinlar.m3u"), encoding="utf-8") as f:
-            canli = f.read().splitlines()
-    except Exception:
-        canli = []
-    par = ["#EXTM3U"]
-    for s in canli:
-        s = s.strip()
-        if not s or s.startswith("#EXTM3U"):
-            continue
-        par.append(s)
-    for ad in ("filmler", "diziler"):
+        # hepsi.m3u — TEK LINK: canlı + film + dizi (get.php ile birebir aynı)
         try:
-            with open(os.path.join(CIKTI, ad + ".m3u"), encoding="utf-8") as f:
-                sat = f.read().splitlines()
+            gp = os.path.join(KLASOR, "get.php")
+            if os.path.exists(gp):
+                with open(gp, "rb") as a:
+                    bayt = a.read()
+                with open(os.path.join(CIKTI, "hepsi.m3u"), "wb") as b:
+                    b.write(bayt)
         except Exception:
-            continue
-        for s in sat:
-            s = s.strip()
-            if not s or s.startswith("#EXTM3U"):
-                continue
-            par.append(s)
-    with open(os.path.join(CIKTI, "hepsi.m3u"), "w", encoding="utf-8") as f:
-        f.write("\n".join(par) + "\n")
+            pass
 
 
 def yayinla():
