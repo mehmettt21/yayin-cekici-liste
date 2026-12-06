@@ -2819,8 +2819,12 @@ https://www.hdfilmcehennemi.nl/the-further-mis-adventures-of-cliff-booth-2026/
 https://www.hdfilmcehennemi.nl/dizi/cupertino-2026/
 #EXTINF:-1 tvg-id="" tvg-name="En Büyük Benim - The Greatest (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/anaesthesia@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",En Büyük Benim - The Greatest (2026)
 https://www.hdfilmcehennemi.nl/dizi/the-greatest-2026-6/
+#EXTINF:-1 tvg-id="" tvg-name="Venom 2 : Let There Be Carnage" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Venom 2 : Let There Be Carnage
+https://www.hdfilmcehennemi.nl/venom-let-there-be-carnage-hdf-hdf6-19/
 #EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-dog-stars@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)
 https://www.hdfilmcehennemi.nl/insidious-out-of-the-further-26/
+#EXTINF:-1 tvg-id="" tvg-name="Thor: Love and Thunder" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Thor: Love and Thunder
+https://www.hdfilmcehennemi.nl/thor-love-and-thunder-hdf2-60222140/
 #EXTINF:-1 tvg-id="" tvg-name="Strung (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Strung (2026)
 https://www.hdfilmcehennemi.nl/strung-2026/
 #EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/double-trouble-hdfc@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Clayface (2026)
@@ -2851,6 +2855,8 @@ https://www.hdfilmcehennemi.nl/the-death-of-robin-hood-60/
 https://www.hdfilmcehennemi.nl/supergirl-2026-hdfc-10/
 #EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Street Fighter (2026)
 https://www.hdfilmcehennemi.nl/street-fighter-hdfc/
+#EXTINF:-1 tvg-id="" tvg-name="Shang-Chi ve 10 Yüzük Efsanesi" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Shang-Chi ve 10 Yüzük Efsanesi
+https://www.hdfilmcehennemi.nl/shang-chi-and-the-legend-of-the-ten-rings-hdf-hdf18-8539/
 #EXTINF:-1 tvg-id="" tvg-name="The Gallerist (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-gallerist@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",The Gallerist (2026)
 https://www.hdfilmcehennemi.nl/the-gallerist-2026/
 #EXTINF:-1 tvg-id="" tvg-name="Gordon (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-voice-of-hind-rajab@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Gordon (2026)
@@ -2863,6 +2869,8 @@ https://www.hdfilmcehennemi.nl/dizi/pride-and-prejudice-2026-1/
 https://www.hdfilmcehennemi.nl/rob-lowe-the-outsider-2026/
 #EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/ghost-soldier@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)
 https://www.hdfilmcehennemi.nl/diary-of-a-wimpy-kid-christmas-the-getaway-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Serseri- Urchin" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Serseri- Urchin
+https://www.hdfilmcehennemi.nl/urchin-2025/
 #EXTINF:-1 tvg-id="" tvg-name="Anestezi - Znieczulenie (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/campus-drivers@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Anestezi - Znieczulenie (2026)
 https://www.hdfilmcehennemi.nl/dizi/anaesthesia-2026/
 #EXTINF:-1 tvg-id="" tvg-name="Bass X Machina (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/de-gaulle-liberte@2x.webp" group-title="📺 VOD Diziler | Animasyon | TR Dublaj",Bass X Machina (2026)
@@ -2891,28 +2899,74 @@ https://www.hdfilmcehennemi.nl/an-open-field-2025/
 https://www.hdfilmcehennemi.nl/victims-of-the-day/
 #EXTINF:-1 tvg-id="" tvg-name="Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cupertino@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)
 https://www.hdfilmcehennemi.nl/bob-trevino-likes-it-2024-2025/
+#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange Çoklu Evren Çılgınlığında" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Doktor Strange Çoklu Evren Çılgınlığında
+https://www.hdfilmcehennemi.nl/doctor-strange-in-the-multiverse-of-madness-hdf4-75222118/
 #EXTINF:-1 tvg-id="" tvg-name="The Rainmaker (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",The Rainmaker (2025)
 https://www.hdfilmcehennemi.nl/dizi/the-rainmaker-hdfc-2025-2/
+#EXTINF:-1 tvg-id="" tvg-name="Predator Vahşi Topraklar" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Predator Vahşi Topraklar
+https://www.hdfilmcehennemi.nl/predator-badlands-22/
 #EXTINF:-1 tvg-id="" tvg-name="Soğuk Soygun - Mikaela (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-life-apart@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Soğuk Soygun - Mikaela (2025)
 https://www.hdfilmcehennemi.nl/mikaela-5/
 #EXTINF:-1 tvg-id="" tvg-name="Özel Hayat - A Private Life (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Özel Hayat - A Private Life (2025)
 https://www.hdfilmcehennemi.nl/a-private-life-24/
+#EXTINF:-1 tvg-id="" tvg-name="Derailed" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Derailed
+https://www.hdfilmcehennemi.nl/derailed-2002/
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/twelfth-night@2x.webp" group-title="🎬 VOD Filmler | Macera | TR Dublaj",Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)
 https://www.hdfilmcehennemi.nl/spidey-and-iron-man-avengers-team-up-2025/
 #EXTINF:-1 tvg-id="" tvg-name="Dona Lurdes: O Filme (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/victims-of-the-day@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Dona Lurdes: O Filme (2024)
 https://www.hdfilmcehennemi.nl/dona-lurdes-o-filme-2024/
+#EXTINF:-1 tvg-id="" tvg-name="Tenet" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Tenet
+https://www.hdfilmcehennemi.nl/tenet-hd-film-izle-hdf-hdf1-19/
 #EXTINF:-1 tvg-id="" tvg-name="Ayrı Bir Hayat - La vita accanto (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/whalefall@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Ayrı Bir Hayat - La vita accanto (2024)
 https://www.hdfilmcehennemi.nl/the-life-apart-2024/
+#EXTINF:-1 tvg-id="" tvg-name="Black Adam" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Black Adam
+https://www.hdfilmcehennemi.nl/black-adam-1711122/
+#EXTINF:-1 tvg-id="" tvg-name="The Batman" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",The Batman
+https://www.hdfilmcehennemi.nl/the-batman-izle-hdf1-20/
+#EXTINF:-1 tvg-id="" tvg-name="Eternals" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Eternals
+https://www.hdfilmcehennemi.nl/eternals-izle-hdf7-88/
+#EXTINF:-1 tvg-id="" tvg-name="Godzilla vs Kong" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Godzilla vs Kong
+https://www.hdfilmcehennemi.nl/godzilla-ve-kong-hd-film-izle-hdf2-hdf1-32/
+#EXTINF:-1 tvg-id="" tvg-name="Alien Romulus" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Alien Romulus
+https://www.hdfilmcehennemi.nl/alien-romulus-70/
+#EXTINF:-1 tvg-id="" tvg-name="Yenilmezler Son Oyun" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Yenilmezler Son Oyun
+https://www.hdfilmcehennemi.nl/5-yenilmezler-son-oyun-full-hd-film-izle-hdf-21/
+#EXTINF:-1 tvg-id="" tvg-name="The Gorge" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",The Gorge
+https://www.hdfilmcehennemi.nl/the-gorge-2/
+#EXTINF:-1 tvg-id="" tvg-name="Geliş" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Geliş
+https://www.hdfilmcehennemi.nl/1-gelis-film-izle-hdf-hdf-11/
+#EXTINF:-1 tvg-id="" tvg-name="Maşa ile Koca Ayıcıklar" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Maşa ile Koca Ayıcıklar
+https://www.hdfilmcehennemi.nl/masha-and-the-bears-2025/
+#EXTINF:-1 tvg-id="" tvg-name="Saplantı - Obsession" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Saplantı - Obsession
+https://www.hdfilmcehennemi.nl/obsession-2026-hdfc-54/
+#EXTINF:-1 tvg-id="" tvg-name="Avatar 2" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Avatar 2
+https://www.hdfilmcehennemi.nl/avatar-2-izle-hdf-550/
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam: Eve Dönüş Yok" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Örümcek Adam: Eve Dönüş Yok
+https://www.hdfilmcehennemi.nl/spider-man-no-way-home-hdf13-10/
+#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Zombi Ekspresi
+https://www.hdfilmcehennemi.nl/ssddtraintobusonfilmini-1080p-hd-izle-hdf-hdf-8/
+#EXTINF:-1 tvg-id="" tvg-name="Fake Famous" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Fake Famous
+https://www.hdfilmcehennemi.nl/fake-famous-2021/
+#EXTINF:-1 tvg-id="" tvg-name="The Matrix Resurrections" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",The Matrix Resurrections
+https://www.hdfilmcehennemi.nl/the-matrix-resurrections-hdf-16/
+#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 9" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Hızlı ve Öfkeli 9
+https://www.hdfilmcehennemi.nl/hizli-ve-ofkeli-9-hd-film-izle-hdf-hdf6-8/
 #EXTINF:-1 tvg-id="" tvg-name="Sığınak (2016)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Sığınak (2016)
 https://www.hdfilmcehennemi.nl/1-siginak-izle-hdf-hdf-5/
 #EXTINF:-1 tvg-id="" tvg-name="Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/beyond-rangoon@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)
 https://www.hdfilmcehennemi.nl/scooby-doo-mecha-mutt-menace-2013/
+#EXTINF:-1 tvg-id="" tvg-name="Gizli Ajan Kulübü - The Secret Agent Club" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Gizli Ajan Kulübü - The Secret Agent Club
+https://www.hdfilmcehennemi.nl/the-secret-agent-club-1996/
 #EXTINF:-1 tvg-id="" tvg-name="Bizim Dansımız (2001)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cut@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Bizim Dansımız (2001)
 https://www.hdfilmcehennemi.nl/save-the-last-dance/
 #EXTINF:-1 tvg-id="" tvg-name="Sırlar ve Yalanlar (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/josephine-hdfc@2x.webp" group-title="🎬 VOD Filmler | Türler | TR Dublaj",Sırlar ve Yalanlar (1996)
 https://www.hdfilmcehennemi.nl/secrets-lies/
 #EXTINF:-1 tvg-id="" tvg-name="12. Gece - Twelfth Night (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/pride-and-prejudice-hdfc@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",12. Gece - Twelfth Night (1996)
 https://www.hdfilmcehennemi.nl/twelfth-night-1996/
+#EXTINF:-1 tvg-id="" tvg-name="Hulkvs" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Hulkvs
+https://www.hdfilmcehennemi.nl/hulkvs-2009/
+#EXTINF:-1 tvg-id="" tvg-name="Çok Yakın ve Çok Özel" tvg-logo="" group-title="🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",Çok Yakın ve Çok Özel
+https://www.hdfilmcehennemi.nl/up-close-personal/
 #EXTINF:-1 tvg-id="" tvg-name="Fanny ve Alexandre - Fanny and Alexander (1982)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Fanny ve Alexandre - Fanny and Alexander (1982)
 https://www.hdfilmcehennemi.nl/fanny-and-alexander-1982/
 #EXTINF:-1 tvg-id="" tvg-name="Cupertino (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/one-last-order@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Cupertino (2026)
