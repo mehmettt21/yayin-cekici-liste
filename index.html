@@ -202,6 +202,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  </div>
  <p class="bilgi" id="kuyrukDurum" style="display:none"></p>
  <p class="bilgi" id="ekleNot">İlk işlemde GitHub anahtarın sorulur (ghp_…, ☑repo+☑workflow) — cihazında saklanır.</p>
+ <p class="bilgi" id="istekSonuc" style="display:none;margin-top:8px"></p>
 </div>
 
 <div class="kart">
@@ -978,6 +979,20 @@ function istKur(){
   var z=g&&g.guncelleme?new Date(g.guncelleme):null;
   $('stTaze').textContent=z?z.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'}):'—';
  }).catch(function(){})}catch(e){}
+ istekSonucYukle();
+}
+function istekSonucYukle(){
+ try{fetch('istek_sonuc.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  var el=$('istekSonuc');if(!el)return;
+  var l=(d&&d.istekler)||[];if(!l.length){el.style.display='none';return}
+  el.innerHTML='<b>Son isteklerin sonucu:</b><br>'+l.slice(-4).reverse().map(function(x){
+   var ok=/^\+/.test(x.sonuc||'');
+   var u2=String(x.url||'').replace(/</g,'&lt;');if(u2.length>64)u2=u2.slice(0,64)+'…';
+   var n2=String(x.neden||'').replace(/</g,'&lt;');
+   return (ok?'✅ ':'❌ ')+u2+' → <b>'+String(x.sonuc||'').replace(/</g,'&lt;')+'</b>'+(n2?' · '+n2:'');
+  }).join('<br>');
+  el.style.display='block';
+ }).catch(function(){})}catch(e){}
 }
 function vitrinKur(){
  var vC=$('vitCanli'),vF=$('vitFilm'),bC=$('vitCanliB'),bF=$('vitFilmB');
@@ -1230,9 +1245,15 @@ function tetikle(url,msj,sil){
   }).catch(function(){toast('✗ Ağ hatası')});
  });
 }
+var SON_EKLE={u:'',z:0};
 $('yEkle').onclick=function(){
  var u=$('ySite').value.trim();
  if(u.indexOf('http')!==0){toast('⚠ http(s) ile başlayan link yapıştır');return}
+ var simdi=Date.now();
+ if(u===SON_EKLE.u&&simdi-SON_EKLE.z<150000){
+  toast('⏳ Bu link '+Math.ceil((150000-(simdi-SON_EKLE.z))/1000)+' sn önce eklendi — tarama SÜRÜYOR; üst-üstü basmak taramayı İPTAL eder (bekle: sonuçlar altta görünecek)');
+  return;
+ }
  var b=$('yEkle');if(b.disabled)return;b.disabled=true;
  /* KAYIP-SIZ istek kuyruğu: TEKİL dosya (eski-kopya-yazma yarışı yok);
     saatlik tur kesin işler — dispatch anında da dener */
@@ -1244,7 +1265,9 @@ $('yEkle').onclick=function(){
     b.disabled=false;$('ySite').value='';
     toast('⚡ TARAMA ŞİMDİ başladı — kanallar ~1-2 dk içinde listelerde');
     kaynakYukle();
+    SON_EKLE={u:u,z:Date.now()};
     tetikle(u,'⚡ Hızlı tur başladı — sonuçlar ~1-2 dk içinde listelere düşer');
+    setTimeout(istekSonucYukle,95000);
    }else{
     b.disabled=false;
     if(kod===-1){}
