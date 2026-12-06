@@ -314,6 +314,29 @@ def kimlik_dogrula(d):
     return True, {"kullanici": kul, "sifre": sif, "baglanti": bag}
 
 
+def _istek_sonuc_ekle(kayit):
+    """istek_sonuc.json (repo-kökü): son isteklerin SONUCU — workflow publish
+    ile repoya gider, UI'da kullanıcı linkinin ne-olduğunu DOĞRUDAN görür."""
+    p = os.path.join(ROOT, "istek_sonuc.json")
+    try:
+        d = json.load(open(p, encoding="utf-8"))
+        if not isinstance(d, dict):
+            d = {}
+    except Exception:
+        d = {}
+    liste = d.get("istekler") or []
+    if not isinstance(liste, list):
+        liste = []
+    liste.append(dict(kayit, zaman=time.strftime("%Y-%m-%dT%H:%M:%S")))
+    d = {"istekler": liste[-12:],
+         "guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    try:
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+
+
 def istekleri_isle(ent, butce_sn=150, purge_cb=None):
     """istekler/*.json kuyruğu — UI'dan gelen ekle/sil istekleri (KAYIP-SIZ).
     UI dosyayı eski-kopya-yazması yerine TEKİL istek-dosyası bırakır; burada
@@ -386,11 +409,14 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
         deneme = int(ist.get("deneme") or 0) + 1
         kaynak_ekle(u)
 
+        _sn = [""]
+
         def _is(uu=u, bsn=butce_sn):
             tar = yc.Tarayici([uu], cikti_klasor="/tmp/cikti",
                               log_fn=_log_pref("istek"),
                               max_sn=max(60, bsn - 30))
             e, rapor = tar.tara()
+            _sn[0] = getattr(tar, "son_neden", "") or ""
             return e
         ok, sure, r = guvenli_cek("istek:" + (_host(u) or "x"), _is, butce_sn)
         if ok and isinstance(r, list) and r:
@@ -399,8 +425,12 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
             ent = ent + yeni
             print("✅ İstek kaynağı %s kanal verdi: %s" % (len(yeni), u[:70]),
                   flush=True)
+            _istek_sonuc_ekle({"url": u, "sonuc": "+%d kanal" % len(yeni)})
             os.remove(d)  # işlendi — kuyruktan düş
         else:
+            _istek_sonuc_ekle({"url": u,
+                               "sonuc": "0 kanal (deneme %d/3)" % deneme,
+                               "neden": _sn[0] or "yayın bulunamadı"})
             if deneme >= 3:
                 print("⚠ İstek 3 denemede sonuç vermedi — kuyruktan düşüyor: %s"
                       % u[:70], flush=True)
