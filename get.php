@@ -2013,8 +2013,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4000315601.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 HD" tvg-name="BEIN SPORTS 5 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2737963486.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 SD (25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3391353734.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1230448192.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 FHD" tvg-name="BEIN SPORTS MAX 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 1 FHD (1080p 25fps)
@@ -2119,14 +2117,14 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1335130209.m3u8
 #EXTINF:-1 tvg-id="YABAN TV HD" tvg-name="YABAN TV HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",YABAN TV HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1788503935.m3u8
+#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FHD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1842018252.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1188258066.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 HD" tvg-name="EXXEN SPOR 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1204200801.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2 HD" tvg-name="EXXEN SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3377046146.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 2" tvg-name="EXXEN SPOR 2 (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3961480108.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 3 FHD" tvg-name="EXXEN SPOR 3 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 3 FHD (1080p 30fps)
@@ -2255,8 +2253,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3531762195.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 FHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3718336295.m3u8
-#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 FHD (720p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3346549722.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2123273598.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 HD" tvg-name="S SPORT 1 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 HD (720p 50fps)
@@ -2533,6 +2529,10 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3943651030.m3u8
 #EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT 2 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1183409452.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 3
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2058700447.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 5
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 1 FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3830691316.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 1 FHD
@@ -2559,16 +2559,12 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1091403912.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2 UHD" tvg-name="EXXEN SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 2 UHD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3673037054.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 4
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2162609211.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 5
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3179734411.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 6" tvg-name="EXXEN SPOR 6" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 6
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4196835163.m3u8
-#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 2 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4151534486.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 2 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1465680660.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 5 HD" tvg-name="TIVIBU SPOR 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 5 HD
@@ -2593,48 +2589,96 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2512340558.m3u8
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Spacetoon Turkey
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Disney Jr.
+http://31.43.191.202:8008/sunshine/tbB4R3yjSSe5EY8F7a1JS2C8jYDdGOFwazWfeoub4oZVZJWLO8oaSQoU2-kHxhp-FR84ZlfrwHT-4kSutWZlRz5phusA2OTqrbvuYOG1o7EiB35ug60l4LPRpNN44C2GFbyTUCHUZvN1lHTpTTzp-NQD0Ba4iHzZ3UIWGxWwSAlP4nfUPu2acaloMsNswdEn_Lb-EPVglhS-kTUDxs5WFAKj_SVZ9Vuv8GmXs09oNO7ojkKeAGp5-1tIkYRmMZUv/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat Explore
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",DMAX
+https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
+#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",TLC
+https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
 #EXTINF:-1 tvg-id="Insight TV" tvg-name="Insight TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Insight TV
 https://insighttv-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Woman TV
+https://embedlp.becdn.net/womantv.m3u8
+#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",BBC Earth
+http://185.156.74.195:8008/sunshine/x7B91tbkou4ihF4irI1EG4mWmcdFOQ_KL_3WYDq1IPcpLtgXTew4UY5Iar9csV4nVWd6CCCe-YWyYOuyDc9KGh_cTbjiFlT1UE-brtvdJJA082QhQW5kUXoQM6mtJUukdE5cHD0SSxLX4_1_nEJ2gOaACxV6QTWQkqPYvXxWozZ24pjcWV35TDQlU3H1dMqa84sOaeoqZd89ilbq3c4Er9IMZBsQMnc4EL-MQ47F7JlgM0x6BErZsddavhKdaCXS/hls/index.m3u8
+#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Channel
+http://37.49.229.191:8008/sunshine/06XfZnQhabH4U-d1sH1wVPdjN_tKKjgbxp0d1EzxgyDvBTrNI73EfIEbeIHvSJ0SGl--aNa6RGSbaAwA97vAay6oSgp7LiYePD7PNnCO12P2iWJvXIzkxBf56Rgnxmmm1mlPgZ_6TpBU6lRdD3eJp3rE9DdTR-WugTyM5zapUMIwBuhdH7AwO7ho6pi9nE29WSAG0aAGLNPYLceFoI_ZDy1uHVmaY3zePUjmYp-_kJZqZW8QOqPI5rKUff7r5yOt/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Science
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/crpKKKjitZTShxpCwSmIyirGgK_QxhxW_ZmqWzyf2oEpzSX8Uq4Qd6FaAVI-VWTU_Ua2SYia89OSL9Dy9wIKQ0QcHE5Co0DFa6WQqSlWriF-HURiRFxMn3mAmbYQq2o64rD-9G1RDlUlcRg7M3S6nz9q7nDpPMEoELbyXO0Ub-7JRmOJV23gNq5HQubXePlNZJ8dDOu_uO3ei9gf9mKm5HGq8ydVxL6b-irmGY0sHcdEOMI9UPXldKx6Tvls2vKI/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YelGbS-_EomCP9rydpwZOm6KEsuRqiWS1itX7289DR8Tde4EfhwAh907TSslYNQtyU43ThuijBMygZy2zhpd4D4JkfrqNwHU-0MO3SAgRaSxlGXHetohWoGtDmJ_eEKYxN-PgheYhH25ho2UDPwyZdj6PSTQefUbCD0x1lip0yibtFsQqD3x4Pngjpsc7vLn_H4tQradMUT1Mom9D5MeAHKYSZ8ls_lXIixOIniWFCU_m9EICsknTyy7LFs1_jFo/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Animal Planet
-http://37.49.229.191:8008/sunshine/zn4PCRmpmHAaIvSFBOPDWzA2G0iU2Kn--8KrsrKoE7FUcDgufJ_um_cBWbqBzTvxCkO1uLfV-73sreOlMDSXe681BnMlb_kgSL6sb0X-g1dC6lX0E44vd-IIuY1AgaSAY9G9ZCLHdOFmxPItDz_DkZRqEyzKaqwO-VDqRudUcJRFpSWONqgES4QIp3vsVVSH15G8jtIM6LF5IIc7rhTkUyl3nDdkaFF_2Afn8D7JJ--TOa3kPYPCxqXDnwNW5hNh/hls/index.m3u8
+http://37.49.229.191:8008/sunshine/PDEDgYXT72DMSdBZeBRgYdk0wy3ad3xeFKO8hTbeu097hTzbbjEUz7JmCoDEdk-6f4yTCOl2B0g6Jts0FLvVXiCwDZhm1ZHQ-fXLxDKj9R6oPIxvd-olhkpjsCRXChQjXnuxXFrRJ6UqZvkh_LB5VyM8tu0F5QAqg6xd4A2miRNSAzPCDXKTBpSJPPwrO9CxPGWeI0JH1asrslbwLhQ1HcJzvGouRt7XLhR3uNgeJ0pgPr1gKYXefG9AQ8RNBy6f/hls/index.m3u8
 #EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",History Channel
-http://109.205.187.47:8008/sunshine/SH0MTTvWRZeLFNXFGCy2P9Dh7VA_A_cod5n3EYIj8x2GPPCWOERDfCwWzGtRfcqz47qI2ZFra-QsI7igLgFas0Ras1zmzq8EMznDqqu-Q9Qo-5sGfvZt1KWkDO_15n4rzm3MMHQG2BuTBk72OjhGkMRsvZ7BA3rIx7KJhD6jZHUTLVHRgl2CdMPU8WFxTgNCfEBTze_OIrK6adG9Eq-bOfhW9NVVnF7KSGm3JBv1bYbukfAj9zh5-ltskcsLTIuX/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/AKneQ6B_4FyS7xstb4D7yMV_hVoFSx4je90eDKWLZjwTVMPYiAGoY5XwpxSO0Su3FFI23N8WRBwMH4jykT-z0tS2vas-YPuelmlKxS1PvBMgsGIBYyywvPKu7losgl3QUSyoIsDLmhfvgMOXOhf36Sz7r_pPE5EIfc6gp37Hc-Uapks1MbxwodyGgrzuIxf_8U4pidY9tvpAkrSDi0OczAY8M41JdVievm9aZTcA8MZSFGnfjdGx4xvwDwpmsEYk/hls/index.m3u8
+#EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat History
+http://185.244.37.56:8008/sunshine/I2H6zbWwP9CboJXiw4u_hZ_WBwvtj72vfbdy3i_EV0jW2InqFWk-yNdVAnEma4FVpx-fff_-AUooOlNOwUDDDe3r3prtVSlnLC24_0jynmV6_A_oyPdueNh8jtxI9IrsGnpANWjHRArjnXdz20UzuJx9tDqjd17aIxeniwvKYjjz9708BK5s13-icLazByVbutBTahcEbvU2gZYifeQiBDKVfcajdELbcmP5dIYup9wmUxTaw64sTH2pK5LNXfJk/hls/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Love Nature
-http://31.43.191.140:8008/sunshine/0ucKaADLxg0xpHoO0_UxtCgh6Je9moBZOaycvzYarJbYDRuvencD5tI4C7XMcgIykY1IiskJa3SheWs9nsmzxG8NVaHzQJniThbJR3sZ5onizHYhEnPSizoboYG4kSEaAPbf_6TGSNM9mqG4D7_VZWdeBR0XKHMTVpLP9RKvYsj-YjoFY1RL2xav2HjrjZxHy9L7Fbk9UqGPVNKvgIZOO7bHS5h8NRtWmKW00M9i3-fZydPTb1R9s4zr63pgbXIc/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/Iand7JpPXlcPI-hYk3a-D2WomVXKUfkY-oIrUoW0QPhcrTWdO6UbWjn0pdINEk1v4QaQC1NrU1JLtA14grKhhgEBhi6G7pfB377qsXwaJ14Pj3HBX55D62gtRRHhCyiKp1Dl0fDVSjrxhnigDhLRPYI0ekMXCbHv7zt92_eDwW97zLH4MYt8_E9CNK75nySd_BWGftuXEEgUpGCy0Eb8CIa7MSy-MiD3qQ6L73A8zkymg3JqKZtBMpH6wl6oABvr/hls/index.m3u8
+#EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Yaban TV
+http://31.43.191.140:8008/sunshine/ipUks2WuWbo9ZVEw2K7A6Fhju8KFc3WT9QgyV4XSHlzgL1jCGtwXtxk4lPacKbc3KaUenddPNmDy1ZgBC5EJr4wS2G4pdt6TH652Nyg_DiDYKBiVIRMkoL3C6Ex9fkv7x3g-cUClevtflzh9l2tfCMyeOaLeRiCOJeq9pQ-05zDKzylWZiaIFghraCdFF_adbUzSdDkBK-nRi704AtEb6EMgvLFC2_csARQbXe6Na_SdGAwUEwBPLKf0Ci56shEE/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN İz
-http://109.205.187.47:8008/sunshine/B3-RPPcTAUNQW4Gvmqp6XKlHkmbiGsI7CUJn2orvzTL28csMP7vqpBCyLmGzBIiSV9Qcg5qk2dqigX4xx2kf0KfpLnDzwkcC8rlQVuSBoYWWtpSrzm3exSDVRNXqDms0x5HSn5xQ5xGZDcgrO6Gr7kWPYvDAwY7D5qqD0bcpM67r_t3GMxEouLb--Mw8ZDZxAGLS9JsWdWbJCsecl2p6ret8iHz69Xf6NFUwLcSIzoKQn2ppLOHz5Vy0PAj0F6RK/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/yi3BZVooyHpeWHDGXKdcC3F4LuvNEtzRtqsArn2Q1gIngJfWuj8SgzqTLxLKdoPcBlElzvGTIR-_5jvswepvsr3W2emW8ZawqruJ3uhp2UwO4x7iulPA0tTEoKQ84OxB2kXeXfRZi_Lhs-WTCZsZ0hcybIPgwDogvhHcr7toFQgxqY2hpCn4Romogsm4ogH9l4uHYyqds4Q5ohPEIMMHzqniocePssX417uvZ5Pmaoxf9m_Bsi135vSk1UoaBvwo/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN Gurme
-http://109.205.187.47:8008/sunshine/TyfFFuurb6v8IVrjNEYgHZmVghpfd3YK2cSSUctZr5H3VmwEcmZCZbkYZhQ9RLWkGK415DHxRRMe9Cva9sEf85US4n3dfZUh-3ITUh39zVi0XmxRrztSfGjutyWjFtL60nF58D9RyP0GvapQwlKh5V2dEqyCrVmxoinw-UcX5lojvLTLX7B-Kl04YpVWRmVMgx3D1615QjuCh3megGyW6A_8U-AVGXkXiGh_-W7D9M0b9njJBsArIl_8hdfQI2RG/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/rEcySHoN48Vr9Sn-XxyRQ9unrOuphjim6i7sShMIiksBrsXBZMwZ0xuGID4viIndzwICPMtY2x9xQTxzUw4xig_F8klw9tiDGWQ5GngV72KydCIVzuWYYb8TY1nPr09rzrTbKmWpBK7xD0SlRQQju1D-DHkxzeQhNL6Gcf_m8gVLmI8sV-sGILAesoIlVOlH6-gJ0C1KIo7AgUT302o3Hr9rtvDfgnmdoX3f0lmtXY1lRcaFFKPbACQrDq6N-X3h/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YI-8ZSHFnqU0aeH8E9q1a97ssozRzW94WRlsUEEXhQRBDa7Ny4oiM-MkZx_EUt-o_ql87K3PEjnf3pdHvi2jt3e-UMnEEpF46IN90sLbYGu3jaDMMJwjpTLCjHt5fcEvb0gywh-vdG5B-wuBpvmVcpYnynS9wFlsGlaP7RN49iZnXpOrtzlM0HMhMT2yCEs7JH4iUDTV56RyJ6DGiNa92I7BkZxFfTZHvS8QNcaSkP0F9TWAgyAMvjHBLN-AV3lR/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UTXlfn_2OnhaTRXih7ki74Y83LXLKEDXQcEKFnld-GQ9C8NkpbdtyW_Qe0fXwk730tAYOTKhrFZOl6ReDsnrtGgQVHgtYMgsLyvjGlI59juVXsrsQ91SIBZNrBmpLWnDQB4yo3SZz45tcBZqBfrdjgaOF9t1L8uAuiIRN1z1GexLMZRUJ1r7q_2sAbe3YeQiC2NS_w3YUkuHs9UDerWFCycBc-BDb5294CjP3C1t6-BLw0lxHFaXRVFO2UHrYioM/hls/index.m3u8
+#EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Business",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Culture",KRT
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Entertainment",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Entertainment",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web
 #EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",NTV
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="CNN Turk" tvg-name="CNN Turk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",CNN Turk
 http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Habertürk TV
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A Haber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Haber Global
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Bloomberg HT
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
+#EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",24 TV
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TVNET
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="Flash Haber" tvg-name="Flash Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Flash Haber
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ekoturk" tvg-name="Ekoturk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Ekoturk
 https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 #EXTINF:-1 tvg-id="Lider Haber TV" tvg-name="Lider Haber TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Lider Haber TV
 http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
+#EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A Para
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
+#EXTINF:-1 tvg-id="Almahriah TV" tvg-name="Almahriah TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Almahriah TV
+https://starmenajo.com/hls/almahriah/index.m3u8
+#EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",AS TV
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="DHA" tvg-name="DHA" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",DHA
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 #EXTINF:-1 tvg-id="Finans Turk TV" tvg-name="Finans Turk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Finans Turk TV
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+#EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Guneydogu TV
+http://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Haber61 TV
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mekameleen TV" tvg-name="Mekameleen TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Mekameleen TV
@@ -2643,56 +2687,116 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TurkHaber TV
 http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A News
+https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=idH6_h1-qv7CNer_H0DSNw&e=1796608113
+#EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Kanal B
+https://tv.kanalb.tr/hls/kanalb/index.m3u8
 #EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Tele 1
-http://37.49.229.166:8008/sunshine/bRMqoo_P9x2Isciwe7ntsH7JhEJGVMFH5tHE1oNG51v9NGS7u7UibY2mVL5mAI69p-8cfh8ifXgqdpn125Bx2dbV9monNlHhyBhfqG78hRusz7IReuJqdpCgZatNHw7zfXRTA5TBOyipXzqMev1NyBYwePRLXdMgdYY7lyuCArsnOOeeKZ28sTmZvXf08X_YH9EnWXVZwTnxV816B1BfVO4i6LRQn4uD8B-zcDRUZTxE4GHN3EjZ26bfeWvh2Jo-/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/kOrpjRo7p4idqnJhVkkqAxfqLuwWRUaMWWYmrMVsUKICv2Z2Dkb1uhmYASn95StZJLSDhm-3Xc6jH6xONhqR8b2qtm_Zr1vf_dN5smX1joYNzgNuS2tziFHkMjBkO6YDMDvKDdKOiwja-xhIp1GM9lmzcTjDvajuSIKDNXAjrb7h-oltfb10fHUc7xjjcNh5jKlQHP5mrjzpM8ZDQ3gyJ_YzMPdd-WtbsFpeSiZKtstXknsckufd3sK3JYJy8O3K/hls/index.m3u8
+#EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Kral Pop TV
+https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Dream Turk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Türk
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Med Muzik
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Ask
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Damar
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Power Dance" tvg-name="Power Dance" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power Dance
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Power Love" tvg-name="Power Love" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power Love
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",PowerTurk Akustik
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",PowerTurk Slow
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",PowerTurk Taptaze
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Trace Urban
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",MTV Live
+http://117.55.202.236:8008/sunshine/VqAGz7jhv53EvUEDKqb8C19IlTuTxhh_8-vmCWm8pbWojQNT0EjiSQFXyNiZIFG956NgeE7QP2eTrGTChz6nun_dOL4Hw1mMz-VrGAZFP_aa6ot7-7V2TxHUonUrE_HpHOU5N3biv9L35ycMNO6K08fjWOKmAqR0xU6SSKh6UFkKxXcTObq-ZW_YjJN8zNerxIbqki_96uWjhF6i7uSkZSJPghu3o2nJgDyQifFjy8Mtf-8WY9rDLimsFxEql22q/hls/index.m3u8
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor
+https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor Yildiz
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",A Spor
 https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
 #EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",HT Spor
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",FB TV
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Ekol Sports
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
+#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TJK TV
+https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="Türkmen Spor" tvg-name="Türkmen Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Türkmen Spor
 http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
+#EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Trace Sport Stars
+https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/skw0XV9_uXP5pNb6SC8R_mtX0IEMyBBejd7PDZaAWQEMYn4NnWLJrSEcF8EKTV5Pk4ml862FHO0eajyR_uHS0dgl6DywJnmlFgUYM-X4K1KtP4ni3HOx2cnagp116DFdJFE5IFwuFfpmXboYNvQw1aAdLLXaPTzzBvNXlaITGHVI-wFo6kFhX9OFjca5XtoO7d2VDoPW3Vh_Vx2sMKorcIT6SzrMMUPAm0Mu7DXl_5BMspmx8k9EkMJRDseQldcu/hls/index.m3u8
+http://117.55.202.231:8008/sunshine/3jB70jECsYUD03xsvTDH5afuZycL444V8IZ-9iEY_7uUCfjHX2LqqZT0XlqIhXT4jkDP1KWfnTZN4y6aExhauvbEjLGSdUjGANvXTmXA0cvOoWVs5ORZd3f9It1gbTVrtjvfok3hBi0G7YjVeyCWlDzllvG_jypyiKLv7yzFCJbtWUFCDbvfBonhpzKjpnyrTj2c_Fi4sLQ3r3Ez77kimNinCWLNYWZ0tqvCMpr_ldCRCLLVtmOZWREhbTtpzPoL/hls/index.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 2
+http://109.205.187.47:8008/sunshine/PoyGn72gsn5eHTLlw4JJy-SJRo7lm85BN9LWu6xiJCXG78bWtRrkcg8JE_BmpFrx1mFiDnFtZRztQy6nYnM_nlcvdp3KgALyuRnN3jglo_iSGXcKoyU32qdkmL99AaOl_pY1O5bXEAB_ED-B4DEnTTjV5MB75cmPe5Z0YZemi8Xy3hIVQygO7VfyWIXCuOj1g9M6vjCEqRhx2lLV-ZvC-v6rVjJqDBWMvB9GNobykWl-QYaqwuVugwYVTA29-sFE/hls/index.m3u8
+#EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",İdman TV
+http://31.43.191.165:8008/sunshine/Uy-cr_Yz-4dN4y8sZsH5Zz4kL2cDjAO2KlL4KRwcUsiAGXDG0rRDb7jqfOiRTDVqH-I8mm44KUraunjHR9JOBbipUMg1wpM7NJfdlkE-ecSf57ZZCJWw3cwtk0KdOdMBvlWmLoOjPRc1JTYazcXTaDKAz5cCQnQ2Q3QClNUGSlxljyAC8zA8FY6gM7C56Pdt6hBM8zBxT8IEivT73Qk4C5KBEnhixGhSiotZFyNc15XlCwyDQ1WVvt2WlhZSTABp/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 1
+http://117.55.202.236:8008/sunshine/v6XvGn5VmBkF_Z_dpeIog_y1beE5UoRBnKj_ecLlo1EXnPCEqEpG1RR16WnVBQqwQSS-MNEOPKF8rfi8mbC77qnxg6N0YQ6UFEfJdSvrGMM1TsvHHrD6bAv0kDUr0eUIivihyn2rKdr2mraj5QH_c4Hh8Koy2FkAN7soh3CHsL8t9hgBqbxWiFwLMKtFk24SwTdcL9UTcUyVMHirhO49jMrUF5VDFmyJkZW5CpOCOLZrlIbUVakYJahujh1a1S98/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 2
-http://31.43.191.140:8008/sunshine/Jrhs8Vh5DrYNPTmw7kh6MGUFljT5T87TXQVp6R_d70EZeZGmek3EidtEbSHFRNd5ISjonuWLUTcVIHUFx2lNu0bG8yOxeZhbAP48pqparqEJrbl1ibGY8iyirU86JrnwvouW_oitlWCJlZi2XgDZvrmGWJE8n-sGmSknsrkdHrInnT-g_pZ1Qe6uC-UFCfCQIJqBs7cAfP3aNhe8A3MzkjRgY3QAgGhs2hm8-nuqN2F09J014zwPJstryFZcEGMb/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/1lMgi-Gt2M6zoMbMUI25eIE_pQsbptXYIDO41hpQcVmCYbYq5OCl1_aqIEnqIpLKbKOvPrPrmeCiDF0Dnd3VVNZSYRFG9QGjZlYuCsJFwc-L6L_H18TbQVu9vnijlZ44UDGb7UHmFPumJ2BpMyty7kDgH9LPmWdkj6wYKxYZV6DE-E09MTZJt7CqmXZyIRAYefgzgPza1d__VJcCDzook8VnRYid2LiioL2tx0QSfOytxqUQh2FIk4UFpQmgc0Lj/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 3
+http://31.43.191.140:8008/sunshine/RjlJdaOyHl-mSjjphmkbE5w9VkLFDSb9bgeZIwFfsgmx56cu27dZkzxuO1H9Fci_pDj9o65wLWbplEUbXJ5h5V8tECe_6gjfa1BQzzwC3kJ3mY4urKK8X3FRbfaw2-FPQKNwbymlG3JC6armijVebVOSUeTfa9Cvv0NSCduXtB4yDoUbmOX07w3IRaUoZxbU3llT_JBzn4Hsw2U_MxZmrImZulN1b7o5AJa6DpfbScD5Ybdus4XT4tol1zXGLuM_/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 4
-http://185.244.37.56:8008/sunshine/OxyLBDngpwzSfPmtrlZ8qWan49kHSXLyZ97x0CABn0RTJ3b2Xb1-FiApdXeYZoCvgejsQD59XhxZ6PzM0twkvYcG9eZk7xLE1MIqBQGmhU2F3m0sum1lEZx65bHiqGnyJlo5FrwA1X28WJBH_6CU9t-d2uK70hr1nO7dWOJQwWDwlbY3tu5BG_2ek3RxJiLEhXJMfGOLNepwFM7nkcMuVpcfxbJsha2JfHmyfpm3h6oQdAlKnIHSvGB8UVvjAHyb/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/lSk_9Ib9nKt9XW2rgV2nfUJHMJv0jVmyDqhXxtJa-FpwnJHU1CFRe021OKntE9T_is94iisufV3_iIhUMWqyxLM3NVu5YpApAR8xClbr9S6BxctXygxg1cFpOlfUd-7DC_5nSSpj2aC0Dv9AwXWEa0Su16TItiyVmDU5iPOBI9U0ohcyA6LrEu97tBfjqK8dG6fuTBghFxjgBWCBO647AWZoylUw7KQfxPqkrVR4jGPo1YDa5u_mzCb2pzlQDYG8/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 5
-http://37.49.225.50:8008/sunshine/xEx3BZUtndYlO0NzwquLWU5JncaMvUgc54vEgX3lHUte9QmpqMAO9QWprTJsiCc-9BAso_cw7onYH1iUNF-sGF3r53frZOjtcCjqzBBEKzI3GzpBHBPkJCVoe3jSr7SaliNDmSRo1aEI-tROqxwf8GlHDQm8iI17yWgSX4ljZHhYoAuyA9hFDPUNQnJhYA5SXF1Pwkc0kYIk8R5gxkROAurrgrjq0LerWPmiUuBi8jwWdooeXd2355L23QCjS5eb/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/d3ZoE48xItlyxjPcVVllcw-eKmLMCPOXXhVV2bExNS_ENyFBZDs4Bq0YA8bO2BNh5JtT69Wnq3T_IrnAL1ywheLHiX1mXQc40-WYWf2ACtFrbG8L0cRd7dn7OQOOWkkV73hmBgRVWhjdoVl763rjDONRCNSAc5brdrme3_1Ghb_oSyyhUGHFq7KqUcP6QDEBPxRWKDdjDPMQHI-jZ0U60RbraNNhtxH-ELyP1kCdJ01T7N_c35a7j74vCS8XhMB6/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 1
-http://37.49.225.50:8008/sunshine/jhPP37UEVdBrtuDCdO33kc0itFZh1oced9naPJnuQejfIMmN-NkyUc2uZhm4Gq9wEnUVDaNRu43mmVlDhHZqST60QXpAlfgQvkzo3tUpOG0NEc5ysLgD_CXZG8HOgFUD830B-QDt5ZUanVK5-bzHPXJPImGvbNaCM4wCl9Jf-ExcieagcIkoI0xpe_o6YY18tJ56tWvSoYpXKn7xxh2_-rlHBtgQbVsMY1LPJVZnuHv-4OGzd_-ZJ1_wsU8A8jy-/hls/index.m3u8
+http://37.49.225.50:8008/sunshine/vvyFMh_mSUdalgm8sSljC4uDMvKKFatBX4-wM3pcF7O-GGw1lUrWVkEac2ArbskP42NjIEEI5kObw_Cy7hAJ9WXQ3AQ43rdioAwgfOV7QNwNgJgBzKgvlXuS96o7k8KXSxw2KXRY1npjI1AkAINzXYJC-0nvYw464JLJAu6yaofD2H2VJDaG4KJ_yjcwQJ9IPn74v-h2pMlL3_6haTW7SxdAVqjvFZcTvTPa3aCXfKZF7DurXA0_NQ_zGMfjAqFk/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 2
-http://109.205.187.47:8008/sunshine/o87vm35J9IYEJmXhmTL6IpcbRZsoeJToZPvuZOABiKORE58DcE_HbQt_WF3SK7GvgrOIEjOrnWvdvvdpJJMW8uhlBBu8LvqdXAFtC8WqLb5Xt5IkJLaoRPl5TQF0kuFKwchnBGpcnMSRdKZuVtbRILpIJk_TthODU-AaUecTKgHoxh4vCSDtpVmlPFCA5YlI-jxfj950heJwngOZ6b98EtBWGFgwtmE8MbCsqPB_2oXYBeVpfy8_p4SUUDyseRaO/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/w71IBwdzS-Uj8YWA1P0R7yszLZTUIZkLCqtY1gkJcsKzsGeJMMm2vRS2URro3veoUlN2WoIUnQPLRXw0qY5bTmLr88AJH2r74NTea5izNZpijqGPfhPffLqbO-9BqL0FzGZKNE97_kypubLnJ3XYQtb5asZlAFJ6cs4Vw0U5EDta_icNx1ZITC4YSnWrSfQ50mZGXDoKWYpcun-CPRZb1vuvNWKePmDEq3wKP71-4S9s8DkOXiLXU75o8w1M44h5/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 1
-http://37.49.229.166:8008/sunshine/krUCNqKcK4bSqj-uBMNmVvD4dMJ0Kx-FXgOz9l-bx354TnLiyyNYFgptVdvuI5sShtx8Bs1UFRb1PYuSgSv1Vgd-1WSkEL9e_t7ne8lGcHyJ1N-2mkJKz3ntEq3ZJ91qcPMb_8rZzrul4Y_RvL5raT8qd93wheiaHWsBwB2btMEOu6pLm5RPcgIpwEp-hc2k6CIcdw6SUeauPvAnpb7KqdpsWLa4b3O92wBjjI10QRai-80SIKa9-wr4o2n9QcYZ/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/nFyuivyjvnEKk1DoL6Ye74TlIeocoAflF-dCSgrX7kuNZZt4dEKZSltG3tnXBLW_g33G9gogM5Ievn-J__4cycXe36Gpj-4gMGVDDPvnizyZ7CQ-zRrngVDM_jh9J-M3C9t-ALhd32APtuNbD-9ikbljXGoJD60bhqQaOJid1NMlXXmfLojOU9Rhdv0pzUSlG-2DfIqPxa2-VDZX8VbJgziZfWSTEBpbcxYOCXUPTQQ_h2BhtYPgDYUoKj7muiOQ/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 2
+http://185.156.74.195:8008/sunshine/aP9Zfwu5C1uDQ3eJJKaaeBhylMIJID5FIAPxqHvwx4XXhWkIy7wIecIfgcAkQJWs08GrGdaZ58D7YHdhZHG0vbe3-3GU6ENE-WJZONCi6rTjSmcP590a0ZoY12lEmNvyV4xu--Ot5-VYiODcE5RKzk327usWOcn5hEwVYFNJrjW5NFnsIAt7zTXBUrataJ1ORyN6GvcJSAapuwn36cQO-HSzBvyuHds8VaDkOUDUicGbmIZeP-Fhp_XWb_PxWdLp/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 3
+http://37.49.229.166:8008/sunshine/ioeZUsYe_BEucYvHbbcr7ZdNG2hK7zThODWSr0N8LiRdpDIpUyiGdrtsTTcpONQxT0lt9ULFuD4QVqk3K3GcKhByih6dZcbyq7agkLxQ3-SQxbS7lRLAU010Vs9eNPtZJpGkWhVdAlRP57_TOvrS-_PaN4Zz-vOWgyKJaZgrqCqPYF7N37tIoRRGazyDbRZ5C_k5D0ZGqIkf-3kaUU1Rfhln4c4Y5k4nGOJEu9CR4i8atKtA3NbFO4wq-otjCG6T/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor
+http://117.55.202.231:8008/sunshine/oeXE1SREyqsh_sEIaKhglb5SNro0E4uWsWyF00zs1gSrbfjylgTLr3JmUTMycGoygrLlpf7U4_aj0TumvfNre9jbQUNUA84MDH75F54VBFnXz8irKPOyYgontYcMPu0GfP9Grvh-O2bafnMmWmQRju23sQhSRUxhQntkRzSNedQ6nJY8hpj7EpUl_79hOOtc8rjT6YrT2cVexie9YstoanPkmfs7Xk2XzNc6uGJWdjNAcnl2jTAWFuT3RBgPjWHB/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor 1
-http://185.156.74.190:8008/sunshine/DqDa-bRiIQ94eR0T3DFcUEA-fLrAGnKI_bQ1kwQykmH3CgdWkvEowLE0f8Zv2b-L9zodA6QRRRpUDuesYra2Fa6jIUYiDWx8fXnj2KQmRxI8T9rLW-_lX2RZ6e1RaXMQCE4Zg0FZ4jDRm89NVRhCXCimWGUXGl9he2ClJvk43JGL5fJ-Pao6VVHpGDCFVaKYByY9WNIMBbIgp67zsE_KfzmPv_kjum3WPUg9Ke8P5LIbI5FTy_TG-H4l7pjfV9GT/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AzQ9gmW1ranfoVMFGb2O56Resaz_4XcL_nWOacxwj7Z2_Tr52mNEl99cgIugNvpgdRVlkxVw74e8EKEea_NUYADzF6l-sAWV2tyjoK5HoVEMwJK-M3JoTs9zj39Fidla643HqludZILr2SsCf4pOQdmKrEoVbt1kXipk-QHMGMwvyvYms_O5xaJaAlb04_fiPZIfaUu6QGmWZgovFrSEBpbIZZVMCJB-RpaBNs_3-zR0k_ZAaFoDlO0YG54FtnzX/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 1
-http://31.43.191.168:8008/sunshine/4wxOvOeSviaUu4EGvSVybkyQnhOxmusOwocpGePQd311sEHWkGr91mqQpY4NOKoy-iWxlTITdWecAJ7QZ_oyl7tp9b7zPkhiOj8JRBWNfaB6zJ5M8ilGEKBg7JW8ltnIXSiY0vHKLwhjBgEst61UthoQ-41LjbdyR_G1v-yL2nSvRSlgF0P_Ilerw6AH29eW4dMlcpfSMkrf59YCZGtJudeq8q_QjFt956SiScm4E2YjPsn7NE7KvH7Pg2Y1Elm_/hls/index.m3u8
+http://31.43.191.168:8008/sunshine/luvV3kUpfWlLZw7cYah2cjtiqX_dkRbMrY30wWkJtn11OCJBRKUibBt-T_zOzjIvczdu6ZdEs_EbPfKHF1fZW2tpgwnk1xegVynJIZ7AC0HdXONwxVmq0q2TqjokkFd7cdeHj68bFmeqEbltIBuLaoEtFgfZitM-zrEwgv4hEeZ0rNb0PehVpIaVbE2qD9S4zZdciWeqjeg0N1NWZ9cwflrXXpA7vprkuARMMgxC2mmCGc_TPX0wTboJFBpiUHtC/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 2
-http://117.55.202.231:8008/sunshine/YoWSyQQ48lvqLSj3XI2-2WSYX_uwnwNXhuIvudXn3COF6vl1TRZlxFLwNrhEkzu4ggnH9kvSKDt_20Bziym8Fa_CI4PrMXDSBuiHrpOC6Cqu3AtynuwgHZWrZILK7oB2nCf4vbU58QMHsA5RuPnc5S-yxU21F4U7mcvufW4_p7NWnzPVkNHp1HKvRGUeqeHbOKBrBII5vJV3cPCFQpyPmKLvwfxokYVhmbAZoftpQnjPsko4S8npvzmTWaWGA9Oy/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/9fZnh7ekJ5N6SWqNWcXfGN73un72vit0uL5bRBKAlyhqbVDdvJiXgGnWh3RfOepVOL55y6QNaCQp_jcZkIwO2Kcs2Dle-7-EYhvBOs1LDe191sk_DZa-VeCe84x05QozJiMfNISFD-aL150lBcmp5IVv02PRyTCJxLDMiVRQk8rMX_xW2cOVu2pRVJQajMFWmDJSL-MWmqI-aRZgyiuicXBE1l1KlCrvRfu099e2J-niIHpcPOKpy2dSg2LQQahQ/hls/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 1
+http://31.43.191.165:8008/sunshine/5CkXLkcP_KfHNX9sAbE82L9GzH97jk8vmqCtg0yDpOMb5Yr0jO-2AAIUodUnvMytBo8a4__Pcl0v1snEtkuMpeRgjeCQr6cRRctAafVQ00LF7gpi5N74ICTJ1w5w8D6e7Z0mCCJRHi6ewiL7oL6DpoASk9ujwwz3vOkK4QGmF_EUDcZnLY5cQTrUjEeUCPQCaGRyyt75uhrCAfBKbBwy6uqjDPnKvwfpMZbJ6HVEPAOIO1mTpp7jol0GNXOEAiVV/hls/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 2
+http://31.43.191.140:8008/sunshine/iBN3yeAn7W6FSTNTTCS3WxRJSaSE1b7_6s_d16R8M-w2Ir-C6Xypo2enWmy9GjbUf_HssV-miuEHGyTx5bRFAlL_P869vdK_7PYHxMJ8j_knkq1GtaMWcKe27iqtUBflImv63Mcfv6ycB8tCRc6fzJpFldz8YgyehNJ9aHs7s9dPXw1EnzYteDSWufM4dNCuL-IbHB6EAISjjw9bxi8u8IaRk2oxJYQPGHA_GWSjWPq8HUNVmRnrMhQuxMyI9krT/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Show TV
+https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web&ce=3
+#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
 #EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8,5
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Teve2
@@ -2701,10 +2805,16 @@ https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",360
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TV4" tvg-name="TV4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV5
+https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
 #EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV Den
 https://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-id="TV264" tvg-name="TV264" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV264
@@ -2713,8 +2823,20 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee2
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Sercem TV
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",YOL TV
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="4U TV" tvg-name="4U TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",4U TV
+https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TYT Türk" tvg-name="TYT Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TYT Türk
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
+#EXTINF:-1 tvg-id="Kanal Avrupa" tvg-name="Kanal Avrupa" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Kanal Avrupa
+http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
+#EXTINF:-1 tvg-id="Aksu TV" tvg-name="Aksu TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Aksu TV
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Altas TV
+http://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Aras TV
@@ -2723,8 +2845,12 @@ http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Benguturk TV" tvg-name="Benguturk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Benguturk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-id="Cay TV (1080i)" tvg-name="Cay TV (1080i)" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Cay TV (1080i)
 http://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Deniz Postasi TV
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 tvg-id="Elsharq TV" tvg-name="Elsharq TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Elsharq TV
@@ -2737,12 +2863,22 @@ https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="minikaGO" tvg-name="minikaGO" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minikaGO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+#EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",BabyTV Turkiye
+http://37.49.225.50:8008/sunshine/Hz-H8InfZjHgC45uGqIP9Ngv6lSG4Y1jOZCPQ46VCU6IzUrKpXfZna0wOhWwl8O34lG6LsXFBUXwNClcrh6eONT2SvxOMRLJfxzSBpUqPoNbng0ZP_ayN2dasspah4lNtfRs80fLfWtGD8U_lQIc4bzyPemQofY7ISRztDjGzPDXgIS_NJBC77S1Feql6F-Q1cjhyKp71A50xScmCbPsoAgkn68RUAnB55I5Gk2j8b3jnnEziEZGRf1gHB7f04_s/hls/index.m3u8
+#EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Diyanet Çocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Cartoonito
-http://138.226.249.33:8008/sunshine/RenW-Ie13RMEHzikJ8cOVpZJPGMn7SWdp1TpSxT63JtQD4ML4lO24ixIB3IkQQZL0QMxK7m4RZX-CWAQaNPHIzKtiSow6iBp8sZC6lp4vMa44t6AjLq1CpSnMDePM4uqC5JZD6I2cxNIKblACifau2WKolPvbA3vhTfwWWmR5NPa6vKwt27yBvmzDG4mZ5onIayM5i66YpWgSBZVazlM2eLPV9T-6jEecM9DbIQZDmwDDDHMnFWvcN8L012ZWgr8/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/F1_wzvUSK0gN9VzHLthU7on6aboYvxpu8fVuIPOHKW-MzQ0KuPsGUglw5MwuFTyHrvhQKXEp78WKDqDwo1n9JuD4_DMSnpTggX159MSofmYkCJCGBITibOx-9dleUUoC8Qm-N2vizg17b7FinRdajHBRitJcYpCoE8TnOYlnmI5VTnXfTOjMQro1EtK5dXM7rZlmPNmkVh8HJxE8at00QTR13l9SH0ipLUlPUmCqLF6LIygLhKtNc9vNYsXTsAd5/hls/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Nickelodeon
+http://37.49.225.50:8008/sunshine/EovZn1L0N9of6FKybEyRbWw0V9qWmN1wa_a2oD9Yjpbgx6J3iFUbZrs_DLZJzgMWvco64BxoxeItK8xmYA9IB5n06sLVIek_mySSK9Rh2th-hkM-DS4qmWiKgjhynhugwCBt77OTPIUR4yj1rm6rRFhZhGjGoAtSq6Lm9Geu_dzhk_vnRP3izfR8pT2YXPLiq1-wovccb6Af5CEcW8deRpIHOO_lTC7Gu0GHrx4wsfXc68Jakv56pSPk9Kz_ByPF/hls/index.m3u8
 #EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Da Vinci
-http://117.55.202.236:8008/sunshine/Na0bbcPA4-1Hpzbp9XGVTZ9bgtqU1WYIySqWGQ8lqZXTHqBoBjnXiVRfINQhorQbtCW29Hyq-qUy9kltsSL8wF_jG_27d54dJWRSe6eARw_iTCYCBk0f1W9RUvEO5OvbVogR57fDrIfPfIoiEnaj5r-rVdGDG164gcYIegr2LEt1zBlHJMukdhUzK7cJ_5V5tE-wax7jiOvhAE97yOsoqYVf6YifRYxm3CKcwgzLKCVA1jdGMuxvCvUUWgpDHs72/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/H6QZyvtR8N4kajHjJT8GpznDUOyUgUFPulyXIttngeJu0weeGgayf3VQ4wyIjSKxQU0I5-FLiM7Ud3cZFmgiWtoKbjs1w0FVsUZhJJYBtrJqv8jxgOlQcjcNHXTdspMlUXPoEmjE8Yzp6290mbspaHYW4DANuBj4B_vWlVYP53lB49bwNsUsgjFyuNjH3CjoPQhq-iKatoDK-GfmEe-y6zU8cfwbqp60dkI7hd1sLWXQrQEgwXZSwmbwAL9cx_s6/hls/index.m3u8
 #EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Çocuk Smart
-http://37.49.229.166:8008/sunshine/aDtbDkErbQA9UBMWcJ5dEZXaQR71mLeh3xopF-SgNZwe3QSIxOkyfwwM26mbq8iHjc8NFmizJmbRhiblNFlLSyBLXzJLJRz-cGOJ6MdUu6E5pylwPnGpUNZahs_Y1t1MLvTe8QM86zXC-WQXdLa3ISzZ_45u6_6hPDigu_U-p1sq3JTNIuLPkVDkSaWulJVSgY1x-5quVcn0fwz2WeKlwQ_l5BJTaZ3-YuJZgXlzA6SsdZABz0UVuDeCZQi1U8XL/hls/index.m3u8
+http://31.43.191.168:8008/sunshine/APrS5M6VvvgR30zgp56A5sxGzwGO02aZJWjcuQOJWa4GmIGuZ8TO58tKgLxnud8UCUBQkEZUMYrLa1A58K5fUCdUVmPxdfr78bnTeDGtw3OwNVdNp3JKoRqd-naOdjUSND8qypetiVcSiBNwriKdrCXBQ8h-_JXXbBhLHgDNA7JeKUDFrVPDhgzL-bb5F4ywMHgICF-NtRuEpiQ8MGNFIqFZNdhbA0vjMHXCIJ4EH30k4QnmCjOjGzzqbP36p3WQ/hls/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Genclerbirligi Vs Eyupspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Genclerbirligi Vs Eyupspor
 https://beyazelma78.com/api/embed?u=L_deNmN0Q6jNzc_lVJl4reBNpKsAV5CkBBf5pb3Gzg_0eRJrsN3wFNUvjBuqQpLDZbl51CjhV4ciy1AtzSeYtyaqlumLie9uLDYHCutYC-g
 #EXTINF:-1 tvg-id="" tvg-name="Besiktas Vs Samsunspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Besiktas Vs Samsunspor
@@ -2761,10 +2897,10 @@ https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBw
 https://beyazelma78.com/api/embed?u=LXwG7K1ktjLF4gKEhyWEg5AQrW37oN2IahDew3iyQfcw8x5U2MghVBgw0iqrwT2mwgjbmb7dZho-k57uCWUKtY6ZLvey0_4sXTFy2_vh-6RfDEDc
 #EXTINF:-1 tvg-id="" tvg-name="River Plate Vs Independiente" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",River Plate Vs Independiente
 https://beyazelma78.com/api/embed?u=6O5KHz5dcyiUxLJoQQPjef4uxoX7HrJxa6EIQR4BKtz8FguNkcrTlYJ023ZP9os863BGXmbht6unFwyqCyvnAlUBroW-4o89JRwEiBvQ
-#EXTINF:-1 tvg-id="" tvg-name="Denizli Idmanyurdu Gureller Vs Balikesirspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Denizli Idmanyurdu Gureller Vs Balikesirspor
-https://beyazelma78.com/api/embed?u=YTNG2TRWQAA4vKKqCIl4sT7V1ZL6VQJDJpPokvTgq-5bms1bf0qdbrzg_VKhfJ6qJx6a33gyBbIqlJ932cf25jeg9rg_en4r_psStA5GQiM
 #EXTINF:-1 tvg-id="" tvg-name="Karsiyaka Vs Eskisehirspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Karsiyaka Vs Eskisehirspor
 https://beyazelma78.com/api/embed?u=x94gTzBzEkNt6ViJ7A7zwjRdEAnSMmzrswR4ZHSnQVCPykmR-A_pFHCjAEgLnbhfIfG9kbN9Loq714T4_9Djdnm7KsXW5VaydY8mNu8w3tc
+#EXTINF:-1 tvg-id="" tvg-name="Erzincanspor Vs Ankaragucu" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Erzincanspor Vs Ankaragucu
+https://beyazelma78.com/api/embed?u=YTNG2TRWQAA4vKKqCIl4sT7V1ZL6VQJDJpPokvTgq-5bms1bf0qdbrzg_VKhfJ6qJx6a33gyBbIqlJ932cf25jeg9rg_en4r_psStA5GQiM
 #EXTINF:-1 tvg-id="" tvg-name="Crewe Vs Plymouth" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Crewe Vs Plymouth
 https://beyazelma78.com/api/embed?u=-mNONECaWRVwSuNsIQz4KX4VWam7ZpwiPnQuhYcAB2oc5MDDA3hKag1SIMUmbUdeQ8IRgZyLSIn4uXfm8Knu03VX2ins90mP1iYr08Y
 #EXTINF:-1 tvg-id="" tvg-name="Bein Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Bein Sports 4
@@ -2823,2391 +2959,2391 @@ https://beyazelma78.com/api/embed?u=ynG7hiEaBgMBX5NwNA5jBH4Xj3GIB_hIDggsnSKw5yVw
 https://beyazelma78.com/api/embed?u=ttYtAFTyqPDelhtBnGUnJBSZWDp328hbJarbsr4BwP-zRyfOIoy0TrknDYUWssKG_f2kdt7LAlJBkEnrL6ErWOVcXf2rfA
 #EXTINF:-1 tvg-id="" tvg-name="Dazn" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Dazn
 https://beyazelma78.com/api/embed?u=eEv4_Ht_LAdKT4NA6VvW0BGpw0Mo05pGTazc4lNVc_M5fkYGv4PvvoohobdtBKMfMPJ0Jld78DdXuItfJTa2FxS8Jhn0xErqCw
-#EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor 1
+#EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 1
 https://iptv.zlive.st/live/bein-turkey-1.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor 2
+#EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 2
 https://iptv.zlive.st/live/bein-turkey-2.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor 3" tvg-name="🟣 Mor Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor 3
+#EXTINF:-1 tvg-id="🟣 Mor Spor 3" tvg-name="🟣 Mor Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 3
 https://andro.evrenesoglu219.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor 4" tvg-name="🟣 Mor Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor 4
+#EXTINF:-1 tvg-id="🟣 Mor Spor 4" tvg-name="🟣 Mor Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 4
 https://andro.evrenesoglu219.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor 5" tvg-name="🟣 Mor Spor 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor 5
+#EXTINF:-1 tvg-id="🟣 Mor Spor 5" tvg-name="🟣 Mor Spor 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 5
 https://andro.evrenesoglu219.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor Max 1" tvg-name="🟣 Mor Spor Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor Max 1
+#EXTINF:-1 tvg-id="🟣 Mor Spor Max 1" tvg-name="🟣 Mor Spor Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor Max 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor Max 2" tvg-name="🟣 Mor Spor Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor Max 2
+#EXTINF:-1 tvg-id="🟣 Mor Spor Max 2" tvg-name="🟣 Mor Spor Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor Max 2
 https://andro.evrenesoglu219.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-id="🟣 Mor Spor Haber" tvg-name="🟣 Mor Spor Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟣 Mor Spor Haber
+#EXTINF:-1 tvg-id="🟣 Mor Spor Haber" tvg-name="🟣 Mor Spor Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor Haber
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukbeinsportshaber/playlist.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor" tvg-name="🟢 Yeşil Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor" tvg-name="🟢 Yeşil Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 1" tvg-name="🟢 Yeşil Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 1
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 1" tvg-name="🟢 Yeşil Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb1.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 2" tvg-name="🟢 Yeşil Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 2
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 2" tvg-name="🟢 Yeşil Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 2
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb2.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 3" tvg-name="🟢 Yeşil Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 3
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 3" tvg-name="🟢 Yeşil Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 3
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb3.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 4" tvg-name="🟢 Yeşil Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 4
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 4" tvg-name="🟢 Yeşil Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 4
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb4.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 5" tvg-name="🟢 Yeşil Spor 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 5
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 5" tvg-name="🟢 Yeşil Spor 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 5
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb5.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 6" tvg-name="🟢 Yeşil Spor 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 6
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 6" tvg-name="🟢 Yeşil Spor 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 6
 https://andro.evrenesoglu219.click/checklist/androstreamlivetb6.m3u8
-#EXTINF:-1 tvg-id="🟢 Yeşil Spor 7" tvg-name="🟢 Yeşil Spor 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟢 Yeşil Spor 7
+#EXTINF:-1 tvg-id="🟢 Yeşil Spor 7" tvg-name="🟢 Yeşil Spor 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟢 Yeşil Spor 7
 https://kl9mr2vxw7nq5py1sh4tj3gb6.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="🟠 Turuncu Spor" tvg-name="🟠 Turuncu Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟠 Turuncu Spor
+#EXTINF:-1 tvg-id="🟠 Turuncu Spor" tvg-name="🟠 Turuncu Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟠 Turuncu Spor
 https://andro.evrenesoglu219.click/checklist/androstreamlivets.m3u8
-#EXTINF:-1 tvg-id="🟠 Turuncu Spor 2" tvg-name="🟠 Turuncu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟠 Turuncu Spor 2
+#EXTINF:-1 tvg-id="🟠 Turuncu Spor 2" tvg-name="🟠 Turuncu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟠 Turuncu Spor 2
 https://andro.evrenesoglu219.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-id="🟠 Turuncu Spor 3" tvg-name="🟠 Turuncu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟠 Turuncu Spor 3
+#EXTINF:-1 tvg-id="🟠 Turuncu Spor 3" tvg-name="🟠 Turuncu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟠 Turuncu Spor 3
 https://andro.evrenesoglu219.click/checklist/androstreamlivets3.m3u8
-#EXTINF:-1 tvg-id="🟠 Turuncu Spor 4" tvg-name="🟠 Turuncu Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟠 Turuncu Spor 4
+#EXTINF:-1 tvg-id="🟠 Turuncu Spor 4" tvg-name="🟠 Turuncu Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟠 Turuncu Spor 4
 https://andro.evrenesoglu219.click/checklist/androstreamlivets4.m3u8
-#EXTINF:-1 tvg-id="🟡 Sarı Spor 1" tvg-name="🟡 Sarı Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟡 Sarı Spor 1
+#EXTINF:-1 tvg-id="🟡 Sarı Spor 1" tvg-name="🟡 Sarı Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 1
 https://g1b.d72577a9dd0ec74.cfd/ex1/mono.m3u8
-#EXTINF:-1 tvg-id="🟡 Sarı Spor 2" tvg-name="🟡 Sarı Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟡 Sarı Spor 2
+#EXTINF:-1 tvg-id="🟡 Sarı Spor 2" tvg-name="🟡 Sarı Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 2
 https://e.lavali.cyou/hls/913394/index.m3u8?t=OTEzMzk0fDE3OTYyMDQzNDJ8fHx8NWVjZGQ1NTk.7xPGv59_VaXIWZu6WhrdYkrPDX9MHNXJEWT4N788wmw
-#EXTINF:-1 tvg-id="🟡 Sarı Spor 3" tvg-name="🟡 Sarı Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟡 Sarı Spor 3
+#EXTINF:-1 tvg-id="🟡 Sarı Spor 3" tvg-name="🟡 Sarı Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 3
 https://raw.githubusercontent.com/Playtvapp/Playdeneme/main/channels/Exxen_HD.m3u8
-#EXTINF:-1 tvg-id="🟡 Sarı Spor 7" tvg-name="🟡 Sarı Spor 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🟡 Sarı Spor 7
+#EXTINF:-1 tvg-id="🟡 Sarı Spor 7" tvg-name="🟡 Sarı Spor 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 7
 https://e.lavali.cyou/hls/913396/index.m3u8?t=OTEzMzk2fDE3OTYyMDQzNjB8fHx8NWVjZGQ1NTk.lVgUxfVHWxcMMqSOQaUojYmnE5jrQVQsWjnmPeM2LGg
-#EXTINF:-1 tvg-id="🔵 Mavi Spor 1" tvg-name="🔵 Mavi Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🔵 Mavi Spor 1
+#EXTINF:-1 tvg-id="🔵 Mavi Spor 1" tvg-name="🔵 Mavi Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🔵 Mavi Spor 1
 https://g1b.d72577a9dd0ec74.cfd/ss/mono.m3u8
-#EXTINF:-1 tvg-id="🔵 Mavi Spor 2" tvg-name="🔵 Mavi Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🔵 Mavi Spor 2
+#EXTINF:-1 tvg-id="🔵 Mavi Spor 2" tvg-name="🔵 Mavi Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🔵 Mavi Spor 2
 https://andro.evrenesoglu219.click/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 tvg-id="🔵 Mavi Spor Plus 1" tvg-name="🔵 Mavi Spor Plus 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🔵 Mavi Spor Plus 1
+#EXTINF:-1 tvg-id="🔵 Mavi Spor Plus 1" tvg-name="🔵 Mavi Spor Plus 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🔵 Mavi Spor Plus 1
 https://mahmutabi.qzz.io/images/ch_l0mcu4wg8/index.m3u8
-#EXTINF:-1 tvg-id="🔵 Mavi Spor Plus 2" tvg-name="🔵 Mavi Spor Plus 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",🔵 Mavi Spor Plus 2
+#EXTINF:-1 tvg-id="🔵 Mavi Spor Plus 2" tvg-name="🔵 Mavi Spor Plus 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🔵 Mavi Spor Plus 2
 https://mahmutabi.qzz.io/images/ch_c80q46sij/index.m3u8
-#EXTINF:-1 tvg-id="⭐ Yıldız Spor 1" tvg-name="⭐ Yıldız Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",⭐ Yıldız Spor 1
+#EXTINF:-1 tvg-id="⭐ Yıldız Spor 1" tvg-name="⭐ Yıldız Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",⭐ Yıldız Spor 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivees1.m3u8
-#EXTINF:-1 tvg-id="⭐ Yıldız Spor 2" tvg-name="⭐ Yıldız Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",⭐ Yıldız Spor 2
+#EXTINF:-1 tvg-id="⭐ Yıldız Spor 2" tvg-name="⭐ Yıldız Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",⭐ Yıldız Spor 2
 https://andro.evrenesoglu219.click/checklist/androstreamlivees2.m3u8
-#EXTINF:-1 tvg-id="⭐ Yıldız Smart 1" tvg-name="⭐ Yıldız Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",⭐ Yıldız Smart 1
+#EXTINF:-1 tvg-id="⭐ Yıldız Smart 1" tvg-name="⭐ Yıldız Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",⭐ Yıldız Smart 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivesm1.m3u8
-#EXTINF:-1 tvg-id="⭐ Yıldız Smart 2" tvg-name="⭐ Yıldız Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",⭐ Yıldız Smart 2
+#EXTINF:-1 tvg-id="⭐ Yıldız Smart 2" tvg-name="⭐ Yıldız Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",⭐ Yıldız Smart 2
 https://andro.evrenesoglu219.click/checklist/androstreamlivesm2.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports 1
+#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports 1
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868658&extension=ts&play_token=DBlMYqUUrq
-#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports 2
+#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports 2
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868666&extension=ts&play_token=KCHf1jlHdB
-#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports 3
+#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports 3
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=401287&extension=ts&play_token=7bwiOp58pi
-#EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports 4
+#EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports 4
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=401291&extension=ts&play_token=IbKCFFA1Oo
-#EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports 5
+#EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports 5
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=425474&extension=ts&play_token=KyHm5Xy9dt
-#EXTINF:-1 tvg-id="beIN Sports MAX 1" tvg-name="beIN Sports MAX 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports MAX 1
+#EXTINF:-1 tvg-id="beIN Sports MAX 1" tvg-name="beIN Sports MAX 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports MAX 1
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868661&extension=ts&play_token=CIrwx5gcUf
-#EXTINF:-1 tvg-id="beIN Sports MAX 2" tvg-name="beIN Sports MAX 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports MAX 2
+#EXTINF:-1 tvg-id="beIN Sports MAX 2" tvg-name="beIN Sports MAX 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports MAX 2
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868660&extension=ts&play_token=LDR0bVX4I0
-#EXTINF:-1 tvg-id="beIN Sports Haber" tvg-name="beIN Sports Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",beIN Sports Haber
+#EXTINF:-1 tvg-id="beIN Sports Haber" tvg-name="beIN Sports Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",beIN Sports Haber
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=868692&extension=ts&play_token=ABaDb4iDhZ
-#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S Sport 1
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S Sport 1
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:B6:EB:0B&stream=868632&extension=ts&play_token=ckj7Nvi3BU
-#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S Sport 2
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S Sport 2
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868631&extension=ts&play_token=vzMFstkpjy
-#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Tivibu Spor 1
+#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Tivibu Spor 1
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:B6:EB:0B&stream=401272&extension=ts&play_token=NAQQGR7BKf
-#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Tivibu Spor 2
+#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Tivibu Spor 2
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=401271&extension=ts&play_token=o0tkhHFgXc
-#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Tivibu Spor 3
+#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Tivibu Spor 3
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=401270&extension=ts&play_token=seME3pCua8
-#EXTINF:-1 tvg-id="Tivibu Spor 4" tvg-name="Tivibu Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Tivibu Spor 4
+#EXTINF:-1 tvg-id="Tivibu Spor 4" tvg-name="Tivibu Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Tivibu Spor 4
 http://a47.streamtrx.xyz:80/play/live.php?mac=00:1A:79:D4:C6:B3&stream=1447190&extension=ts&play_token=FPxnY1vI9B
-#EXTINF:-1 tvg-id="Smart Spor 1" tvg-name="Smart Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Smart Spor 1
+#EXTINF:-1 tvg-id="Smart Spor 1" tvg-name="Smart Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Smart Spor 1
 http://4u.eagle4u.org/play/live.php?mac=00:1A:79:A9:BA:5B&stream=10688&extension=ts
-#EXTINF:-1 tvg-id="Smart Spor 2" tvg-name="Smart Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Smart Spor 2
+#EXTINF:-1 tvg-id="Smart Spor 2" tvg-name="Smart Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Smart Spor 2
 http://4u.eagle4u.org/play/live.php?mac=00:1A:79:A9:BA:5B&stream=314801&extension=ts
-#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT Spor
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT Spor
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=374967&extension=ts&play_token=xeFmdfxerQ
-#EXTINF:-1 tvg-id="TRT Spor Yıldız" tvg-name="TRT Spor Yıldız" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT Spor Yıldız
+#EXTINF:-1 tvg-id="TRT Spor Yıldız" tvg-name="TRT Spor Yıldız" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT Spor Yıldız
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868621&extension=ts&play_token=xiY2WPuzyX
-#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",A Spor
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",A Spor
 http://a47.streamtrx.xyz:80/play/live.php?mac=00:1A:79:D4:C6:B3&stream=913404&extension=ts&play_token=4oV0k4KGWf
-#EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HT Spor
+#EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HT Spor
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868624&extension=ts&play_token=ontjyLjTSJ
-#EXTINF:-1 tvg-id="Sports TV" tvg-name="Sports TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sports TV
+#EXTINF:-1 tvg-id="Sports TV" tvg-name="Sports TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sports TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=868628&extension=ts&play_token=pem4vqJauq
-#EXTINF:-1 tvg-id="Eurosport 1 TR" tvg-name="Eurosport 1 TR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Eurosport 1 TR
+#EXTINF:-1 tvg-id="Eurosport 1 TR" tvg-name="Eurosport 1 TR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Eurosport 1 TR
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:B6:EB:0B&stream=868620&extension=ts&play_token=tMx5L48iFM
-#EXTINF:-1 tvg-id="Eurosport 2 TR" tvg-name="Eurosport 2 TR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Eurosport 2 TR
+#EXTINF:-1 tvg-id="Eurosport 2 TR" tvg-name="Eurosport 2 TR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Eurosport 2 TR
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868619&extension=ts&play_token=gV4mnivsvd
-#EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FB TV
+#EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FB TV
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=868625&extension=ts&play_token=HfAYiBtGUp
-#EXTINF:-1 tvg-id="GS TV" tvg-name="GS TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",GS TV
+#EXTINF:-1 tvg-id="GS TV" tvg-name="GS TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",GS TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=401281&extension=ts&play_token=XTYL68rUHO
-#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT 1
+#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT 1
 http://a47.streamtrx.xyz:80/play/live.php?mac=00:1A:79:D4:C6:B3&stream=912481&extension=ts&play_token=jFSp3cI0Ez
-#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ATV
+#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ATV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8681&extension=ts&play_token=KJTdwzmaBg
-#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Kanal D
+#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Kanal D
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8704&extension=ts&play_token=2Fy8j4qcFT
-#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Show TV
+#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Show TV
 http://4u.eagle4u.org/play/live.php?mac=00:1A:79:A9:BA:5B&stream=10794&extension=ts
-#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Star TV
+#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Star TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8705&extension=ts&play_token=1uF6tVN7Tc
-#EXTINF:-1 tvg-id="NOW (FOX)" tvg-name="NOW (FOX)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOW (FOX)
+#EXTINF:-1 tvg-id="NOW (FOX)" tvg-name="NOW (FOX)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOW (FOX)
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8689&extension=ts&play_token=ITzM56c4gt
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TV8
+#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TV8
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8678&extension=ts&play_token=2OZvMtYH8G
-#EXTINF:-1 tvg-id="TV8.5" tvg-name="TV8.5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TV8.5
+#EXTINF:-1 tvg-id="TV8.5" tvg-name="TV8.5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TV8.5
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8686&extension=ts&play_token=8qMkr5gsDg
-#EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Kanal 7
+#EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Kanal 7
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8688&extension=ts&play_token=lojASu6DQr
-#EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Beyaz TV
+#EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Beyaz TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=3442&extension=ts&play_token=bKEa0qMQQi
-#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TLC
+#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TLC
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=157588&extension=ts&play_token=K0dCHBJicQ
-#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DMAX
+#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DMAX
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=19985&extension=ts&play_token=xH2xqrKm5r
-#EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Teve2
+#EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Teve2
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=19981&extension=ts&play_token=zn22rRqzGn
-#EXTINF:-1 tvg-id="360 TV" tvg-name="360 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",360 TV
+#EXTINF:-1 tvg-id="360 TV" tvg-name="360 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",360 TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8687&extension=ts&play_token=joYwirljIy
-#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Habertürk TV
+#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Habertürk TV
 http://4u.eagle4u.org/play/live.php?mac=00:1A:79:A9:BA:5B&stream=1165406&extension=ts
-#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NTV
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NTV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=8703&extension=ts&play_token=emfnpDztAU
-#EXTINF:-1 tvg-id="CNN Türk" tvg-name="CNN Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CNN Türk
+#EXTINF:-1 tvg-id="CNN Türk" tvg-name="CNN Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CNN Türk
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=3365&extension=ts&play_token=HT0eR8rg3O
-#EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT Haber
+#EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT Haber
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=3387&extension=ts&play_token=7Z1PDNCuUT
-#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",A Haber
+#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",A Haber
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=4540&extension=ts&play_token=0kq9pdSaGO
-#EXTINF:-1 tvg-id="Sözcü TV (SZC)" tvg-name="Sözcü TV (SZC)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sözcü TV (SZC)
+#EXTINF:-1 tvg-id="Sözcü TV (SZC)" tvg-name="Sözcü TV (SZC)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sözcü TV (SZC)
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=475740&extension=ts&play_token=B5YhbAYy6D
-#EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Halk TV
+#EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Halk TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=990001&extension=ts&play_token=awfiz9LdPl
-#EXTINF:-1 tvg-id="Tele1" tvg-name="Tele1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Tele1
+#EXTINF:-1 tvg-id="Tele1" tvg-name="Tele1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Tele1
 http://4u.eagle4u.org/play/live.php?mac=00:1A:79:A9:BA:5B&stream=314421&extension=ts
-#EXTINF:-1 tvg-id="TV100" tvg-name="TV100" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TV100
+#EXTINF:-1 tvg-id="TV100" tvg-name="TV100" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TV100
 http://204.52.191.82:80/play/live.php?mac=00:1A:79:7E:A9:B8&stream=1713570&extension=ts&play_token=lZsCSMNmuJ
-#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT Belgesel
+#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT Belgesel
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=3389&extension=ts&play_token=PnOsjNCN9H
-#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT Çocuk
+#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT Çocuk
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:B7:06:EF&stream=4530&extension=ts&play_token=YoB52bbVbY
-#EXTINF:-1 tvg-id="Sky Sports Main Event" tvg-name="Sky Sports Main Event" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports Main Event
+#EXTINF:-1 tvg-id="Sky Sports Main Event" tvg-name="Sky Sports Main Event" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports Main Event
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562535&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports Premier League" tvg-name="Sky Sports Premier League" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports Premier League
+#EXTINF:-1 tvg-id="Sky Sports Premier League" tvg-name="Sky Sports Premier League" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports Premier League
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562529&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports Football" tvg-name="Sky Sports Football" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports Football
+#EXTINF:-1 tvg-id="Sky Sports Football" tvg-name="Sky Sports Football" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports Football
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562521&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports F1" tvg-name="Sky Sports F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports F1
+#EXTINF:-1 tvg-id="Sky Sports F1" tvg-name="Sky Sports F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports F1
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562533&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports Action" tvg-name="Sky Sports Action" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports Action
+#EXTINF:-1 tvg-id="Sky Sports Action" tvg-name="Sky Sports Action" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports Action
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562534&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports Golf" tvg-name="Sky Sports Golf" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports Golf
+#EXTINF:-1 tvg-id="Sky Sports Golf" tvg-name="Sky Sports Golf" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports Golf
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562532&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports Cricket" tvg-name="Sky Sports Cricket" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports Cricket
+#EXTINF:-1 tvg-id="Sky Sports Cricket" tvg-name="Sky Sports Cricket" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports Cricket
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562536&extension=ts
-#EXTINF:-1 tvg-id="Sky Sports News" tvg-name="Sky Sports News" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sports News
+#EXTINF:-1 tvg-id="Sky Sports News" tvg-name="Sky Sports News" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sports News
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562537&extension=ts
-#EXTINF:-1 tvg-id="TNT Sports 1" tvg-name="TNT Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT Sports 1
+#EXTINF:-1 tvg-id="TNT Sports 1" tvg-name="TNT Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT Sports 1
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562525&extension=ts
-#EXTINF:-1 tvg-id="TNT Sports 2" tvg-name="TNT Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT Sports 2
+#EXTINF:-1 tvg-id="TNT Sports 2" tvg-name="TNT Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT Sports 2
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562524&extension=ts
-#EXTINF:-1 tvg-id="TNT Sports 3" tvg-name="TNT Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT Sports 3
+#EXTINF:-1 tvg-id="TNT Sports 3" tvg-name="TNT Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT Sports 3
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562523&extension=ts
-#EXTINF:-1 tvg-id="TNT Sports 4" tvg-name="TNT Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT Sports 4
+#EXTINF:-1 tvg-id="TNT Sports 4" tvg-name="TNT Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT Sports 4
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562522&extension=ts
-#EXTINF:-1 tvg-id="ESPN 1" tvg-name="ESPN 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ESPN 1
+#EXTINF:-1 tvg-id="ESPN 1" tvg-name="ESPN 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ESPN 1
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1968682&extension=ts
-#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ESPN 2
+#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ESPN 2
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1968681&extension=ts
-#EXTINF:-1 tvg-id="Canal+ Sport (FR)" tvg-name="Canal+ Sport (FR)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Canal+ Sport (FR)
+#EXTINF:-1 tvg-id="Canal+ Sport (FR)" tvg-name="Canal+ Sport (FR)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Canal+ Sport (FR)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562554&extension=ts
-#EXTINF:-1 tvg-id="Canal+ Foot (FR)" tvg-name="Canal+ Foot (FR)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Canal+ Foot (FR)
+#EXTINF:-1 tvg-id="Canal+ Foot (FR)" tvg-name="Canal+ Foot (FR)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Canal+ Foot (FR)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562835&extension=ts
-#EXTINF:-1 tvg-id="Canal+ Sport 360" tvg-name="Canal+ Sport 360" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Canal+ Sport 360
+#EXTINF:-1 tvg-id="Canal+ Sport 360" tvg-name="Canal+ Sport 360" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Canal+ Sport 360
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562574&extension=ts
-#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DAZN 1
+#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DAZN 1
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562594&extension=ts
-#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DAZN 2
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DAZN 2
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562593&extension=ts
-#EXTINF:-1 tvg-id="Sky Sport Calcio (IT)" tvg-name="Sky Sport Calcio (IT)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sport Calcio (IT)
+#EXTINF:-1 tvg-id="Sky Sport Calcio (IT)" tvg-name="Sky Sport Calcio (IT)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sport Calcio (IT)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562630&extension=ts
-#EXTINF:-1 tvg-id="Sky Sport Uno (IT)" tvg-name="Sky Sport Uno (IT)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sport Uno (IT)
+#EXTINF:-1 tvg-id="Sky Sport Uno (IT)" tvg-name="Sky Sport Uno (IT)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sport Uno (IT)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562622&extension=ts
-#EXTINF:-1 tvg-id="Sky Sport Bundesliga (DE)" tvg-name="Sky Sport Bundesliga (DE)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sky Sport Bundesliga (DE)
+#EXTINF:-1 tvg-id="Sky Sport Bundesliga (DE)" tvg-name="Sky Sport Bundesliga (DE)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sky Sport Bundesliga (DE)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562678&extension=ts
-#EXTINF:-1 tvg-id="Polsat Sport 1 (PL)" tvg-name="Polsat Sport 1 (PL)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Polsat Sport 1 (PL)
+#EXTINF:-1 tvg-id="Polsat Sport 1 (PL)" tvg-name="Polsat Sport 1 (PL)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Polsat Sport 1 (PL)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562585&extension=ts
-#EXTINF:-1 tvg-id="Polsat Sport 2 (PL)" tvg-name="Polsat Sport 2 (PL)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Polsat Sport 2 (PL)
+#EXTINF:-1 tvg-id="Polsat Sport 2 (PL)" tvg-name="Polsat Sport 2 (PL)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Polsat Sport 2 (PL)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562584&extension=ts
-#EXTINF:-1 tvg-id="Sport TV 1 (PT)" tvg-name="Sport TV 1 (PT)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Sport TV 1 (PT)
+#EXTINF:-1 tvg-id="Sport TV 1 (PT)" tvg-name="Sport TV 1 (PT)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Sport TV 1 (PT)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562936&extension=ts
-#EXTINF:-1 tvg-id="Ziggo Sport (NL)" tvg-name="Ziggo Sport (NL)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Ziggo Sport (NL)
+#EXTINF:-1 tvg-id="Ziggo Sport (NL)" tvg-name="Ziggo Sport (NL)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Ziggo Sport (NL)
 http://204.52.191.254/play/live.php?mac=00:1A:79:4A:44:DD&stream=1562707&extension=ts
-#EXTINF:-1 tvg-id="TRT" tvg-name="TRT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT
+#EXTINF:-1 tvg-id="TRT" tvg-name="TRT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=2_&extension=ts
-#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT 1
+#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=4_&extension=ts
-#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT 2
+#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=6_&extension=ts
-#EXTINF:-1 tvg-id="TRT AVAZ" tvg-name="TRT AVAZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT AVAZ
+#EXTINF:-1 tvg-id="TRT AVAZ" tvg-name="TRT AVAZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT AVAZ
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=37_&extension=ts
-#EXTINF:-1 tvg-id="SHOW TURK" tvg-name="SHOW TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SHOW TURK
+#EXTINF:-1 tvg-id="SHOW TURK" tvg-name="SHOW TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SHOW TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=40_&extension=ts
-#EXTINF:-1 tvg-id="TYT TURK" tvg-name="TYT TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TYT TURK
+#EXTINF:-1 tvg-id="TYT TURK" tvg-name="TYT TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TYT TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=868034_&extension=ts
-#EXTINF:-1 tvg-id="TRT TURK" tvg-name="TRT TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT TURK
+#EXTINF:-1 tvg-id="TRT TURK" tvg-name="TRT TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=45_&extension=ts
-#EXTINF:-1 tvg-id="TRT EBA" tvg-name="TRT EBA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT EBA
+#EXTINF:-1 tvg-id="TRT EBA" tvg-name="TRT EBA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT EBA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=56_&extension=ts
-#EXTINF:-1 tvg-id="TRT HABER" tvg-name="TRT HABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT HABER
+#EXTINF:-1 tvg-id="TRT HABER" tvg-name="TRT HABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT HABER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=116_&extension=ts
-#EXTINF:-1 tvg-id="CNN TURK" tvg-name="CNN TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CNN TURK
+#EXTINF:-1 tvg-id="CNN TURK" tvg-name="CNN TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CNN TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=120_&extension=ts
-#EXTINF:-1 tvg-id="HABERTURK" tvg-name="HABERTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HABERTURK
+#EXTINF:-1 tvg-id="HABERTURK" tvg-name="HABERTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HABERTURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=122_&extension=ts
-#EXTINF:-1 tvg-id="TRT 1 RAW" tvg-name="TRT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT 1 RAW
+#EXTINF:-1 tvg-id="TRT 1 RAW" tvg-name="TRT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT 1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=132_&extension=ts
-#EXTINF:-1 tvg-id="TRT HABER RAW" tvg-name="TRT HABER RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT HABER RAW
+#EXTINF:-1 tvg-id="TRT HABER RAW" tvg-name="TRT HABER RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT HABER RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=147_&extension=ts
-#EXTINF:-1 tvg-id="CNN TURK RAW" tvg-name="CNN TURK RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CNN TURK RAW
+#EXTINF:-1 tvg-id="CNN TURK RAW" tvg-name="CNN TURK RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CNN TURK RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=153_&extension=ts
-#EXTINF:-1 tvg-id="HABERTURK RAW" tvg-name="HABERTURK RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HABERTURK RAW
+#EXTINF:-1 tvg-id="HABERTURK RAW" tvg-name="HABERTURK RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HABERTURK RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=152_&extension=ts
-#EXTINF:-1 tvg-id="TRT TURK RAW" tvg-name="TRT TURK RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT TURK RAW
+#EXTINF:-1 tvg-id="TRT TURK RAW" tvg-name="TRT TURK RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT TURK RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=146_&extension=ts
-#EXTINF:-1 tvg-id="ULUSAL KANAL RAW" tvg-name="ULUSAL KANAL RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ULUSAL KANAL RAW
+#EXTINF:-1 tvg-id="ULUSAL KANAL RAW" tvg-name="ULUSAL KANAL RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ULUSAL KANAL RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=156_&extension=ts
-#EXTINF:-1 tvg-id="TRT 1 2K" tvg-name="TRT 1 2K" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT 1 2K
+#EXTINF:-1 tvg-id="TRT 1 2K" tvg-name="TRT 1 2K" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT 1 2K
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=845818_&extension=ts
-#EXTINF:-1 tvg-id="TURKHABER" tvg-name="TURKHABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TURKHABER
+#EXTINF:-1 tvg-id="TURKHABER" tvg-name="TURKHABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TURKHABER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=835105_&extension=ts
-#EXTINF:-1 tvg-id="BENGU TURK" tvg-name="BENGU TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BENGU TURK
+#EXTINF:-1 tvg-id="BENGU TURK" tvg-name="BENGU TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BENGU TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=831361_&extension=ts
-#EXTINF:-1 tvg-id="EKOTURK" tvg-name="EKOTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EKOTURK
+#EXTINF:-1 tvg-id="EKOTURK" tvg-name="EKOTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EKOTURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=831359_&extension=ts
-#EXTINF:-1 tvg-id="ULUSAL KANAL" tvg-name="ULUSAL KANAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ULUSAL KANAL
+#EXTINF:-1 tvg-id="ULUSAL KANAL" tvg-name="ULUSAL KANAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ULUSAL KANAL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=831357_&extension=ts
-#EXTINF:-1 tvg-id="TRT WORLD" tvg-name="TRT WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT WORLD
+#EXTINF:-1 tvg-id="TRT WORLD" tvg-name="TRT WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT WORLD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=831340_&extension=ts
-#EXTINF:-1 tvg-id="TRT BELGESEL" tvg-name="TRT BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT BELGESEL
+#EXTINF:-1 tvg-id="TRT BELGESEL" tvg-name="TRT BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT BELGESEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=834949_&extension=ts
-#EXTINF:-1 tvg-id="TGRT BELGESEL" tvg-name="TGRT BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TGRT BELGESEL
+#EXTINF:-1 tvg-id="TGRT BELGESEL" tvg-name="TGRT BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TGRT BELGESEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=834909_&extension=ts
-#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 1" tvg-name="SPECIALBOX | BELGESEL 7/24 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPECIALBOX | BELGESEL 7/24 1
+#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 1" tvg-name="SPECIALBOX | BELGESEL 7/24 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPECIALBOX | BELGESEL 7/24 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554054_&extension=ts
-#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 2" tvg-name="SPECIALBOX | BELGESEL 7/24 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPECIALBOX | BELGESEL 7/24 2
+#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 2" tvg-name="SPECIALBOX | BELGESEL 7/24 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPECIALBOX | BELGESEL 7/24 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554053_&extension=ts
-#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 3" tvg-name="SPECIALBOX | BELGESEL 7/24 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPECIALBOX | BELGESEL 7/24 3
+#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 3" tvg-name="SPECIALBOX | BELGESEL 7/24 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPECIALBOX | BELGESEL 7/24 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554052_&extension=ts
-#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 4" tvg-name="SPECIALBOX | BELGESEL 7/24 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPECIALBOX | BELGESEL 7/24 4
+#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 4" tvg-name="SPECIALBOX | BELGESEL 7/24 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPECIALBOX | BELGESEL 7/24 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554051_&extension=ts
-#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 5" tvg-name="SPECIALBOX | BELGESEL 7/24 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPECIALBOX | BELGESEL 7/24 5
+#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 5" tvg-name="SPECIALBOX | BELGESEL 7/24 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPECIALBOX | BELGESEL 7/24 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554050_&extension=ts
-#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 6" tvg-name="SPECIALBOX | BELGESEL 7/24 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPECIALBOX | BELGESEL 7/24 6
+#EXTINF:-1 tvg-id="SPECIALBOX | BELGESEL 7/24 6" tvg-name="SPECIALBOX | BELGESEL 7/24 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPECIALBOX | BELGESEL 7/24 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554049_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 1" tvg-name="DOCU 24/7 BELGESEL 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 1
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 1" tvg-name="DOCU 24/7 BELGESEL 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553536_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 2" tvg-name="DOCU 24/7 BELGESEL 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 2
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 2" tvg-name="DOCU 24/7 BELGESEL 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553535_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 3" tvg-name="DOCU 24/7 BELGESEL 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 3
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 3" tvg-name="DOCU 24/7 BELGESEL 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553534_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 4" tvg-name="DOCU 24/7 BELGESEL 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 4
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 4" tvg-name="DOCU 24/7 BELGESEL 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553533_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 5" tvg-name="DOCU 24/7 BELGESEL 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 5
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 5" tvg-name="DOCU 24/7 BELGESEL 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553532_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 6" tvg-name="DOCU 24/7 BELGESEL 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 6
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 6" tvg-name="DOCU 24/7 BELGESEL 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553531_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 7" tvg-name="DOCU 24/7 BELGESEL 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 7
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 7" tvg-name="DOCU 24/7 BELGESEL 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553530_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 8" tvg-name="DOCU 24/7 BELGESEL 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 8
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 8" tvg-name="DOCU 24/7 BELGESEL 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553529_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 9" tvg-name="DOCU 24/7 BELGESEL 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 9
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 9" tvg-name="DOCU 24/7 BELGESEL 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553528_&extension=ts
-#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 10" tvg-name="DOCU 24/7 BELGESEL 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DOCU 24/7 BELGESEL 10
+#EXTINF:-1 tvg-id="DOCU 24/7 BELGESEL 10" tvg-name="DOCU 24/7 BELGESEL 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DOCU 24/7 BELGESEL 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553527_&extension=ts
-#EXTINF:-1 tvg-id="TRT ÇOCUK" tvg-name="TRT ÇOCUK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT ÇOCUK
+#EXTINF:-1 tvg-id="TRT ÇOCUK" tvg-name="TRT ÇOCUK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT ÇOCUK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=278_&extension=ts
-#EXTINF:-1 tvg-id="TRT DİYANET ÇOCUK" tvg-name="TRT DİYANET ÇOCUK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT DİYANET ÇOCUK
+#EXTINF:-1 tvg-id="TRT DİYANET ÇOCUK" tvg-name="TRT DİYANET ÇOCUK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT DİYANET ÇOCUK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=280_&extension=ts
-#EXTINF:-1 tvg-id="HEY KİDS 7/24" tvg-name="HEY KİDS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HEY KİDS 7/24
+#EXTINF:-1 tvg-id="HEY KİDS 7/24" tvg-name="HEY KİDS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HEY KİDS 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800217_&extension=ts
-#EXTINF:-1 tvg-id="PİJAMASKELİLER 7/24" tvg-name="PİJAMASKELİLER 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PİJAMASKELİLER 7/24
+#EXTINF:-1 tvg-id="PİJAMASKELİLER 7/24" tvg-name="PİJAMASKELİLER 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PİJAMASKELİLER 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800252_&extension=ts
-#EXTINF:-1 tvg-id="ABBY HATCHER 7/24" tvg-name="ABBY HATCHER 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ABBY HATCHER 7/24
+#EXTINF:-1 tvg-id="ABBY HATCHER 7/24" tvg-name="ABBY HATCHER 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ABBY HATCHER 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800251_&extension=ts
-#EXTINF:-1 tvg-id="ADVENTURE TIME 7/24" tvg-name="ADVENTURE TIME 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ADVENTURE TIME 7/24
+#EXTINF:-1 tvg-id="ADVENTURE TIME 7/24" tvg-name="ADVENTURE TIME 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ADVENTURE TIME 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800250_&extension=ts
-#EXTINF:-1 tvg-id="ANGRY BIRDS SUMMER MADNESS 7/24" tvg-name="ANGRY BIRDS SUMMER MADNESS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ANGRY BIRDS SUMMER MADNESS 7/24
+#EXTINF:-1 tvg-id="ANGRY BIRDS SUMMER MADNESS 7/24" tvg-name="ANGRY BIRDS SUMMER MADNESS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ANGRY BIRDS SUMMER MADNESS 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800249_&extension=ts
-#EXTINF:-1 tvg-id="ASLAN 7/24" tvg-name="ASLAN 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ASLAN 7/24
+#EXTINF:-1 tvg-id="ASLAN 7/24" tvg-name="ASLAN 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ASLAN 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800248_&extension=ts
-#EXTINF:-1 tvg-id="ASLANIN DENEY ODASI 7/24" tvg-name="ASLANIN DENEY ODASI 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ASLANIN DENEY ODASI 7/24
+#EXTINF:-1 tvg-id="ASLANIN DENEY ODASI 7/24" tvg-name="ASLANIN DENEY ODASI 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ASLANIN DENEY ODASI 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800247_&extension=ts
-#EXTINF:-1 tvg-id="BARBİE DREAMHOUSE 7/24" tvg-name="BARBİE DREAMHOUSE 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BARBİE DREAMHOUSE 7/24
+#EXTINF:-1 tvg-id="BARBİE DREAMHOUSE 7/24" tvg-name="BARBİE DREAMHOUSE 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BARBİE DREAMHOUSE 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800246_&extension=ts
-#EXTINF:-1 tvg-id="BUGS BUNNY 7/24" tvg-name="BUGS BUNNY 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BUGS BUNNY 7/24
+#EXTINF:-1 tvg-id="BUGS BUNNY 7/24" tvg-name="BUGS BUNNY 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BUGS BUNNY 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800245_&extension=ts
-#EXTINF:-1 tvg-id="COK YASA KRAL JULİEN 7/24" tvg-name="COK YASA KRAL JULİEN 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COK YASA KRAL JULİEN 7/24
+#EXTINF:-1 tvg-id="COK YASA KRAL JULİEN 7/24" tvg-name="COK YASA KRAL JULİEN 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COK YASA KRAL JULİEN 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800243_&extension=ts
-#EXTINF:-1 tvg-id="DANGER EGGS 7/24" tvg-name="DANGER EGGS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DANGER EGGS 7/24
+#EXTINF:-1 tvg-id="DANGER EGGS 7/24" tvg-name="DANGER EGGS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DANGER EGGS 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800242_&extension=ts
-#EXTINF:-1 tvg-id="ELİFİN DUSLERİ 7/24" tvg-name="ELİFİN DUSLERİ 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELİFİN DUSLERİ 7/24
+#EXTINF:-1 tvg-id="ELİFİN DUSLERİ 7/24" tvg-name="ELİFİN DUSLERİ 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELİFİN DUSLERİ 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800241_&extension=ts
-#EXTINF:-1 tvg-id="EMİRAY 7/24" tvg-name="EMİRAY 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EMİRAY 7/24
+#EXTINF:-1 tvg-id="EMİRAY 7/24" tvg-name="EMİRAY 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EMİRAY 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800240_&extension=ts
-#EXTINF:-1 tvg-id="ERDEM 7/24" tvg-name="ERDEM 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ERDEM 7/24
+#EXTINF:-1 tvg-id="ERDEM 7/24" tvg-name="ERDEM 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ERDEM 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800239_&extension=ts
-#EXTINF:-1 tvg-id="GO GO CARY CARSON 7/24" tvg-name="GO GO CARY CARSON 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",GO GO CARY CARSON 7/24
+#EXTINF:-1 tvg-id="GO GO CARY CARSON 7/24" tvg-name="GO GO CARY CARSON 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",GO GO CARY CARSON 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800238_&extension=ts
-#EXTINF:-1 tvg-id="HİLDA 7/24" tvg-name="HİLDA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HİLDA 7/24
+#EXTINF:-1 tvg-id="HİLDA 7/24" tvg-name="HİLDA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HİLDA 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800237_&extension=ts
-#EXTINF:-1 tvg-id="KAPTAN PENGU VE ARKADAŞLARI 7/24" tvg-name="KAPTAN PENGU VE ARKADAŞLARI 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KAPTAN PENGU VE ARKADAŞLARI 7/24
+#EXTINF:-1 tvg-id="KAPTAN PENGU VE ARKADAŞLARI 7/24" tvg-name="KAPTAN PENGU VE ARKADAŞLARI 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KAPTAN PENGU VE ARKADAŞLARI 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800236_&extension=ts
-#EXTINF:-1 tvg-id="KARMAS WORLD 7/24" tvg-name="KARMAS WORLD 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KARMAS WORLD 7/24
+#EXTINF:-1 tvg-id="KARMAS WORLD 7/24" tvg-name="KARMAS WORLD 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KARMAS WORLD 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800235_&extension=ts
-#EXTINF:-1 tvg-id="KEHRİBAR İLE BONCUK 7/24" tvg-name="KEHRİBAR İLE BONCUK 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KEHRİBAR İLE BONCUK 7/24
+#EXTINF:-1 tvg-id="KEHRİBAR İLE BONCUK 7/24" tvg-name="KEHRİBAR İLE BONCUK 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KEHRİBAR İLE BONCUK 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800234_&extension=ts
-#EXTINF:-1 tvg-id="KIZ KULESİ MASALLARI 7/24" tvg-name="KIZ KULESİ MASALLARI 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KIZ KULESİ MASALLARI 7/24
+#EXTINF:-1 tvg-id="KIZ KULESİ MASALLARI 7/24" tvg-name="KIZ KULESİ MASALLARI 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KIZ KULESİ MASALLARI 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800233_&extension=ts
-#EXTINF:-1 tvg-id="KONUSAN TOM 7/24" tvg-name="KONUSAN TOM 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KONUSAN TOM 7/24
+#EXTINF:-1 tvg-id="KONUSAN TOM 7/24" tvg-name="KONUSAN TOM 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KONUSAN TOM 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800232_&extension=ts
-#EXTINF:-1 tvg-id="NİLOYA 7/24" tvg-name="NİLOYA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NİLOYA 7/24
+#EXTINF:-1 tvg-id="NİLOYA 7/24" tvg-name="NİLOYA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NİLOYA 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800220_&extension=ts
-#EXTINF:-1 tvg-id="KRAL ŞAKİR 7/24" tvg-name="KRAL ŞAKİR 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KRAL ŞAKİR 7/24
+#EXTINF:-1 tvg-id="KRAL ŞAKİR 7/24" tvg-name="KRAL ŞAKİR 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KRAL ŞAKİR 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800218_&extension=ts
-#EXTINF:-1 tvg-id="MUPPET BABİES 7/24" tvg-name="MUPPET BABİES 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUPPET BABİES 7/24
+#EXTINF:-1 tvg-id="MUPPET BABİES 7/24" tvg-name="MUPPET BABİES 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUPPET BABİES 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800230_&extension=ts
-#EXTINF:-1 tvg-id="NASREDDİN HOCA 7/24" tvg-name="NASREDDİN HOCA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NASREDDİN HOCA 7/24
+#EXTINF:-1 tvg-id="NASREDDİN HOCA 7/24" tvg-name="NASREDDİN HOCA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NASREDDİN HOCA 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800229_&extension=ts
-#EXTINF:-1 tvg-id="PAW PATROL 7/24" tvg-name="PAW PATROL 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PAW PATROL 7/24
+#EXTINF:-1 tvg-id="PAW PATROL 7/24" tvg-name="PAW PATROL 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PAW PATROL 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800228_&extension=ts
-#EXTINF:-1 tvg-id="PEPPA PİG 7/24" tvg-name="PEPPA PİG 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PEPPA PİG 7/24
+#EXTINF:-1 tvg-id="PEPPA PİG 7/24" tvg-name="PEPPA PİG 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PEPPA PİG 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800227_&extension=ts
-#EXTINF:-1 tvg-id="PUFFİN ROCK 7/24" tvg-name="PUFFİN ROCK 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PUFFİN ROCK 7/24
+#EXTINF:-1 tvg-id="PUFFİN ROCK 7/24" tvg-name="PUFFİN ROCK 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PUFFİN ROCK 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800225_&extension=ts
-#EXTINF:-1 tvg-id="RAFADAN TAYFA 7/24" tvg-name="RAFADAN TAYFA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RAFADAN TAYFA 7/24
+#EXTINF:-1 tvg-id="RAFADAN TAYFA 7/24" tvg-name="RAFADAN TAYFA 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RAFADAN TAYFA 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800224_&extension=ts
-#EXTINF:-1 tvg-id="WONDEROOS 7/24" tvg-name="WONDEROOS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",WONDEROOS 7/24
+#EXTINF:-1 tvg-id="WONDEROOS 7/24" tvg-name="WONDEROOS 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",WONDEROOS 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800223_&extension=ts
-#EXTINF:-1 tvg-id="SİRİNLER 7/24" tvg-name="SİRİNLER 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SİRİNLER 7/24
+#EXTINF:-1 tvg-id="SİRİNLER 7/24" tvg-name="SİRİNLER 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SİRİNLER 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800222_&extension=ts
-#EXTINF:-1 tvg-id="PEPEE 7/24" tvg-name="PEPEE 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PEPEE 7/24
+#EXTINF:-1 tvg-id="PEPEE 7/24" tvg-name="PEPEE 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PEPEE 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800221_&extension=ts
-#EXTINF:-1 tvg-id="LELİKO 7/24" tvg-name="LELİKO 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",LELİKO 7/24
+#EXTINF:-1 tvg-id="LELİKO 7/24" tvg-name="LELİKO 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",LELİKO 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800219_&extension=ts
-#EXTINF:-1 tvg-id="CHİCAGO PARTY AUNT 7/24" tvg-name="CHİCAGO PARTY AUNT 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CHİCAGO PARTY AUNT 7/24
+#EXTINF:-1 tvg-id="CHİCAGO PARTY AUNT 7/24" tvg-name="CHİCAGO PARTY AUNT 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CHİCAGO PARTY AUNT 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=800244_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 1 7/24" tvg-name="ÇOCUK FİLM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 1 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 1 7/24" tvg-name="ÇOCUK FİLM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 1 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739690_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 2 7/24" tvg-name="ÇOCUK FİLM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 2 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 2 7/24" tvg-name="ÇOCUK FİLM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 2 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739691_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 3 7/24" tvg-name="ÇOCUK FİLM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 3 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 3 7/24" tvg-name="ÇOCUK FİLM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 3 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739692_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 4 7/24" tvg-name="ÇOCUK FİLM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 4 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 4 7/24" tvg-name="ÇOCUK FİLM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 4 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739693_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 5 7/24" tvg-name="ÇOCUK FİLM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 5 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 5 7/24" tvg-name="ÇOCUK FİLM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 5 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739694_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 6 7/24" tvg-name="ÇOCUK FİLM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 6 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 6 7/24" tvg-name="ÇOCUK FİLM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 6 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739695_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 7 7/24" tvg-name="ÇOCUK FİLM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 7 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 7 7/24" tvg-name="ÇOCUK FİLM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 7 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739696_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 8 7/24" tvg-name="ÇOCUK FİLM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 8 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 8 7/24" tvg-name="ÇOCUK FİLM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 8 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739697_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 9 7/24" tvg-name="ÇOCUK FİLM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 9 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 9 7/24" tvg-name="ÇOCUK FİLM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 9 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739698_&extension=ts
-#EXTINF:-1 tvg-id="ÇOCUK FİLM 10 7/24" tvg-name="ÇOCUK FİLM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ÇOCUK FİLM 10 7/24
+#EXTINF:-1 tvg-id="ÇOCUK FİLM 10 7/24" tvg-name="ÇOCUK FİLM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ÇOCUK FİLM 10 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=739699_&extension=ts
-#EXTINF:-1 tvg-id="TRT MUZIK" tvg-name="TRT MUZIK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT MUZIK
+#EXTINF:-1 tvg-id="TRT MUZIK" tvg-name="TRT MUZIK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT MUZIK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836443_&extension=ts
-#EXTINF:-1 tvg-id="DREAM TURK" tvg-name="DREAM TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DREAM TURK
+#EXTINF:-1 tvg-id="DREAM TURK" tvg-name="DREAM TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DREAM TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836439_&extension=ts
-#EXTINF:-1 tvg-id="POWERTURK" tvg-name="POWERTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POWERTURK
+#EXTINF:-1 tvg-id="POWERTURK" tvg-name="POWERTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POWERTURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836435_&extension=ts
-#EXTINF:-1 tvg-id="POWER TURK AKUSTIK" tvg-name="POWER TURK AKUSTIK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POWER TURK AKUSTIK
+#EXTINF:-1 tvg-id="POWER TURK AKUSTIK" tvg-name="POWER TURK AKUSTIK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POWER TURK AKUSTIK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836431_&extension=ts
-#EXTINF:-1 tvg-id="POWER TURK SLOW" tvg-name="POWER TURK SLOW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POWER TURK SLOW
+#EXTINF:-1 tvg-id="POWER TURK SLOW" tvg-name="POWER TURK SLOW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POWER TURK SLOW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836430_&extension=ts
-#EXTINF:-1 tvg-id="POWER TURK TAPTAZE" tvg-name="POWER TURK TAPTAZE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POWER TURK TAPTAZE
+#EXTINF:-1 tvg-id="POWER TURK TAPTAZE" tvg-name="POWER TURK TAPTAZE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POWER TURK TAPTAZE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836429_&extension=ts
-#EXTINF:-1 tvg-id="NR1 TURK" tvg-name="NR1 TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NR1 TURK
+#EXTINF:-1 tvg-id="NR1 TURK" tvg-name="NR1 TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NR1 TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836428_&extension=ts
-#EXTINF:-1 tvg-id="EKIN TURK TV" tvg-name="EKIN TURK TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EKIN TURK TV
+#EXTINF:-1 tvg-id="EKIN TURK TV" tvg-name="EKIN TURK TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EKIN TURK TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=836424_&extension=ts
-#EXTINF:-1 tvg-id="TURK SLOW" tvg-name="TURK SLOW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TURK SLOW
+#EXTINF:-1 tvg-id="TURK SLOW" tvg-name="TURK SLOW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TURK SLOW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=796962_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE POP 1" tvg-name="MUZIK 7/24 | TURKCE POP 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 7/24 | TURKCE POP 1
+#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE POP 1" tvg-name="MUZIK 7/24 | TURKCE POP 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 7/24 | TURKCE POP 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554047_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE POP 2" tvg-name="MUZIK 7/24 | TURKCE POP 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 7/24 | TURKCE POP 2
+#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE POP 2" tvg-name="MUZIK 7/24 | TURKCE POP 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 7/24 | TURKCE POP 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554046_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE RAP 1" tvg-name="MUZIK 7/24 | TURKCE RAP 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 7/24 | TURKCE RAP 1
+#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE RAP 1" tvg-name="MUZIK 7/24 | TURKCE RAP 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 7/24 | TURKCE RAP 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554021_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE RAP 2" tvg-name="MUZIK 7/24 | TURKCE RAP 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 7/24 | TURKCE RAP 2
+#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE RAP 2" tvg-name="MUZIK 7/24 | TURKCE RAP 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 7/24 | TURKCE RAP 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=554020_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE REMIX" tvg-name="MUZIK 7/24 | TURKCE REMIX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 7/24 | TURKCE REMIX
+#EXTINF:-1 tvg-id="MUZIK 7/24 | TURKCE REMIX" tvg-name="MUZIK 7/24 | TURKCE REMIX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 7/24 | TURKCE REMIX
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553993_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI" tvg-name="MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI
+#EXTINF:-1 tvg-id="MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI" tvg-name="MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553966_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 24/7 TURKISH POP" tvg-name="MUZIK 24/7 TURKISH POP" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 24/7 TURKISH POP
+#EXTINF:-1 tvg-id="MUZIK 24/7 TURKISH POP" tvg-name="MUZIK 24/7 TURKISH POP" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 24/7 TURKISH POP
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552948_&extension=ts
-#EXTINF:-1 tvg-id="MUZIK 24/7 TURKISH POP 2" tvg-name="MUZIK 24/7 TURKISH POP 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MUZIK 24/7 TURKISH POP 2
+#EXTINF:-1 tvg-id="MUZIK 24/7 TURKISH POP 2" tvg-name="MUZIK 24/7 TURKISH POP 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MUZIK 24/7 TURKISH POP 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552947_&extension=ts
-#EXTINF:-1 tvg-id="SAT7 TURK" tvg-name="SAT7 TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SAT7 TURK
+#EXTINF:-1 tvg-id="SAT7 TURK" tvg-name="SAT7 TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SAT7 TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=473_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 1 7/24" tvg-name="ZERO NETFLİX 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 1 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 1 7/24" tvg-name="ZERO NETFLİX 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 1 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797808_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 2 7/24" tvg-name="ZERO NETFLİX 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 2 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 2 7/24" tvg-name="ZERO NETFLİX 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 2 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797807_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 3 7/24" tvg-name="ZERO NETFLİX 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 3 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 3 7/24" tvg-name="ZERO NETFLİX 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 3 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797806_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 4 7/24" tvg-name="ZERO NETFLİX 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 4 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 4 7/24" tvg-name="ZERO NETFLİX 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 4 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797805_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 5 7/24" tvg-name="ZERO NETFLİX 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 5 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 5 7/24" tvg-name="ZERO NETFLİX 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 5 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797804_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 6 7/24" tvg-name="ZERO NETFLİX 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 6 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 6 7/24" tvg-name="ZERO NETFLİX 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 6 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797803_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 7 7/24" tvg-name="ZERO NETFLİX 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 7 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 7 7/24" tvg-name="ZERO NETFLİX 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 7 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797802_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 8 7/24" tvg-name="ZERO NETFLİX 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 8 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 8 7/24" tvg-name="ZERO NETFLİX 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 8 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797801_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 9 7/24" tvg-name="ZERO NETFLİX 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 9 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 9 7/24" tvg-name="ZERO NETFLİX 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 9 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797800_&extension=ts
-#EXTINF:-1 tvg-id="ZERO NETFLİX 10 7/24" tvg-name="ZERO NETFLİX 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO NETFLİX 10 7/24
+#EXTINF:-1 tvg-id="ZERO NETFLİX 10 7/24" tvg-name="ZERO NETFLİX 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO NETFLİX 10 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=797799_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 1 7/24" tvg-name="YERLİ FİLM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 1 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 1 7/24" tvg-name="YERLİ FİLM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 1 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768496_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 2 7/24" tvg-name="YERLİ FİLM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 2 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 2 7/24" tvg-name="YERLİ FİLM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 2 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768495_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 3 7/24" tvg-name="YERLİ FİLM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 3 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 3 7/24" tvg-name="YERLİ FİLM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 3 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768494_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 4 7/24" tvg-name="YERLİ FİLM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 4 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 4 7/24" tvg-name="YERLİ FİLM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 4 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768493_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 5 7/24" tvg-name="YERLİ FİLM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 5 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 5 7/24" tvg-name="YERLİ FİLM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 5 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768492_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 6 7/24" tvg-name="YERLİ FİLM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 6 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 6 7/24" tvg-name="YERLİ FİLM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 6 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768491_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 7 7/24" tvg-name="YERLİ FİLM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 7 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 7 7/24" tvg-name="YERLİ FİLM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 7 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768490_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 8 7/24" tvg-name="YERLİ FİLM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 8 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 8 7/24" tvg-name="YERLİ FİLM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 8 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768489_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 9 7/24" tvg-name="YERLİ FİLM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 9 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 9 7/24" tvg-name="YERLİ FİLM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 9 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768488_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 10 7/24" tvg-name="YERLİ FİLM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 10 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 10 7/24" tvg-name="YERLİ FİLM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 10 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768487_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 11 7/24" tvg-name="YERLİ FİLM 11 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 11 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 11 7/24" tvg-name="YERLİ FİLM 11 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 11 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768486_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 12 7/24" tvg-name="YERLİ FİLM 12 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 12 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 12 7/24" tvg-name="YERLİ FİLM 12 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 12 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768485_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 13 7/24" tvg-name="YERLİ FİLM 13 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 13 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 13 7/24" tvg-name="YERLİ FİLM 13 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 13 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768484_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 14 7/24" tvg-name="YERLİ FİLM 14 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 14 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 14 7/24" tvg-name="YERLİ FİLM 14 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 14 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768483_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 15 7/24" tvg-name="YERLİ FİLM 15 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 15 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 15 7/24" tvg-name="YERLİ FİLM 15 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 15 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768482_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 16 7/24" tvg-name="YERLİ FİLM 16 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 16 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 16 7/24" tvg-name="YERLİ FİLM 16 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 16 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768481_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 17 7/24" tvg-name="YERLİ FİLM 17 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 17 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 17 7/24" tvg-name="YERLİ FİLM 17 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 17 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768480_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 18 7/24" tvg-name="YERLİ FİLM 18 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 18 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 18 7/24" tvg-name="YERLİ FİLM 18 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 18 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768479_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 19 7/24" tvg-name="YERLİ FİLM 19 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 19 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 19 7/24" tvg-name="YERLİ FİLM 19 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 19 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768478_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 20 7/24" tvg-name="YERLİ FİLM 20 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 20 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 20 7/24" tvg-name="YERLİ FİLM 20 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 20 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768477_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 21 7/24" tvg-name="YERLİ FİLM 21 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 21 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 21 7/24" tvg-name="YERLİ FİLM 21 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 21 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768476_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 22 7/24" tvg-name="YERLİ FİLM 22 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 22 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 22 7/24" tvg-name="YERLİ FİLM 22 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 22 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768475_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 23 7/24" tvg-name="YERLİ FİLM 23 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 23 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 23 7/24" tvg-name="YERLİ FİLM 23 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 23 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768474_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 24 7/24" tvg-name="YERLİ FİLM 24 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 24 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 24 7/24" tvg-name="YERLİ FİLM 24 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 24 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768473_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 25 7/24" tvg-name="YERLİ FİLM 25 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 25 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 25 7/24" tvg-name="YERLİ FİLM 25 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 25 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768472_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 26 7/24" tvg-name="YERLİ FİLM 26 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 26 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 26 7/24" tvg-name="YERLİ FİLM 26 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 26 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768471_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 27 7/24" tvg-name="YERLİ FİLM 27 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 27 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 27 7/24" tvg-name="YERLİ FİLM 27 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 27 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768470_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 28 7/24" tvg-name="YERLİ FİLM 28 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 28 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 28 7/24" tvg-name="YERLİ FİLM 28 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 28 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768469_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 29 7/24" tvg-name="YERLİ FİLM 29 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 29 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 29 7/24" tvg-name="YERLİ FİLM 29 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 29 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768468_&extension=ts
-#EXTINF:-1 tvg-id="YERLİ FİLM 30 7/24" tvg-name="YERLİ FİLM 30 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",YERLİ FİLM 30 7/24
+#EXTINF:-1 tvg-id="YERLİ FİLM 30 7/24" tvg-name="YERLİ FİLM 30 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",YERLİ FİLM 30 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768467_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 1 7/24" tvg-name="DUBLAJ FİLM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 1 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 1 7/24" tvg-name="DUBLAJ FİLM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 1 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768517_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 2 7/24" tvg-name="DUBLAJ FİLM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 2 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 2 7/24" tvg-name="DUBLAJ FİLM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 2 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768516_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 3 7/24" tvg-name="DUBLAJ FİLM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 3 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 3 7/24" tvg-name="DUBLAJ FİLM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 3 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768515_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 4 7/24" tvg-name="DUBLAJ FİLM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 4 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 4 7/24" tvg-name="DUBLAJ FİLM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 4 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768514_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 5 7/24" tvg-name="DUBLAJ FİLM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 5 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 5 7/24" tvg-name="DUBLAJ FİLM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 5 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768513_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 6 7/24" tvg-name="DUBLAJ FİLM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 6 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 6 7/24" tvg-name="DUBLAJ FİLM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 6 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768512_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 7 7/24" tvg-name="DUBLAJ FİLM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 7 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 7 7/24" tvg-name="DUBLAJ FİLM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 7 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768511_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 8 7/24" tvg-name="DUBLAJ FİLM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 8 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 8 7/24" tvg-name="DUBLAJ FİLM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 8 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768510_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 9 7/24" tvg-name="DUBLAJ FİLM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 9 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 9 7/24" tvg-name="DUBLAJ FİLM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 9 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768509_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 10 7/24" tvg-name="DUBLAJ FİLM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 10 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 10 7/24" tvg-name="DUBLAJ FİLM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 10 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768508_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 20 7/24" tvg-name="DUBLAJ FİLM 20 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 20 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 20 7/24" tvg-name="DUBLAJ FİLM 20 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 20 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768507_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 19 7/24" tvg-name="DUBLAJ FİLM 19 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 19 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 19 7/24" tvg-name="DUBLAJ FİLM 19 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 19 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768506_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 18 7/24" tvg-name="DUBLAJ FİLM 18 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 18 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 18 7/24" tvg-name="DUBLAJ FİLM 18 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 18 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768505_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 17 7/24" tvg-name="DUBLAJ FİLM 17 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 17 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 17 7/24" tvg-name="DUBLAJ FİLM 17 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 17 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768504_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 16 7/24" tvg-name="DUBLAJ FİLM 16 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 16 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 16 7/24" tvg-name="DUBLAJ FİLM 16 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 16 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768503_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 15 7/24" tvg-name="DUBLAJ FİLM 15 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 15 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 15 7/24" tvg-name="DUBLAJ FİLM 15 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 15 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768502_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 14 7/24" tvg-name="DUBLAJ FİLM 14 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 14 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 14 7/24" tvg-name="DUBLAJ FİLM 14 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 14 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768501_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 13 7/24" tvg-name="DUBLAJ FİLM 13 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 13 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 13 7/24" tvg-name="DUBLAJ FİLM 13 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 13 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768500_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 12 7/24" tvg-name="DUBLAJ FİLM 12 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 12 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 12 7/24" tvg-name="DUBLAJ FİLM 12 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 12 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768499_&extension=ts
-#EXTINF:-1 tvg-id="DUBLAJ FİLM 11 7/24" tvg-name="DUBLAJ FİLM 11 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUBLAJ FİLM 11 7/24
+#EXTINF:-1 tvg-id="DUBLAJ FİLM 11 7/24" tvg-name="DUBLAJ FİLM 11 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUBLAJ FİLM 11 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768498_&extension=ts
-#EXTINF:-1 tvg-id="TRT SPOR" tvg-name="TRT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT SPOR
+#EXTINF:-1 tvg-id="TRT SPOR" tvg-name="TRT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT SPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=673373_&extension=ts
-#EXTINF:-1 tvg-id="A SPOR" tvg-name="A SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",A SPOR
+#EXTINF:-1 tvg-id="A SPOR" tvg-name="A SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",A SPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=355_&extension=ts
-#EXTINF:-1 tvg-id="TRT SPOR YILDIZ" tvg-name="TRT SPOR YILDIZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT SPOR YILDIZ
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ" tvg-name="TRT SPOR YILDIZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT SPOR YILDIZ
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=357_&extension=ts
-#EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HT SPOR
+#EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HT SPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=594415_&extension=ts
-#EXTINF:-1 tvg-id="SPOR SMART" tvg-name="SPOR SMART" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPOR SMART
+#EXTINF:-1 tvg-id="SPOR SMART" tvg-name="SPOR SMART" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPOR SMART
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684467_&extension=ts
-#EXTINF:-1 tvg-id="SPOR SMART 2" tvg-name="SPOR SMART 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPOR SMART 2
+#EXTINF:-1 tvg-id="SPOR SMART 2" tvg-name="SPOR SMART 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPOR SMART 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=369_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBUSPOR" tvg-name="TIVIBUSPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBUSPOR
+#EXTINF:-1 tvg-id="TIVIBUSPOR" tvg-name="TIVIBUSPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBUSPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=372_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBUSPOR 1" tvg-name="TIVIBUSPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBUSPOR 1
+#EXTINF:-1 tvg-id="TIVIBUSPOR 1" tvg-name="TIVIBUSPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBUSPOR 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=374_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBUSPOR 2" tvg-name="TIVIBUSPOR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBUSPOR 2
+#EXTINF:-1 tvg-id="TIVIBUSPOR 2" tvg-name="TIVIBUSPOR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBUSPOR 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=376_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBUSPOR 3" tvg-name="TIVIBUSPOR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBUSPOR 3
+#EXTINF:-1 tvg-id="TIVIBUSPOR 3" tvg-name="TIVIBUSPOR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBUSPOR 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=377_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 1" tvg-name="EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 1
+#EXTINF:-1 tvg-id="EUROSPORT 1" tvg-name="EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=378_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 2" tvg-name="EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 2
+#EXTINF:-1 tvg-id="EUROSPORT 2" tvg-name="EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=380_&extension=ts
-#EXTINF:-1 tvg-id="EKOL SPORT" tvg-name="EKOL SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EKOL SPORT
+#EXTINF:-1 tvg-id="EKOL SPORT" tvg-name="EKOL SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EKOL SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=843892_&extension=ts
-#EXTINF:-1 tvg-id="SPORTS TV" tvg-name="SPORTS TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTS TV
+#EXTINF:-1 tvg-id="SPORTS TV" tvg-name="SPORTS TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTS TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=382_&extension=ts
-#EXTINF:-1 tvg-id="TRT 3 SPOR (TBMM)" tvg-name="TRT 3 SPOR (TBMM)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT 3 SPOR (TBMM)
+#EXTINF:-1 tvg-id="TRT 3 SPOR (TBMM)" tvg-name="TRT 3 SPOR (TBMM)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT 3 SPOR (TBMM)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=392_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT 1" tvg-name="S SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT 1
+#EXTINF:-1 tvg-id="S SPORT 1" tvg-name="S SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684466_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT 2" tvg-name="S SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT 2
+#EXTINF:-1 tvg-id="S SPORT 2" tvg-name="S SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684464_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 1" tvg-name="S SPORT PLUS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 1
+#EXTINF:-1 tvg-id="S SPORT PLUS 1" tvg-name="S SPORT PLUS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684462_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 2" tvg-name="S SPORT PLUS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 2
+#EXTINF:-1 tvg-id="S SPORT PLUS 2" tvg-name="S SPORT PLUS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684461_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 3
+#EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684460_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 4" tvg-name="S SPORT PLUS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 4
+#EXTINF:-1 tvg-id="S SPORT PLUS 4" tvg-name="S SPORT PLUS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684459_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 5
+#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684458_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 6" tvg-name="S SPORT PLUS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 6
+#EXTINF:-1 tvg-id="S SPORT PLUS 6" tvg-name="S SPORT PLUS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684457_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 7" tvg-name="S SPORT PLUS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 7
+#EXTINF:-1 tvg-id="S SPORT PLUS 7" tvg-name="S SPORT PLUS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924953_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 8" tvg-name="S SPORT PLUS 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 8
+#EXTINF:-1 tvg-id="S SPORT PLUS 8" tvg-name="S SPORT PLUS 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924952_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 9" tvg-name="S SPORT PLUS 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 9
+#EXTINF:-1 tvg-id="S SPORT PLUS 9" tvg-name="S SPORT PLUS 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924951_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT PLUS 10" tvg-name="S SPORT PLUS 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT PLUS 10
+#EXTINF:-1 tvg-id="S SPORT PLUS 10" tvg-name="S SPORT PLUS 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT PLUS 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924950_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBU SPOR" tvg-name="TIVIBU SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBU SPOR
+#EXTINF:-1 tvg-id="TIVIBU SPOR" tvg-name="TIVIBU SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBU SPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684456_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBU SPOR 1" tvg-name="TIVIBU SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBU SPOR 1
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1" tvg-name="TIVIBU SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBU SPOR 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684455_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBU SPOR 2" tvg-name="TIVIBU SPOR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBU SPOR 2
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2" tvg-name="TIVIBU SPOR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBU SPOR 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684454_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBU SPOR 3" tvg-name="TIVIBU SPOR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBU SPOR 3
+#EXTINF:-1 tvg-id="TIVIBU SPOR 3" tvg-name="TIVIBU SPOR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBU SPOR 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684453_&extension=ts
-#EXTINF:-1 tvg-id="TIVIBU SPOR 4" tvg-name="TIVIBU SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TIVIBU SPOR 4
+#EXTINF:-1 tvg-id="TIVIBU SPOR 4" tvg-name="TIVIBU SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TIVIBU SPOR 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=684452_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT HABER" tvg-name="BEIN SPORT HABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT HABER
+#EXTINF:-1 tvg-id="BEIN SPORT HABER" tvg-name="BEIN SPORT HABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT HABER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930644_&extension=ts
-#EXTINF:-1 tvg-id="BEIN" tvg-name="BEIN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN
+#EXTINF:-1 tvg-id="BEIN" tvg-name="BEIN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929577_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT FEED" tvg-name="BEIN SPORT FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT FEED
+#EXTINF:-1 tvg-id="BEIN SPORT FEED" tvg-name="BEIN SPORT FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT FEED
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930639_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 1 RAW" tvg-name="BEIN SPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 1 RAW
+#EXTINF:-1 tvg-id="BEIN SPORT 1 RAW" tvg-name="BEIN SPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929024_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 1" tvg-name="BEIN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 1
+#EXTINF:-1 tvg-id="BEIN SPORT 1" tvg-name="BEIN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929023_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 2 RAW" tvg-name="BEIN SPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 2 RAW
+#EXTINF:-1 tvg-id="BEIN SPORT 2 RAW" tvg-name="BEIN SPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 2 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=933104_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 2" tvg-name="BEIN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 2
+#EXTINF:-1 tvg-id="BEIN SPORT 2" tvg-name="BEIN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929021_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 3 RAW" tvg-name="BEIN SPORT 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 3 RAW
+#EXTINF:-1 tvg-id="BEIN SPORT 3 RAW" tvg-name="BEIN SPORT 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 3 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=933105_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 3" tvg-name="BEIN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 3
+#EXTINF:-1 tvg-id="BEIN SPORT 3" tvg-name="BEIN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929020_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 4 RAW" tvg-name="BEIN SPORT 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 4 RAW
+#EXTINF:-1 tvg-id="BEIN SPORT 4 RAW" tvg-name="BEIN SPORT 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 4 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=933106_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 4" tvg-name="BEIN SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 4
+#EXTINF:-1 tvg-id="BEIN SPORT 4" tvg-name="BEIN SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929030_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 5 RAW" tvg-name="BEIN SPORT 5 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 5 RAW
+#EXTINF:-1 tvg-id="BEIN SPORT 5 RAW" tvg-name="BEIN SPORT 5 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 5 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=933108_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT 5" tvg-name="BEIN SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT 5
+#EXTINF:-1 tvg-id="BEIN SPORT 5" tvg-name="BEIN SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929029_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 1" tvg-name="BEIN SPORT MAX 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 1
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 1" tvg-name="BEIN SPORT MAX 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929028_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 2" tvg-name="BEIN SPORT MAX 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 2
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 2" tvg-name="BEIN SPORT MAX 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929019_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS HABER" tvg-name="b**N SPORTS HABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS HABER
+#EXTINF:-1 tvg-id="b**N SPORTS HABER" tvg-name="b**N SPORTS HABER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS HABER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552146_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 1 RAW" tvg-name="b**N SPORTS 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 1 RAW
+#EXTINF:-1 tvg-id="b**N SPORTS 1 RAW" tvg-name="b**N SPORTS 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552143_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 1 TICARI" tvg-name="b**N SPORTS 1 TICARI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 1 TICARI
+#EXTINF:-1 tvg-id="b**N SPORTS 1 TICARI" tvg-name="b**N SPORTS 1 TICARI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 1 TICARI
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932578_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 1 FEED" tvg-name="b**N SPORTS 1 FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 1 FEED
+#EXTINF:-1 tvg-id="b**N SPORTS 1 FEED" tvg-name="b**N SPORTS 1 FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 1 FEED
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932576_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 1" tvg-name="b**N SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 1
+#EXTINF:-1 tvg-id="b**N SPORTS 1" tvg-name="b**N SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552141_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 2 RAW" tvg-name="b**N SPORTS 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 2 RAW
+#EXTINF:-1 tvg-id="b**N SPORTS 2 RAW" tvg-name="b**N SPORTS 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 2 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552137_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 2" tvg-name="b**N SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 2
+#EXTINF:-1 tvg-id="b**N SPORTS 2" tvg-name="b**N SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552136_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 3 RAW" tvg-name="b**N SPORTS 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 3 RAW
+#EXTINF:-1 tvg-id="b**N SPORTS 3 RAW" tvg-name="b**N SPORTS 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 3 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552134_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 3" tvg-name="b**N SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 3
+#EXTINF:-1 tvg-id="b**N SPORTS 3" tvg-name="b**N SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552133_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 4 RAW" tvg-name="b**N SPORTS 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 4 RAW
+#EXTINF:-1 tvg-id="b**N SPORTS 4 RAW" tvg-name="b**N SPORTS 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 4 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552131_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 4" tvg-name="b**N SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 4
+#EXTINF:-1 tvg-id="b**N SPORTS 4" tvg-name="b**N SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552130_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 5 RAW" tvg-name="b**N SPORTS 5 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 5 RAW
+#EXTINF:-1 tvg-id="b**N SPORTS 5 RAW" tvg-name="b**N SPORTS 5 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 5 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552127_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS 5" tvg-name="b**N SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS 5
+#EXTINF:-1 tvg-id="b**N SPORTS 5" tvg-name="b**N SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552128_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS MAX 1" tvg-name="b**N SPORTS MAX 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS MAX 1
+#EXTINF:-1 tvg-id="b**N SPORTS MAX 1" tvg-name="b**N SPORTS MAX 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS MAX 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552126_&extension=ts
-#EXTINF:-1 tvg-id="b**N SPORTS MAX 2" tvg-name="b**N SPORTS MAX 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N SPORTS MAX 2
+#EXTINF:-1 tvg-id="b**N SPORTS MAX 2" tvg-name="b**N SPORTS MAX 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N SPORTS MAX 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552125_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR" tvg-name="TABii SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR
+#EXTINF:-1 tvg-id="TABii SPOR" tvg-name="TABii SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924983_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 1" tvg-name="TABii SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 1
+#EXTINF:-1 tvg-id="TABii SPOR 1" tvg-name="TABii SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924981_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 2" tvg-name="TABii SPOR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 2
+#EXTINF:-1 tvg-id="TABii SPOR 2" tvg-name="TABii SPOR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924979_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 3" tvg-name="TABii SPOR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 3
+#EXTINF:-1 tvg-id="TABii SPOR 3" tvg-name="TABii SPOR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924977_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 4" tvg-name="TABii SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 4
+#EXTINF:-1 tvg-id="TABii SPOR 4" tvg-name="TABii SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924975_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 5" tvg-name="TABii SPOR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 5
+#EXTINF:-1 tvg-id="TABii SPOR 5" tvg-name="TABii SPOR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924973_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 6" tvg-name="TABii SPOR 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 6
+#EXTINF:-1 tvg-id="TABii SPOR 6" tvg-name="TABii SPOR 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924971_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 7" tvg-name="TABii SPOR 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 7
+#EXTINF:-1 tvg-id="TABii SPOR 7" tvg-name="TABii SPOR 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924969_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 8" tvg-name="TABii SPOR 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 8
+#EXTINF:-1 tvg-id="TABii SPOR 8" tvg-name="TABii SPOR 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924967_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 9" tvg-name="TABii SPOR 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 9
+#EXTINF:-1 tvg-id="TABii SPOR 9" tvg-name="TABii SPOR 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924965_&extension=ts
-#EXTINF:-1 tvg-id="TABii SPOR 10" tvg-name="TABii SPOR 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TABii SPOR 10
+#EXTINF:-1 tvg-id="TABii SPOR 10" tvg-name="TABii SPOR 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TABii SPOR 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924963_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 1" tvg-name="EXXEN SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 1
+#EXTINF:-1 tvg-id="EXXEN SPORTS 1" tvg-name="EXXEN SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924962_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 2" tvg-name="EXXEN SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 2
+#EXTINF:-1 tvg-id="EXXEN SPORTS 2" tvg-name="EXXEN SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924960_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 3" tvg-name="EXXEN SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 3
+#EXTINF:-1 tvg-id="EXXEN SPORTS 3" tvg-name="EXXEN SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924959_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 4" tvg-name="EXXEN SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 4
+#EXTINF:-1 tvg-id="EXXEN SPORTS 4" tvg-name="EXXEN SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924958_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 5" tvg-name="EXXEN SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 5
+#EXTINF:-1 tvg-id="EXXEN SPORTS 5" tvg-name="EXXEN SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924957_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 6" tvg-name="EXXEN SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 6
+#EXTINF:-1 tvg-id="EXXEN SPORTS 6" tvg-name="EXXEN SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924956_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 7" tvg-name="EXXEN SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 7
+#EXTINF:-1 tvg-id="EXXEN SPORTS 7" tvg-name="EXXEN SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924955_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN SPORTS 8" tvg-name="EXXEN SPORTS 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN SPORTS 8
+#EXTINF:-1 tvg-id="EXXEN SPORTS 8" tvg-name="EXXEN SPORTS 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN SPORTS 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924954_&extension=ts
-#EXTINF:-1 tvg-id="b**N MOVIES TURK" tvg-name="b**N MOVIES TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",b**N MOVIES TURK
+#EXTINF:-1 tvg-id="b**N MOVIES TURK" tvg-name="b**N MOVIES TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",b**N MOVIES TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436877_&extension=ts
-#EXTINF:-1 tvg-id="DIZI SMART PREMIUM" tvg-name="DIZI SMART PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI SMART PREMIUM
+#EXTINF:-1 tvg-id="DIZI SMART PREMIUM" tvg-name="DIZI SMART PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI SMART PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436848_&extension=ts
-#EXTINF:-1 tvg-id="DIZI SMART MAX" tvg-name="DIZI SMART MAX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI SMART MAX
+#EXTINF:-1 tvg-id="DIZI SMART MAX" tvg-name="DIZI SMART MAX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI SMART MAX
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436846_&extension=ts
-#EXTINF:-1 tvg-id="MOVIESMART TURK" tvg-name="MOVIESMART TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MOVIESMART TURK
+#EXTINF:-1 tvg-id="MOVIESMART TURK" tvg-name="MOVIESMART TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MOVIESMART TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436844_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV" tvg-name="SINEMA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV
+#EXTINF:-1 tvg-id="SINEMA TV" tvg-name="SINEMA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436838_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV 2" tvg-name="SINEMA TV 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV 2
+#EXTINF:-1 tvg-id="SINEMA TV 2" tvg-name="SINEMA TV 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436836_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV AILE" tvg-name="SINEMA TV AILE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV AILE
+#EXTINF:-1 tvg-id="SINEMA TV AILE" tvg-name="SINEMA TV AILE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV AILE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436834_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV AILE 2" tvg-name="SINEMA TV AILE 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV AILE 2
+#EXTINF:-1 tvg-id="SINEMA TV AILE 2" tvg-name="SINEMA TV AILE 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV AILE 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436832_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV YERLI" tvg-name="SINEMA TV YERLI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV YERLI
+#EXTINF:-1 tvg-id="SINEMA TV YERLI" tvg-name="SINEMA TV YERLI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV YERLI
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436830_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV YERLI 2" tvg-name="SINEMA TV YERLI 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV YERLI 2
+#EXTINF:-1 tvg-id="SINEMA TV YERLI 2" tvg-name="SINEMA TV YERLI 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV YERLI 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436828_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV KOMEDI" tvg-name="SINEMA TV KOMEDI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV KOMEDI
+#EXTINF:-1 tvg-id="SINEMA TV KOMEDI" tvg-name="SINEMA TV KOMEDI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV KOMEDI
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436826_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV KOMEDI 2" tvg-name="SINEMA TV KOMEDI 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV KOMEDI 2
+#EXTINF:-1 tvg-id="SINEMA TV KOMEDI 2" tvg-name="SINEMA TV KOMEDI 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV KOMEDI 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436824_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV AKSIYON" tvg-name="SINEMA TV AKSIYON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV AKSIYON
+#EXTINF:-1 tvg-id="SINEMA TV AKSIYON" tvg-name="SINEMA TV AKSIYON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV AKSIYON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436822_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV AKSIYON 2" tvg-name="SINEMA TV AKSIYON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV AKSIYON 2
+#EXTINF:-1 tvg-id="SINEMA TV AKSIYON 2" tvg-name="SINEMA TV AKSIYON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV AKSIYON 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436820_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV 1001" tvg-name="SINEMA TV 1001" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV 1001
+#EXTINF:-1 tvg-id="SINEMA TV 1001" tvg-name="SINEMA TV 1001" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV 1001
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436818_&extension=ts
-#EXTINF:-1 tvg-id="SINEMA TV 1002" tvg-name="SINEMA TV 1002" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SINEMA TV 1002
+#EXTINF:-1 tvg-id="SINEMA TV 1002" tvg-name="SINEMA TV 1002" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SINEMA TV 1002
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=436816_&extension=ts
-#EXTINF:-1 tvg-id="PROTURK UZAKDOGU" tvg-name="PROTURK UZAKDOGU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PROTURK UZAKDOGU
+#EXTINF:-1 tvg-id="PROTURK UZAKDOGU" tvg-name="PROTURK UZAKDOGU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PROTURK UZAKDOGU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560387_&extension=ts
-#EXTINF:-1 tvg-id="PROTURK BILIM KURGU" tvg-name="PROTURK BILIM KURGU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PROTURK BILIM KURGU
+#EXTINF:-1 tvg-id="PROTURK BILIM KURGU" tvg-name="PROTURK BILIM KURGU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PROTURK BILIM KURGU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560386_&extension=ts
-#EXTINF:-1 tvg-id="PROTURK YERLİ" tvg-name="PROTURK YERLİ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PROTURK YERLİ
+#EXTINF:-1 tvg-id="PROTURK YERLİ" tvg-name="PROTURK YERLİ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PROTURK YERLİ
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560385_&extension=ts
-#EXTINF:-1 tvg-id="PROTURK ORJİNAL" tvg-name="PROTURK ORJİNAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PROTURK ORJİNAL
+#EXTINF:-1 tvg-id="PROTURK ORJİNAL" tvg-name="PROTURK ORJİNAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PROTURK ORJİNAL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560384_&extension=ts
-#EXTINF:-1 tvg-id="SMART BOX BELGESEL" tvg-name="SMART BOX BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SMART BOX BELGESEL
+#EXTINF:-1 tvg-id="SMART BOX BELGESEL" tvg-name="SMART BOX BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SMART BOX BELGESEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560359_&extension=ts
-#EXTINF:-1 tvg-id="PROTURK YESILCAM" tvg-name="PROTURK YESILCAM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PROTURK YESILCAM
+#EXTINF:-1 tvg-id="PROTURK YESILCAM" tvg-name="PROTURK YESILCAM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PROTURK YESILCAM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560356_&extension=ts
-#EXTINF:-1 tvg-id="PROTURK ANIMASYON" tvg-name="PROTURK ANIMASYON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PROTURK ANIMASYON
+#EXTINF:-1 tvg-id="PROTURK ANIMASYON" tvg-name="PROTURK ANIMASYON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PROTURK ANIMASYON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560355_&extension=ts
-#EXTINF:-1 tvg-id="NEOCINE TURK" tvg-name="NEOCINE TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NEOCINE TURK
+#EXTINF:-1 tvg-id="NEOCINE TURK" tvg-name="NEOCINE TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NEOCINE TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560322_&extension=ts
-#EXTINF:-1 tvg-id="ARENABOX BELGESEL" tvg-name="ARENABOX BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ARENABOX BELGESEL
+#EXTINF:-1 tvg-id="ARENABOX BELGESEL" tvg-name="ARENABOX BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ARENABOX BELGESEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=560291_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN: KATARSIS" tvg-name="EXXEN: KATARSIS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN: KATARSIS
+#EXTINF:-1 tvg-id="EXXEN: KATARSIS" tvg-name="EXXEN: KATARSIS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN: KATARSIS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=597527_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN: KONUSANLAR" tvg-name="EXXEN: KONUSANLAR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN: KONUSANLAR
+#EXTINF:-1 tvg-id="EXXEN: KONUSANLAR" tvg-name="EXXEN: KONUSANLAR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN: KONUSANLAR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=597526_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN: LEYLA ILE MECNUN" tvg-name="EXXEN: LEYLA ILE MECNUN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN: LEYLA ILE MECNUN
+#EXTINF:-1 tvg-id="EXXEN: LEYLA ILE MECNUN" tvg-name="EXXEN: LEYLA ILE MECNUN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN: LEYLA ILE MECNUN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=597525_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN: SIHIRLI ANNEM" tvg-name="EXXEN: SIHIRLI ANNEM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN: SIHIRLI ANNEM
+#EXTINF:-1 tvg-id="EXXEN: SIHIRLI ANNEM" tvg-name="EXXEN: SIHIRLI ANNEM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN: SIHIRLI ANNEM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=597524_&extension=ts
-#EXTINF:-1 tvg-id="EXXEN: TOLGSHOW" tvg-name="EXXEN: TOLGSHOW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXXEN: TOLGSHOW
+#EXTINF:-1 tvg-id="EXXEN: TOLGSHOW" tvg-name="EXXEN: TOLGSHOW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXXEN: TOLGSHOW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=597523_&extension=ts
-#EXTINF:-1 tvg-id="KUZEY YILDIZI ILK ASK" tvg-name="KUZEY YILDIZI ILK ASK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",KUZEY YILDIZI ILK ASK
+#EXTINF:-1 tvg-id="KUZEY YILDIZI ILK ASK" tvg-name="KUZEY YILDIZI ILK ASK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",KUZEY YILDIZI ILK ASK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553776_&extension=ts
-#EXTINF:-1 tvg-id="TURKMEN DUGUNU" tvg-name="TURKMEN DUGUNU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TURKMEN DUGUNU
+#EXTINF:-1 tvg-id="TURKMEN DUGUNU" tvg-name="TURKMEN DUGUNU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TURKMEN DUGUNU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553678_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 TESKILAT SEZON 2" tvg-name="DIZI 24/7 TESKILAT SEZON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 TESKILAT SEZON 2
+#EXTINF:-1 tvg-id="DIZI 24/7 TESKILAT SEZON 2" tvg-name="DIZI 24/7 TESKILAT SEZON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 TESKILAT SEZON 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552888_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 VIKINGLER" tvg-name="DIZI 24/7 VIKINGLER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 VIKINGLER
+#EXTINF:-1 tvg-id="DIZI 24/7 VIKINGLER" tvg-name="DIZI 24/7 VIKINGLER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 VIKINGLER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552887_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 GAME OF THRONES" tvg-name="DIZI 24/7 GAME OF THRONES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 GAME OF THRONES
+#EXTINF:-1 tvg-id="DIZI 24/7 GAME OF THRONES" tvg-name="DIZI 24/7 GAME OF THRONES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 GAME OF THRONES
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552886_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 THE PROTECTOR [HAKAN MUHAFIZ]" tvg-name="DIZI 24/7 THE PROTECTOR [HAKAN MUHAFIZ]" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 THE PROTECTOR [HAKAN MUHAFIZ]
+#EXTINF:-1 tvg-id="DIZI 24/7 THE PROTECTOR [HAKAN MUHAFIZ]" tvg-name="DIZI 24/7 THE PROTECTOR [HAKAN MUHAFIZ]" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 THE PROTECTOR [HAKAN MUHAFIZ]
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552884_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 TOLGSHOW FILTRESIZ [EXXEN]" tvg-name="DIZI 24/7 TOLGSHOW FILTRESIZ [EXXEN]" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 TOLGSHOW FILTRESIZ [EXXEN]
+#EXTINF:-1 tvg-id="DIZI 24/7 TOLGSHOW FILTRESIZ [EXXEN]" tvg-name="DIZI 24/7 TOLGSHOW FILTRESIZ [EXXEN]" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 TOLGSHOW FILTRESIZ [EXXEN]
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552883_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 KONUSANLAR" tvg-name="DIZI 24/7 KONUSANLAR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 KONUSANLAR
+#EXTINF:-1 tvg-id="DIZI 24/7 KONUSANLAR" tvg-name="DIZI 24/7 KONUSANLAR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 KONUSANLAR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552881_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 KONUSANLAR YOU TUBE" tvg-name="DIZI 24/7 KONUSANLAR YOU TUBE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 KONUSANLAR YOU TUBE
+#EXTINF:-1 tvg-id="DIZI 24/7 KONUSANLAR YOU TUBE" tvg-name="DIZI 24/7 KONUSANLAR YOU TUBE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 KONUSANLAR YOU TUBE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552880_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 AILE SIRKETI" tvg-name="DIZI 24/7 AILE SIRKETI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 AILE SIRKETI
+#EXTINF:-1 tvg-id="DIZI 24/7 AILE SIRKETI" tvg-name="DIZI 24/7 AILE SIRKETI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 AILE SIRKETI
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552879_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 BEHZAT C" tvg-name="DIZI 24/7 BEHZAT C" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 BEHZAT C
+#EXTINF:-1 tvg-id="DIZI 24/7 BEHZAT C" tvg-name="DIZI 24/7 BEHZAT C" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 BEHZAT C
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552878_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 ARIZA" tvg-name="DIZI 24/7 ARIZA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 ARIZA
+#EXTINF:-1 tvg-id="DIZI 24/7 ARIZA" tvg-name="DIZI 24/7 ARIZA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 ARIZA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552876_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 COCUKLAR DUYMASIN" tvg-name="DIZI 24/7 COCUKLAR DUYMASIN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 COCUKLAR DUYMASIN
+#EXTINF:-1 tvg-id="DIZI 24/7 COCUKLAR DUYMASIN" tvg-name="DIZI 24/7 COCUKLAR DUYMASIN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 COCUKLAR DUYMASIN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552875_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 CUKUR" tvg-name="DIZI 24/7 CUKUR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 CUKUR
+#EXTINF:-1 tvg-id="DIZI 24/7 CUKUR" tvg-name="DIZI 24/7 CUKUR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 CUKUR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552874_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 1. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 1. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 1. SEZON
+#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 1. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 1. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 1. SEZON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552873_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 2. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 2. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 2. SEZON
+#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 2. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 2. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 2. SEZON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552872_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 3. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 3. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 3. SEZON
+#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 3. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 3. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 3. SEZON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552871_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 4. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 4. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 4. SEZON
+#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 4. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 4. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 4. SEZON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552870_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 5. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 5. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 5. SEZON
+#EXTINF:-1 tvg-id="DIZI 24/7 DIRILIS ERTUGRUL 5. SEZON" tvg-name="DIZI 24/7 DIRILIS ERTUGRUL 5. SEZON" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 DIRILIS ERTUGRUL 5. SEZON
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552869_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 ICERDE" tvg-name="DIZI 24/7 ICERDE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 ICERDE
+#EXTINF:-1 tvg-id="DIZI 24/7 ICERDE" tvg-name="DIZI 24/7 ICERDE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 ICERDE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552868_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 MUHTESEM YUZYIL" tvg-name="DIZI 24/7 MUHTESEM YUZYIL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 MUHTESEM YUZYIL
+#EXTINF:-1 tvg-id="DIZI 24/7 MUHTESEM YUZYIL" tvg-name="DIZI 24/7 MUHTESEM YUZYIL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 MUHTESEM YUZYIL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552867_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 EZEL" tvg-name="DIZI 24/7 EZEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 EZEL
+#EXTINF:-1 tvg-id="DIZI 24/7 EZEL" tvg-name="DIZI 24/7 EZEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 EZEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552866_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 ASK-I MEMNU" tvg-name="DIZI 24/7 ASK-I MEMNU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 ASK-I MEMNU
+#EXTINF:-1 tvg-id="DIZI 24/7 ASK-I MEMNU" tvg-name="DIZI 24/7 ASK-I MEMNU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 ASK-I MEMNU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552864_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 BINBIR GECE" tvg-name="DIZI 24/7 BINBIR GECE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 BINBIR GECE
+#EXTINF:-1 tvg-id="DIZI 24/7 BINBIR GECE" tvg-name="DIZI 24/7 BINBIR GECE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 BINBIR GECE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552862_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 KURTLAR VADISI 1-150 BÖLÜM" tvg-name="DIZI 24/7 KURTLAR VADISI 1-150 BÖLÜM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 KURTLAR VADISI 1-150 BÖLÜM
+#EXTINF:-1 tvg-id="DIZI 24/7 KURTLAR VADISI 1-150 BÖLÜM" tvg-name="DIZI 24/7 KURTLAR VADISI 1-150 BÖLÜM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 KURTLAR VADISI 1-150 BÖLÜM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552861_&extension=ts
-#EXTINF:-1 tvg-id="DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM" tvg-name="DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM
+#EXTINF:-1 tvg-id="DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM" tvg-name="DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552860_&extension=ts
-#EXTINF:-1 tvg-id="TURKAN SORAY" tvg-name="TURKAN SORAY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TURKAN SORAY
+#EXTINF:-1 tvg-id="TURKAN SORAY" tvg-name="TURKAN SORAY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TURKAN SORAY
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=796937_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 1 7/24" tvg-name="ZERO YESİLCAM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 1 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 1 7/24" tvg-name="ZERO YESİLCAM 1 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 1 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768466_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 2 7/24" tvg-name="ZERO YESİLCAM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 2 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 2 7/24" tvg-name="ZERO YESİLCAM 2 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 2 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768465_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 3 7/24" tvg-name="ZERO YESİLCAM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 3 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 3 7/24" tvg-name="ZERO YESİLCAM 3 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 3 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768464_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 4 7/24" tvg-name="ZERO YESİLCAM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 4 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 4 7/24" tvg-name="ZERO YESİLCAM 4 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 4 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768463_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 5 7/24" tvg-name="ZERO YESİLCAM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 5 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 5 7/24" tvg-name="ZERO YESİLCAM 5 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 5 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768462_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 6 7/24" tvg-name="ZERO YESİLCAM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 6 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 6 7/24" tvg-name="ZERO YESİLCAM 6 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 6 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768461_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 7 7/24" tvg-name="ZERO YESİLCAM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 7 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 7 7/24" tvg-name="ZERO YESİLCAM 7 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 7 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768460_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 8 7/24" tvg-name="ZERO YESİLCAM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 8 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 8 7/24" tvg-name="ZERO YESİLCAM 8 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 8 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768459_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 9 7/24" tvg-name="ZERO YESİLCAM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 9 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 9 7/24" tvg-name="ZERO YESİLCAM 9 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 9 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768458_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 10 7/24" tvg-name="ZERO YESİLCAM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 10 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 10 7/24" tvg-name="ZERO YESİLCAM 10 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 10 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768457_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 11 7/24" tvg-name="ZERO YESİLCAM 11 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 11 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 11 7/24" tvg-name="ZERO YESİLCAM 11 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 11 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768456_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 12 7/24" tvg-name="ZERO YESİLCAM 12 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 12 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 12 7/24" tvg-name="ZERO YESİLCAM 12 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 12 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768455_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 13 7/24" tvg-name="ZERO YESİLCAM 13 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 13 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 13 7/24" tvg-name="ZERO YESİLCAM 13 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 13 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768454_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 14 7/24" tvg-name="ZERO YESİLCAM 14 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 14 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 14 7/24" tvg-name="ZERO YESİLCAM 14 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 14 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768453_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 15 7/24" tvg-name="ZERO YESİLCAM 15 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 15 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 15 7/24" tvg-name="ZERO YESİLCAM 15 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 15 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768452_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 16 7/24" tvg-name="ZERO YESİLCAM 16 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 16 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 16 7/24" tvg-name="ZERO YESİLCAM 16 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 16 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768451_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 17 7/24" tvg-name="ZERO YESİLCAM 17 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 17 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 17 7/24" tvg-name="ZERO YESİLCAM 17 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 17 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768450_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 18 7/24" tvg-name="ZERO YESİLCAM 18 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 18 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 18 7/24" tvg-name="ZERO YESİLCAM 18 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 18 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768449_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 19 7/24" tvg-name="ZERO YESİLCAM 19 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 19 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 19 7/24" tvg-name="ZERO YESİLCAM 19 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 19 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768448_&extension=ts
-#EXTINF:-1 tvg-id="ZERO YESİLCAM 20 7/24" tvg-name="ZERO YESİLCAM 20 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZERO YESİLCAM 20 7/24
+#EXTINF:-1 tvg-id="ZERO YESİLCAM 20 7/24" tvg-name="ZERO YESİLCAM 20 7/24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZERO YESİLCAM 20 7/24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=768447_&extension=ts
-#EXTINF:-1 tvg-id="FILM 7/24 | YESİLCAM TURKAN SORAY" tvg-name="FILM 7/24 | YESİLCAM TURKAN SORAY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FILM 7/24 | YESİLCAM TURKAN SORAY
+#EXTINF:-1 tvg-id="FILM 7/24 | YESİLCAM TURKAN SORAY" tvg-name="FILM 7/24 | YESİLCAM TURKAN SORAY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FILM 7/24 | YESİLCAM TURKAN SORAY
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553859_&extension=ts
-#EXTINF:-1 tvg-id="FILM 7/24 | YESİLCAM TURKAN SORAY 2" tvg-name="FILM 7/24 | YESİLCAM TURKAN SORAY 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FILM 7/24 | YESİLCAM TURKAN SORAY 2
+#EXTINF:-1 tvg-id="FILM 7/24 | YESİLCAM TURKAN SORAY 2" tvg-name="FILM 7/24 | YESİLCAM TURKAN SORAY 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FILM 7/24 | YESİLCAM TURKAN SORAY 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553858_&extension=ts
-#EXTINF:-1 tvg-id="FM: AVRASYA TURK" tvg-name="FM: AVRASYA TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: AVRASYA TURK
+#EXTINF:-1 tvg-id="FM: AVRASYA TURK" tvg-name="FM: AVRASYA TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: AVRASYA TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553102_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT ANTALYA RADYOSU" tvg-name="FM: TRT ANTALYA RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT ANTALYA RADYOSU
+#EXTINF:-1 tvg-id="FM: TRT ANTALYA RADYOSU" tvg-name="FM: TRT ANTALYA RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT ANTALYA RADYOSU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553101_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT CUKUROVA RADYOSU" tvg-name="FM: TRT CUKUROVA RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT CUKUROVA RADYOSU
+#EXTINF:-1 tvg-id="FM: TRT CUKUROVA RADYOSU" tvg-name="FM: TRT CUKUROVA RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT CUKUROVA RADYOSU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553100_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT GAP DIYARBAKIR" tvg-name="FM: TRT GAP DIYARBAKIR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT GAP DIYARBAKIR
+#EXTINF:-1 tvg-id="FM: TRT GAP DIYARBAKIR" tvg-name="FM: TRT GAP DIYARBAKIR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT GAP DIYARBAKIR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553099_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT ERZURUM RADYOSU" tvg-name="FM: TRT ERZURUM RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT ERZURUM RADYOSU
+#EXTINF:-1 tvg-id="FM: TRT ERZURUM RADYOSU" tvg-name="FM: TRT ERZURUM RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT ERZURUM RADYOSU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553098_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT TRABZON RADYOSU" tvg-name="FM: TRT TRABZON RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT TRABZON RADYOSU
+#EXTINF:-1 tvg-id="FM: TRT TRABZON RADYOSU" tvg-name="FM: TRT TRABZON RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT TRABZON RADYOSU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553097_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT MEMLEKETIM FM" tvg-name="FM: TRT MEMLEKETIM FM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT MEMLEKETIM FM
+#EXTINF:-1 tvg-id="FM: TRT MEMLEKETIM FM" tvg-name="FM: TRT MEMLEKETIM FM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT MEMLEKETIM FM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553096_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT TURKIYE'NIN SESI RADYOSU" tvg-name="FM: TRT TURKIYE'NIN SESI RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT TURKIYE'NIN SESI RADYOSU
+#EXTINF:-1 tvg-id="FM: TRT TURKIYE'NIN SESI RADYOSU" tvg-name="FM: TRT TURKIYE'NIN SESI RADYOSU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT TURKIYE'NIN SESI RADYOSU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553095_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT VOICE OF TURKEY WORLD" tvg-name="FM: TRT VOICE OF TURKEY WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT VOICE OF TURKEY WORLD
+#EXTINF:-1 tvg-id="FM: TRT VOICE OF TURKEY WORLD" tvg-name="FM: TRT VOICE OF TURKEY WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT VOICE OF TURKEY WORLD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553094_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT VOICE OF TURKEY EAST" tvg-name="FM: TRT VOICE OF TURKEY EAST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT VOICE OF TURKEY EAST
+#EXTINF:-1 tvg-id="FM: TRT VOICE OF TURKEY EAST" tvg-name="FM: TRT VOICE OF TURKEY EAST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT VOICE OF TURKEY EAST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553093_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT VOICE OF TURKEY WEST" tvg-name="FM: TRT VOICE OF TURKEY WEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT VOICE OF TURKEY WEST
+#EXTINF:-1 tvg-id="FM: TRT VOICE OF TURKEY WEST" tvg-name="FM: TRT VOICE OF TURKEY WEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT VOICE OF TURKEY WEST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553092_&extension=ts
-#EXTINF:-1 tvg-id="FM: TRT RADYO 6" tvg-name="FM: TRT RADYO 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TRT RADYO 6
+#EXTINF:-1 tvg-id="FM: TRT RADYO 6" tvg-name="FM: TRT RADYO 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TRT RADYO 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553090_&extension=ts
-#EXTINF:-1 tvg-id="FM: JOYTURK FM" tvg-name="FM: JOYTURK FM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: JOYTURK FM
+#EXTINF:-1 tvg-id="FM: JOYTURK FM" tvg-name="FM: JOYTURK FM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: JOYTURK FM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553069_&extension=ts
-#EXTINF:-1 tvg-id="FM: JOY TURK ROCK" tvg-name="FM: JOY TURK ROCK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: JOY TURK ROCK
+#EXTINF:-1 tvg-id="FM: JOY TURK ROCK" tvg-name="FM: JOY TURK ROCK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: JOY TURK ROCK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553066_&extension=ts
-#EXTINF:-1 tvg-id="FM: NTV SPOR RADYO" tvg-name="FM: NTV SPOR RADYO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: NTV SPOR RADYO
+#EXTINF:-1 tvg-id="FM: NTV SPOR RADYO" tvg-name="FM: NTV SPOR RADYO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: NTV SPOR RADYO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553057_&extension=ts
-#EXTINF:-1 tvg-id="FM: POWERTURK AKUSTIK" tvg-name="FM: POWERTURK AKUSTIK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: POWERTURK AKUSTIK
+#EXTINF:-1 tvg-id="FM: POWERTURK AKUSTIK" tvg-name="FM: POWERTURK AKUSTIK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: POWERTURK AKUSTIK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553028_&extension=ts
-#EXTINF:-1 tvg-id="FM: POWERTURK TAPTAZE" tvg-name="FM: POWERTURK TAPTAZE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: POWERTURK TAPTAZE
+#EXTINF:-1 tvg-id="FM: POWERTURK TAPTAZE" tvg-name="FM: POWERTURK TAPTAZE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: POWERTURK TAPTAZE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553027_&extension=ts
-#EXTINF:-1 tvg-id="FM: RADYO SPOR" tvg-name="FM: RADYO SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: RADYO SPOR
+#EXTINF:-1 tvg-id="FM: RADYO SPOR" tvg-name="FM: RADYO SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: RADYO SPOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552983_&extension=ts
-#EXTINF:-1 tvg-id="FM: RADYO VATAN TURKU" tvg-name="FM: RADYO VATAN TURKU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: RADYO VATAN TURKU
+#EXTINF:-1 tvg-id="FM: RADYO VATAN TURKU" tvg-name="FM: RADYO VATAN TURKU" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: RADYO VATAN TURKU
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552977_&extension=ts
-#EXTINF:-1 tvg-id="FM: RETRO TURK" tvg-name="FM: RETRO TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: RETRO TURK
+#EXTINF:-1 tvg-id="FM: RETRO TURK" tvg-name="FM: RETRO TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: RETRO TURK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552973_&extension=ts
-#EXTINF:-1 tvg-id="FM: TURKU RADYO" tvg-name="FM: TURKU RADYO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TURKU RADYO
+#EXTINF:-1 tvg-id="FM: TURKU RADYO" tvg-name="FM: TURKU RADYO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TURKU RADYO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552961_&extension=ts
-#EXTINF:-1 tvg-id="FM: TURKULERLE TURKIYE" tvg-name="FM: TURKULERLE TURKIYE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: TURKULERLE TURKIYE
+#EXTINF:-1 tvg-id="FM: TURKULERLE TURKIYE" tvg-name="FM: TURKULERLE TURKIYE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: TURKULERLE TURKIYE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552960_&extension=ts
-#EXTINF:-1 tvg-id="FM: VIRGIN RADIO TURKIYE" tvg-name="FM: VIRGIN RADIO TURKIYE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FM: VIRGIN RADIO TURKIYE
+#EXTINF:-1 tvg-id="FM: VIRGIN RADIO TURKIYE" tvg-name="FM: VIRGIN RADIO TURKIYE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FM: VIRGIN RADIO TURKIYE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552958_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT" tvg-name="SKY SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT
+#EXTINF:-1 tvg-id="SKY SPORT" tvg-name="SKY SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=837351_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT NFL" tvg-name="SKY SPORT NFL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT NFL
+#EXTINF:-1 tvg-id="SKY SPORT NFL" tvg-name="SKY SPORT NFL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT NFL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932417_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT NEWS RAW" tvg-name="SKY SPORT NEWS RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT NEWS RAW
+#EXTINF:-1 tvg-id="SKY SPORT NEWS RAW" tvg-name="SKY SPORT NEWS RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT NEWS RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856335_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT NEWS" tvg-name="SKY SPORT NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT NEWS
+#EXTINF:-1 tvg-id="SKY SPORT NEWS" tvg-name="SKY SPORT NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT NEWS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856334_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT MIX RAW" tvg-name="SKY SPORT MIX RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT MIX RAW
+#EXTINF:-1 tvg-id="SKY SPORT MIX RAW" tvg-name="SKY SPORT MIX RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT MIX RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856332_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT MIX" tvg-name="SKY SPORT MIX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT MIX
+#EXTINF:-1 tvg-id="SKY SPORT MIX" tvg-name="SKY SPORT MIX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT MIX
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856331_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT TOP EVENT RAW" tvg-name="SKY SPORT TOP EVENT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT TOP EVENT RAW
+#EXTINF:-1 tvg-id="SKY SPORT TOP EVENT RAW" tvg-name="SKY SPORT TOP EVENT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT TOP EVENT RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856329_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT TOP EVENT" tvg-name="SKY SPORT TOP EVENT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT TOP EVENT
+#EXTINF:-1 tvg-id="SKY SPORT TOP EVENT" tvg-name="SKY SPORT TOP EVENT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT TOP EVENT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856328_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT F1 RAW" tvg-name="SKY SPORT F1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT F1 RAW
+#EXTINF:-1 tvg-id="SKY SPORT F1 RAW" tvg-name="SKY SPORT F1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT F1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856326_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT F1" tvg-name="SKY SPORT F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT F1
+#EXTINF:-1 tvg-id="SKY SPORT F1" tvg-name="SKY SPORT F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT F1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856325_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT PREMIER LEAGUE RAW" tvg-name="SKY SPORT PREMIER LEAGUE RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT PREMIER LEAGUE RAW
+#EXTINF:-1 tvg-id="SKY SPORT PREMIER LEAGUE RAW" tvg-name="SKY SPORT PREMIER LEAGUE RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT PREMIER LEAGUE RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856323_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT PREMIER LEAGUE" tvg-name="SKY SPORT PREMIER LEAGUE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT PREMIER LEAGUE
+#EXTINF:-1 tvg-id="SKY SPORT PREMIER LEAGUE" tvg-name="SKY SPORT PREMIER LEAGUE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT PREMIER LEAGUE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856322_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT TENNIS RAW" tvg-name="SKY SPORT TENNIS RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT TENNIS RAW
+#EXTINF:-1 tvg-id="SKY SPORT TENNIS RAW" tvg-name="SKY SPORT TENNIS RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT TENNIS RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856320_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT TENNIS" tvg-name="SKY SPORT TENNIS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT TENNIS
+#EXTINF:-1 tvg-id="SKY SPORT TENNIS" tvg-name="SKY SPORT TENNIS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT TENNIS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856319_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT GOLF RAW" tvg-name="SKY SPORT GOLF RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT GOLF RAW
+#EXTINF:-1 tvg-id="SKY SPORT GOLF RAW" tvg-name="SKY SPORT GOLF RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT GOLF RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856317_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT GOLF" tvg-name="SKY SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT GOLF
+#EXTINF:-1 tvg-id="SKY SPORT GOLF" tvg-name="SKY SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856316_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 1" tvg-name="SKY SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 1
+#EXTINF:-1 tvg-id="SKY SPORT 1" tvg-name="SKY SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856314_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 2" tvg-name="SKY SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 2
+#EXTINF:-1 tvg-id="SKY SPORT 2" tvg-name="SKY SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856312_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 3" tvg-name="SKY SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 3
+#EXTINF:-1 tvg-id="SKY SPORT 3" tvg-name="SKY SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856310_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 4" tvg-name="SKY SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 4
+#EXTINF:-1 tvg-id="SKY SPORT 4" tvg-name="SKY SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856308_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 5" tvg-name="SKY SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 5
+#EXTINF:-1 tvg-id="SKY SPORT 5" tvg-name="SKY SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856306_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 6" tvg-name="SKY SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 6
+#EXTINF:-1 tvg-id="SKY SPORT 6" tvg-name="SKY SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856304_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 7" tvg-name="SKY SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 7
+#EXTINF:-1 tvg-id="SKY SPORT 7" tvg-name="SKY SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856302_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 8" tvg-name="SKY SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 8
+#EXTINF:-1 tvg-id="SKY SPORT 8" tvg-name="SKY SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856300_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 9" tvg-name="SKY SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 9
+#EXTINF:-1 tvg-id="SKY SPORT 9" tvg-name="SKY SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856298_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 10" tvg-name="SKY SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 10
+#EXTINF:-1 tvg-id="SKY SPORT 10" tvg-name="SKY SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=856296_&extension=ts
-#EXTINF:-1 tvg-id="SPORTDIGITAL FUSSBALL" tvg-name="SPORTDIGITAL FUSSBALL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTDIGITAL FUSSBALL
+#EXTINF:-1 tvg-id="SPORTDIGITAL FUSSBALL" tvg-name="SPORTDIGITAL FUSSBALL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTDIGITAL FUSSBALL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1083_&extension=ts
-#EXTINF:-1 tvg-id="SPORTDIGITAL 1+" tvg-name="SPORTDIGITAL 1+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTDIGITAL 1+
+#EXTINF:-1 tvg-id="SPORTDIGITAL 1+" tvg-name="SPORTDIGITAL 1+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTDIGITAL 1+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=829393_&extension=ts
-#EXTINF:-1 tvg-id="SPORTDIGITAL EDGE" tvg-name="SPORTDIGITAL EDGE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTDIGITAL EDGE
+#EXTINF:-1 tvg-id="SPORTDIGITAL EDGE" tvg-name="SPORTDIGITAL EDGE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTDIGITAL EDGE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=837408_&extension=ts
-#EXTINF:-1 tvg-id="MORE THAN SPORTS" tvg-name="MORE THAN SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MORE THAN SPORTS
+#EXTINF:-1 tvg-id="MORE THAN SPORTS" tvg-name="MORE THAN SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MORE THAN SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=814923_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 1 RAW" tvg-name="EUROSPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 1 RAW
+#EXTINF:-1 tvg-id="EUROSPORT 1 RAW" tvg-name="EUROSPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1071_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 2 RAW" tvg-name="EUROSPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 2 RAW
+#EXTINF:-1 tvg-id="EUROSPORT 2 RAW" tvg-name="EUROSPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 2 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1074_&extension=ts
-#EXTINF:-1 tvg-id="SPORT 1 RAW" tvg-name="SPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT 1 RAW
+#EXTINF:-1 tvg-id="SPORT 1 RAW" tvg-name="SPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT 1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1077_&extension=ts
-#EXTINF:-1 tvg-id="SPORT 1" tvg-name="SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT 1
+#EXTINF:-1 tvg-id="SPORT 1" tvg-name="SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1078_&extension=ts
-#EXTINF:-1 tvg-id="AUTO MOTOR SPORT" tvg-name="AUTO MOTOR SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AUTO MOTOR SPORT
+#EXTINF:-1 tvg-id="AUTO MOTOR SPORT" tvg-name="AUTO MOTOR SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AUTO MOTOR SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1087_&extension=ts
-#EXTINF:-1 tvg-id="ESPORTS1" tvg-name="ESPORTS1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ESPORTS1
+#EXTINF:-1 tvg-id="ESPORTS1" tvg-name="ESPORTS1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ESPORTS1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=1092_&extension=ts
-#EXTINF:-1 tvg-id="SERVUS TV MOTORSPORT" tvg-name="SERVUS TV MOTORSPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SERVUS TV MOTORSPORT
+#EXTINF:-1 tvg-id="SERVUS TV MOTORSPORT" tvg-name="SERVUS TV MOTORSPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SERVUS TV MOTORSPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=815838_&extension=ts
-#EXTINF:-1 tvg-id="WEST: SPORTFREUNDE LOTTE" tvg-name="WEST: SPORTFREUNDE LOTTE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",WEST: SPORTFREUNDE LOTTE
+#EXTINF:-1 tvg-id="WEST: SPORTFREUNDE LOTTE" tvg-name="WEST: SPORTFREUNDE LOTTE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",WEST: SPORTFREUNDE LOTTE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927630_&extension=ts
-#EXTINF:-1 tvg-id="WEST: SPORTFREUNDE SIEGEN" tvg-name="WEST: SPORTFREUNDE SIEGEN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",WEST: SPORTFREUNDE SIEGEN
+#EXTINF:-1 tvg-id="WEST: SPORTFREUNDE SIEGEN" tvg-name="WEST: SPORTFREUNDE SIEGEN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",WEST: SPORTFREUNDE SIEGEN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927629_&extension=ts
-#EXTINF:-1 tvg-id="DAZN SPORTDIGITAL" tvg-name="DAZN SPORTDIGITAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DAZN SPORTDIGITAL
+#EXTINF:-1 tvg-id="DAZN SPORTDIGITAL" tvg-name="DAZN SPORTDIGITAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DAZN SPORTDIGITAL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=926941_&extension=ts
-#EXTINF:-1 tvg-id="DAZN EUROSPORT 1" tvg-name="DAZN EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DAZN EUROSPORT 1
+#EXTINF:-1 tvg-id="DAZN EUROSPORT 1" tvg-name="DAZN EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DAZN EUROSPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=926940_&extension=ts
-#EXTINF:-1 tvg-id="DAZN EUROSPORT 2" tvg-name="DAZN EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DAZN EUROSPORT 2
+#EXTINF:-1 tvg-id="DAZN EUROSPORT 2" tvg-name="DAZN EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DAZN EUROSPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=926939_&extension=ts
-#EXTINF:-1 tvg-id="DAZN SPORTSTAK" tvg-name="DAZN SPORTSTAK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DAZN SPORTSTAK
+#EXTINF:-1 tvg-id="DAZN SPORTSTAK" tvg-name="DAZN SPORTSTAK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DAZN SPORTSTAK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=926921_&extension=ts
-#EXTINF:-1 tvg-id="AMAZON PRIME SPORT" tvg-name="AMAZON PRIME SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AMAZON PRIME SPORT
+#EXTINF:-1 tvg-id="AMAZON PRIME SPORT" tvg-name="AMAZON PRIME SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AMAZON PRIME SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=622645_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 1" tvg-name="SKY SPORT AUSTRIA 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 1
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 1" tvg-name="SKY SPORT AUSTRIA 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=621474_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 2" tvg-name="SKY SPORT AUSTRIA 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 2
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 2" tvg-name="SKY SPORT AUSTRIA 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=621473_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 3" tvg-name="SKY SPORT AUSTRIA 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 3
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 3" tvg-name="SKY SPORT AUSTRIA 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=622499_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 4" tvg-name="SKY SPORT AUSTRIA 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 4
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 4" tvg-name="SKY SPORT AUSTRIA 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=621472_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 5" tvg-name="SKY SPORT AUSTRIA 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 5
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 5" tvg-name="SKY SPORT AUSTRIA 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=622582_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 6" tvg-name="SKY SPORT AUSTRIA 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 6
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 6" tvg-name="SKY SPORT AUSTRIA 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=621471_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 7" tvg-name="SKY SPORT AUSTRIA 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 7
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 7" tvg-name="SKY SPORT AUSTRIA 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=621470_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 8" tvg-name="SKY SPORT AUSTRIA 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT AUSTRIA 8
+#EXTINF:-1 tvg-id="SKY SPORT AUSTRIA 8" tvg-name="SKY SPORT AUSTRIA 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT AUSTRIA 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860045_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT D1" tvg-name="BLUE SPORT D1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT D1
+#EXTINF:-1 tvg-id="BLUE SPORT D1" tvg-name="BLUE SPORT D1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT D1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860031_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT D2" tvg-name="BLUE SPORT D2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT D2
+#EXTINF:-1 tvg-id="BLUE SPORT D2" tvg-name="BLUE SPORT D2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT D2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860030_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 1" tvg-name="BLUE SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 1
+#EXTINF:-1 tvg-id="BLUE SPORT 1" tvg-name="BLUE SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860029_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 2" tvg-name="BLUE SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 2
+#EXTINF:-1 tvg-id="BLUE SPORT 2" tvg-name="BLUE SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860028_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 3" tvg-name="BLUE SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 3
+#EXTINF:-1 tvg-id="BLUE SPORT 3" tvg-name="BLUE SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860027_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 4" tvg-name="BLUE SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 4
+#EXTINF:-1 tvg-id="BLUE SPORT 4" tvg-name="BLUE SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860026_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 5" tvg-name="BLUE SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 5
+#EXTINF:-1 tvg-id="BLUE SPORT 5" tvg-name="BLUE SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860025_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 6" tvg-name="BLUE SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 6
+#EXTINF:-1 tvg-id="BLUE SPORT 6" tvg-name="BLUE SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860024_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 7" tvg-name="BLUE SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 7
+#EXTINF:-1 tvg-id="BLUE SPORT 7" tvg-name="BLUE SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860023_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 8" tvg-name="BLUE SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 8
+#EXTINF:-1 tvg-id="BLUE SPORT 8" tvg-name="BLUE SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860022_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 9" tvg-name="BLUE SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 9
+#EXTINF:-1 tvg-id="BLUE SPORT 9" tvg-name="BLUE SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860021_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT 10" tvg-name="BLUE SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT 10
+#EXTINF:-1 tvg-id="BLUE SPORT 10" tvg-name="BLUE SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=860020_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 0" tvg-name="RTL+ SPORT EVENT 0" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 0
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 0" tvg-name="RTL+ SPORT EVENT 0" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 0
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867753_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 1" tvg-name="RTL+ SPORT EVENT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 1
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 1" tvg-name="RTL+ SPORT EVENT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579894_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 2" tvg-name="RTL+ SPORT EVENT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 2
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 2" tvg-name="RTL+ SPORT EVENT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579893_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 3" tvg-name="RTL+ SPORT EVENT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 3
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 3" tvg-name="RTL+ SPORT EVENT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579892_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 4" tvg-name="RTL+ SPORT EVENT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 4
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 4" tvg-name="RTL+ SPORT EVENT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579891_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 5" tvg-name="RTL+ SPORT EVENT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 5
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 5" tvg-name="RTL+ SPORT EVENT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579890_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 6" tvg-name="RTL+ SPORT EVENT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 6
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 6" tvg-name="RTL+ SPORT EVENT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579889_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 7" tvg-name="RTL+ SPORT EVENT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 7
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 7" tvg-name="RTL+ SPORT EVENT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579888_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 8" tvg-name="RTL+ SPORT EVENT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 8
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 8" tvg-name="RTL+ SPORT EVENT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579887_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 9" tvg-name="RTL+ SPORT EVENT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 9
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 9" tvg-name="RTL+ SPORT EVENT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579886_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 10" tvg-name="RTL+ SPORT EVENT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 10
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 10" tvg-name="RTL+ SPORT EVENT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=579885_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 11" tvg-name="RTL+ SPORT EVENT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 11
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 11" tvg-name="RTL+ SPORT EVENT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873469_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 12" tvg-name="RTL+ SPORT EVENT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 12
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 12" tvg-name="RTL+ SPORT EVENT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873468_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 13" tvg-name="RTL+ SPORT EVENT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 13
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 13" tvg-name="RTL+ SPORT EVENT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873467_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 14" tvg-name="RTL+ SPORT EVENT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 14
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 14" tvg-name="RTL+ SPORT EVENT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873466_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 15" tvg-name="RTL+ SPORT EVENT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 15
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 15" tvg-name="RTL+ SPORT EVENT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873465_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 16" tvg-name="RTL+ SPORT EVENT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 16
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 16" tvg-name="RTL+ SPORT EVENT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 16
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873464_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 17" tvg-name="RTL+ SPORT EVENT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 17
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 17" tvg-name="RTL+ SPORT EVENT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 17
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873463_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 18" tvg-name="RTL+ SPORT EVENT 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 18
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 18" tvg-name="RTL+ SPORT EVENT 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 18
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873462_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 19" tvg-name="RTL+ SPORT EVENT 19" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 19
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 19" tvg-name="RTL+ SPORT EVENT 19" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 19
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873461_&extension=ts
-#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 20" tvg-name="RTL+ SPORT EVENT 20" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTL+ SPORT EVENT 20
+#EXTINF:-1 tvg-id="RTL+ SPORT EVENT 20" tvg-name="RTL+ SPORT EVENT 20" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTL+ SPORT EVENT 20
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=873460_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 1" tvg-name="MAGENTA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 1
+#EXTINF:-1 tvg-id="MAGENTA SPORT 1" tvg-name="MAGENTA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874920_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 2" tvg-name="MAGENTA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 2
+#EXTINF:-1 tvg-id="MAGENTA SPORT 2" tvg-name="MAGENTA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874918_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 3" tvg-name="MAGENTA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 3
+#EXTINF:-1 tvg-id="MAGENTA SPORT 3" tvg-name="MAGENTA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874916_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 4" tvg-name="MAGENTA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 4
+#EXTINF:-1 tvg-id="MAGENTA SPORT 4" tvg-name="MAGENTA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874914_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 5" tvg-name="MAGENTA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 5
+#EXTINF:-1 tvg-id="MAGENTA SPORT 5" tvg-name="MAGENTA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874912_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 6" tvg-name="MAGENTA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 6
+#EXTINF:-1 tvg-id="MAGENTA SPORT 6" tvg-name="MAGENTA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874910_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 7" tvg-name="MAGENTA SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 7
+#EXTINF:-1 tvg-id="MAGENTA SPORT 7" tvg-name="MAGENTA SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874908_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 8" tvg-name="MAGENTA SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 8
+#EXTINF:-1 tvg-id="MAGENTA SPORT 8" tvg-name="MAGENTA SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874906_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 9" tvg-name="MAGENTA SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 9
+#EXTINF:-1 tvg-id="MAGENTA SPORT 9" tvg-name="MAGENTA SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874904_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 10" tvg-name="MAGENTA SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 10
+#EXTINF:-1 tvg-id="MAGENTA SPORT 10" tvg-name="MAGENTA SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874902_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 11" tvg-name="MAGENTA SPORT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 11
+#EXTINF:-1 tvg-id="MAGENTA SPORT 11" tvg-name="MAGENTA SPORT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874900_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 12" tvg-name="MAGENTA SPORT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 12
+#EXTINF:-1 tvg-id="MAGENTA SPORT 12" tvg-name="MAGENTA SPORT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874898_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 13" tvg-name="MAGENTA SPORT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 13
+#EXTINF:-1 tvg-id="MAGENTA SPORT 13" tvg-name="MAGENTA SPORT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874896_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 14" tvg-name="MAGENTA SPORT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 14
+#EXTINF:-1 tvg-id="MAGENTA SPORT 14" tvg-name="MAGENTA SPORT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874894_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 15" tvg-name="MAGENTA SPORT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 15
+#EXTINF:-1 tvg-id="MAGENTA SPORT 15" tvg-name="MAGENTA SPORT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874892_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 16" tvg-name="MAGENTA SPORT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 16
+#EXTINF:-1 tvg-id="MAGENTA SPORT 16" tvg-name="MAGENTA SPORT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 16
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874890_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 17" tvg-name="MAGENTA SPORT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 17
+#EXTINF:-1 tvg-id="MAGENTA SPORT 17" tvg-name="MAGENTA SPORT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 17
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874888_&extension=ts
-#EXTINF:-1 tvg-id="MAGENTA SPORT 18" tvg-name="MAGENTA SPORT 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAGENTA SPORT 18
+#EXTINF:-1 tvg-id="MAGENTA SPORT 18" tvg-name="MAGENTA SPORT 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAGENTA SPORT 18
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874886_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 1" tvg-name="DYN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 1
+#EXTINF:-1 tvg-id="DYN SPORT 1" tvg-name="DYN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932784_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 2" tvg-name="DYN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 2
+#EXTINF:-1 tvg-id="DYN SPORT 2" tvg-name="DYN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932783_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 3" tvg-name="DYN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 3
+#EXTINF:-1 tvg-id="DYN SPORT 3" tvg-name="DYN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932782_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 4" tvg-name="DYN SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 4
+#EXTINF:-1 tvg-id="DYN SPORT 4" tvg-name="DYN SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932781_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 5" tvg-name="DYN SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 5
+#EXTINF:-1 tvg-id="DYN SPORT 5" tvg-name="DYN SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932780_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 6" tvg-name="DYN SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 6
+#EXTINF:-1 tvg-id="DYN SPORT 6" tvg-name="DYN SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932779_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 7" tvg-name="DYN SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 7
+#EXTINF:-1 tvg-id="DYN SPORT 7" tvg-name="DYN SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932778_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 8" tvg-name="DYN SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 8
+#EXTINF:-1 tvg-id="DYN SPORT 8" tvg-name="DYN SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932777_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 9" tvg-name="DYN SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 9
+#EXTINF:-1 tvg-id="DYN SPORT 9" tvg-name="DYN SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932776_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 10" tvg-name="DYN SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 10
+#EXTINF:-1 tvg-id="DYN SPORT 10" tvg-name="DYN SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932775_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 11" tvg-name="DYN SPORT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 11
+#EXTINF:-1 tvg-id="DYN SPORT 11" tvg-name="DYN SPORT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932774_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 12" tvg-name="DYN SPORT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 12
+#EXTINF:-1 tvg-id="DYN SPORT 12" tvg-name="DYN SPORT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932773_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 13" tvg-name="DYN SPORT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 13
+#EXTINF:-1 tvg-id="DYN SPORT 13" tvg-name="DYN SPORT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932772_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 14" tvg-name="DYN SPORT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 14
+#EXTINF:-1 tvg-id="DYN SPORT 14" tvg-name="DYN SPORT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932771_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 15" tvg-name="DYN SPORT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 15
+#EXTINF:-1 tvg-id="DYN SPORT 15" tvg-name="DYN SPORT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932770_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 16" tvg-name="DYN SPORT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 16
+#EXTINF:-1 tvg-id="DYN SPORT 16" tvg-name="DYN SPORT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 16
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932769_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 17" tvg-name="DYN SPORT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 17
+#EXTINF:-1 tvg-id="DYN SPORT 17" tvg-name="DYN SPORT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 17
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932768_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 18" tvg-name="DYN SPORT 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 18
+#EXTINF:-1 tvg-id="DYN SPORT 18" tvg-name="DYN SPORT 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 18
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932767_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 19" tvg-name="DYN SPORT 19" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 19
+#EXTINF:-1 tvg-id="DYN SPORT 19" tvg-name="DYN SPORT 19" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 19
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932766_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 20" tvg-name="DYN SPORT 20" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 20
+#EXTINF:-1 tvg-id="DYN SPORT 20" tvg-name="DYN SPORT 20" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 20
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932765_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 21" tvg-name="DYN SPORT 21" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 21
+#EXTINF:-1 tvg-id="DYN SPORT 21" tvg-name="DYN SPORT 21" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 21
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932764_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 22" tvg-name="DYN SPORT 22" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 22
+#EXTINF:-1 tvg-id="DYN SPORT 22" tvg-name="DYN SPORT 22" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 22
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932763_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 23" tvg-name="DYN SPORT 23" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 23
+#EXTINF:-1 tvg-id="DYN SPORT 23" tvg-name="DYN SPORT 23" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 23
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932762_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 24" tvg-name="DYN SPORT 24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 24
+#EXTINF:-1 tvg-id="DYN SPORT 24" tvg-name="DYN SPORT 24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932761_&extension=ts
-#EXTINF:-1 tvg-id="DYN SPORT 25" tvg-name="DYN SPORT 25" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DYN SPORT 25
+#EXTINF:-1 tvg-id="DYN SPORT 25" tvg-name="DYN SPORT 25" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DYN SPORT 25
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932760_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPA DEL.2 INFO" tvg-name="SPORTEUROPA DEL.2 INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPA DEL.2 INFO
+#EXTINF:-1 tvg-id="SPORTEUROPA DEL.2 INFO" tvg-name="SPORTEUROPA DEL.2 INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPA DEL.2 INFO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932738_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 1" tvg-name="SPORTEUROPE.TV DEL.2 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 1
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 1" tvg-name="SPORTEUROPE.TV DEL.2 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932737_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 2" tvg-name="SPORTEUROPE.TV DEL.2 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 2
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 2" tvg-name="SPORTEUROPE.TV DEL.2 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932736_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 3" tvg-name="SPORTEUROPE.TV DEL.2 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 3
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 3" tvg-name="SPORTEUROPE.TV DEL.2 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932735_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 4" tvg-name="SPORTEUROPE.TV DEL.2 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 4
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 4" tvg-name="SPORTEUROPE.TV DEL.2 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932734_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 5" tvg-name="SPORTEUROPE.TV DEL.2 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 5
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 5" tvg-name="SPORTEUROPE.TV DEL.2 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932733_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 6" tvg-name="SPORTEUROPE.TV DEL.2 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 6
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 6" tvg-name="SPORTEUROPE.TV DEL.2 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932732_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 7" tvg-name="SPORTEUROPE.TV DEL.2 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 7
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 7" tvg-name="SPORTEUROPE.TV DEL.2 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932731_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 8" tvg-name="SPORTEUROPE.TV DEL.2 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 8
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 8" tvg-name="SPORTEUROPE.TV DEL.2 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932730_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 9" tvg-name="SPORTEUROPE.TV DEL.2 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 9
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 9" tvg-name="SPORTEUROPE.TV DEL.2 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932729_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 10" tvg-name="SPORTEUROPE.TV DEL.2 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV DEL.2 10
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV DEL.2 10" tvg-name="SPORTEUROPE.TV DEL.2 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV DEL.2 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932728_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPA EISHOCKEY INFO" tvg-name="SPORTEUROPA EISHOCKEY INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPA EISHOCKEY INFO
+#EXTINF:-1 tvg-id="SPORTEUROPA EISHOCKEY INFO" tvg-name="SPORTEUROPA EISHOCKEY INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPA EISHOCKEY INFO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932727_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 1" tvg-name="SPORTEUROPE.TV EISHOCKEY 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 1
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 1" tvg-name="SPORTEUROPE.TV EISHOCKEY 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932726_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 2" tvg-name="SPORTEUROPE.TV EISHOCKEY 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 2
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 2" tvg-name="SPORTEUROPE.TV EISHOCKEY 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932725_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 3" tvg-name="SPORTEUROPE.TV EISHOCKEY 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 3
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 3" tvg-name="SPORTEUROPE.TV EISHOCKEY 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932724_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 4" tvg-name="SPORTEUROPE.TV EISHOCKEY 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 4
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 4" tvg-name="SPORTEUROPE.TV EISHOCKEY 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932723_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 5" tvg-name="SPORTEUROPE.TV EISHOCKEY 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 5
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 5" tvg-name="SPORTEUROPE.TV EISHOCKEY 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932722_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 6" tvg-name="SPORTEUROPE.TV EISHOCKEY 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 6
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 6" tvg-name="SPORTEUROPE.TV EISHOCKEY 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932721_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 7" tvg-name="SPORTEUROPE.TV EISHOCKEY 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 7
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 7" tvg-name="SPORTEUROPE.TV EISHOCKEY 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932720_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 8" tvg-name="SPORTEUROPE.TV EISHOCKEY 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 8
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 8" tvg-name="SPORTEUROPE.TV EISHOCKEY 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932719_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 9" tvg-name="SPORTEUROPE.TV EISHOCKEY 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 9
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 9" tvg-name="SPORTEUROPE.TV EISHOCKEY 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932718_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 10" tvg-name="SPORTEUROPE.TV EISHOCKEY 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 10
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 10" tvg-name="SPORTEUROPE.TV EISHOCKEY 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932717_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 11" tvg-name="SPORTEUROPE.TV EISHOCKEY 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 11
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 11" tvg-name="SPORTEUROPE.TV EISHOCKEY 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932716_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 12" tvg-name="SPORTEUROPE.TV EISHOCKEY 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 12
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 12" tvg-name="SPORTEUROPE.TV EISHOCKEY 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932715_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 13" tvg-name="SPORTEUROPE.TV EISHOCKEY 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 13
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 13" tvg-name="SPORTEUROPE.TV EISHOCKEY 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932714_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 14" tvg-name="SPORTEUROPE.TV EISHOCKEY 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 14
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 14" tvg-name="SPORTEUROPE.TV EISHOCKEY 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932713_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 15" tvg-name="SPORTEUROPE.TV EISHOCKEY 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV EISHOCKEY 15
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV EISHOCKEY 15" tvg-name="SPORTEUROPE.TV EISHOCKEY 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV EISHOCKEY 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932712_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPA HANDBALL INFO" tvg-name="SPORTEUROPA HANDBALL INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPA HANDBALL INFO
+#EXTINF:-1 tvg-id="SPORTEUROPA HANDBALL INFO" tvg-name="SPORTEUROPA HANDBALL INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPA HANDBALL INFO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932711_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 1" tvg-name="SPORTEUROPE.TV HANDBALL 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 1
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 1" tvg-name="SPORTEUROPE.TV HANDBALL 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932710_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 2" tvg-name="SPORTEUROPE.TV HANDBALL 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 2
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 2" tvg-name="SPORTEUROPE.TV HANDBALL 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932709_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 3" tvg-name="SPORTEUROPE.TV HANDBALL 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 3
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 3" tvg-name="SPORTEUROPE.TV HANDBALL 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932708_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 4" tvg-name="SPORTEUROPE.TV HANDBALL 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 4
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 4" tvg-name="SPORTEUROPE.TV HANDBALL 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932707_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 5" tvg-name="SPORTEUROPE.TV HANDBALL 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 5
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 5" tvg-name="SPORTEUROPE.TV HANDBALL 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932706_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 6" tvg-name="SPORTEUROPE.TV HANDBALL 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 6
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 6" tvg-name="SPORTEUROPE.TV HANDBALL 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932705_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 7" tvg-name="SPORTEUROPE.TV HANDBALL 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 7
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 7" tvg-name="SPORTEUROPE.TV HANDBALL 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932704_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 8" tvg-name="SPORTEUROPE.TV HANDBALL 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 8
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 8" tvg-name="SPORTEUROPE.TV HANDBALL 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932703_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 9" tvg-name="SPORTEUROPE.TV HANDBALL 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 9
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 9" tvg-name="SPORTEUROPE.TV HANDBALL 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932702_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 10" tvg-name="SPORTEUROPE.TV HANDBALL 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 10
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 10" tvg-name="SPORTEUROPE.TV HANDBALL 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932701_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 11" tvg-name="SPORTEUROPE.TV HANDBALL 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 11
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 11" tvg-name="SPORTEUROPE.TV HANDBALL 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932700_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 12" tvg-name="SPORTEUROPE.TV HANDBALL 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 12
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 12" tvg-name="SPORTEUROPE.TV HANDBALL 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932699_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 13" tvg-name="SPORTEUROPE.TV HANDBALL 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 13
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 13" tvg-name="SPORTEUROPE.TV HANDBALL 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932698_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 14" tvg-name="SPORTEUROPE.TV HANDBALL 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 14
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 14" tvg-name="SPORTEUROPE.TV HANDBALL 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932697_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 15" tvg-name="SPORTEUROPE.TV HANDBALL 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV HANDBALL 15
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV HANDBALL 15" tvg-name="SPORTEUROPE.TV HANDBALL 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV HANDBALL 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932696_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPA BASKET INFO" tvg-name="SPORTEUROPA BASKET INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPA BASKET INFO
+#EXTINF:-1 tvg-id="SPORTEUROPA BASKET INFO" tvg-name="SPORTEUROPA BASKET INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPA BASKET INFO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932695_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 1" tvg-name="SPORTEUROPE.TV BASKETBALL 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 1
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 1" tvg-name="SPORTEUROPE.TV BASKETBALL 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932694_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 2" tvg-name="SPORTEUROPE.TV BASKETBALL 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 2
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 2" tvg-name="SPORTEUROPE.TV BASKETBALL 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932693_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 3" tvg-name="SPORTEUROPE.TV BASKETBALL 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 3
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 3" tvg-name="SPORTEUROPE.TV BASKETBALL 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932692_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 4" tvg-name="SPORTEUROPE.TV BASKETBALL 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 4
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 4" tvg-name="SPORTEUROPE.TV BASKETBALL 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932691_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 5" tvg-name="SPORTEUROPE.TV BASKETBALL 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 5
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 5" tvg-name="SPORTEUROPE.TV BASKETBALL 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932690_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 6" tvg-name="SPORTEUROPE.TV BASKETBALL 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 6
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 6" tvg-name="SPORTEUROPE.TV BASKETBALL 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932689_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 7" tvg-name="SPORTEUROPE.TV BASKETBALL 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 7
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 7" tvg-name="SPORTEUROPE.TV BASKETBALL 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932688_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 8" tvg-name="SPORTEUROPE.TV BASKETBALL 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 8
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 8" tvg-name="SPORTEUROPE.TV BASKETBALL 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932687_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 9" tvg-name="SPORTEUROPE.TV BASKETBALL 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 9
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 9" tvg-name="SPORTEUROPE.TV BASKETBALL 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932686_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 10" tvg-name="SPORTEUROPE.TV BASKETBALL 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 10
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 10" tvg-name="SPORTEUROPE.TV BASKETBALL 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932685_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 11" tvg-name="SPORTEUROPE.TV BASKETBALL 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 11
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 11" tvg-name="SPORTEUROPE.TV BASKETBALL 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932684_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 12" tvg-name="SPORTEUROPE.TV BASKETBALL 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 12
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 12" tvg-name="SPORTEUROPE.TV BASKETBALL 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932683_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 13" tvg-name="SPORTEUROPE.TV BASKETBALL 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 13
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 13" tvg-name="SPORTEUROPE.TV BASKETBALL 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932682_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 14" tvg-name="SPORTEUROPE.TV BASKETBALL 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 14
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 14" tvg-name="SPORTEUROPE.TV BASKETBALL 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932681_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 15" tvg-name="SPORTEUROPE.TV BASKETBALL 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV BASKETBALL 15
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV BASKETBALL 15" tvg-name="SPORTEUROPE.TV BASKETBALL 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV BASKETBALL 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932680_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPA OTHER INFO" tvg-name="SPORTEUROPA OTHER INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPA OTHER INFO
+#EXTINF:-1 tvg-id="SPORTEUROPA OTHER INFO" tvg-name="SPORTEUROPA OTHER INFO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPA OTHER INFO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932679_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 1" tvg-name="SPORTEUROPE.TV OTHER 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 1
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 1" tvg-name="SPORTEUROPE.TV OTHER 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932678_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 2" tvg-name="SPORTEUROPE.TV OTHER 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 2
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 2" tvg-name="SPORTEUROPE.TV OTHER 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932677_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 3" tvg-name="SPORTEUROPE.TV OTHER 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 3
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 3" tvg-name="SPORTEUROPE.TV OTHER 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932676_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 4" tvg-name="SPORTEUROPE.TV OTHER 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 4
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 4" tvg-name="SPORTEUROPE.TV OTHER 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932675_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 5" tvg-name="SPORTEUROPE.TV OTHER 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 5
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 5" tvg-name="SPORTEUROPE.TV OTHER 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932674_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 6" tvg-name="SPORTEUROPE.TV OTHER 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 6
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 6" tvg-name="SPORTEUROPE.TV OTHER 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932673_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 7" tvg-name="SPORTEUROPE.TV OTHER 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 7
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 7" tvg-name="SPORTEUROPE.TV OTHER 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932672_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 8" tvg-name="SPORTEUROPE.TV OTHER 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 8
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 8" tvg-name="SPORTEUROPE.TV OTHER 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932671_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 9" tvg-name="SPORTEUROPE.TV OTHER 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 9
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 9" tvg-name="SPORTEUROPE.TV OTHER 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932670_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 10" tvg-name="SPORTEUROPE.TV OTHER 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 10
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 10" tvg-name="SPORTEUROPE.TV OTHER 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932669_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 11" tvg-name="SPORTEUROPE.TV OTHER 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 11
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 11" tvg-name="SPORTEUROPE.TV OTHER 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932668_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 12" tvg-name="SPORTEUROPE.TV OTHER 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 12
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 12" tvg-name="SPORTEUROPE.TV OTHER 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932667_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 13" tvg-name="SPORTEUROPE.TV OTHER 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 13
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 13" tvg-name="SPORTEUROPE.TV OTHER 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932666_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 14" tvg-name="SPORTEUROPE.TV OTHER 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 14
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 14" tvg-name="SPORTEUROPE.TV OTHER 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932665_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 15" tvg-name="SPORTEUROPE.TV OTHER 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 15
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 15" tvg-name="SPORTEUROPE.TV OTHER 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932664_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 16" tvg-name="SPORTEUROPE.TV OTHER 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 16
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 16" tvg-name="SPORTEUROPE.TV OTHER 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 16
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932663_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 17" tvg-name="SPORTEUROPE.TV OTHER 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 17
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 17" tvg-name="SPORTEUROPE.TV OTHER 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 17
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932662_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 18" tvg-name="SPORTEUROPE.TV OTHER 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 18
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 18" tvg-name="SPORTEUROPE.TV OTHER 18" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 18
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932661_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 19" tvg-name="SPORTEUROPE.TV OTHER 19" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 19
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 19" tvg-name="SPORTEUROPE.TV OTHER 19" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 19
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932660_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 20" tvg-name="SPORTEUROPE.TV OTHER 20" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 20
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 20" tvg-name="SPORTEUROPE.TV OTHER 20" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 20
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932659_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 21" tvg-name="SPORTEUROPE.TV OTHER 21" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 21
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 21" tvg-name="SPORTEUROPE.TV OTHER 21" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 21
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932658_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 22" tvg-name="SPORTEUROPE.TV OTHER 22" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 22
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 22" tvg-name="SPORTEUROPE.TV OTHER 22" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 22
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932657_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 23" tvg-name="SPORTEUROPE.TV OTHER 23" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 23
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 23" tvg-name="SPORTEUROPE.TV OTHER 23" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 23
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932656_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 24" tvg-name="SPORTEUROPE.TV OTHER 24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 24
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 24" tvg-name="SPORTEUROPE.TV OTHER 24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932655_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 25" tvg-name="SPORTEUROPE.TV OTHER 25" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 25
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 25" tvg-name="SPORTEUROPE.TV OTHER 25" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 25
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932654_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 26" tvg-name="SPORTEUROPE.TV OTHER 26" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 26
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 26" tvg-name="SPORTEUROPE.TV OTHER 26" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 26
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932653_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 27" tvg-name="SPORTEUROPE.TV OTHER 27" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 27
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 27" tvg-name="SPORTEUROPE.TV OTHER 27" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 27
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932652_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 28" tvg-name="SPORTEUROPE.TV OTHER 28" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 28
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 28" tvg-name="SPORTEUROPE.TV OTHER 28" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 28
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932651_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 29" tvg-name="SPORTEUROPE.TV OTHER 29" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 29
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 29" tvg-name="SPORTEUROPE.TV OTHER 29" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 29
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932650_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 30" tvg-name="SPORTEUROPE.TV OTHER 30" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 30
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 30" tvg-name="SPORTEUROPE.TV OTHER 30" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 30
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932649_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 31" tvg-name="SPORTEUROPE.TV OTHER 31" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 31
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 31" tvg-name="SPORTEUROPE.TV OTHER 31" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 31
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932648_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 32" tvg-name="SPORTEUROPE.TV OTHER 32" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 32
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 32" tvg-name="SPORTEUROPE.TV OTHER 32" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 32
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932647_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 33" tvg-name="SPORTEUROPE.TV OTHER 33" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 33
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 33" tvg-name="SPORTEUROPE.TV OTHER 33" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 33
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932646_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 34" tvg-name="SPORTEUROPE.TV OTHER 34" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 34
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 34" tvg-name="SPORTEUROPE.TV OTHER 34" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 34
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932645_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 35" tvg-name="SPORTEUROPE.TV OTHER 35" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 35
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 35" tvg-name="SPORTEUROPE.TV OTHER 35" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 35
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932644_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 36" tvg-name="SPORTEUROPE.TV OTHER 36" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 36
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 36" tvg-name="SPORTEUROPE.TV OTHER 36" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 36
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932643_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 37" tvg-name="SPORTEUROPE.TV OTHER 37" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 37
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 37" tvg-name="SPORTEUROPE.TV OTHER 37" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 37
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932642_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 38" tvg-name="SPORTEUROPE.TV OTHER 38" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 38
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 38" tvg-name="SPORTEUROPE.TV OTHER 38" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 38
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932641_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 39" tvg-name="SPORTEUROPE.TV OTHER 39" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 39
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 39" tvg-name="SPORTEUROPE.TV OTHER 39" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 39
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932640_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 40" tvg-name="SPORTEUROPE.TV OTHER 40" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 40
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 40" tvg-name="SPORTEUROPE.TV OTHER 40" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 40
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932639_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 41" tvg-name="SPORTEUROPE.TV OTHER 41" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 41
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 41" tvg-name="SPORTEUROPE.TV OTHER 41" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 41
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932638_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 42" tvg-name="SPORTEUROPE.TV OTHER 42" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 42
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 42" tvg-name="SPORTEUROPE.TV OTHER 42" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 42
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932637_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 43" tvg-name="SPORTEUROPE.TV OTHER 43" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 43
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 43" tvg-name="SPORTEUROPE.TV OTHER 43" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 43
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932636_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 44" tvg-name="SPORTEUROPE.TV OTHER 44" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 44
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 44" tvg-name="SPORTEUROPE.TV OTHER 44" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 44
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932635_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 45" tvg-name="SPORTEUROPE.TV OTHER 45" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 45
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 45" tvg-name="SPORTEUROPE.TV OTHER 45" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 45
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932634_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 46" tvg-name="SPORTEUROPE.TV OTHER 46" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 46
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 46" tvg-name="SPORTEUROPE.TV OTHER 46" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 46
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932633_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 47" tvg-name="SPORTEUROPE.TV OTHER 47" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 47
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 47" tvg-name="SPORTEUROPE.TV OTHER 47" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 47
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932632_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 48" tvg-name="SPORTEUROPE.TV OTHER 48" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 48
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 48" tvg-name="SPORTEUROPE.TV OTHER 48" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 48
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932631_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 49" tvg-name="SPORTEUROPE.TV OTHER 49" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 49
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 49" tvg-name="SPORTEUROPE.TV OTHER 49" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 49
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932630_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 50" tvg-name="SPORTEUROPE.TV OTHER 50" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 50
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 50" tvg-name="SPORTEUROPE.TV OTHER 50" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 50
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932629_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 51" tvg-name="SPORTEUROPE.TV OTHER 51" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 51
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 51" tvg-name="SPORTEUROPE.TV OTHER 51" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 51
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932628_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 52" tvg-name="SPORTEUROPE.TV OTHER 52" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 52
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 52" tvg-name="SPORTEUROPE.TV OTHER 52" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 52
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932627_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 53" tvg-name="SPORTEUROPE.TV OTHER 53" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 53
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 53" tvg-name="SPORTEUROPE.TV OTHER 53" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 53
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932626_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 54" tvg-name="SPORTEUROPE.TV OTHER 54" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 54
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 54" tvg-name="SPORTEUROPE.TV OTHER 54" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 54
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932625_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 55" tvg-name="SPORTEUROPE.TV OTHER 55" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 55
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 55" tvg-name="SPORTEUROPE.TV OTHER 55" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 55
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932624_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 56" tvg-name="SPORTEUROPE.TV OTHER 56" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 56
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 56" tvg-name="SPORTEUROPE.TV OTHER 56" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 56
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932623_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 57" tvg-name="SPORTEUROPE.TV OTHER 57" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 57
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 57" tvg-name="SPORTEUROPE.TV OTHER 57" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 57
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932622_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 58" tvg-name="SPORTEUROPE.TV OTHER 58" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 58
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 58" tvg-name="SPORTEUROPE.TV OTHER 58" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 58
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932621_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 59" tvg-name="SPORTEUROPE.TV OTHER 59" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 59
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 59" tvg-name="SPORTEUROPE.TV OTHER 59" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 59
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932620_&extension=ts
-#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 60" tvg-name="SPORTEUROPE.TV OTHER 60" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTEUROPE.TV OTHER 60
+#EXTINF:-1 tvg-id="SPORTEUROPE.TV OTHER 60" tvg-name="SPORTEUROPE.TV OTHER 60" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTEUROPE.TV OTHER 60
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=932619_&extension=ts
-#EXTINF:-1 tvg-id="TRANSPORTER" tvg-name="TRANSPORTER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRANSPORTER
+#EXTINF:-1 tvg-id="TRANSPORTER" tvg-name="TRANSPORTER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRANSPORTER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=823814_&extension=ts
-#EXTINF:-1 tvg-id="BLACKBOX MARTIAL ARTS SPORT" tvg-name="BLACKBOX MARTIAL ARTS SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLACKBOX MARTIAL ARTS SPORT
+#EXTINF:-1 tvg-id="BLACKBOX MARTIAL ARTS SPORT" tvg-name="BLACKBOX MARTIAL ARTS SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLACKBOX MARTIAL ARTS SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=442094_&extension=ts
-#EXTINF:-1 tvg-id="FILM 24/7 NATURKATASTROPHEN" tvg-name="FILM 24/7 NATURKATASTROPHEN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FILM 24/7 NATURKATASTROPHEN
+#EXTINF:-1 tvg-id="FILM 24/7 NATURKATASTROPHEN" tvg-name="FILM 24/7 NATURKATASTROPHEN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FILM 24/7 NATURKATASTROPHEN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553191_&extension=ts
-#EXTINF:-1 tvg-id="FILM 24/7 SPORT FILME" tvg-name="FILM 24/7 SPORT FILME" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FILM 24/7 SPORT FILME
+#EXTINF:-1 tvg-id="FILM 24/7 SPORT FILME" tvg-name="FILM 24/7 SPORT FILME" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FILM 24/7 SPORT FILME
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=553115_&extension=ts
-#EXTINF:-1 tvg-id="ORF SPORT+" tvg-name="ORF SPORT+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ORF SPORT+
+#EXTINF:-1 tvg-id="ORF SPORT+" tvg-name="ORF SPORT+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ORF SPORT+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=437353_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 1" tvg-name="BLUE SPORT EVENT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 1
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 1" tvg-name="BLUE SPORT EVENT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875277_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 2" tvg-name="BLUE SPORT EVENT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 2
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 2" tvg-name="BLUE SPORT EVENT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875276_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 3" tvg-name="BLUE SPORT EVENT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 3
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 3" tvg-name="BLUE SPORT EVENT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875275_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 4" tvg-name="BLUE SPORT EVENT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 4
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 4" tvg-name="BLUE SPORT EVENT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875274_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 5" tvg-name="BLUE SPORT EVENT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 5
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 5" tvg-name="BLUE SPORT EVENT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875273_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 6" tvg-name="BLUE SPORT EVENT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 6
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 6" tvg-name="BLUE SPORT EVENT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875272_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 7" tvg-name="BLUE SPORT EVENT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 7
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 7" tvg-name="BLUE SPORT EVENT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875271_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 8" tvg-name="BLUE SPORT EVENT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 8
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 8" tvg-name="BLUE SPORT EVENT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875270_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 9" tvg-name="BLUE SPORT EVENT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 9
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 9" tvg-name="BLUE SPORT EVENT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875269_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 10" tvg-name="BLUE SPORT EVENT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 10
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 10" tvg-name="BLUE SPORT EVENT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875268_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 11" tvg-name="BLUE SPORT EVENT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 11
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 11" tvg-name="BLUE SPORT EVENT 11" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 11
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875267_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 12" tvg-name="BLUE SPORT EVENT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 12
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 12" tvg-name="BLUE SPORT EVENT 12" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 12
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875266_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 13" tvg-name="BLUE SPORT EVENT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 13
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 13" tvg-name="BLUE SPORT EVENT 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875265_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 14" tvg-name="BLUE SPORT EVENT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 14
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 14" tvg-name="BLUE SPORT EVENT 14" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 14
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875264_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 15" tvg-name="BLUE SPORT EVENT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 15
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 15" tvg-name="BLUE SPORT EVENT 15" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 15
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875263_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 16" tvg-name="BLUE SPORT EVENT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 16
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 16" tvg-name="BLUE SPORT EVENT 16" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 16
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875262_&extension=ts
-#EXTINF:-1 tvg-id="BLUE SPORT EVENT 17" tvg-name="BLUE SPORT EVENT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BLUE SPORT EVENT 17
+#EXTINF:-1 tvg-id="BLUE SPORT EVENT 17" tvg-name="BLUE SPORT EVENT 17" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BLUE SPORT EVENT 17
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875261_&extension=ts
-#EXTINF:-1 tvg-id="SWISS SPORT TV" tvg-name="SWISS SPORT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SWISS SPORT TV
+#EXTINF:-1 tvg-id="SWISS SPORT TV" tvg-name="SWISS SPORT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SWISS SPORT TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875378_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS EDGE" tvg-name="MY SPORTS EDGE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS EDGE
+#EXTINF:-1 tvg-id="MY SPORTS EDGE" tvg-name="MY SPORTS EDGE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS EDGE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875377_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 1" tvg-name="MY SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 1
+#EXTINF:-1 tvg-id="MY SPORTS 1" tvg-name="MY SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875376_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 2" tvg-name="MY SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 2
+#EXTINF:-1 tvg-id="MY SPORTS 2" tvg-name="MY SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875375_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 3" tvg-name="MY SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 3
+#EXTINF:-1 tvg-id="MY SPORTS 3" tvg-name="MY SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875374_&extension=ts
-#EXTINF:-1 tvg-id="My SPORTS 4" tvg-name="My SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",My SPORTS 4
+#EXTINF:-1 tvg-id="My SPORTS 4" tvg-name="My SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",My SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875373_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 5" tvg-name="MY SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 5
+#EXTINF:-1 tvg-id="MY SPORTS 5" tvg-name="MY SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875372_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 6" tvg-name="MY SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 6
+#EXTINF:-1 tvg-id="MY SPORTS 6" tvg-name="MY SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875371_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 7" tvg-name="MY SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 7
+#EXTINF:-1 tvg-id="MY SPORTS 7" tvg-name="MY SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875370_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 8" tvg-name="MY SPORTS 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 8
+#EXTINF:-1 tvg-id="MY SPORTS 8" tvg-name="MY SPORTS 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875369_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS 9" tvg-name="MY SPORTS 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS 9
+#EXTINF:-1 tvg-id="MY SPORTS 9" tvg-name="MY SPORTS 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875368_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 1" tvg-name="MY SPORTS FR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 1
+#EXTINF:-1 tvg-id="MY SPORTS FR 1" tvg-name="MY SPORTS FR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875366_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 2" tvg-name="MY SPORTS FR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 2
+#EXTINF:-1 tvg-id="MY SPORTS FR 2" tvg-name="MY SPORTS FR 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875365_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 3" tvg-name="MY SPORTS FR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 3
+#EXTINF:-1 tvg-id="MY SPORTS FR 3" tvg-name="MY SPORTS FR 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875364_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 4" tvg-name="MY SPORTS FR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 4
+#EXTINF:-1 tvg-id="MY SPORTS FR 4" tvg-name="MY SPORTS FR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875363_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 5" tvg-name="MY SPORTS FR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 5
+#EXTINF:-1 tvg-id="MY SPORTS FR 5" tvg-name="MY SPORTS FR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875362_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 6" tvg-name="MY SPORTS FR 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 6
+#EXTINF:-1 tvg-id="MY SPORTS FR 6" tvg-name="MY SPORTS FR 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875361_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 7" tvg-name="MY SPORTS FR 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 7
+#EXTINF:-1 tvg-id="MY SPORTS FR 7" tvg-name="MY SPORTS FR 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875360_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 8" tvg-name="MY SPORTS FR 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 8
+#EXTINF:-1 tvg-id="MY SPORTS FR 8" tvg-name="MY SPORTS FR 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875359_&extension=ts
-#EXTINF:-1 tvg-id="MY SPORTS FR 9" tvg-name="MY SPORTS FR 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MY SPORTS FR 9
+#EXTINF:-1 tvg-id="MY SPORTS FR 9" tvg-name="MY SPORTS FR 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MY SPORTS FR 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=875358_&extension=ts
-#EXTINF:-1 tvg-id="S SPORT" tvg-name="S SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",S SPORT
+#EXTINF:-1 tvg-id="S SPORT" tvg-name="S SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",S SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821981_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT" tvg-name="ZIGGO SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT
+#EXTINF:-1 tvg-id="ZIGGO SPORT" tvg-name="ZIGGO SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821969_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 2" tvg-name="ZIGGO SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 2
+#EXTINF:-1 tvg-id="ZIGGO SPORT 2" tvg-name="ZIGGO SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821968_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 3" tvg-name="ZIGGO SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 3
+#EXTINF:-1 tvg-id="ZIGGO SPORT 3" tvg-name="ZIGGO SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821967_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 4" tvg-name="ZIGGO SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 4
+#EXTINF:-1 tvg-id="ZIGGO SPORT 4" tvg-name="ZIGGO SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821966_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 5" tvg-name="ZIGGO SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 5
+#EXTINF:-1 tvg-id="ZIGGO SPORT 5" tvg-name="ZIGGO SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821965_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 6" tvg-name="ZIGGO SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 6
+#EXTINF:-1 tvg-id="ZIGGO SPORT 6" tvg-name="ZIGGO SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821964_&extension=ts
-#EXTINF:-1 tvg-id="RAI SPORT" tvg-name="RAI SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RAI SPORT
+#EXTINF:-1 tvg-id="RAI SPORT" tvg-name="RAI SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RAI SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=826574_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS 1" tvg-name="ELEVEN SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS 1
+#EXTINF:-1 tvg-id="ELEVEN SPORTS 1" tvg-name="ELEVEN SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821961_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS 2" tvg-name="ELEVEN SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS 2
+#EXTINF:-1 tvg-id="ELEVEN SPORTS 2" tvg-name="ELEVEN SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821960_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS 3" tvg-name="ELEVEN SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS 3
+#EXTINF:-1 tvg-id="ELEVEN SPORTS 3" tvg-name="ELEVEN SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821959_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS 4" tvg-name="ELEVEN SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS 4
+#EXTINF:-1 tvg-id="ELEVEN SPORTS 4" tvg-name="ELEVEN SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821958_&extension=ts
-#EXTINF:-1 tvg-id="CANAL+ SPORT" tvg-name="CANAL+ SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CANAL+ SPORT
+#EXTINF:-1 tvg-id="CANAL+ SPORT" tvg-name="CANAL+ SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CANAL+ SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821957_&extension=ts
-#EXTINF:-1 tvg-id="CANAL+ SPORT 2" tvg-name="CANAL+ SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CANAL+ SPORT 2
+#EXTINF:-1 tvg-id="CANAL+ SPORT 2" tvg-name="CANAL+ SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CANAL+ SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821956_&extension=ts
-#EXTINF:-1 tvg-id="CANAL+ SPORT 3" tvg-name="CANAL+ SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CANAL+ SPORT 3
+#EXTINF:-1 tvg-id="CANAL+ SPORT 3" tvg-name="CANAL+ SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CANAL+ SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821955_&extension=ts
-#EXTINF:-1 tvg-id="CANAL+ SPORT 4" tvg-name="CANAL+ SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CANAL+ SPORT 4
+#EXTINF:-1 tvg-id="CANAL+ SPORT 4" tvg-name="CANAL+ SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CANAL+ SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821954_&extension=ts
-#EXTINF:-1 tvg-id="CANAL+ SPORT 5" tvg-name="CANAL+ SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CANAL+ SPORT 5
+#EXTINF:-1 tvg-id="CANAL+ SPORT 5" tvg-name="CANAL+ SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CANAL+ SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821953_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT PREMIUM 1" tvg-name="POLSAT SPORT PREMIUM 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT PREMIUM 1
+#EXTINF:-1 tvg-id="POLSAT SPORT PREMIUM 1" tvg-name="POLSAT SPORT PREMIUM 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT PREMIUM 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821952_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT PREMIUM 2" tvg-name="POLSAT SPORT PREMIUM 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT PREMIUM 2
+#EXTINF:-1 tvg-id="POLSAT SPORT PREMIUM 2" tvg-name="POLSAT SPORT PREMIUM 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT PREMIUM 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821951_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT PREMIUM 3" tvg-name="POLSAT SPORT PREMIUM 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT PREMIUM 3
+#EXTINF:-1 tvg-id="POLSAT SPORT PREMIUM 3" tvg-name="POLSAT SPORT PREMIUM 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT PREMIUM 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821950_&extension=ts
-#EXTINF:-1 tvg-id="INFOSPORT+" tvg-name="INFOSPORT+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",INFOSPORT+
+#EXTINF:-1 tvg-id="INFOSPORT+" tvg-name="INFOSPORT+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",INFOSPORT+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821949_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT 1" tvg-name="RMC SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT 1
+#EXTINF:-1 tvg-id="RMC SPORT 1" tvg-name="RMC SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821945_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT 2" tvg-name="RMC SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT 2
+#EXTINF:-1 tvg-id="RMC SPORT 2" tvg-name="RMC SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821944_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT 3" tvg-name="RMC SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT 3
+#EXTINF:-1 tvg-id="RMC SPORT 3" tvg-name="RMC SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821943_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORTS 1" tvg-name="TNT SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORTS 1
+#EXTINF:-1 tvg-id="TNT SPORTS 1" tvg-name="TNT SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821931_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORTS 2" tvg-name="TNT SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORTS 2
+#EXTINF:-1 tvg-id="TNT SPORTS 2" tvg-name="TNT SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821930_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORTS 3" tvg-name="TNT SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORTS 3
+#EXTINF:-1 tvg-id="TNT SPORTS 3" tvg-name="TNT SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821929_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORTS 4" tvg-name="TNT SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORTS 4
+#EXTINF:-1 tvg-id="TNT SPORTS 4" tvg-name="TNT SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821928_&extension=ts
-#EXTINF:-1 tvg-id="FOX SPORTS 1 (FS1)" tvg-name="FOX SPORTS 1 (FS1)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FOX SPORTS 1 (FS1)
+#EXTINF:-1 tvg-id="FOX SPORTS 1 (FS1)" tvg-name="FOX SPORTS 1 (FS1)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FOX SPORTS 1 (FS1)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821924_&extension=ts
-#EXTINF:-1 tvg-id="FOX SPORTS 2 (FS2)" tvg-name="FOX SPORTS 2 (FS2)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",FOX SPORTS 2 (FS2)
+#EXTINF:-1 tvg-id="FOX SPORTS 2 (FS2)" tvg-name="FOX SPORTS 2 (FS2)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",FOX SPORTS 2 (FS2)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=821923_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB" tvg-name="SRB⚜️ SPORT KLUB" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB" tvg-name="SRB⚜️ SPORT KLUB" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551930_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 1" tvg-name="SRB⚜️ SPORT KLUB 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 1
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 1" tvg-name="SRB⚜️ SPORT KLUB 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551928_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 2" tvg-name="SRB⚜️ SPORT KLUB 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 2
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 2" tvg-name="SRB⚜️ SPORT KLUB 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551926_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 3" tvg-name="SRB⚜️ SPORT KLUB 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 3
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 3" tvg-name="SRB⚜️ SPORT KLUB 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551924_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 4" tvg-name="SRB⚜️ SPORT KLUB 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 4
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 4" tvg-name="SRB⚜️ SPORT KLUB 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551922_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 5" tvg-name="SRB⚜️ SPORT KLUB 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 5
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 5" tvg-name="SRB⚜️ SPORT KLUB 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551920_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 6" tvg-name="SRB⚜️ SPORT KLUB 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 6
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 6" tvg-name="SRB⚜️ SPORT KLUB 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551918_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 7" tvg-name="SRB⚜️ SPORT KLUB 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 7
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 7" tvg-name="SRB⚜️ SPORT KLUB 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551916_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 8" tvg-name="SRB⚜️ SPORT KLUB 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 8
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 8" tvg-name="SRB⚜️ SPORT KLUB 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551914_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 9" tvg-name="SRB⚜️ SPORT KLUB 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 9
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 9" tvg-name="SRB⚜️ SPORT KLUB 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551912_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 10" tvg-name="SRB⚜️ SPORT KLUB 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ SPORT KLUB 10
+#EXTINF:-1 tvg-id="SRB⚜️ SPORT KLUB 10" tvg-name="SRB⚜️ SPORT KLUB 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ SPORT KLUB 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552159_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 1" tvg-name="SRB⚜️ ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 1
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 1" tvg-name="SRB⚜️ ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551910_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 2" tvg-name="SRB⚜️ ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 2
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 2" tvg-name="SRB⚜️ ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551908_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 3" tvg-name="SRB⚜️ ARENA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 3
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 3" tvg-name="SRB⚜️ ARENA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551906_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 4" tvg-name="SRB⚜️ ARENA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 4
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 4" tvg-name="SRB⚜️ ARENA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551904_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 5" tvg-name="SRB⚜️ ARENA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 5
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 5" tvg-name="SRB⚜️ ARENA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551902_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 6" tvg-name="SRB⚜️ ARENA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 6
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 6" tvg-name="SRB⚜️ ARENA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551900_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 7" tvg-name="SRB⚜️ ARENA SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 7
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 7" tvg-name="SRB⚜️ ARENA SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551898_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 8" tvg-name="SRB⚜️ ARENA SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 8
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 8" tvg-name="SRB⚜️ ARENA SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551896_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 9" tvg-name="SRB⚜️ ARENA SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 9
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 9" tvg-name="SRB⚜️ ARENA SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551894_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 10" tvg-name="SRB⚜️ ARENA SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 10
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 10" tvg-name="SRB⚜️ ARENA SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551892_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 1X2" tvg-name="SRB⚜️ ARENA SPORT 1X2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 1X2
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 1X2" tvg-name="SRB⚜️ ARENA SPORT 1X2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 1X2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=552032_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 1 PREMIUM" tvg-name="SRB⚜️ ARENA SPORT 1 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 1 PREMIUM
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 1 PREMIUM" tvg-name="SRB⚜️ ARENA SPORT 1 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 1 PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551890_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 2 PREMIUM" tvg-name="SRB⚜️ ARENA SPORT 2 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 2 PREMIUM
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 2 PREMIUM" tvg-name="SRB⚜️ ARENA SPORT 2 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 2 PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551888_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 3 PREMIUM" tvg-name="SRB⚜️ ARENA SPORT 3 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ ARENA SPORT 3 PREMIUM
+#EXTINF:-1 tvg-id="SRB⚜️ ARENA SPORT 3 PREMIUM" tvg-name="SRB⚜️ ARENA SPORT 3 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ ARENA SPORT 3 PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551886_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ EUROSPORT 1" tvg-name="SRB⚜️ EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ EUROSPORT 1
+#EXTINF:-1 tvg-id="SRB⚜️ EUROSPORT 1" tvg-name="SRB⚜️ EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ EUROSPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551872_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ EUROSPORT 2" tvg-name="SRB⚜️ EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ EUROSPORT 2
+#EXTINF:-1 tvg-id="SRB⚜️ EUROSPORT 2" tvg-name="SRB⚜️ EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ EUROSPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551870_&extension=ts
-#EXTINF:-1 tvg-id="SRB⚜️ NOVA SPORT" tvg-name="SRB⚜️ NOVA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SRB⚜️ NOVA SPORT
+#EXTINF:-1 tvg-id="SRB⚜️ NOVA SPORT" tvg-name="SRB⚜️ NOVA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SRB⚜️ NOVA SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551884_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ MAX SPORT 1" tvg-name="HR⚜️ MAX SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ MAX SPORT 1
+#EXTINF:-1 tvg-id="HR⚜️ MAX SPORT 1" tvg-name="HR⚜️ MAX SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ MAX SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551876_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ MAX SPORT 2" tvg-name="HR⚜️ MAX SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ MAX SPORT 2
+#EXTINF:-1 tvg-id="HR⚜️ MAX SPORT 2" tvg-name="HR⚜️ MAX SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ MAX SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551874_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 1" tvg-name="HR⚜️ ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 1
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 1" tvg-name="HR⚜️ ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551868_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 2" tvg-name="HR⚜️ ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 2
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 2" tvg-name="HR⚜️ ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551866_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 3" tvg-name="HR⚜️ ARENA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 3
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 3" tvg-name="HR⚜️ ARENA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551864_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 4" tvg-name="HR⚜️ ARENA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 4
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 4" tvg-name="HR⚜️ ARENA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551862_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 5" tvg-name="HR⚜️ ARENA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 5
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 5" tvg-name="HR⚜️ ARENA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551860_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 6" tvg-name="HR⚜️ ARENA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 6
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 6" tvg-name="HR⚜️ ARENA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551858_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 7" tvg-name="HR⚜️ ARENA SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 7
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 7" tvg-name="HR⚜️ ARENA SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551856_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 8" tvg-name="HR⚜️ ARENA SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 8
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 8" tvg-name="HR⚜️ ARENA SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551854_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 9" tvg-name="HR⚜️ ARENA SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 9
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 9" tvg-name="HR⚜️ ARENA SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551852_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 10" tvg-name="HR⚜️ ARENA SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ ARENA SPORT 10
+#EXTINF:-1 tvg-id="HR⚜️ ARENA SPORT 10" tvg-name="HR⚜️ ARENA SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ ARENA SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551850_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB" tvg-name="HR⚜️ SPORT KLUB" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB" tvg-name="HR⚜️ SPORT KLUB" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551846_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 1" tvg-name="HR⚜️ SPORT KLUB 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB 1
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 1" tvg-name="HR⚜️ SPORT KLUB 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551844_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 2" tvg-name="HR⚜️ SPORT KLUB 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB 2
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 2" tvg-name="HR⚜️ SPORT KLUB 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551842_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 3" tvg-name="HR⚜️ SPORT KLUB 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB 3
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 3" tvg-name="HR⚜️ SPORT KLUB 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551840_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 4" tvg-name="HR⚜️ SPORT KLUB 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB 4
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 4" tvg-name="HR⚜️ SPORT KLUB 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551838_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 5" tvg-name="HR⚜️ SPORT KLUB 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB 5
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 5" tvg-name="HR⚜️ SPORT KLUB 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551836_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 6" tvg-name="HR⚜️ SPORT KLUB 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB 6
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB 6" tvg-name="HR⚜️ SPORT KLUB 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551834_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB FIGHT" tvg-name="HR⚜️ SPORT KLUB FIGHT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB FIGHT
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB FIGHT" tvg-name="HR⚜️ SPORT KLUB FIGHT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB FIGHT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551832_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB GOLF" tvg-name="HR⚜️ SPORT KLUB GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORT KLUB GOLF
+#EXTINF:-1 tvg-id="HR⚜️ SPORT KLUB GOLF" tvg-name="HR⚜️ SPORT KLUB GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORT KLUB GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551830_&extension=ts
-#EXTINF:-1 tvg-id="HR⚜️ SPORTSKA TV" tvg-name="HR⚜️ SPORTSKA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",HR⚜️ SPORTSKA TV
+#EXTINF:-1 tvg-id="HR⚜️ SPORTSKA TV" tvg-name="HR⚜️ SPORTSKA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",HR⚜️ SPORTSKA TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=551828_&extension=ts
-#EXTINF:-1 tvg-id="ARENA SPORT 1 PREMIUM" tvg-name="ARENA SPORT 1 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ARENA SPORT 1 PREMIUM
+#EXTINF:-1 tvg-id="ARENA SPORT 1 PREMIUM" tvg-name="ARENA SPORT 1 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ARENA SPORT 1 PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809955_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 2 PREMIUM" tvg-name="BH⚜️ ARENA SPORT 2 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 2 PREMIUM
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 2 PREMIUM" tvg-name="BH⚜️ ARENA SPORT 2 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 2 PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809954_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 3 PREMIUM" tvg-name="BH⚜️ ARENA SPORT 3 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 3 PREMIUM
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 3 PREMIUM" tvg-name="BH⚜️ ARENA SPORT 3 PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 3 PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809953_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 1" tvg-name="BH⚜️ ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 1
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 1" tvg-name="BH⚜️ ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809952_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 2" tvg-name="BH⚜️ ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 2
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 2" tvg-name="BH⚜️ ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809951_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 3" tvg-name="BH⚜️ ARENA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 3
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 3" tvg-name="BH⚜️ ARENA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809950_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 4" tvg-name="BH⚜️ ARENA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 4
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 4" tvg-name="BH⚜️ ARENA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809949_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 5" tvg-name="BH⚜️ ARENA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 5
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 5" tvg-name="BH⚜️ ARENA SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809948_&extension=ts
-#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 6" tvg-name="BH⚜️ ARENA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BH⚜️ ARENA SPORT 6
+#EXTINF:-1 tvg-id="BH⚜️ ARENA SPORT 6" tvg-name="BH⚜️ ARENA SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BH⚜️ ARENA SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=809947_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS" tvg-name="ELEVEN SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS
+#EXTINF:-1 tvg-id="ELEVEN SPORTS" tvg-name="ELEVEN SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907665_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORT 1" tvg-name="ELEVEN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORT 1
+#EXTINF:-1 tvg-id="ELEVEN SPORT 1" tvg-name="ELEVEN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907664_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORT 2" tvg-name="ELEVEN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORT 2
+#EXTINF:-1 tvg-id="ELEVEN SPORT 2" tvg-name="ELEVEN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907662_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORT 3" tvg-name="ELEVEN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORT 3
+#EXTINF:-1 tvg-id="ELEVEN SPORT 3" tvg-name="ELEVEN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907660_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORT 4" tvg-name="ELEVEN SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORT 4
+#EXTINF:-1 tvg-id="ELEVEN SPORT 4" tvg-name="ELEVEN SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907658_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT 1" tvg-name="POLSAT SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT 1
+#EXTINF:-1 tvg-id="POLSAT SPORT 1" tvg-name="POLSAT SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907656_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT 2" tvg-name="POLSAT SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT 2
+#EXTINF:-1 tvg-id="POLSAT SPORT 2" tvg-name="POLSAT SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907654_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT 3" tvg-name="POLSAT SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT 3
+#EXTINF:-1 tvg-id="POLSAT SPORT 3" tvg-name="POLSAT SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907652_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT FIGHT" tvg-name="POLSAT SPORT FIGHT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT FIGHT
+#EXTINF:-1 tvg-id="POLSAT SPORT FIGHT" tvg-name="POLSAT SPORT FIGHT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT FIGHT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907650_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 1" tvg-name="POLSAT SPORT EXTRA 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT EXTRA 1
+#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 1" tvg-name="POLSAT SPORT EXTRA 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT EXTRA 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907644_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 2" tvg-name="POLSAT SPORT EXTRA 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT EXTRA 2
+#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 2" tvg-name="POLSAT SPORT EXTRA 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT EXTRA 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907642_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 3" tvg-name="POLSAT SPORT EXTRA 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT EXTRA 3
+#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 3" tvg-name="POLSAT SPORT EXTRA 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT EXTRA 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907640_&extension=ts
-#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 4" tvg-name="POLSAT SPORT EXTRA 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",POLSAT SPORT EXTRA 4
+#EXTINF:-1 tvg-id="POLSAT SPORT EXTRA 4" tvg-name="POLSAT SPORT EXTRA 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",POLSAT SPORT EXTRA 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907638_&extension=ts
-#EXTINF:-1 tvg-id="TVP SPORT" tvg-name="TVP SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TVP SPORT
+#EXTINF:-1 tvg-id="TVP SPORT" tvg-name="TVP SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TVP SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907614_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 3" tvg-name="EUROSPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 3
+#EXTINF:-1 tvg-id="EUROSPORT 3" tvg-name="EUROSPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907608_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 4" tvg-name="EUROSPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 4
+#EXTINF:-1 tvg-id="EUROSPORT 4" tvg-name="EUROSPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907607_&extension=ts
-#EXTINF:-1 tvg-id="EXTREME SPORTS" tvg-name="EXTREME SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXTREME SPORTS
+#EXTINF:-1 tvg-id="EXTREME SPORTS" tvg-name="EXTREME SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXTREME SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907606_&extension=ts
-#EXTINF:-1 tvg-id="SPORTKLUB" tvg-name="SPORTKLUB" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTKLUB
+#EXTINF:-1 tvg-id="SPORTKLUB" tvg-name="SPORTKLUB" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTKLUB
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=907604_&extension=ts
-#EXTINF:-1 tvg-id="SPORT F1" tvg-name="SPORT F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT F1
+#EXTINF:-1 tvg-id="SPORT F1" tvg-name="SPORT F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT F1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916660_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT RAW" tvg-name="ZIGGO SPORT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT RAW" tvg-name="ZIGGO SPORT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916633_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT SELECT RAW" tvg-name="ZIGGO SPORT SELECT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT SELECT RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT SELECT RAW" tvg-name="ZIGGO SPORT SELECT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT SELECT RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916632_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 2 RAW" tvg-name="ZIGGO SPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 2 RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT 2 RAW" tvg-name="ZIGGO SPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 2 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916631_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 3 RAW" tvg-name="ZIGGO SPORT 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 3 RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT 3 RAW" tvg-name="ZIGGO SPORT 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 3 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916630_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 4 RAW" tvg-name="ZIGGO SPORT 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 4 RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT 4 RAW" tvg-name="ZIGGO SPORT 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 4 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916629_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 5 RAW" tvg-name="ZIGGO SPORT 5 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 5 RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT 5 RAW" tvg-name="ZIGGO SPORT 5 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 5 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916628_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 6 RAW" tvg-name="ZIGGO SPORT 6 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 6 RAW
+#EXTINF:-1 tvg-id="ZIGGO SPORT 6 RAW" tvg-name="ZIGGO SPORT 6 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 6 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916627_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT 1" tvg-name="ZIGGO SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT 1
+#EXTINF:-1 tvg-id="ZIGGO SPORT 1" tvg-name="ZIGGO SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916540_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT EXTRA" tvg-name="ZIGGO SPORT EXTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT EXTRA
+#EXTINF:-1 tvg-id="ZIGGO SPORT EXTRA" tvg-name="ZIGGO SPORT EXTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT EXTRA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916533_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT GOLF" tvg-name="ZIGGO SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT GOLF
+#EXTINF:-1 tvg-id="ZIGGO SPORT GOLF" tvg-name="ZIGGO SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916532_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT SELECT" tvg-name="ZIGGO SPORT SELECT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT SELECT
+#EXTINF:-1 tvg-id="ZIGGO SPORT SELECT" tvg-name="ZIGGO SPORT SELECT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT SELECT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916530_&extension=ts
-#EXTINF:-1 tvg-id="ZIGGO SPORT VOETBAL" tvg-name="ZIGGO SPORT VOETBAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ZIGGO SPORT VOETBAL
+#EXTINF:-1 tvg-id="ZIGGO SPORT VOETBAL" tvg-name="ZIGGO SPORT VOETBAL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ZIGGO SPORT VOETBAL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916528_&extension=ts
-#EXTINF:-1 tvg-id="VIAPLAY SPORT 1" tvg-name="VIAPLAY SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",VIAPLAY SPORT 1
+#EXTINF:-1 tvg-id="VIAPLAY SPORT 1" tvg-name="VIAPLAY SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",VIAPLAY SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916500_&extension=ts
-#EXTINF:-1 tvg-id="VIAPLAY SPORT 2" tvg-name="VIAPLAY SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",VIAPLAY SPORT 2
+#EXTINF:-1 tvg-id="VIAPLAY SPORT 2" tvg-name="VIAPLAY SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",VIAPLAY SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916499_&extension=ts
-#EXTINF:-1 tvg-id="VIAPLAY SPORT 3" tvg-name="VIAPLAY SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",VIAPLAY SPORT 3
+#EXTINF:-1 tvg-id="VIAPLAY SPORT 3" tvg-name="VIAPLAY SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",VIAPLAY SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=916498_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORT 1" tvg-name="BE | PLAY SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORT 1
+#EXTINF:-1 tvg-id="BE | PLAY SPORT 1" tvg-name="BE | PLAY SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435460_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORT 2" tvg-name="BE | PLAY SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORT 2
+#EXTINF:-1 tvg-id="BE | PLAY SPORT 2" tvg-name="BE | PLAY SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435459_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORTS 3" tvg-name="BE | PLAY SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORTS 3
+#EXTINF:-1 tvg-id="BE | PLAY SPORTS 3" tvg-name="BE | PLAY SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=697379_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORTS 4" tvg-name="BE | PLAY SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORTS 4
+#EXTINF:-1 tvg-id="BE | PLAY SPORTS 4" tvg-name="BE | PLAY SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=697378_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORTS 5" tvg-name="BE | PLAY SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORTS 5
+#EXTINF:-1 tvg-id="BE | PLAY SPORTS 5" tvg-name="BE | PLAY SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=697377_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORTS 6" tvg-name="BE | PLAY SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORTS 6
+#EXTINF:-1 tvg-id="BE | PLAY SPORTS 6" tvg-name="BE | PLAY SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORTS 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=697376_&extension=ts
-#EXTINF:-1 tvg-id="BE | PLAY SPORTS 7" tvg-name="BE | PLAY SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | PLAY SPORTS 7
+#EXTINF:-1 tvg-id="BE | PLAY SPORTS 7" tvg-name="BE | PLAY SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | PLAY SPORTS 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=697375_&extension=ts
-#EXTINF:-1 tvg-id="BE | VOO SPORT 1" tvg-name="BE | VOO SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | VOO SPORT 1
+#EXTINF:-1 tvg-id="BE | VOO SPORT 1" tvg-name="BE | VOO SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | VOO SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435458_&extension=ts
-#EXTINF:-1 tvg-id="BE | VOO SPORT 2" tvg-name="BE | VOO SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | VOO SPORT 2
+#EXTINF:-1 tvg-id="BE | VOO SPORT 2" tvg-name="BE | VOO SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | VOO SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435457_&extension=ts
-#EXTINF:-1 tvg-id="BE | DAZN SPORT 1" tvg-name="BE | DAZN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | DAZN SPORT 1
+#EXTINF:-1 tvg-id="BE | DAZN SPORT 1" tvg-name="BE | DAZN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | DAZN SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435456_&extension=ts
-#EXTINF:-1 tvg-id="BE | DAZN SPORT 2" tvg-name="BE | DAZN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | DAZN SPORT 2
+#EXTINF:-1 tvg-id="BE | DAZN SPORT 2" tvg-name="BE | DAZN SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | DAZN SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435454_&extension=ts
-#EXTINF:-1 tvg-id="BE | DAZN SPORT 3" tvg-name="BE | DAZN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | DAZN SPORT 3
+#EXTINF:-1 tvg-id="BE | DAZN SPORT 3" tvg-name="BE | DAZN SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | DAZN SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435452_&extension=ts
-#EXTINF:-1 tvg-id="BE | ELEVEN SPORT 1 NL" tvg-name="BE | ELEVEN SPORT 1 NL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | ELEVEN SPORT 1 NL
+#EXTINF:-1 tvg-id="BE | ELEVEN SPORT 1 NL" tvg-name="BE | ELEVEN SPORT 1 NL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | ELEVEN SPORT 1 NL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435445_&extension=ts
-#EXTINF:-1 tvg-id="BE | ELEVEN SPORT 2 NL" tvg-name="BE | ELEVEN SPORT 2 NL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | ELEVEN SPORT 2 NL
+#EXTINF:-1 tvg-id="BE | ELEVEN SPORT 2 NL" tvg-name="BE | ELEVEN SPORT 2 NL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | ELEVEN SPORT 2 NL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435444_&extension=ts
-#EXTINF:-1 tvg-id="BE | ELEVEN SPORT 3 NL" tvg-name="BE | ELEVEN SPORT 3 NL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BE | ELEVEN SPORT 3 NL
+#EXTINF:-1 tvg-id="BE | ELEVEN SPORT 3 NL" tvg-name="BE | ELEVEN SPORT 3 NL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BE | ELEVEN SPORT 3 NL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=435443_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 4" tvg-name="BEIN SPORT MAX 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 4
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 4" tvg-name="BEIN SPORT MAX 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928480_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 5" tvg-name="BEIN SPORT MAX 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 5
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 5" tvg-name="BEIN SPORT MAX 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928478_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 6" tvg-name="BEIN SPORT MAX 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 6
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 6" tvg-name="BEIN SPORT MAX 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928476_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 7" tvg-name="BEIN SPORT MAX 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 7
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 7" tvg-name="BEIN SPORT MAX 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928474_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 8" tvg-name="BEIN SPORT MAX 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 8
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 8" tvg-name="BEIN SPORT MAX 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928472_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 9" tvg-name="BEIN SPORT MAX 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 9
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 9" tvg-name="BEIN SPORT MAX 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928471_&extension=ts
-#EXTINF:-1 tvg-id="BEIN SPORT MAX 10" tvg-name="BEIN SPORT MAX 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BEIN SPORT MAX 10
+#EXTINF:-1 tvg-id="BEIN SPORT MAX 10" tvg-name="BEIN SPORT MAX 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BEIN SPORT MAX 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928470_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT" tvg-name="RMC SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT
+#EXTINF:-1 tvg-id="RMC SPORT" tvg-name="RMC SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928469_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT 4" tvg-name="RMC SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT 4
+#EXTINF:-1 tvg-id="RMC SPORT 4" tvg-name="RMC SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928462_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT 5" tvg-name="RMC SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT 5
+#EXTINF:-1 tvg-id="RMC SPORT 5" tvg-name="RMC SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928460_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT LIVE 6" tvg-name="RMC SPORT LIVE 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT LIVE 6
+#EXTINF:-1 tvg-id="RMC SPORT LIVE 6" tvg-name="RMC SPORT LIVE 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT LIVE 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928459_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT LIVE 7" tvg-name="RMC SPORT LIVE 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT LIVE 7
+#EXTINF:-1 tvg-id="RMC SPORT LIVE 7" tvg-name="RMC SPORT LIVE 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT LIVE 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928458_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT LIVE 10" tvg-name="RMC SPORT LIVE 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT LIVE 10
+#EXTINF:-1 tvg-id="RMC SPORT LIVE 10" tvg-name="RMC SPORT LIVE 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT LIVE 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928457_&extension=ts
-#EXTINF:-1 tvg-id="RMC SPORT LIVE 13" tvg-name="RMC SPORT LIVE 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RMC SPORT LIVE 13
+#EXTINF:-1 tvg-id="RMC SPORT LIVE 13" tvg-name="RMC SPORT LIVE 13" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RMC SPORT LIVE 13
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928456_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 360 1" tvg-name="EUROSPORT 360 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 360 1
+#EXTINF:-1 tvg-id="EUROSPORT 360 1" tvg-name="EUROSPORT 360 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 360 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928450_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 360 2" tvg-name="EUROSPORT 360 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 360 2
+#EXTINF:-1 tvg-id="EUROSPORT 360 2" tvg-name="EUROSPORT 360 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 360 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928449_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 360 3" tvg-name="EUROSPORT 360 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 360 3
+#EXTINF:-1 tvg-id="EUROSPORT 360 3" tvg-name="EUROSPORT 360 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 360 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928448_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 360 4" tvg-name="EUROSPORT 360 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 360 4
+#EXTINF:-1 tvg-id="EUROSPORT 360 4" tvg-name="EUROSPORT 360 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 360 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928447_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT 360 5" tvg-name="EUROSPORT 360 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT 360 5
+#EXTINF:-1 tvg-id="EUROSPORT 360 5" tvg-name="EUROSPORT 360 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT 360 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928446_&extension=ts
-#EXTINF:-1 tvg-id="TRACE SPORTS STAR" tvg-name="TRACE SPORTS STAR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRACE SPORTS STAR
+#EXTINF:-1 tvg-id="TRACE SPORTS STAR" tvg-name="TRACE SPORTS STAR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRACE SPORTS STAR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928427_&extension=ts
-#EXTINF:-1 tvg-id="SPORT EN FRANCE" tvg-name="SPORT EN FRANCE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT EN FRANCE
+#EXTINF:-1 tvg-id="SPORT EN FRANCE" tvg-name="SPORT EN FRANCE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT EN FRANCE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928426_&extension=ts
-#EXTINF:-1 tvg-id="CANAL+ SPORT 360" tvg-name="CANAL+ SPORT 360" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CANAL+ SPORT 360
+#EXTINF:-1 tvg-id="CANAL+ SPORT 360" tvg-name="CANAL+ SPORT 360" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CANAL+ SPORT 360
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928406_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT 24" tvg-name="SKY SPORT 24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT 24
+#EXTINF:-1 tvg-id="SKY SPORT 24" tvg-name="SKY SPORT 24" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT 24
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925689_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT UNO" tvg-name="SKY SPORT UNO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT UNO
+#EXTINF:-1 tvg-id="SKY SPORT UNO" tvg-name="SKY SPORT UNO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT UNO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925687_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT MAX" tvg-name="SKY SPORT MAX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT MAX
+#EXTINF:-1 tvg-id="SKY SPORT MAX" tvg-name="SKY SPORT MAX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT MAX
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925684_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT ARENA" tvg-name="SKY SPORT ARENA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT ARENA
+#EXTINF:-1 tvg-id="SKY SPORT ARENA" tvg-name="SKY SPORT ARENA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT ARENA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925682_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT MOTOGP" tvg-name="SKY SPORT MOTOGP" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT MOTOGP
+#EXTINF:-1 tvg-id="SKY SPORT MOTOGP" tvg-name="SKY SPORT MOTOGP" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT MOTOGP
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925676_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT BASKET" tvg-name="SKY SPORT BASKET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT BASKET
+#EXTINF:-1 tvg-id="SKY SPORT BASKET" tvg-name="SKY SPORT BASKET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT BASKET
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925672_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORT LEGEND" tvg-name="SKY SPORT LEGEND" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORT LEGEND
+#EXTINF:-1 tvg-id="SKY SPORT LEGEND" tvg-name="SKY SPORT LEGEND" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORT LEGEND
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925669_&extension=ts
-#EXTINF:-1 tvg-id="SKY ACI SPORT TV" tvg-name="SKY ACI SPORT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY ACI SPORT TV
+#EXTINF:-1 tvg-id="SKY ACI SPORT TV" tvg-name="SKY ACI SPORT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY ACI SPORT TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925668_&extension=ts
-#EXTINF:-1 tvg-id="RAI SPORT PLUS" tvg-name="RAI SPORT PLUS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RAI SPORT PLUS
+#EXTINF:-1 tvg-id="RAI SPORT PLUS" tvg-name="RAI SPORT PLUS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RAI SPORT PLUS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925657_&extension=ts
-#EXTINF:-1 tvg-id="SPORTITALIA PRIMAVERA" tvg-name="SPORTITALIA PRIMAVERA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTITALIA PRIMAVERA
+#EXTINF:-1 tvg-id="SPORTITALIA PRIMAVERA" tvg-name="SPORTITALIA PRIMAVERA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTITALIA PRIMAVERA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925656_&extension=ts
-#EXTINF:-1 tvg-id="SPORTITALIA" tvg-name="SPORTITALIA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTITALIA
+#EXTINF:-1 tvg-id="SPORTITALIA" tvg-name="SPORTITALIA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTITALIA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925655_&extension=ts
-#EXTINF:-1 tvg-id="SPORTITALIA SOLO CALCIO" tvg-name="SPORTITALIA SOLO CALCIO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTITALIA SOLO CALCIO
+#EXTINF:-1 tvg-id="SPORTITALIA SOLO CALCIO" tvg-name="SPORTITALIA SOLO CALCIO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTITALIA SOLO CALCIO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925647_&extension=ts
-#EXTINF:-1 tvg-id="CINEMA SPORTIVO" tvg-name="CINEMA SPORTIVO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CINEMA SPORTIVO
+#EXTINF:-1 tvg-id="CINEMA SPORTIVO" tvg-name="CINEMA SPORTIVO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CINEMA SPORTIVO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925492_&extension=ts
-#EXTINF:-1 tvg-id="ES | EUROSPORT1" tvg-name="ES | EUROSPORT1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ES | EUROSPORT1
+#EXTINF:-1 tvg-id="ES | EUROSPORT1" tvg-name="ES | EUROSPORT1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ES | EUROSPORT1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=634759_&extension=ts
-#EXTINF:-1 tvg-id="ES | EUROSPORT 1" tvg-name="ES | EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ES | EUROSPORT 1
+#EXTINF:-1 tvg-id="ES | EUROSPORT 1" tvg-name="ES | EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ES | EUROSPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=634758_&extension=ts
-#EXTINF:-1 tvg-id="ES | EUROSPORT 2" tvg-name="ES | EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ES | EUROSPORT 2
+#EXTINF:-1 tvg-id="ES | EUROSPORT 2" tvg-name="ES | EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ES | EUROSPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=634757_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV+" tvg-name="SPORT TV+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV+
+#EXTINF:-1 tvg-id="SPORT TV+" tvg-name="SPORT TV+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930037_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV 1" tvg-name="SPORT TV 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV 1
+#EXTINF:-1 tvg-id="SPORT TV 1" tvg-name="SPORT TV 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930035_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV 2" tvg-name="SPORT TV 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV 2
+#EXTINF:-1 tvg-id="SPORT TV 2" tvg-name="SPORT TV 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930033_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV 3" tvg-name="SPORT TV 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV 3
+#EXTINF:-1 tvg-id="SPORT TV 3" tvg-name="SPORT TV 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930031_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV 4" tvg-name="SPORT TV 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV 4
+#EXTINF:-1 tvg-id="SPORT TV 4" tvg-name="SPORT TV 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930029_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV 5" tvg-name="SPORT TV 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV 5
+#EXTINF:-1 tvg-id="SPORT TV 5" tvg-name="SPORT TV 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930027_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV 6" tvg-name="SPORT TV 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV 6
+#EXTINF:-1 tvg-id="SPORT TV 6" tvg-name="SPORT TV 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930025_&extension=ts
-#EXTINF:-1 tvg-id="SPORTING TV" tvg-name="SPORTING TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTING TV
+#EXTINF:-1 tvg-id="SPORTING TV" tvg-name="SPORTING TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTING TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930023_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS 5" tvg-name="ELEVEN SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS 5
+#EXTINF:-1 tvg-id="ELEVEN SPORTS 5" tvg-name="ELEVEN SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930013_&extension=ts
-#EXTINF:-1 tvg-id="ELEVEN SPORTS 6" tvg-name="ELEVEN SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ELEVEN SPORTS 6
+#EXTINF:-1 tvg-id="ELEVEN SPORTS 6" tvg-name="ELEVEN SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ELEVEN SPORTS 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930011_&extension=ts
-#EXTINF:-1 tvg-id="SPORT TV NBA" tvg-name="SPORT TV NBA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT TV NBA
+#EXTINF:-1 tvg-id="SPORT TV NBA" tvg-name="SPORT TV NBA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT TV NBA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=930009_&extension=ts
-#EXTINF:-1 tvg-id="PREMIER SPORTS 1" tvg-name="PREMIER SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PREMIER SPORTS 1
+#EXTINF:-1 tvg-id="PREMIER SPORTS 1" tvg-name="PREMIER SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PREMIER SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928851_&extension=ts
-#EXTINF:-1 tvg-id="PREMIER SPORTS 2" tvg-name="PREMIER SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PREMIER SPORTS 2
+#EXTINF:-1 tvg-id="PREMIER SPORTS 2" tvg-name="PREMIER SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PREMIER SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928849_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS MAIN EVENT" tvg-name="SKY SPORTS MAIN EVENT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS MAIN EVENT
+#EXTINF:-1 tvg-id="SKY SPORTS MAIN EVENT" tvg-name="SKY SPORTS MAIN EVENT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS MAIN EVENT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928841_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS PREMIER LEAGUE" tvg-name="SKY SPORTS PREMIER LEAGUE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS PREMIER LEAGUE
+#EXTINF:-1 tvg-id="SKY SPORTS PREMIER LEAGUE" tvg-name="SKY SPORTS PREMIER LEAGUE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS PREMIER LEAGUE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928839_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS FOOTBALL" tvg-name="SKY SPORTS FOOTBALL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS FOOTBALL
+#EXTINF:-1 tvg-id="SKY SPORTS FOOTBALL" tvg-name="SKY SPORTS FOOTBALL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS FOOTBALL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928837_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS CRICKET" tvg-name="SKY SPORTS CRICKET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS CRICKET
+#EXTINF:-1 tvg-id="SKY SPORTS CRICKET" tvg-name="SKY SPORTS CRICKET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS CRICKET
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928835_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS F1" tvg-name="SKY SPORTS F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS F1
+#EXTINF:-1 tvg-id="SKY SPORTS F1" tvg-name="SKY SPORTS F1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS F1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928833_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS GOLF" tvg-name="SKY SPORTS GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS GOLF
+#EXTINF:-1 tvg-id="SKY SPORTS GOLF" tvg-name="SKY SPORTS GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928830_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS NFL" tvg-name="SKY SPORTS NFL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS NFL
+#EXTINF:-1 tvg-id="SKY SPORTS NFL" tvg-name="SKY SPORTS NFL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS NFL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928828_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS TENNIS" tvg-name="SKY SPORTS TENNIS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS TENNIS
+#EXTINF:-1 tvg-id="SKY SPORTS TENNIS" tvg-name="SKY SPORTS TENNIS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS TENNIS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928826_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS RACING" tvg-name="SKY SPORTS RACING" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS RACING
+#EXTINF:-1 tvg-id="SKY SPORTS RACING" tvg-name="SKY SPORTS RACING" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS RACING
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928825_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS ARENA" tvg-name="SKY SPORTS ARENA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS ARENA
+#EXTINF:-1 tvg-id="SKY SPORTS ARENA" tvg-name="SKY SPORTS ARENA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS ARENA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928823_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS MIX" tvg-name="SKY SPORTS MIX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS MIX
+#EXTINF:-1 tvg-id="SKY SPORTS MIX" tvg-name="SKY SPORTS MIX" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS MIX
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928822_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS NEWS" tvg-name="SKY SPORTS NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS NEWS
+#EXTINF:-1 tvg-id="SKY SPORTS NEWS" tvg-name="SKY SPORTS NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS NEWS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928820_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS BOX OFFICE" tvg-name="SKY SPORTS BOX OFFICE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS BOX OFFICE
+#EXTINF:-1 tvg-id="SKY SPORTS BOX OFFICE" tvg-name="SKY SPORTS BOX OFFICE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS BOX OFFICE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928818_&extension=ts
-#EXTINF:-1 tvg-id="SKY SPORTS+" tvg-name="SKY SPORTS+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SKY SPORTS+
+#EXTINF:-1 tvg-id="SKY SPORTS+" tvg-name="SKY SPORTS+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SKY SPORTS+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928816_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 1 RAW" tvg-name="TNT SPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 1 RAW
+#EXTINF:-1 tvg-id="TNT SPORT 1 RAW" tvg-name="TNT SPORT 1 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 1 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928815_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 1" tvg-name="TNT SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 1
+#EXTINF:-1 tvg-id="TNT SPORT 1" tvg-name="TNT SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928814_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 2" tvg-name="TNT SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 2
+#EXTINF:-1 tvg-id="TNT SPORT 2" tvg-name="TNT SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928813_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 2 RAW" tvg-name="TNT SPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 2 RAW
+#EXTINF:-1 tvg-id="TNT SPORT 2 RAW" tvg-name="TNT SPORT 2 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 2 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928812_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 3" tvg-name="TNT SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 3
+#EXTINF:-1 tvg-id="TNT SPORT 3" tvg-name="TNT SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928810_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 3 RAW" tvg-name="TNT SPORT 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 3 RAW
+#EXTINF:-1 tvg-id="TNT SPORT 3 RAW" tvg-name="TNT SPORT 3 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 3 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928809_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 4" tvg-name="TNT SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 4
+#EXTINF:-1 tvg-id="TNT SPORT 4" tvg-name="TNT SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928807_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 4 RAW" tvg-name="TNT SPORT 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 4 RAW
+#EXTINF:-1 tvg-id="TNT SPORT 4 RAW" tvg-name="TNT SPORT 4 RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 4 RAW
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928806_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 5" tvg-name="TNT SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 5
+#EXTINF:-1 tvg-id="TNT SPORT 5" tvg-name="TNT SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928804_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 6" tvg-name="TNT SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 6
+#EXTINF:-1 tvg-id="TNT SPORT 6" tvg-name="TNT SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928803_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 7" tvg-name="TNT SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 7
+#EXTINF:-1 tvg-id="TNT SPORT 7" tvg-name="TNT SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928802_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 8" tvg-name="TNT SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 8
+#EXTINF:-1 tvg-id="TNT SPORT 8" tvg-name="TNT SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928801_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 9" tvg-name="TNT SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 9
+#EXTINF:-1 tvg-id="TNT SPORT 9" tvg-name="TNT SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928800_&extension=ts
-#EXTINF:-1 tvg-id="TNT SPORT 10" tvg-name="TNT SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TNT SPORT 10
+#EXTINF:-1 tvg-id="TNT SPORT 10" tvg-name="TNT SPORT 10" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TNT SPORT 10
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928799_&extension=ts
-#EXTINF:-1 tvg-id="CA: SPORTSNET ONE" tvg-name="CA: SPORTSNET ONE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA: SPORTSNET ONE
+#EXTINF:-1 tvg-id="CA: SPORTSNET ONE" tvg-name="CA: SPORTSNET ONE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA: SPORTSNET ONE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867705_&extension=ts
-#EXTINF:-1 tvg-id="CA: SPORTSNET WEST" tvg-name="CA: SPORTSNET WEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA: SPORTSNET WEST
+#EXTINF:-1 tvg-id="CA: SPORTSNET WEST" tvg-name="CA: SPORTSNET WEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA: SPORTSNET WEST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867704_&extension=ts
-#EXTINF:-1 tvg-id="CA: SPORTSNET WORLD" tvg-name="CA: SPORTSNET WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA: SPORTSNET WORLD
+#EXTINF:-1 tvg-id="CA: SPORTSNET WORLD" tvg-name="CA: SPORTSNET WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA: SPORTSNET WORLD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867703_&extension=ts
-#EXTINF:-1 tvg-id="CA: SPORTSNET ONTARIO (ENGLISH PREMIER LEAGUE)" tvg-name="CA: SPORTSNET ONTARIO (ENGLISH PREMIER LEAGUE)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA: SPORTSNET ONTARIO (ENGLISH PREMIER LEAGUE)
+#EXTINF:-1 tvg-id="CA: SPORTSNET ONTARIO (ENGLISH PREMIER LEAGUE)" tvg-name="CA: SPORTSNET ONTARIO (ENGLISH PREMIER LEAGUE)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA: SPORTSNET ONTARIO (ENGLISH PREMIER LEAGUE)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867702_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS (E)" tvg-name="CA:┃FR┃ TVA SPORTS (E)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS (E)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS (E)" tvg-name="CA:┃FR┃ TVA SPORTS (E)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS (E)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867686_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS (HX)" tvg-name="CA:┃FR┃ TVA SPORTS (HX)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS (HX)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS (HX)" tvg-name="CA:┃FR┃ TVA SPORTS (HX)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS (HX)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867685_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (E)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (E)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS 2 (E)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (E)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (E)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS 2 (E)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867684_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (HX)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (HX)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS 2 (HX)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (HX)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (HX)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS 2 (HX)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867683_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (R)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (R)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS 2 (R)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (R)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (R)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS 2 (R)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867682_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (B)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (B)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS 2 (B)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2 (B)" tvg-name="CA:┃FR┃ TVA SPORTS 2 (B)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS 2 (B)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867681_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS (R)" tvg-name="CA:┃FR┃ TVA SPORTS (R)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS (R)
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS (R)" tvg-name="CA:┃FR┃ TVA SPORTS (R)" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS (R)
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867679_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS" tvg-name="CA:┃FR┃ TVA SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS" tvg-name="CA:┃FR┃ TVA SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867673_&extension=ts
-#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2" tvg-name="CA:┃FR┃ TVA SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA:┃FR┃ TVA SPORTS 2
+#EXTINF:-1 tvg-id="CA:┃FR┃ TVA SPORTS 2" tvg-name="CA:┃FR┃ TVA SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA:┃FR┃ TVA SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867671_&extension=ts
-#EXTINF:-1 tvg-id="CA: b**N SPORTS" tvg-name="CA: b**N SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",CA: b**N SPORTS
+#EXTINF:-1 tvg-id="CA: b**N SPORTS" tvg-name="CA: b**N SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",CA: b**N SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=867419_&extension=ts
-#EXTINF:-1 tvg-id="US: AT&T SPORTSNET ROCKY MOUNTAINS" tvg-name="US: AT&T SPORTSNET ROCKY MOUNTAINS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: AT&T SPORTSNET ROCKY MOUNTAINS
+#EXTINF:-1 tvg-id="US: AT&T SPORTSNET ROCKY MOUNTAINS" tvg-name="US: AT&T SPORTSNET ROCKY MOUNTAINS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: AT&T SPORTSNET ROCKY MOUNTAINS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786531_&extension=ts
-#EXTINF:-1 tvg-id="US: ALTITUDE SPORTS" tvg-name="US: ALTITUDE SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: ALTITUDE SPORTS
+#EXTINF:-1 tvg-id="US: ALTITUDE SPORTS" tvg-name="US: ALTITUDE SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: ALTITUDE SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786529_&extension=ts
-#EXTINF:-1 tvg-id="US: AT&T SPORTSNET PITTSBURGH" tvg-name="US: AT&T SPORTSNET PITTSBURGH" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: AT&T SPORTSNET PITTSBURGH
+#EXTINF:-1 tvg-id="US: AT&T SPORTSNET PITTSBURGH" tvg-name="US: AT&T SPORTSNET PITTSBURGH" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: AT&T SPORTSNET PITTSBURGH
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786528_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS ARIZONA" tvg-name="US: BALLY SPORTS ARIZONA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS ARIZONA
+#EXTINF:-1 tvg-id="US: BALLY SPORTS ARIZONA" tvg-name="US: BALLY SPORTS ARIZONA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS ARIZONA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786526_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS DETROIT" tvg-name="US: BALLY SPORTS DETROIT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS DETROIT
+#EXTINF:-1 tvg-id="US: BALLY SPORTS DETROIT" tvg-name="US: BALLY SPORTS DETROIT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS DETROIT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786525_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS FLORIDA" tvg-name="US: BALLY SPORTS FLORIDA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS FLORIDA
+#EXTINF:-1 tvg-id="US: BALLY SPORTS FLORIDA" tvg-name="US: BALLY SPORTS FLORIDA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS FLORIDA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786524_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS GREAT LAKES" tvg-name="US: BALLY SPORTS GREAT LAKES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS GREAT LAKES
+#EXTINF:-1 tvg-id="US: BALLY SPORTS GREAT LAKES" tvg-name="US: BALLY SPORTS GREAT LAKES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS GREAT LAKES
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786523_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS INDIANA" tvg-name="US: BALLY SPORTS INDIANA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS INDIANA
+#EXTINF:-1 tvg-id="US: BALLY SPORTS INDIANA" tvg-name="US: BALLY SPORTS INDIANA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS INDIANA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786522_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS KANSAS CITY" tvg-name="US: BALLY SPORTS KANSAS CITY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS KANSAS CITY
+#EXTINF:-1 tvg-id="US: BALLY SPORTS KANSAS CITY" tvg-name="US: BALLY SPORTS KANSAS CITY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS KANSAS CITY
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786521_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS MIDWEST" tvg-name="US: BALLY SPORTS MIDWEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS MIDWEST
+#EXTINF:-1 tvg-id="US: BALLY SPORTS MIDWEST" tvg-name="US: BALLY SPORTS MIDWEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS MIDWEST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786520_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS NEW ORLEANS" tvg-name="US: BALLY SPORTS NEW ORLEANS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS NEW ORLEANS
+#EXTINF:-1 tvg-id="US: BALLY SPORTS NEW ORLEANS" tvg-name="US: BALLY SPORTS NEW ORLEANS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS NEW ORLEANS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786519_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS NORTH" tvg-name="US: BALLY SPORTS NORTH" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS NORTH
+#EXTINF:-1 tvg-id="US: BALLY SPORTS NORTH" tvg-name="US: BALLY SPORTS NORTH" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS NORTH
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786518_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS NORTH PLUS" tvg-name="US: BALLY SPORTS NORTH PLUS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS NORTH PLUS
+#EXTINF:-1 tvg-id="US: BALLY SPORTS NORTH PLUS" tvg-name="US: BALLY SPORTS NORTH PLUS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS NORTH PLUS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786517_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS OHIO" tvg-name="US: BALLY SPORTS OHIO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS OHIO
+#EXTINF:-1 tvg-id="US: BALLY SPORTS OHIO" tvg-name="US: BALLY SPORTS OHIO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS OHIO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786516_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS OKLAHOMA" tvg-name="US: BALLY SPORTS OKLAHOMA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS OKLAHOMA
+#EXTINF:-1 tvg-id="US: BALLY SPORTS OKLAHOMA" tvg-name="US: BALLY SPORTS OKLAHOMA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS OKLAHOMA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786515_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS SAN DIEGO" tvg-name="US: BALLY SPORTS SAN DIEGO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS SAN DIEGO
+#EXTINF:-1 tvg-id="US: BALLY SPORTS SAN DIEGO" tvg-name="US: BALLY SPORTS SAN DIEGO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS SAN DIEGO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786514_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS SOUTH" tvg-name="US: BALLY SPORTS SOUTH" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS SOUTH
+#EXTINF:-1 tvg-id="US: BALLY SPORTS SOUTH" tvg-name="US: BALLY SPORTS SOUTH" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS SOUTH
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786513_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS SOUTHEAST" tvg-name="US: BALLY SPORTS SOUTHEAST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS SOUTHEAST
+#EXTINF:-1 tvg-id="US: BALLY SPORTS SOUTHEAST" tvg-name="US: BALLY SPORTS SOUTHEAST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS SOUTHEAST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786512_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS SOUTHWEST" tvg-name="US: BALLY SPORTS SOUTHWEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS SOUTHWEST
+#EXTINF:-1 tvg-id="US: BALLY SPORTS SOUTHWEST" tvg-name="US: BALLY SPORTS SOUTHWEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS SOUTHWEST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786511_&extension=ts
-#EXTINF:-1 tvg-id="US: BALLY SPORTS SUN" tvg-name="US: BALLY SPORTS SUN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: BALLY SPORTS SUN
+#EXTINF:-1 tvg-id="US: BALLY SPORTS SUN" tvg-name="US: BALLY SPORTS SUN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: BALLY SPORTS SUN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786510_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS USA" tvg-name="US: b**N SPORTS USA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS USA
+#EXTINF:-1 tvg-id="US: b**N SPORTS USA" tvg-name="US: b**N SPORTS USA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS USA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786509_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS XTRA" tvg-name="US: b**N SPORTS XTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS XTRA
+#EXTINF:-1 tvg-id="US: b**N SPORTS XTRA" tvg-name="US: b**N SPORTS XTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS XTRA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786508_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS ESPANOL" tvg-name="US: b**N SPORTS ESPANOL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS ESPANOL
+#EXTINF:-1 tvg-id="US: b**N SPORTS ESPANOL" tvg-name="US: b**N SPORTS ESPANOL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS ESPANOL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786507_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS 4" tvg-name="US: b**N SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS 4
+#EXTINF:-1 tvg-id="US: b**N SPORTS 4" tvg-name="US: b**N SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786506_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS 5" tvg-name="US: b**N SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS 5
+#EXTINF:-1 tvg-id="US: b**N SPORTS 5" tvg-name="US: b**N SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786505_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS 6" tvg-name="US: b**N SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS 6
+#EXTINF:-1 tvg-id="US: b**N SPORTS 6" tvg-name="US: b**N SPORTS 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786504_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS 7" tvg-name="US: b**N SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS 7
+#EXTINF:-1 tvg-id="US: b**N SPORTS 7" tvg-name="US: b**N SPORTS 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786503_&extension=ts
-#EXTINF:-1 tvg-id="US: b**N SPORTS LA LIGA" tvg-name="US: b**N SPORTS LA LIGA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: b**N SPORTS LA LIGA
+#EXTINF:-1 tvg-id="US: b**N SPORTS LA LIGA" tvg-name="US: b**N SPORTS LA LIGA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: b**N SPORTS LA LIGA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786502_&extension=ts
-#EXTINF:-1 tvg-id="US: CBS SPORTS NETWORK" tvg-name="US: CBS SPORTS NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: CBS SPORTS NETWORK
+#EXTINF:-1 tvg-id="US: CBS SPORTS NETWORK" tvg-name="US: CBS SPORTS NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: CBS SPORTS NETWORK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786500_&extension=ts
-#EXTINF:-1 tvg-id="US: ELEVEN SPORTS" tvg-name="US: ELEVEN SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: ELEVEN SPORTS
+#EXTINF:-1 tvg-id="US: ELEVEN SPORTS" tvg-name="US: ELEVEN SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: ELEVEN SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786499_&extension=ts
-#EXTINF:-1 tvg-id="US: ESPN DESPORTES" tvg-name="US: ESPN DESPORTES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: ESPN DESPORTES
+#EXTINF:-1 tvg-id="US: ESPN DESPORTES" tvg-name="US: ESPN DESPORTES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: ESPN DESPORTES
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786494_&extension=ts
-#EXTINF:-1 tvg-id="US: FOX SPORT 1" tvg-name="US: FOX SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: FOX SPORT 1
+#EXTINF:-1 tvg-id="US: FOX SPORT 1" tvg-name="US: FOX SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: FOX SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786485_&extension=ts
-#EXTINF:-1 tvg-id="US: FOX SPORT 2" tvg-name="US: FOX SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: FOX SPORT 2
+#EXTINF:-1 tvg-id="US: FOX SPORT 2" tvg-name="US: FOX SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: FOX SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786484_&extension=ts
-#EXTINF:-1 tvg-id="US: FOX SPORT PRIME TICKET" tvg-name="US: FOX SPORT PRIME TICKET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: FOX SPORT PRIME TICKET
+#EXTINF:-1 tvg-id="US: FOX SPORT PRIME TICKET" tvg-name="US: FOX SPORT PRIME TICKET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: FOX SPORT PRIME TICKET
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786483_&extension=ts
-#EXTINF:-1 tvg-id="US: FOX SPORTS WEST" tvg-name="US: FOX SPORTS WEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: FOX SPORTS WEST
+#EXTINF:-1 tvg-id="US: FOX SPORTS WEST" tvg-name="US: FOX SPORTS WEST" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: FOX SPORTS WEST
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786482_&extension=ts
-#EXTINF:-1 tvg-id="US: FUBO SPORTS NETWORK" tvg-name="US: FUBO SPORTS NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: FUBO SPORTS NETWORK
+#EXTINF:-1 tvg-id="US: FUBO SPORTS NETWORK" tvg-name="US: FUBO SPORTS NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: FUBO SPORTS NETWORK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786481_&extension=ts
-#EXTINF:-1 tvg-id="US: MARQUEE SPORTS NETWORK" tvg-name="US: MARQUEE SPORTS NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: MARQUEE SPORTS NETWORK
+#EXTINF:-1 tvg-id="US: MARQUEE SPORTS NETWORK" tvg-name="US: MARQUEE SPORTS NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: MARQUEE SPORTS NETWORK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786479_&extension=ts
-#EXTINF:-1 tvg-id="US: ROOT SPORTS" tvg-name="US: ROOT SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: ROOT SPORTS
+#EXTINF:-1 tvg-id="US: ROOT SPORTS" tvg-name="US: ROOT SPORTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: ROOT SPORTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786464_&extension=ts
-#EXTINF:-1 tvg-id="US: SPECTRUM SPORTSNET" tvg-name="US: SPECTRUM SPORTSNET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: SPECTRUM SPORTSNET
+#EXTINF:-1 tvg-id="US: SPECTRUM SPORTSNET" tvg-name="US: SPECTRUM SPORTSNET" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: SPECTRUM SPORTSNET
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786463_&extension=ts
-#EXTINF:-1 tvg-id="US: SPORTS MAN CHANNEL" tvg-name="US: SPORTS MAN CHANNEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: SPORTS MAN CHANNEL
+#EXTINF:-1 tvg-id="US: SPORTS MAN CHANNEL" tvg-name="US: SPORTS MAN CHANNEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: SPORTS MAN CHANNEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786462_&extension=ts
-#EXTINF:-1 tvg-id="US: SPORTSNET LA" tvg-name="US: SPORTSNET LA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: SPORTSNET LA
+#EXTINF:-1 tvg-id="US: SPORTSNET LA" tvg-name="US: SPORTSNET LA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: SPORTSNET LA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786461_&extension=ts
-#EXTINF:-1 tvg-id="US: SPORTSNET NETWORK" tvg-name="US: SPORTSNET NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: SPORTSNET NETWORK
+#EXTINF:-1 tvg-id="US: SPORTSNET NETWORK" tvg-name="US: SPORTSNET NETWORK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: SPORTSNET NETWORK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786460_&extension=ts
-#EXTINF:-1 tvg-id="US: Sportsnet ONE" tvg-name="US: Sportsnet ONE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: Sportsnet ONE
+#EXTINF:-1 tvg-id="US: Sportsnet ONE" tvg-name="US: Sportsnet ONE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: Sportsnet ONE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786459_&extension=ts
-#EXTINF:-1 tvg-id="US: SPORTSNET ONTARIO" tvg-name="US: SPORTSNET ONTARIO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: SPORTSNET ONTARIO
+#EXTINF:-1 tvg-id="US: SPORTSNET ONTARIO" tvg-name="US: SPORTSNET ONTARIO" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: SPORTSNET ONTARIO
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786458_&extension=ts
-#EXTINF:-1 tvg-id="US: SPORTSNET WORLD" tvg-name="US: SPORTSNET WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",US: SPORTSNET WORLD
+#EXTINF:-1 tvg-id="US: SPORTSNET WORLD" tvg-name="US: SPORTSNET WORLD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",US: SPORTSNET WORLD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=786457_&extension=ts
-#EXTINF:-1 tvg-id="ABC - HOUSTON TX KTRK" tvg-name="ABC - HOUSTON TX KTRK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ABC - HOUSTON TX KTRK
+#EXTINF:-1 tvg-id="ABC - HOUSTON TX KTRK" tvg-name="ABC - HOUSTON TX KTRK" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ABC - HOUSTON TX KTRK
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=627913_&extension=ts
-#EXTINF:-1 tvg-id="RTSH SPORT" tvg-name="RTSH SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",RTSH SPORT
+#EXTINF:-1 tvg-id="RTSH SPORT" tvg-name="RTSH SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",RTSH SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925032_&extension=ts
-#EXTINF:-1 tvg-id="TRING SPORT NEWS" tvg-name="TRING SPORT NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRING SPORT NEWS
+#EXTINF:-1 tvg-id="TRING SPORT NEWS" tvg-name="TRING SPORT NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRING SPORT NEWS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925028_&extension=ts
-#EXTINF:-1 tvg-id="TRING SPORT 1" tvg-name="TRING SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRING SPORT 1
+#EXTINF:-1 tvg-id="TRING SPORT 1" tvg-name="TRING SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRING SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925027_&extension=ts
-#EXTINF:-1 tvg-id="TRING SPORT 2" tvg-name="TRING SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRING SPORT 2
+#EXTINF:-1 tvg-id="TRING SPORT 2" tvg-name="TRING SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRING SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925025_&extension=ts
-#EXTINF:-1 tvg-id="TRING SPORT 3" tvg-name="TRING SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRING SPORT 3
+#EXTINF:-1 tvg-id="TRING SPORT 3" tvg-name="TRING SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRING SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925023_&extension=ts
-#EXTINF:-1 tvg-id="TRING SPORT 4" tvg-name="TRING SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRING SPORT 4
+#EXTINF:-1 tvg-id="TRING SPORT 4" tvg-name="TRING SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRING SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925021_&extension=ts
-#EXTINF:-1 tvg-id="ART SPORT 1" tvg-name="ART SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ART SPORT 1
+#EXTINF:-1 tvg-id="ART SPORT 1" tvg-name="ART SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ART SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925019_&extension=ts
-#EXTINF:-1 tvg-id="ART SPORT 2" tvg-name="ART SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ART SPORT 2
+#EXTINF:-1 tvg-id="ART SPORT 2" tvg-name="ART SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ART SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925017_&extension=ts
-#EXTINF:-1 tvg-id="ART SPORT 3" tvg-name="ART SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ART SPORT 3
+#EXTINF:-1 tvg-id="ART SPORT 3" tvg-name="ART SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ART SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925015_&extension=ts
-#EXTINF:-1 tvg-id="ART SPORT 4" tvg-name="ART SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ART SPORT 4
+#EXTINF:-1 tvg-id="ART SPORT 4" tvg-name="ART SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ART SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925013_&extension=ts
-#EXTINF:-1 tvg-id="ART SPORT 5" tvg-name="ART SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ART SPORT 5
+#EXTINF:-1 tvg-id="ART SPORT 5" tvg-name="ART SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ART SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925011_&extension=ts
-#EXTINF:-1 tvg-id="ART SPORT 6" tvg-name="ART SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ART SPORT 6
+#EXTINF:-1 tvg-id="ART SPORT 6" tvg-name="ART SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ART SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925009_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 1" tvg-name="SUPER SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 1
+#EXTINF:-1 tvg-id="SUPER SPORT 1" tvg-name="SUPER SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925007_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 2" tvg-name="SUPER SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 2
+#EXTINF:-1 tvg-id="SUPER SPORT 2" tvg-name="SUPER SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925005_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 3" tvg-name="SUPER SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 3
+#EXTINF:-1 tvg-id="SUPER SPORT 3" tvg-name="SUPER SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925003_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 4" tvg-name="SUPER SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 4
+#EXTINF:-1 tvg-id="SUPER SPORT 4" tvg-name="SUPER SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=925001_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 5" tvg-name="SUPER SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 5
+#EXTINF:-1 tvg-id="SUPER SPORT 5" tvg-name="SUPER SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924999_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 6" tvg-name="SUPER SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 6
+#EXTINF:-1 tvg-id="SUPER SPORT 6" tvg-name="SUPER SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924997_&extension=ts
-#EXTINF:-1 tvg-id="SUPER SPORT 7" tvg-name="SUPER SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SUPER SPORT 7
+#EXTINF:-1 tvg-id="SUPER SPORT 7" tvg-name="SUPER SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SUPER SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=924995_&extension=ts
-#EXTINF:-1 tvg-id="TRING TURKISH STORIES" tvg-name="TRING TURKISH STORIES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRING TURKISH STORIES
+#EXTINF:-1 tvg-id="TRING TURKISH STORIES" tvg-name="TRING TURKISH STORIES" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRING TURKISH STORIES
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=915348_&extension=ts
-#EXTINF:-1 tvg-id="TDC SERIALE TURKE" tvg-name="TDC SERIALE TURKE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TDC SERIALE TURKE
+#EXTINF:-1 tvg-id="TDC SERIALE TURKE" tvg-name="TDC SERIALE TURKE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TDC SERIALE TURKE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=915333_&extension=ts
-#EXTINF:-1 tvg-id="DIGI SPORT 1" tvg-name="DIGI SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIGI SPORT 1
+#EXTINF:-1 tvg-id="DIGI SPORT 1" tvg-name="DIGI SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIGI SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=826438_&extension=ts
-#EXTINF:-1 tvg-id="DUNA WORLD / M4 SPORT+" tvg-name="DUNA WORLD / M4 SPORT+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUNA WORLD / M4 SPORT+
+#EXTINF:-1 tvg-id="DUNA WORLD / M4 SPORT+" tvg-name="DUNA WORLD / M4 SPORT+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUNA WORLD / M4 SPORT+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=826427_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORT 1" tvg-name="NOVA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORT 1
+#EXTINF:-1 tvg-id="NOVA SPORT 1" tvg-name="NOVA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=826376_&extension=ts
-#EXTINF:-1 tvg-id="SPORT 2" tvg-name="SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT 2
+#EXTINF:-1 tvg-id="SPORT 2" tvg-name="SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=826360_&extension=ts
-#EXTINF:-1 tvg-id="EUROSPORT" tvg-name="EUROSPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EUROSPORT
+#EXTINF:-1 tvg-id="EUROSPORT" tvg-name="EUROSPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EUROSPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929384_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORT 2" tvg-name="NOVA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORT 2
+#EXTINF:-1 tvg-id="NOVA SPORT 2" tvg-name="NOVA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929383_&extension=ts
-#EXTINF:-1 tvg-id="ARENA SPORT 1" tvg-name="ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ARENA SPORT 1
+#EXTINF:-1 tvg-id="ARENA SPORT 1" tvg-name="ARENA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ARENA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929382_&extension=ts
-#EXTINF:-1 tvg-id="ČT SPORT" tvg-name="ČT SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ČT SPORT
+#EXTINF:-1 tvg-id="ČT SPORT" tvg-name="ČT SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ČT SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929381_&extension=ts
-#EXTINF:-1 tvg-id="ARENA SPORT 2" tvg-name="ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ARENA SPORT 2
+#EXTINF:-1 tvg-id="ARENA SPORT 2" tvg-name="ARENA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ARENA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929380_&extension=ts
-#EXTINF:-1 tvg-id="SPORTY TV" tvg-name="SPORTY TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORTY TV
+#EXTINF:-1 tvg-id="SPORTY TV" tvg-name="SPORTY TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORTY TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929379_&extension=ts
-#EXTINF:-1 tvg-id="SPORT1" tvg-name="SPORT1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT1
+#EXTINF:-1 tvg-id="SPORT1" tvg-name="SPORT1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929375_&extension=ts
-#EXTINF:-1 tvg-id="SPORT2" tvg-name="SPORT2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT2
+#EXTINF:-1 tvg-id="SPORT2" tvg-name="SPORT2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929374_&extension=ts
-#EXTINF:-1 tvg-id="DIEMA SPORT" tvg-name="DIEMA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIEMA SPORT
+#EXTINF:-1 tvg-id="DIEMA SPORT" tvg-name="DIEMA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIEMA SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822420_&extension=ts
-#EXTINF:-1 tvg-id="DIEMA SPORT 2" tvg-name="DIEMA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIEMA SPORT 2
+#EXTINF:-1 tvg-id="DIEMA SPORT 2" tvg-name="DIEMA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIEMA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822418_&extension=ts
-#EXTINF:-1 tvg-id="DIEMA SPORT 3" tvg-name="DIEMA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIEMA SPORT 3
+#EXTINF:-1 tvg-id="DIEMA SPORT 3" tvg-name="DIEMA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIEMA SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822416_&extension=ts
-#EXTINF:-1 tvg-id="MAX SPORT 1" tvg-name="MAX SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAX SPORT 1
+#EXTINF:-1 tvg-id="MAX SPORT 1" tvg-name="MAX SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAX SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822414_&extension=ts
-#EXTINF:-1 tvg-id="MAX SPORT 2" tvg-name="MAX SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAX SPORT 2
+#EXTINF:-1 tvg-id="MAX SPORT 2" tvg-name="MAX SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAX SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822412_&extension=ts
-#EXTINF:-1 tvg-id="MAX SPORT 3" tvg-name="MAX SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAX SPORT 3
+#EXTINF:-1 tvg-id="MAX SPORT 3" tvg-name="MAX SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAX SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822410_&extension=ts
-#EXTINF:-1 tvg-id="MAX SPORT 4" tvg-name="MAX SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",MAX SPORT 4
+#EXTINF:-1 tvg-id="MAX SPORT 4" tvg-name="MAX SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",MAX SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822408_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORT" tvg-name="NOVA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORT
+#EXTINF:-1 tvg-id="NOVA SPORT" tvg-name="NOVA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=822406_&extension=ts
-#EXTINF:-1 tvg-id="ERT SPORT 1" tvg-name="ERT SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ERT SPORT 1
+#EXTINF:-1 tvg-id="ERT SPORT 1" tvg-name="ERT SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ERT SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927181_&extension=ts
-#EXTINF:-1 tvg-id="ERT SPORT 2" tvg-name="ERT SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ERT SPORT 2
+#EXTINF:-1 tvg-id="ERT SPORT 2" tvg-name="ERT SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ERT SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927180_&extension=ts
-#EXTINF:-1 tvg-id="ANT SPORT" tvg-name="ANT SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ANT SPORT
+#EXTINF:-1 tvg-id="ANT SPORT" tvg-name="ANT SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ANT SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927179_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT HIGHLIGHTS" tvg-name="COSMOTE SPORT HIGHLIGHTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT HIGHLIGHTS
+#EXTINF:-1 tvg-id="COSMOTE SPORT HIGHLIGHTS" tvg-name="COSMOTE SPORT HIGHLIGHTS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT HIGHLIGHTS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927177_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 1" tvg-name="COSMOTE SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 1
+#EXTINF:-1 tvg-id="COSMOTE SPORT 1" tvg-name="COSMOTE SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927175_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 2" tvg-name="COSMOTE SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 2
+#EXTINF:-1 tvg-id="COSMOTE SPORT 2" tvg-name="COSMOTE SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927173_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 3" tvg-name="COSMOTE SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 3
+#EXTINF:-1 tvg-id="COSMOTE SPORT 3" tvg-name="COSMOTE SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927171_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 4" tvg-name="COSMOTE SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 4
+#EXTINF:-1 tvg-id="COSMOTE SPORT 4" tvg-name="COSMOTE SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927169_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 5" tvg-name="COSMOTE SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 5
+#EXTINF:-1 tvg-id="COSMOTE SPORT 5" tvg-name="COSMOTE SPORT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927167_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 6" tvg-name="COSMOTE SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 6
+#EXTINF:-1 tvg-id="COSMOTE SPORT 6" tvg-name="COSMOTE SPORT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927165_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 7" tvg-name="COSMOTE SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 7
+#EXTINF:-1 tvg-id="COSMOTE SPORT 7" tvg-name="COSMOTE SPORT 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 7
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927163_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 8" tvg-name="COSMOTE SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 8
+#EXTINF:-1 tvg-id="COSMOTE SPORT 8" tvg-name="COSMOTE SPORT 8" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 8
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927161_&extension=ts
-#EXTINF:-1 tvg-id="COSMOTE SPORT 9" tvg-name="COSMOTE SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",COSMOTE SPORT 9
+#EXTINF:-1 tvg-id="COSMOTE SPORT 9" tvg-name="COSMOTE SPORT 9" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",COSMOTE SPORT 9
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927159_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORT NEWS" tvg-name="NOVA SPORT NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORT NEWS
+#EXTINF:-1 tvg-id="NOVA SPORT NEWS" tvg-name="NOVA SPORT NEWS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORT NEWS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927153_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS PRIME" tvg-name="NOVA SPORTS PRIME" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS PRIME
+#EXTINF:-1 tvg-id="NOVA SPORTS PRIME" tvg-name="NOVA SPORTS PRIME" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS PRIME
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927151_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS START" tvg-name="NOVA SPORTS START" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS START
+#EXTINF:-1 tvg-id="NOVA SPORTS START" tvg-name="NOVA SPORTS START" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS START
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927149_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS 1" tvg-name="NOVA SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS 1
+#EXTINF:-1 tvg-id="NOVA SPORTS 1" tvg-name="NOVA SPORTS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927147_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS 2" tvg-name="NOVA SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS 2
+#EXTINF:-1 tvg-id="NOVA SPORTS 2" tvg-name="NOVA SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927145_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS 3" tvg-name="NOVA SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS 3
+#EXTINF:-1 tvg-id="NOVA SPORTS 3" tvg-name="NOVA SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927143_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS 4" tvg-name="NOVA SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS 4
+#EXTINF:-1 tvg-id="NOVA SPORTS 4" tvg-name="NOVA SPORTS 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927141_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS 5" tvg-name="NOVA SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS 5
+#EXTINF:-1 tvg-id="NOVA SPORTS 5" tvg-name="NOVA SPORTS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927139_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 1" tvg-name="NOVA SPORTS EXTRA 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS EXTRA 1
+#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 1" tvg-name="NOVA SPORTS EXTRA 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS EXTRA 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927137_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 2" tvg-name="NOVA SPORTS EXTRA 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS EXTRA 2
+#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 2" tvg-name="NOVA SPORTS EXTRA 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS EXTRA 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927135_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 3" tvg-name="NOVA SPORTS EXTRA 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS EXTRA 3
+#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 3" tvg-name="NOVA SPORTS EXTRA 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS EXTRA 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927133_&extension=ts
-#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 4" tvg-name="NOVA SPORTS EXTRA 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NOVA SPORTS EXTRA 4
+#EXTINF:-1 tvg-id="NOVA SPORTS EXTRA 4" tvg-name="NOVA SPORTS EXTRA 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NOVA SPORTS EXTRA 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=927131_&extension=ts
-#EXTINF:-1 tvg-id="DIGI SPORT 2" tvg-name="DIGI SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIGI SPORT 2
+#EXTINF:-1 tvg-id="DIGI SPORT 2" tvg-name="DIGI SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIGI SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929211_&extension=ts
-#EXTINF:-1 tvg-id="DIGI SPORT 3" tvg-name="DIGI SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIGI SPORT 3
+#EXTINF:-1 tvg-id="DIGI SPORT 3" tvg-name="DIGI SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIGI SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929209_&extension=ts
-#EXTINF:-1 tvg-id="DIGI SPORT 4" tvg-name="DIGI SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DIGI SPORT 4
+#EXTINF:-1 tvg-id="DIGI SPORT 4" tvg-name="DIGI SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DIGI SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929207_&extension=ts
-#EXTINF:-1 tvg-id="ORANGE SPORT 1" tvg-name="ORANGE SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ORANGE SPORT 1
+#EXTINF:-1 tvg-id="ORANGE SPORT 1" tvg-name="ORANGE SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ORANGE SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929205_&extension=ts
-#EXTINF:-1 tvg-id="ORANGE SPORT 2" tvg-name="ORANGE SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ORANGE SPORT 2
+#EXTINF:-1 tvg-id="ORANGE SPORT 2" tvg-name="ORANGE SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ORANGE SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929204_&extension=ts
-#EXTINF:-1 tvg-id="ORANGE SPORT 3" tvg-name="ORANGE SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ORANGE SPORT 3
+#EXTINF:-1 tvg-id="ORANGE SPORT 3" tvg-name="ORANGE SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ORANGE SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929203_&extension=ts
-#EXTINF:-1 tvg-id="ORANGE SPORT 4" tvg-name="ORANGE SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ORANGE SPORT 4
+#EXTINF:-1 tvg-id="ORANGE SPORT 4" tvg-name="ORANGE SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ORANGE SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929202_&extension=ts
-#EXTINF:-1 tvg-id="PRIMA SPORT 1" tvg-name="PRIMA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PRIMA SPORT 1
+#EXTINF:-1 tvg-id="PRIMA SPORT 1" tvg-name="PRIMA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PRIMA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929201_&extension=ts
-#EXTINF:-1 tvg-id="PRIMA SPORT 2" tvg-name="PRIMA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PRIMA SPORT 2
+#EXTINF:-1 tvg-id="PRIMA SPORT 2" tvg-name="PRIMA SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PRIMA SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929200_&extension=ts
-#EXTINF:-1 tvg-id="PRIMA SPORT 3" tvg-name="PRIMA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PRIMA SPORT 3
+#EXTINF:-1 tvg-id="PRIMA SPORT 3" tvg-name="PRIMA SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PRIMA SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929199_&extension=ts
-#EXTINF:-1 tvg-id="PRIMA SPORT 4" tvg-name="PRIMA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",PRIMA SPORT 4
+#EXTINF:-1 tvg-id="PRIMA SPORT 4" tvg-name="PRIMA SPORT 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",PRIMA SPORT 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929198_&extension=ts
-#EXTINF:-1 tvg-id="EXTREME SPORTS CHANNEL" tvg-name="EXTREME SPORTS CHANNEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",EXTREME SPORTS CHANNEL
+#EXTINF:-1 tvg-id="EXTREME SPORTS CHANNEL" tvg-name="EXTREME SPORTS CHANNEL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",EXTREME SPORTS CHANNEL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929195_&extension=ts
-#EXTINF:-1 tvg-id="SPORT EXTRA" tvg-name="SPORT EXTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT EXTRA
+#EXTINF:-1 tvg-id="SPORT EXTRA" tvg-name="SPORT EXTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT EXTRA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=929193_&extension=ts
-#EXTINF:-1 tvg-id="SETANTA SPORT 1" tvg-name="SETANTA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SETANTA SPORT 1
+#EXTINF:-1 tvg-id="SETANTA SPORT 1" tvg-name="SETANTA SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SETANTA SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928649_&extension=ts
-#EXTINF:-1 tvg-id="SETANTA SPORT 1 SD" tvg-name="SETANTA SPORT 1 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SETANTA SPORT 1 SD
+#EXTINF:-1 tvg-id="SETANTA SPORT 1 SD" tvg-name="SETANTA SPORT 1 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SETANTA SPORT 1 SD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928647_&extension=ts
-#EXTINF:-1 tvg-id="SETANTA SPORT" tvg-name="SETANTA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SETANTA SPORT
+#EXTINF:-1 tvg-id="SETANTA SPORT" tvg-name="SETANTA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SETANTA SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928646_&extension=ts
-#EXTINF:-1 tvg-id="SETANTA SPORT PLUS" tvg-name="SETANTA SPORT PLUS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SETANTA SPORT PLUS
+#EXTINF:-1 tvg-id="SETANTA SPORT PLUS" tvg-name="SETANTA SPORT PLUS" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SETANTA SPORT PLUS
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928645_&extension=ts
-#EXTINF:-1 tvg-id="SETANTA SPORTS 2" tvg-name="SETANTA SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SETANTA SPORTS 2
+#EXTINF:-1 tvg-id="SETANTA SPORTS 2" tvg-name="SETANTA SPORTS 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SETANTA SPORTS 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928644_&extension=ts
-#EXTINF:-1 tvg-id="SETANTA SPORTS 2 SD" tvg-name="SETANTA SPORTS 2 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SETANTA SPORTS 2 SD
+#EXTINF:-1 tvg-id="SETANTA SPORTS 2 SD" tvg-name="SETANTA SPORTS 2 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SETANTA SPORTS 2 SD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928642_&extension=ts
-#EXTINF:-1 tvg-id="X SPORT" tvg-name="X SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",X SPORT
+#EXTINF:-1 tvg-id="X SPORT" tvg-name="X SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",X SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=928629_&extension=ts
-#EXTINF:-1 tvg-id="Eurosport 1 CEE" tvg-name="Eurosport 1 CEE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Eurosport 1 CEE
+#EXTINF:-1 tvg-id="Eurosport 1 CEE" tvg-name="Eurosport 1 CEE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Eurosport 1 CEE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874154_&extension=ts
-#EXTINF:-1 tvg-id="Eurosport 2 CEE" tvg-name="Eurosport 2 CEE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Eurosport 2 CEE
+#EXTINF:-1 tvg-id="Eurosport 2 CEE" tvg-name="Eurosport 2 CEE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Eurosport 2 CEE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874153_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports Premium" tvg-name="Setanta Sports Premium" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports Premium
+#EXTINF:-1 tvg-id="Setanta Sports Premium" tvg-name="Setanta Sports Premium" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports Premium
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874152_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports 1" tvg-name="Setanta Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports 1
+#EXTINF:-1 tvg-id="Setanta Sports 1" tvg-name="Setanta Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874151_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports UA+" tvg-name="Setanta Sports UA+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports UA+
+#EXTINF:-1 tvg-id="Setanta Sports UA+" tvg-name="Setanta Sports UA+" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports UA+
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874149_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports 1 KZ" tvg-name="Setanta Sports 1 KZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports 1 KZ
+#EXTINF:-1 tvg-id="Setanta Sports 1 KZ" tvg-name="Setanta Sports 1 KZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports 1 KZ
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874146_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports 2 KZ" tvg-name="Setanta Sports 2 KZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports 2 KZ
+#EXTINF:-1 tvg-id="Setanta Sports 2 KZ" tvg-name="Setanta Sports 2 KZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports 2 KZ
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874145_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports + KZ" tvg-name="Setanta Sports + KZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports + KZ
+#EXTINF:-1 tvg-id="Setanta Sports + KZ" tvg-name="Setanta Sports + KZ" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports + KZ
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874144_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports MD" tvg-name="Setanta Sports MD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports MD
+#EXTINF:-1 tvg-id="Setanta Sports MD" tvg-name="Setanta Sports MD" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports MD
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874143_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports 1 Georgia" tvg-name="Setanta Sports 1 Georgia" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports 1 Georgia
+#EXTINF:-1 tvg-id="Setanta Sports 1 Georgia" tvg-name="Setanta Sports 1 Georgia" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports 1 Georgia
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874142_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports 2 Georgia" tvg-name="Setanta Sports 2 Georgia" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports 2 Georgia
+#EXTINF:-1 tvg-id="Setanta Sports 2 Georgia" tvg-name="Setanta Sports 2 Georgia" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports 2 Georgia
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874141_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports 3 Georgia" tvg-name="Setanta Sports 3 Georgia" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports 3 Georgia
+#EXTINF:-1 tvg-id="Setanta Sports 3 Georgia" tvg-name="Setanta Sports 3 Georgia" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports 3 Georgia
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874140_&extension=ts
-#EXTINF:-1 tvg-id="Setanta Sports Baltic" tvg-name="Setanta Sports Baltic" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Setanta Sports Baltic
+#EXTINF:-1 tvg-id="Setanta Sports Baltic" tvg-name="Setanta Sports Baltic" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Setanta Sports Baltic
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874139_&extension=ts
-#EXTINF:-1 tvg-id="viju+ Viasat Sport" tvg-name="viju+ Viasat Sport" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",viju+ Viasat Sport
+#EXTINF:-1 tvg-id="viju+ Viasat Sport" tvg-name="viju+ Viasat Sport" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",viju+ Viasat Sport
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874132_&extension=ts
-#EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Trace Sport Stars
+#EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Trace Sport Stars
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874131_&extension=ts
-#EXTINF:-1 tvg-id="Timeless Dizi Channel" tvg-name="Timeless Dizi Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",Timeless Dizi Channel
+#EXTINF:-1 tvg-id="Timeless Dizi Channel" tvg-name="Timeless Dizi Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",Timeless Dizi Channel
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=874041_&extension=ts
-#EXTINF:-1 tvg-id="V SPORT PREMIUM" tvg-name="V SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",V SPORT PREMIUM
+#EXTINF:-1 tvg-id="V SPORT PREMIUM" tvg-name="V SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",V SPORT PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=798446_&extension=ts
-#EXTINF:-1 tvg-id="V SPORT GOLF" tvg-name="V SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",V SPORT GOLF
+#EXTINF:-1 tvg-id="V SPORT GOLF" tvg-name="V SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",V SPORT GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=798445_&extension=ts
-#EXTINF:-1 tvg-id="TV2 SPORT" tvg-name="TV2 SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TV2 SPORT
+#EXTINF:-1 tvg-id="TV2 SPORT" tvg-name="TV2 SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TV2 SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=798444_&extension=ts
-#EXTINF:-1 tvg-id="TV2 SPORT X" tvg-name="TV2 SPORT X" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TV2 SPORT X
+#EXTINF:-1 tvg-id="TV2 SPORT X" tvg-name="TV2 SPORT X" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TV2 SPORT X
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=798442_&extension=ts
-#EXTINF:-1 tvg-id="TV3 SPORT" tvg-name="TV3 SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TV3 SPORT
+#EXTINF:-1 tvg-id="TV3 SPORT" tvg-name="TV3 SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TV3 SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=798441_&extension=ts
-#EXTINF:-1 tvg-id="SPORT LIVE" tvg-name="SPORT LIVE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SPORT LIVE
+#EXTINF:-1 tvg-id="SPORT LIVE" tvg-name="SPORT LIVE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SPORT LIVE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=798440_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT ULTRA" tvg-name="SE: V SPORT ULTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT ULTRA
+#EXTINF:-1 tvg-id="SE: V SPORT ULTRA" tvg-name="SE: V SPORT ULTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT ULTRA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793765_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT FOOTBALL" tvg-name="SE: V SPORT FOOTBALL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT FOOTBALL
+#EXTINF:-1 tvg-id="SE: V SPORT FOOTBALL" tvg-name="SE: V SPORT FOOTBALL" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT FOOTBALL
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793763_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT" tvg-name="SE: V SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT
+#EXTINF:-1 tvg-id="SE: V SPORT" tvg-name="SE: V SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793762_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT PREMIUM" tvg-name="SE: V SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT PREMIUM
+#EXTINF:-1 tvg-id="SE: V SPORT PREMIUM" tvg-name="SE: V SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793760_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT EXTRA" tvg-name="SE: V SPORT EXTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT EXTRA
+#EXTINF:-1 tvg-id="SE: V SPORT EXTRA" tvg-name="SE: V SPORT EXTRA" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT EXTRA
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793758_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT MOTOR" tvg-name="SE: V SPORT MOTOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT MOTOR
+#EXTINF:-1 tvg-id="SE: V SPORT MOTOR" tvg-name="SE: V SPORT MOTOR" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT MOTOR
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793753_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT VINTER" tvg-name="SE: V SPORT VINTER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT VINTER
+#EXTINF:-1 tvg-id="SE: V SPORT VINTER" tvg-name="SE: V SPORT VINTER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT VINTER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793751_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT GOLF" tvg-name="SE: V SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT GOLF
+#EXTINF:-1 tvg-id="SE: V SPORT GOLF" tvg-name="SE: V SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793750_&extension=ts
-#EXTINF:-1 tvg-id="SE: V SPORT HOCKEY" tvg-name="SE: V SPORT HOCKEY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: V SPORT HOCKEY
+#EXTINF:-1 tvg-id="SE: V SPORT HOCKEY" tvg-name="SE: V SPORT HOCKEY" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: V SPORT HOCKEY
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793747_&extension=ts
-#EXTINF:-1 tvg-id="SE: SPORTKANALEN" tvg-name="SE: SPORTKANALEN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: SPORTKANALEN
+#EXTINF:-1 tvg-id="SE: SPORTKANALEN" tvg-name="SE: SPORTKANALEN" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: SPORTKANALEN
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793746_&extension=ts
-#EXTINF:-1 tvg-id="SE: EUROSPORT 1" tvg-name="SE: EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: EUROSPORT 1
+#EXTINF:-1 tvg-id="SE: EUROSPORT 1" tvg-name="SE: EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: EUROSPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793745_&extension=ts
-#EXTINF:-1 tvg-id="SE: EUROSPORT 2" tvg-name="SE: EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",SE: EUROSPORT 2
+#EXTINF:-1 tvg-id="SE: EUROSPORT 2" tvg-name="SE: EUROSPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",SE: EUROSPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793743_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT PREMIUM" tvg-name="NO: V SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT PREMIUM
+#EXTINF:-1 tvg-id="NO: V SPORT PREMIUM" tvg-name="NO: V SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792884_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT GOLF" tvg-name="NO: V SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT GOLF
+#EXTINF:-1 tvg-id="NO: V SPORT GOLF" tvg-name="NO: V SPORT GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792883_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT VINTER" tvg-name="NO: V SPORT VINTER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT VINTER
+#EXTINF:-1 tvg-id="NO: V SPORT VINTER" tvg-name="NO: V SPORT VINTER" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT VINTER
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792881_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE" tvg-name="NO: V SPORT PREMIER LEAGUE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT PREMIER LEAGUE
+#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE" tvg-name="NO: V SPORT PREMIER LEAGUE" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT PREMIER LEAGUE
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792880_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 1" tvg-name="NO: V SPORT PREMIER LEAGUE 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT PREMIER LEAGUE 1
+#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 1" tvg-name="NO: V SPORT PREMIER LEAGUE 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT PREMIER LEAGUE 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792878_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 2" tvg-name="NO: V SPORT PREMIER LEAGUE 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT PREMIER LEAGUE 2
+#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 2" tvg-name="NO: V SPORT PREMIER LEAGUE 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT PREMIER LEAGUE 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792877_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 3" tvg-name="NO: V SPORT PREMIER LEAGUE 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT PREMIER LEAGUE 3
+#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 3" tvg-name="NO: V SPORT PREMIER LEAGUE 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT PREMIER LEAGUE 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792876_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 4" tvg-name="NO: V SPORT PREMIER LEAGUE 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT PREMIER LEAGUE 4
+#EXTINF:-1 tvg-id="NO: V SPORT PREMIER LEAGUE 4" tvg-name="NO: V SPORT PREMIER LEAGUE 4" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT PREMIER LEAGUE 4
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792875_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT +" tvg-name="NO: V SPORT +" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT +
+#EXTINF:-1 tvg-id="NO: V SPORT +" tvg-name="NO: V SPORT +" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT +
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792874_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT 1 ( S )" tvg-name="NO: V SPORT 1 ( S )" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT 1 ( S )
+#EXTINF:-1 tvg-id="NO: V SPORT 1 ( S )" tvg-name="NO: V SPORT 1 ( S )" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT 1 ( S )
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792873_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT 1" tvg-name="NO: V SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT 1
+#EXTINF:-1 tvg-id="NO: V SPORT 1" tvg-name="NO: V SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792872_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT 2" tvg-name="NO: V SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT 2
+#EXTINF:-1 tvg-id="NO: V SPORT 2" tvg-name="NO: V SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792870_&extension=ts
-#EXTINF:-1 tvg-id="NO: V SPORT 3" tvg-name="NO: V SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: V SPORT 3
+#EXTINF:-1 tvg-id="NO: V SPORT 3" tvg-name="NO: V SPORT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: V SPORT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792868_&extension=ts
-#EXTINF:-1 tvg-id="NO: TV2 SPORT PREMIUM" tvg-name="NO: TV2 SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: TV2 SPORT PREMIUM
+#EXTINF:-1 tvg-id="NO: TV2 SPORT PREMIUM" tvg-name="NO: TV2 SPORT PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: TV2 SPORT PREMIUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792866_&extension=ts
-#EXTINF:-1 tvg-id="NO: TV2 SPORT 1" tvg-name="NO: TV2 SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: TV2 SPORT 1
+#EXTINF:-1 tvg-id="NO: TV2 SPORT 1" tvg-name="NO: TV2 SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: TV2 SPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792864_&extension=ts
-#EXTINF:-1 tvg-id="NO: TV2 SPORT 2" tvg-name="NO: TV2 SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: TV2 SPORT 2
+#EXTINF:-1 tvg-id="NO: TV2 SPORT 2" tvg-name="NO: TV2 SPORT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: TV2 SPORT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792863_&extension=ts
-#EXTINF:-1 tvg-id="NO: EUROSPORT N" tvg-name="NO: EUROSPORT N" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: EUROSPORT N
+#EXTINF:-1 tvg-id="NO: EUROSPORT N" tvg-name="NO: EUROSPORT N" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: EUROSPORT N
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792862_&extension=ts
-#EXTINF:-1 tvg-id="NO: EUROSPORT 1" tvg-name="NO: EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NO: EUROSPORT 1
+#EXTINF:-1 tvg-id="NO: EUROSPORT 1" tvg-name="NO: EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NO: EUROSPORT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=792860_&extension=ts
-#EXTINF:-1 tvg-id="AZ: CBC SPOR TV" tvg-name="AZ: CBC SPOR TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: CBC SPOR TV
+#EXTINF:-1 tvg-id="AZ: CBC SPOR TV" tvg-name="AZ: CBC SPOR TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: CBC SPOR TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793357_&extension=ts
-#EXTINF:-1 tvg-id="AZ: HTV SINEMA TV" tvg-name="AZ: HTV SINEMA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: HTV SINEMA TV
+#EXTINF:-1 tvg-id="AZ: HTV SINEMA TV" tvg-name="AZ: HTV SINEMA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: HTV SINEMA TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793348_&extension=ts
-#EXTINF:-1 tvg-id="AZ: DIZI TV" tvg-name="AZ: DIZI TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: DIZI TV
+#EXTINF:-1 tvg-id="AZ: DIZI TV" tvg-name="AZ: DIZI TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: DIZI TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793331_&extension=ts
-#EXTINF:-1 tvg-id="AZ: AKTV SPORT TV" tvg-name="AZ: AKTV SPORT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: AKTV SPORT TV
+#EXTINF:-1 tvg-id="AZ: AKTV SPORT TV" tvg-name="AZ: AKTV SPORT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: AKTV SPORT TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793287_&extension=ts
-#EXTINF:-1 tvg-id="AZ: AZER_SPORT 1 TV" tvg-name="AZ: AZER_SPORT 1 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: AZER_SPORT 1 TV
+#EXTINF:-1 tvg-id="AZ: AZER_SPORT 1 TV" tvg-name="AZ: AZER_SPORT 1 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: AZER_SPORT 1 TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793286_&extension=ts
-#EXTINF:-1 tvg-id="AZ: SETANTA SPORT 1 TV" tvg-name="AZ: SETANTA SPORT 1 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: SETANTA SPORT 1 TV
+#EXTINF:-1 tvg-id="AZ: SETANTA SPORT 1 TV" tvg-name="AZ: SETANTA SPORT 1 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: SETANTA SPORT 1 TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793285_&extension=ts
-#EXTINF:-1 tvg-id="AZ: SETANTA SPORT 2 TV" tvg-name="AZ: SETANTA SPORT 2 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AZ: SETANTA SPORT 2 TV
+#EXTINF:-1 tvg-id="AZ: SETANTA SPORT 2 TV" tvg-name="AZ: SETANTA SPORT 2 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AZ: SETANTA SPORT 2 TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=793284_&extension=ts
-#EXTINF:-1 tvg-id="TRT KURDI" tvg-name="TRT KURDI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TRT KURDI
+#EXTINF:-1 tvg-id="TRT KURDI" tvg-name="TRT KURDI" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TRT KURDI
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=802197_&extension=ts
-#EXTINF:-1 tvg-id="NRT SPORT" tvg-name="NRT SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",NRT SPORT
+#EXTINF:-1 tvg-id="NRT SPORT" tvg-name="NRT SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",NRT SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=802189_&extension=ts
-#EXTINF:-1 tvg-id="DASINYA SPORT" tvg-name="DASINYA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DASINYA SPORT
+#EXTINF:-1 tvg-id="DASINYA SPORT" tvg-name="DASINYA SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DASINYA SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=802147_&extension=ts
-#EXTINF:-1 tvg-id="DUHOK SPORT" tvg-name="DUHOK SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DUHOK SPORT
+#EXTINF:-1 tvg-id="DUHOK SPORT" tvg-name="DUHOK SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DUHOK SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=802142_&extension=ts
-#EXTINF:-1 tvg-id="TURKMENELI TV" tvg-name="TURKMENELI TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",TURKMENELI TV
+#EXTINF:-1 tvg-id="TURKMENELI TV" tvg-name="TURKMENELI TV" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",TURKMENELI TV
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=802105_&extension=ts
-#EXTINF:-1 tvg-id="AM: VIVARO SPORT" tvg-name="AM: VIVARO SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",AM: VIVARO SPORT
+#EXTINF:-1 tvg-id="AM: VIVARO SPORT" tvg-name="AM: VIVARO SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",AM: VIVARO SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=834634_&extension=ts
-#EXTINF:-1 tvg-id="IR - VARZISH SPORT" tvg-name="IR - VARZISH SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",IR - VARZISH SPORT
+#EXTINF:-1 tvg-id="IR - VARZISH SPORT" tvg-name="IR - VARZISH SPORT" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",IR - VARZISH SPORT
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=787351_&extension=ts
-#EXTINF:-1 tvg-id="ARG: TyC Sports" tvg-name="ARG: TyC Sports" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",ARG: TyC Sports
+#EXTINF:-1 tvg-id="ARG: TyC Sports" tvg-name="ARG: TyC Sports" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",ARG: TyC Sports
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=865530_&extension=ts
-#EXTINF:-1 tvg-id="BR: FOX Sports 1" tvg-name="BR: FOX Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BR: FOX Sports 1
+#EXTINF:-1 tvg-id="BR: FOX Sports 1" tvg-name="BR: FOX Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BR: FOX Sports 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=645375_&extension=ts
-#EXTINF:-1 tvg-id="BR: SporTV 3" tvg-name="BR: SporTV 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BR: SporTV 3
+#EXTINF:-1 tvg-id="BR: SporTV 3" tvg-name="BR: SporTV 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BR: SporTV 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=645372_&extension=ts
-#EXTINF:-1 tvg-id="BR: SporTV 1" tvg-name="BR: SporTV 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BR: SporTV 1
+#EXTINF:-1 tvg-id="BR: SporTV 1" tvg-name="BR: SporTV 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BR: SporTV 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=645371_&extension=ts
-#EXTINF:-1 tvg-id="BR: SporTV 2" tvg-name="BR: SporTV 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BR: SporTV 2
+#EXTINF:-1 tvg-id="BR: SporTV 2" tvg-name="BR: SporTV 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BR: SporTV 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=645370_&extension=ts
-#EXTINF:-1 tvg-id="BR: FOX Sports 2" tvg-name="BR: FOX Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BR: FOX Sports 2
+#EXTINF:-1 tvg-id="BR: FOX Sports 2" tvg-name="BR: FOX Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BR: FOX Sports 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=645364_&extension=ts
-#EXTINF:-1 tvg-id="BR: BAND Sports" tvg-name="BR: BAND Sports" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",BR: BAND Sports
+#EXTINF:-1 tvg-id="BR: BAND Sports" tvg-name="BR: BAND Sports" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",BR: BAND Sports
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=645351_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 1" tvg-name="DSTV: SuperSport OTT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: SuperSport OTT 1
+#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 1" tvg-name="DSTV: SuperSport OTT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: SuperSport OTT 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642324_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 2" tvg-name="DSTV: SuperSport OTT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: SuperSport OTT 2
+#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 2" tvg-name="DSTV: SuperSport OTT 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: SuperSport OTT 2
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642323_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 3" tvg-name="DSTV: SuperSport OTT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: SuperSport OTT 3
+#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 3" tvg-name="DSTV: SuperSport OTT 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: SuperSport OTT 3
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642322_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 5" tvg-name="DSTV: SuperSport OTT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: SuperSport OTT 5
+#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 5" tvg-name="DSTV: SuperSport OTT 5" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: SuperSport OTT 5
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642321_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 6" tvg-name="DSTV: SuperSport OTT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: SuperSport OTT 6
+#EXTINF:-1 tvg-id="DSTV: SuperSport OTT 6" tvg-name="DSTV: SuperSport OTT 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: SuperSport OTT 6
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642320_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: Supersport Variety 1" tvg-name="DSTV: Supersport Variety 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: Supersport Variety 1
+#EXTINF:-1 tvg-id="DSTV: Supersport Variety 1" tvg-name="DSTV: Supersport Variety 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport Variety 1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642319_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: Supersport Action" tvg-name="DSTV: Supersport Action" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: Supersport Action
+#EXTINF:-1 tvg-id="DSTV: Supersport Action" tvg-name="DSTV: Supersport Action" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport Action
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642318_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: Supersport Blitz" tvg-name="DSTV: Supersport Blitz" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: Supersport Blitz
+#EXTINF:-1 tvg-id="DSTV: Supersport Blitz" tvg-name="DSTV: Supersport Blitz" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport Blitz
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642317_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: Supersport Cricket" tvg-name="DSTV: Supersport Cricket" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: Supersport Cricket
+#EXTINF:-1 tvg-id="DSTV: Supersport Cricket" tvg-name="DSTV: Supersport Cricket" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport Cricket
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642316_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: Supersport Football" tvg-name="DSTV: Supersport Football" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: Supersport Football
+#EXTINF:-1 tvg-id="DSTV: Supersport Football" tvg-name="DSTV: Supersport Football" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport Football
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extension=ts
-#EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor | WioSpor",DSTV: Supersport GOLF
+#EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
 #EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory" tvg-logo="" group-title="📺 Diziler | HD Cehennemi | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory
 https://www.hdfilmcehennemi.nl/dizi/wolves-up-close-with-bertie-gregory-2026-1/
