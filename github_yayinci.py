@@ -98,10 +98,11 @@ KAYNAK_GORUNUR = {
     "freedomx.alwaysdata.net": "FreedomX", "bigbullapp.com": "BigBull",
     "beyazelma78.com": "Beyaz TV", "92.5.19.59": "92.5",
     "hdfilmcehennemi.nl": "HD Cehennemi", "geil.to": "Geil",
+    "wiospor": "WioSpor",
 }
 KAYNAK_RANK = {"TvVoo": 0, "NTV": 1, "FreedomX": 2, "BigBull": 3,
-               "Beyaz TV": 4, "92.5": 5, "HD Cehennemi": 0, "Geil": 1,
-               "Diğer": 7, "Arşiv": 9}
+               "Beyaz TV": 4, "92.5": 5, "WioSpor": 6, "HD Cehennemi": 0,
+               "Geil": 1, "Diğer": 7, "Arşiv": 9}
 BASLIK_DUS = ("tvvoo   elfhosted", "tvvoo elfhosted", "bigbullapp katalog",
               "beyazelma78", "beyazelma", "tr", "ntv", "92.5")
 
@@ -295,7 +296,7 @@ BILINEN_HOST = [("ntv.cx", "ntv.cx"),
                 ("tvvoo", "tvvoo"),
                 ("hdfilmcehennemi", "hdfilmcehennemi.nl"),
                 ("geil", "geil.to")]
-BILINEN_GRUP = [("geil", "geil.to"), ("tvvoo", "tvvoo"),
+BILINEN_GRUP = [("wiospor", "WioSpor"), ("geil", "geil.to"), ("tvvoo", "tvvoo"),
                 ("ntv.cx", "ntv.cx"), ("beyazelma", "beyazelma78.com"),
                 ("bigbull", "bigbullapp.com"),
                 ("elfhosted", "tvvoo"), ("hdfilmcehennemi", "hdfilmcehennemi.nl")]
