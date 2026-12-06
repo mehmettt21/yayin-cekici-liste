@@ -178,3 +178,11 @@ python relay.py --port 8899 --key ANAHTARIN --sertifika
 
 ⚠ Dürüst-not: **Cloudflare-Worker** relay'i yukarı-taraf-sertifika-bypass'ını yapamaz
 (platform-kuralı) — bozuk-sertifikalı-sunucular için **python-relay** şart.
+
+## 🌐 CORS-aşma (deploy-seçenekleri)
+
+UI ⚡Dene-zinciri: direkt → kişisel-relay → **genel-relay'ler** (allorigins/codetabs — kurulum-yok, ücretsiz; bazen-yavaş/ölü-olabilir) → bot.
+
+**GARANTİLİ-relay (önerilen)**:
+- **Cloudflare-Workers**: relay_worker.js'i workers.dev'e-deploy-et → https://<ad>.workers.dev'i-Ayarlar→Relay'e-gir (https — player-ve-cihaz-çekimi-açar).
+- **Termux/PC**: `python relay.py --port 8899 --key ANAHTARIN --sertifika` → https://<IP>:8899.
