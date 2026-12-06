@@ -409,15 +409,28 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
         deneme = int(ist.get("deneme") or 0) + 1
         kaynak_ekle(u)
 
-        _sn = [""]
+        # mp.Process: closure/list-mutasyonu EBEVEYNE ulaşmaz (68d-kanıtı) —
+        # neden DOSYADAN taşınır (dosya-sistemi süreçler-arası paylaşımlı):
+        _sn_yol = "/tmp/istek_neden_%d_%d.json" % (os.getpid(), int(time.time() * 1000))
 
         def _is(uu=u, bsn=butce_sn):
             tar = yc.Tarayici([uu], cikti_klasor="/tmp/cikti",
                               log_fn=_log_pref("istek"),
-                              max_sn=max(60, bsn - 30), neden_kutu=_sn)
+                              max_sn=max(60, bsn - 30))
             e, rapor = tar.tara()
-            _sn[0] = getattr(tar, "son_neden", "") or _sn[0] or ""
+            try:
+                with open(_sn_yol, "w", encoding="utf-8") as f:
+                    json.dump(getattr(tar, "son_neden", "") or "", f)
+            except Exception:
+                pass
             return e
+
+        def _sn_oku():
+            try:
+                with open(_sn_yol, encoding="utf-8") as f:
+                    return (json.load(f) or "").strip()
+            except Exception:
+                return ""
         ok, sure, r = guvenli_cek("istek:" + (_host(u) or "x"), _is, butce_sn)
         if ok and isinstance(r, list) and r:
             urlset = {e.get("url") for e in ent}
@@ -430,7 +443,7 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
         else:
             _istek_sonuc_ekle({"url": u,
                                "sonuc": "0 kanal (deneme %d/3)" % deneme,
-                               "neden": _sn[0] or "yayın bulunamadı"})
+                               "neden": _sn_oku() or "yayın bulunamadı"})
             if deneme >= 3:
                 print("⚠ İstek 3 denemede sonuç vermedi — kuyruktan düşüyor: %s"
                       % u[:70], flush=True)
