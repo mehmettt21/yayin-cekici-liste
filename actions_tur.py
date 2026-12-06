@@ -273,6 +273,47 @@ def kaynak_sil(url):
     return True
 
 
+KIMLIK_VARSAYILAN = {"kullanici": "yayin", "sifre": "cekici6703", "baglanti": 25}
+KIMLIK_YOL = "kimlik.json"
+
+
+def kimlik_oku():
+    """Xtream kimliği — ROOT/kimlik.json (UI'dan değiştirilebilir)."""
+    kim = dict(KIMLIK_VARSAYILAN)
+    try:
+        p = os.path.join(ROOT, KIMLIK_YOL)
+        if os.path.exists(p):
+            d = json.load(open(p, encoding="utf-8"))
+            if isinstance(d, dict) and d.get("kullanici"):
+                kim["kullanici"] = str(d["kullanici"])
+                kim["sifre"] = str(d.get("sifre") or kim["sifre"])
+                try:
+                    kim["baglanti"] = int(d.get("baglanti") or kim["baglanti"])
+                except Exception:
+                    pass
+    except Exception:
+        pass
+    kim["baglanti"] = max(1, min(25, int(kim.get("baglanti") or 25)))
+    return kim
+
+
+def kimlik_dogrula(d):
+    """UI kimlik-isteği → (uygula_mi, temiz-kimlik). max25 sabit üst-sınır."""
+    try:
+        kul = str(d.get("kullanici") or "").strip()
+        sif = str(d.get("sifre") or "").strip()
+        bag = int(d.get("baglanti") or 25)
+    except Exception:
+        return False, None
+    if not re.match(r"^[A-Za-z0-9_]{3,20}$", kul):
+        return False, None
+    if not re.match(r"^[A-Za-z0-9_@#.?*-]{3,20}$", sif):
+        return False, None
+    if not 1 <= bag <= 25:
+        return False, None
+    return True, {"kullanici": kul, "sifre": sif, "baglanti": bag}
+
+
 def istekleri_isle(ent, butce_sn=150):
     """istekler/*.json kuyruğu — UI'dan gelen ekle/sil istekleri (KAYIP-SIZ).
     UI dosyayı eski-kopya-yazması yerine TEKİL istek-dosyası bırakır; burada
@@ -296,11 +337,22 @@ def istekleri_isle(ent, butce_sn=150):
             continue
         u = (ist.get("url") or "").strip()
         tur = ist.get("tur") or ("sil" if os.path.basename(d).startswith("sil-") else "ekle")
-        if not u:
+        if not u and tur != "kimlik":
             os.remove(d)
             continue
-        if tur == "sil":
-            kaynak_sil(u)
+        if tur == "kimlik":
+            ok, temiz = kimlik_dogrula(ist)
+            if ok:
+                with open(os.path.join(ROOT, KIMLIK_YOL), "w",
+                          encoding="utf-8") as f:
+                    json.dump(dict(temiz, zaman=time.strftime(
+                        "%Y-%m-%dT%H:%M:%S")), f, ensure_ascii=False)
+                print("🔑 Xtream kimliği güncellendi: %s (bağlantı %d) — "
+                      "get.php/player_api bu turda yeniden yazılır"
+                      % (temiz["kullanici"], temiz["baglanti"]), flush=True)
+            else:
+                print("⚠ Kimlik isteği geçersiz (kullanıcı 3-20 [A-Za-z0-9_], "
+                      "şifre 3-20, bağlantı 1-25) — uygulanmadı", flush=True)
             os.remove(d)
             continue
         deneme = int(ist.get("deneme") or 0) + 1
@@ -391,12 +443,13 @@ def _vod_satirlari():
 
 
 def ciktilari_yaz(tr_ent, tum_ent):
+    _kim = kimlik_oku()
     login = json.dumps({
-        "user_info": {"username": "yayin", "password": "cekici6703",
+        "user_info": {"username": _kim["kullanici"], "password": _kim["sifre"],
                       "message": "", "auth": 1, "status": "Active",
                       "exp_date": None, "is_trial": "0",
                       "active_conns": "0", "created_at": "0",
-                      "max_connections": "25",
+                      "max_connections": str(_kim["baglanti"]),
                       "allowed_output_formats": ["m3u8", "ts"]},
         "server_info": {"url": "raw.githubusercontent.com", "port": "443",
                         "https_port": "443", "server_protocol": "https",
