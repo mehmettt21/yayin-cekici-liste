@@ -63,7 +63,7 @@ def turkiye_filtresi(ent):
                 or "beyazelma" in g or "bigbull" in g
                 or "wiospor" in g or "ntv" in g
                 or "apk" in g or "nuvio" in g or "cloudstream" in g
-                or "stremio" in g)
+                or "stremio" in g or "dosya" in g)
     return [e for e in ent if tr(e)]
 
 
