@@ -74,7 +74,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .stat span{display:block;margin-top:3px}
 footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikinci);font-size:.68rem}
 .btn:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
-.ustsabit{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 16px;border:1px solid var(--cizgi);border-radius:18px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 10px 34px #00000059;overflow:hidden}
+.ustsabit{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 16px;border:1px solid var(--cizgi);border-radius:18px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 34px #00000059;overflow:hidden;transform:translateZ(0)}
 header{position:static;max-width:none;margin:0;border:0;background:none;box-shadow:none;padding:12px 14px 10px}
 .tabs{display:flex;border-top:1px solid var(--cizgi);background:color-mix(in srgb,var(--kart2) 55%,transparent)}
 .tab{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:12px 4px;border:0;background:none;color:var(--ikinci);font-weight:800;font-size:.78rem;font-family:inherit;cursor:pointer;position:relative}
@@ -83,8 +83,8 @@ header{position:static;max-width:none;margin:0;border:0;background:none;box-shad
 .tab.aktif{color:var(--vurgu)}
 .tab.aktif::after{content:'';position:absolute;left:16%;right:16%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,var(--vurgu),var(--vurgu2));box-shadow:0 -4px 14px color-mix(in srgb,var(--vurgu) 35%,transparent)}
 .sayfa{display:none}
-.sayfa.aktif{display:block;animation:sgir .22s ease}
-@keyframes sgir{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sayfa.aktif{display:block;animation:sgir .12s ease}
+@keyframes sgir{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .kart{margin:18px auto;padding:20px}
 .hero{margin:16px auto 10px;padding:26px 22px}
 body{padding-bottom:72px}
@@ -1018,7 +1018,8 @@ $('yKapat').onclick=function(){
  try{if(history.state&&history.state.yc){history.back();return}}catch(e){}
  geriKapat();
 };
-$('ara').oninput=ciz;
+var ARA_T=0;
+$('ara').oninput=function(){if(ARA_T)clearTimeout(ARA_T);ARA_T=setTimeout(ciz,110)};
 /* ---------- modlar ---------- */
 function istKur(){
  try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
@@ -1073,14 +1074,21 @@ function vitrinKur(){
  doldur(vC,bC,cl,false);
  doldur(vF,bF,fl,true);
 }
+var MCACHE={};
 function yukle(){
- /* hepsi.json: profesyonel sıralı TEK json (canlı→diziler→filmler) — direkt fetch */
+ /* hepsi.json: profesyonel sıralı TEK json — 30s-bellek: sekme/mod geçişleri ANINDA */
+ var c=MCACHE[JSONAD];
+ if(c&&(Date.now()-c.t)<30000){yukleUygula(c.d);return}
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  MCACHE[JSONAD]={t:Date.now(),d:d};
+  yukleUygula(d);
+ }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
+}
+function yukleUygula(d){
  var etik={tr:' (TR)',tum:' (TÜM ülkeler + VOD)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)',hepsi:' (⭐ canlı+film+dizi)'};
  KANALLAR=d.kanallar||[];onizleBirlestir();$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
  GRUP='';YIL='';KAYNAK='';KAT='';cipsCiz();cipsYil();cipsKaynak();kategoriCiz();ciz();
  vitrinKur();istKur();
- }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
 var MODLAR={tr:{j:'yayinlar.json',m:'get.php',d:'⬇ M3U İNDİR (🇹🇷 TR + VOD)'},
  hepsi:{j:'hepsi.json',m:'hepsi.m3u',d:'⬇ M3U İNDİR (⭐ HEPSİ tek link)'},
@@ -1307,7 +1315,7 @@ function sekDegistir(ad){
   var t=$('tab-'+a);if(t)t.classList.toggle('aktif',a===ad);
  });
  try{localStorage.setItem('sekme',ad)}catch(e){}
- try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){window.scrollTo(0,0)}
+ window.scrollTo(0,0)
 }
 ['izleme','baglanti','kaynak','ayar'].forEach(function(a){
  var b=$('tab-'+a);if(b)b.onclick=function(){sekDegistir(a)}
