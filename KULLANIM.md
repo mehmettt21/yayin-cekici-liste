@@ -159,3 +159,22 @@ Yine de çözülemeyenler: Referer/token korumalı linkler, DRM'li akışlar, ta
 - Aynı link birden çok sitede varsa teke düşürülür.
 - Gezedilecek sayfa limiti: `--max-pages 350` (gerekirse artır/azalt).
 - ⚠️ Yalnızca erişiminde olduğun ve kullanmaya yetkili olduğun içerik için kullan; linkler servis sağlayıcısına aittir.
+
+## 🔒 Sertifika-Modu (relay v3)
+
+**Yukarı-taraf-yayın-sunucuları** (bozuk / süresi-geçmiş / self-signed sertifikalı):
+relay artık bunları **otomatik bypass eder** — doğrulama-kapalı (v3-default). Bu yayınlar
+relayden geçince player'a GEÇERLİ bir bağlantı olarak ulaşır → her playerde açılır:
+`http://<IP>:8899/relay/?url=<şifreli-yayın>`
+
+**Relay'in KENDİ HTTPS'i** ( players https-URL istiyorsa):
+```
+python relay.py --port 8899 --key ANAHTARIN --sertifika
+```
+- Sertifika otomatik üretilir: `relay_sertifika.pem` (self-signed, 825 gün, openssl gerekir)
+- Tarayıcıda ilk açılışta uyarı çıkar: **Gelişmiş → devamlı-ilerle** (bir-kerelik)
+- VLC / IPTV uygulamaları genelde sorunsuz kabul eder
+- Adres: `https://<IP>:8899` — UI Görünüm-kartına bunu gir
+
+⚠ Dürüst-not: **Cloudflare-Worker** relay'i yukarı-taraf-sertifika-bypass'ını yapamaz
+(platform-kuralı) — bozuk-sertifikalı-sunucular için **python-relay** şart.
