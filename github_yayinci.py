@@ -224,11 +224,22 @@ def _profesyonel_sirali(kanallar, vod_cift=None):
     return tek
 
 
+BOLUM_BASLIK = {"📡": "# === 📡 CANLI YAYINLAR ===",
+                "📺": "# === 📺 DİZİLER (VOD) ===",
+                "🎬": "# === 🎬 FİLMLER (VOD) ==="}
+
+
 def m3u_profesyonel(kanallar, vod_cift=None):
     """Profesyonel playlist: kategori + KAYNAK BAŞLIĞI + sabit öncelik sırası.
-    (EXTINF, URL) çiftleri üretir; URL-dedup; aynı başlık içinde orijinal sıra."""
+    (EXTINF, URL) çiftleri üretir; URL-dedup; aynı başlık içinde orijinal sıra.
+    Bölüm-değişiminde (canlı→dizi→film) görünür ayrım-yorumu ekler."""
     out = ["#EXTM3U"]
+    onceki = None
     for e in _profesyonel_sirali(kanallar, vod_cift):
+        ust = e["grup"][:1]
+        if ust != onceki and ust in BOLUM_BASLIK:
+            out.append(BOLUM_BASLIK[ust])
+            onceki = ust
         ad = (e["ad"] or "Kanal").replace('"', "'")
         out.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
                    'group-title="%s",%s' % (e.get("tvg") or "", ad, e["grup"], ad))
@@ -323,7 +334,9 @@ def _xtream_dosyalari(kimlik=None):
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
     # liste.m3u: uzantısı .m3u — TÜM IPTV programlarının direkt kabul ettiği form
+    # canli.m3u: SADECE canlı yayınlar — dizi/film canlıdan AYRI playlist
     return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login,
+            "canli.m3u": m3u_profesyonel(kanallar, []),
             "hepsi.json": hepsi_json}
 
 
