@@ -11,6 +11,10 @@ on:
         description: 'Silinecek kaynak linki (kanallari listeden cikarilir)'
         required: false
         default: ''
+      vod:
+        description: '"1" ise film/dizi katalogu tam yenilenir'
+        required: false
+        default: ''
   schedule:
     - cron: '0 * * * *'
 
@@ -38,6 +42,7 @@ jobs:
       - name: Tarama turu
         env:
           KAYNAK_SIL: ${{ github.event.inputs.sil }}
+          VOD_ZORLA: ${{ github.event.inputs.vod }}
         run: python actions_tur.py "${{ github.event.inputs.url }}"
 
       - name: Yayinla (commit + push)
