@@ -60,7 +60,7 @@ def turkiye_filtresi(ent):
                 or "turkey" in g or "türkiye" in g or "turkiye" in g
                 or "| tr |" in g or g.endswith("| tr")
                 or "tvvoo" in g or "elfhosted" in g
-                or "beyazelma" in g)
+                or "beyazelma" in g or "bigbull" in g)
     return [e for e in ent if tr(e)]
 
 
