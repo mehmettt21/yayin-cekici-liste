@@ -69,6 +69,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <h2>⬇ İNDİRMEK / EKLEMEK</h2>
  <div class="dl">
   <a class="btn" id="dlm3u" href="liste.m3u" download="yayinlar-liste.m3u">⬇ M3U İNDİR (🇹🇷 TR)</a>
+  <a class="btn" id="dljson" href="hepsi.json" download="yayin-cekici.json">⬇ JSON İNDİR</a>
   <a class="btn btn2" href="tum.m3u" download="tum-liste.m3u">⬇ TÜMÜ (🌍)</a>
   <a class="btn btn2" id="dlNtv" href="ntv.m3u" download="ntvstream-liste.m3u">⬇ NTVSTREAM (📡)</a>
   <a class="btn btn2" id="dlFilm" href="filmler.m3u" download="filmler-liste.m3u">⬇ FİLMLER (🎬)</a>
@@ -503,18 +504,7 @@ $('yKapat').onclick=function(){oynatDur();$('yaprak').style.display='none'};
 $('ara').oninput=ciz;
 /* ---------- modlar ---------- */
 function yukle(){
- if(JSONAD==='@hepsi'){
-  Promise.all([
-   fetch('yayinlar.json?t='+Date.now()).then(function(r){return r.json()}),
-   fetch('filmler.json?t='+Date.now()).then(function(r){return r.json()}),
-   fetch('diziler.json?t='+Date.now()).then(function(r){return r.json()})
-  ]).then(function(a){
-   KANALLAR=[].concat(a[0].kanallar||[],a[2].kanallar||[],a[1].kanallar||[]); /* canlı→diziler→filmler */
-   $('ust').textContent='Sabit adres · '+(KANALLAR.length)+' içerik (⭐ canlı+film+dizi — hepsi oynatıcıda)';
-   GRUP='';YIL='';KAYNAK='';KAT='';cipsCiz();cipsYil();cipsKaynak();kategoriCiz();ciz();
-  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
-  return;
- }
+ /* hepsi.json: profesyonel sıralı TEK json (canlı→diziler→filmler) — direkt fetch */
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
  var etik={tr:' (TR)',tum:' (TÜM ülkeler + VOD)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)',hepsi:' (⭐ canlı+film+dizi)'};
  KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
@@ -522,7 +512,7 @@ function yukle(){
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
 var MODLAR={tr:{j:'yayinlar.json',m:'get.php',d:'⬇ M3U İNDİR (🇹🇷 TR + VOD)'},
- hepsi:{j:'@hepsi',m:'hepsi.m3u',d:'⬇ M3U İNDİR (⭐ HEPSİ tek link)'},
+ hepsi:{j:'hepsi.json',m:'hepsi.m3u',d:'⬇ M3U İNDİR (⭐ HEPSİ tek link)'},
  tum:{j:'tum.json',m:'tum.m3u',d:'⬇ M3U İNDİR (🌍 TÜMÜ + VOD)'},
  ntv:{j:'ntv.json',m:'ntv.m3u',d:'⬇ M3U İNDİR (📡 NTVSTREAM)'},
  film:{j:'filmler.json',m:'filmler.m3u',d:'⬇ M3U İNDİR (🎬 FİLMLER)'},
@@ -532,6 +522,7 @@ function modDegistir(m){
  var kim={tr:'mTr',hepsi:'mHepsi',tum:'mTum',ntv:'mNtv',film:'mFilm',dizi:'mDizi'}[m];
  ['mTr','mHepsi','mTum','mNtv','mFilm','mDizi'].forEach(function(id){$(id).classList.toggle('aktif',id===kim)});
  var dl=$('dlm3u');dl.href=MODLAR[m].m;dl.textContent=MODLAR[m].d;
+ var dj=$('dljson');if(dj){dj.href=MODLAR[m].j;dj.download=MODLAR[m].j.split('/').pop()}
  yukle();
 }
 $('mTr').onclick=function(){modDegistir('tr')};
