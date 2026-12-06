@@ -1,4 +1,5 @@
-# bot kaynak listesi (bot_ajans.py/actions_tur.py bu dosyayÄ± okur)
+# bot kaynak listesi (bot_ajans.py/actions_tur.py bu dosyayı okur)
+https://geil.to
 http://92.5.19.59:1907
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://www.hdfilmcehennemi.nl
@@ -6,3 +7,4 @@ https://freedomx.alwaysdata.net/izle
 https://beyazelma78.com/
 https://ntv.cx
 https://repo.bigbullapp.com/repo.json
+https://katalog.bigbullapp.com/manifest.json
