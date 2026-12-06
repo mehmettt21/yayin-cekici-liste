@@ -1,5 +1,4 @@
-# bot kaynak listesi (bot_ajans.py/actions_tur.py bu dosyayı okur)
-https://geil.to
+# bot kaynak listesi (bot_ajans.py/actions_tur.py bu dosyayÄ± okur)
 http://92.5.19.59:1907
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://www.hdfilmcehennemi.nl
