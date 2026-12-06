@@ -74,6 +74,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .stat span{display:block;margin-top:3px}
 footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikinci);font-size:.68rem}
 .btn:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+body{font-weight:var(--agirlik,400)}
 /* ---- 64: ana-ekran profesyonel restyle ---- */
 header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;padding:10px 14px;border:1px solid var(--cizgi);border-radius:16px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 10px 34px #00000059}
 .logo svg{display:block}
@@ -189,10 +190,11 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
- <p>20 premium tema · 20 yazı tipi · yazı rengi — cihazında saklanır:</p>
+ <p>40 premium tema (20 modern) · 30 yazı tipi · yazı kalınlığı & rengi — cihazında saklanır:</p>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
  <div class="cips" id="renkcips" style="margin-top:8px"></div>
+ <div class="cips" id="agcips" style="margin-top:8px"></div>
  <div class="ara" style="margin-top:10px">
   <input id="relayGir" placeholder="🌐 Kişisel relay (isteğe bağlı) — http://IP:8899" autocomplete="off" style="flex:1">
   <button class="btn btn2" id="relayKayit" style="width:auto;padding:0 14px">Kaydet</button>
@@ -280,7 +282,27 @@ var TEMALAR=[
  {ad:'🫧 Antrasit Turkuaz',bg:'#0e1114',kart:'#161a1f',kart2:'#101317',cizgi:'#ffffff14',yazi:'#edf0f3',ikinci:'#939aa4',vurgu:'#4ecdc4',vurgu2:'#2e9c94',vyazi:'#06201d'},
  {ad:'🌺 Gül Kurusu',bg:'#120c10',kart:'#1b1118',kart2:'#150c12',cizgi:'#ffffff14',yazi:'#f4eef2',ikinci:'#a28d9c',vurgu:'#d98ba4',vurgu2:'#a85c7a',vyazi:'#1f0a14'},
  {ad:'🏺 Bronz',bg:'#0e0c09',kart:'#17130e',kart2:'#110e09',cizgi:'#ffffff14',yazi:'#f2ece1',ikinci:'#9c8f7c',vurgu:'#c68e46',vurgu2:'#9a6a2c',vyazi:'#171005'},
- {ad:'🌑 Karanlık Nane',bg:'#0a0f0e',kart:'#101816',kart2:'#0b1210',cizgi:'#ffffff14',yazi:'#ecf1ef',ikinci:'#8ba39c',vurgu:'#6fd6b8',vurgu2:'#3fa487',vyazi:'#071a15'}];
+ {ad:'🌑 Karanlık Nane',bg:'#0a0f0e',kart:'#101816',kart2:'#0b1210',cizgi:'#ffffff14',yazi:'#ecf1ef',ikinci:'#8ba39c',vurgu:'#6fd6b8',vurgu2:'#3fa487',vyazi:'#071a15'},
+ {ad:'📱 iOS Cam',bg:'#f2f2f7',kart:'#ffffff',kart2:'#e5e5ea',cizgi:'#00000014',yazi:'#0b0b0f',ikinci:'#6e6e73',vurgu:'#0a84ff',vurgu2:'#0060df',vyazi:'#ffffff'},
+ {ad:'📓 Notion',bg:'#fbfbfa',kart:'#ffffff',kart2:'#efefee',cizgi:'#00000012',yazi:'#252525',ikinci:'#787774',vurgu:'#2383e2',vurgu2:'#1a6bb8',vyazi:'#ffffff'},
+ {ad:'⚡ Vercel',bg:'#0a0a0a',kart:'#111111',kart2:'#0d0d0d',cizgi:'#ffffff1a',yazi:'#ededed',ikinci:'#888888',vurgu:'#ffffff',vurgu2:'#d0d0d0',vyazi:'#0a0a0a'},
+ {ad:'🟣 Linear',bg:'#101014',kart:'#17171d',kart2:'#121216',cizgi:'#ffffff14',yazi:'#eeeff4',ikinci:'#8b8d98',vurgu:'#8a7fff',vurgu2:'#5e6ad2',vyazi:'#0e0c22'},
+ {ad:'🎧 Spotify',bg:'#121212',kart:'#181818',kart2:'#141414',cizgi:'#ffffff12',yazi:'#f5f5f5',ikinci:'#a7a7a7',vurgu:'#1ed760',vurgu2:'#0fab44',vyazi:'#041408'},
+ {ad:'✈ Telegram',bg:'#17212b',kart:'#1d2733',kart2:'#141c25',cizgi:'#ffffff14',yazi:'#f0f4f8',ikinci:'#8fa0b3',vurgu:'#64b5ef',vurgu2:'#3d95d6',vyazi:'#0c2337'},
+ {ad:'🎮 Discord',bg:'#1e1f22',kart:'#2b2d31',kart2:'#232428',cizgi:'#ffffff14',yazi:'#f2f3f5',ikinci:'#b5bac1',vurgu:'#5865f2',vurgu2:'#4150c9',vyazi:'#ffffff'},
+ {ad:'🟢 Duolingo',bg:'#f7f9f7',kart:'#ffffff',kart2:'#e8f1e8',cizgi:'#00000012',yazi:'#1a2b1f',ikinci:'#6f7f72',vurgu:'#58cc02',vurgu2:'#43a302',vyazi:'#0e2600'},
+ {ad:'🟪 Stripe',bg:'#0c0e27',kart:'#141635',kart2:'#10122c',cizgi:'#ffffff14',yazi:'#eef0ff',ikinci:'#9aa0d0',vurgu:'#7a73ff',vurgu2:'#5b54e8',vyazi:'#0d0b30'},
+ {ad:'🌊 Tailwind',bg:'#0f172a',kart:'#1e293b',kart2:'#172033',cizgi:'#ffffff14',yazi:'#f1f5f9',ikinci:'#94a3b8',vurgu:'#38bdf8',vurgu2:'#0ea5e9',vyazi:'#082f49'},
+ {ad:'📸 Instagram',bg:'#0c0c0f',kart:'#16161a',kart2:'#111114',cizgi:'#ffffff14',yazi:'#f5f5f5',ikinci:'#a8a8b3',vurgu:'#ff5e8e',vurgu2:'#c13584',vyazi:'#2b0512'},
+ {ad:'💬 WhatsApp',bg:'#0b141a',kart:'#111b21',kart2:'#0d151b',cizgi:'#ffffff14',yazi:'#e9edef',ikinci:'#8696a0',vurgu:'#00a884',vurgu2:'#008068',vyazi:'#04241c'},
+ {ad:'🧘 Slack',bg:'#1a1d21',kart:'#222529',kart2:'#1c1f23',cizgi:'#ffffff14',yazi:'#f4ede4',ikinci:'#a2a7ad',vurgu:'#36c5f0',vurgu2:'#1d9bd1',vyazi:'#062a38'},
+ {ad:'🏠 Airbnb',bg:'#131518',kart:'#1b1e24',kart2:'#15181d',cizgi:'#ffffff14',yazi:'#f7f7f7',ikinci:'#9a9ea6',vurgu:'#ff5a5f',vurgu2:'#d6454a',vyazi:'#ffffff'},
+ {ad:'🎨 Figma',bg:'#1e1e1e',kart:'#2c2c2c',kart2:'#252525',cizgi:'#ffffff14',yazi:'#f5f5f5',ikinci:'#9e9e9e',vurgu:'#a259ff',vurgu2:'#7b35d1',vyazi:'#16052b'},
+ {ad:'🌐 Edge',bg:'#0d1526',kart:'#152039',kart2:'#111a2e',cizgi:'#ffffff14',yazi:'#eaf0fb',ikinci:'#8fa0bd',vurgu:'#4cc2ff',vurgu2:'#2196d8',vyazi:'#062a3d'},
+ {ad:'🟡 Uber',bg:'#090909',kart:'#151515',kart2:'#0e0e0e',cizgi:'#ffffff16',yazi:'#f6f6f6',ikinci:'#8f8f8f',vurgu:'#ffc043',vurgu2:'#d99e2b',vyazi:'#1d1300'},
+ {ad:'🧿 Material You',bg:'#131318',kart:'#1d1e26',kart2:'#171821',cizgi:'#ffffff14',yazi:'#e4e1ec',ikinci:'#948f9e',vurgu:'#b8a7ff',vurgu2:'#7f67e8',vyazi:'#1d1442'},
+ {ad:'🧊 Neo Mint',bg:'#0c1211',kart:'#12201c',kart2:'#0e1815',cizgi:'#ffffff14',yazi:'#e8f5ef',ikinci:'#8aa79c',vurgu:'#31e0b0',vurgu2:'#1fae86',vyazi:'#04231a'},
+ {ad:'🔥 Cyber Lime',bg:'#0a0d08',kart:'#121a0e',kart2:'#0d130a',cizgi:'#ffffff14',yazi:'#eef5e6',ikinci:'#94a487',vurgu:'#c8f542',vurgu2:'#94c224',vyazi:'#1a2503'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
@@ -301,11 +323,36 @@ var FONTLAR=[
  {ad:'Lucida',g:"'Lucida Sans Unicode','Lucida Grande','DejaVu Sans',sans-serif",b:"'Lucida Sans Unicode',sans-serif"},
  {ad:'Franklin',g:"'Franklin Gothic Medium','Arial Narrow',sans-serif",b:"'Franklin Gothic Medium',sans-serif"},
  {ad:'Rockwell',g:"Rockwell,'Roboto Slab','DejaVu Serif',serif",b:"Rockwell,serif"},
- {ad:'El Yazısı',g:"'Segoe Print','Comic Sans MS','Comic Neue',cursive",b:"'Segoe Print','Comic Sans MS',cursive"}];
+ {ad:'El Yazısı',g:"'Segoe Print','Comic Sans MS','Comic Neue',cursive",b:"'Segoe Print','Comic Sans MS',cursive"},
+ {ad:'İnce Modern',g:"'Segoe UI Variable Text','Segoe UI',Roboto,'Helvetica Neue',sans-serif",b:"'Segoe UI Variable Display','Segoe UI',sans-serif"},
+ {ad:'Inter',g:"Inter,Roboto,'Segoe UI',system-ui,sans-serif",b:"Inter,'Segoe UI',sans-serif"},
+ {ad:'Yuvarlak 2',g:"ui-rounded,'Nunito','Varela Round','Segoe UI',sans-serif",b:"ui-rounded,'Nunito',sans-serif"},
+ {ad:'Helvetica',g:"'Helvetica Neue',Helvetica,Arial,sans-serif",b:"'Helvetica Neue',Arial,sans-serif"},
+ {ad:'Noto',g:"'Noto Sans',Roboto,'Segoe UI',sans-serif",b:"'Noto Serif',Georgia,serif"},
+ {ad:'Sıkışık',g:"'Arial Narrow','Roboto Condensed','Liberation Sans Narrow',sans-serif",b:"'Arial Narrow',sans-serif"},
+ {ad:'Candara',g:"Candara,Corbel,'Segoe UI',sans-serif",b:"Candara,serif"},
+ {ad:'Corbel',g:"Corbel,Selawik,'Segoe UI',sans-serif",b:"Corbel,serif"},
+ {ad:'Avenir',g:"Avenir,'Avenir Next','Nunito Sans','Segoe UI',sans-serif",b:"Avenir,'Avenir Next',sans-serif"},
+ {ad:'Siyah Başlık',g:"'Segoe UI Black','Arial Black',Impact,sans-serif",b:"'Segoe UI Black','Arial Black',sans-serif"}];
 var RENKLER=[
  {ad:'🎨 Tema',r:null},{ad:'Beyaz',r:'#ffffff'},{ad:'Krem',r:'#f6e7c8'},{ad:'Altın',r:'#e8c877'},
  {ad:'Yeşil',r:'#8fd6a0'},{ad:'Turkuaz',r:'#7fd8d8'},{ad:'Gök',r:'#9cc8ff'},{ad:'Lavanta',r:'#c9b8f0'},
  {ad:'Pembe',r:'#f2a0c0'},{ad:'Turuncu',r:'#f2b077'},{ad:'Kırmızı',r:'#f29a8f'}];
+var AGIRLIKLAR=[{ad:'Normal',w:'400'},{ad:'Kalın',w:'700'},{ad:'Çok Kalın',w:'900'}];
+function agUygula(i){
+ var a=AGIRLIKLAR[i]||AGIRLIKLAR[0];var s=document.documentElement.style;
+ s.setProperty('--agirlik',a.w);
+ try{localStorage.setItem('yaziAgirlik',''+i)}catch(e){}
+ agCiz();
+}
+function agCiz(){
+ var d=$('agcips');if(!d)return;d.innerHTML='';
+ var akt=parseInt((function(){try{return localStorage.getItem('yaziAgirlik')}catch(e){return null}})()||'0',10)||0;
+ AGIRLIKLAR.forEach(function(a,i){
+  var b=document.createElement('button');b.className='cip'+(i===akt?' aktif':'');
+  b.textContent='Aa '+a.ad;b.style.fontWeight=a.w;b.onclick=function(){agUygula(i)};d.appendChild(b);
+ });
+}
 function temaUygula(i){
  var t=TEMALAR[i];if(!t)return;var s=document.documentElement.style;
  ['bg','kart','kart2','cizgi','yazi','ikinci','vurgu','vurgu2','vyazi'].forEach(function(p){s.setProperty('--'+p,t[p])});
@@ -355,6 +402,8 @@ function renkCiz(){
  fontUygula(fi);
  var ri=0;try{ri=parseInt(localStorage.getItem('yaziRenk')||'0',10)||0}catch(e){}
  renkUygula(ri);
+ var ai=0;try{ai=parseInt(localStorage.getItem('yaziAgirlik')||'0',10)||0}catch(e){}
+ agUygula(ai);
 })();
 function token(){try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
 var PENDING=null;
