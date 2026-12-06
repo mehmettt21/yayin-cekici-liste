@@ -399,7 +399,7 @@ http://109.205.187.150:8008/sunshine/n-jYUOjvdPb7PWTlQ-GAlcn9v3hBBmRswF03GNJvH7d
 http://185.244.37.56:8008/sunshine/pLMimmkT8JztfcfkaimL4Chf1-xvrc8QUhlbv7pnP_h30HSB5qZ2m9J3tqyEe34U5GkTFP83PSf6IMjNL2D6ol7veh3jeM6B15MaDRzQcgLLtwZ8kf3bOm2cMRPA2922GaBZPqbreIIoY07h1jRURcZ2u5Xapz00BGAUeTe9yuHCjEa9EX2A1MkVHmbtHIw9oj26MwJlrnl6LClsEZOlu-C6hvSWhMuWOQppXgeqDkEfMCGZ1A91oT_51DzvnWlS/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",4K TR: TV8 HD (1)
 http://185.244.37.56:8008/sunshine/6UnUxzo_M-Ht-ZBk1tyTbIbpvoJIMMx6lwVpgcsbXoS83WbnFo3CAmthjgbHY1G5wx-MqkJgrEwUA8ojNcqHvl4g_1UrD2Ia0zwgKfMoHY7NE3z9OnP0n9fSwc6oLJUpPAYD6Ps50TbI74nMIrfQ4XS-81gK62hq29rRapYoLc-Q_Vbe9lXTna_-7QX-n7UryEDFei55woqPghOfCaFeWa19SWqgQ5SwHwbPjnDqBZajii7WHeBGxY0Cuv2D5oSx/hls/index.m3u8
-#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",4K TR: TV8,5 HD (1)
+#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="5 HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",5 HD (1)
 http://31.43.191.154:8008/sunshine/zMKRt6ukb94wZ5vIrbGLgUJYy79VnADOSn5D0f_azJiiBRf_DJdkMkctoY_rJ7Wj0DNFwSj3oYUG3whACalDyZIeJLaQZY3FzhDvnul2YPiD4tJn8JBlYkmqF-JLxJ95ZbP0mcy8lBK7_Bn8W5Iu9SgLIdGJ7yTXJ58WrKiNYNlQNBcPvl43SHHsm_ZgYY0zIyrS9CZS8rwZpFNcI2PK_Uh9MID2mKvuqf1Q2gC28gs7gXhJxe4_nCfIULkK8g4Y/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTvnet.tr" tvg-name="4K TR: TVNET HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",4K TR: TVNET HD (1)
 https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/c8HScGS0mpED0au9yqgaJYGcPp-4b5bRamrk4ausGLpnUckdzYtLAmf4b5kkfrVccoXUm7exvhDtO-FWjdVmVaHpOOJjAnXisVU9Ma-VKnq1hFJ2umVcQAj762P5MtZgSg_FjRThs94-Mt8gd_kkndfhWk2Saee7ImN65fPrwgvVK98bmWxQqgC0LHPv66HEWQ4hcVq1QhoyOgfR83WGLK_QNVVP-89DlkhPDYFxZFCn-HACEc2_zt-XypOgnjS-/hls/index.m3u8
@@ -2435,9 +2435,9 @@ http://92.5.19.59:1907/duzenle/play/1907/main/trt-spor-2.m3u8
 http://92.5.19.59:1907/duzenle/play/1907/main/trt-spor-yildiz.m3u8
 #EXTINF:-1 tvg-id="TRT Spor Yıldız Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-name="TRT Spor Yıldız Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-logo="" group-title="Spor - Ulusal & Şifresiz",TRT Spor Yıldız Yedek (720p | 25 FPS | 2.04 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/trt-spor-yildiz.m3u8
-#EXTINF:-1 tvg-id="TV8,5 (1080p | 50 FPS | 6.84 Mbps)" tvg-name="TV8,5 (1080p | 50 FPS | 6.84 Mbps)" tvg-logo="" group-title="Spor - Ulusal & Şifresiz",TV8,5 (1080p | 50 FPS | 6.84 Mbps)
+#EXTINF:-1 tvg-id="TV8,5 (1080p | 50 FPS | 6.84 Mbps)" tvg-name="5 (1080p | 50 FPS | 6.84 Mbps)" tvg-logo="" group-title="Spor - Ulusal & Şifresiz",5 (1080p | 50 FPS | 6.84 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/tv8-5.m3u8
-#EXTINF:-1 tvg-id="TV8,5 Yedek (720p | 25 FPS | 3.32 Mbps)" tvg-name="TV8,5 Yedek (720p | 25 FPS | 3.32 Mbps)" tvg-logo="" group-title="Spor - Ulusal & Şifresiz",TV8,5 Yedek (720p | 25 FPS | 3.32 Mbps)
+#EXTINF:-1 tvg-id="TV8,5 Yedek (720p | 25 FPS | 3.32 Mbps)" tvg-name="5 Yedek (720p | 25 FPS | 3.32 Mbps)" tvg-logo="" group-title="Spor - Ulusal & Şifresiz",5 Yedek (720p | 25 FPS | 3.32 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/tv8-5.m3u8
 #EXTINF:-1 tvg-id="FB TV (1080p | 60 FPS | 8.94 Mbps)" tvg-name="FB TV (1080p | 60 FPS | 8.94 Mbps)" tvg-logo="" group-title="Spor - Kulüp Kanalları",FB TV (1080p | 60 FPS | 8.94 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/fb-tv.m3u8
@@ -2747,35 +2747,35 @@ http://92.5.19.59:1907/duzenle/play/1907/yedek/nat-geo-wild.m3u8
 http://92.5.19.59:1907/duzenle/play/1907/main/national-geographic.m3u8
 #EXTINF:-1 tvg-id="National Geographic Yedek (720p | 25 FPS | 2.03 Mbps)" tvg-name="National Geographic Yedek (720p | 25 FPS | 2.03 Mbps)" tvg-logo="" group-title="Belgesel - Doğa & Yaban",National Geographic Yedek (720p | 25 FPS | 2.03 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/national-geographic.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Channel (1080p | 25 FPS | 3.50 Mbps)" tvg-name="Tarih & Suç',Discovery Channel (1080p | 25 FPS | 3.50 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Channel (1080p | 25 FPS | 3.50 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Channel (1080p | 25 FPS | 3.50 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery Channel (1080p | 25 FPS | 3.50 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/discovery-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Channel Yedek (1080p | 25 FPS | 3.49 Mbps)" tvg-name="Tarih & Suç',Discovery Channel Yedek (1080p | 25 FPS | 3.49 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Channel Yedek (1080p | 25 FPS | 3.49 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Channel Yedek (1080p | 25 FPS | 3.49 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery Channel Yedek (1080p | 25 FPS | 3.49 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/discovery-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery ID (1080p | 25 FPS | 3.11 Mbps)" tvg-name="Tarih & Suç',Discovery ID (1080p | 25 FPS | 3.11 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery ID (1080p | 25 FPS | 3.11 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery ID (1080p | 25 FPS | 3.11 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery ID (1080p | 25 FPS | 3.11 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/discovery-id.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery ID Yedek (720p | 25 FPS | 3.58 Mbps)" tvg-name="Tarih & Suç',Discovery ID Yedek (720p | 25 FPS | 3.58 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery ID Yedek (720p | 25 FPS | 3.58 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery ID Yedek (720p | 25 FPS | 3.58 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery ID Yedek (720p | 25 FPS | 3.58 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/discovery-id.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Science (1080p | 25 FPS | 1.55 Mbps)" tvg-name="Tarih & Suç',Discovery Science (1080p | 25 FPS | 1.55 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Science (1080p | 25 FPS | 1.55 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Science (1080p | 25 FPS | 1.55 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery Science (1080p | 25 FPS | 1.55 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/discovery-science.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Science Yedek (480p | 25 FPS | 0.33 Mbps)" tvg-name="Tarih & Suç',Discovery Science Yedek (480p | 25 FPS | 0.33 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Science Yedek (480p | 25 FPS | 0.33 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Science Yedek (480p | 25 FPS | 0.33 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery Science Yedek (480p | 25 FPS | 0.33 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/discovery-science.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery World (720p | 25 FPS | 3.52 Mbps)" tvg-name="Tarih & Suç',Discovery World (720p | 25 FPS | 3.52 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery World (720p | 25 FPS | 3.52 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery World (720p | 25 FPS | 3.52 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Discovery World (720p | 25 FPS | 3.52 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/discovery-world.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",DocuBox (1080p | 25 FPS | 3.45 Mbps)" tvg-name="Tarih & Suç',DocuBox (1080p | 25 FPS | 3.45 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',DocuBox (1080p | 25 FPS | 3.45 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="DocuBox (1080p | 25 FPS | 3.45 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",DocuBox (1080p | 25 FPS | 3.45 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/docubox.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",DocuBox Yedek (1080p | 25 FPS | 0.68 Mbps)" tvg-name="Tarih & Suç',DocuBox Yedek (1080p | 25 FPS | 0.68 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',DocuBox Yedek (1080p | 25 FPS | 0.68 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="DocuBox Yedek (1080p | 25 FPS | 0.68 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",DocuBox Yedek (1080p | 25 FPS | 0.68 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/docubox.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",DocuScreen (1080p | 25 FPS | 2.82 Mbps)" tvg-name="Tarih & Suç',DocuScreen (1080p | 25 FPS | 2.82 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',DocuScreen (1080p | 25 FPS | 2.82 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="DocuScreen (1080p | 25 FPS | 2.82 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",DocuScreen (1080p | 25 FPS | 2.82 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/docuscreen.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",History Channel (1080p | 25 FPS | 4.19 Mbps)" tvg-name="Tarih & Suç',History Channel (1080p | 25 FPS | 4.19 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',History Channel (1080p | 25 FPS | 4.19 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="History Channel (1080p | 25 FPS | 4.19 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",History Channel (1080p | 25 FPS | 4.19 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/history-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",History Channel Yedek (720p | 25 FPS | 1.68 Mbps)" tvg-name="Tarih & Suç',History Channel Yedek (720p | 25 FPS | 1.68 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',History Channel Yedek (720p | 25 FPS | 1.68 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="History Channel Yedek (720p | 25 FPS | 1.68 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",History Channel Yedek (720p | 25 FPS | 1.68 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/history-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Tarih TV (1080p | 25 FPS | 2.98 Mbps)" tvg-name="Tarih & Suç',Tarih TV (1080p | 25 FPS | 2.98 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Tarih TV (1080p | 25 FPS | 2.98 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Tarih TV (1080p | 25 FPS | 2.98 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih TV (1080p | 25 FPS | 2.98 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/tarih-tv.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Viasat History (1080p | 25 FPS | 3.35 Mbps)" tvg-name="Tarih & Suç',Viasat History (1080p | 25 FPS | 3.35 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Viasat History (1080p | 25 FPS | 3.35 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Viasat History (1080p | 25 FPS | 3.35 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Viasat History (1080p | 25 FPS | 3.35 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/viasat-history.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Viasat History Yedek (1080p | 25 FPS | 1.07 Mbps)" tvg-name="Tarih & Suç',Viasat History Yedek (1080p | 25 FPS | 1.07 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Viasat History Yedek (1080p | 25 FPS | 1.07 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Viasat History Yedek (1080p | 25 FPS | 1.07 Mbps)" tvg-logo="" group-title="Belgesel - Bilim, Tarih & Suç",Viasat History Yedek (1080p | 25 FPS | 1.07 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/viasat-history.m3u8
 #EXTINF:-1 tvg-id="beIN İz TV (1080p | 25 FPS | 3.10 Mbps)" tvg-name="beIN İz TV (1080p | 25 FPS | 3.10 Mbps)" tvg-logo="" group-title="Belgesel - Türk & Yaşam",beIN İz TV (1080p | 25 FPS | 3.10 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/bein-iz-tv.m3u8
@@ -2915,25 +2915,25 @@ http://92.5.19.59:1907/duzenle/play/1907/main/powerturk-akustik.m3u8
 http://92.5.19.59:1907/duzenle/play/1907/main/powerturk-slow.m3u8
 #EXTINF:-1 tvg-id="PowerTürk Taptaze (1080p | 30 FPS | 2.81 Mbps)" tvg-name="PowerTürk Taptaze (1080p | 30 FPS | 2.81 Mbps)" tvg-logo="" group-title="Müzik - Pop & Hit TV",PowerTürk Taptaze (1080p | 30 FPS | 2.81 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/powerturk-taptaze.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Ekin Türk TV (576p | 50 FPS | 1.70 Mbps)" tvg-name="Arabesk & Genel TV',Ekin Türk TV (576p | 50 FPS | 1.70 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Ekin Türk TV (576p | 50 FPS | 1.70 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Ekin Türk TV (576p | 50 FPS | 1.70 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Ekin Türk TV (576p | 50 FPS | 1.70 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/ekin-turk-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",M Türk TV (720p | 25 FPS | 1.70 Mbps)" tvg-name="Arabesk & Genel TV',M Türk TV (720p | 25 FPS | 1.70 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',M Türk TV (720p | 25 FPS | 1.70 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="M Türk TV (720p | 25 FPS | 1.70 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",M Türk TV (720p | 25 FPS | 1.70 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/m-turk-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Milyon TV (1080p | 25 FPS | 8.39 Mbps)" tvg-name="Arabesk & Genel TV',Milyon TV (1080p | 25 FPS | 8.39 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Milyon TV (1080p | 25 FPS | 8.39 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Milyon TV (1080p | 25 FPS | 8.39 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Milyon TV (1080p | 25 FPS | 8.39 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/milyon-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Tatlıses TV (720p | 25 FPS | 0.87 Mbps)" tvg-name="Arabesk & Genel TV',Tatlıses TV (720p | 25 FPS | 0.87 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Tatlıses TV (720p | 25 FPS | 0.87 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Tatlıses TV (720p | 25 FPS | 0.87 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Tatlıses TV (720p | 25 FPS | 0.87 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/tatlises-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TMB TV (1080p | 25 FPS | 1.91 Mbps)" tvg-name="Arabesk & Genel TV',TMB TV (1080p | 25 FPS | 1.91 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TMB TV (1080p | 25 FPS | 1.91 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TMB TV (1080p | 25 FPS | 1.91 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",TMB TV (1080p | 25 FPS | 1.91 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/tmb-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TMB TV Yedek (1080p | 25 FPS | 1.90 Mbps)" tvg-name="Arabesk & Genel TV',TMB TV Yedek (1080p | 25 FPS | 1.90 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TMB TV Yedek (1080p | 25 FPS | 1.90 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TMB TV Yedek (1080p | 25 FPS | 1.90 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",TMB TV Yedek (1080p | 25 FPS | 1.90 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/tmb-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TRT Müzik (720p | 25 FPS | 4.44 Mbps)" tvg-name="Arabesk & Genel TV',TRT Müzik (720p | 25 FPS | 4.44 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TRT Müzik (720p | 25 FPS | 4.44 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TRT Müzik (720p | 25 FPS | 4.44 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",TRT Müzik (720p | 25 FPS | 4.44 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/trt-muzik.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TRT Müzik Yedek (576p | 25 FPS | 4.50 Mbps)" tvg-name="Arabesk & Genel TV',TRT Müzik Yedek (576p | 25 FPS | 4.50 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TRT Müzik Yedek (576p | 25 FPS | 4.50 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TRT Müzik Yedek (576p | 25 FPS | 4.50 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",TRT Müzik Yedek (576p | 25 FPS | 4.50 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/yedek/trt-muzik.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Vatan TV (1080p | 25 FPS | 4.82 Mbps)" tvg-name="Arabesk & Genel TV',Vatan TV (1080p | 25 FPS | 4.82 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Vatan TV (1080p | 25 FPS | 4.82 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Vatan TV (1080p | 25 FPS | 4.82 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Vatan TV (1080p | 25 FPS | 4.82 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/vatan-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Yıldız En TV (1080p | 50 FPS | 3.95 Mbps)" tvg-name="Arabesk & Genel TV',Yıldız En TV (1080p | 50 FPS | 3.95 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Yıldız En TV (1080p | 50 FPS | 3.95 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Yıldız En TV (1080p | 50 FPS | 3.95 Mbps)" tvg-logo="" group-title="Müzik - Türkü, Arabesk & Genel TV",Yıldız En TV (1080p | 50 FPS | 3.95 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/yildiz-en-tv.m3u8
 #EXTINF:-1 tvg-id="Ahmet Kaya (360p | 30 FPS | 0.28 Mbps)" tvg-name="Ahmet Kaya (360p | 30 FPS | 0.28 Mbps)" tvg-logo="" group-title="Müzik - Sanatçı Kanalları",Ahmet Kaya (360p | 30 FPS | 0.28 Mbps)
 http://92.5.19.59:1907/duzenle/play/1907/main/ahmet-kaya.m3u8
@@ -3743,7 +3743,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F357442962000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="TvVoo   ElfHosted",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="TvVoo   ElfHosted",4K TR: TV8,5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="TvVoo   ElfHosted",5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="4K TR: TVNET HD" tvg-name="4K TR: TVNET HD" tvg-logo="" group-title="TvVoo   ElfHosted",4K TR: TVNET HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1738739277000000000000
@@ -6211,3 +6211,123 @@ https://beyazelma78.com/api/embed?u=ynG7hiEaBgMBX5NwNA5jBH4Xj3GIB_hIDggsnSKw5yVw
 https://beyazelma78.com/api/embed?u=ttYtAFTyqPDelhtBnGUnJBSZWDp328hbJarbsr4BwP-zRyfOIoy0TrknDYUWssKG_f2kdt7LAlJBkEnrL6ErWOVcXf2rfA
 #EXTINF:-1 tvg-id="" tvg-name="Dazn" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Dazn
 https://beyazelma78.com/api/embed?u=eEv4_Ht_LAdKT4NA6VvW0BGpw0Mo05pGTazc4lNVc_M5fkYGv4PvvoohobdtBKMfMPJ0Jld78DdXuItfJTa2FxS8Jhn0xErqCw
+#EXTINF:-1 tvg-id="" tvg-name="Secrets - Sırlar (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="🎬 VOD Filmler | Türler | TR Dublaj",Secrets - Sırlar (2026)
+https://www.hdfilmcehennemi.nl/secrets-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Josephine (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-good-boss@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Josephine (2026)
+https://www.hdfilmcehennemi.nl/josephine-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)
+https://www.hdfilmcehennemi.nl/spider-man-brand-new-day-2/
+#EXTINF:-1 tvg-id="" tvg-name="Clika Şöhretin Bedeli (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/fresh-meat@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Clika Şöhretin Bedeli (2026)
+https://www.hdfilmcehennemi.nl/clika-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Amansız - The Furious (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Amansız - The Furious (2026)
+https://www.hdfilmcehennemi.nl/the-furious-2026-31/
+#EXTINF:-1 tvg-id="" tvg-name="Avengers Endgame Encore (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-rainmaker-hdfc@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Avengers Endgame Encore (2026)
+https://www.hdfilmcehennemi.nl/Avengers-Endgame-Encore/
+#EXTINF:-1 tvg-id="" tvg-name="Odyssey (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-death-of-robin-hood.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Odyssey (2026)
+https://www.hdfilmcehennemi.nl/the-odyssey-3/
+#EXTINF:-1 tvg-id="" tvg-name="Vahşinin Kalbi - Heart of the Beast (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Vahşinin Kalbi - Heart of the Beast (2026)
+https://www.hdfilmcehennemi.nl/heart-of-the-beast/
+#EXTINF:-1 tvg-id="" tvg-name="Mayday (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Mayday (2026)
+https://www.hdfilmcehennemi.nl/mayday-hdf-2026/
+#EXTINF:-1 tvg-id="" tvg-name="The Further Mis-Adventures of Cliff Booth (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/louis-c-k-shameless@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",The Further Mis-Adventures of Cliff Booth (2026)
+https://www.hdfilmcehennemi.nl/the-further-mis-adventures-of-cliff-booth-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-dog-stars@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)
+https://www.hdfilmcehennemi.nl/insidious-out-of-the-further-26/
+#EXTINF:-1 tvg-id="" tvg-name="Strung (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Strung (2026)
+https://www.hdfilmcehennemi.nl/strung-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/double-trouble-hdfc@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Clayface (2026)
+https://www.hdfilmcehennemi.nl/clayface-2026-1/
+#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="🎬 VOD Filmler | Korku | TR Dublaj",Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)
+https://www.hdfilmcehennemi.nl/evil-dead-burn-13/
+#EXTINF:-1 tvg-id="" tvg-name="Resident Evil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="🎬 VOD Filmler | Korku | TR Dublaj",Resident Evil (2026)
+https://www.hdfilmcehennemi.nl/resident-evil-2026-3/
+#EXTINF:-1 tvg-id="" tvg-name="İfşa Günü - Disclosure Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mayday-hdfc@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",İfşa Günü - Disclosure Day (2026)
+https://www.hdfilmcehennemi.nl/disclosure-day/
+#EXTINF:-1 tvg-id="" tvg-name="Köpek ve Yıldızlar - The Dog Stars (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/resident-evil-hdfc@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Köpek ve Yıldızlar - The Dog Stars (2026)
+https://www.hdfilmcehennemi.nl/the-dog-stars-4/
+#EXTINF:-1 tvg-id="" tvg-name="Olası Aşklar - Possible Love (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Olası Aşklar - Possible Love (2026)
+https://www.hdfilmcehennemi.nl/possible-love-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Son Bir Sipariş - One Last Order (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/rob-lowe-the-outsider@2x.webp" group-title="🎬 VOD Filmler | Belgesel | TR Dublaj",Son Bir Sipariş - One Last Order (2026)
+https://www.hdfilmcehennemi.nl/one-last-order-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-poet@2x.webp" group-title="🎬 VOD Filmler | Belgesel | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)
+https://www.hdfilmcehennemi.nl/wolves-up-close-with-bertie-gregory-2026-1/
+#EXTINF:-1 tvg-id="" tvg-name="Double Trouble (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mikaela@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Double Trouble (2026)
+https://www.hdfilmcehennemi.nl/double-trouble-2026/
+#EXTINF:-1 tvg-id="" tvg-name="En Uzun Noel - In a Holidaze (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/strung@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",En Uzun Noel - In a Holidaze (2026)
+https://www.hdfilmcehennemi.nl/in-a-holidaze-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Tyson Fury (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/nine-to-six@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Tyson Fury (2026)
+https://www.hdfilmcehennemi.nl/tyson-fury-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Robin Hood’un Ölümü - The Death of Robin Hood (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/street-fighter-hdfc.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Robin Hood’un Ölümü - The Death of Robin Hood (2026)
+https://www.hdfilmcehennemi.nl/the-death-of-robin-hood-60/
+#EXTINF:-1 tvg-id="" tvg-name="Supergirl (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/disclosure-day@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Supergirl (2026)
+https://www.hdfilmcehennemi.nl/supergirl-2026-hdfc-10/
+#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Street Fighter (2026)
+https://www.hdfilmcehennemi.nl/street-fighter-hdfc/
+#EXTINF:-1 tvg-id="" tvg-name="The Gallerist (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-gallerist@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",The Gallerist (2026)
+https://www.hdfilmcehennemi.nl/the-gallerist-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Sihirli Torba - The Man with the Bag (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Sihirli Torba - The Man with the Bag (2026)
+https://www.hdfilmcehennemi.nl/the-man-with-the-bag-2026-1/
+#EXTINF:-1 tvg-id="" tvg-name="Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/toos-the-van-der-valk-kidnapping@2x.webp" group-title="🎬 VOD Filmler | Belgesel | TR Dublaj",Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)
+https://www.hdfilmcehennemi.nl/rob-lowe-the-outsider-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/ghost-soldier@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)
+https://www.hdfilmcehennemi.nl/diary-of-a-wimpy-kid-christmas-the-getaway-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Bir Şair - A Poet (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/chiaroscuro@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Bir Şair - A Poet (2025)
+https://www.hdfilmcehennemi.nl/a-poet-2025/
+#EXTINF:-1 tvg-id="" tvg-name="Hind Rajabın Sesi - The Voice of Hind Rajab (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-blue-road@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Hind Rajabın Sesi - The Voice of Hind Rajab (2025)
+https://www.hdfilmcehennemi.nl/the-voiceof-hind-rajab-2025-3/
+#EXTINF:-1 tvg-id="" tvg-name="Açık Arazi Kazanın Ardından - An Open Field (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/dona-lurdes-o-filme@2x.webp" group-title="🎬 VOD Filmler | Belgesel | TR Dublaj",Açık Arazi Kazanın Ardından - An Open Field (2025)
+https://www.hdfilmcehennemi.nl/an-open-field-2025/
+#EXTINF:-1 tvg-id="" tvg-name="Günün Kurbanları - Victims of the Day (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-night-driver@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Günün Kurbanları - Victims of the Day (2025)
+https://www.hdfilmcehennemi.nl/victims-of-the-day/
+#EXTINF:-1 tvg-id="" tvg-name="Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cupertino@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)
+https://www.hdfilmcehennemi.nl/bob-trevino-likes-it-2024-2025/
+#EXTINF:-1 tvg-id="" tvg-name="Soğuk Soygun - Mikaela (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-life-apart@2x.webp" group-title="🎬 VOD Filmler | Aksiyon | TR Dublaj",Soğuk Soygun - Mikaela (2025)
+https://www.hdfilmcehennemi.nl/mikaela-5/
+#EXTINF:-1 tvg-id="" tvg-name="Özel Hayat - A Private Life (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Özel Hayat - A Private Life (2025)
+https://www.hdfilmcehennemi.nl/a-private-life-24/
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/twelfth-night@2x.webp" group-title="🎬 VOD Filmler | Macera | TR Dublaj",Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)
+https://www.hdfilmcehennemi.nl/spidey-and-iron-man-avengers-team-up-2025/
+#EXTINF:-1 tvg-id="" tvg-name="Dona Lurdes: O Filme (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/victims-of-the-day@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Dona Lurdes: O Filme (2024)
+https://www.hdfilmcehennemi.nl/dona-lurdes-o-filme-2024/
+#EXTINF:-1 tvg-id="" tvg-name="Ayrı Bir Hayat - La vita accanto (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/whalefall@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Ayrı Bir Hayat - La vita accanto (2024)
+https://www.hdfilmcehennemi.nl/the-life-apart-2024/
+#EXTINF:-1 tvg-id="" tvg-name="Sığınak (2016)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="🎬 VOD Filmler | Gerilim | TR Dublaj",Sığınak (2016)
+https://www.hdfilmcehennemi.nl/1-siginak-izle-hdf-hdf-5/
+#EXTINF:-1 tvg-id="" tvg-name="Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/beyond-rangoon@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)
+https://www.hdfilmcehennemi.nl/scooby-doo-mecha-mutt-menace-2013/
+#EXTINF:-1 tvg-id="" tvg-name="Bizim Dansımız (2001)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cut@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Bizim Dansımız (2001)
+https://www.hdfilmcehennemi.nl/save-the-last-dance/
+#EXTINF:-1 tvg-id="" tvg-name="Sırlar ve Yalanlar (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/josephine-hdfc@2x.webp" group-title="🎬 VOD Filmler | Türler | TR Dublaj",Sırlar ve Yalanlar (1996)
+https://www.hdfilmcehennemi.nl/secrets-lies/
+#EXTINF:-1 tvg-id="" tvg-name="12. Gece - Twelfth Night (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/pride-and-prejudice-hdfc@2x.webp" group-title="🎬 VOD Filmler | Komedi | TR Dublaj",12. Gece - Twelfth Night (1996)
+https://www.hdfilmcehennemi.nl/twelfth-night-1996/
+#EXTINF:-1 tvg-id="" tvg-name="Fanny ve Alexandre - Fanny and Alexander (1982)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="🎬 VOD Filmler | Dram | TR Dublaj",Fanny ve Alexandre - Fanny and Alexander (1982)
+https://www.hdfilmcehennemi.nl/fanny-and-alexander-1982/
+#EXTINF:-1 tvg-id="" tvg-name="Cupertino (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/one-last-order@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Cupertino (2026)
+https://www.hdfilmcehennemi.nl/dizi/cupertino-2026/
+#EXTINF:-1 tvg-id="" tvg-name="En Büyük Benim - The Greatest (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/anaesthesia@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",En Büyük Benim - The Greatest (2026)
+https://www.hdfilmcehennemi.nl/dizi/the-greatest-2026-6/
+#EXTINF:-1 tvg-id="" tvg-name="Gordon (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-voice-of-hind-rajab@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Gordon (2026)
+https://www.hdfilmcehennemi.nl/dizi/gordon-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur - Pride and Prejudice (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-time-for-drunken-horses@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Aşk ve Gurur - Pride and Prejudice (2026)
+https://www.hdfilmcehennemi.nl/dizi/pride-and-prejudice-2026-1/
+#EXTINF:-1 tvg-id="" tvg-name="Anestezi - Znieczulenie (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/campus-drivers@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Anestezi - Znieczulenie (2026)
+https://www.hdfilmcehennemi.nl/dizi/anaesthesia-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Bass X Machina (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/de-gaulle-liberte@2x.webp" group-title="📺 VOD Diziler | Animasyon | TR Dublaj",Bass X Machina (2026)
+https://www.hdfilmcehennemi.nl/dizi/bass-x-machina-2026/
+#EXTINF:-1 tvg-id="" tvg-name="II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-private-life@2x.webp" group-title="📺 VOD Diziler | Belgesel | TR Dublaj",II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)
+https://www.hdfilmcehennemi.nl/dizi/world-war-ii-behind-enemy-lines-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Toos Van der Valk'ın Kaçırılması (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-slightest-touch@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Toos Van der Valk'ın Kaçırılması (2026)
+https://www.hdfilmcehennemi.nl/dizi/toos-the-van-der-valk-kidnapping-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Kampüs Şoförleri - Campus Drivers (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/possible-love@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",Kampüs Şoförleri - Campus Drivers (2026)
+https://www.hdfilmcehennemi.nl/dizi/campus-drivers-2026-3/
+#EXTINF:-1 tvg-id="" tvg-name="Dokuzdan Altıya (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="📺 VOD Diziler | Komedi | TR Dublaj",Dokuzdan Altıya (2026)
+https://www.hdfilmcehennemi.nl/dizi/nine-to-six-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Işık ve Gölge - ChiaroScuro (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="📺 VOD Diziler | Komedi | TR Dublaj",Işık ve Gölge - ChiaroScuro (2026)
+https://www.hdfilmcehennemi.nl/dizi/chiaroscuro-2026/
+#EXTINF:-1 tvg-id="" tvg-name="Patron Çıldırdı (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="📺 VOD Diziler | Komedi | TR Dublaj",Patron Çıldırdı (2026)
+https://www.hdfilmcehennemi.nl/dizi/the-good-boss-2026/
+#EXTINF:-1 tvg-id="" tvg-name="The Blue Road - Puleungil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/bob-trevino-likes-it@2x.webp" group-title="📺 VOD Diziler | Suç | TR Dublaj",The Blue Road - Puleungil (2026)
+https://www.hdfilmcehennemi.nl/dizi/the-blue-road-2026-1/
+#EXTINF:-1 tvg-id="" tvg-name="The Rainmaker (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="📺 VOD Diziler | Dram | TR Dublaj",The Rainmaker (2025)
+https://www.hdfilmcehennemi.nl/dizi/the-rainmaker-hdfc-2025-2/

@@ -187,7 +187,7 @@ http://109.205.187.150:8008/sunshine/n-jYUOjvdPb7PWTlQ-GAlcn9v3hBBmRswF03GNJvH7d
 http://185.244.37.56:8008/sunshine/pLMimmkT8JztfcfkaimL4Chf1-xvrc8QUhlbv7pnP_h30HSB5qZ2m9J3tqyEe34U5GkTFP83PSf6IMjNL2D6ol7veh3jeM6B15MaDRzQcgLLtwZ8kf3bOm2cMRPA2922GaBZPqbreIIoY07h1jRURcZ2u5Xapz00BGAUeTe9yuHCjEa9EX2A1MkVHmbtHIw9oj26MwJlrnl6LClsEZOlu-C6hvSWhMuWOQppXgeqDkEfMCGZ1A91oT_51DzvnWlS/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",4K TR: TV8 HD (1)
 http://185.244.37.56:8008/sunshine/6UnUxzo_M-Ht-ZBk1tyTbIbpvoJIMMx6lwVpgcsbXoS83WbnFo3CAmthjgbHY1G5wx-MqkJgrEwUA8ojNcqHvl4g_1UrD2Ia0zwgKfMoHY7NE3z9OnP0n9fSwc6oLJUpPAYD6Ps50TbI74nMIrfQ4XS-81gK62hq29rRapYoLc-Q_Vbe9lXTna_-7QX-n7UryEDFei55woqPghOfCaFeWa19SWqgQ5SwHwbPjnDqBZajii7WHeBGxY0Cuv2D5oSx/hls/index.m3u8
-#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",4K TR: TV8,5 HD (1)
+#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="5 HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",5 HD (1)
 http://31.43.191.154:8008/sunshine/zMKRt6ukb94wZ5vIrbGLgUJYy79VnADOSn5D0f_azJiiBRf_DJdkMkctoY_rJ7Wj0DNFwSj3oYUG3whACalDyZIeJLaQZY3FzhDvnul2YPiD4tJn8JBlYkmqF-JLxJ95ZbP0mcy8lBK7_Bn8W5Iu9SgLIdGJ7yTXJ58WrKiNYNlQNBcPvl43SHHsm_ZgYY0zIyrS9CZS8rwZpFNcI2PK_Uh9MID2mKvuqf1Q2gC28gs7gXhJxe4_nCfIULkK8g4Y/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTvnet.tr" tvg-name="4K TR: TVNET HD (1)" tvg-logo="" group-title="GEIL.TO Live TV | Turkey",4K TR: TVNET HD (1)
 https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/c8HScGS0mpED0au9yqgaJYGcPp-4b5bRamrk4ausGLpnUckdzYtLAmf4b5kkfrVccoXUm7exvhDtO-FWjdVmVaHpOOJjAnXisVU9Ma-VKnq1hFJ2umVcQAj762P5MtZgSg_FjRThs94-Mt8gd_kkndfhWk2Saee7ImN65fPrwgvVK98bmWxQqgC0LHPv66HEWQ4hcVq1QhoyOgfR83WGLK_QNVVP-89DlkhPDYFxZFCn-HACEc2_zt-XypOgnjS-/hls/index.m3u8
@@ -535,7 +535,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F357442962000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="TvVoo   ElfHosted",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="TvVoo   ElfHosted",4K TR: TV8,5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="TvVoo   ElfHosted",5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="4K TR: TVNET HD" tvg-name="4K TR: TVNET HD" tvg-logo="" group-title="TvVoo   ElfHosted",4K TR: TVNET HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1738739277000000000000
