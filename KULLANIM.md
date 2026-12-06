@@ -186,3 +186,8 @@ UI ⚡Dene-zinciri: direkt → kişisel-relay → **genel-relay'ler** (allorigin
 **GARANTİLİ-relay (önerilen)**:
 - **Cloudflare-Workers**: relay_worker.js'i workers.dev'e-deploy-et → https://<ad>.workers.dev'i-Ayarlar→Relay'e-gir (https — player-ve-cihaz-çekimi-açar).
 - **Termux/PC**: `python relay.py --port 8899 --key ANAHTARIN --sertifika` → https://<IP>:8899.
+
+## 78 — Ömür-boyu-relay (SENDE-hesap-yok)
+- **Genel-relay-zinciri ZATEN-KURULU** (repoda, bakımcı: sahibi-değil-ben): allorigins(/raw) → allorigins(/get-JSON) → codetabs → cors.lol — 9sn-timeout-her-biri, ⚡Dene-OTOMATİK-aşar. Servis-düşerse-repo-güncellemesiyle-yeni-servis-eklenir (sen-hiçbir-şey-yapmazsın).
+- 🩺 **Relay-Testi**: kişisel-relay + genel-zincir-sağlığı-senin-cihazından-gösterir ("🌐 Genel-zincir: 3/4 canlı").
+- ☁️ Tek-Tık-Cloudflare-deploy = İSTEĞE-BAĞLI-garanti-katmanı (hesap-açarsan-bir-gün).
