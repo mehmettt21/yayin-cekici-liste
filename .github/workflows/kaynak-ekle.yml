@@ -21,11 +21,12 @@ on:
 permissions:
   contents: write
 
-# SIRALI: tur birbirini iptal ETMEZ (istek-kuyruğu dosyaları repoda beklediği
-# için ekleme/silme istekleri asla kaybolmaz; sıradaki tur hepsini işler).
+# EKLEME=ANINDA: yeni istek geldiğinde bekleyen saatlik-tur iptal edilir, hızlı
+# tur hemen başlar. Veri-KAYBI YOK: istek-dosyaları repoda kalıcı; iptal edilen
+# turun taraması bir sonraki saatlik turda yeniden yapılır (taşıma-korumalı).
 concurrency:
   group: tarama
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   tazele:
