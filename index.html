@@ -74,6 +74,20 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .stat span{display:block;margin-top:3px}
 footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikinci);font-size:.68rem}
 .btn:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+.ustsabit{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 16px;border:1px solid var(--cizgi);border-radius:18px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 10px 34px #00000059;overflow:hidden}
+header{position:static;max-width:none;margin:0;border:0;background:none;box-shadow:none;padding:12px 14px 10px}
+.tabs{display:flex;border-top:1px solid var(--cizgi);background:color-mix(in srgb,var(--kart2) 55%,transparent)}
+.tab{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:12px 4px;border:0;background:none;color:var(--ikinci);font-weight:800;font-size:.78rem;font-family:inherit;cursor:pointer;position:relative}
+.tab svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab:active{transform:scale(.97)}
+.tab.aktif{color:var(--vurgu)}
+.tab.aktif::after{content:'';position:absolute;left:16%;right:16%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,var(--vurgu),var(--vurgu2));box-shadow:0 -4px 14px color-mix(in srgb,var(--vurgu) 35%,transparent)}
+.sayfa{display:none}
+.sayfa.aktif{display:block;animation:sgir .22s ease}
+@keyframes sgir{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kart{margin:18px auto;padding:20px}
+.hero{margin:16px auto 10px;padding:26px 22px}
+body{padding-bottom:72px}
 .bolum{max-width:884px;margin:26px auto 2px;display:flex;align-items:center;gap:12px;padding:0 2px}
 .bicn{width:36px;height:36px;flex:0 0 auto;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,var(--vurgu),var(--vurgu2));color:var(--vyazi);box-shadow:0 4px 14px color-mix(in srgb,var(--vurgu) 30%,transparent)}
 .bicn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -116,8 +130,17 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 .cip.aktif{box-shadow:0 4px 14px color-mix(in srgb,var(--vurgu) 40%,transparent)}
 #ara{border-radius:14px}
 </style></head><body>
+<div class="ustsabit">
 <header><div class="logo"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div><span class="pro-rozet">PRO</span></header>
+<nav class="tabs">
+ <button class="tab aktif" id="tab-izleme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 9.5v5l4-2.5z"/></svg>İzleme</button>
+ <button class="tab" id="tab-baglanti"><svg viewBox="0 0 24 24"><path d="M9.5 14.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 1 0-5.7-5.7l-1.2 1.2M14.5 9.5a4 4 0 0 0-5.7 0L6 12.3a4 4 0 1 0 5.7 5.7l1.2-1.2"/></svg>Bağlantı</button>
+ <button class="tab" id="tab-kaynak"><svg viewBox="0 0 24 24"><path d="M5 19a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M4 11a9 9 0 0 1 9 9M4 5a15 15 0 0 1 15 15"/></svg>Kaynaklar</button>
+ <button class="tab" id="tab-ayar"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7.5" cy="17" r="2"/></svg>Ayarlar</button>
+</nav>
+</div>
 
+<section class="sayfa aktif" id="p-izleme">
 <section class="hero"><h2>Tüm yayınlar <b>tek linkte</b></h2><p>Canlı TV · Film · Dizi — Xtream uyumlu, uygulama kurulumu gerektirmez</p><div class="hero-cta"><button class="btn" id="heroList">📋 Playlist URL kopyala</button><a class="btn btn2" href="hepsi.m3u" download="hepsi-liste.m3u">⬇ HEPSİ .m3u indir</a></div></section>
 
 <div class="ist">
@@ -131,7 +154,6 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <div class="vitrin" id="vitFilm" style="display:none"></div>
 
 
-<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 9.5v5l4-2.5z"/></svg></span><div class="btx"><h3>İçerik & İzleme</h3><p>Ara · kategoriye göre filtrele · dokun & izle</p></div></div>
 <div class="ara" style="max-width:860px"><input id="ara" placeholder="🔍 Kanal ara…"></div>
 <div class="cips" id="modcips" style="max-width:860px;margin:0 auto 6px">
  <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
@@ -149,7 +171,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <div class="izge" id="izge" style="max-width:860px"></div>
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 
-<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><path d="M9.5 14.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 1 0-5.7-5.7l-1.2 1.2M14.5 9.5a4 4 0 0 0-5.7 0L6 12.3a4 4 0 1 0 5.7 5.7l1.2-1.2"/></svg></span><div class="btx"><h3>Bağlantı & İndirme</h3><p>Xtream giriş bilgileri · playlist linkleri · aynalar</p></div></div>
+</section>
+<section class="sayfa" id="p-baglanti">
 <div class="kart">
  <h2>IPTV BAĞLANTISI — Xtream giriş</h2>
  <p>Uygulaması <b>"Xtream / Kullanıcı adı-Şifre"</b> soruyorsa — Playlist URL isteyen uygulamalarda alttaki bağlantıyı kullan:</p>
@@ -206,7 +229,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 </div>
 
 
-<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><path d="M5 19a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M4 11a9 9 0 0 1 9 9M4 5a15 15 0 0 1 15 15"/></svg></span><div class="btx"><h3>Kaynaklar & Tarama</h3><p>Site/paket ekle · bot taramaları · istek sonuçları</p></div></div>
+</section>
+<section class="sayfa" id="p-kaynak">
 <div class="kart">
  <h2>Kaynaklar &amp; Tarama</h2>
  <p>Bot şunları düzenli tarayıp yayınları listelere ekler:</p>
@@ -234,7 +258,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 </div>
 
 
-<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7.5" cy="17" r="2"/></svg></span><div class="btx"><h3>Ayarlar</h3><p>Tema · yazı tipi · kalınlık & renk · kişisel relay</p></div></div>
+</section>
+<section class="sayfa" id="p-ayar">
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
  <p>46 premium tema (görsel-referanslı setler dahil) · 30 yazı tipi · kalınlık & renk — cihazında saklanır:</p>
@@ -256,6 +281,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 </div>
 
 
+</section>
 <footer class="alt">Yayın Çekici Web · GitHub Pages altyapısı · kanallar botla otomatik tazelenir</footer>
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
@@ -1258,6 +1284,19 @@ function anahtarYenile(){
  tokenIste(function(){toast('🔑 Anahtar kaydedildi — şimdi tekrar dene')});
 }
 var SON_TETIK=0;
+function sekDegistir(ad){
+ ['izleme','baglanti','kaynak','ayar'].forEach(function(a){
+  var s=$('p-'+a);if(s)s.classList.toggle('aktif',a===ad);
+  var t=$('tab-'+a);if(t)t.classList.toggle('aktif',a===ad);
+ });
+ try{localStorage.setItem('sekme',ad)}catch(e){}
+ try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){window.scrollTo(0,0)}
+}
+['izleme','baglanti','kaynak','ayar'].forEach(function(a){
+ var b=$('tab-'+a);if(b)b.onclick=function(){sekDegistir(a)}
+});
+(function(){var s='izleme';try{s=localStorage.getItem('sekme')||'izleme'}catch(e){}
+ if(['izleme','baglanti','kaynak','ayar'].indexOf(s)<0)s='izleme';sekDegistir(s)})();
 function tetikle(url,msj,sil){
  var ts=Date.now();
  if(ts-SON_TETIK<8000){toast('⏳ Bir tarama az önce tetiklendi — 8 sn bekle (üst-üstü tetikleme öncekini İPTAL eder)');return}
