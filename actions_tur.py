@@ -289,17 +289,21 @@ def ciktilari_yaz(tr_ent, tum_ent):
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
     kl_tr, kl_tum = kanal_listesi(tr_ent), kanal_listesi(tum_ent)
-    yaz("liste.m3u", gy._m3u_plus(kl_tr))
-    yaz("get.php", gy._m3u_plus(kl_tr))
     vod = _vod_satirlari()
-    vod_adres = {l for l in vod if l.startswith("http")}
-    # VOD satırları ayrıca ekleniyor — aynı içerik iki kez yazılmasın (dedup)
-    kl_tum = [k for k in kl_tum if k.get("url") not in vod_adres]
-    tum_m3u = gy._m3u_plus(kl_tum)
-    if vod:
-        # film+dizi satırları TÜM kanallar linkinde de görünsün (tek URL kuralı)
-        tum_m3u = tum_m3u + ("\n".join(vod) + "\n").encode("utf-8")
-    yaz("tum.m3u", tum_m3u)
+    # VOD satırlarını (EXTINF, URL) çiftlerine böl + kategori/kaynak başlığı
+    vod_cift = []
+    i = 0
+    while i + 1 < len(vod):
+        if vod[i].startswith("#EXTINF") and vod[i + 1].startswith("http"):
+            vod_cift.append((gy._satir_kategori(vod[i]), vod[i + 1]))
+            i += 2
+        else:
+            i += 1
+    # PROFESYONEL: kategori + kaynak başlığı + sabit öncelik sırası (URL-dedup içsel)
+    yaz("liste.m3u", gy.m3u_profesyonel(kl_tr, vod_cift))
+    yaz("get.php", gy.m3u_profesyonel(kl_tr, vod_cift))
+    kl_tum = [k for k in kl_tum if k.get("url") not in {c[1] for c in vod_cift}]
+    yaz("tum.m3u", gy.m3u_profesyonel(kl_tum, vod_cift))
     yaz("player_api.php", login)
     yaz("yayinlar.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
