@@ -207,7 +207,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
- <p>40 premium tema (20 modern) · 30 yazı tipi · yazı kalınlığı & rengi — cihazında saklanır:</p>
+ <p>46 premium tema (görsel-referanslı setler dahil) · 30 yazı tipi · kalınlık & renk — cihazında saklanır:</p>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
  <div class="cips" id="renkcips" style="margin-top:8px"></div>
@@ -320,7 +320,13 @@ var TEMALAR=[
  {ad:'🟡 Uber',bg:'#090909',kart:'#151515',kart2:'#0e0e0e',cizgi:'#ffffff16',yazi:'#f6f6f6',ikinci:'#8f8f8f',vurgu:'#ffc043',vurgu2:'#d99e2b',vyazi:'#1d1300'},
  {ad:'🧿 Material You',bg:'#131318',kart:'#1d1e26',kart2:'#171821',cizgi:'#ffffff14',yazi:'#e4e1ec',ikinci:'#948f9e',vurgu:'#b8a7ff',vurgu2:'#7f67e8',vyazi:'#1d1442'},
  {ad:'🧊 Neo Mint',bg:'#0c1211',kart:'#12201c',kart2:'#0e1815',cizgi:'#ffffff14',yazi:'#e8f5ef',ikinci:'#8aa79c',vurgu:'#31e0b0',vurgu2:'#1fae86',vyazi:'#04231a'},
- {ad:'🔥 Cyber Lime',bg:'#0a0d08',kart:'#121a0e',kart2:'#0d130a',cizgi:'#ffffff14',yazi:'#eef5e6',ikinci:'#94a487',vurgu:'#c8f542',vurgu2:'#94c224',vyazi:'#1a2503'}];
+ {ad:'🔥 Cyber Lime',bg:'#0a0d08',kart:'#121a0e',kart2:'#0d130a',cizgi:'#ffffff14',yazi:'#eef5e6',ikinci:'#94a487',vurgu:'#c8f542',vurgu2:'#94c224',vyazi:'#1a2503'},
+ {ad:'🍊 Turuncu Grafik',bg:'#28282b',kart:'#38383c',kart2:'#313135',cizgi:'#ffffff16',yazi:'#f5f4f2',ikinci:'#a8a5a0',vurgu:'#f97316',vurgu2:'#ea580c',vyazi:'#26150a'},
+ {ad:'🔷 Turuncu Ofis',bg:'#f4f4f3',kart:'#ffffff',kart2:'#e9e7e4',cizgi:'#00000014',yazi:'#1f1d1b',ikinci:'#7a756e',vurgu:'#ea580c',vurgu2:'#c2410c',vyazi:'#ffffff'},
+ {ad:'🟣 Mor Ajans',bg:'#f4eefb',kart:'#ffffff',kart2:'#eae0f7',cizgi:'#00000012',yazi:'#251a33',ikinci:'#7c6a92',vurgu:'#9333ea',vurgu2:'#c026d3',vyazi:'#ffffff'},
+ {ad:'💜 Neon Mor',bg:'#1c0f2e',kart:'#2a1745',kart2:'#221238',cizgi:'#ffffff14',yazi:'#f3ecfb',ikinci:'#a08bc0',vurgu:'#a855f7',vurgu2:'#ec4899',vyazi:'#1e0b33'},
+ {ad:'🌌 Koyu Mor Sunum',bg:'#160d24',kart:'#221538',kart2:'#1b102c',cizgi:'#ffffff13',yazi:'#efe8f7',ikinci:'#9c8ab5',vurgu:'#b050d0',vurgu2:'#7c3aed',vyazi:'#1c0d2c'},
+ {ad:'🎬 Magenta Gece',bg:'#12091d',kart:'#1d1230',kart2:'#170e26',cizgi:'#ffffff13',yazi:'#f2e9f7',ikinci:'#9c8ab5',vurgu:'#d946ef',vurgu2:'#a21caf',vyazi:'#230726'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
@@ -1232,7 +1238,11 @@ function anahtarYenile(){
  try{localStorage.removeItem('gh_token')}catch(e){}
  tokenIste(function(){toast('🔑 Anahtar kaydedildi — şimdi tekrar dene')});
 }
+var SON_TETIK=0;
 function tetikle(url,msj,sil){
+ var ts=Date.now();
+ if(ts-SON_TETIK<8000){toast('⏳ Bir tarama az önce tetiklendi — 8 sn bekle (üst-üstü tetikleme öncekini İPTAL eder)');return}
+ SON_TETIK=ts;
  tokenIste(function(tk){
   fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/dispatches',{
    method:'POST',headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'},
