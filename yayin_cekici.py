@@ -247,7 +247,7 @@ def manifest_mu(body):
 
 
 def try_stremio(base, opener, timeout, log, limit=1200):
-    """Stremio eklenti manifesti → catalog → meta → stream zinciri."""
+    """Stremio eklenti manifesti → catalog (TÜM sayfalar) → meta → stream."""
     st, hd, body = fetch(opener, base + "manifest.json", timeout=timeout)
     mf = manifest_mu(body)
     if not mf:
@@ -255,36 +255,61 @@ def try_stremio(base, opener, timeout, log, limit=1200):
     ad = str(mf.get("name") or "Stremio").replace('"', ' ').replace("|", ' ').strip() or "Stremio"
     log(f"  ✓ Stremio eklentisi: {ad} (v{mf.get('version', '?')})")
     metalar = []
+    gorulen_meta = set()
     for k in mf.get("catalogs") or []:
-        if any(x.get("isRequired") for x in (k.get("extra") or [])):
-            log(f"  … katalog atlandı (arama/param gerektiriyor): {k.get('name') or k.get('id')}")
-            continue
         kt = str(k.get("type") or "tv")
         kurl = base + f"catalog/{quote(kt)}/{k.get('id')}.json"
-        st, hd, body = fetch(opener, kurl, timeout=timeout)
-        try:
-            ms = json.loads(decode(body)).get("metas") or []
-        except Exception:
-            ms = []
-        if not ms:
-            jenerler = ([x for x in (k.get("extra") or []) if x.get("name") == "genre"] or [{}])[0].get("options") or []
-            for g in jenerler[:10]:
-                st, hd, body = fetch(opener, kurl + "?genre=" + quote(g), timeout=timeout)
-                try:
-                    ms = ms + (json.loads(decode(body)).get("metas") or [])
-                except Exception:
-                    pass
-                if ms:
-                    break
-        log(f'  ✓ Katalog "{k.get("name") or k.get("id")}" → {len(ms)} kanal')
+        # 'search' zorunlu katalog listelenemez; 'genre' zorunlusu seçeneklerden çekilir
+        zor = [x for x in (k.get("extra") or []) if x.get("isRequired")]
+        if any(x.get("name") == "search" for x in zor):
+            log(f"  … katalog atlandı (arama gerektiriyor): {k.get('name') or k.get('id')}")
+            continue
+        geks = []
+        gx = [x for x in (k.get("extra") or []) if x.get("name") == "genre"]
+        if gx:
+            geks = gx[0].get("options") or []
+        ms, ids = [], set()
+
+        def ekle(yeni):
+            for m in yeni:
+                mid = m.get("id")
+                if mid and mid not in ids:
+                    ids.add(mid)
+                    ms.append(m)
+
+        def cek(u):
+            st, hd, body = fetch(opener, u, timeout=timeout)
+            try:
+                return json.loads(decode(body)).get("metas") or []
+            except Exception:
+                return []
+
+        ekle(cek(kurl))
+        # SAYFALAMA: skip=100..600 — her katalogda TÜM içerik çekilir
+        for skip in range(100, 601, 100):
+            yeni = cek(kurl + "?skip=" + str(skip))
+            if not yeni:
+                break
+            onceki = len(ms)
+            ekle(yeni)
+            if len(ms) == onceki:
+                break  # hepsi tekrarlı — sayfa bitti
+        # tür bazlı ek çekim (genre opsiyonları — ilk sayfalar)
+        for g0 in geks[:12]:
+            ekle(cek(kurl + "?genre=" + quote(g0)))
+        log(f'  ✓ Katalog "{k.get("name") or k.get("id")}" → {len(ms)} içerik')
         for m in ms:
+            mid = m.get("id")
+            if not mid or mid in gorulen_meta:
+                continue
+            gorulen_meta.add(mid)
             jener = ((m.get("genres") or [""])[0]) if m.get("genres") else ""
-            metalar.append((kt, m.get("id"), m.get("name") or m.get("id") or "Kanal", jener))
+            metalar.append((kt, mid, m.get("name") or mid or "Kanal", jener))
     if not metalar:
         return []
     metalar = metalar[:limit]
-    log(f"  → {len(metalar)} kanalın stream adresleri çözülüyor…")
-    gorulen, out = set(), []
+    log(f"  → {len(metalar)} içeriğin stream adresleri çözülüyor…")
+    gorulen, out, kalan = set(), [], []
 
     def isci(m):
         kt, mid, mad, jener = m
@@ -301,14 +326,56 @@ def try_stremio(base, opener, timeout, log, limit=1200):
                 return mk_entry(mad, grup, u)
         return None
 
-    with ThreadPoolExecutor(max_workers=16) as ex:
+    with ThreadPoolExecutor(max_workers=24) as ex:
         for i, r in enumerate(ex.map(isci, metalar), 1):
             if i % 100 == 0:
-                log(f"  … {i}/{len(metalar)} kanal çözüldü")
+                log(f"  … {i}/{len(metalar)} çözüldü")
             if r and r["url"] not in gorulen:
                 gorulen.add(r["url"])
                 out.append(r)
+            elif r is None:
+                kalan.append(m)
+    # TEKRAR GEÇİŞİ: ilk geçişte hata/boş dönenler için tek retry (ağ titremesine dayanıklı)
+    if kalan and len(kalan) <= len(metalar) // 2:
+        log(f"  … retry geçişi: {len(kalan)} içerik")
+        with ThreadPoolExecutor(max_workers=24) as ex:
+            for r in ex.map(isci, kalan):
+                if r and r["url"] not in gorulen:
+                    gorulen.add(r["url"])
+                    out.append(r)
     return out
+
+
+# --------------------------------------------------- ajan: Cloudstream repo
+def cloudstream_repo_mu(body):
+    """repo.json tarzı CLOUDSTREAM eklenti-LİSTESİ: kod paketidir, doğrudan
+    yayın içermez — hızlı-dürüst sonuç döner (sonsuz 'bekleniyor' olmaz)."""
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return False
+    return isinstance(d, dict) and isinstance(d.get("pluginLists"), list) \
+        and not d.get("catalogs") and not isinstance(d.get("resources"), list)
+
+
+def fetch_bytes(opener, url, timeout):
+    st, hd, body = fetch(opener, url, timeout=timeout)
+    return body or b""
+
+
+# --------------------------------------------------- ajan: Xtream (URL-kimlikli)
+def xtream_url_kimlik(site):
+    """get.php/player_api linkinde gömülü username/password'ı ayıklar."""
+    try:
+        q = urlparse(site).query
+        p = dict(x.split("=", 1) for x in q.split("&") if "=" in x)
+        u = p.get("username") or p.get("user")
+        s = p.get("password") or p.get("pass") or p.get("pw")
+        if u and s:
+            return u, s
+    except Exception:
+        pass
+    return None, None
 
 
 # ----------------------------------------------------- strateji 0b: mHub v2
@@ -478,6 +545,13 @@ def try_xtream(base, user, password, opener, timeout):
         url = f"{o}/live/{quote(user)}/{quote(password)}/{sid}.m3u8"
         entries.append(mk_entry(name, grp, url, tvg=s.get("name", name)))
     if entries:
+        # HER ŞEY kuralı: panel canlı veriyorsa VOD bölümünü de ekle
+        try:
+            vent = xtream_vod_cek(base, user, password, opener, timeout)
+            if vent:
+                entries = entries + vent
+        except Exception:
+            pass
         return entries
     st, hd, body = fetch(opener, f"{o}/get.php?username={quote(user)}&password={quote(password)}"
                                  f"&type=m3u_plus&output=ts", timeout=timeout)
@@ -487,6 +561,35 @@ def try_xtream(base, user, password, opener, timeout):
         if ent:
             return ent
     return None
+
+
+def xtream_vod_cek(base, user, password, opener, timeout):
+    """Xtream panelin VOD (get_vod_streams) bölümünü de çeker — 'her şey' kuralı."""
+    o = origin_of(base)
+    api = f"{o}/player_api.php?username={quote(user or '')}&password={quote(password or '')}"
+    st, hd, body = fetch(opener, api + "&action=get_vod_streams", timeout=timeout)
+    try:
+        streams = json.loads(decode(body))
+    except Exception:
+        return []
+    cats = {}
+    st, hd, body = fetch(opener, api + "&action=get_vod_categories", timeout=timeout)
+    try:
+        for c in json.loads(decode(body)):
+            cats[str(c.get("category_id"))] = c.get("category_name", "")
+    except Exception:
+        pass
+    ent = []
+    for s in streams if isinstance(streams, list) else []:
+        sid = s.get("stream_id")
+        if not sid:
+            continue
+        ad = s.get("name", "Film")
+        uz = s.get("container_extension") or "mp4"
+        url = f"{o}/movie/{quote(user)}/{quote(password)}/{sid}.{uz}"
+        grp = cats.get(str(s.get("category_id")), "VOD")
+        ent.append(mk_entry(ad, grp, url, tvg=ad))
+    return ent
 
 
 # -------------------------------------------------------- strateji 3: giriş
@@ -766,6 +869,26 @@ class Tarayici:
             if ent:
                 return ent, "Stremio eklenti (manifest)"
             self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
+        # 0c) Cloudstream kod paketi — dürüst hızlı sonuç
+        try:
+            if cloudstream_repo_mu(fetch_bytes(opener, site, self.timeout)) and \
+                    "repo.json" in site.lower():
+                self.log("  ☁ Cloudstream eklenti listesi (kod paketi) — "
+                         "doğrudan yayın içermez; kanallar katalog "
+                         "manifestlerinden alınır")
+                return [], "Cloudstream kod paketi (yayın yok)"
+        except Exception:
+            pass
+        # 0d) Xtream panel — URL'de gömülü kimlik (kullanıcının eklediği panel linki)
+        xu, xs = xtream_url_kimlik(site)
+        if xu and xs:
+            try:
+                ent = try_xtream(site, xu, xs, opener, self.timeout)
+                if ent:
+                    return ent, "Xtream panel (URL kimlikli) — canlı+VOD"
+                self.log("  … URL kimlikli Xtream yanıt vermedi")
+            except Exception as e:
+                self.log(f"  … Xtream ajan hatası: {e}")
         ent = try_mhub(site, opener, self.timeout, self.log)
         if ent:
             return ent, "mHub eklenti (manifest)"
