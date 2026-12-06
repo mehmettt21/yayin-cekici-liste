@@ -447,6 +447,10 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
             if deneme >= 3:
                 print("⚠ İstek 3 denemede sonuç vermedi — kuyruktan düşüyor: %s"
                       % u[:70], flush=True)
+                _istek_sonuc_ekle({"url": u,
+                                   "sonuc": "3 denemede sonuç vermedi — KALICI RED",
+                                   "neden": (_sn_oku() or "yayın bulunamadı") +
+                                            " · bu linki YENIDEN eklersen sıfır-denemeyle tarama yeniden başlar"})
                 os.remove(d)
             else:
                 ist["deneme"] = deneme
