@@ -2590,7 +2590,7 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Disney Jr.
-http://31.43.191.202:8008/sunshine/lYWHBS5IRVSvCwI_bixyOF0NhLHXgYpGO2_MPCGxwxCZhna9xkWpGgyH9r4MSbRVU-Jmr5XzwllH_oLI8m0C4vcLJio_Q-slpkuWx8ioId5VxPK7ocXuR6frZTiqlQqktHtwhZ2w7qwoTN7oNKTwG7U-GMMSBln1WP51wWuU68wiBT7LvU9Eu8ZY8K2tuWPnDjeN5D-iwJ0laKUFWzkhYK1kp98e11q-oLN_r5fh3neNWgsHgSiZyUeZGlS_IN2Q/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/3RgE7NgKy9KM8V-UY8CT-3LEikCdqc3bbVqTkotp2wdwXEVA_99gr9M7uKyku-K55xbftsCDyGokZ7KH1qM-hF4G7PSXKVTApQEI4NctrR0hmgeXu0MBWL4oWKa5iON0nbitG9IwrsYiT2_Kt7qUWleLsjD7rT8xQCyrnvLUh6Zwxs3107cBBbb1g-hWwSGVVkWVK1dtaCHyY-nOPOumm7EdMK3KawjVgvcxHYcPE-GQw0d6dmR7MTf3Vo09e_iB/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat Explore
@@ -2604,23 +2604,27 @@ https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Woman TV
 https://embedlp.becdn.net/womantv.m3u8
 #EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",BBC Earth
-http://185.156.74.195:8008/sunshine/QaK126NQtj-xi03vZSrkMcbge3zoCK2I5sPOXAddNgPLSVaXNHtfhkqAiWJnnbq_QkQbMPpYihh1MZouFiR1dKjoilGth7JjmngoPMuDTRnEpxo3E4-WgYfS_3JyBxBbBwB_xz0gqe5mwNeL8E5gS7ZMhwUyyeGzB8RidgMOl5_BQu5ZsgeLppmiUKVfCIL152i7rmvgsp79pjYqU0-TXLiK_Nsi70S-5EMok7awntVZEpc0HTStuFW6xI4AOoIY/hls/index.m3u8
+http://185.156.74.195:8008/sunshine/EdpEIjmf0Tb8qSu4NbHPvosd61v9EfDDrUULJktJRdFkePeAnr5pNDFl6tEpJmjINx9F1h0EjsJCg6qLsz8jk-WS6sdayaxLEjnqifpLBr5lIjIIZ7YQg6uqT8bmkHOXz_AEFOW0BxVtniqiQqucd7Y41o6bclLLFGWX189vqeoPNaLrPWlLbM8AXD2wgVJ4MmcBNbRDASPtRIsHy_tAZKz-bZyLb4kgqdKS8rj_q_QrpgSYdmSNH2DcmEIy2I89/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Channel
-http://37.49.229.191:8008/sunshine/IvIQ-mae9tY5alyLLt_vgVtHCOYlcIu_duNAk_6I6i_ObWZP3KBx00AO2ojoimhYMEg2Xfwt0YNy3HuAMUpEgJ9uADPlyFK4uciZvF0VS-zNJP2PV5vtiQnmMxTJ2ceChncGkCf2xD8BVtymjs5Ekx8ns0Fifylu8pXbT-x3r6QVJiPCXiaxQa4NoWQUy5PQ0A1X8ID6yn0dYX77Ru7ktfb4v7Z0L85jv0kvmEso60xlRdmPPjlCBDcbrHVUp0-A/hls/index.m3u8
+http://37.49.229.191:8008/sunshine/6s5gXezv_DvMX55bl6qUG9QDbDkiN9Zx9qzMqUA0EQNP451z3ZaNYwpTMoo_TluOFpI1fbo9zynCDW_stQGZnYzeHZGFNGlvuaZReHtqkizLvKEktWHPojx0RUb0gcK3u1oZzyOic9s1pywEkGrFCEtX2YBzV1eQmMLAy0mSRi5gOn8bLSo1Z_PsPb5QCeZU5bQTT4PuNxo_HG5bbUD4K2arhp9G1AQahgHPNugJcW9xCIhHYRIhaIv5GMPAcwkw/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Science
-http://117.55.202.236:8008/sunshine/2GFKOHbxEB5ui1fELtbtggnhcdjBIlQyDNxgTXihvbfyGkwjixAVZHi3LXnifgMhJ2EgX-ojPxxInYT0DHtfeZXIADHflYYM34Ij9p_95y5k_JSDxPGzG_PBdRDaPhWeduQHb0M50aXdD7iXQrUwEpOM1z1rKFYz_-jZ6rsLojPc8rLv8MxXD9KHrRPBKuF9L0oKMf7ByZGwiRCRWO6WhdXiKb9roHKk2-CN-lbBXU11S-3fjTI-_wITPAFOPsOu/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/A2jKAAwHqj6RJjZC0gw3-GPh6DHnChVMsu4THuWzWVpn2ZLpo1eIO2u43iDDOQT3EfAqWYvUAw3T-IJE0XPAsgGqy3A7zYO6TYk-Lg0d33Ckm3tnXdo_xOwd1zTfOMpyrE96w7kVBeCKORjYBtMi23MZvhY5ZVbCf5Amj5FvhAdP8br3tRRHeYtHEs4qRC7e7b5-N54J9sCtPwiQXjQAhO1-A8sP4keb7J__AtnaErrR_75YWD7gSPb2SoHJ0Vah/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Animal Planet
-http://37.49.229.191:8008/sunshine/hwjT_gISSmo26g-lEte4ZE38NygO-xuKt-8DttDrGMni6eD1JiiExnG3EpBlq0SjcseY-pGMWyOZFiI_11wIYvTLvFsawBhCPnJHvRubK-BPunFB4qO-wPbtJiFdWZba7ZhBq3iKq44AHlrCZ7qEv3ULiMJU2Jr0DqE2BGc8WatNeeFmVHEH8DWUOKVoKM25Oyv9BmrkptxDRF2F0V4HlmpoQTrUsZoKqJdiVfaoMMJPGwS4UPfasSDklPy9X6uF/hls/index.m3u8
+http://37.49.225.50:8008/sunshine/4BuVXzEUwIBic1fLcsf59m47m5JODvu9G7NdP0Z0UD1-2c1Jag1t1ttQaxFFSFxcuJHAAhpHoeW8Gz7Y_5A4qVHZS23e6XHnL8EaYqe_LTivwXUSlnQ4s2eKyoHbBsLzAJuxafm9JRkbj3-B8K2LHjWPsp44CsN17XDy9uzae-ynH5jPtfMPw1Wwl1FHuQKaMo1PKd8F7G-kGHx24JsUmlg0K0M2X9HZq4ZUspxkmCy_5VQH2OKKARovMWp-REz5/hls/index.m3u8
 #EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",History Channel
-http://109.205.187.47:8008/sunshine/89xWsJGfLLwh5qoUCFutJwh8S2nwZ769GEh8ymgspubxaFSFTW0fLVoN1b4ArHt5qDzlLmK-2H4Q34S-aw8NzcvPIYnQ2IRSYL-Vok0wKZ5zpIDWL3lUzxu3D1R0wVc9GoyJkf_DHjq9hCZH7FcmGEYAXz_4WN2DroHZ_fluKsB0nOg5u1iIN6j73mWo9wpnBkVqrPJJYQ36pa7_7GfJwZ2Fl7oY8Fb0kRX5KRxP9NkHsVOxyWpU0li0-QSttBGb/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/onxuhJnphCTCt6uN6RZfl1F8eJBkAWq22rh-L_EzowiNQpHph3YXp4D7UuaFQL0naOaSrz08ReU5nICp_HYYz-3N5El4xGfCMB-IEMXbkcArW-XejfJJoRkuIe8tcx2fMUf7BLTYs8qwA-qsnd_GelrpoDaZu0ImutUHoTVSRUsHsF2A0teTwAWVQbukFneTqx18fbZhnSMgSblkAwQt_R2y3HPltYT55PUbUE4xMKU-EiF37DQ_Tx7Abc2hZ8sW/hls/index.m3u8
 #EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat History
-http://185.244.37.56:8008/sunshine/vzz2E34pO0Hn3CsCybMMoLuxf1pRPI7Cuh02mBV63yvImmcK6Q4mUQinNecLCaNWsYkjSF5UGfvI9hCI72NQMKnYhbYXoNBWwnTOjUFGlLzeeleqf60HicW_txDMv5aovsWR0bfU4oaiBCF557SqYu8NnH84IeFMnJ_2NtTTFIj4sauOPb682Ss2smhYCV3EC7iiPLx1vp57VQHKYQA2Q-VExRSuJoYkQTaz4g5pxKr5BRseqolKZDo5Fa0DYaLy/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/9Rkowstc8qv5Fk8HOA1tPrCLMCfT4kgmdlWX_pns83sNCeS6JfQKyqdzuY1yTGMBQYUJ8APeCOxhwVyNufT38h7n3CaB3o6pWnuoC4m09SihfN8QHiP5-6L3jurNgSedEFi7dFCPGKeGCR_KchIbgo0ZryAXzPp5hPotovukwBJ1wpH-3rWHDGH-k9zVF3kzF5pSiikZlGkxnpJ-2LYYbwaFBljEMBy3qRDw_Kg485pnOvbjUicYCjaIfHwgl9kU/hls/index.m3u8
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Love Nature
+http://37.49.229.166:8008/sunshine/QHjPdTwHVxZjOOzpZVgIREWHLEPgxQl_USL2RzbTtVveoUt4xjPDxPw5xhGUS4R3P7rXSwb6wuMbYDhb6rmipxA1IQ9fc7BjSP0VOEUzEf2qncQOMiJ3Im-Y7zusZprsIZ91dHHEhM8Flx7zVi2Rfk5-dYXI2DrNMJJSg9qKjZ-zM70J0yi6CLu__SUDG8V4AfmLij3cYL1NhkMsqZnEc6GwUGm-lCK19CudTwK4B5dtKWVgLEd49FXhqjYX_3Yw/hls/index.m3u8
 #EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Yaban TV
-http://37.49.225.50:8008/sunshine/-5pefqry9A6xp6MUGfyW0TML8QO5I_pDygEvrVeCw6AbBUxCPYbwHoQtNNzuSAoBlRWVupfer9GBCTHOu7hkvFmcam5oOcEmlb27XEem04mb0BsedNjheIPJZ1yzl4sddOdIUQfpQJ5jsKx8NXsWq2ybc2twWgS06icP8AtLzXC7ziIxtSsxjkWVYZu85NNoChlyQhE3cZgixAe13aiHJkh8bjPa_z8OyrdlRiFmNF9qR18NUNH_uzDEJ2OfBb3J/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/jFwST0M0maZGULAabIVeWl0dmMyKLsz61kq8ynlPti7kPXkI0YWMLLelSz0f28eW5rfTpg6loYIVVR40jRFiQcIN8H-jmjRe_IScp601EYpzb2i3x9AtiWK6RVglQMUKOa3GfaSZ33SAPLKGR0hA2SwgqKczcMIx_x13r6L0qJYaD8NDZOt369lXdTMSoMV1iBFaaeEuqNeOsay9vK7EJqbvScPKWFa0IqXVIg1Tjtr-kfvReeM4Tc9MQYtzbeFY/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN İz
-http://37.49.225.50:8008/sunshine/kJtYpEC46pbUiPL7Gb9vpxIfjC2CXBBJ2WZmaA_52Bh4ua16a8oVe3frqwX--5qDvuW4JOYoLNGJND08gXzBEc09w7JRpgLXahqhn6OEUKJh1WFbWXCZcKjC3mrCaNzflam3TurXCNgqTqqAlvhkjO6f3J7W0c9DznFZWVP9eLpeNdpNk7TigOJKe5YBgHl3TWcBZkB93yo_Wb_dY_IfBtwQqEVrcsdIVyV0WJNHyUBfkl4TGI2gLNkawdO1Q2y-/hls/index.m3u8
+http://37.49.225.50:8008/sunshine/-SquyjrUqQ-gpg6Eg1gAmONAbqrs8nKSNDcsGGHnXJvbcXBnvDgc-MLX0lX9d_uKVtcmQ_8aESRB7S6IKdJ0T3udPSEyyaRyvN9FYMSj00pQcFOs69D0WgGNrVh0L8O9RwctG6Q4zKlp66Jd1gwscHsPFeuH4K6B77hdrfipIRR0R1Vf97CbdiN_wXXqQ4xeIAK_qK9Ww-XP-4HqqSMOo8ZPf3LKV_cbMLt2CEmhPURTtYXn17ODiLZT44a0Wp1x/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN Gurme
-http://37.49.225.50:8008/sunshine/OaBNrGYmoAPIxBdBo2q8Ic2ORiUw3C2Hoo5rKqLMHLuhPSfzOiGPQ3yEN8ZNe3BS9W7un7wA0XIvloWen4oNr-lCuufKRAG8YrZ7DpYtoHqm4qiVebID-4hC_dZeBRCFuc76VXU5MFpNHPRN_AEBcf0oN5tipg3B5SinjUMD_Zof_8kqi2zzfMrDXkLBRzktR-SrDAzM-yGlcqGTEX_CD1k358mNFm85PiPbb2Bu-jDXR3R5DQKOLVYv268QZAbJ/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/cP6UhIR8D-1KYP4OEQcsrhLenJummBi3SSuoDkJAHf7Ab-v_XO3qHPUzxqcK_hFNY2g0ZeWhDYR93mn9JAmZsEzkM9aPthbHTopi5IzoCESAN25tjvPF3loWXVaXwaMoSfNgKcCTGMVRvsuksJP9_ebS6W_vU3P7jc3FCAUZwWyk-30hpZZrsw4jLNgzwD-Trl2BZnxAOcG5qpa5PZBvCBDhlDI7vlROMrxzAyla40sqmFHWE3DNtLuvQXKOxf16/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Tarih TV
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cKKZXDSvHQjG7gMuXslgxEgCHldlslyEmJEdGzekYs92-eTDgezl5tFbL7VazPUpGynbaVKyMWP2AoyyzVkP0pDzxwBxcUc8D3MtN1wH9TI1ciCYo-xJvPkCqlBsUc0XraDcumnpew-KKJ7kMP1wgWzhrkxrCVavDVN38iSbGhhxBxsoEgrCxWHdNA8uKcSfjB-bYOFPZDJccE2tc1IAEGWXwUxSETUyeb5ekyZ-3DNdiDtM4doA8OT-Drs9ZGzB/hls/index.m3u8
 #EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Business",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Culture",KRT
@@ -2631,22 +2635,34 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web
 #EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",NTV
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="CNN Turk" tvg-name="CNN Turk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",CNN Turk
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Habertürk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A Haber
 https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Haber Global
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
+#EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",24 TV
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TVNET
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="Flash Haber" tvg-name="Flash Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Flash Haber
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ekoturk" tvg-name="Ekoturk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Ekoturk
+https://cdn.ekoturk.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+#EXTINF:-1 tvg-id="Lider Haber TV" tvg-name="Lider Haber TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Lider Haber TV
+http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
 #EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A Para
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="Almahriah TV" tvg-name="Almahriah TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Almahriah TV
@@ -2659,22 +2675,34 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Guneydogu TV
 http://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Haber61 TV
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mekameleen TV" tvg-name="Mekameleen TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OlayTurk TV" tvg-name="OlayTurk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",OlayTurk TV
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TurkHaber TV
+http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A News
-https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=ivSJ7Buy8eGudzD4POS4Vw&e=1796615372
+https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=X9llR7mSDslh-YDkpMs6eg&e=1796617755
+#EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Kanal B
+https://tv.kanalb.tr/hls/kanalb/index.m3u8
 #EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Tele 1
-http://37.49.229.166:8008/sunshine/86NWfRkkMU6Yiy-zHl4NecMILzFLTTo6XM4Q0-SFt8yHI40UT6GEeCah8EKGk1w3jCA5ws5_LmM2iyz3Yb3E3VOWr1E9X52wULMpwFBnOWzmkg8xucqg3CBKuCYIi1sqeNRCr73ZHsmkXnK6xQl7S3nMDAmHBvmAU6v2tVMYSkvJM_Qu-sDE5lG1vhMTFy7Ts8-gq579t94VR2VzmEuUsNN9c__zxDgJwqmnkcdsaGmmznVbeMyyZ0_pAIBVpcyr/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/TFfkG8stNcSb8BjOeQkfVkmgCfGVGVtm_tYKAKETkTUZ4-6xY_V_Bsgb87qh3lCuKIw2DOX4b9nB3-Ld0cqhzyHxjcLDjglX7XBuYnGegh37JaTk1S1vnMSwK6sjkc1AK6BaR2qNt_scCT-eyD2iQyBo9zq0GSdXxQr62nd6WKTCHSltsLemDmTQMBYupw74GUoRhS34smoj6EKzhfcHE7sWIS-pdBmc4gg2LtoytzFnZBJOU3UC_hFXjicE-Bca/hls/index.m3u8
+#EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Kral Pop TV
+https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Dream Turk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Türk
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Med Muzik
 http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Ask
@@ -2683,12 +2711,16 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Power Love" tvg-name="Power Love" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power Love
-https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",PowerTurk Akustik
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Power Dance" tvg-name="Power Dance" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power Dance
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",PowerTurk Slow
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",PowerTurk Taptaze
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Trace Urban
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",MTV Live
-http://117.55.202.236:8008/sunshine/ShJxH0kk8ZiqASri9ZgorVVZryfwuC-jcYF5Nt8JljInr0PFjukkQs68j8HPJqnLtwtzFa1CC7XtxqjssLGmLdKy-NcGd5hQNyKwP-C1Hze-aqSjfyUlCfzxuSA2jcK-X2XQhfmCnJTLIUk4ZjsFRhPy_KAZzW3lhdSfuTOgaQOPzqzmCEJ4ZhFXxBk7joNkDHjV677SDNnjtJvoIqwBpN3sR-VK0rrbbmEo3yyexfv5kyp0ZLahUDgKHcWc_BOF/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/J4kVH0shcspLm-Sjkni_ewAWu__6AFbg0youxqf_2zETZcxTzFQB16UKW5ZHRrHJ-gAzQXnG87a_BqA6lXLQNbBi2AqtZ1YzATmj9HhrDEG97TMEHXhvn6Zth4DLXa8GNPjoK3Beo_pR_xwAi_yFDO4e7wMVtjsS8qUud6yDOA0uY-wel2dCcFYQd_-X4DKbcf4Ntw38hRJBeWqwCUWpmgie2iD-vKl-vhX23B6mtX_VcfdJkzEJoeHWAf1y7kt1/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor Yildiz
@@ -2699,34 +2731,52 @@ https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Ekol Sports
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 #EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="Türkmen Spor" tvg-name="Türkmen Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Türkmen Spor
 http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 #EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Trace Sport Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 1
+http://117.55.202.231:8008/sunshine/yPcKBStHLwq5vHjI3f4FVgXCTfNBji4TGEjysEfrIaeWalQyOzqDVJXiM9Srm55CuwxvYBbH5pZ9QqA55yfyelWT0oO8NnjQISVbHZE7UmmndOvpK1ToHUvg7ZMd1xV1daxK2xQSHZ4MerFxAwJpXgYWzWEGciVtzO64_NvUNGxpsBjchpM2HRPG-2-8z7Oq_HN6JDca1X8OvvNbleA6xF0guJvFgXrIYepjqE7XMdfxcd0T3pvydoXjkPLIbVSC/hls/index.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 2
+http://37.49.229.166:8008/sunshine/TZEIy318ZVeF6FoWztE5HJMrvxmU3e5myMCRokS8xAy_zi4d95jyttzB8Aceu2j-cEGkmFYT_DqvTaMOsVjVGsoDyPkBTiYI6s0q_jpcf4g88eM_Nh4nVgmPWHe1MWDXuhNVm_75f1qUjmWK8jzTmfWl6AZu7IyAKtkHAftcmaVx2ZpI4nBUT_z5QbA__kJpwhrp9Eju0gZN2H6xDsqZfJmLaHz6Uf5wiROo-6LI8gw6mOvSeXEnNVf5TmPP89U-/hls/index.m3u8
 #EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",İdman TV
-http://31.43.191.154:8008/sunshine/4Du4das0CTIiDxXxIfGlzXMF0BBURgryVfY0GETxyAfyzRYgnv6HLfzepJbeiOJbAykH81_3s7Ek641fh53qqg0Hxu_3BbhY1kMs9hi_6yFNAdRqub8DX1g-AB-0QujHfk9nK1_5ZOUuIFmqPZNumgjDUEzbHkxeZ7Y3rx1lO5P_otMJsW0hfNuS9WMtm2MHUIWOEnFg7kfMHUSFDj65WTuff0gdYMSsYOrcFbz9HWk2iGpcHEENJrFtuak9V7C8/hls/index.m3u8
+http://31.43.191.165:8008/sunshine/eyds1Fee00I7qo0y7svEMO6rEEf57lfzD4FlTUCzGxRCtehbldzELfWvjV9RuUysFCifJopMggO8jziLS_iFB9oPgQuo7M7uS0Uyix_lJ2bVSGbMzDhk3oWaK1feVlHr8M5_72ZCSaXxQoQNWQiiWHpoCeuvq5_aAPyHmY4neHd1wXVY4P-zZGJphRXvoZPg5bbkdJehJhAsaHturg9L598po-V7WiR6Mto0leoziHmIuer14E4FaCw-PfN__9Jq/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 1
-http://37.49.229.166:8008/sunshine/nSIBD67uIlAQJMA2E2tMhn_AQDVPood8YBG391suobQHjjLWrLANaAQJUhmIj1Kb8c6cntZieOENxo0gtLYlXM5IoViQjfcu9Ja51UcwBCx-W_y57r-cMDkm6MMgG25_vPaTGilM0mmo9YwzEbxAvquWOytLlhj6FHVa0NBTlkAiSRjoOFyGofX75sg5AYNkC3KtNawIAGOcmpLhs6y5MyXzFG0z8Iw7x0KGuHezJoIqX5_TVifRtleiC3LQy3LR/hls/index.m3u8
+http://117.55.202.231:8008/sunshine/9gzfRmUCcYYq11BzPDozKdpcxxWo4V8spzH9FiuTThR8KsmOmHDdT32gvw7xRdh7i1aX4PleL4eRVq0IGJzcls_WBbonhsojH5owAVom4WRfi4GnibdSfZLgtEu3nM6sseqrkN3UNA6JbCroZCgVZPDBgtR0ZRds2GMEX8D3e6thr9JF-4n9qwUrSb04lZNNuLosxJDPgOUk4Lurfx-Hcvhr4piUcQpyqbBWezvC54pz0RK_wv0WhYP5nK54d4cV/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JQOoe0DEH_bWy4i-3nfdAHWe5dq_RmkU7hjQRVBPdwlU59PCTtwwSmsSCnXiD_sTEGv1T8x7urV58wlbMDxsbRTxUdVIk72_4swNblhwKTS-5SSXEClTg78yCmwcPL9ZwPYwXCtRJtJK2NCWRNRz_ZBFJJX7htgK0v_UpjhMflSlfMd2AwX6tMmHXMqqZquU78Ktp6BSUJG2tWU-2tPH6EIHludv1P-MVXuh6eZpjH0jLvZusInqqK_o1byHQk3E/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/oc_nuMiiDc44SqW7hcbu56jwfXpP4eDRloJZIXu2ltr_Z1YBVfv7VEJ83-zInTi8Qt7PedWd-INw3Sc9okM6kvNSf67GPmq3NQmO98aJl06-X_M-JBKsM0OGKmtKQNhvZ1H83Jq0e9OzLqGabD-2sfxA0sNUguMasHIuG46IjUtC7AyBeGIgxOLEUCG7jOXQ9iS4vuUWhgyQOjl13obGvp66_uWZ4OETGOwYqsnElO-Sj5YR2VqIGOdReFJ3tDJe/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 3
+http://31.43.191.140:8008/sunshine/By2IGbE0qQxc3DNo3l_Y0luqHUgxiObPgG6xwuiivdNjcT_NBml97roATTFfTyabgumS-WUj-80HTv_UjX94U7HBcj38XKP_BLuRx9FVMvFSitljTByvxB2w3KYK65kzJciaIp4uNOBrTFQFndWw_wdyL9JppQfyiLiW_FENRq2Fe6_6DkpWjrDFqHYZm4THsUUFiSFQzV68Q2xbkpaXaBE1L_Fzx0wXT89_C6iwaTR_-VdmqA9HqN_cwK0HIF9g/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 4
-http://185.244.37.56:8008/sunshine/iIMRffSNrZLzmXGt7lfI3xE6TYf-_Q4gIh_aBLhVgy-p0eE7QeDmz2tvSLXXtePA9yiz692cMHP9ILmTFnN36RYLllxtwuup-bVPM6q9qC-TnAqe0OF-gHohPSwea1roe3xjURjFF8qDi5njrwduus4DuqDYcoeVu_p1PgQQAHMUV2eTC730SnUjzyLBjB4bzpIBQTmVjUo3TFnMjILtx5wb6IjxDFzJPU1bm0tVOlDmddoS7ygo2Al63iAqDEKZ/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/trm66G8883eATxgu2dPdThWfPcphlpbcSoDa0DfvZg9wajyrQjFvTHmYwGTtPc8SUgVLEdrCvnez_P_BvQ5ev5qwCnTj12ilXQ00Vd-Ec50jOGx8zukh2yIbbFGj4DyztHD9WyJe4YdTMvbAAoP0auPEFxCBcv7B7_YEtrP-JlXwbDjk58trcVCqqGYr1KnUGLxmV3D3kKQS6pJuOsbH20MZim3h0b6Da2TFH09qVcQi6E2rzns50sGbUReZ5uce/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 5
-http://185.244.37.56:8008/sunshine/gJF67zTkD76AVAMWgBiFJnD_6KmElScUns2xUpKgBKyEr0ma_m5E9lUsM8_0UlQhgK_8LtgYHbimUZ9PN2N6J9qk2swBXEWCQPiGNqaA5ZoG4VPZEKUl1AM42ruxgqS3-_-LsLSY5SjruMdIo-1R4GTrW66y3qzneIXl9DuONsVpMl7WhISumfdTt-c8jkK7mMWm52pcUaqv0_4fU1KiZl-H5Cz5haYTUQCQeKHC4XmGwNvU_DIDnNMN6bUeSzYr/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/QXxoxEUXNmPyF2tSyfjyPWn2bZBApwbthdgVgelsiKQg-fnnxUwhIvRhbvnCSjS_20Gb_C6vuNETF6M85lF6cMq-DNqR4Cu6Y3dp1Ke4g6VCA9xnBRUv9Fo1jQdVLDIaihQJsgSPMNv1h4ciWmamUwhpo9lXFWP0mLoHF5D0N-bl-AqAJDNqAYguvoQ71Raz8s3FjFFE1M55etfkaGD0HiZHJiUeFiyL0Ef0pu94zJUOwKh1A8uQf8KsYh0_k-YO/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 1
-http://31.43.191.140:8008/sunshine/GyMqJXW9y_YEtyyq6kBxzSa9axhlEYHLBVSos1Cx1TBaFr6w20uGxq_6bWCeQkmosBpdFK3zoDqIe4DQGZrVfWZur9WKBhDBQAwTrzwh_wmscrxT7uO1rrfrCjSU7YxrvALQly2Ta02eHnRBfr8TlQkilJ0BGjQre00drbK19Yb674b-gNZiAA40XxFEm0UQF0r58ba8uY_MJmJhafwkqi-tfg95q5y5n4UBIw6amKiKh1rRMgRV2aYQ2RdJJ2iQ/hls/index.m3u8
+http://37.49.225.50:8008/sunshine/bNdkM7Btmdl6rb_WwtmP0_sxlVAd_Pf75dEvT4pUEChIBm__JUBI89iHi4_eFhwdQesxrwfEGm9giwUpcvAE9I446KuVPdgpsHqhoqLHIjWq2K9GYgNNAXa6YM9ltP5dQgdjqFzwkRNrleL1qrMEaW7IXFLSElSBsE2K-Uxd764rg64W_oIy1PUvTswWCXy_DTInmMc_ITyR4FPxlfKUoem9Lvwj0uNReaURSoCHYtRq_qJp9SWXcuxhgmekpU5l/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 2
-http://185.244.37.56:8008/sunshine/067vCnqEHPXZ62fuGbkdYZp1VRysoPEWCGQVIXtK7-Ay6ihA2468EVCbDRp-cnI057J6T6qGvP8s1bpRJzALAP6R7jxM2OdfLbCeC_NSQDN9rrpLqgwLPLs7UOD4_dFI7rjscFBPZywR_0tTUwbr5uPo9N8m0hHyyCnnQYsILA8kFabmCAaAYbx0uulLnrMzXHqBokb9cZJO1n0rKJ9vxSmz7T3LQq2QlmwU8c9Sg-8gCLFZNdXnK2kcxWPUgTQZ/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/B3RuSLO_iqsp_2NFuPgnzSuzNczt8KS4mHzbfnokfnYrkLQd_MvAP-5m7BdcONIDCVApch0HwqDz5JrNYBNMfbgA0kq-juTwg_T1AOtw47FSG9NNUXhmRJrRYnLXQ1CVbLOV50M03E6Bx99i6mDWSMOUhg9b3-wDRY6wUlDJxQY50-1ut6Arm7kuf8CU2ZsaYs_Ptq6YIsmuPnjFsEfuWZsVCtHWnt3LhThZnuMuVCMEG2FYZa59nRMzN1PThzQe/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 1
+http://37.49.229.166:8008/sunshine/Ci0jED4jiLabgHOGJV51Bz_99zNG-7rBbL1NG3znx2RES0s66DaWUBbg1KC9EYkdo_3P0L3zCJF5VCKyW2c2C28opKvZl-FoxOaPebeuXU7vLHcFbAY3EoBZOVTZI-2NTgpl_ob1sT3hw-brud8hTcHXrlQVeb5TBroWzhOcK4Hf04c4FbWWyKTTFrJVSZXUJMKfyvOTSv3d12FtkZANY5_MsHa8cWz-spGF0cg-bRgAlbw4EKQvTn_LW7LZblY6/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 2
-http://37.49.229.166:8008/sunshine/WgZJ0zR1quC_495sIiUP7FlIuTLtfS1xmA5s-XVkLDI1M5YbIYaEuTYBKqQJjiR_UeuRw7P2PJXE5eURq46XFMc9YAn_DdXKWJz2mZnEHEei7SOeUiB60rmQaabihMzu-3XS2GP-4e0ZXaF8zPLlS38LkkLERIc6Dxd5DRop1e84zhd_be4TiRMUuY_tEHMehUEmltmcoJXPhwJJ9wiEmsNNb5Hw2nKXlp5zPt-p3B92nQ1AhWLkh4hhDGPpOt2y/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/R_VrGtqtPuw3M1TXiTex7SB1fLEg9P67K1-kGCDvje1iR41F3c7o5_JankrmtELmDJ4sHxAStD_pvDdUrtFcjHe2ixDQJ9EODPFc5O-SujPuHogkH_bITz99U0D5h-O3lRTvspdRJOXnRNGQZB6thCz7t4oH3m-TXvC4S-75up9OcQgl8DS06-L9qNzGfKEfjbJ2F6awZga_m3ozLVti9DEtM3uqpUO0sBlevyhF0WeehlF2U87CUQsivtc18RiF/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 3
+http://37.49.229.166:8008/sunshine/eadRNcBGmbyUcVbYgM2eQwItgLuhhPK6MzAY2aMBI3K8hSiYmyQOCqHw4_jnCtMnAF94Gv0YILpWztzXHiMNu2jPpITHsTbrDvFMRPQHLkJd5PHX4rnvj2yyyQfE6WOX8oaI5GTk0Dz9_jFJ__FJteN0InDydMKScHkbrrioV2K458bLNRuvCBztzr4b-D1dMMf7kmazBykXF4Z2wOCBaxKNBG8BHLPDV4sR8AaAxwCmfeGBwU6-Lic6jl37oUPk/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor
-http://117.55.202.231:8008/sunshine/_7ATtPoQLstDuLe5QJYrnyVvq4dk5j-FtORk5bg8FZOXao8lo5X14wp_pPYVAJRuADu1NApnXzzKnjgscc-q-_lDxQKowLyy0vQXA9RS8w_Qt74ynU2UhyIDKzxwfyRiqLPf1mjo4Uc0fw8XEVEfl5zuUGb9ivcpO1H9wnV_XrrtiFfPo2PKQBJGnrZfwo4VA7o_LtjJ_rIdLL2jyoUMOSAKqC8vbkYILxKb11UxYGA6tPTFOlqnCvgYVJbIDjOy/hls/index.m3u8
+http://117.55.202.231:8008/sunshine/6G52F28BOUN5asrhRjfO7ZI34hdR5EpPooJUMxmlck1VBeFYSQtfToUSDcyUL1ycpBHVE3B_o__7GK7TJqlt7Natejt8k9mrROsEFcy7VrVPx8aXRAzwL8cBHqcZJB3fccpvt9dRhwwiHZkuWnOhFaxEpjUYM6Xha5Zhx5iOVU_hDFTgFtw9j6a_zP8s_oXKGi5scD7vDuQ8q0dDvlQOA6E_p5oq528ab9-WUzhqcxRCNEGTF7XxVm5nyvH1W-cP/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor 1
+http://185.156.74.190:8008/sunshine/lFRGxMQvW9WH7KdiLx8E0Ukjx60TeOm3El0oEAa2egF0aGNViD8kz83Hsmk1z7QoKyZxK1GrcKjP23HLpD2OqXQZCLFiEhvOqfAyZbF-R12ev51wSg_VwEN-PN9nQqXdDItqPP-VffAhqJibIye42US3BtnOfBdn6f7DpfPNjKjg24a1WNgA7zC0riEiglaBg5O5f1AL0eGtgU22qiMQdwWArD3a3fBwbHxqrIDU4zo_RQ9_lWRLUvdG4ft8x6Q3/hls/index.m3u8
+#EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 1
+http://37.49.229.191:8008/sunshine/4SGBmh-jvyxRSfIIY_IqowooRfVR7UbRDaMYNqiKGvIOOhAJ4XYScWEDQ4sAUqaxaQq0ybA0buCbis9QHfSP8_ReC6cbyWFMQNLOYUleQDuPIE6tUGv2xk0Ettu1Ruluu8QNiiTeZsBDJFE8h97Dw2voUECq-Sts0O8aV_SaQoVZLTk5yJsXs3fR2ngqv-4f6X-SbOoN2onZczMtXrH7BHpZS-jxKuv_enKPuOimDdWUUoXCKS0QvGon_fk9XTUE/hls/index.m3u8
+#EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 2
+http://138.226.249.33:8008/sunshine/-ok4_Y8duluzb1tWu8B68cejA22dVQ6zEERAsxDChr1IFVa4AAhSDbEwdeMtY8kC2F6WLAWmG0aEvBRGqgi_V4-LzFg8HMNn6wbm_nmPNEzweSaSSD8gDHyiYADBVHu_8FnUKeiwWXIUYEUpX56GYBk_-FxfgatgrjiJ8Zw0nXA8ZSYZXrbJRYw4LELeQixlHcWhYleUPWX0dyngACXk-kw_8lwHJpeIIdpYI-i3Sq_jPIve_3b8XWbqA0BDjOQ_/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 1
-http://109.205.187.150:8008/sunshine/_ZcqbX56Et5MQFNJLAr004BXtBJFCsYNwe3_tPuL2IsWjI07Y155Z8X9XUuWTPeHqOg7aBohWOk8OOTnDs9O9OVvb2YfsPllHrXxhEcllz3MfNdw3nPhw-eKJUJS003bdhY8OdBXvlUOfnO7FBpnAN9p2Spn6W1EybGvgcUL3QGQuowPhYlKZQ0RQlKY6DLlunJwe1qEXp1Ly89hsb5qD-B80rEkBPqH_i3i-48TU1E09wHme1c3b2eMQtJLbBdV/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/InC2e1sCeV7LPcIwJKbQIIix-UyR1r3982tWFeSF6fzkRlsEPJ0kS7jbiP6g_XvQKzUNbByutVvyYweFVWpsGc4NL7E5SUJKeNDL1vgF2_R1GdtrJJI9yiMUZgHcRhIffw8H0GlhupGF-mjMTWl3oeN0zVk5fXqVU1EpDFehRkWmhYU0jBvidC-73LEWq2AW4dJclnD_WyKdd8ZHhubsIsUKHdmQKd9hSVpfskthPlaW36E-aYLRpNzcVLPOhTZi/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 2
-http://31.43.191.140:8008/sunshine/04KIuTZ32reTYogdoiJy853XpptF73k-fVvdSRJRYReL3Y6zEMmqcagRa4Iumt1qOTQAWlxu-U0TD_eEwf1AamzlpgmPDG1UHdDjMI1_erHJZ1KtqR8mMLbrCYz2kaLlxNkbOBp8EoL7ggsM92RiqUKF_kzgD4OVXQW4IeKausEwH2sF2XM0qqxxznxPrN9X_tfWLVpxOj5Uh2gSOtNURR0N_PCsrnBP9s5MywRlxXqEcLMTpSXaFraUNLqrNP1S/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/7y16-mLzVbamBpC_GvKBBXTMcz0u7a6jG5wNEeOXVLFfPp5YZ-KEzy1cdOgU58cnT8V7b_fWN5lBO1n85Dzr2UpPdNwK-NWa1M1lvHDjR2Tq735MA0z6RtkdW_ZPtFMo-yXanmia_qBBHwCnsJNYh2V1T9F_4eF_6J-1IsZM9ux8W3LJRT6Ru1qArxhsrUZM3WGcTMRGFif2jpxZDzG_5yGod0u1VilB8TzOY6OZtl6jL3Sc5bb1G7iyYNlU0LkF/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV
@@ -2737,16 +2787,36 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web&ce=3
 #EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",5
+#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8,5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
+#EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
+#EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Teve2
+https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",A2
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TV4" tvg-name="TV4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV5
 https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
+#EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV Den
+https://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-id="TV264" tvg-name="TV264" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV264
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="İlke TV" tvg-name="İlke TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",İlke TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Edessa TV
+https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",YOL TV
@@ -2757,6 +2827,8 @@ https://hls.4utv.live/hls/stream.m3u8
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 #EXTINF:-1 tvg-id="Kanal Avrupa" tvg-name="Kanal Avrupa" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Kanal Avrupa
 http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
+#EXTINF:-1 tvg-id="Aksu TV" tvg-name="Aksu TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Aksu TV
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Altas TV
 http://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Anadolu Net TV
@@ -2771,36 +2843,50 @@ https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 http://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Deniz Postasi TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 tvg-id="Elsharq TV" tvg-name="Elsharq TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Elsharq TV
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ERTV" tvg-name="ERTV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ERTV
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 #EXTINF:-1 tvg-id="ETV Kayseri" tvg-name="ETV Kayseri" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ETV Kayseri
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Undefined",PowerTurk TV
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="minikaGO" tvg-name="minikaGO" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minikaGO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",BabyTV Turkiye
-http://37.49.225.50:8008/sunshine/Z6knV-40uhz95XUtBp7iPUTFrxTnVvJ1Hj6-lyoKJXnEp_uBmxr5AXrH-arwDKHA6tQ4pZUbybDQbJ0IbExVMp0VwMam2lmomYwvrPmsTPIs5vT5T17c6t420Op5HokyIjUNu-8s5JTaVRRO1Qf2gI4kREiwgwp_j-sPoQqXo9OfaO2Pa9IalLnMNd34n7U2Dbn3vu2GNheIwI33LaWHeKJY9qTk-FjpZhE-TNQJFxqcTgRhf0GLVWY_Z-CIvm64/hls/index.m3u8
+http://185.156.74.195:8008/sunshine/M5YP2nlLNHUl54KfbgS2XA8HnBx9BQSJ-zG2NVWR9EnNgMVTO6uTfpz-Wa6dzW4FLNiINfufWz9M7iU3jKCV5_XGn1uXt5_UUcNPgUynuNZQEckvfbCQDo9WY6pnz38VEb7pwK-X6NglFBN6z0xiY2WkjRS94_lDjGw59FLpOK-W8zlUsRgxvT1An4NorLLBrjp2HG1aPJrEXHHd4N9Bve5IbMLvoA7rp0XHq8VAPUyVDxz3HhlB5TPvkLOofNy2/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Cartoonito
+http://138.226.249.33:8008/sunshine/gaoTbHFV-sKhTBoHKCJt9HidmB4bXQudHtqxvRjy-7hy2ChbEWexzW0a5sIAJEkFcyY3Eb_MbBLGG7bl3VfVkWWG05LD9ufRW05eEHciR89FkrHhOOCpTYFrlLsXqAHqTu0qnVLscRQe94KbNd2-beNQTi_e2GtUJR341d4Eee1dsVH1EHjPBTjNEhTvEhHGCU2R0SKmQG3MixGyfX79nFBozsRITfzqGepXqPIitGcuf13lKjUdDwkVbnCl2Dm_/hls/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Nickelodeon
-http://37.49.225.50:8008/sunshine/IlMiypsm22XXNCW9s1Tm1Jn1FOpVMwVf7_j8pEYmtG8r_8WdlbKYDE-eplU5QPVA4pEVo3f7eiZGC98QFrlOLalF0Vjt5owfpOXK_ft-T8aR5vWAshciuYYrcUqu3T-z76mSNYZyUI98Tdi2TEdVqSrP5JTzKb-5afHB6bAhwFi8G1K7dAkZC2zws5NtNjNFiBdd2GCk3J3LgbbI4I3nvCV81A5WuVO9B3xLCQQ81dEK51RxCQGqZVguMOtGnhss/hls/index.m3u8
+http://37.49.225.50:8008/sunshine/XbGXJxgFH_tviyk74fa9IIVGhJ1uF3hguAe2CNDvLZwhimWrAuUfQ-MZsiBFQa1Vy1UOUfSuk2H2bPJP75ryIevxwJVUDeCt0bv6a2uUOP0Mx1z9tZnZEuB939hoR5_F4VlblVbpLFTXvbfp2LrewjXJfNqlA2L-nebFI6n_lPRcmmUUCHPowR64PkIHE0tqlfHcjvcR6uBBmoSC0yiVGI___Sf2R2hKkvt-I44otFLIYBt1g1LTph9WVFn4-41Z/hls/index.m3u8
 #EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Da Vinci
-http://185.156.74.190:8008/sunshine/2JyFfcH0JhgpLDc-HhyAM-yJxNROTUoRpP57GUpxtF9IzwbgLxr9lh2NztWmVHkewoMsLf65kG2vAyMML8ungygRGov1bOOICAG_uw0CIYrQUCwIVwhyDZeUNf6fArypO2T19Zi0gA6_-yQi9z5Pbp59j75aPdhjMMwaVk8RboQ2jYov9uNKtPrXOneDUeyfbjrHzBZ-5gPhc6ULk6hXSoNWCGt4vgpA-ZozD6fFPZrkTYYDmD6TgNCXG-yYj7E2/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/Kkl4N5XWA6cEfw1WjoPJ4Z9W6ZWUXlCa1XdeooJuwlpEeLi_8iDNnzfoFJzR71vfWau5ebHqBfXLonetAvtqJKjk8nml1Q6Rc9S4wyWNJdL1L5jWWY8s56HXCS78RBqHHaj1uaBgsoTv2kcVey63OS3W4OG8yniqxkuzNa85qJ9sz1qCK1gCa70-B2VcRwZj4eoNR1fGcJCYYBPBnuQTGOEzRicqwsShOQTLeVk1yYC_bq4WvtePF-CPXxKhgklf/hls/index.m3u8
 #EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Çocuk Smart
-http://31.43.191.168:8008/sunshine/V_po4yubDIiloProacd4GYsJ-M4j8b74cJB36hqMV7bQoYEaWICIeoBKJtGNDmkr4vhATfr48faQnoaHK6l57TOVQdCxWfIzQ6N9NIvII6AMxmLZINUh1ykyrk0HScM94JEAku2bgvcoE-ZUbHRzEp72z8YeF2SJBsVjAmxiHetiflH1ynNBR6DPV1yWH89Y4GZ1ST6LRnoM2mxKhFX9mOyxM-70-9wLf7q9IaH5w5DZzZYLK_Z-XrcZiWzohPtk/hls/index.m3u8
+http://31.43.191.168:8008/sunshine/6X9KZ0xtotw4bmlVuP4l5R1fvZcI77q_5OYKYPENISh8jnEhJQd0RnB08WMYQYXHSR36-ysr2Gb7a_Cj7U1JgrTLN696f0zeFSvIjskcHGjfH_zGlxKd6xdcmt0mkHJ1zGA3hyWVe7H66rMpeeBHJ3rMoA0ASv3LEp8t-QRLJ9mHD1r-BeoBYiD-j_sc-FIx_YiWYQm53_tHBDlnGGV1U9ifTaFntEE1yMZEZ7pp-Qwn7f5ezLLmtzk7VEhV_n0m/hls/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Istanbul Basaksehir Vs Fenerbahce" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Istanbul Basaksehir Vs Fenerbahce
 https://beyazelma78.com/api/embed?u=LZT5pTCIPghmNIQbaPt9ly0vbeIz1vgoq8tVA2NmX6uN3mcYlPQhJeUW6Qf8ngJRXEMwPaTMCNyc00QCQLFKO5zwsU-Ss5QiAh5XzTjocIviwy3taZ7MoygKgL6piHiaYN9kaWGdOY4zug
 #EXTINF:-1 tvg-id="" tvg-name="Bursaspor Vs Boluspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Bursaspor Vs Boluspor
 https://beyazelma78.com/api/embed?u=L_deNmN0Q6jNzc_lVJl4reBNpKsAV5CkBBf5pb3Gzg_0eRJrsN3wFNUvjBuqQpLDZbl51CjhV4ciy1AtzSeYtyaqlumLie9uLDYHCutYC-g
 #EXTINF:-1 tvg-id="" tvg-name="Newcastle Vs Sunderland" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Newcastle Vs Sunderland
 https://beyazelma78.com/api/embed?u=eK29AhfJN1smgpTkwIAxC0JJSZBrSZpU6AavNJL7GSncp2CmdeT6lO03wzOVJABUb0f8DvKBqOOwgvMq4mSTIn4twy3I-Yjj9bpnJKc4j5w
-#EXTINF:-1 tvg-id="" tvg-name="Everton Vs Fulham" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Everton Vs Fulham
-https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
 #EXTINF:-1 tvg-id="" tvg-name="Athletic Bilbao Vs Real Madrid" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Athletic Bilbao Vs Real Madrid
 https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7mOATUhEt0kIg9Cg5yAAXLCtOyHYtP5PvlVDXyKg4j9Ox_V6-H1j2zhpY73Gu
 #EXTINF:-1 tvg-id="" tvg-name="Lazio Vs Atalanta" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Lazio Vs Atalanta
 https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBwWG071urQhQc_pGCSJR7fF8wY_FigP27nVE1J6IYylMuRZ3Uqlr8Gmmml8w
 #EXTINF:-1 tvg-id="" tvg-name="Troyes Vs Lyon" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Troyes Vs Lyon
 https://beyazelma78.com/api/embed?u=LXwG7K1ktjLF4gKEhyWEg5AQrW37oN2IahDew3iyQfcw8x5U2MghVBgw0iqrwT2mwgjbmb7dZho-k57uCWUKtY6ZLvey0_4sXTFy2_vh-6RfDEDc
+#EXTINF:-1 tvg-id="" tvg-name="Rennes Vs Brest" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Rennes Vs Brest
+https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
 #EXTINF:-1 tvg-id="" tvg-name="Paris Fc Vs Le Mans 1796586300000" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Paris Fc Vs Le Mans 1796586300000
 https://beyazelma78.com/api/embed?u=bgOD7AZRVZFZwDJYM0AdvWD4PK5Q0CzglVdzY6REFIWbdRnKLfgH1MkpuWV3QI6yCjDnyQxEWsF_YSJ0AEZGeSQUX7gERcx3ju0pxQpfipew-fHBiaK6eK8
 #EXTINF:-1 tvg-id="" tvg-name="River Plate Vs Independiente" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",River Plate Vs Independiente
@@ -5253,12 +5339,6 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642316_&extensi
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extension=ts
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
-#EXTINF:-1 tvg-id="360014774799" tvg-name="360014774799" tvg-logo="" group-title="📡 Canlı Yayınlar | APK | İnat BOX v16.0 (No Ads) (4) | Uygulama",360014774799
-https://support.start.io/hc/en-us/articles/360014774799
-#EXTINF:-1 tvg-id="KT-55980" tvg-name="KT-55980" tvg-logo="" group-title="📡 Canlı Yayınlar | APK | İnat BOX v16.0 (No Ads) (4) | Uygulama",KT-55980
-https://youtrack.jetbrains.com/issue/KT-55980
-#EXTINF:-1 tvg-id="llvm-project" tvg-name="llvm-project" tvg-logo="" group-title="📡 Canlı Yayınlar | APK | İnat BOX v16.0 (No Ads) (4) | Uygulama",llvm-project
-https://android.googlesource.com/toolchain/llvm-project
 #EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory" tvg-logo="" group-title="📺 Diziler | HD Cehennemi | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory
 https://www.hdfilmcehennemi.nl/dizi/wolves-up-close-with-bertie-gregory-2026-1/
 #EXTINF:-1 tvg-id="" tvg-name="Bass X Machina (2026)" tvg-logo="" group-title="📺 Diziler | Arşiv | Animasyon | TR Dublaj",Bass X Machina (2026)
