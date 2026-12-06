@@ -1613,8 +1613,12 @@ class Tarayici:
         stab = stremio_tabani(site)
         if stab:
             kutu = []
-            ent = try_stremio(stab, opener, self.timeout, self.log,
-                              max_sn=self.max_sn, neden=kutu)
+            try:
+                ent = try_stremio(stab, opener, self.timeout, self.log,
+                                  max_sn=self.max_sn, neden=kutu)
+            except Exception:
+                ent = []
+                kutu = ["Stremio addon'una erişilemedi (ağ hatası / bot-engeli)"]
             if ent:
                 return ent, "Stremio eklenti (manifest)"
             if kutu:
