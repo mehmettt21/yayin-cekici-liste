@@ -1371,6 +1371,7 @@ function onizleBirlestir(){
  var taze=on.filter(function(k){return !bot[k.url]});
  if(taze.length)KANALLAR=taze.map(function(k){return{ad:k.ad,grup:'⚡ Anında | '+(k.grup||'Önizleme'),url:k.url,tvg:k.ad||''}}).concat(KANALLAR);
 }
+var ONIZLE_YAZILDI={};
 function onizleBitir(t){
  var tt=String(t||'').replace(/^\s+/,'');
  if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
@@ -1382,6 +1383,13 @@ function onizleBitir(t){
   try{ciz()}catch(e){}
   try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
   toast('⚡ '+kan.length+' yayın ANINDA çekildi — İzleme-sekmesinde!');
+  /* KALICI-KÖPRÜ: cihaz-çekilen kanallar dosya-istek olarak bot-turuna yazılır →
+     bot TARAMADAN birleştirip ~1dk'da kalıcı-listeye geçirir (sonuç-sabitlenir) */
+  if(!ONIZLE_YAZILDI[t]&&kan.length){
+   ONIZLE_YAZILDI[t]=1;
+   var govde=JSON.stringify({tur:'dosya',dosya:'aninda-cekim',kanallar:kan.slice(0,2000),zaman:new Date().toISOString()});
+   ghYaz('istekler/istek-'+Date.now()+'.json',govde,'istek: dosya aninda-cekim '+t.slice(0,50),function(ok){if(ok)toast('💾 '+kan.length+' yayın kalıcı-kayda-yazıldı — bot ~1dk'da sabitler')});
+  }
  }else toast('ℹ Liste-içi-yayın-yok — bot-paralel-işliyor');
 }
 function genelRelayCek(u,cb){
@@ -1430,6 +1438,30 @@ function onizleCek(u){
   });
  });
 }
+var BOT_T=0,BOT_Z=0;
+function botBekleBaslat(){
+ BOT_Z=Date.now();
+ if(BOT_T)clearInterval(BOT_T);
+ BOT_T=setInterval(function(){
+  var tk=token();if(!tk)return;
+  var el=$('runDurum');
+  fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/runs?per_page=1',
+   {headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'}})
+  .then(function(r){return r.json()})
+  .then(function(d){
+   var r=(d.workflow_runs||[])[0];if(!r)return;
+   if(Date.parse(r.created_at)<BOT_Z-15000)return; /* eski-run değil */
+   if(r.status!=='completed'){
+    if(el)el.textContent='🔄 Bot-işliyor ('+Math.round((Date.now()-BOT_Z)/1000)+' sn)…';
+    return;
+   }
+   clearInterval(BOT_T);BOT_T=0;
+   if(el)el.textContent='';
+   kaynakYukle();yukle();istekSonucYukle();runDurum();
+   toast('✔ Bot-turu-TAMAM ('+Math.round((Date.now()-BOT_Z)/1000)+' sn) — listeler-tazelendi');
+  }).catch(function(){});
+ },12000);
+}
 function tetikle(url,msj,sil){
  var ts=Date.now();
  if(ts-SON_TETIK<8000){toast('⏳ Bir tarama az önce tetiklendi — 8 sn bekle (üst-üstü tetikleme öncekini İPTAL eder)');return}
@@ -1468,6 +1500,7 @@ $('yEkle').onclick=function(){
     kaynakYukle();
     SON_EKLE={u:u,z:Date.now()};
     tetikle(u,'⚡ Hızlı tur başladı — sonuçlar ~1-2 dk içinde listelere düşer');
+    botBekleBaslat();
     onizleCek(u);
     setTimeout(istekSonucYukle,95000);
    }else{
