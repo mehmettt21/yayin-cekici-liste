@@ -262,7 +262,7 @@ def cozumle(slug, log=print):
             "sayfa": KOK + "/" + slug + "/"}
 
 
-def cek(ROOT, log=print, film_limit=400, cozum_limit=60):
+def cek(ROOT, log=print, film_limit=400, cozum_limit=120):
     """TAM ARŞİV taraması: m3u8 çözümlenenler + KEŞFEDİLEN HER ŞEY kalıcı katalog.
     Dublaj/Yerli etiketli her keşif hd_embed.json'a (film) / hd_embed_dizi.json'a
     (dizi) kalıcı yazılır — sonraki turlarda WAF/limit ne olursa olsun kayıp olmaz.
