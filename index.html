@@ -57,6 +57,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <p>20 tema · 4 yazı tipi — seçimin cihazında saklanır:</p>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
+ <div class="cips" id="renkcips" style="margin-top:8px"></div>
 </div>
 
 <div class="kart">
@@ -151,6 +152,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <input id="yLink" readonly>
  <button class="btn" id="yKopyala">📋 Linki Kopyala</button>
  <button class="btn btn2" id="yDene">▶ Tarayıcıda aç</button>
+ <button class="btn btn2" id="yVlc">📺 VLC ile aç</button>
  <button class="btn btn2" id="yKapat">Kapat</button>
 </div></div>
 <div id="tokmodal" style="position:fixed;inset:0;background:#000000e6;display:none;align-items:center;justify-content:center;z-index:70;padding:24px">
@@ -171,31 +173,51 @@ function toast(m){var t=$('toast');t.textContent=m;t.style.display='block';setTi
 function kisalt(g){var p=g.split(' | ');return p.length>1?p[p.length-1]:g}
 /* ---------- GÖRÜNÜM: 20 tema + 4 yazı tipi (localStorage-kalıcı) ---------- */
 var TEMALAR=[
- {ad:'🌌 Karanlık Altın',bg:'#0a0b12',kart:'#14151f',kart2:'#0e0f18',cizgi:'#ffffff18',yazi:'#f4f1ec',ikinci:'#a9a6b0',vurgu:'#e8b96f',vurgu2:'#c69d69',vyazi:'#21170e'},
- {ad:'⚡ Gece Neon',bg:'#0d0221',kart:'#190b2e',kart2:'#120524',cizgi:'#ff2a6d33',yazi:'#f5f0ff',ikinci:'#9d8fbf',vurgu:'#ff2a6d',vurgu2:'#c21d55',vyazi:'#2b0010'},
- {ad:'🌲 Orman',bg:'#0b1410',kart:'#122019',kart2:'#0d1912',cizgi:'#ffffff16',yazi:'#eaf3ec',ikinci:'#93a89a',vurgu:'#6fd08c',vurgu2:'#3f9c5d',vyazi:'#0a1f10'},
- {ad:'🌊 Okyanus',bg:'#081420',kart:'#0e1f33',kart2:'#0a1828',cizgi:'#ffffff16',yazi:'#e9f2fb',ikinci:'#8fa9c0',vurgu:'#4fb3ff',vurgu2:'#2b7fc4',vyazi:'#061527'},
- {ad:'🌸 Sakura',bg:'#fdf2f6',kart:'#ffffff',kart2:'#f7e4ec',cizgi:'#00000014',yazi:'#3d2231',ikinci:'#977086',vurgu:'#e0567f',vurgu2:'#c13a63',vyazi:'#ffffff'},
- {ad:'🌇 Gün Batımı',bg:'#1a0f0a',kart:'#261409',kart2:'#1d0f07',cizgi:'#ffffff17',yazi:'#fdeee0',ikinci:'#b8927e',vurgu:'#ff7e47',vurgu2:'#d34f1d',vyazi:'#2a0f04'},
- {ad:'📖 Kitap',bg:'#f5efe2',kart:'#fffdf7',kart2:'#ece4d2',cizgi:'#00000017',yazi:'#2f2a20',ikinci:'#7d745f',vurgu:'#a2672c',vurgu2:'#7f4c1a',vyazi:'#ffffff'},
- {ad:'🪙 Gümüş',bg:'#0f1115',kart:'#171a20',kart2:'#111318',cizgi:'#ffffff14',yazi:'#eef0f4',ikinci:'#9aa0ac',vurgu:'#cfd8e3',vurgu2:'#9fb0c0',vyazi:'#10141b'},
- {ad:'🦇 Draco',bg:'#12111a',kart:'#1c1a28',kart2:'#15131f',cizgi:'#bd93f926',yazi:'#f2effb',ikinci:'#9187b0',vurgu:'#bd93f9',vurgu2:'#8f68d4',vyazi:'#191325'},
- {ad:'❄ Kuzey',bg:'#212832',kart:'#2b3441',kart2:'#242c37',cizgi:'#ffffff15',yazi:'#e6ebf2',ikinci:'#9aa7b8',vurgu:'#88c0d0',vurgu2:'#5f9fb5',vyazi:'#1b232e'},
- {ad:'🪸 Mercan',bg:'#160d12',kart:'#221319',kart2:'#1a0e13',cizgi:'#ffffff16',yazi:'#fbeef3',ikinci:'#b38a99',vurgu:'#ff5c7a',vurgu2:'#d13a5b',vyazi:'#25070f'},
- {ad:'🍵 Çay',bg:'#0e1512',kart:'#16211c',kart2:'#111a15',cizgi:'#ffffff15',yazi:'#edf3ee',ikinci:'#94a79a',vurgu:'#a3c96d',vurgu2:'#74a043',vyazi:'#10180d'},
- {ad:'🍮 Karamel',bg:'#120f0c',kart:'#1c1712',kart2:'#16120e',cizgi:'#ffffff14',yazi:'#f6efe4',ikinci:'#a8977f',vurgu:'#d9a24a',vurgu2:'#a8792f',vyazi:'#1a1206'},
- {ad:'🧊 Buz',bg:'#eef4fa',kart:'#ffffff',kart2:'#e1ebf5',cizgi:'#00000016',yazi:'#17293b',ikinci:'#5f7a94',vurgu:'#1479c9',vurgu2:'#0e5e9c',vyazi:'#ffffff'},
- {ad:'🔮 Mor Sis',bg:'#120f1a',kart:'#1c1830',kart2:'#151221',cizgi:'#ffffff17',yazi:'#efeaf8',ikinci:'#9c92b8',vurgu:'#a78bfa',vurgu2:'#7c5cd6',vyazi:'#17112a'},
- {ad:'🌋 Lava',bg:'#140a09',kart:'#1f100d',kart2:'#180c0a',cizgi:'#ffffff16',yazi:'#f9ebe7',ikinci:'#b28d85',vurgu:'#ff4e2e',vurgu2:'#cc3517',vyazi:'#250906'},
- {ad:'🌱 Nane',bg:'#f0faf5',kart:'#ffffff',kart2:'#e0f2ea',cizgi:'#00000014',yazi:'#123528',ikinci:'#5e8a75',vurgu:'#0fa36b',vurgu2:'#0b7d50',vyazi:'#ffffff'},
- {ad:'🏰 Şato',bg:'#0a1024',kart:'#111a3a',kart2:'#0c1330',cizgi:'#ffffff15',yazi:'#e9ecfb',ikinci:'#8d97c4',vurgu:'#f0c75e',vurgu2:'#c99b32',vyazi:'#10152e'},
- {ad:'🍑 Kayısı',bg:'#fff7ec',kart:'#ffffff',kart2:'#f7e9d4',cizgi:'#00000015',yazi:'#3d2c16',ikinci:'#93806a',vurgu:'#e8862e',vurgu2:'#c2691a',vyazi:'#ffffff'},
- {ad:'👻 Hayalet',bg:'#000000',kart:'#0d0d0d',kart2:'#070707',cizgi:'#ffffff12',yazi:'#f2f2f2',ikinci:'#8f8f8f',vurgu:'#e0e0e0',vurgu2:'#a8a8a8',vyazi:'#0a0a0a'}];
+ {ad:'💼 Yönetim Kurulu',bg:'#0b0e14',kart:'#131824',kart2:'#0e1220',cizgi:'#ffffff17',yazi:'#edf0f7',ikinci:'#8f97a8',vurgu:'#c9a25e',vurgu2:'#a37f41',vyazi:'#171003'},
+ {ad:'🔵 Gece Mavisi',bg:'#0a1220',kart:'#101c30',kart2:'#0c1626',cizgi:'#ffffff16',yazi:'#e8eef8',ikinci:'#8b9ab4',vurgu:'#5fa8e8',vurgu2:'#3b7dc0',vyazi:'#081428'},
+ {ad:'⚫ Antrasit',bg:'#101214',kart:'#171a1e',kart2:'#121417',cizgi:'#ffffff15',yazi:'#ecedef',ikinci:'#93979c',vurgu:'#d0a565',vurgu2:'#a97f42',vyazi:'#16130b'},
+ {ad:'🟢 Zümrüt Suite',bg:'#0a1310',kart:'#112018',kart2:'#0c1811',cizgi:'#ffffff16',yazi:'#e9f2ec',ikinci:'#8ba394',vurgu:'#57b877',vurgu2:'#33895a',vyazi:'#0a1d12'},
+ {ad:'🥂 Şampanya',bg:'#171310',kart:'#221c15',kart2:'#1a1510',cizgi:'#ffffff15',yazi:'#f6efe3',ikinci:'#a89982',vurgu:'#dcc078',vurgu2:'#b69a4e',vyazi:'#1c1508'},
+ {ad:'🍷 Bordo',bg:'#140a0d',kart:'#1f0f14',kart2:'#180b10',cizgi:'#ffffff16',yazi:'#f6ecef',ikinci:'#a98d95',vurgu:'#c14d6b',vurgu2:'#8f2e4b',vyazi:'#210710'},
+ {ad:'🧊 Platin',bg:'#0e1013',kart:'#171a1f',kart2:'#121418',cizgi:'#ffffff14',yazi:'#eef1f5',ikinci:'#959ca8',vurgu:'#aebfd2',vurgu2:'#7f94ab',vyazi:'#0f1420'},
+ {ad:'🌄 Fildişi',bg:'#f7f3ea',kart:'#ffffff',kart2:'#efe8d8',cizgi:'#00000016',yazi:'#2c2822',ikinci:'#7e7565',vurgu:'#8a6d3b',vurgu2:'#6a5228',vyazi:'#ffffff'},
+ {ad:'🏢 Kurumsal',bg:'#eef0f3',kart:'#ffffff',kart2:'#e3e7ec',cizgi:'#00000017',yazi:'#1f2630',ikinci:'#626c7a',vurgu:'#2f6fb0',vurgu2:'#1f548a',vyazi:'#ffffff'},
+ {ad:'🌊 Safir',bg:'#081018',kart:'#0e1a28',kart2:'#0a141f',cizgi:'#ffffff15',yazi:'#e7eef7',ikinci:'#8798ad',vurgu:'#3e7fd6',vurgu2:'#285ea8',vyazi:'#071527'},
+ {ad:'🪨 Grafit',bg:'#0c0d0f',kart:'#141519',kart2:'#0f1013',cizgi:'#ffffff14',yazi:'#eaeaec',ikinci:'#909298',vurgu:'#9aa0aa',vurgu2:'#6d747f',vyazi:'#0d0f13'},
+ {ad:'🌰 Koyu Kahve',bg:'#120e0b',kart:'#1c1611',kart2:'#161009',cizgi:'#ffffff14',yazi:'#f2ebe1',ikinci:'#a3937f',vurgu:'#b8814d',vurgu2:'#8d5e30',vyazi:'#1b1108'},
+ {ad:'🌿 Zeytin',bg:'#0f120c',kart:'#171c12',kart2:'#12160e',cizgi:'#ffffff14',yazi:'#eef1e6',ikinci:'#97a188',vurgu:'#9fb35f',vurgu2:'#72883c',vyazi:'#131808'},
+ {ad:'💎 Obsidyen',bg:'#000000',kart:'#0c0c0e',kart2:'#070709',cizgi:'#ffffff12',yazi:'#f0f0f2',ikinci:'#8d8d93',vurgu:'#c8a45c',vurgu2:'#9d7c3b',vyazi:'#0f0c05'},
+ {ad:'🏖 Kum',bg:'#faf6ef',kart:'#ffffff',kart2:'#f1e9da',cizgi:'#00000015',yazi:'#322c22',ikinci:'#857a66',vurgu:'#c2762e',vurgu2:'#9a5a1d',vyazi:'#ffffff'},
+ {ad:'⚓ Lacivert',bg:'#0b0f1c',kart:'#111828',kart2:'#0d1220',cizgi:'#ffffff16',yazi:'#e9ecf6',ikinci:'#8b93ad',vurgu:'#d4b46a',vurgu2:'#ab8a42',vyazi:'#141006'},
+ {ad:'🍂 Sonbahar',bg:'#151009',kart:'#201609',kart2:'#191107',cizgi:'#ffffff15',yazi:'#f5ecdf',ikinci:'#a6947c',vurgu:'#cf7f37',vurgu2:'#a55a20',vyazi:'#1e1105'},
+ {ad:'🌫 Koyu Füme',bg:'#121316',kart:'#1a1c20',kart2:'#141619',cizgi:'#ffffff14',yazi:'#eceef1',ikinci:'#969aa2',vurgu:'#e0b45f',vurgu2:'#b48a38',vyazi:'#171204'},
+ {ad:'🪴 Studio',bg:'#0b100e',kart:'#121a16',kart2:'#0d1411',cizgi:'#ffffff15',yazi:'#eaefec',ikinci:'#8fa096',vurgu:'#8fbf9f',vurgu2:'#5f9478',vyazi:'#0b1a12'},
+ {ad:'🕌 İstanbul Gecesi',bg:'#0d0a14',kart:'#161022',kart2:'#100b19',cizgi:'#ffffff16',yazi:'#efeaf6',ikinci:'#9d92b3',vurgu:'#d29a5b',vurgu2:'#a87436',vyazi:'#1d1207'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
  {ad:'Mono',g:"ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,monospace",b:"ui-monospace,'Cascadia Mono',Menlo,Consolas,monospace"},
- {ad:'Yuvarlak',g:"'Trebuchet MS','Segoe UI',Verdana,sans-serif",b:"'Trebuchet MS',Verdana,sans-serif"}];
+ {ad:'Yuvarlak',g:"'Trebuchet MS','Segoe UI',Verdana,sans-serif",b:"'Trebuchet MS',Verdana,sans-serif"},
+ {ad:'Palatino',g:"'Palatino Linotype',Palatino,'Book Antiqua',serif",b:"'Palatino Linotype',Palatino,serif"},
+ {ad:'Garamond',g:"'Iowan Old Style',Garamond,'Apple Garamond',serif",b:"Garamond,serif"},
+ {ad:'Times',g:"'Times New Roman',Times,serif",b:"'Times New Roman',serif"},
+ {ad:'Kara Başlık',g:"'Arial Black',Impact,'Franklin Gothic Bold',sans-serif",b:"'Arial Black',Impact,sans-serif"},
+ {ad:'Tahoma',g:"Tahoma,Geneva,'DejaVu Sans',sans-serif",b:"Tahoma,sans-serif"},
+ {ad:'Verdana',g:"Verdana,Geneva,sans-serif",b:"Verdana,sans-serif"},
+ {ad:'Daktilo',g:"'Courier New','Nimbus Mono PS',monospace",b:"'Courier New',monospace"},
+ {ad:'Futura',g:"Futura,'Avenir Next','Century Gothic','URW Gothic',sans-serif",b:"Futura,'Century Gothic',sans-serif"},
+ {ad:'Optima',g:"Optima,'URW Gothic L','Segoe UI',sans-serif",b:"Optima,serif"},
+ {ad:'Antiqua',g:"'Book Antiqua','URW Bookman','Palatino Linotype',serif",b:"'Book Antiqua',serif"},
+ {ad:'Cambria',g:"Cambria,'Caladea',Georgia,serif",b:"Cambria,serif"},
+ {ad:'Constantia',g:"Constantia,'Caladea',serif",b:"Constantia,serif"},
+ {ad:'Lucida',g:"'Lucida Sans Unicode','Lucida Grande','DejaVu Sans',sans-serif",b:"'Lucida Sans Unicode',sans-serif"},
+ {ad:'Franklin',g:"'Franklin Gothic Medium','Arial Narrow',sans-serif",b:"'Franklin Gothic Medium',sans-serif"},
+ {ad:'Rockwell',g:"Rockwell,'Roboto Slab','DejaVu Serif',serif",b:"Rockwell,serif"},
+ {ad:'El Yazısı',g:"'Segoe Print','Comic Sans MS','Comic Neue',cursive",b:"'Segoe Print','Comic Sans MS',cursive"}];
+var RENKLER=[
+ {ad:'🎨 Tema',r:null},{ad:'Beyaz',r:'#ffffff'},{ad:'Krem',r:'#f6e7c8'},{ad:'Altın',r:'#e8c877'},
+ {ad:'Yeşil',r:'#8fd6a0'},{ad:'Turkuaz',r:'#7fd8d8'},{ad:'Gök',r:'#9cc8ff'},{ad:'Lavanta',r:'#c9b8f0'},
+ {ad:'Pembe',r:'#f2a0c0'},{ad:'Turuncu',r:'#f2b077'},{ad:'Kırmızı',r:'#f29a8f'}];
 function temaUygula(i){
  var t=TEMALAR[i];if(!t)return;var s=document.documentElement.style;
  ['bg','kart','kart2','cizgi','yazi','ikinci','vurgu','vurgu2','vyazi'].forEach(function(p){s.setProperty('--'+p,t[p])});
@@ -224,11 +246,27 @@ function fontCiz(){
   b.textContent='✍ '+f.ad;b.style.fontFamily=f.g;b.onclick=function(){fontUygula(i)};d.appendChild(b);
  });
 }
+function renkUygula(i){
+ var r=(RENKLER[i]||RENKLER[0]).r;var s=document.documentElement.style;
+ if(r)s.setProperty('--yazi',r);else s.removeProperty('--yazi');
+ try{localStorage.setItem('yaziRenk',''+i)}catch(e){}
+ renkCiz();
+}
+function renkCiz(){
+ var d=$('renkcips');if(!d)return;d.innerHTML='';
+ var akt=parseInt((function(){try{return localStorage.getItem('yaziRenk')}catch(e){return null}})()||'0',10)||0;
+ RENKLER.forEach(function(o,i){
+  var b=document.createElement('button');b.className='cip'+(i===akt?' aktif':'');
+  b.textContent=o.ad;if(o.r)b.style.color=o.r;b.onclick=function(){renkUygula(i)};d.appendChild(b);
+ });
+}
 (function(){
  var ti=0;try{ti=parseInt(localStorage.getItem('tema')||'0',10)||0}catch(e){}
  temaUygula(ti);
  var fi=0;try{fi=parseInt(localStorage.getItem('yaziTipi')||'0',10)||0}catch(e){}
  fontUygula(fi);
+ var ri=0;try{ri=parseInt(localStorage.getItem('yaziRenk')||'0',10)||0}catch(e){}
+ renkUygula(ri);
 })();
 function token(){try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
 var PENDING=null;
@@ -415,6 +453,20 @@ function oynatDur(){
 function scr(u,cb){
  var s=document.createElement('script');s.src=u;s.onload=cb;s.onerror=cb;document.head.appendChild(s)
 }
+/* Erişim-öntesti: tarayıcı bu yayına (CORS/başlık) erişebilecek mi? 6 sn'de net cevap.
+   false → başlık-kilitli/CORS/403: oynatma denemesi ZAMAN-KAYBI — direkt alternatife geç. */
+function erisimTesti(u,sn){
+ return new Promise(function(coz){
+  var bitmis=false,ctl=null;
+  try{ctl=new AbortController()}catch(e){}
+  if(ctl){setTimeout(function(){if(!bitmis){bitmis=true;coz(false)}},(sn||6)*1000)}
+  try{
+   fetch(u,{mode:'cors',cache:'no-store',signal:ctl?ctl.signal:undefined}).then(function(r){
+    if(bitmis)return;bitmis=true;coz(!!r.ok)
+   }).catch(function(){if(!bitmis){bitmis=true;coz(false)}});
+  }catch(e){if(!bitmis){bitmis=true;coz(false)}}
+ });
+}
 function medyaTuru(u){
  var alt=String(u||'').toLowerCase();
  if(/dood|voe\.|supervideo|filemoon|vidsonic|veev\.|mixdrop|mdy48|md3b0|m1xdrop|miixdrop|d000d|vidply|myvidplay|playmogo|myplyvid|dooodster|ds2video|doply|vide0\.net|poophq|doods\.to|vidsonic|ntv\.cx\/embed|hdfilmcehennemi\.nl|\/embed(\?|$)/.test(alt))return 'embed';
@@ -456,6 +508,7 @@ function oynat(u,meta,zorla){
  $('yNot').style.display='none';f.style.display='none';f.src='about:blank';
  v.style.display='block';$('yCubuk').style.display='flex';
  $('yPip').style.display='inline-block';
+ var basla=function(){
  durumYaz('⏳ Bağlanıyor…');
  WSG=setTimeout(function(){
   if(!OYNADI)durumYaz('⚠ Yayın 12 sn içinde başlamadı — sunucu yavaş olabilir.',[
@@ -527,6 +580,17 @@ function oynat(u,meta,zorla){
  v.play().catch(function(){
   v.muted=true;v.play().catch(function(){});
   sesCipiGoster();
+ });
+ };
+ /* ÖN-TEST: tarayıcı erişemiyorsa (başlık-kilitli/CORS/403) 6 sn'de net-cevap */
+ erisimTesti(u,6).then(function(acik){
+  if(OYNADI)return;
+  if(acik)basla();
+  else durumYaz('🔒 Bu yayın tarayıcıda engelli (başlık-kilitli/erişim-yok).',[
+   {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
+   {etiket:'↻ Yine de dene',fn:function(){oynatDur();basla()}},
+   {etiket:'📺 VLC ile aç',fn:function(){window.location='vlc://'+u}}
+  ]);
  });
 }
 function hlsKurtar(data,u,meta){
@@ -643,19 +707,26 @@ function otoDene(alt){
  otoDeneDur();
  var adaylar=alt.filter(function(a){return !a.embed});if(!adaylar.length)return;
  var i=0,t0=0;
+ var sonVer=function(){
+  otoDeneDur();
+  durumYaz('✗ Alternatifler tarayıcıda açılmadı — 📋 Linki kopyalayıp IPTV/VLC uygulamasında deneyin (o uygulamalar başlıkları ekleyebilir).',[
+   {etiket:'↻ Bu kaynağı tekrar dene',fn:function(){if(YENIDEN)oynat(YENIDEN.u,YENIDEN.meta)}}]);
+ };
  var siradaki=function(){
   if(OYNADI)return;
-  if(i>=adaylar.length){
-   otoDeneDur();
-   durumYaz('✗ Alternatifler açılmadı — 📋 Linki kopyalayıp IPTV/VLC uygulamasında deneyin.',[
-    {etiket:'↻ Bu kaynağı tekrar dene',fn:function(){if(YENIDEN)oynat(YENIDEN.u,YENIDEN.meta)}}]);
-   return;
-  }
+  if(i>=adaylar.length){sonVer();return}
   var a=adaylar[i++];
   $('yLink').value=a.url;
-  durumYaz('⏩ ('+i+'/'+adaylar.length+') '+a.grup+' deneniyor…');
-  oynat(a.url,{ad:a.ad});
-  t0=Date.now();
+  durumYaz('🔎 ('+i+'/'+adaylar.length+') '+a.grup+' test ediliyor…');
+  erisimTesti(a.url,6).then(function(acik){
+   if(OYNADI)return;
+   if(!acik)siradaki();
+   else{
+    durumYaz('⏩ ('+i+'/'+adaylar.length+') '+a.grup+' açılıyor…');
+    oynat(a.url,{ad:a.ad});
+    t0=Date.now();
+   }
+  });
  };
  siradaki();
  ALT_SIRASI=setInterval(function(){
@@ -681,6 +752,7 @@ $('yKopyala').onclick=function(){
  else{$('yLink').select();try{document.execCommand('copy');toast('📋 Kopyalandı')}catch(e){}}
 };
 $('yDene').onclick=function(){window.open($('yLink').value,'_blank')};
+$('yVlc').onclick=function(){window.location='vlc://'+$('yLink').value;toast('📺 VLC açılmazsa: 📋 Linki kopyalayıp IPTV uygulamasında aç')};
 $('yKapat').onclick=function(){oynatDur();$('yaprak').style.display='none'};
 $('ara').oninput=ciz;
 /* ---------- modlar ---------- */
@@ -851,7 +923,7 @@ $('yEkle').onclick=function(){
   function(ok,kod){
    if(ok){
     b.disabled=false;$('ySite').value='';
-    toast('✔ Kaynak kuyruğa alındı — tarama başlatıldı; saatlik tur kesin işler');
+    toast('⚡ TARAMA ŞİMDİ başladı — kanallar ~1-2 dk içinde listelerde');
     kaynakYukle();
     tetikle(u,'⚡ Hızlı tur başladı — sonuçlar ~1-2 dk içinde listelere düşer');
    }else{
