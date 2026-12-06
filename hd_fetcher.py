@@ -120,13 +120,19 @@ def katalog(log=print, limit=400):
     etiket filtresi: yalnız Dublaj/Yerli (TR-dublaj kuralı)."""
     gor, diz_gor = set(), set()
     film_out, dizi_out = [], []
+    arka_arka_hata = 0
     for sayfa in KATALOG_SAYFA:
         if len(film_out) >= limit:
             break
         try:
             html = istek(sayfa)
+            arka_arka_hata = 0
         except Exception as e:
+            arka_arka_hata += 1
             log("   ⚠ katalog sayfası açılamadı %s: %s" % (sayfa.rsplit("/", 2)[-2][:34], e))
+            if arka_arka_hata >= 4:
+                log("   ⛔ %d yüzey üst üste engellendi — WAF kapalı; kalan yüzeyler atlanıyor" % arka_arka_hata)
+                break
             continue
         for m in LINK_RE.finditer(html):
             slug, ad, blok = m.group(1).strip("/"), temizle(m.group(2)), m.group(3) or ""
