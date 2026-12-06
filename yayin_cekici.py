@@ -235,9 +235,13 @@ def stremio_tabani(url):
 
 
 def manifest_dict_mu(d):
-    """Stremio resources: string VE dict karışık olabilir — alt-dizge bak."""
-    if isinstance(d, dict) and d.get("id") and \
-            any("stream" in str(x) for x in (d.get("resources") or [])):
+    """Stremio manifest GEÇERLİLİĞİ: id + resources/catalogs/types yeterli.
+    resources string-VE-dict karışık olabilir; 'stream' DAHİL-OLMAYABİLİR —
+    katalog/meta addon'ları (örn. Cinemeta) GEÇERLİDİR (yayın-çıkması ayrı
+    konu; onlar için neden-kutusu dürüst-cevap verir)."""
+    if not isinstance(d, dict) or not d.get("id"):
+        return None
+    if d.get("resources") or d.get("catalogs") or d.get("types"):
         return d
     return None
 
@@ -257,12 +261,15 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
     st, hd, body = fetch(opener, base + "manifest.json", timeout=timeout)
     mf = manifest_mu(body)
     if not mf:
+        if neden is not None and not neden:
+            neden[:] = ["manifest doğrudan JSON-dönmedi — proxy-zinciri "
+                        "deneniyor (yavaş olabilir)…"]
         d = fetch_json_hops(opener, base + "manifest.json", timeout, hop)
         mf = manifest_dict_mu(d) if d else None
     if not mf:
         if neden is not None:
-            neden.append("manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü "
-                         "(addon-sunucusu bot-isteklerini engelliyor ya da link ölü)")
+            neden[:] = ["manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü "
+                        "(addon-sunucusu bot-isteklerini engelliyor ya da link ölü)"]
         return []
     ad = str(mf.get("name") or "Stremio").replace('"', ' ').replace("|", ' ').strip() or "Stremio"
     try:
@@ -303,8 +310,11 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
                 return (d or {}).get("metas") or []
 
             ekle(cek(kurl))
+            if not has_stream:
+                log(f'  ℹ "{k.get("name") or k.get("id")}" — stream-yok addon: '
+                    'katalog-önizleme yeterli')
             # SAYFALAMA: skip=100..1000 — her katalogda TÜM içerik çekilir
-            for skip in range(100, 1001, 100):
+            for skip in (range(100, 1001, 100) if has_stream else ()):
                 yeni = cek(kurl + "?skip=" + str(skip))
                 if not yeni:
                     break
@@ -313,7 +323,7 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
                 if len(ms) == onceki:
                     break  # hepsi tekrarlı — sayfa bitti
             # tür bazlı ek çekim (genre opsiyonları — ilk sayfalar)
-            for g0 in geks[:12]:
+            for g0 in (geks[:12] if has_stream else ()):
                 ekle(cek(kurl + "?genre=" + quote(g0)))
             log(f'  ✓ Katalog "{k.get("name") or k.get("id")}" → {len(ms)} içerik')
         except Exception as _ke:
@@ -328,9 +338,12 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
             metalar.append((kt, mid, m.get("name") or mid or "Kanal", jener))
     if not metalar:
         if neden is not None:
-            neden.append("katalog/içerik çekilemedi (boş ya da sunucu-engeli) — 0 yayın")
+            neden[:] = ["katalog/içerik çekilemedi (boş ya da sunucu-engeli) — 0 yayın"]
         return []
     metalar = metalar[:limit]
+    if not has_stream:
+        log("  ℹ stream-resource yok — addon katalog/meta-only; HTTP-yayın-çıkmaz")
+        return []
     log(f"  → {len(metalar)} içeriğin stream adresleri çözülüyor…")
     if neden is not None and has_stream:
         neden[:] = ["%d içeriğin stream'leri çözülüyor — doğrudan-HTTP-link arıyor "
@@ -1625,17 +1638,23 @@ class Tarayici:
         # 0) Stremio eklenti manifesti
         stab = stremio_tabani(site)
         if stab:
-            kutu = []
+            kutu = ["Stremio addon'u taranıyor: %s" % stab[:60]]
             try:
                 ent = try_stremio(stab, opener, self.timeout, self.log,
                                   max_sn=self.max_sn, neden=kutu)
             except Exception:
                 ent = []
-                kutu = ["Stremio addon'una erişilemedi (ağ hatası / bot-engeli)"]
+                kutu[:] = ["Stremio addon'una erişilemedi (ağ hatası / bot-engeli)"]
             if ent:
                 return ent, "Stremio eklenti (manifest)"
             if kutu:
-                self._neden_koy(kutu[0])
+                self._neden_koy(kutu[-1])
+            if site.lower().rstrip("/").endswith(".json"):
+                # manifest-URL: HTML-site-yöntemleri (crawl) JSON'u tarayamaz —
+                # bütçeyi-yakmadan dürüst-sonuç:
+                self.log("  ✗ Stremio addon'u yayın-vermedi — manifest-URL, "
+                         "standart-site-taraması atlandı")
+                return [], "Stremio eklenti (yayın-yok)"
             self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
         # 0c) Cloudstream repo → eklenti JS'lerinden kaynak-siteler → TARAMA
         if self._derinlik == 0 and "repo.json" in site.lower():
