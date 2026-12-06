@@ -161,23 +161,46 @@ def klasik_esle(site):
     return None, None
 
 
+def _bot_hostler():
+    """bot_siteler.txt'deki TÜM kaynak hostleri (evrensel taşima için)."""
+    hs = []
+    try:
+        with open(os.path.join(ROOT, "bot_siteler.txt"), encoding="utf-8") as f:
+            for l in f:
+                l = l.strip()
+                if l and not l.startswith("#"):
+                    h = _host(l)
+                    if h:
+                        hs.append(h)
+    except Exception:
+        pass
+    return hs
+
+
 def eski_tasimalar(basarisiz):
-    """Önceki tum.m3u'dan, bu turda çekilemeyen kaynaklara ait entryleri döndürür."""
+    """Önceki tum.m3u'dan, bu turda çekilemeyen kaynaklara ait entryleri döndürür.
+    EVRENSEL KORUMA: bot_siteler'deki her kaynak-host'unun eski kanalları da
+    taşınır (json/m3u/manifest fark etmez) — başarısız kaynakta kayıp 0.
+    (Başarılı kaynakların kanalları urlset-dedup ile zaten elenir.)"""
     kosullar = [(ad, k) for ad, k in TASINABILIR if ad in basarisiz]
-    if not kosullar:
-        return []
     eski = m3u_oku("tum.m3u")
     cik = []
+    gor = set()
+    hostler = _bot_hostler()
     for e in eski:
         u = (e.get("url") or "").lower()
         g = (e.get("group") or "").lower()
-        for _ad, k in kosullar:
-            if k(u, g):
-                e2 = dict(e)
-                if not e2.get("embed") and _embed_tahmin(e2.get("url")):
-                    e2["embed"] = 1
-                cik.append(e2)
-                break
+        uh = _host(e.get("url") or "")
+        eslesme = any(k(u, g) for _ad, k in kosullar) or \
+            any(h and (uh == h or uh.endswith("." + h) or h in uh) for h in hostler)
+        if eslesme:
+            if e.get("url") in gor:
+                continue
+            gor.add(e.get("url"))
+            e2 = dict(e)
+            if not e2.get("embed") and _embed_tahmin(e2.get("url")):
+                e2["embed"] = 1
+            cik.append(e2)
     return cik
 
 
