@@ -60,13 +60,27 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .vcard small{color:var(--ikinci);font-size:.58rem;display:block;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #yAd{font-family:var(--fontb);letter-spacing:.3px}
 .kaynak,.cip,.satir .ad{font-variant-numeric:tabular-nums}
+/* ---- 62: profesyonel ana-ekran ---- */
+.kart h2::before{content:'';display:inline-block;width:3px;height:13px;background:linear-gradient(180deg,var(--vurgu),var(--vurgu2));border-radius:2px;margin-right:9px}
+.etik{font-size:.6rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--ikinci);font-weight:800;margin:12px 0 7px;display:flex;align-items:center;gap:8px}
+.etik::after{content:'';flex:1;height:1px;background:var(--cizgi)}
+.ayrac{height:1px;background:var(--cizgi);margin:0}
+.pro-rozet{margin-left:auto;font-size:.56rem;letter-spacing:1.8px;font-weight:800;color:var(--vurgu);border:1px solid color-mix(in srgb,var(--vurgu) 45%,transparent);border-radius:7px;padding:3px 8px;font-family:var(--fontm);white-space:nowrap}
+.ist{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;box-shadow:0 6px 26px color-mix(in srgb,var(--vurgu) 8%,#00000014);overflow:hidden}
+.stat{border-radius:0;border:0;border-left:1px solid var(--cizgi);box-shadow:none;padding:12px 8px 11px}
+.stat:first-child{border-left:0}
+.stat i{font-style:normal;font-size:.95rem;display:block;margin-bottom:3px}
+.stat b::after{content:'';display:block;width:26px;height:2px;background:linear-gradient(90deg,var(--vurgu),transparent);margin:5px auto 0;border-radius:2px}
+.stat span{display:block;margin-top:3px}
+footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikinci);font-size:.68rem}
+.btn:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
 </style></head><body>
-<header><div class="logo">▶</div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div></header>
+<header><div class="logo">▶</div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div><span class="pro-rozet">PRO</span></header>
 
 <div class="ist">
- <div class="stat"><b id="stTop">—</b><span>KANAL</span></div>
- <div class="stat"><b id="stKaynak">—</b><span>KAYNAK</span></div>
- <div class="stat"><b id="stTaze">—</b><span>SON TAZELEME</span></div>
+ <div class="stat"><i>📊</i><b id="stTop">—</b><span>KANAL</span></div>
+ <div class="stat"><i>📡</i><b id="stKaynak">—</b><span>KAYNAK</span></div>
+ <div class="stat"><i>🕒</i><b id="stTaze">—</b><span>SON TAZELEME</span></div>
 </div>
 <h2 class="vbaslik" id="vitCanliB" style="display:none">🔥 Popüler Canlı — dokun &amp; izle</h2>
 <div class="vitrin" id="vitCanli" style="display:none"></div>
@@ -116,11 +130,20 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <h2>📡 KAYNAKLAR &amp; TARAMA (eklediğim siteler)</h2>
  <p>Bot şunları düzenli tarayıp yayınları listelere ekler:</p>
  <div id="kaynaklar"><p class="bilgi">Yükleniyor…</p></div>
- <div class="ara" style="margin-top:12px">
-  <input id="ySite" placeholder="➕ Kaynak: site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk" autocomplete="off" style="flex:1">
+ <div class="etik" style="margin-top:12px">🔗 Bağlantı ekle — site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk</div>
+ <div class="ara" style="margin-top:0">
+  <input id="ySite" placeholder="➕ Kaynak linkini yapıştır…" autocomplete="off" style="flex:1">
   <button class="btn" id="yEkle" style="width:auto;padding:0 16px">Ekle</button>
  </div>
- <div class="dl">
+ <div class="ayrac" style="margin:14px 0 0"></div>
+ <div class="etik" style="margin-top:12px">📁 Dosyadan ekle — telefonundan seç, içindeki yayınlar çekilir</div>
+ <div class="dl" style="margin-top:0">
+  <button class="btn btn2" id="yDosyaBtn">📦 APK / ZIP dosyası seç</button>
+  <button class="btn btn2" id="yDosyaBtn2">📄 M3U / JSON dosyası seç</button>
+  <input type="file" id="yDosya" accept=".apk,.zip,.m3u,.m3u8,.json" style="display:none">
+ </div>
+ <p class="bilgi" id="dosyaDurum" style="display:none"></p>
+ <div class="dl" style="margin-top:10px">
   <button class="btn btn2" id="tazele">⚡ Şimdi Tazele (GitHub botu)</button>
   <span class="bilgi" id="runDurum" style="align-self:center"></span>
  </div>
@@ -158,6 +181,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 <h2 id="kaynakBaslik" style="display:none;max-width:860px;margin:18px auto 10px;font-size:1.05rem;text-align:center"></h2>
 <div class="izge" id="izge" style="max-width:860px"></div>
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
+<footer class="alt">Yayın Çekici Web · GitHub Pages altyapısı · kanallar botla otomatik tazelenir</footer>
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
  <p id="yOzet" class="bilgi" style="display:none;text-align:left;max-height:7em;overflow:auto;line-height:1.45"></p>
@@ -1013,12 +1037,14 @@ function ghYaz(yol,yeniMetin,msj,cb){
    fetch(apiU+'?ref=main&t='+Date.now(),{headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'}})
    .then(function(r){
     if(r.status===401||r.status===403){var e=new Error('yetki');e.kod=r.status;throw e}
+    if(r.status===404)return null; /* YENİ dosya: sha-siz oluştur */
     return r.json()})
    .then(function(f){
-    if(!f||!f.sha)throw new Error('sha yok');
+    var govde={message:msj,content:bayt64(yeniMetin),branch:'main'};
+    if(f&&f.sha)govde.sha=f.sha;
     return fetch(apiU,{method:'PUT',
      headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
-     body:JSON.stringify({message:msj,content:bayt64(yeniMetin),sha:f.sha,branch:'main'})});
+     body:JSON.stringify(govde)});
    })
    .then(function(r){cb(r.status===200||r.status===201,r.status)})
    .catch(function(e){
@@ -1121,6 +1147,122 @@ $('yEkle').onclick=function(){
    }
   });
 };
+/* ---- 62 DOSYA-EKLE: cihazdan APK/ZIP/M3U/JSON seç → içindeki yayınları çek ---- */
+$('yDosyaBtn').onclick=function(){$('yDosya').click()};
+$('yDosyaBtn2').onclick=function(){$('yDosya').click()};
+$('yDosya').onchange=function(){if(this.files&&this.files[0])dosyaEkle(this.files[0]);this.value=''};
+function dosyaDurum(m){var el=$('dosyaDurum');if(!el)return;el.textContent=m||'';el.style.display=m?'block':'none'}
+function dosyaAdi(u){try{var p=u.split('?')[0].split('/');return decodeURIComponent(p.pop()).slice(0,44)||'Yayın'}catch(e){return 'Yayın'}}
+function zipOku(u8){
+ return new Promise(function(coz){
+  try{
+   var len=u8.length,i,son=-1,s=Math.max(0,len-66000);
+   for(i=len-22;i>=s;i--){if(u8[i]===80&&u8[i+1]===75&&u8[i+2]===5&&u8[i+3]===6){son=i;break}}
+   if(son<0){coz(null);return}
+   var dv=new DataView(u8.buffer,u8.byteOffset,u8.byteLength);
+   var adet=dv.getUint16(son+10,true),cd=dv.getUint32(son+16,true);
+   if(adet===65535||cd===4294967295){coz({zip64:true,girdiler:[]});return}
+   var liste=[],p=cd;
+   for(var k=0;k<adet&&p+46<=son;k++){
+    if(dv.getUint32(p,true)!==33639248)break;
+    var adUz=dv.getUint16(p+28,true),ekUz=dv.getUint16(p+30,true),acUz=dv.getUint16(p+32,true);
+    liste.push({ad:new TextDecoder().decode(u8.subarray(p+46,p+46+adUz)),yontem:dv.getUint16(p+10,true),cboy:dv.getUint32(p+20,true),uboy:dv.getUint32(p+24,true),lho:dv.getUint32(p+42,true)});
+    p+=46+adUz+ekUz+acUz;
+   }
+   coz({girdiler:liste});
+  }catch(e){coz(null)}
+ });
+}
+function zipAc(u8,g){
+ var dv=new DataView(u8.buffer,u8.byteOffset,u8.byteLength);
+ var nUz=dv.getUint16(g.lho+26,true),eUz=dv.getUint16(g.lho+28,true);
+ var bas=g.lho+30+nUz+eUz;
+ var parca=u8.subarray(bas,bas+g.cboy);
+ if(g.yontem===0)return Promise.resolve(parca);
+ if(g.yontem!==8)return Promise.reject(new Error('desteklenmeyen-sikistirma'));
+ if(typeof DecompressionStream==='undefined')return Promise.reject(new Error('tarayici-desteklemiyor'));
+ return new Response(new Blob([parca]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer().then(function(b){return new Uint8Array(b)});
+}
+function metinKanallar(metin,grup){
+ var out=[],gor={};
+ function it(k){if(k&&k.url&&!gor[k.url]){gor[k.url]=1;out.push(k)}}
+ var satirlar=metin.split(/\r?\n/),ad='',gr='';
+ for(var i=0;i<satirlar.length;i++){
+  var s=satirlar[i];
+  if(s.charAt(0)==='#'){
+   if(s.indexOf('#EXTINF')===0){
+    var mg=s.match(/group-title="([^"]*)"/);gr=mg?mg[1]:'';
+    ad=s.slice(s.lastIndexOf(',')+1).trim();
+   }
+   continue;
+  }
+  var u=s.trim();
+  if(u.indexOf('http')===0)it({ad:ad||dosyaAdi(u),grup:gr?grup+' | '+gr:grup,url:u});
+  ad='';gr='';
+ }
+ try{
+  var d=JSON.parse(metin);
+  var diziler=Array.isArray(d)?[d]:[d.channels,d.items,d.data,d.result,d.live,d.movies,d.series];
+  diziler.forEach(function(x){if(!Array.isArray(x))return;x.forEach(function(o){
+   if(o&&typeof o==='object'){var uu=o.url||o.src||o.link||o.stream||o.stream_url||'';
+    if(typeof uu==='string'&&uu.indexOf('http')===0)it({ad:String(o.name||o.title||o.display_name||'Yayın'),grup:grup,url:uu})}})});
+ }catch(e){}
+ if(!out.length){
+  var rx=/https?:\/\/[^\s"'<>\\]+/g,m2;
+  while((m2=rx.exec(metin))){var u3=m2[0];
+   if(/\.(m3u8|mp4|ts)(\?|$)/.test(u3))it({ad:dosyaAdi(u3),grup:grup,url:u3})}
+ }
+ return out;
+}
+function dosyaEkle(f){
+ var ad=(f.name||'').toLowerCase();
+ var stem=(f.name||'Dosya').replace(/\.[^.]*$/,'').replace(/[<>"&|]/g,'').slice(0,38)||'Dosya';
+ var tur=(/\.apk$|\.zip$/.test(ad))?'apk':(/\.m3u8?$/.test(ad))?'m3u':(/\.json$/.test(ad))?'json':null;
+ if(!tur){toast('⚠ APK / ZIP / M3U / M3U8 / JSON dosyası seç');return}
+ if(f.size>120*1024*1024){toast('⚠ Dosya çok büyük (en fazla 120 MB)');return}
+ var grup=(tur==='apk'?'APK | ':'Dosya | ')+stem;
+ dosyaDurum('📖 '+f.name+' ('+(f.size/1048576).toFixed(1)+' MB) okunuyor…');
+ f.arrayBuffer().then(function(buf){
+  var u8=new Uint8Array(buf),zincir;
+  if(tur==='apk'){
+   zincir=zipOku(u8).then(function(z){
+    if(!z)throw new Error('zip-okunamadi');
+    if(z.zip64)throw new Error('zip64');
+    var secilen=z.girdiler.filter(function(g){
+     var n=g.ad.toLowerCase();
+     var yerel=n.indexOf('assets/')>-1||n.indexOf('res/raw')>-1;
+     var uz=/\.(m3u|m3u8|json|txt|cfg|xml)$/.test(n);
+     return yerel&&uz&&g.uboy>0&&g.uboy<3145728;
+    }).slice(0,40);
+    dosyaDurum('📦 '+z.girdiler.length+' paket-dosyası — '+secilen.length+' aday taranıyor…');
+    return Promise.all(secilen.map(function(g){return zipAc(u8,g).then(function(b){return metinKanallar(new TextDecoder().decode(b),grup)}).catch(function(){return []})}));
+   });
+  }else{
+   zincir=Promise.resolve([metinKanallar(new TextDecoder().decode(u8),grup)]);
+  }
+  zincir.then(function(listeler){
+   var gor={},kan=[];
+   listeler.forEach(function(l){l.forEach(function(k){if(k.url&&!gor[k.url]){gor[k.url]=1;kan.push(k)}})});
+   if(!kan.length){dosyaDurum('');toast('⚠ Dosya içinde yayın-listesi bulunamadı (gizli/şifreli olabilir)');return}
+   dosyaDurum('✔ '+kan.length+' yayın bulundu — kuyruğa yazılıyor…');
+   var govde=JSON.stringify({tur:'dosya',dosya:f.name,kanallar:kan.slice(0,5000),zaman:new Date().toISOString()});
+   ghYaz('istekler/istek-'+Date.now()+'.json',govde,'istek: dosya '+f.name,function(ok,kod){
+    dosyaDurum(ok?('✔ '+kan.length+' yayın bulundu — bot ~1-2 dk içinde listelere ekler'):'');
+    if(ok){toast('📁 '+kan.length+' yayın eklendi — bot ~1-2 dk içinde işler');tetikle('','⚡ Dosya-turu başladı — kanallar ~1-2 dk içinde listelerde')}
+    else if(kod===-1)toast('📴 Dosya-istek cihazda kaydedildi — bağlantı gelince yollanır');
+    else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
+    else if(kod===403)toast('✗ Yetki yok — anahtarda ☑repo izni gerekli');
+    else if(kod!==0&&kod!==-1)toast('✗ Kaydedilemedi (HTTP '+kod+')');
+   });
+  }).catch(function(e){
+   dosyaDurum('');
+   var m=String(e&&e.message||e);
+   if(m.indexOf('zip64')>-1)toast('⚠ APK ZIP64 yapısında — cihazında çıkarıp içindeki m3u linkini ekle');
+   else if(m.indexOf('desteklemiyor')>-1)toast('⚠ Tarayıcı desteklemiyor — Chrome güncelle');
+   else toast('✗ Dosya okunamadı — bozuk ya-da şifreli olabilir');
+  });
+ });
+}
 $('tazele').onclick=function(){tetikle('','⚡ Tazeleme turu başladı — ~1-2 dk içinde listeler güncellenir')};
 function runDurum(){
  var tk=token();if(!tk)return;
