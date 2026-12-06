@@ -111,7 +111,17 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
  <p id="yOzet" class="bilgi" style="display:none;text-align:left;max-height:7em;overflow:auto;line-height:1.45"></p>
- <video id="yPlayer" controls playsinline style="display:none"></video>
+ <video id="yPlayer" controls playsinline style="display:none;width:100%"></video>
+ <div id="yCubuk" style="display:none;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 2px">
+  <span id="yCanliEtiket" style="display:none;color:#e5533c;font-weight:800;font-size:.7rem">● CANLI</span>
+  <select id="yKalite" style="display:none;background:var(--kart2);color:#e8d5b0;border:1px solid var(--cizgi);border-radius:8px;padding:5px 8px;font-size:.7rem"></select>
+  <select id="yHiz" style="display:none;background:var(--kart2);color:#e8d5b0;border:1px solid var(--cizgi);border-radius:8px;padding:5px 8px;font-size:.7rem">
+   <option value="1">Hız: 1×</option><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+  </select>
+  <button class="btn kucuk btn2" id="yCanli" style="display:none;padding:5px 10px;font-size:.7rem">⇥ Canlıya dön</button>
+  <button class="btn kucuk btn2" id="yPip" style="display:none;padding:5px 10px;font-size:.7rem">🖼 PiP</button>
+ </div>
+ <div id="yDurum" style="display:none;margin:4px 0 6px;font-size:.78rem;color:#e8d5b0;align-items:center;gap:8px;flex-wrap:wrap"></div>
  <iframe id="yFrame" style="display:none;border:0;height:48vh" allow="autoplay; fullscreen; encrypted-media" referrerpolicy="no-referrer"></iframe>
  <p class="bilgi" id="yNot" style="display:none;text-align:left">ℹ Gömülü sunucu oynamıyorsa (bazıları sayfa içine girmeyi engeller) <b>Tarayıcıda aç</b> butonunu kullan.</p>
  <div id="ySunucular" style="display:none;flex-wrap:wrap;gap:6px;margin-bottom:10px"></div>
@@ -248,9 +258,19 @@ var SECMELI=null;
 /* ---------- medya player (tüm formatlar) ---------- */
 var HL=null,DASH=null;
 function oynatDur(){
+ if(WSG){try{clearTimeout(WSG)}catch(e){}WSG=null}
+ OYNADI=false;HL_RETRY_A=0;HL_MEDIA_A=0;YENIDEN=null;
  try{var v=$('yPlayer');v.pause();v.removeAttribute('src');v.load()}catch(e){}
  $('yFrame').src='about:blank';
  if(HL){try{HL.destroy()}catch(e){}HL=null}
+ if(DASH){try{DASH.reset()}catch(e){}DASH=null}
+ $('yCubuk').style.display='none';
+ $('yDurum').style.display='none';
+ $('yKalite').style.display='none';$('yKalite').innerHTML='';
+ $('yHiz').style.display='none';$('yHiz').value='1';
+ try{$('yPlayer').playbackRate=1}catch(e){}
+ $('yCanliEtiket').style.display='none';$('yCanli').style.display='none';
+ $('yPip').style.display='none';
 }
 function scr(u,cb){
  var s=document.createElement('script');s.src=u;s.onload=cb;s.onerror=cb;document.head.appendChild(s)
@@ -262,33 +282,140 @@ function medyaTuru(u){
  if(/\.m3u8(\?|$)/.test(alt)||alt.indexOf('m3u8')>-1||/\/manifest(\?|$)/.test(alt))return 'hls';
  return 'dosya'
 }
-function oynat(u){
- oynatDur();
- var v=$('yPlayer'),f=$('yFrame'),tur=medyaTuru(u);
+/* ---------- SAĞLAM PLAYER: durum + kurtarma + kalite + PiP ---------- */
+var WSG=null,OYNADI=false,HL_RETRY_A=0,HL_MEDIA_A=0,YENIDEN=null,CANLI_MI=false;
+function durumYaz(t,btnler){
+ var d=$('yDurum');d.textContent='';d.style.display='flex';
+ var s=document.createElement('span');s.textContent=t;d.appendChild(s);
+ var liste=Array.isArray(btnler)?btnler:(btnler?[btnler]:[]);
+ liste.forEach(function(btn){
+  var b=document.createElement('button');b.className='btn kucuk';b.style.padding='4px 10px';
+  b.style.fontSize='.7rem';b.textContent=btn.etiket;b.onclick=btn.fn;d.appendChild(b);
+ });
+}
+function hlsKaliteKur(){
+ var s=$('yKalite');
+ if(!HL||!HL.levels||HL.levels.length<2){s.style.display='none';return}
+ var op=document.createElement('option');op.value='-1';op.textContent='Kalite: Otomatik';
+ s.innerHTML='';s.appendChild(op);
+ var sv=[-1];HL.levels.map(function(l,i){return{i:i,h:l.height||0,br:l.bitrate||0}})
+  .sort(function(a,b){return b.h-a.h||b.br-a.br}).forEach(function(x){
+   var o=document.createElement('option');o.value=x.i;
+   o.textContent=(x.h?x.h+'p':'Seviye '+x.i);s.appendChild(o);sv.push(x.i);
+  });
+ s.onchange=function(){try{HL.currentLevel=parseInt(s.value,10)}catch(e){}};
+ s.style.display='inline-block';
+ if(HL.autoLevelEnabled){s.value='-1'}
+}
+function oynat(u,meta,zorla){
+ oynatDur();YENIDEN={u:u,meta:meta};
+ var v=$('yPlayer'),f=$('yFrame'),tur=zorla||medyaTuru(u);
  if(tur==='embed'){
   v.style.display='none';f.style.display='block';f.src=u;$('yNot').style.display='block';return
  }
- $('yNot').style.display='none';f.style.display='none';f.src='about:blank';v.style.display='block';
+ $('yNot').style.display='none';f.style.display='none';f.src='about:blank';
+ v.style.display='block';$('yCubuk').style.display='flex';
+ $('yPip').style.display='inline-block';
+ durumYaz('⏳ Bağlanıyor…');
+ WSG=setTimeout(function(){
+  if(!OYNADI)durumYaz('⚠ Yayın 12 sn içinde başlamadı — sunucu yavaş olabilir.',[
+   {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
+   {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
+  ]);
+ },12000);
+ var oynadiKur=function(){
+  OYNADI=true;if(WSG){try{clearTimeout(WSG)}catch(e){}WSG=null}
+  $('yDurum').style.display='none';
+ };
+ v.addEventListener('playing',oynadiKur,{once:true});
+ var pipKur=function(){
+  $('yPip').onclick=function(){
+   if(document.pictureInPictureElement){document.exitPictureInPicture().catch(function(){})}
+   else if(v.requestPictureInPicture){v.requestPictureInPicture().catch(function(){})}
+  };
+ };
  if(tur==='dash'){
-  if(window.dashjs){DASH=dashjs.MediaPlayer().create();DASH.initialize(v,u)}
+  if(window.dashjs){DASH=dashjs.MediaPlayer().create();DASH.initialize(v,u);pipKur()}
   else scr('https://cdn.jsdelivr.net/npm/dashjs@4.7.4/dist/dashjs.min.js',function(){
-   if(window.dashjs){DASH=dashjs.MediaPlayer().create();DASH.initialize(v,u)}else{v.src=u}
+   if(window.dashjs){DASH=dashjs.MediaPlayer().create();DASH.initialize(v,u);pipKur()}else{v.src=u}
   });
   return
  }
  if(tur==='hls'){
-  if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=u;v.play().catch(function(){}) ;return}
+  if(v.canPlayType('application/vnd.apple.mpegurl')){
+   v.src=u;pipKur();$('yHiz').style.display='none';v.play().catch(function(){
+    v.muted=true;v.play().catch(function(){});
+    toast('🔇 Ses tarayıcı tarafından engellendi — 🔊 butonuyla aç');
+   });return
+  }
   scr('https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js',function(){
-   if(window.Hls&&Hls.isSupported()){HL=new Hls({maxBufferLength:20});HL.loadSource(u);HL.attachMedia(v);v.play().catch(function(){})}
-   else{v.src=u}
+   if(!window.Hls||!Hls.isSupported()){v.src=u;pipKur();v.play().catch(function(){});return}
+   HL=new Hls({enableWorker:true,lowLatencyMode:false,maxBufferLength:30,
+    backBufferLength:90,liveSyncDurationCount:3,
+    manifestLoadingTimeOut:15000,manifestLoadingMaxRetry:3,
+    levelLoadingMaxRetry:6,fragLoadingMaxRetry:8});
+   HL.loadSource(u);HL.attachMedia(v);pipKur();
+   HL.on(Hls.Events.MANIFEST_PARSED,function(){hlsKaliteKur();
+    v.play().catch(function(){v.muted=true;v.play().catch(function(){});
+     toast('🔇 Ses engellendi — 🔊 butonuyla aç')})});
+   HL.on(Hls.Events.LEVEL_LOADED,function(_,d){
+    CANLI_MI=!!(d&&d.details&&d.details.live);
+    $('yCanliEtiket').style.display=CANLI_MI?'inline-block':'none';
+    $('yCanli').style.display=CANLI_MI?'inline-block':'none';
+    $('yHiz').style.display=CANLI_MI?'none':'inline-block';
+   });
+   HL.on(Hls.Events.LEVEL_SWITCHED,function(_,d){
+    var s=$('yKalite');
+    if(s.style.display!=='none'&&s.value==='-1'&&HL.levels[d.level]&&HL.levels[d.level].height)
+     s.options[0].textContent='Kalite: Otomatik ('+HL.levels[d.level].height+'p)';
+   });
+   HL.on(Hls.Events.ERROR,function(_,data){hlsKurtar(data,u,meta)});
   });
   return
  }
- v.src=u;
- var yeniden=function(){if(!HL&&window.Hls&&Hls.isSupported()){HL=new Hls();HL.loadSource(u);HL.attachMedia(v)}};
- v.onerror=yeniden;
- v.play().catch(function(){scr('https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js',yeniden)})
+ /* dosya (mp4/mkv/düz video) */
+ $('yHiz').style.display='inline-block';
+ v.src=u;pipKur();
+ v.onerror=function(){
+  durumYaz('⚠ Bu format tarayıcıda açılamadı.',[
+   {etiket:'↻ HLS ile dene',fn:function(){oynat(u,meta,'hls')}},
+   {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
+  ]);
+ };
+ v.play().catch(function(){
+  v.muted=true;v.play().catch(function(){});
+  toast('🔇 Ses engellendi — 🔊 butonuyla aç');
+ });
 }
+function hlsKurtar(data,u,meta){
+ if(!HL||!data.fatal)return;
+ if(data.type===Hls.ErrorTypes.NETWORK_ERROR&&HL_RETRY_A<4){
+  HL_RETRY_A++;
+  durumYaz('🌐 Ağ hatası — yeniden bağlanıyor ('+HL_RETRY_A+'/4)…');
+  setTimeout(function(){
+   if(!HL)return;
+   try{HL.startLoad()}catch(e){oynat(u,meta)}
+  },Math.min(1000*Math.pow(2,HL_RETRY_A-1),8000));
+  return
+ }
+ if(data.type===Hls.ErrorTypes.MEDIA_ERROR&&HL_MEDIA_A<2){
+  HL_MEDIA_A++;durumYaz('🛠 Medya hatası — kurtarılıyor ('+HL_MEDIA_A+'/2)…');
+  try{HL.recoverMediaError()}catch(e){oynat(u,meta)}
+  return
+ }
+ if(HL_RETRY_A+HL_MEDIA_A<6){oynat(u,meta);return}
+ durumYaz('✗ Yayın açılamadı (sunucu yanıt vermiyor).',[
+  {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
+  {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
+ ]);
+}
+$('yCanli').onclick=function(){
+ try{
+  if(HL&&HL.liveSyncPosition!=null){$('yPlayer').currentTime=HL.liveSyncPosition}
+  else{var v=$('yPlayer');if(v.seekable.length)v.currentTime=v.seekable.end(v.seekable.length-1)}
+ }catch(e){}
+};
+$('yHiz').onchange=function(){try{$('yPlayer').playbackRate=parseFloat($('yHiz').value)||1}catch(e){}};
 function sunucuCiz(k){
  var sb=$('ySunucular'),sun=k.sunucular||[];
  if(sun.length>0){
