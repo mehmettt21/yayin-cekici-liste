@@ -9,3 +9,4 @@ https://beyazelma78.com/
 https://www.hdfilmcehennemi.nl
 https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json
 https://repo.bigbullapp.com/nuvio/manifest.json
+https://nuvio-sports-live.onrender.com/%7B%22lang%22%3A%22tr%22%2C%22source%22%3A%22all%22%2C%22timezone%22%3A%22Europe%2FIstanbul%22%7D/manifest.json
