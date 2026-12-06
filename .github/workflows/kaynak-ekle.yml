@@ -22,11 +22,11 @@ permissions:
   contents: write
 
 # Aynı grupta bekleyen/sürüyen eski tur, yeni tur başlarken İPTAL edilir:
-# kuyruk tıkanmasını (eski kodlu cron run'ının 20+ dk beklemesi) engeller.
-# İptal edilen turun veri kaybı olmaz: publish if:always() + taşima korumasi.
+# SIRALI: tur birbirini iptal ETMEZ (istek-kuyruğu dosyaları repoda beklediği
+# için ekleme/silme istekleri asla kaybolmaz; sıradaki tur hepsini işler).
 concurrency:
   group: tarama
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   tazele:
