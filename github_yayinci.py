@@ -148,9 +148,36 @@ def _xtream_dosyalari():
     return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login}
 
 
+BILINEN_HOST = [("ntv.cx", "ntv.cx"),
+                ("freedomx", "freedomx.alwaysdata.net"),
+                ("beyazelma", "beyazelma78.com"),
+                ("92.5.19.59", "92.5.19.59"),
+                ("elfhosted", "tvvoo"),
+                ("tvvoo", "tvvoo"),
+                ("hdfilmcehennemi", "hdfilmcehennemi.nl"),
+                ("geil", "geil.to")]
+BILINEN_GRUP = [("geil", "geil.to"), ("tvvoo", "tvvoo"),
+                ("ntv.cx", "ntv.cx"), ("beyazelma", "beyazelma78.com"),
+                ("elfhosted", "tvvoo"), ("hdfilmcehennemi", "hdfilmcehennemi.nl")]
+
+
+def _bilinen_kaynak(u, h, grup):
+    """URL host + grup adından kanonik site adı (arayüz sayacı bununla eşleşir)."""
+    gl = (grup or "").lower()
+    for ana, ad in BILINEN_HOST:
+        if ana in (h or ""):
+            return ad
+    for ana, ad in BILINEN_GRUP:
+        if gl.startswith(ana) or ("| " + ana) in gl:
+            return ad
+    if gl.startswith("tr ") or gl.startswith("tr |") or gl == "tr":
+        return "freedomx.alwaysdata.net"
+    return h or gl.split(" | ")[0] or "bilinmeyen"
+
+
 def _kaynak_durumu():
     """Her kaynağın kaç yayın indirdiğini çıktılardan sayar.
-    Sıra: açık kaynak alanı → grup öneki → URL hostname eşleşmesi."""
+    Sıra: açık kaynak alanı → bilinen host → bilinen grup → hostname/grup."""
     from urllib.parse import urlparse
 
     def hostname(u):
@@ -170,13 +197,7 @@ def _kaynak_durumu():
         for k in ks:
             u = str(k.get("url") or "")
             h = hostname(u)
-            src = k.get("kaynak")
-            if not src:
-                gr = (k.get("grup") or "").split(" | ")[0].strip()
-                if gr and "tr |" not in gr.lower()[:4] and gr.lower() != "tr":
-                    src = gr
-                else:
-                    src = h or "bilinmeyen"
+            src = k.get("kaynak") or _bilinen_kaynak(u, h, k.get("grup"))
             say[src] = say.get(src, 0) + 1
     return {"guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S"),
             "kaynaklar": [{"site": s, "kanal": n}
