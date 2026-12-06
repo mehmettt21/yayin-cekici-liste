@@ -291,8 +291,8 @@ def try_stremio(base, opener, timeout, log, limit=1200):
             return (d or {}).get("metas") or []
 
         ekle(cek(kurl))
-        # SAYFALAMA: skip=100..600 — her katalogda TÜM içerik çekilir
-        for skip in range(100, 601, 100):
+        # SAYFALAMA: skip=100..1000 — her katalogda TÜM içerik çekilir
+        for skip in range(100, 1001, 100):
             yeni = cek(kurl + "?skip=" + str(skip))
             if not yeni:
                 break
