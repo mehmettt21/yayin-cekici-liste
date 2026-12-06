@@ -4645,73 +4645,73 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642316_&extensi
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extension=ts
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
-#EXTINF:-1 tvg-id="Atlanta Falcons vs Detroit Lions" tvg-name="Atlanta Falcons vs Detroit Lions" tvg-logo="" group-title="Nuvio Sports Live | Amerikan Futbolu",Atlanta Falcons vs Detroit Lions
+#EXTINF:-1 tvg-id="Atlanta Falcons vs Detroit Lions" tvg-name="Atlanta Falcons vs Detroit Lions" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Amerikan Futbolu",Atlanta Falcons vs Detroit Lions
 https://embed.sportsbite.org/selfhost/play/s-30694de804e9fbf781c3
-#EXTINF:-1 tvg-id="Chicago Bears vs Jacksonville Jaguars" tvg-name="Chicago Bears vs Jacksonville Jaguars" tvg-logo="" group-title="Nuvio Sports Live | Amerikan Futbolu",Chicago Bears vs Jacksonville Jaguars
+#EXTINF:-1 tvg-id="Chicago Bears vs Jacksonville Jaguars" tvg-name="Chicago Bears vs Jacksonville Jaguars" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Amerikan Futbolu",Chicago Bears vs Jacksonville Jaguars
 https://anthology-live.duckdns.org/live/ssportplus.m3u8?username=anthology&password=falsisdevwashere
-#EXTINF:-1 tvg-id="Cleveland Browns vs Cincinnati Bengals" tvg-name="Cleveland Browns vs Cincinnati Bengals" tvg-logo="" group-title="Nuvio Sports Live | Amerikan Futbolu",Cleveland Browns vs Cincinnati Bengals
+#EXTINF:-1 tvg-id="Cleveland Browns vs Cincinnati Bengals" tvg-name="Cleveland Browns vs Cincinnati Bengals" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Amerikan Futbolu",Cleveland Browns vs Cincinnati Bengals
 https://embed.sportsbite.org/selfhost/play/s-6a65de883e1f0f15904b
-#EXTINF:-1 tvg-id="Getafe vs Valencia" tvg-name="Getafe vs Valencia" tvg-logo="" group-title="Nuvio Sports Live | Futbol",Getafe vs Valencia
+#EXTINF:-1 tvg-id="Getafe vs Valencia" tvg-name="Getafe vs Valencia" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Futbol",Getafe vs Valencia
 https://css.d6e1ess9e06542.help//ss/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Juventus vs Udinese" tvg-name="Juventus vs Udinese" tvg-logo="" group-title="Nuvio Sports Live | Futbol",Juventus vs Udinese
+#EXTINF:-1 tvg-id="Juventus vs Udinese" tvg-name="Juventus vs Udinese" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Futbol",Juventus vs Udinese
 https://css.d6e1ess9e06542.help//ss2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TRT Spor HD" tvg-name="TRT Spor HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TRT Spor HD
+#EXTINF:-1 tvg-id="TRT Spor HD" tvg-name="TRT Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",TRT Spor HD
 https://anthology-live.duckdns.org/live/trtspor.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="TRT Spor Yıldız HD" tvg-name="TRT Spor Yıldız HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TRT Spor Yıldız HD
+#EXTINF:-1 tvg-id="TRT Spor Yıldız HD" tvg-name="TRT Spor Yıldız HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",TRT Spor Yıldız HD
 https://anthology-live.duckdns.org/live/trtsporyildiz.m3u8?username=anthology&password=falsisdevwashere&source=backup
-#EXTINF:-1 tvg-id="A Spor HD" tvg-name="A Spor HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",A Spor HD
+#EXTINF:-1 tvg-id="A Spor HD" tvg-name="A Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",A Spor HD
 https://anthology-live.duckdns.org/live/aspor.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="HT Spor HD" tvg-name="HT Spor HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",HT Spor HD
+#EXTINF:-1 tvg-id="HT Spor HD" tvg-name="HT Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",HT Spor HD
 https://anthology-live.duckdns.org/live/htspor.m3u8?username=anthology&password=falsisdevwashere&source=kool7
-#EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TV8.5 HD
+#EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",TV8.5 HD
 https://anthology-live.duckdns.org/live/85tr.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="FB TV HD" tvg-name="FB TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",FB TV HD
+#EXTINF:-1 tvg-id="FB TV HD" tvg-name="FB TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",FB TV HD
 https://anthology-live.duckdns.org/live/fbtv.m3u8?username=anthology&password=falsisdevwashere&source=kool7
-#EXTINF:-1 tvg-id="Sports TV HD" tvg-name="Sports TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Sports TV HD
+#EXTINF:-1 tvg-id="Sports TV HD" tvg-name="Sports TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Sports TV HD
 https://anthology-live.duckdns.org/live/sportstv.m3u8?username=anthology&password=falsisdevwashere&source=kool1
-#EXTINF:-1 tvg-id="CBC Sport HD" tvg-name="CBC Sport HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",CBC Sport HD
+#EXTINF:-1 tvg-id="CBC Sport HD" tvg-name="CBC Sport HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",CBC Sport HD
 https://anthology-live.duckdns.org/live/cbcsport.m3u8?username=anthology&password=falsisdevwashere&source=direct
-#EXTINF:-1 tvg-id="iDMAN Tv HD" tvg-name="iDMAN Tv HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",iDMAN Tv HD
+#EXTINF:-1 tvg-id="iDMAN Tv HD" tvg-name="iDMAN Tv HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",iDMAN Tv HD
 https://anthology-live.duckdns.org/live/idmantv.m3u8?username=anthology&password=falsisdevwashere&source=direct
-#EXTINF:-1 tvg-id="TJK TV HD" tvg-name="TJK TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",TJK TV HD
+#EXTINF:-1 tvg-id="TJK TV HD" tvg-name="TJK TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",TJK TV HD
 http://tjktv.ercdn.net/tjktv.m3u8
-#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",NBA TV HD
+#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",NBA TV HD
 https://anthology-live.duckdns.org/live/nbatv.m3u8?username=anthology&password=falsisdevwashere&source=direct
-#EXTINF:-1 tvg-id="BeIN Sports 1 HD" tvg-name="BeIN Sports 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 1 HD
+#EXTINF:-1 tvg-id="BeIN Sports 1 HD" tvg-name="BeIN Sports 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports 1 HD
 https://anthology-live.duckdns.org/live/beinsports1.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="BeIN Sports 2 HD" tvg-name="BeIN Sports 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 2 HD
+#EXTINF:-1 tvg-id="BeIN Sports 2 HD" tvg-name="BeIN Sports 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports 2 HD
 https://anthology-live.duckdns.org/live/beinsports2.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="BeIN Sports 3 HD" tvg-name="BeIN Sports 3 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 3 HD
+#EXTINF:-1 tvg-id="BeIN Sports 3 HD" tvg-name="BeIN Sports 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports 3 HD
 https://anthology-live.duckdns.org/live/beinsports3.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="BeIN Sports 4 HD" tvg-name="BeIN Sports 4 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 4 HD
+#EXTINF:-1 tvg-id="BeIN Sports 4 HD" tvg-name="BeIN Sports 4 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports 4 HD
 https://anthology-live.duckdns.org/live/beinsports4.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="BeIN Sports 5 HD" tvg-name="BeIN Sports 5 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports 5 HD
+#EXTINF:-1 tvg-id="BeIN Sports 5 HD" tvg-name="BeIN Sports 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports 5 HD
 https://anthology-live.duckdns.org/live/beinsports5.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="BeIN Sports Max 1 HD" tvg-name="BeIN Sports Max 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports Max 1 HD
+#EXTINF:-1 tvg-id="BeIN Sports Max 1 HD" tvg-name="BeIN Sports Max 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports Max 1 HD
 https://anthology-live.duckdns.org/live/beinsportsmax1.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="BeIN Sports Max 2 HD" tvg-name="BeIN Sports Max 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",BeIN Sports Max 2 HD
+#EXTINF:-1 tvg-id="BeIN Sports Max 2 HD" tvg-name="BeIN Sports Max 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports Max 2 HD
 https://anthology-live.duckdns.org/live/beinsportsmax2.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="S Sport HD" tvg-name="S Sport HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",S Sport HD
+#EXTINF:-1 tvg-id="S Sport HD" tvg-name="S Sport HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",S Sport HD
 https://anthology-live.duckdns.org/live/ssport.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="S Sport 2 HD" tvg-name="S Sport 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",S Sport 2 HD
+#EXTINF:-1 tvg-id="S Sport 2 HD" tvg-name="S Sport 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",S Sport 2 HD
 https://anthology-live.duckdns.org/live/ssport2.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="S Sport Plus HD" tvg-name="S Sport Plus HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",S Sport Plus HD
+#EXTINF:-1 tvg-id="S Sport Plus HD" tvg-name="S Sport Plus HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",S Sport Plus HD
 https://anthology-live.duckdns.org/live/ssportplus.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
-#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-name="Tivibu Spor HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Tivibu Spor HD
+#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-name="Tivibu Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor HD
 https://anthology-live.duckdns.org/live/tivibuspor1.m3u8?username=anthology&password=falsisdevwashere&source=kool1
-#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-name="Tivibu Spor 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Tivibu Spor 1 HD
+#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-name="Tivibu Spor 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 1 HD
 http://109.205.187.150:8008/sunshine/q9Pwizrr9KtSOE0DUciowPGDzxPQZ-ff85A5g3vO9UjdA-GOAp4_Vj_KFUM5yv-pxSPgrLW9RMwO4MO-ECAbhu_j8EgBilogSe9YKQqn8_OTAv-OAxnR9NGYCNsjD_OXvuv6plsNww9ICxpANsP3B1iVGyEjCwQk3Im3fZXHsbeyyvQCd7IsS8QSZIjZXAj78xuBdLdhQZULMhTFVvD4sfkeTNESe5YM16D0ETncT3oImRdvC7BrkIJpqPkBXCpa/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 2 HD" tvg-name="Tivibu Spor 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Tivibu Spor 2 HD
+#EXTINF:-1 tvg-id="Tivibu Spor 2 HD" tvg-name="Tivibu Spor 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 2 HD
 http://31.43.191.154:8008/sunshine/EVIfpCF8XWMjgoL7MJC2bLtvt6WxpUCddPMYDvI-xOpyMuHNw5QXoQANlm9v-8lphhmTqBg-fP9uU8JiberIQoB_zIYv-ZBns2ePa579t18N4eDnnWU1WDEFQ9gGrOmVjPLIiPOLuS65LovXeguApzs8d7I2GqyrK7Pm1Ql0GzJPv_sZ6pjuoB345nic4oMznKFE5RFATwq0OJ7YtLQxgdyXMTjr26-aRp5TuiQciGGjRRZj-HYSj7-AtNh-OuEG/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 3 HD" tvg-name="Tivibu Spor 3 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Tivibu Spor 3 HD
+#EXTINF:-1 tvg-id="Tivibu Spor 3 HD" tvg-name="Tivibu Spor 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 3 HD
 https://anthology-live.duckdns.org/live/tivibuspor3.m3u8?username=anthology&password=falsisdevwashere&source=kool6
-#EXTINF:-1 tvg-id="Tivibu Spor 4 HD" tvg-name="Tivibu Spor 4 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Tivibu Spor 4 HD
+#EXTINF:-1 tvg-id="Tivibu Spor 4 HD" tvg-name="Tivibu Spor 4 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 4 HD
 http://138.226.249.33:8008/sunshine/VfIvi00tMqkEjccvpULrKScfy9hmjB0aS9JUuVvoJpMsimgbFzfEZCfG5zl2u-3XDJwZLy6W3ICOtZBDWMkv13KOexD6uxwUeoQC1vd7GlcaNTlVWsl2294thHqjmiyqqqIxfS8SS-226qOmEafxw8zQOt3jYsoXOpRqWUVjpwU8Pm80Eo-2uiQxYP0PoDitHm72ThPyqvkizoR9Q-Aysnu758-fMzb_jyKuxCHCNKLB5vgYvD6gL3s8d5HTfe1C/hls/index.m3u8
-#EXTINF:-1 tvg-id="Smart Spor 1 HD" tvg-name="Smart Spor 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Smart Spor 1 HD
+#EXTINF:-1 tvg-id="Smart Spor 1 HD" tvg-name="Smart Spor 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Smart Spor 1 HD
 https://anthology-live.duckdns.org/live/smartspor1.m3u8?username=anthology&password=falsisdevwashere&source=alemdarsport
-#EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Spor 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Smart Spor 2 HD
+#EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Spor 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Smart Spor 2 HD
 http://138.226.249.33:8008/sunshine/sucY0WQK6VRxDiUZ5FDweih4TTVa-qvxuDa7r3dJNhln-2QECUA_smhHYOiw4h1mCcgpXbuxrObdn0jwxHMES_UgrymOAka27Hg8C2VWbBTnPfHWm0MQvaNfBN1DvKFJ8q88BhGcRakMSqF_6KNCETbLcWPn5LH76TMYgpyG9Enh_wNezPcsLVqATFqwwNZ3JJaP3pVqt_OFHPQe2IcvAv8vK_LHjkbsNxDxY8SQ28DB_L458kk7sZKJuBqsiM-0/hls/index.m3u8
-#EXTINF:-1 tvg-id="Euro Sport 1 HD" tvg-name="Euro Sport 1 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Euro Sport 1 HD
+#EXTINF:-1 tvg-id="Euro Sport 1 HD" tvg-name="Euro Sport 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Euro Sport 1 HD
 https://anthology-live.duckdns.org/live/eurosport1.m3u8?username=anthology&password=falsisdevwashere&source=direct
-#EXTINF:-1 tvg-id="Euro Sport 2 HD" tvg-name="Euro Sport 2 HD" tvg-logo="" group-title="Nuvio Sports Live | Spor",Euro Sport 2 HD
+#EXTINF:-1 tvg-id="Euro Sport 2 HD" tvg-name="Euro Sport 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Euro Sport 2 HD
 http://185.156.74.190:8008/sunshine/JjdxlIlRwFBrAJpia6jYamohYjJZYnvFQw7AYGvR2yivW6AuajUhjbpE8dMHB0xT139mR6D-Fo4W3CiDK93w-qM_1gFAKvTgJs1r62fvVukoEVObNPCH9FSr9jJ3U6qhWoZ_YEjeLP5k2ari7YD9zivU7SFNVdtgWxiiicCb0yzHS3lZA0VrK9uShsQXGv3F0xzcRi5agL4T4CZUqXMnUvrdOZ4GDfozLtU2ExSR3sjvtnkAUwZi4X5fxma-I6Io/hls/index.m3u8
