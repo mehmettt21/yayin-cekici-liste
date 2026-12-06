@@ -303,11 +303,24 @@ def cek(ROOT, log=print, film_limit=120, cozum_limit=60):
 
 
 def _dizileri_oku(ROOT):
+    ks = []
     try:
-        return json.load(open(os.path.join(ROOT, "cikti", "diziler.json"),
-                              encoding="utf-8")).get("kanallar", [])
+        ks = json.load(open(os.path.join(ROOT, "cikti", "diziler.json"),
+                            encoding="utf-8")).get("kanallar", [])
     except Exception:
-        return []
+        ks = []
+    # embed dizi kataloğu (hd_embed_dizi.json) — her turda korunur
+    try:
+        ed = json.load(open(os.path.join(ROOT, "hd_embed_dizi.json"),
+                            encoding="utf-8")).get("kanallar", [])
+    except Exception:
+        ed = []
+    urls = {str(k.get("url") or "").rstrip("/").lower() for k in ks}
+    for k in ed:
+        u = str(k.get("url") or "").rstrip("/").lower()
+        if u and u not in urls:
+            ks.append(k); urls.add(u)
+    return ks
 
 
 if __name__ == "__main__":
