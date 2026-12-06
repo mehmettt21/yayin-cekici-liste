@@ -394,14 +394,17 @@ def _anlamli_json(d):
 
 
 def fetch_json_hops(opener, url, timeout, hop_durum=None):
-    """Direkt → proxy sıralı JSON çekimi. ANLAMLI yanıt getiren hop
-    hatırlanır; boş/hata yanıtı veren hop 'son çare' olur ve zincir
-    devam eder (kendini onaran pin: direkt düzelince pin silinir)."""
-    denemeler = []
+    """DİREKT HER ZAMAN ÖNCE (sağlıklı siteyi asla yavaşlatmaz); direkt
+    başarısızsa proxy zinciri: bilinen-iyi proxy öne, sonra diğerleri,
+    sonda direkt'e bir tekrar. ANLAMLI yanıt kazanan proxy 'tercih edilen
+    fallback' olarak hatırlanır (bir sonraki direkt-fail'de ilk denenir).
+    Boş/hata yanıtları ({'metas':[]}, {'error':...}) 'son çare' olur.
+    {'contents': '<json>'} sarmalayıcıları otomatik açılır."""
     bilinen = hop_durum.get("hop") if hop_durum else None
+    denemeler = [None]
     if bilinen is not None:
         denemeler.append(bilinen)
-    denemeler += [h for h in (None, 0, 1, 2) if h != bilinen]
+    denemeler += [h for h in (0, 1, 2) if h != bilinen]
     denemeler.append(None)  # direkt'e ikinci şans (tek seferlik ağ titremesi)
     son_care = None
     for h in denemeler:
