@@ -6,4 +6,3 @@ https://katalog.bigbullapp.com/manifest.json
 https://repo.bigbullapp.com/repo.json
 https://beyazelma78.com/
 https://www.hdfilmcehennemi.nl
-https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json
