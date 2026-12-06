@@ -124,6 +124,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
   <button class="btn btn2" id="tazele">⚡ Şimdi Tazele (GitHub botu)</button>
   <span class="bilgi" id="runDurum" style="align-self:center"></span>
  </div>
+ <p class="bilgi" id="kuyrukDurum" style="display:none"></p>
  <p class="bilgi" id="ekleNot">İlk işlemde GitHub anahtarın sorulur (ghp_…, ☑repo+☑workflow) — cihazında saklanır.</p>
 </div>
 
@@ -949,10 +950,11 @@ var SITELER=[];
 function kaynakCiz(){
  function say(s){
   var h=String(s).replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/:\d+$/,'').toLowerCase();
+  var tam=String(s).toLowerCase();
   var n=0;
   Object.keys(KDUR).forEach(function(d){
    var dl=String(d).toLowerCase();
-   if(dl.indexOf(h)>-1||h.indexOf(dl)>-1)n+=KDUR[d];
+   if(dl.indexOf(h)>-1||h.indexOf(dl)>-1||tam.indexOf(dl)>-1)n+=KDUR[d];
   });
   return n;
  }
@@ -990,30 +992,92 @@ function kaynakSil(url,btn){
    else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
    else if(kod===403){toast('✗ Yetki yok — anahtarda ☑repo izni gerekli')}
    else if(kod===409){toast('⏳ Çakışma — biraz bekleyip tekrar dene')}
-   else if(kod===0){toast('✗ Ağ hatası — internet bağlantısını kontrol et')}
+   else if(kod===-1){}
+   else if(kod===0){toast('✗ Ağ hatası — istek cihazda bekletildi');}
    else toast('✗ Silinemedi (HTTP '+kod+')');
   });
 }
-/* GitHub dosya yazımı: sha (API) + güncel içerik — hata kodları net bildirilir */
+/* GitHub dosya yazımı: sha (API) + güncel içerik — AĞ hatasında 3-retry,
+   yine-de-yazılamazsa CİHAZ-KUYRUĞU'na girer (internet gelince otomatik yollar) */
 function ghYaz(yol,yeniMetin,msj,cb){
  tokenIste(function(tk){
   var apiU='https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/'+yol;
-  fetch(apiU+'?ref=main&t='+Date.now(),{headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'}})
-  .then(function(r){
-   if(r.status===401||r.status===403){var e=new Error('yetki');e.kod=r.status;throw e}
-   return r.json()})
-  .then(function(f){
-   if(!f||!f.sha)throw new Error('sha yok');
-   var bayt=new TextEncoder().encode(yeniMetin);
-   var b64=btoa(String.fromCharCode.apply(null,bayt));
-   return fetch(apiU,{method:'PUT',
-    headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
-    body:JSON.stringify({message:msj,content:b64,sha:f.sha,branch:'main'})});
-  })
-  .then(function(r){cb(r.status===200||r.status===201,r.status)})
-  .catch(function(e){cb(false,(e&&e.kod)||0)});
+  function bayt64(metin){
+   var bayt=new TextEncoder().encode(metin);
+   var b64='';var CH=0x8000;
+   for(var i=0;i<bayt.length;i+=CH)b64+=String.fromCharCode.apply(null,bayt.subarray(i,i+CH));
+   return btoa(b64);
+  }
+  var deneme=0;
+  function guclusYaz(){
+   fetch(apiU+'?ref=main&t='+Date.now(),{headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'}})
+   .then(function(r){
+    if(r.status===401||r.status===403){var e=new Error('yetki');e.kod=r.status;throw e}
+    return r.json()})
+   .then(function(f){
+    if(!f||!f.sha)throw new Error('sha yok');
+    return fetch(apiU,{method:'PUT',
+     headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+     body:JSON.stringify({message:msj,content:bayt64(yeniMetin),sha:f.sha,branch:'main'})});
+   })
+   .then(function(r){cb(r.status===200||r.status===201,r.status)})
+   .catch(function(e){
+    var kod=(e&&e.kod)||0;
+    if(kod===0&&deneme<3){          /* ağ-hatası: sessizce yeniden dene */
+     deneme++;
+     setTimeout(guclusYaz,700*deneme*deneme);
+     return;
+    }
+    if(kod===0&&kuyruğaEkle(yol,yeniMetin,msj)){
+     toast('📴 İnternet kesintisi — istek CİHAZA kaydedildi ('+kuyrukSay()+') · bağlantı gelince otomatik yollanır');
+     cb(false,-1);
+     return;
+    }
+    cb(false,kod);
+   });
+  }
+  guclusYaz();
  });
 }
+/* ---------- CİHAZ-KUYRUĞU: ekleme/silme ASLA kaybolmaz (offline bile) ---------- */
+function kuyrukDizi(){try{return JSON.parse(localStorage.getItem('istekKuyrugu')||'[]')||[]}catch(e){return []}}
+function kuyrukKaydet(d){try{localStorage.setItem('istekKuyrugu',JSON.stringify(d.slice(0,25)))}catch(e){}}
+function kuyruğaEkle(yol,metin,msj){
+ try{
+  var d=kuyrukDizi();
+  d.push({yol:yol,metin:metin,msj:msj,zaman:new Date().toISOString()});
+  kuyrukKaydet(d);kuyrukCiz();
+  return true;
+ }catch(e){return false}
+}
+function kuyrukSay(){return kuyrukDizi().length}
+function kuyrukCiz(){
+ try{
+  var el=$('kuyrukDurum');if(!el)return;
+  var n=kuyrukSay();
+  el.textContent=n?('📴 '+n+' istek cihazda bekliyor — bağlantı gelince otomatik yollanır'):'';
+  el.style.display=n?'block':'none';
+ }catch(e){}
+}
+function kuyrukTuket(){
+ var d=kuyrukDizi();
+ if(!d.length)return;
+ var ileri=function(kalan){
+  if(!kalan.length){kuyrukKaydet([]);kuyrukCiz();toast('✔ Bekleyen tüm istekler yollandı');return}
+  var ist=kalan[0];
+  ghYaz(ist.yol,ist.metin,ist.msj+' (kuyruktan)',function(ok,kod){
+   if(ok||kod===401||kod===403){          /* yollandı ya-da-yetki-hatası: kuyruktan-düş */
+    kuyrukKaydet(kalan.slice(1));
+    if(ok)kuyrukCiz();
+    ileri(ok?kalan.slice(1):[]);
+   }else ileri([]);                        /* hâlâ-ağ-yok: kuyrukta-bekler */
+  });
+ };
+ ileri(d.slice());
+}
+window.addEventListener('online',function(){kuyrukTuket()});
+setTimeout(kuyrukCiz,400);
+setTimeout(kuyrukTuket,2500);
 function anahtarYenile(){
  try{localStorage.removeItem('gh_token')}catch(e){}
  tokenIste(function(){toast('🔑 Anahtar kaydedildi — şimdi tekrar dene')});
@@ -1048,10 +1112,11 @@ $('yEkle').onclick=function(){
     tetikle(u,'⚡ Hızlı tur başladı — sonuçlar ~1-2 dk içinde listelere düşer');
    }else{
     b.disabled=false;
-    if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
+    if(kod===-1){}
+    else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
     else if(kod===403)toast('✗ Yetki yok — anahtarda ☑repo izni gerekli');
     else if(kod===409)toast('⏳ Çakışma — bekleyip tekrar dene');
-    else if(kod===0)toast('✗ Ağ hatası — internet bağlantısını kontrol et');
+    else if(kod===0)toast('✗ Ağ hatası — istek cihazda bekletildi');
     else toast('✗ Kaydedilemedi (HTTP '+kod+')');
    }
   });
