@@ -230,15 +230,41 @@ def cek(ROOT, log=print, film_limit=120, cozum_limit=60):
             ],
         })
         log("   ✔ %d/%d «%s» → m3u8 ✓" % (i, min(cozum_limit, len(kataloglar)), ad[:40]))
-    if not kayit:
+    # ── EMBED KATALOĞU MERGE (hd_embed.json — fetch_page harvest'ı; her turda korunur) ──
+    def _norm_ad(s):
+        return "".join(ch for ch in (s or "").lower() if ch.isalnum())
+    embed_kayit = []
+    try:
+        ep = os.path.join(ROOT, "hd_embed.json")
+        if os.path.exists(ep):
+            with open(ep, encoding="utf-8") as f:
+                gomulu = json.load(f).get("kanallar", [])
+        else:
+            gomulu = []
+    except Exception:
+        gomulu = []
+    if gomulu:
+        mevcut_ad = {_norm_ad(k.get("ad")) for k in kayit}
+        mevcut_url = {k.get("url") for k in kayit}
+        for k in gomulu:
+            u = k.get("url", "")
+            if not u or u in mevcut_url or _norm_ad(k.get("ad")) in mevcut_ad:
+                continue  # m3u8 çözülmüşse direkt kayıt kazanır
+            mevcut_ad.add(_norm_ad(k.get("ad")))
+            mevcut_url.add(u)
+            embed_kayit.append(k)
+        if embed_kayit:
+            log("   ➕ embed katalog: +%d film (hd_embed.json)" % len(embed_kayit))
+    hd_tumu = kayit + embed_kayit
+    if not kayit and not embed_kayit:
         log("✗ hdfilmcehennemi: çözümlenen film yok (embed değişmiş/WAF)")
         return 0
     # hd.json + hd.m3u yaz
     js = json.dumps({"olusturma": datetime.now().isoformat(timespec="seconds"),
-                     "toplam": len(kayit), "kanallar": kayit},
+                     "toplam": len(hd_tumu), "kanallar": hd_tumu},
                     ensure_ascii=False).encode("utf-8")
     sat = ["#EXTM3U"]
-    for e in kayit:
+    for e in hd_tumu:
         sat.append('#EXTINF:-1 tvg-id="" tvg-name="%s" tvg-logo="%s" '
                    'group-title="%s",%s' % (e["ad"].replace('"', "'"),
                                             e["poster"], e["grup"], e["ad"]))
@@ -258,20 +284,20 @@ def cek(ROOT, log=print, film_limit=120, cozum_limit=60):
         fm = json.load(open(fp, encoding="utf-8"))
         eski = [k for k in fm.get("kanallar", [])
                 if "HD Cehennemi" not in (k.get("grup") or "")]
-        adlar = {k["url"] for k in kayit}
+        adlar = {k["url"] for k in hd_tumu}
         eski = [k for k in eski if k.get("url") not in adlar]
-        birlesik = kayit + eski
+        birlesik = hd_tumu + eski
         fm["kanallar"] = birlesik
         fm["toplam"] = len(birlesik)
         fm["olusturma"] = datetime.now().isoformat(timespec="seconds")
         import vod_fetcher
         vod_fetcher.yaz_cikti(ROOT, birlesik, _dizileri_oku(ROOT))
         log("✔ filmler.json güncellendi: %d TR-dublaj + %d diğer = %d" % (
-            len(kayit), len(eski), len(birlesik)))
+            len(hd_tumu), len(eski), len(birlesik)))
     except Exception as e:
         log("⚠ filmler.json merge atlandı: %s" % e)
-    log("✔ hdfilmcehennemi: %d film (%.0f sn)" % (len(kayit), time.time() - t0))
-    return len(kayit)
+    log("✔ hdfilmcehennemi: %d film (%.0f sn)" % (len(hd_tumu), time.time() - t0))
+    return len(hd_tumu)
 
 
 def _dizileri_oku(ROOT):
