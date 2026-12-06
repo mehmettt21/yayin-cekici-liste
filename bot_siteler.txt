@@ -9,8 +9,8 @@ https://beyazelma78.com/
 https://www.hdfilmcehennemi.nl
 https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json
 https://repo.bigbullapp.com/nuvio/manifest.json
+https://nuvio-sports-live.onrender.com/%7B%22lang%22%3A%22tr%22%2C%22source%22%3A%22all%22%2C%22timezone%22%3A%22Europe%2FIstanbul%22%7D/manifest.json
 https://raw.githubusercontent.com/dustincos/nuvio-badges/main/badges.json
-https://raw.githubusercontent.com/dwivedisankalp97/nuvio-svg-badges/refs/heads/main/dist/v17/badges.json
 https://falsisdev.github.io/anthology/stremio/manifest.json
 https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/addon/manifest.json
 https://turkify-addon.vercel.app/manifest.json
