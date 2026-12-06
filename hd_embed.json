@@ -1,7 +1,7 @@
 {
  "olusturma": "2026-12-06T10:20:00+03:00",
- "toplam": 64,
- "kaynak": "hdfilmcehennemi.nl fetch_page harvest (kaynak_md/harvest-0906.md)",
+ "toplam": 135,
+ "kaynak": "harvest-0906 + harvest-full (fetch_page tam-tarama; etiket: Dublaj & Altyazılı | Türkçe Dublaj | Yerli)",
  "kanallar": [
   {
    "ad": "Bir Şair - A Poet",
@@ -1468,6 +1468,1639 @@
     {
      "ad": "🎬 HD Cehennemi Web",
      "url": "https://www.hdfilmcehennemi.nl/evil-dead-burn-13/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/diary-of-a-wimpy-kid-christmas-the-getaway-2026/",
+   "yil": "2026",
+   "puan": null,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/diary-of-a-wimpy-kid-christmas-the-getaway-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Secrets - Sırlar",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/secrets-2026/",
+   "yil": "2026",
+   "puan": 5.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/secrets-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Özel Hayat - A Private Life",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/a-private-life-24/",
+   "yil": "2025",
+   "puan": 5.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/a-private-life-24/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kötü Deha - Bad Genius",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/bad-genius-2/",
+   "yil": "2024",
+   "puan": 6.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/bad-genius-2/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Oğlumuz - The Child",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-child-2026/",
+   "yil": "2026",
+   "puan": 5.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-child-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-hunchback-soul-of-paris-2026/",
+   "yil": "2026",
+   "puan": 6.0,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-hunchback-soul-of-paris-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "A Final Exorcism",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/a-final-exorcism-2025/",
+   "yil": "2025",
+   "puan": 5.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/a-final-exorcism-2025/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Proclivitas",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/proclivitas-2025/",
+   "yil": "2025",
+   "puan": 4.9,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/proclivitas-2025/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "The Conjuring Last Rites",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-conjuring-last-rites-31/",
+   "yil": "2025",
+   "puan": 6.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-conjuring-last-rites-31/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Gülümse 2",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/smile-2-hdfc-93/",
+   "yil": "2024",
+   "puan": 6.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/smile-2-hdfc-93/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Exorcist İnançlı",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-exorcist-believer/",
+   "yil": "2023",
+   "puan": 4.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-exorcist-believer/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kötü Ruh Diriliş",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/evil-dead-rise-6/",
+   "yil": "2023",
+   "puan": 6.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/evil-dead-rise-6/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Korku Seansı 3 : Katil Şeytan izle",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/korku-seansi-3-izle-hdf3-6/",
+   "yil": "2021",
+   "puan": 6.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/korku-seansi-3-izle-hdf3-6/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/28-years-later-the-bone-temple-8/",
+   "yil": "2026",
+   "puan": 7.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/28-years-later-the-bone-temple-8/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Resident Evil Death Island",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/resident-evil-death-island-2/",
+   "yil": "2023",
+   "puan": 5.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/resident-evil-death-island-2/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Resident Evil Damnation",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/hd-resident-evil-damnation-9/",
+   "yil": "2012",
+   "puan": 6.4,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/hd-resident-evil-damnation-9/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Zombilerin Şafağı",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/hd-olulerin-safagi-izle-7/",
+   "yil": "2004",
+   "puan": 7.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/hd-olulerin-safagi-izle-7/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Yalnız Öl",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/die-alone-1/",
+   "yil": "2024",
+   "puan": 5.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/die-alone-1/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Resident Evil: Welcome to Raccoon City",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/resident-evil-welcome-to-raccoon-city-hdf14-7/",
+   "yil": "2021",
+   "puan": 5.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/resident-evil-welcome-to-raccoon-city-hdf14-7/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Psycho Killer",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/psycho-killer-2026-2/",
+   "yil": "2026",
+   "puan": 4.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/psycho-killer-2026-2/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Super Troopers 3",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/super-troopers-3-hdf-2026/",
+   "yil": "2026",
+   "puan": 5.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/super-troopers-3-hdf-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "In the Grey",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/in-the-grey-2026-52/",
+   "yil": "2026",
+   "puan": 6.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/in-the-grey-2026-52/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "LifeHack",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/lifehack-1/",
+   "yil": "2026",
+   "puan": 6.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/lifehack-1/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Forge",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/forge-2025/",
+   "yil": "2026",
+   "puan": 6.6,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/forge-2025/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Çarpışma Anı - Collision Course",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/collision-course/",
+   "yil": "2026",
+   "puan": 5.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/collision-course/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kafir Gerbang Sukma",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/kafir-gerbang-sukma-2026/",
+   "yil": "2026",
+   "puan": 5.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/kafir-gerbang-sukma-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Bir Banka Nasıl Soyulur - How to Rob a Bank",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/how-to-rob-a-bank-2026-hdfc/",
+   "yil": "2026",
+   "puan": 6.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/how-to-rob-a-bank-2026-hdfc/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Cold Blood Legacy",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/cold-blood-legacy-izle-hd-hdf-5/",
+   "yil": "2019",
+   "puan": 4.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/cold-blood-legacy-izle-hd-hdf-5/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Ufak Tefek Cinayetler",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/ufak-tefek-cinayetler-izle-4/",
+   "yil": "2017",
+   "puan": 5.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/ufak-tefek-cinayetler-izle-4/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "No Tears For The Dead",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/pismanlik-film-izle-5/",
+   "yil": "2014",
+   "puan": 6.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/pismanlik-film-izle-5/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "The Iceman",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/hd-the-iceman-izle-6/",
+   "yil": "2012",
+   "puan": 6.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/hd-the-iceman-izle-6/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Hayalet Köpek: Samurayın Yolu",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/ghost-dog-the-way-of-the-samurai/",
+   "yil": "1999",
+   "puan": 7.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/ghost-dog-the-way-of-the-samurai/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Katiller",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-replacement-killers/",
+   "yil": "1998",
+   "puan": 6.1,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-replacement-killers/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "By Any Means",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/by-any-means-2026-5/",
+   "yil": "2026",
+   "puan": 6.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/by-any-means-2026-5/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Son Yemek",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/last-dinner-2026/",
+   "yil": "2026",
+   "puan": 5.1,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/last-dinner-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Stop! That! Train!",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/stop-that-train/",
+   "yil": "2026",
+   "puan": 5.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/stop-that-train/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Asla Teslim Olma - Never Surrender",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/never-surrender-2026/",
+   "yil": "2026",
+   "puan": 6.0,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/never-surrender-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Firavun Faresi - The Mongoose",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-mongoose-3/",
+   "yil": "2026",
+   "puan": 5.0,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-mongoose-3/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Your Mother Your Mother Your Mother",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/your-mother-your-mother-your-mother-2026-2/",
+   "yil": "2026",
+   "puan": 6.6,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/your-mother-your-mother-your-mother-2026-2/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Jackass Best and Last",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/jackass-best-and-last-2026-14/",
+   "yil": "2026",
+   "puan": 6.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/jackass-best-and-last-2026-14/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "LEGO Star Wars: The Mandalorian",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/lego-star-wars-the-mandalorian-2026-1/",
+   "yil": "2026",
+   "puan": 6.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/lego-star-wars-the-mandalorian-2026-1/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Esas Plan - Masterplan",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/masterplan-2026/",
+   "yil": "2026",
+   "puan": 5.4,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/masterplan-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Matchbox the Movie",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/matchbox-the-movie-2026/",
+   "yil": "2026",
+   "puan": 5.6,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/matchbox-the-movie-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Saldırı - Onslaught",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/onslaught-2026/",
+   "yil": "2026",
+   "puan": 5.4,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/onslaught-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Colony - Koloni",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/colony-2026-17/",
+   "yil": "2026",
+   "puan": 6.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/colony-2026-17/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Karaoğlan",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/black-boy-2013/",
+   "yil": "2013",
+   "puan": 3.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/black-boy-2013/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Savaş Kupası - The Mosquito Bowl",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-mosquito-bowl-2026/",
+   "yil": "2026",
+   "puan": 6.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-mosquito-bowl-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Way of the Warrior Kid",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/way-of-the-warrior-kid-2026/",
+   "yil": "2026",
+   "puan": 6.4,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/way-of-the-warrior-kid-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Sosyal Hesaplaşma - The Social Reckoning",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-social-reckoning-2026/",
+   "yil": "2026",
+   "puan": 6.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-social-reckoning-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kızlar Kızları Sever - Girls Like Girls",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/girls-like-girls/",
+   "yil": "2026",
+   "puan": 6.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/girls-like-girls/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Mr. K",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/mr-k-2025-film/",
+   "yil": "2025",
+   "puan": 5.4,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/mr-k-2025-film/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Geç Gelen Şöhret - Late Fame",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/late-fame-2026/",
+   "yil": "2026",
+   "puan": 6.6,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/late-fame-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kusursuz Yalancılar - Perfect Liars",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/perfect-liars-2026/",
+   "yil": "2026",
+   "puan": 5.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/perfect-liars-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Appofeniacs",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/appofeniacs-2025/",
+   "yil": "2025",
+   "puan": 5.4,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/appofeniacs-2025/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Savaşın Eşiğinde - The Brink of War",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-brink-of-war-2026/",
+   "yil": "2026",
+   "puan": 6.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-brink-of-war-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Oak Caddesinin Sonu - The End of Oak Street",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-end-of-oak-street-6/",
+   "yil": "2026",
+   "puan": 6.1,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-end-of-oak-street-6/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Amazonda Dehşet - Beware Boiuna",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/beware-boiuna-2026-11/",
+   "yil": "2026",
+   "puan": 5.6,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/beware-boiuna-2026-11/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Heartland",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/heartland-2026/",
+   "yil": "2026",
+   "puan": 5.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/heartland-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "İyi Avukat - The Good Lawyer",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-good-lawyer-2026/",
+   "yil": "2026",
+   "puan": 6.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-good-lawyer-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Haps Crime Doesnt Pay",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/prison-2025-1/",
+   "yil": "2025",
+   "puan": 5.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/prison-2025-1/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/unprotected-murder-in-galicia-2026/",
+   "yil": "2026",
+   "puan": 6.1,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/unprotected-murder-in-galicia-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Minyonlar ve Canavarlar - Minions & Monsters",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/minions-monsters/",
+   "yil": "2026",
+   "puan": 6.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/minions-monsters/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Dasher",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/dasher-2026/",
+   "yil": "2026",
+   "puan": 6.6,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/dasher-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Steps - Kardeş Kardeş",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/steps-2026-1/",
+   "yil": "2026",
+   "puan": 6.7,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/steps-2026-1/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Şarkıcı Balina - The Last Whale Singer",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/the-last-whale-singer-2026/",
+   "yil": "2026",
+   "puan": 5.9,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/the-last-whale-singer-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Tad'ın Sihirli Lambası - Tad and The Magic Lamp",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/tad-and-the-magic-lamp/",
+   "yil": "2026",
+   "puan": 6.3,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/tad-and-the-magic-lamp/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "LEGO Disney Princess: Magical Mayhem",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/lego-disney-princess-magical-mayhem-2026/",
+   "yil": "2026",
+   "puan": 5.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/lego-disney-princess-magical-mayhem-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Barbie Fındıkkıran - Barbie in the Nutcracker",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/barbie-in-the-nutcracker-2026/",
+   "yil": "2026",
+   "puan": 2.8,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/barbie-in-the-nutcracker-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/mononoke-the-movie-chapter-iii-the-curse-of-the-serpent-2026-1/",
+   "yil": "2026",
+   "puan": 7.2,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/mononoke-the-movie-chapter-iii-the-curse-of-the-serpent-2026-1/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/hot-wheels-let-s-race-attack-of-the-t-rex-2026/",
+   "yil": "2026",
+   "puan": 5.5,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/hot-wheels-let-s-race-attack-of-the-t-rex-2026/",
+     "kalite": "",
+     "diller": [
+      "tr"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "True: Tricky Treat Day",
+   "grup": "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj",
+   "tvg": "",
+   "url": "https://www.hdfilmcehennemi.nl/true-tricky-treat-day-2019/",
+   "yil": "2019",
+   "puan": 7.1,
+   "poster": "",
+   "kalite": "HD",
+   "diller": [
+    "tr"
+   ],
+   "sunucular": [
+    {
+     "ad": "🎬 HD Cehennemi Web",
+     "url": "https://www.hdfilmcehennemi.nl/true-tricky-treat-day-2019/",
      "kalite": "",
      "diller": [
       "tr"
