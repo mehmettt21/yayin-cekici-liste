@@ -234,22 +234,31 @@ def stremio_tabani(url):
     return url.split("?")[0][: -len("manifest.json")]
 
 
-def manifest_mu(body):
-    try:
-        d = json.loads(decode(body))
-    except Exception:
-        return None
-    # Stremio resources: string VE dict karışık olabilir — alt-dizge bak
+def manifest_dict_mu(d):
+    """Stremio resources: string VE dict karışık olabilir — alt-dizge bak."""
     if isinstance(d, dict) and d.get("id") and \
             any("stream" in str(x) for x in (d.get("resources") or [])):
         return d
     return None
 
 
+def manifest_mu(body):
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return None
+    return manifest_dict_mu(d)
+
+
 def try_stremio(base, opener, timeout, log, limit=1200):
-    """Stremio eklenti manifesti → catalog (TÜM sayfalar) → meta → stream."""
+    """Stremio eklenti manifesti → catalog (TÜM sayfalar) → meta → stream.
+    Direkt erişim engellenirse proxy-hop zinciri devreye girer."""
+    hop = {"log": log}
     st, hd, body = fetch(opener, base + "manifest.json", timeout=timeout)
     mf = manifest_mu(body)
+    if not mf:
+        d = fetch_json_hops(opener, base + "manifest.json", timeout, hop)
+        mf = manifest_dict_mu(d) if d else None
     if not mf:
         return []
     ad = str(mf.get("name") or "Stremio").replace('"', ' ').replace("|", ' ').strip() or "Stremio"
@@ -278,11 +287,8 @@ def try_stremio(base, opener, timeout, log, limit=1200):
                     ms.append(m)
 
         def cek(u):
-            st, hd, body = fetch(opener, u, timeout=timeout)
-            try:
-                return json.loads(decode(body)).get("metas") or []
-            except Exception:
-                return []
+            d = fetch_json_hops(opener, u, timeout, hop)
+            return (d or {}).get("metas") or []
 
         ekle(cek(kurl))
         # SAYFALAMA: skip=100..600 — her katalogda TÜM içerik çekilir
@@ -314,10 +320,9 @@ def try_stremio(base, opener, timeout, log, limit=1200):
     def isci(m):
         kt, mid, mad, jener = m
         sid = str(mid).replace("|", "%7C")
-        st, hd, body = fetch(opener, base + f"stream/{quote(kt)}/{sid}.json", timeout=timeout)
-        try:
-            d = json.loads(decode(body))
-        except Exception:
+        d = fetch_json_hops(opener, base + f"stream/{quote(kt)}/{sid}.json",
+                            timeout, hop)
+        if not d:
             return None
         for s in d.get("streams") or []:
             u = s.get("url")
@@ -361,6 +366,81 @@ def cloudstream_repo_mu(body):
 def fetch_bytes(opener, url, timeout):
     st, hd, body = fetch(opener, url, timeout=timeout)
     return body or b""
+
+
+# --------------------------------------------------- ajan: proxy-hop zinciri
+# Direkt erişim engellenen siteler (IP kısıtı / WAF) için anahtar-siz açık
+# geçitler. Sıra önemli: test edilmiş güvenilir olan önce.
+PROXY_HOP = [
+    lambda u: "https://api.allorigins.win/raw?url=" + quote(u, safe=""),
+    lambda u: "https://api.allorigins.win/get?url=" + quote(u, safe=""),
+    lambda u: "https://api.codetabs.com/v1/proxy?quest=" + quote(u, safe=""),
+]
+
+
+def _anlamli_json(d):
+    """Boş/hata yanıtlarını ({'metas':[]}, {'error':'...'}) ayıklar."""
+    atla = ("error", "status", "message", "hata")
+    for k, v in d.items():
+        if str(k).lower() in atla:
+            continue
+        if isinstance(v, list) and v:
+            return True
+        if isinstance(v, str) and v.strip():
+            return True
+        if isinstance(v, dict) and v:
+            return True
+    return False
+
+
+def fetch_json_hops(opener, url, timeout, hop_durum=None):
+    """Direkt → proxy sıralı JSON çekimi. ANLAMLI yanıt getiren hop
+    hatırlanır; boş/hata yanıtı veren hop 'son çare' olur ve zincir
+    devam eder (kendini onaran pin: direkt düzelince pin silinir)."""
+    denemeler = []
+    bilinen = hop_durum.get("hop") if hop_durum else None
+    if bilinen is not None:
+        denemeler.append(bilinen)
+    denemeler += [h for h in (None, 0, 1, 2) if h != bilinen]
+    denemeler.append(None)  # direkt'e ikinci şans (tek seferlik ağ titremesi)
+    son_care = None
+    for h in denemeler:
+        u = url if h is None else PROXY_HOP[h](url)
+        try:
+            st, hd, body = fetch(opener, u, timeout=min(timeout + 10, 30))
+            if not body:
+                continue
+            d = json.loads(decode(body))
+            if isinstance(d, dict) and isinstance(d.get("contents"), str) \
+                    and len(d) <= 3:
+                try:
+                    ic = json.loads(d["contents"])
+                    if isinstance(ic, dict):
+                        d = ic
+                except Exception:
+                    pass
+            if not isinstance(d, dict):
+                continue
+            if _anlamli_json(d):
+                if hop_durum is not None:
+                    if h is not None and hop_durum.get("hop") != h:
+                        hop_durum["hop"] = h
+                        if not hop_durum.get("uyarildi"):
+                            hop_durum["uyarildi"] = True
+                            if callable(hop_durum.get("log")):
+                                try:
+                                    hop_durum["log"]("… direkt erişim engelli"
+                                                     " → proxy-hop devrede")
+                                except Exception:
+                                    pass
+                    elif h is None:
+                        hop_durum["hop"] = None  # direkt düzeldi — pin temizle
+                return d
+            if son_care is None:
+                son_care = d
+        except Exception:
+            continue
+    return son_care
 
 
 # --------------------------------------------------- ajan: Xtream (URL-kimlikli)
