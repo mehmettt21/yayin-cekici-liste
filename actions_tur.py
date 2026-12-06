@@ -414,9 +414,9 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
         def _is(uu=u, bsn=butce_sn):
             tar = yc.Tarayici([uu], cikti_klasor="/tmp/cikti",
                               log_fn=_log_pref("istek"),
-                              max_sn=max(60, bsn - 30))
+                              max_sn=max(60, bsn - 30), neden_kutu=_sn)
             e, rapor = tar.tara()
-            _sn[0] = getattr(tar, "son_neden", "") or ""
+            _sn[0] = getattr(tar, "son_neden", "") or _sn[0] or ""
             return e
         ok, sure, r = guvenli_cek("istek:" + (_host(u) or "x"), _is, butce_sn)
         if ok and isinstance(r, list) and r:
