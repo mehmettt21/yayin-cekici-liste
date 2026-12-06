@@ -289,6 +289,10 @@ def ciktilari_yaz(tr_ent, tum_ent):
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
     kl_tr, kl_tum = kanal_listesi(tr_ent), kanal_listesi(tum_ent)
+    # JSON'lara da profesyonel başlık (player çipleri = playlist başlıkları)
+    def _prof(kl):
+        return [dict(k, grup=gy.kategori_grubu(k)) for k in kl]
+    kl_tr_prof, kl_tum_prof = _prof(kl_tr), _prof(kl_tum)
     vod = _vod_satirlari()
     # VOD satırlarını (EXTINF, URL) çiftlerine böl + kategori/kaynak başlığı
     vod_cift = []
@@ -308,12 +312,12 @@ def ciktilari_yaz(tr_ent, tum_ent):
     yaz("yayinlar.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
         "toplam": len(tr_ent),
-        "kanallar": kanal_listesi(tr_ent),
+        "kanallar": kl_tr_prof,
     }, ensure_ascii=False).encode("utf-8"))
     yaz("tum.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
         "toplam": len(tum_ent),
-        "kanallar": kanal_listesi(tum_ent),
+        "kanallar": kl_tum_prof,
     }, ensure_ascii=False).encode("utf-8"))
     yaz("guncellik.json", json.dumps({
         "guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S")}).encode("utf-8"))
@@ -344,7 +348,7 @@ def cikti_tazele(tr_ent):
                 b.write(veri)
         # VOD çıktılarını köke tazele (repo kökündeki filmler/diziler güncel kalsın)
         for ad in ("filmler.json", "filmler.m3u", "diziler.json",
-                   "diziler.m3u", "hepsi.m3u"):
+                   "diziler.m3u", "hepsi.m3u", "hepsi.json"):
             p = os.path.join(ROOT, "cikti", ad)
             if os.path.exists(p):
                 with open(p, "rb") as a, \
