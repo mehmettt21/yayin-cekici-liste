@@ -77,9 +77,26 @@ CONTENTURL_RE = re.compile(r'"contentUrl"\s*:\s*"(https?://[^"]+)"', re.I)
 
 
 def istek(url, sn=15, basliklar=None):
-    req = Request(url, headers=basliklar or BASLIKLAR)
-    with urlopen(req, timeout=sn) as r:
-        return r.read().decode("utf-8", "replace")
+    """Direkt istek; WAF engelinde proxy-hop zinciri (allorigins → codetabs).
+    Bot-check/boş yanıtlar boyut-guard'ı ile elenir."""
+    try:
+        req = Request(url, headers=basliklar or BASLIKLAR)
+        with urlopen(req, timeout=sn) as r:
+            return r.read().decode("utf-8", "replace")
+    except Exception:
+        pass
+    from urllib.parse import quote
+    for hop in ("https://api.allorigins.win/raw?url=",
+                "https://api.codetabs.com/v1/proxy?quest="):
+        try:
+            req = Request(hop + quote(url, safe=""), headers={"User-Agent": UA})
+            with urlopen(req, timeout=sn + 10) as r:
+                icerik = r.read().decode("utf-8", "replace")
+            if len(icerik) > 3000:
+                return icerik
+        except Exception:
+            continue
+    raise Exception("direkt + 2 hop başarısız (WAF)")
 
 
 def temizle(t):
