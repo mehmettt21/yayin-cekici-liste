@@ -576,12 +576,13 @@ function kaynakYukle(){
  }).catch(function(){$('kaynaklar').innerHTML='<p class="bilgi">Kaynak listesi alınamadı</p>'});
 }
 function kaynakSil(url,btn){
- ghYaz('bot_siteler.txt',
-  SITELER.filter(function(s){return s!==url}).join('\n')+'\n',
-  'kaynak silindi: '+url,
+ /* KAYIP-SIZ silme: TEKİL istek dosyası → sunucu bot_siteler'den çıkarır */
+ var dosya='istekler/sil-'+Date.now()+'.json';
+ var govde=JSON.stringify({url:url,tur:'sil',zaman:new Date().toISOString()});
+ ghYaz(dosya,govde,'istek: sil '+url,
   function(ok,kod){
    if(btn){btn.disabled=false;btn.textContent='Sil'}
-   if(ok){toast('🗑 Silindi — kanallar ~1-2 dk içinde listelerden de kalkacak');kaynakYukle();tetikle('','🧹 Temizlik turu başladı — kanallar ~1-2 dk içinde listelerden düşer',url)}
+   if(ok){toast('🗑 Silme isteği kuyruğa alındı — kanallar ~1-2 dk içinde düşer');kaynakYukle();tetikle('','🧹 Temizlik turu başladı — kanallar ~1-2 dk içinde listelerden düşer',url)}
    else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
    else if(kod===403){toast('✗ Yetki yok — anahtarda ☑repo izni gerekli')}
    else if(kod===409){toast('⏳ Çakışma — biraz bekleyip tekrar dene')}
@@ -630,17 +631,19 @@ $('yEkle').onclick=function(){
  var u=$('ySite').value.trim();
  if(u.indexOf('http')!==0){toast('⚠ http(s) ile başlayan link yapıştır');return}
  var b=$('yEkle');if(b.disabled)return;b.disabled=true;
- var zaten=SITELER.indexOf(u)>-1;
- var liste=zaten?SITELER.slice():SITELER.concat([u]);
- ghYaz('bot_siteler.txt',liste.join('\n')+'\n','kaynak eklendi: '+u,
+ /* KAYIP-SIZ istek kuyruğu: TEKİL dosya (eski-kopya-yazma yarışı yok);
+    saatlik tur kesin işler — dispatch anında da dener */
+ var dosya='istekler/istek-'+Date.now()+'.json';
+ var govde=JSON.stringify({url:u,tur:'ekle',zaman:new Date().toISOString()});
+ ghYaz(dosya,govde,'istek: ekle '+u,
   function(ok,kod){
-   b.disabled=false;
    if(ok){
-    $('ySite').value='';
-    toast(zaten?'ℹ Kaynak zaten kayıtlı — tarama başlatıldı':'✔ Kaynak kaydedildi — tarama başlatılıyor…');
+    b.disabled=false;$('ySite').value='';
+    toast('✔ Kaynak kuyruğa alındı — tarama başlatıldı; saatlik tur kesin işler');
     kaynakYukle();
     tetikle(u,'⚡ Hızlı tur başladı — sonuçlar ~1-2 dk içinde listelere düşer');
    }else{
+    b.disabled=false;
     if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
     else if(kod===403)toast('✗ Yetki yok — anahtarda ☑repo izni gerekli');
     else if(kod===409)toast('⏳ Çakışma — bekleyip tekrar dene');
