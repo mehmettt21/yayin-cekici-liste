@@ -306,9 +306,10 @@ def istekleri_isle(ent, butce_sn=150):
         deneme = int(ist.get("deneme") or 0) + 1
         kaynak_ekle(u)
 
-        def _is(uu=u):
+        def _is(uu=u, bsn=butce_sn):
             tar = yc.Tarayici([uu], cikti_klasor="/tmp/cikti",
-                              log_fn=_log_pref("istek"))
+                              log_fn=_log_pref("istek"),
+                              max_sn=max(60, bsn - 30))
             e, rapor = tar.tara()
             return e
         ok, sure, r = guvenli_cek("istek:" + (_host(u) or "x"), _is, butce_sn)
@@ -645,13 +646,15 @@ def tam_tur():
     for s in siteler:
         ana, ad = klasik_esle(s)
 
-        def _site_is(sit=s):
-            tar = yc.Tarayici([sit], cikti_klasor="/tmp/cikti",
-                              log_fn=_log_pref("klasik:" + ana_kisa(sit)))
-            e, rapor = tar.tara()
-            return e
         b = max(30, min(KLASIK_BUTCESI.get(ana or "", 300),
                         _kalan(TAM_BUTCE) - 60)) if ad else 300
+
+        def _site_is(sit=s, bsn=b):
+            tar = yc.Tarayici([sit], cikti_klasor="/tmp/cikti",
+                              log_fn=_log_pref("klasik:" + ana_kisa(sit)),
+                              max_sn=max(60, bsn - 45))
+            e, rapor = tar.tara()
+            return e
         isler.append(("klasik:" + (ad or s), _site_is, b))
 
     if ntv_siteler:
