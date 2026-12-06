@@ -257,6 +257,22 @@ def yaz(yol, icerik):
         f.write(icerik)
 
 
+def _vod_satirlari():
+    """filmler.m3u + diziler.m3u satırları (tüm playlist linklerinde VOD olsun)."""
+    satir = []
+    for base in (ROOT, os.path.join(ROOT, "cikti")):
+        for ad in ("filmler.m3u", "diziler.m3u"):
+            p = os.path.join(base, ad)
+            try:
+                for s in open(p, encoding="utf-8").read().splitlines():
+                    s = s.strip()
+                    if s and not s.startswith("#EXTM3U") and s not in satir:
+                        satir.append(s)
+            except Exception:
+                pass
+    return satir
+
+
 def ciktilari_yaz(tr_ent, tum_ent):
     login = json.dumps({
         "user_info": {"username": "yayin", "password": "cekici6703",
@@ -273,7 +289,15 @@ def ciktilari_yaz(tr_ent, tum_ent):
     kl_tr, kl_tum = kanal_listesi(tr_ent), kanal_listesi(tum_ent)
     yaz("liste.m3u", gy._m3u_plus(kl_tr))
     yaz("get.php", gy._m3u_plus(kl_tr))
-    yaz("tum.m3u", gy._m3u_plus(kl_tum))
+    vod = _vod_satirlari()
+    vod_adres = {l for l in vod if l.startswith("http")}
+    # VOD satırları ayrıca ekleniyor — aynı içerik iki kez yazılmasın (dedup)
+    kl_tum = [k for k in kl_tum if k.get("url") not in vod_adres]
+    tum_m3u = gy._m3u_plus(kl_tum)
+    if vod:
+        # film+dizi satırları TÜM kanallar linkinde de görünsün (tek URL kuralı)
+        tum_m3u = tum_m3u + ("\n".join(vod) + "\n").encode("utf-8")
+    yaz("tum.m3u", tum_m3u)
     yaz("player_api.php", login)
     yaz("yayinlar.json", json.dumps({
         "olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
@@ -312,6 +336,14 @@ def cikti_tazele(tr_ent):
                 with open(p, "rb") as a, \
                      open(os.path.join(ROOT, ad), "wb") as b:
                     b.write(a.read())
+        # VOD kaynak dosyaları cikti/'da yoksa kökten kullan (Xtream append garantisi)
+        for ad in ("filmler.json", "filmler.m3u", "diziler.json", "diziler.m3u"):
+            p = os.path.join(ROOT, "cikti", ad)
+            if not os.path.exists(p):
+                src = os.path.join(ROOT, ad)
+                if os.path.exists(src):
+                    with open(src, "rb") as a, open(p, "wb") as b:
+                        b.write(a.read())
         for yol, icerik in gy._xtream_dosyalari().items():
             yaz(yol, icerik)  # get.php/liste.m3u/player_api.php — VOD append'li
         kd = gy._kaynak_durumu()
@@ -603,7 +635,57 @@ def ana_kisa(url):
     return (urlparse(url).hostname or url).replace("www.", "")
 
 
+def temizle_tur(url):
+    """SİLME turu (~1 dk): silinen kaynağın TÜM kanallarını listelerden çıkarır
+    ve çıktıları yeniden yazar — kullanıcı siler silmez listelerden düşer."""
+    u = (url or "").strip()
+    if not u:
+        return
+    print("🗑 SİLME TURU:", u, flush=True)
+    h = _host(u)
+    ul = u.lower()
+
+    def eslesiyor(e):
+        uh = _host(e.get("url") or "")
+        g = (e.get("group") or "").lower()
+        if h and (uh == h or uh.endswith("." + h) or h in uh):
+            return True
+        for ana in ("ntv.cx", "freedomx", "beyazelma", "geil", "tvvoo",
+                    "elfhosted", "92.5.19.59", "dizilla", "hdfilmcehennemi"):
+            if ana in ul and (ana in uh or ana in g):
+                return True
+        return False
+
+    eski_tum = m3u_oku("tum.m3u")
+    kalan = [e for e in eski_tum if not eslesiyor(e)]
+    silinen = len(eski_tum) - len(kalan)
+    print("🗑 %s kayıt listeden çıkarılıyor (kalan: %s)"
+          % (silinen, len(kalan)), flush=True)
+    tr_ent = ba.turkiye_filtresi(kalan)
+    ciktilari_yaz(tr_ent, kalan)
+    cikti_tazele(tr_ent)
+    # ntv.cx kaynakları ayrı dosyada da temizlensin
+    if "ntv.cx" in ul:
+        try:
+            import ntv_fetcher
+            ntv_ent = [e for e in m3u_oku("ntv.m3u") if not eslesiyor(e)]
+            if ntv_ent:
+                ntv_fetcher.yaz_cikti(
+                    ROOT, [{"name": e["name"], "group": e["group"],
+                            "tvg": e["tvg"], "url": e["url"]}
+                           for e in ntv_ent])
+                print("🗑 ntv.m3u: %s kanal kaldı" % len(ntv_ent), flush=True)
+        except Exception as e:
+            print("⚠ ntv temizliği atlandı:", e, flush=True)
+    print("✔ Silme turu bitti — TR=%s TÜM=%s (VOD dahil)" % (len(tr_ent),
+          len(kalan) + len(_vod_satirlari()) // 2), flush=True)
+
+
 def main():
+    silinen = os.environ.get("KAYNAK_SIL", "").strip()
+    if silinen:
+        temizle_tur(silinen)
+        return
     url = sys.argv[1] if len(sys.argv) > 1 else ""
     if url:
         hizli_tur(url)
