@@ -58,6 +58,11 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
  <div class="cips" id="renkcips" style="margin-top:8px"></div>
+ <div class="ara" style="margin-top:10px">
+  <input id="relayGir" placeholder="🌐 Kişisel relay (isteğe bağlı) — http://IP:8899" autocomplete="off" style="flex:1">
+  <button class="btn btn2" id="relayKayit" style="width:auto;padding:0 14px">Kaydet</button>
+ </div>
+ <p class="bilgi">PC/Termux'ta <b>python relay.py</b> çalıştırıp adresini girersen başlık-kilitli yayınlar da tarayıcıda denenir (kendi IP'n + başlıklar).</p>
 </div>
 
 <div class="kart">
@@ -456,15 +461,17 @@ function scr(u,cb){
 /* Erişim-öntesti: tarayıcı bu yayına (CORS/başlık) erişebilecek mi? 6 sn'de net cevap.
    false → başlık-kilitli/CORS/403: oynatma denemesi ZAMAN-KAYBI — direkt alternatife geç. */
 function erisimTesti(u,sn){
+ /* 'acik'  = fetch ok (oynar) · 'kilitli' = HTTP-düşman (403 vb) ·
+    'belirsiz' = CORS/ağ — <video> yine de oynayabilir! */
  return new Promise(function(coz){
   var bitmis=false,ctl=null;
   try{ctl=new AbortController()}catch(e){}
-  if(ctl){setTimeout(function(){if(!bitmis){bitmis=true;coz(false)}},(sn||6)*1000)}
+  if(ctl){setTimeout(function(){if(!bitmis){bitmis=true;coz({durum:'belirsiz'})}},(sn||6)*1000)}
   try{
    fetch(u,{mode:'cors',cache:'no-store',signal:ctl?ctl.signal:undefined}).then(function(r){
-    if(bitmis)return;bitmis=true;coz(!!r.ok)
-   }).catch(function(){if(!bitmis){bitmis=true;coz(false)}});
-  }catch(e){if(!bitmis){bitmis=true;coz(false)}}
+    if(bitmis)return;bitmis=true;coz({durum:r.ok?'acik':'kilitli'});
+   }).catch(function(){if(!bitmis){bitmis=true;coz({durum:'belirsiz'})}});
+  }catch(e){if(!bitmis){bitmis=true;coz({durum:'belirsiz'})}}
  });
 }
 function medyaTuru(u){
@@ -508,14 +515,21 @@ function oynat(u,meta,zorla){
  $('yNot').style.display='none';f.style.display='none';f.src='about:blank';
  v.style.display='block';$('yCubuk').style.display='flex';
  $('yPip').style.display='inline-block';
+ var ontesti=erisimTesti(u,6);
  var basla=function(){
  durumYaz('⏳ Bağlanıyor…');
  WSG=setTimeout(function(){
-  if(!OYNADI)durumYaz('⚠ Yayın 12 sn içinde başlamadı — sunucu yavaş olabilir.',[
-   {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
-   {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
-   {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
-  ]);
+  if(OYNADI)return;
+  ontesti.then(function(s){
+   if(OYNADI)return;
+   if(s.durum==='kilitli')kilitEkrani(u,meta);
+   else durumYaz('⚠ Yayın başlamadı — sunucu yavaş/kapalı olabilir.',[
+    {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
+    {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
+    {etiket:'🌐 Relay ile dene',fn:function(){relayDene(u,meta)}},
+    {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
+   ]);
+  });
  },12000);
  var oynadiKur=function(){
   OYNADI=true;if(WSG){try{clearTimeout(WSG)}catch(e){}WSG=null}
@@ -574,6 +588,7 @@ function oynat(u,meta,zorla){
   durumYaz('⚠ Bu format tarayıcıda açılamadı.',[
    {etiket:'↻ HLS ile dene',fn:function(){oynat(u,meta,'hls')}},
    {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
+   {etiket:'🌐 Relay ile dene',fn:function(){relayDene(u,meta)}},
    {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
   ]);
  };
@@ -582,16 +597,39 @@ function oynat(u,meta,zorla){
   sesCipiGoster();
  });
  };
- /* ÖN-TEST: tarayıcı erişemiyorsa (başlık-kilitli/CORS/403) 6 sn'de net-cevap */
- erisimTesti(u,6).then(function(acik){
-  if(OYNADI)return;
-  if(acik)basla();
-  else durumYaz('🔒 Bu yayın tarayıcıda engelli (başlık-kilitli/erişim-yok).',[
-   {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
-   {etiket:'↻ Yine de dene',fn:function(){oynatDur();basla()}},
-   {etiket:'📺 VLC ile aç',fn:function(){window.location='vlc://'+u}}
-  ]);
+ /* HEMEN oynat: <video> CORS-istemez — öntest sadece erken-yedek-ekran içindir */
+ basla();
+}
+function kilitEkrani(u,meta){
+ durumYaz('🔒 Bu yayın başlık-kilitli — tarayıcı oynatamaz (IPTV/VLC oynatır).',[
+  {etiket:'🌐 Relay ile dene',fn:function(){relayDene(u,meta)}},
+  {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
+  {etiket:'📺 VLC ile aç',fn:function(){window.location='vlc://'+u}},
+  {etiket:'▶ Yine de dene',fn:function(){oynat(u,meta)}}
+ ]);
+}
+function relayDene(u,meta){
+ relayAdresAl(function(adres){
+  if(!adres){toast('🌐 Relay yok/kapalı — görünüm kartından kendi relay adresini gir (relay.py, PC/Termux)');return}
+  toast('🌐 Relay üzerinden deneniyor…');
+  oynat(adres.replace(/\/+$/,'')+'/relay/?url='+encodeURIComponent(u),meta,'hls');
  });
+}
+var RELAY_CACHE=null,RELAY_ZAMAN=0;
+function relayAdresAl(cb){
+ var kayitli='';
+ try{kayitli=(localStorage.getItem('ozelRelay')||'').trim()}catch(e){}
+ if(!kayitli){cb(null);return}
+ if(RELAY_CACHE===kayitli&&Date.now()-RELAY_ZAMAN<60000){cb(RELAY_CACHE?kayitli:null);return}
+ var bitti=false,ctl=null;
+ try{ctl=new AbortController()}catch(e){}
+ if(ctl)setTimeout(function(){if(!bitti){bitti=true;RELAY_CACHE=null;RELAY_ZAMAN=Date.now();cb(null)}},2000);
+ fetch(kayitli.replace(/\/+$/,'')+'/ping',{signal:ctl?ctl.signal:undefined}).then(function(r){return r.json()})
+ .then(function(p){
+  if(bitti)return;bitti=true;
+  if(p&&p.ok){RELAY_CACHE=kayitli;RELAY_ZAMAN=Date.now();cb(kayitli)}
+  else{RELAY_CACHE=null;RELAY_ZAMAN=Date.now();cb(null)}
+ }).catch(function(){if(bitti)return;bitti=true;RELAY_CACHE=null;RELAY_ZAMAN=Date.now();cb(null)});
 }
 function hlsKurtar(data,u,meta){
  if(!HL||!data.fatal)return;
@@ -613,6 +651,7 @@ function hlsKurtar(data,u,meta){
  durumYaz('✗ Yayın açılamadı (sunucu yanıt vermiyor).',[
   {etiket:'↻ Tekrar dene',fn:function(){oynat(u,meta)}},
   {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
+  {etiket:'🌐 Relay ile dene',fn:function(){relayDene(u,meta)}},
   {etiket:'▶ Tarayıcıda aç',fn:function(){window.open(u,'_blank')}}
  ]);
 }
@@ -624,6 +663,8 @@ $('yCanli').onclick=function(){
 };
 $('yHiz').onchange=function(){try{$('yPlayer').playbackRate=parseFloat($('yHiz').value)||1}catch(e){}};
 $('ySes').onclick=function(){try{var v=$('yPlayer');v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){});$('ySes').style.display='none'}catch(e){}};
+try{$('relayGir').value=(localStorage.getItem('ozelRelay')||'')}catch(e){}
+$('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
 function sunucuCiz(k){
  var sb=$('ySunucular'),sun=k.sunucular||[];
  if(sun.length>0){
@@ -718,9 +759,9 @@ function otoDene(alt){
   var a=adaylar[i++];
   $('yLink').value=a.url;
   durumYaz('🔎 ('+i+'/'+adaylar.length+') '+a.grup+' test ediliyor…');
-  erisimTesti(a.url,6).then(function(acik){
+  erisimTesti(a.url,6).then(function(s){
    if(OYNADI)return;
-   if(!acik)siradaki();
+   if(s.durum==='kilitli')siradaki();
    else{
     durumYaz('⏩ ('+i+'/'+adaylar.length+') '+a.grup+' açılıyor…');
     oynat(a.url,{ad:a.ad});
