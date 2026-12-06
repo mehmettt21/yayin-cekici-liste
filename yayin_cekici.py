@@ -250,7 +250,7 @@ def manifest_mu(body):
     return manifest_dict_mu(d)
 
 
-def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None):
+def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None):
     """Stremio eklenti manifesti → catalog (TÜM sayfalar) → meta → stream.
     Direkt erişim engellenirse proxy-hop zinciri devreye girer."""
     hop = {"log": log}
@@ -260,8 +260,16 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None):
         d = fetch_json_hops(opener, base + "manifest.json", timeout, hop)
         mf = manifest_dict_mu(d) if d else None
     if not mf:
+        if neden is not None:
+            neden.append("manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü "
+                         "(addon-sunucusu bot-isteklerini engelliyor ya da link ölü)")
         return []
     ad = str(mf.get("name") or "Stremio").replace('"', ' ').replace("|", ' ').strip() or "Stremio"
+    try:
+        has_stream = any(((r.get("name") if isinstance(r, dict) else str(r)) == "stream")
+                         for r in (mf.get("resources") or []))
+    except Exception:
+        has_stream = "stream" in json.dumps(mf, default=str)[:40000]
     log(f"  ✓ Stremio eklentisi: {ad} (v{mf.get('version', '?')})")
     metalar = []
     gorulen_meta = set()
@@ -316,6 +324,8 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None):
             jener = ((m.get("genres") or [""])[0]) if m.get("genres") else ""
             metalar.append((kt, mid, m.get("name") or mid or "Kanal", jener))
     if not metalar:
+        if neden is not None:
+            neden.append("katalog/içerik çekilemedi (boş ya da sunucu-engeli) — 0 yayın")
         return []
     metalar = metalar[:limit]
     log(f"  → {len(metalar)} içeriğin stream adresleri çözülüyor…")
@@ -384,6 +394,13 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None):
             log(f"  ⚠ retry geçişi atlandı: {type(_re).__name__}")
         finally:
             ex2.shutdown(wait=False, cancel_futures=True)
+    if not out and neden is not None:
+        if has_stream:
+            neden.append("stream'ler torrent/iframe-tabanlı — doğrudan HTTP yayın-linki yok "
+                         "(debrid-uygulamaları çalar; statik-listeye giremez)")
+        else:
+            neden.append("bu Stremio addon'u SADECE katalog/meta (poster/bilgi verir) — "
+                         "stream-içermiyor; yayın-linki başka addon'dadır")
     return out
 
 
@@ -1567,6 +1584,7 @@ class Tarayici:
         self.log_fn = log_fn or (lambda m: None)
         self.max_sn = max_sn
         self._derinlik = 0
+        self.son_neden = ""
         self.entries = []
         self.rapor = []
         self.dosya_m3u = None
@@ -1588,14 +1606,19 @@ class Tarayici:
                 if ent:
                     return ent, "APK paketi (içinden yayın-çekimi)"
                 self.log("  … APK içinde yayın-ayarı bulunamadı")
+                self.son_neden = "APK içinde yayın-listesi yok (paket-gömülü değil ya da sunucudan çekiyor)"
             except Exception as e:
                 self.log(f"  … APK hatası: {e}")
         # 0) Stremio eklenti manifesti
         stab = stremio_tabani(site)
         if stab:
-            ent = try_stremio(stab, opener, self.timeout, self.log, max_sn=self.max_sn)
+            kutu = []
+            ent = try_stremio(stab, opener, self.timeout, self.log,
+                              max_sn=self.max_sn, neden=kutu)
             if ent:
                 return ent, "Stremio eklenti (manifest)"
+            if kutu:
+                self.son_neden = kutu[0]
             self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
         # 0c) Cloudstream repo → eklenti JS'lerinden kaynak-siteler → TARAMA
         if self._derinlik == 0 and "repo.json" in site.lower():
@@ -1606,6 +1629,7 @@ class Tarayici:
                     if ent:
                         return ent, "Cloudstream repo (eklenti→site-tarama)"
                     self.log("  … Cloudstream eklentilerinden kaynak-site çıkmadı")
+                    self.son_neden = "Cloudstream eklentilerinden kaynak-site çıkarılamadı"
                     return [], "Cloudstream repo (yayın yok)"
             except Exception:
                 pass
@@ -1619,6 +1643,7 @@ class Tarayici:
                         return ent, "Nuvio paketi (addon+scraper-tarama)"
                     self.log("  … Nuvio paketinden yayın çıkmadı (scraper "
                              "gizli-API'li olabilir)")
+                    self.son_neden = "Nuvio scraper'ları gizli-API (statik-çıkaramıyor) ya da boş"
                     return [], "Nuvio paketi (yayın yok)"
             except Exception:
                 pass
@@ -1662,6 +1687,9 @@ class Tarayici:
         ent = crawl_site(o, opener, self.timeout, self.max_pages, self.workers, self.log)
         if ent:
             return ent, "Anonim otomatik tarama"
+        if not self.son_neden:
+            self.son_neden = ("yayın bulunamadı — format tanınmadı, bağlantı ölü "
+                              "ya da sunucu bot-isteklerini engelliyor")
         return [], ""
 
     def tara(self):
