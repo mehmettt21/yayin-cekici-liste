@@ -37,16 +37,36 @@ BASLIKLAR = {
 STREAM_BASLIKLAR = {"User-Agent": UA, "Referer": "https://hdfilmcehennemi.mobi/"}
 
 KATALOG_SAYFA = [
-    KOK + "/",
-    KOK + "/imdb-7-puan-uzeri-filmler-2/",
-    KOK + "/en-cok-yorumlananlar-2/",
+    # TAM ARŞİV YÜZEYLERİ — bot her turda hepsini tarar (WAF yüzeyi tek tek dener)
+    KOK + "/",                                          # son eklenenler
+    KOK + "/category/film-izle-2/",                     # tüm filmler arşivi
+    KOK + "/yil/2026-filmleri-izle/",
+    KOK + "/yil/2025-filmleri-izle-3/",
+    KOK + "/yil/2024-filmleri-izle-2/",
+    KOK + "/yil/2023-filmleri-izle-2/",
+    KOK + "/imdb-7-puan-uzeri-filmler-4/",
+    KOK + "/en-cok-yorumlananlar-4/",
+    KOK + "/en-cok-begenilen-filmleri-izle-5/",
+    KOK + "/tur/aksiyon-filmleri-izleyin-9/",
+    KOK + "/tur/dram-filmlerini-izle-4/",
+    KOK + "/tur/gerilim-filmlerini-izle-5/",
+    KOK + "/tur/korku-filmlerini-izle-12/",
+    KOK + "/tur/macera-filmlerini-izleyin-6/",
+    KOK + "/tur/fantastik-filmlerini-izleyin-10/",
+    KOK + "/tur/animasyon-filmlerini-izleyin-5/",
+    KOK + "/tur/aile-filmleri-izleyin-11/",
+    KOK + "/tur/suc-filmleri-izle-3/",
+    KOK + "/tur/science-fiction/",
 ]
 KAPALI_SLUG = ("category", "yil", "imdb", "yorum", "begeni", "robotu",
                "apk", "iletisim", "dizi/", "tur/", "dil/", "serifilmlerim",
                "film-istek", "site-hakkinda", "terms", "hdfilmcehennemi")
 LINK_RE = re.compile(
-    r'<a[^>]+href="https://www\.hdfilmcehennemi\.nl/([^"/]+)/"[^>]*title="([^"]*)"',
-    re.I)
+    r'<a[^>]+href="https://www\.hdfilmcehennemi\.nl/([^"/]+)/"[^>]*title="([^"]*)"(.*?)</a>',
+    re.I | re.S)
+DIZI_LINK_RE = re.compile(
+    r'<a[^>]+href="https://www\.hdfilmcehennemi\.nl/dizi/([^"/]+)/"[^>]*title="([^"]*)"(.*?)</a>',
+    re.I | re.S)
 EMBED_RE = [
     re.compile(r'data-src="([^"]*video/embed[^"]*)"', re.I),
     re.compile(r'<iframe[^>]+src="([^"]*video/embed[^"]*)"', re.I),
@@ -68,34 +88,57 @@ def temizle(t):
     return t.strip()
 
 
-def katalog(log=print, limit=120):
-    """Ana sayfa + kategoriler → [(slug, ad, poster)]."""
-    gor, out = set(), []
+def _etiket_uygun(blok):
+    """TR-Dublaj kuralı: yalnız 'Dublaj *' (Dublaj & Altyazılı / Türkçe Dublaj)
+    ve 'Yerli' etiketliler; 'Türkçe Altyazılı'-yalnız, 'Yabancı Dizi' ve
+    etiketsiz kayıtlar elenir. blok = kartın kendi <a>…</a> içeriği."""
+    if "Yabancı Dizi" in blok:
+        return False
+    return ("Dublaj" in blok) or ("Yerli" in blok)
+
+
+def katalog(log=print, limit=400):
+    """Tüm arşiv yüzeyleri → ([(slug, ad, poster)…film], [(slug, ad, poster)…dizi]).
+    Kart-başına tam <a>…</a> bloğu parse edilir (etiket/poster komşu-kart sızmaz);
+    etiket filtresi: yalnız Dublaj/Yerli (TR-dublaj kuralı)."""
+    gor, diz_gor = set(), set()
+    film_out, dizi_out = [], []
     for sayfa in KATALOG_SAYFA:
-        if len(out) >= limit:
+        if len(film_out) >= limit:
             break
         try:
             html = istek(sayfa)
         except Exception as e:
-            log("   ⚠ katalog sayfası açılamadı %s: %s" % (sayfa, e))
+            log("   ⚠ katalog sayfası açılamadı %s: %s" % (sayfa.rsplit("/", 2)[-2][:34], e))
             continue
         for m in LINK_RE.finditer(html):
-            slug, ad = m.group(1).strip("/"), temizle(m.group(2))
+            slug, ad, blok = m.group(1).strip("/"), temizle(m.group(2)), m.group(3) or ""
             if not slug or slug in gor:
                 continue
             dusuk = slug.lower()
             if any(x in dusuk for x in KAPALI_SLUG):
                 continue
             gor.add(slug)
-            # poster: link çevresindeki ilk /images/ görseli
-            pencere = html[max(0, m.start() - 300): m.end() + 700]
+            if not _etiket_uygun(blok):
+                continue
             pm = re.search(r'(https://www\.hdfilmcehennemi\.nl/images/[^"\s]+?\.(?:webp|jpg|jpeg|png))',
-                           pencere)
-            out.append((slug, ad or slug, pm.group(1) if pm else ""))
-            if len(out) >= limit:
+                           blok)
+            film_out.append((slug, ad or slug, pm.group(1) if pm else ""))
+            if len(film_out) >= limit:
                 break
-        log("   … %s → toplam %d film" % (sayfa.rsplit("/", 2)[-2][:30], len(out)))
-    return out
+        # dublajlı diziler (ayrı akış — site-sayfası embed olarak eklenir)
+        for m in DIZI_LINK_RE.finditer(html):
+            slug, ad, blok = m.group(1).strip("/"), temizle(m.group(2)), m.group(3) or ""
+            if not slug or slug in diz_gor:
+                continue
+            diz_gor.add(slug)
+            if not _etiket_uygun(blok):
+                continue
+            pm = re.search(r'(https://www\.hdfilmcehennemi\.nl/images/[^"\s]+?\.(?:webp|jpg|jpeg|png))',
+                           blok)
+            dizi_out.append((slug, ad or slug, pm.group(1) if pm else ""))
+        log("   … %s → film %d / dizi %d" % (sayfa.rsplit("/", 2)[-2][:34], len(film_out), len(dizi_out)))
+    return film_out, dizi_out
 
 
 NODE_ONYUK = """
@@ -202,24 +245,33 @@ def cozumle(slug, log=print):
             "sayfa": KOK + "/" + slug + "/"}
 
 
-def cek(ROOT, log=print, film_limit=120, cozum_limit=60):
-    """Katalog + çözümleme → filmler.json'a TR-dublaj grubu olarak ekler.
-    (hd.json/hd.m3u ayrı dosya.)"""
+def cek(ROOT, log=print, film_limit=400, cozum_limit=60):
+    """TAM ARŞİV taraması: m3u8 çözümlenenler + KEŞFEDİLEN HER ŞEY kalıcı katalog.
+    Dublaj/Yerli etiketli her keşif hd_embed.json'a (film) / hd_embed_dizi.json'a
+    (dizi) kalıcı yazılır — sonraki turlarda WAF/limit ne olursa olsun kayıp olmaz.
+    m3u8 çözümü saatlik turlarla kademeli yükselir; m3u8-direkt her zaman kazanır.
+    (hd.json/hd.m3u ayrı dosya; filmler.json'a MERGE.)"""
     t0 = time.time()
-    kataloglar = katalog(log, film_limit)
-    if not kataloglar:
-        log("✗ hdfilmcehennemi: katalog boş (WAF engeli?)")
+
+    def _norm_ad(s):
+        return "".join(ch for ch in (s or "").lower() if ch.isalnum())
+
+    GRUP_F = "🎬 VOD Filmler | HD Cehennemi Web | TR Dublaj"
+    filmler_bulunan, diziler_bulunan = katalog(log, film_limit)
+    if not filmler_bulunan and not diziler_bulunan:
+        log("✗ hdfilmcehennemi: katalog boş (WAF engeli?) — embed katalog korunur")
         return 0
-    log("   → %d film bulundu; %d tanesi çözülecek…" % (
-        len(kataloglar), min(cozum_limit, len(kataloglar))))
+    log("   → %d film + %d dizi keşfedildi; %d tanesi m3u8'e çözülecek…" % (
+        len(filmler_bulunan), len(diziler_bulunan),
+        min(cozum_limit, len(filmler_bulunan))))
+
     kayit = []
-    for i, (slug, ad, poster) in enumerate(kataloglar[:cozum_limit], 1):
+    for i, (slug, ad, poster) in enumerate(filmler_bulunan[:cozum_limit], 1):
         r = cozumle(slug, log)
         if not r:
             continue
         kayit.append({
-            "ad": ad, "grup": "🎬 Filmler | HD Cehennemi | TR Dublaj",
-            "tvg": "", "url": r["url"],
+            "ad": ad, "grup": GRUP_F, "tvg": "", "url": r["url"],
             "poster": poster, "yil": "", "kalite": "1080p",
             "diller": ["tr", "en"],
             "sunucular": [
@@ -229,36 +281,88 @@ def cek(ROOT, log=print, film_limit=120, cozum_limit=60):
                  "kalite": "", "diller": []},
             ],
         })
-        log("   ✔ %d/%d «%s» → m3u8 ✓" % (i, min(cozum_limit, len(kataloglar)), ad[:40]))
-    # ── EMBED KATALOĞU MERGE (hd_embed.json — fetch_page harvest'ı; her turda korunur) ──
-    def _norm_ad(s):
-        return "".join(ch for ch in (s or "").lower() if ch.isalnum())
-    embed_kayit = []
+        log("   ✔ %d/%d «%s» → m3u8 ✓" % (i, min(cozum_limit, len(filmler_bulunan)), ad[:40]))
+
+    # ── EMBED KATALOG (kalıcı + kendi-büyüyen) ──
+    ep = os.path.join(ROOT, "hd_embed.json")
     try:
-        ep = os.path.join(ROOT, "hd_embed.json")
-        if os.path.exists(ep):
-            with open(ep, encoding="utf-8") as f:
-                gomulu = json.load(f).get("kanallar", [])
-        else:
-            gomulu = []
+        gomulu = json.load(open(ep, encoding="utf-8")).get("kanallar", [])
     except Exception:
         gomulu = []
-    if gomulu:
-        mevcut_ad = {_norm_ad(k.get("ad")) for k in kayit}
-        mevcut_url = {k.get("url") for k in kayit}
-        for k in gomulu:
-            u = k.get("url", "")
-            if not u or u in mevcut_url or _norm_ad(k.get("ad")) in mevcut_ad:
-                continue  # m3u8 çözülmüşse direkt kayıt kazanır
-            mevcut_ad.add(_norm_ad(k.get("ad")))
-            mevcut_url.add(u)
-            embed_kayit.append(k)
-        if embed_kayit:
-            log("   ➕ embed katalog: +%d film (hd_embed.json)" % len(embed_kayit))
-    hd_tumu = kayit + embed_kayit
-    if not kayit and not embed_kayit:
-        log("✗ hdfilmcehennemi: çözümlenen film yok (embed değişmiş/WAF)")
-        return 0
+    ad_index = {}
+    for i, k in enumerate(gomulu):
+        ad_index.setdefault(_norm_ad(k.get("ad")), i)
+    url_set = {str(s.get("url") or "").rstrip("/").lower()
+               for k in gomulu for s in k.get("sunucular", [])}
+    # 1) m3u8 çözülenler: embed'de METADATA KORUNARAK yükselt, yoksa ekle
+    for k in kayit:
+        n = _norm_ad(k.get("ad"))
+        ix = ad_index.get(n)
+        if ix is not None:
+            e = gomulu[ix]
+            e["url"] = k["url"]
+            e["sunucular"] = k["sunucular"]
+            e["kalite"] = k.get("kalite") or e.get("kalite")
+            e["grup"] = k.get("grup", e.get("grup"))
+            if not e.get("poster") and k.get("poster"):
+                e["poster"] = k["poster"]
+            if not e.get("yil") and k.get("yil"):
+                e["yil"] = k["yil"]
+        else:
+            gomulu.append(k)
+            ad_index[n] = len(gomulu) - 1
+        for s in k.get("sunucular", []):
+            url_set.add(str(s.get("url") or "").rstrip("/").lower())
+    # 2) KEŞFEDİLEN ama henüz çözülmeyen her film → embed kayıt (site-sayfası)
+    yeni_say = 0
+    for slug, ad, poster in filmler_bulunan:
+        n = _norm_ad(ad)
+        url = KOK + "/" + slug + "/"
+        if n in ad_index or url.rstrip("/").lower() in url_set:
+            continue
+        gomulu.append({"ad": ad, "grup": GRUP_F, "tvg": "", "url": url,
+                       "yil": "", "puan": None, "poster": poster,
+                       "kalite": "HD", "diller": ["tr"],
+                       "sunucular": [{"ad": "🎬 HD Cehennemi Web", "url": url,
+                                      "kalite": "", "diller": ["tr"]}]})
+        ad_index[n] = len(gomulu) - 1
+        yeni_say += 1
+    # 3) dublajlı diziler → hd_embed_dizi.json (site-sayfası; tüm bölümler)
+    dp = os.path.join(ROOT, "hd_embed_dizi.json")
+    try:
+        dizi_emb = json.load(open(dp, encoding="utf-8")).get("kanallar", [])
+    except Exception:
+        dizi_emb = []
+    eski_dizi = len(dizi_emb)
+    dizi_ix = {}
+    for i, k in enumerate(dizi_emb):
+        dizi_ix.setdefault(_norm_ad(k.get("ad")), i)
+    dizi_url = {str(s.get("url") or "").rstrip("/").lower()
+                for k in dizi_emb for s in k.get("sunucular", [])}
+    for slug, ad, poster in diziler_bulunan:
+        n = _norm_ad(ad)
+        url = KOK + "/dizi/" + slug + "/"
+        if n in dizi_ix or url.rstrip("/").lower() in dizi_url:
+            continue
+        dizi_emb.append({"ad": ad, "grup": "📺 VOD Diziler | HD Cehennemi Web | TR Dublaj",
+                         "tvg": "", "url": url, "yil": "", "puan": None,
+                         "poster": poster, "kalite": "HD", "diller": ["tr"],
+                         "sunucular": [{"ad": "🎬 HD Cehennemi Web", "url": url,
+                                        "kalite": "", "diller": ["tr"]}]})
+        dizi_ix[n] = len(dizi_emb) - 1
+    if yeni_say or len(dizi_emb) > eski_dizi:
+        log("   ➕ embed katalog: +%d yeni film, +%d yeni dizi (KALICI)" % (
+            yeni_say, len(dizi_emb) - eski_dizi))
+    try:
+        json.dump({"olusturma": datetime.now().isoformat(timespec="seconds"),
+                   "kaynak": "bot tam-arşiv taraması (self-growing)",
+                   "toplam": len(gomulu), "kanallar": gomulu},
+                  open(ep, "w", encoding="utf-8"), ensure_ascii=False)
+        json.dump({"toplam": len(dizi_emb), "kanallar": dizi_emb},
+                  open(dp, "w", encoding="utf-8"), ensure_ascii=False)
+    except Exception as e:
+        log("⚠ embed katalog yazılamadı: %s" % e)
+    hd_tumu = gomulu
     # hd.json + hd.m3u yaz
     js = json.dumps({"olusturma": datetime.now().isoformat(timespec="seconds"),
                      "toplam": len(hd_tumu), "kanallar": hd_tumu},
