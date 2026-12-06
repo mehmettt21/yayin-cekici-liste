@@ -57,6 +57,7 @@ KLASIK_BUTCESI = {
     "92.5.19.59": 240,
     "dizilla": 150,  # WAF 403 — hızlı başarısız
     "freedomx": 240, # kök M3U direkt gelir
+    "bigbull": 180,  # Actions IP'lerini kısıtlıyor — başarısızsa eski kanallar taşınır
 }
 HIZLI_TAM_BUTCE = int(os.environ.get("HIZLI_BUTCE_SN", "900"))
 
@@ -144,11 +145,12 @@ TASINABILIR = [
     ("92.5.19.59",  lambda u, g: _host(u) == "92.5.19.59"
                                   or g.startswith("92.5.19.59")),
     ("dizilla",     lambda u, g: "dizilla" in _host(u) or "dizilla" in g),
+    ("bigbullapp.com", lambda u, g: "bigbull" in _host(u) or g.startswith("bigbull")),
 ]
 # klasik site URL'inden taşima-adı + bütçe-adı eşleme
 KLASIK_ESLE = [("geil", "geil.to"), ("tvvoo", "tvvoo"),
                ("92.5.19.59", "92.5.19.59"), ("dizilla", "dizilla"),
-               ("freedomx", "freedomx")]
+               ("freedomx", "freedomx"), ("bigbull", "bigbullapp.com")]
 
 
 def klasik_esle(site):
