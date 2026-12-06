@@ -1214,6 +1214,172 @@ function metinKanallar(metin,grup){
  }
  return out;
 }
+var KOTU='schemas.android.com,w3.org,xmlpull.org,apache.org,json-schema.org,example.com,example.org,schema.org,github.com,google.com,android.com,googleapis.com,gstatic.com,ns.adobe.com,purl.org,xml.org,youtube.com,youtu.be,ytimg.com,googlevideo.com,ggpht.com,play.google.com,docs.google.com,firebaseio.com,crashlytics.com,sentry.io,app-measurement.com,doubleclick.net,googleadservices.com'.split(',');
+function kotuHost(u){try{var h=u.split('://')[1].split('/')[0].toLowerCase();for(var i=0;i<KOTU.length;i++)if(h.indexOf(KOTU[i])>-1)return true;return false}catch(e){return true}}
+function dec(u8){try{return new TextDecoder().decode(u8)}catch(e){return ''}}
+function dexStr(u8){
+ var out=[];try{
+  if(!u8||u8.length<64)return out;
+  var dv=new DataView(u8.buffer,u8.byteOffset,u8.byteLength);
+  var n=dv.getUint32(56,true),off=dv.getUint32(60,true);
+  if(!n||n>60000||off<112||off+n*4>u8.length)return out;
+  var td=new TextDecoder();
+  for(var i=0;i<n&&out.length<8000;i++){
+   var p=dv.getUint32(off+i*4,true);if(p>=u8.length)continue;
+   var len=0,sh=0,b;
+   while(p<u8.length){b=u8[p++];len|=(b&127)<<sh;if(!(b&128))break;sh+=7}
+   var q=p;while(q<u8.length&&u8[q]!==0&&q-p<4000)q++;
+   if(q>p+3){var s=td.decode(u8.subarray(p,q));if(s.length>3)out.push(s)}
+  }
+ }catch(e){}
+ return out;
+}
+function axmlStr(u8){
+ var out=[];try{
+  if(!u8||u8.length<36||u8[0]!==3||u8[1]!==0)return out;
+  var dv=new DataView(u8.buffer,u8.byteOffset,u8.byteLength);
+  var p=8;if(p+28>u8.length)return out;
+  if(dv.getUint16(p,true)!==1)return out;
+  var cnt=dv.getUint32(p+8,true),fl=dv.getUint32(p+16,true),ss=dv.getUint32(p+20,true);
+  if(cnt>5000||ss<28)return out;
+  var utf8=(fl&256)!==0,td=new TextDecoder(),td16=new TextDecoder('utf-16le');
+  for(var i=0;i<cnt;i++){
+   var o=p+ss+dv.getUint32(p+28+i*4,true);
+   if(o>=u8.length)continue;
+   if(utf8){
+    var c=u8[o++];if(c&128){c=((c&127)<<8)|u8[o++]}
+    var bl=u8[o++];if(bl&128){bl=((bl&127)<<8)|u8[o++]}
+    if(bl>0&&o+bl<=u8.length){var s=td.decode(u8.subarray(o,o+bl));if(s)out.push(s)}
+   }else{
+    var n2=dv.getUint16(o,true);o+=2;
+    if(n2&32768){n2=((n2&32767)<<16)|dv.getUint16(o,true);o+=2}
+    if(n2>0&&o+n2*2<=u8.length){var s2=td16.decode(u8.subarray(o,o+n2*2));if(s2)out.push(s2)}
+   }
+  }
+ }catch(e){}
+ return out;
+}
+function asciiStr(u8){
+ var out=[],m,s=dec(u8),rx=/[ -~]{8,}/g;
+ while((m=rx.exec(s))&&out.length<4000)out.push(m[0]);
+ return out;
+}
+function b64Bayt(metin){
+ try{var t=metin.replace(/[\s\r\n]+/g,'');
+  if(!/^[A-Za-z0-9+/=]{24,}$/.test(t)||t.length%4!==0)return null;
+  var bin=atob(t);var u=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}catch(e){return null}
+}
+function derinStr(s,al){
+ if(!s||s.length<12||s.length>2048)return;
+ var t=s.trim(),b=b64Bayt(t);
+ if(b){var d=dec(b);al(d);var t2=d.trim(),b2=b64Bayt(t2);if(b2)al(dec(b2))}
+ if(/^[0-9a-fA-F]{32,}$/.test(t)&&t.length%2===0){var h='';for(var i=0;i<t.length;i+=2)h+=String.fromCharCode(parseInt(t.substr(i,2),16));al(h)}
+ al(t.split('').reverse().join(''));
+}
+function xorTek(u8,al){
+ if(!u8||u8.length>262144)return;
+ var n=Math.min(u8.length,4096),aday=[];
+ for(var k=1;k<256;k++){var t=0;for(var i=0;i<n;i++){var c=u8[i]^k;if((c>31&&c<127)||c===9||c===10||c===13)t++}if(t>n*0.86)aday.push(k)}
+ aday.forEach(function(k){var d=new Uint8Array(u8.length);for(var i=0;i<u8.length;i++)d[i]=u8[i]^k;al(dec(d))});
+}
+function xorCok(u8,anahtarlar,al){
+ if(!u8||u8.length>262144)return;
+ var te=new TextEncoder();
+ (anahtarlar||[]).slice(0,40).forEach(function(key){
+  var kb;try{kb=te.encode(key)}catch(e){return}
+  if(!kb||!kb.length)return;
+  var d=new Uint8Array(u8.length);
+  for(var i=0;i<u8.length;i++)d[i]=u8[i]^kb[i%kb.length];
+  var s=dec(d);if(s.indexOf('http')>-1)al(s);
+ });
+}
+function aesCoz(u8,aesK,al){
+ if(typeof crypto==='undefined'||!crypto.subtle||!aesK||!aesK.length)return Promise.resolve();
+ if(!u8||u8.length>65536)return Promise.resolve();
+ var aday=[],temiz=dec(u8).replace(/\s+/g,'');
+ var b=b64Bayt(temiz);
+ if(b&&b.length%16===0&&b.length>16)aday.push(b);
+ if(u8.length%16===0&&u8.length>16)aday.push(u8);
+ if(!aday.length)return Promise.resolve();
+ aday=aday.slice(0,12);
+ var sifir=new Uint8Array(16),te=new TextEncoder(),isler=[];
+ aesK.slice(0,24).forEach(function(k){
+  var kb;try{kb=te.encode(k)}catch(e){return}
+  var ivler=[sifir];if(kb.length===32)ivler=[sifir,kb.slice(0,16)];
+  ivler.forEach(function(iv){
+   isler.push(crypto.subtle.importKey('raw',kb,{name:'AES-CBC'},false,['decrypt']).then(function(ck){
+    return Promise.all(aday.map(function(bl){
+     return crypto.subtle.decrypt({name:'AES-CBC',iv:iv},ck,bl).then(function(pt){al(dec(new Uint8Array(pt)))}).catch(function(){});
+    }));
+   }).catch(function(){}));
+  });
+ });
+ return Promise.all(isler);
+}
+function apkcikar(u8,grup){
+ return zipOku(u8).then(function(z){
+  if(!z)throw new Error('zip-okunamadi');
+  if(z.zip64)throw new Error('zip64');
+  var dexler=[],axmller=[],solar=[],metinler=[],diger=[];
+  z.girdiler.forEach(function(gg){
+   if(gg.uboy<=0)return;
+   var n=gg.ad.toLowerCase();
+   if(/\.dex$/.test(n)){if(dexler.length<4&&gg.uboy<20971520)dexler.push(gg)}
+   else if(n==='androidmanifest.xml'||(/\.xml$/.test(n)&&n.indexOf('res/')===0)){if(axmller.length<40)axmller.push(gg)}
+   else if(/\.so$/.test(n)){if(solar.length<4&&gg.uboy<8388608)solar.push(gg)}
+   else if((n.indexOf('assets/')>-1||n.indexOf('res/raw')>-1)&&gg.uboy<3145728){if(metinler.length<40)metinler.push(gg)}
+   else if(gg.uboy<262144){if(diger.length<30)diger.push(gg)}
+  });
+  var sec=dexler.concat(axmller,solar,metinler,diger);
+  dosyaDurum('📦 '+z.girdiler.length+' paket-dosyası — '+sec.length+' aday derin-taranıyor (dex/xml/şifre-çözüm)…');
+  return Promise.all(sec.map(function(gg){return zipAc(u8,gg).then(function(b){return{ad:gg.ad,b:b}}).catch(function(){return null})}));
+ }).then(function(par){
+  par=par.filter(Boolean);
+  dosyaDurum('🔎 gizli-katman çözülüyor (dex · binary-xml · şifre-bataryası)…');
+  var kan=[],havuz={},anahtarlar=[],aesK=[];
+  function urlEkle(u,gizli){
+   u=u.replace(/[.,;)\]}'">]+$/,'');
+   if(!/^https?:\/\/.+\./.test(u)||u.length>220||kotuHost(u))return;
+   if(!(u in havuz))havuz[u]=!!gizli;else if(!gizli)havuz[u]=false;
+  }
+  function urlTara(metin,gizli){if(!metin)return;var m,rx=/https?:\/\/[^\s"'<>\\]{6,}/g;while((m=rx.exec(metin)))urlEkle(m[0],gizli)}
+  function anahtarAday(s){if(!/^[\x20-\x7e]{4,32}$/.test(s))return;if(anahtarlar.length<40)anahtarlar.push(s);if((s.length===16||s.length===32)&&aesK.length<24)aesK.push(s)}
+  function strIsle(s){anahtarAday(s);urlTara(s,false);derinStr(s,function(m){urlTara(m,true)})}
+  var isler=[];
+  par.forEach(function(p){
+   var n=p.ad.toLowerCase(),b=p.b;
+   if(/\.dex$/.test(n)){dexStr(b).forEach(strIsle);return}
+   if(n==='androidmanifest.xml'||/\.xml$/.test(n)){
+    if(b&&b.length>36&&b[0]===3&&b[1]===0)axmlStr(b).forEach(strIsle);
+    else urlTara(dec(b),false);
+    return}
+   if(/\.so$/.test(n)){asciiStr(b).forEach(function(s){urlTara(s,false)});return}
+   var metin=dec(b),temiz=metin.replace(/\s+/g,'');
+   if(/\.m3u8?$|\.json$|\.txt$|\.cfg$/.test(n))metinKanallar(metin,grup).forEach(function(k){kan.push(k)});
+   urlTara(metin,false);
+   var b1=b64Bayt(temiz);
+   if(b1){urlTara(dec(b1),true);var b2=b64Bayt(dec(b1).replace(/\s+/g,''));if(b2)urlTara(dec(b2),true)}
+   if(/^[0-9a-fA-F]{48,}$/.test(temiz)&&temiz.length%2===0){
+    var hx='';for(var i=0;i<Math.min(temiz.length,8192);i+=2)hx+=String.fromCharCode(parseInt(temiz.substr(i,2),16));
+    urlTara(hx,true);
+   }
+   if(metin.length<1048576)urlTara(metin.split('').reverse().join(''),true);
+   xorTek(b,function(m){urlTara(m,true)});
+   xorCok(b,anahtarlar,function(m){urlTara(m,true)});
+   isler.push(aesCoz(b,aesK,function(m){urlTara(m,true)}));
+  });
+  return Promise.all(isler).then(function(){
+   var gor={},cik=kan;
+   kan.forEach(function(k){gor[k.url]=1});
+   Object.keys(havuz).forEach(function(u){
+    if(gor[u])return;gor[u]=1;
+    cik.push({ad:dosyaAdi(u),grup:grup+(havuz[u]?' | Gizli':' | Uygulama'),url:u});
+   });
+   return cik.slice(0,5000);
+  });
+ });
+}
 function dosyaEkle(f){
  var ad=(f.name||'').toLowerCase();
  var stem=(f.name||'Dosya').replace(/\.[^.]*$/,'').replace(/[<>"&|]/g,'').slice(0,38)||'Dosya';
@@ -1223,32 +1389,16 @@ function dosyaEkle(f){
  var grup=(tur==='apk'?'APK | ':'Dosya | ')+stem;
  dosyaDurum('📖 '+f.name+' ('+(f.size/1048576).toFixed(1)+' MB) okunuyor…');
  f.arrayBuffer().then(function(buf){
-  var u8=new Uint8Array(buf),zincir;
-  if(tur==='apk'){
-   zincir=zipOku(u8).then(function(z){
-    if(!z)throw new Error('zip-okunamadi');
-    if(z.zip64)throw new Error('zip64');
-    var secilen=z.girdiler.filter(function(g){
-     var n=g.ad.toLowerCase();
-     var yerel=n.indexOf('assets/')>-1||n.indexOf('res/raw')>-1;
-     var uz=/\.(m3u|m3u8|json|txt|cfg|xml)$/.test(n);
-     return yerel&&uz&&g.uboy>0&&g.uboy<3145728;
-    }).slice(0,40);
-    dosyaDurum('📦 '+z.girdiler.length+' paket-dosyası — '+secilen.length+' aday taranıyor…');
-    return Promise.all(secilen.map(function(g){return zipAc(u8,g).then(function(b){return metinKanallar(new TextDecoder().decode(b),grup)}).catch(function(){return []})}));
-   });
-  }else{
-   zincir=Promise.resolve([metinKanallar(new TextDecoder().decode(u8),grup)]);
-  }
-  zincir.then(function(listeler){
-   var gor={},kan=[];
-   listeler.forEach(function(l){l.forEach(function(k){if(k.url&&!gor[k.url]){gor[k.url]=1;kan.push(k)}})});
-   if(!kan.length){dosyaDurum('');toast('⚠ Dosya içinde yayın-listesi bulunamadı (gizli/şifreli olabilir)');return}
-   dosyaDurum('✔ '+kan.length+' yayın bulundu — kuyruğa yazılıyor…');
-   var govde=JSON.stringify({tur:'dosya',dosya:f.name,kanallar:kan.slice(0,5000),zaman:new Date().toISOString()});
+  var u8=new Uint8Array(buf);
+  var zincir=tur==='apk'?apkcikar(u8,grup):Promise.resolve([metinKanallar(new TextDecoder().decode(u8),grup)]);
+  zincir.then(function(kanallar){
+   if(!kanallar.length){dosyaDurum('');toast('⚠ Dosya içinde yayın-listesi bulunamadı (gizli/şifreli olabilir)');return}
+   var gs=kanallar.filter(function(k){return /\| Gizli$/.test(k.grup)}).length;
+   dosyaDurum('✔ '+kanallar.length+' yayın bulundu'+(gs?' ('+gs+' gizli-katmandan çözüldü)':'')+' — kuyruğa yazılıyor…');
+   var govde=JSON.stringify({tur:'dosya',dosya:f.name,kanallar:kanallar.slice(0,5000),zaman:new Date().toISOString()});
    ghYaz('istekler/istek-'+Date.now()+'.json',govde,'istek: dosya '+f.name,function(ok,kod){
-    dosyaDurum(ok?('✔ '+kan.length+' yayın bulundu — bot ~1-2 dk içinde listelere ekler'):'');
-    if(ok){toast('📁 '+kan.length+' yayın eklendi — bot ~1-2 dk içinde işler');tetikle('','⚡ Dosya-turu başladı — kanallar ~1-2 dk içinde listelerde')}
+    dosyaDurum(ok?('✔ '+kanallar.length+' yayın bulundu — bot ~1-2 dk içinde listelere ekler'):'');
+    if(ok){toast('📁 '+kanallar.length+' yayın eklendi'+(gs?' ('+gs+' gizli)':'')+' — bot ~1-2 dk içinde işler');tetikle('','⚡ Dosya-turu başladı — kanallar ~1-2 dk içinde listelerde')}
     else if(kod===-1)toast('📴 Dosya-istek cihazda kaydedildi — bağlantı gelince yollanır');
     else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
     else if(kod===403)toast('✗ Yetki yok — anahtarda ☑repo izni gerekli');
