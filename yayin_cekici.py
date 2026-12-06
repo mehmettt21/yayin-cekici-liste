@@ -266,44 +266,48 @@ def try_stremio(base, opener, timeout, log, limit=1200):
     metalar = []
     gorulen_meta = set()
     for k in mf.get("catalogs") or []:
-        kt = str(k.get("type") or "tv")
-        kurl = base + f"catalog/{quote(kt)}/{k.get('id')}.json"
-        # 'search' zorunlu katalog listelenemez; 'genre' zorunlusu seçeneklerden çekilir
-        zor = [x for x in (k.get("extra") or []) if x.get("isRequired")]
-        if any(x.get("name") == "search" for x in zor):
-            log(f"  … katalog atlandı (arama gerektiriyor): {k.get('name') or k.get('id')}")
+        try:
+            kt = str(k.get("type") or "tv")
+            kurl = base + f"catalog/{quote(kt)}/{k.get('id')}.json"
+            # 'search' zorunlu katalog listelenemez; 'genre' zorunlusu seçeneklerden çekilir
+            zor = [x for x in (k.get("extra") or []) if x.get("isRequired")]
+            if any(x.get("name") == "search" for x in zor):
+                log(f"  … katalog atlandı (arama gerektiriyor): {k.get('name') or k.get('id')}")
+                continue
+            geks = []
+            gx = [x for x in (k.get("extra") or []) if x.get("name") == "genre"]
+            if gx:
+                geks = gx[0].get("options") or []
+            ms, ids = [], set()
+
+            def ekle(yeni):
+                for m in yeni:
+                    mid = m.get("id")
+                    if mid and mid not in ids:
+                        ids.add(mid)
+                        ms.append(m)
+
+            def cek(u):
+                d = fetch_json_hops(opener, u, timeout, hop)
+                return (d or {}).get("metas") or []
+
+            ekle(cek(kurl))
+            # SAYFALAMA: skip=100..1000 — her katalogda TÜM içerik çekilir
+            for skip in range(100, 1001, 100):
+                yeni = cek(kurl + "?skip=" + str(skip))
+                if not yeni:
+                    break
+                onceki = len(ms)
+                ekle(yeni)
+                if len(ms) == onceki:
+                    break  # hepsi tekrarlı — sayfa bitti
+            # tür bazlı ek çekim (genre opsiyonları — ilk sayfalar)
+            for g0 in geks[:12]:
+                ekle(cek(kurl + "?genre=" + quote(g0)))
+            log(f'  ✓ Katalog "{k.get("name") or k.get("id")}" → {len(ms)} içerik')
+        except Exception as _ke:
+            log("  ⚠ katalog atlandı (%s): %s" % (k.get('name') or k.get('id'), type(_ke).__name__))
             continue
-        geks = []
-        gx = [x for x in (k.get("extra") or []) if x.get("name") == "genre"]
-        if gx:
-            geks = gx[0].get("options") or []
-        ms, ids = [], set()
-
-        def ekle(yeni):
-            for m in yeni:
-                mid = m.get("id")
-                if mid and mid not in ids:
-                    ids.add(mid)
-                    ms.append(m)
-
-        def cek(u):
-            d = fetch_json_hops(opener, u, timeout, hop)
-            return (d or {}).get("metas") or []
-
-        ekle(cek(kurl))
-        # SAYFALAMA: skip=100..1000 — her katalogda TÜM içerik çekilir
-        for skip in range(100, 1001, 100):
-            yeni = cek(kurl + "?skip=" + str(skip))
-            if not yeni:
-                break
-            onceki = len(ms)
-            ekle(yeni)
-            if len(ms) == onceki:
-                break  # hepsi tekrarlı — sayfa bitti
-        # tür bazlı ek çekim (genre opsiyonları — ilk sayfalar)
-        for g0 in geks[:12]:
-            ekle(cek(kurl + "?genre=" + quote(g0)))
-        log(f'  ✓ Katalog "{k.get("name") or k.get("id")}" → {len(ms)} içerik')
         for m in ms:
             mid = m.get("id")
             if not mid or mid in gorulen_meta:
