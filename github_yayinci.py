@@ -159,6 +159,9 @@ def kategori_grubu(k):
         kaynak = _kaynak_gorunur(u, g)
         while parca and parca[0].lower() in BASLIK_DUS:
             parca = parca[1:]
+        # ilk parça kaynak-başlığının kendisiyse tekrar etmesin ("WioSpor | WioSpor" olmasın)
+        if parca and parca[0].strip().lower() == kaynak.lower():
+            parca = parca[1:]
         alt = " | ".join(p for p in parca if p)
     return "%s | %s" % (baslik, kaynak) if not alt else "%s | %s | %s" % (baslik, kaynak, alt)
 
