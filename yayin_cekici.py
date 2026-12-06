@@ -522,10 +522,224 @@ def try_nuvio_paket(site, tarayici, opener, timeout, log):
     return ent
 
 
+import base64 as _b64mod
+import struct as _stmod
+
+try:
+    from Crypto.Cipher import AES as _AESmod
+    _aes_kutuphane = True
+except Exception:
+    _aes_kutuphane = False
+
+_BLOK_HOST = ("schemas.android.com", "w3.org", "xmlpull.org", "apache.org",
+              "json-schema.org", "example.com", "example.org", "schema.org",
+              "github.com", "google.com", "android.com", "googleapis.com",
+              "gstatic.com", "ns.adobe.com", "purl.org", "xml.org",
+              "youtube.com", "youtu.be", "ytimg.com", "googlevideo.com",
+              "ggpht.com", "play.google.com", "docs.google.com",
+              "firebaseio.com", "crashlytics.com", "sentry.io",
+              "app-measurement.com", "doubleclick.net",
+              "googleadservices.com")
+
+
+def _dex_stringler(v):
+    """classes.dex string-pool: uygulama kodundaki TÜM düz-stringler
+    (URL uçları, anahtarlar, endpointler burada yaşar)."""
+    out = []
+    try:
+        if len(v) < 64:
+            return out
+        boy, of = _stmod.unpack_from("<II", v, 0x38)
+        if not boy or boy > 60000 or of < 0x70 or of + boy * 4 > len(v):
+            return out
+        for i in range(min(boy, 8000)):
+            p = _stmod.unpack_from("<I", v, of + i * 4)[0]
+            if p >= len(v):
+                continue
+            uz, s = 0, 0
+            while p < len(v):
+                b = v[p]
+                p += 1
+                uz |= (b & 0x7F) << s
+                if not b & 0x80:
+                    break
+                s += 7
+            q = p
+            while q < len(v) and v[q] != 0 and q - p < 4000:
+                q += 1
+            if q > p + 3:
+                try:
+                    s2 = v[p:q].decode("utf-8", "replace")
+                    if len(s2) > 3:
+                        out.append(s2)
+                except Exception:
+                    pass
+    except Exception:
+        pass
+    return out
+
+
+def _axml_stringler(v):
+    """Binary-XML (AndroidManifest.xml + res/*.xml DERLENMİŞ hali) string-
+    pool: düz-metin-aramada GÖRÜNMEYEN meta-data API-hostları + strings.xml."""
+    out = []
+    try:
+        if len(v) < 36 or v[0] != 3 or v[1] != 0:
+            return out
+        tur, hs, boy, adet, stil, bayrak, ss, _ = _stmod.unpack_from("<HH6I", v, 8)
+        if tur != 1 or adet > 5000 or ss < 28 or ss >= boy:
+            return out
+        utf8 = bool(bayrak & 0x100)
+        for i in range(adet):
+            o = 8 + ss + _stmod.unpack_from("<I", v, 8 + 28 + i * 4)[0]
+            if o >= len(v):
+                continue
+            if utf8:
+                c = v[o]
+                o += 1
+                if c & 0x80:
+                    c = ((c & 0x7F) << 8) | v[o]
+                    o += 1
+                bl = v[o]
+                o += 1
+                if bl & 0x80:
+                    bl = ((bl & 0x7F) << 8) | v[o]
+                    o += 1
+                if 0 < bl and o + bl <= len(v):
+                    s = v[o:o + bl].decode("utf-8", "replace")
+                    if s:
+                        out.append(s)
+            else:
+                n = _stmod.unpack_from("<H", v, o)[0]
+                o += 2
+                if n & 0x8000:
+                    n = ((n & 0x7FFF) << 16) | _stmod.unpack_from("<H", v, o)[0]
+                    o += 2
+                if 0 < n and o + n * 2 <= len(v):
+                    s = v[o:o + n * 2].decode("utf-16-le", "replace")
+                    if s:
+                        out.append(s)
+    except Exception:
+        pass
+    return out
+
+
+def _ascii_stringler(v, sinir=4000):
+    """Native .so kütüphanelerinden düz-ascii stringler (gömülü-hostlar)."""
+    return [m.decode("latin-1", "replace")
+            for m in re.findall(rb"[ -~]{8,}", v[:8 * 1024 * 1024])[:sinir]]
+
+
+def _url_hasat(metin):
+    bul = []
+    for m in re.finditer(r'https?://[^\s"\'<>\\]{6,}', metin):
+        u = m.group(0).rstrip(".,;)]}'\">")
+        if len(u) > 220:
+            continue
+        h = u.split("://", 1)[-1].split("/")[0].lower()
+        if not re.match(r"^[a-z0-9.\-]+\.[a-z]{2,}", h):
+            continue
+        if any(x in h for x in _BLOK_HOST):
+            continue
+        bul.append(u)
+    return bul
+
+
+def _string_coz(t):
+    """Dex/axml stringleri üzerine hafif-çözüm bataryası (b64 2-katman,
+    hex, ters)."""
+    cik = []
+    if not t or len(t) < 12 or len(t) > 2048:
+        return cik
+    t = t.strip()
+    if re.fullmatch(r"[A-Za-z0-9+/=]{24,}", t) and len(t) % 4 == 0:
+        try:
+            d = _b64mod.b64decode(t).decode("utf-8", "replace")
+            cik.append(d)
+            t2 = d.strip()
+            if re.fullmatch(r"[A-Za-z0-9+/=]{24,}", t2) and len(t2) % 4 == 0:
+                cik.append(_b64mod.b64decode(t2).decode("utf-8", "replace"))
+        except Exception:
+            pass
+    if re.fullmatch(r"[0-9a-fA-F]{32,}", t) and len(t) % 2 == 0:
+        try:
+            cik.append(bytes.fromhex(t).decode("utf-8", "replace"))
+        except Exception:
+            pass
+    cik.append(t[::-1])
+    return cik
+
+
+def _gizli_katman(v, anahtarlar):
+    """Tek-dosya DERİN-ÇÖZÜM: base64(2-katman)/hex/ters/XOR-tek-bayt-brute/
+    XOR-çok-anahtar(dex'ten-hasat)/AES-CBC-anahtar-dene. Çözülen metinler."""
+    cikti = []
+    if not v or len(v) > 3 * 1024 * 1024:
+        return cikti
+    metin = v.decode("utf-8", "replace")
+    temiz = re.sub(r"\s+", "", metin)
+    if temiz and re.fullmatch(r"[A-Za-z0-9+/=]{24,}", temiz) and len(temiz) % 4 == 0:
+        try:
+            b = _b64mod.b64decode(temiz)
+            cikti.append(b.decode("utf-8", "replace"))
+            t2 = re.sub(r"\s+", "", b.decode("utf-8", "replace"))
+            if t2 and re.fullmatch(r"[A-Za-z0-9+/=]{24,}", t2) and len(t2) % 4 == 0:
+                cikti.append(_b64mod.b64decode(t2).decode("utf-8", "replace"))
+        except Exception:
+            pass
+    if temiz and re.fullmatch(r"[0-9a-fA-F]{48,}", temiz) and len(temiz) % 2 == 0:
+        try:
+            cikti.append(bytes.fromhex(temiz[:8192]).decode("utf-8", "replace"))
+        except Exception:
+            pass
+    if metin:
+        cikti.append(metin[::-1])
+    if len(v) <= 262144:
+        n = min(len(v), 4096)
+        for k in range(1, 256):
+            ornek = bytes(x ^ k for x in v[:n])
+            yaz = sum(1 for x in ornek if 32 <= x < 127 or x in (9, 10, 13))
+            if yaz > n * 0.86:
+                cikti.append(bytes(x ^ k for x in v).decode("latin-1", "replace"))
+        for key in (anahtarlar or [])[:40]:
+            if not key:
+                continue
+            kb = key.encode("latin-1", "replace")
+            tum = bytes(x ^ kb[i % len(kb)] for i, x in enumerate(v))
+            if b"http" in tum:
+                cikti.append(tum.decode("latin-1", "replace"))
+    if _aes_kutuphane and len(v) <= 65536:
+        aday = []
+        if len(v) % 16 == 0:
+            aday.append(v)
+        if temiz and re.fullmatch(r"[A-Za-z0-9+/=]{48,}", temiz) and len(temiz) % 4 == 0:
+            try:
+                bb = _b64mod.b64decode(temiz)
+                if len(bb) % 16 == 0:
+                    aday.append(bb)
+            except Exception:
+                pass
+        for key in (anahtarlar or []):
+            if len(key) not in (16, 24, 32):
+                continue
+            kb = key.encode("latin-1", "replace")
+            for blk in aday[:12]:
+                for iv in (b"\x00" * 16, kb[:16]):
+                    try:
+                        pt = _AESmod.new(kb, _AESmod.MODE_CBC, iv).decrypt(blk)
+                        if b"http" in pt:
+                            cikti.append(pt.decode("utf-8", "replace"))
+                    except Exception:
+                        pass
+    return cikti
+
+
 def try_apk(site, opener, timeout, log, limit=5000):
     """APK dosyasının İÇİNDEN yayın-ayarları hasat eder:
-    assets/ + res/raw içindeki .m3u/.json/.txt yapıları (IPTV-apk'ları
-    kanal-listelerini paket içinde taşır)."""
+    1) assets/ + res/raw: .m3u/.m3u8/.json/.txt/.cfg yapıları
+    2) DERİN-KATMAN (gizli/şifreli): classes.dex string-pool + binary-XML
+       (AXML — derlenmiş manifest/res) + native-.so stringleri + şifre-çözüm
+       bataryası (b64/hex/ters/XOR-brute/XOR-anahtar/AES-dene)"""
     import io as _io
     import zipfile as _zipfile
     st, hd, body = fetch(opener, site, timeout=max(timeout, 30))
@@ -543,53 +757,115 @@ def try_apk(site, opener, timeout, log, limit=5000):
         return []
     apk_ad = site.split("?")[0].rstrip("/").rsplit("/", 1)[-1]
     apk_ad = re.sub(r"\.apk$", "", apk_ad, flags=re.I) or "APK"
-    log("  📦 APK paketi: %s (%.1f MB, %d dosya) — içindekiler taranıyor…"
+    log("  📦 APK paketi: %s (%.1f MB, %d dosya) — derin-tarama…"
         % (apk_ad[:30], len(body) / 1048576, len(adlar)))
-    aday = []
+    dexler, axmller, soler, metinler, diger = [], [], [], [], []
     for n in adlar:
         nl = n.lower()
-        if ("assets/" in nl or "res/raw" in nl) and \
-                (nl.endswith((".m3u", ".m3u8", ".json", ".txt", ".xml", ".cfg"))):
-            try:
-                bilgi = zf.getinfo(n)
-            except Exception:
-                continue
-            if 0 < bilgi.file_size < 3 * 1024 * 1024:
-                aday.append(n)
-        if len(aday) >= 40:
-            break
-    out, gorulen = [], set()
-    for n in aday:
         try:
-            metin = zf.read(n).decode("utf-8", "replace")
+            boy = zf.getinfo(n).file_size
         except Exception:
             continue
-        parca = []
-        if "#EXTINF" in metin or n.lower().endswith((".m3u", ".m3u8")):
-            parca = _m3u_metin_ayristir(metin)
-        elif n.lower().endswith(".json"):
-            try:
-                parca = json_playlist_ayristir(json.loads(metin)) or []
-            except Exception:
-                parca = []
-        if not parca:
-            for m in re.finditer(r'https?://[^\s"\'<>]+', metin):
-                u = m.group(0)
-                if re.search(r"\.(m3u8|mp4|ts)(\?|$)", u) and u not in gorulen:
-                    gorulen.add(u)
-                    parca.append(mk_entry(u.rsplit("/", 1)[-1][:44] or "Yayın",
-                                          "APK | " + apk_ad, u))
-        for e in parca[:600]:
-            u = e.get("url")
-            if not u or u in gorulen:
-                continue
-            gorulen.add(u)
-            alt = (e.get("group") or "").strip()
-            grup = "APK | " + apk_ad + ((" | " + alt) if alt and alt != "JSON" else "")
-            out.append(mk_entry(e.get("name") or "Yayın", grup, u))
-        if len(out) >= limit:
+        if boy <= 0:
+            continue
+        if nl.endswith(".dex"):
+            if len(dexler) < 4 and boy < 20971520:
+                dexler.append(n)
+        elif nl == "androidmanifest.xml" or (nl.endswith(".xml") and nl.startswith("res/")):
+            if len(axmller) < 40:
+                axmller.append(n)
+        elif nl.endswith(".so"):
+            if len(soler) < 4 and boy < 8388608:
+                soler.append(n)
+        elif ("assets/" in nl or "res/raw" in nl) and boy < 3145728:
+            if len(metinler) < 40:
+                metinler.append(n)
+        elif boy < 262144:
+            if len(diger) < 30:
+                diger.append(n)
+        if len(dexler) + len(axmller) + len(soler) + len(metinler) + len(diger) >= 118:
             break
-    return out
+    log("  🔎 derin-çıkarma: %d dex · %d xml · %d .so · %d asset · %d diğer"
+        % (len(dexler), len(axmller), len(soler), len(metinler), len(diger)))
+    kanal, havuz, anahtarlar = [], {}, []
+
+    def url_ekle(u, gizli):
+        u = u.rstrip(".,;)]}'\">")
+        if not u.startswith("http") or len(u) > 220:
+            return
+        h = u.split("://", 1)[-1].split("/")[0].lower()
+        if not re.match(r"^[a-z0-9.\-]+\.[a-z]{2,}", h):
+            return
+        if any(x in h for x in _BLOK_HOST):
+            return
+        if u not in havuz:
+            havuz[u] = bool(gizli)
+        elif not gizli:
+            havuz[u] = False
+
+    def url_tara(metin, gizli):
+        for u in _url_hasat(metin or ""):
+            url_ekle(u, gizli)
+
+    okunan = dexler + axmller + soler + metinler + diger
+    for n in okunan:
+        try:
+            v = zf.read(n)
+        except Exception:
+            continue
+        nl = n.lower()
+        if nl.endswith(".dex"):
+            for s in _dex_stringler(v):
+                if re.match(r"^[\x20-\x7e]{4,32}$", s) and len(anahtarlar) < 40:
+                    anahtarlar.append(s)
+                url_tara(s, False)
+                for coz in _string_coz(s):
+                    url_tara(coz, True)
+        elif nl == "androidmanifest.xml" or (nl.endswith(".xml") and nl.startswith("res/")):
+            if v[:2] == b"\x03\x00":
+                for s in _axml_stringler(v):
+                    if re.match(r"^[\x20-\x7e]{4,32}$", s) and len(anahtarlar) < 40:
+                        anahtarlar.append(s)
+                    url_tara(s, False)
+            else:
+                url_tara(v.decode("utf-8", "replace"), False)
+        elif nl.endswith(".so"):
+            for s in _ascii_stringler(v):
+                url_tara(s, False)
+        else:
+            metin = v.decode("utf-8", "replace")
+            parca = []
+            if "#EXTINF" in metin or nl.endswith((".m3u", ".m3u8")):
+                parca = _m3u_metin_ayristir(metin)
+            elif nl.endswith(".json"):
+                try:
+                    parca = json_playlist_ayristir(json.loads(metin)) or []
+                except Exception:
+                    parca = []
+            for e in parca[:600]:
+                u = e.get("url")
+                if not u or u in havuz:
+                    continue
+                alt = (e.get("group") or "").strip()
+                grup = "APK | " + apk_ad + ((" | " + alt) if alt and alt != "JSON" else "")
+                kanal.append(mk_entry(e.get("name") or "Yayın", grup, u))
+            url_tara(metin, False)
+            for coz in _gizli_katman(v, anahtarlar):
+                url_tara(coz, True)
+    gizli_say = 0
+    gor = {e.get("url") for e in kanal}
+    for u, gz in havuz.items():
+        if u in gor:
+            continue
+        gor.add(u)
+        if gz:
+            gizli_say += 1
+        kanal.append(mk_entry(u.rsplit("/", 1)[-1][:44] or "Yayın",
+                              "APK | " + apk_ad + (" | Gizli" if gz else " | Uygulama"), u))
+    if kanal:
+        log("  ✔ APK-derin: %d yayın (%d gizli-katmandan çözüldü)"
+            % (len(kanal), gizli_say))
+    return kanal[:limit]
 
 
 def nuvio_manifest_mu(body):
