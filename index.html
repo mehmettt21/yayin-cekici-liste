@@ -74,6 +74,12 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .stat span{display:block;margin-top:3px}
 footer.alt{max-width:860px;margin:22px auto 0;text-align:center;color:var(--ikinci);font-size:.68rem}
 .btn:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+.bolum{max-width:884px;margin:26px auto 2px;display:flex;align-items:center;gap:12px;padding:0 2px}
+.bicn{width:36px;height:36px;flex:0 0 auto;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,var(--vurgu),var(--vurgu2));color:var(--vyazi);box-shadow:0 4px 14px color-mix(in srgb,var(--vurgu) 30%,transparent)}
+.bicn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btx h3{margin:0;font-size:1.02rem;font-family:var(--fontb);letter-spacing:.3px}
+.btx p{margin:2px 0 0;color:var(--ikinci);font-size:.72rem}
+.bolum::after{content:'';flex:1;height:1px;background:var(--cizgi);margin-left:6px}
 body{font-weight:var(--agirlik,400)}
 /* ---- 64: ana-ekran profesyonel restyle ---- */
 header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;padding:10px 14px;border:1px solid var(--cizgi);border-radius:16px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 10px 34px #00000059}
@@ -124,6 +130,26 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <h2 class="vbaslik" id="vitFilmB" style="display:none">Son Eklenen Filmler</h2>
 <div class="vitrin" id="vitFilm" style="display:none"></div>
 
+
+<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 9.5v5l4-2.5z"/></svg></span><div class="btx"><h3>İçerik & İzleme</h3><p>Ara · kategoriye göre filtrele · dokun & izle</p></div></div>
+<div class="ara" style="max-width:860px"><input id="ara" placeholder="🔍 Kanal ara…"></div>
+<div class="cips" id="modcips" style="max-width:860px;margin:0 auto 6px">
+ <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
+ <button class="cip" id="mHepsi">⭐ Hepsi</button>
+ <button class="cip" id="mTum">🌍 Tümü</button>
+ <button class="cip" id="mNtv">📡 NTVSTREAM</button>
+ <button class="cip" id="mFilm">🎬 Filmler</button>
+ <button class="cip" id="mDizi">📺 Diziler</button>
+</div>
+<div class="cips" id="katcips" style="max-width:860px;margin:0 auto"></div>
+<div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
+<div class="cips" id="cipsyil" style="max-width:860px;margin:0 auto"></div>
+<div class="cips" id="kaynakcips" style="max-width:860px;margin:0 auto"></div>
+<h2 id="kaynakBaslik" style="display:none;max-width:860px;margin:18px auto 10px;font-size:1.05rem;text-align:center"></h2>
+<div class="izge" id="izge" style="max-width:860px"></div>
+<p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
+
+<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><path d="M9.5 14.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 1 0-5.7-5.7l-1.2 1.2M14.5 9.5a4 4 0 0 0-5.7 0L6 12.3a4 4 0 1 0 5.7 5.7l1.2-1.2"/></svg></span><div class="btx"><h3>Bağlantı & İndirme</h3><p>Xtream giriş bilgileri · playlist linkleri · aynalar</p></div></div>
 <div class="kart">
  <h2>IPTV BAĞLANTISI — Xtream giriş</h2>
  <p>Uygulaması <b>"Xtream / Kullanıcı adı-Şifre"</b> soruyorsa — Playlist URL isteyen uygulamalarda alttaki bağlantıyı kullan:</p>
@@ -179,6 +205,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  </div>
 </div>
 
+
+<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><path d="M5 19a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M4 11a9 9 0 0 1 9 9M4 5a15 15 0 0 1 15 15"/></svg></span><div class="btx"><h3>Kaynaklar & Tarama</h3><p>Site/paket ekle · bot taramaları · istek sonuçları</p></div></div>
 <div class="kart">
  <h2>Kaynaklar &amp; Tarama</h2>
  <p>Bot şunları düzenli tarayıp yayınları listelere ekler:</p>
@@ -205,13 +233,20 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <p class="bilgi" id="istekSonuc" style="display:none;margin-top:8px"></p>
 </div>
 
+
+<div class="bolum"><span class="bicn"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7.5" cy="17" r="2"/></svg></span><div class="btx"><h3>Ayarlar</h3><p>Tema · yazı tipi · kalınlık & renk · kişisel relay</p></div></div>
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
  <p>46 premium tema (görsel-referanslı setler dahil) · 30 yazı tipi · kalınlık & renk — cihazında saklanır:</p>
+ <div class="etik">Tema</div>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
+ <div class="etik">Yazı tipi</div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
+ <div class="etik">Yazı rengi</div>
  <div class="cips" id="renkcips" style="margin-top:8px"></div>
+ <div class="etik">Yazı kalınlığı</div>
  <div class="cips" id="agcips" style="margin-top:8px"></div>
+ <div class="etik">Kişisel relay (gelişmiş)</div>
  <div class="ara" style="margin-top:10px">
   <input id="relayGir" placeholder="🌐 Kişisel relay (isteğe bağlı) — http://IP:8899" autocomplete="off" style="flex:1">
   <button class="btn btn2" id="relayKayit" style="width:auto;padding:0 14px">Kaydet</button>
@@ -221,22 +256,6 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 </div>
 
 
-<div class="ara" style="max-width:860px"><input id="ara" placeholder="🔍 Kanal ara…"></div>
-<div class="cips" id="modcips" style="max-width:860px;margin:0 auto 6px">
- <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
- <button class="cip" id="mHepsi">⭐ Hepsi</button>
- <button class="cip" id="mTum">🌍 Tümü</button>
- <button class="cip" id="mNtv">📡 NTVSTREAM</button>
- <button class="cip" id="mFilm">🎬 Filmler</button>
- <button class="cip" id="mDizi">📺 Diziler</button>
-</div>
-<div class="cips" id="katcips" style="max-width:860px;margin:0 auto"></div>
-<div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
-<div class="cips" id="cipsyil" style="max-width:860px;margin:0 auto"></div>
-<div class="cips" id="kaynakcips" style="max-width:860px;margin:0 auto"></div>
-<h2 id="kaynakBaslik" style="display:none;max-width:860px;margin:18px auto 10px;font-size:1.05rem;text-align:center"></h2>
-<div class="izge" id="izge" style="max-width:860px"></div>
-<p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 <footer class="alt">Yayın Çekici Web · GitHub Pages altyapısı · kanallar botla otomatik tazelenir</footer>
 <div id="yaprak"><div class="pencere">
  <h3 id="yAd"></h3><p id="yGrup"></p>
