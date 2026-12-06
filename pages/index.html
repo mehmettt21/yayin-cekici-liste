@@ -1173,10 +1173,10 @@ function kaynakCiz(){
    if(String(ISTEK_SONUC[i].url||'').toLowerCase()===tam){
     var nd=String(ISTEK_SONUC[i].neden||'yayın bulunamadı').replace(/</g,'&lt;');
     if(nd.length>72)nd=nd.slice(0,72)+'…';
-    return{n:0,durum:' · <span style="color:#e5533c">✗ '+nd+' — yeniden ekleyebilirsin</span>'};
+    return{n:0,durum:' · <span style="color:#e5533c">💀 ÖLÜ: '+nd+' · Sil-e — ya-da-yeniden-dene</span>'};
    }
   }
-  return{n:0,durum:' · <span class="bilgi">'+(window.BOT_CALISIYOR?'⏳ bot ŞİMDİ tarıyor (2-3dk)':'⏳ bot-sırasında — ⚡ Cihazda dene')+'</span>'};
+  return{n:0,durum:' · <span class="bilgi">'+(window.BOT_CALISIYOR?'⏳ bot-ŞİMDİ-tarıyor':'⏳ sırada · ⚡Dene')+'</span>'};
  }
  $('kaynaklar').innerHTML=SITELER.map(function(s,i){
   var d=sayNedir(s);
@@ -1206,20 +1206,36 @@ function kaynakYukle(){
  }).catch(function(){$('kaynaklar').innerHTML='<p class="bilgi">Kaynak listesi alınamadı</p>'});
 }
 function kaynakSil(url,btn){
- /* KAYIP-SIZ silme: TEKİL istek dosyası → sunucu bot_siteler'den çıkarır */
- var dosya='istekler/sil-'+Date.now()+'.json';
- var govde=JSON.stringify({url:url,tur:'sil',zaman:new Date().toISOString()});
- ghYaz(dosya,govde,'istek: sil '+url,
-  function(ok,kod){
-   if(btn){btn.disabled=false;btn.textContent='Sil'}
-   if(ok){toast('🗑 Silme isteği kuyruğa alındı — kanallar ~1-2 dk içinde düşer');kaynakYukle();tetikle('','🧹 Temizlik turu başladı — kanallar ~1-2 dk içinde listelerden düşer',url)}
-   else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
-   else if(kod===403){toast('✗ Yetki yok — anahtarda ☑repo izni gerekli')}
-   else if(kod===409){toast('⏳ Çakışma — biraz bekleyip tekrar dene')}
-   else if(kod===-1){}
-   else if(kod===0){toast('✗ Ağ hatası — istek cihazda bekletildi');}
-   else toast('✗ Silinemedi (HTTP '+kod+')');
+ if(btn){btn.disabled=true;btn.textContent='…'}
+ /* 1) ANINDA-UI'dan-düş */
+ SITELER=SITELER.filter(function(x){return x!==url});
+ kaynakCiz();
+ /* 2) ANINDA-KALICI: bot_siteler.txt'i DÜZENLE (sil-istek-dosyası-GEREKMEZ) */
+ fetch('bot_siteler.txt?t='+Date.now())
+ .then(function(r){return r.text()})
+ .then(function(t){
+  var yeni=t.split(/\r?\n/).map(function(s){return s.trim()})
+   .filter(function(s){return s&&s.toLowerCase()!==String(url).trim().toLowerCase()}).join('\n')+'\n';
+  ghYaz('bot_siteler.txt',yeni,'sil: aninda cikar '+url,function(ok,kod){
+   if(ok){
+    toast('🗑 ANINDA silindi — kanalları düşürmek için temizlik-turu tetikleniyor');
+    tetikle('','🧹 Temizlik-turu — silinen-kaynağın-kanalları-düşüyor',url);
+   }else if(kod===-1){/* offline-kuyrukta — bağlantı-gelince-otomatik-yollar */}
+   else if(kod===401){toast('🔑 Anahtar-geçersiz — yeniden-gir');anahtarYenile()}
+   else if(kod===403){toast('✗ Yetki-yok — anahtarda-☑repo-gerekli')}
+   else{
+    /* yedek-yol: klasik-sil-istek-dosyası */
+    var govde=JSON.stringify({url:url,tur:'sil',zaman:new Date().toISOString()});
+    ghYaz('istekler/sil-'+Date.now()+'.json',govde,'istek: sil '+url,function(ok2,kod2){
+     if(ok2){toast('🗑 Silme-isteği-yollandı — kanallar-~1-2dk-içinde-düşer');tetikle('','🧹 Temizlik-turu başladı',url)}
+     else if(kod2!==-1&&kod2!==0)toast('✗ Silinemedi (HTTP-'+kod2+')');
+    });
+   }
   });
+ }).catch(function(){
+  if(btn){btn.disabled=false;btn.textContent='Sil'}
+  toast('✗ Ağ-hatası — tekrar-dene');
+ });
 }
 /* GitHub dosya yazımı: sha (API) + güncel içerik — AĞ hatasında 3-retry,
    yine-de-yazılamazsa CİHAZ-KUYRUĞU'na girer (internet gelince otomatik yollar) */
@@ -1338,25 +1354,37 @@ function onizleBirlestir(){
  var taze=on.filter(function(k){return !bot[k.url]});
  if(taze.length)KANALLAR=taze.map(function(k){return{ad:k.ad,grup:'⚡ Anında | '+(k.grup||'Önizleme'),url:k.url,tvg:k.ad||''}}).concat(KANALLAR);
 }
+function onizleBitir(t){
+ var tt=String(t||'').replace(/^\s+/,'');
+ if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
+  toast('ℹ Stremio-addon manifesti — katalog-addonları yayın-VERMEZ (bot-de-bilgi-verir)');return;
+ }
+ var kan=metinKanallar(t,'Önizleme');
+ if(kan.length){
+  onizleKaydet(kan);onizleBirlestir();
+  try{ciz()}catch(e){}
+  try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
+  toast('⚡ '+kan.length+' yayın ANINDA çekildi — İzleme-sekmesinde!');
+ }else toast('ℹ Liste-içi-yayın-yok — bot-paralel-işliyor');
+}
 function onizleCek(u){
  toast('⚡ Cihaz-direkt-çekim deneniyor…');
  fetch(u,{mode:'cors'}).then(function(r){
   if(!r.ok)throw new Error('HTTP '+r.status);
   return r.text();
- }).then(function(t){
-  var tt=t.replace(/^\s+/,'');
-  if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
-   toast('ℹ Stremio-addon manifesti — katalog-addonları yayın-VERMEZ (bot-de-bilgi-verir)');return;
-  }
-  var kan=metinKanallar(t,'Önizleme');
-  if(kan.length){
-   onizleKaydet(kan);onizleBirlestir();
-   try{ciz()}catch(e){}
-   try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
-   toast('⚡ '+kan.length+' yayın ANINDA cihazda çekildi — İzleme-sekmesinde!');
-  }else toast('ℹ Cihaz-direkt-çekim: liste-içi-yayın-yok — bot-paralel-işliyor');
- }).catch(function(){
-  toast('ℹ Cihaz-direkt-çekilemedi (CORS/engel) — bot-paralel-tarıyor (2-3dk)');
+ }).then(onizleBitir).catch(function(){
+  /* CORS/engel — RELAY ile AŞ: relay ACAO:* döner, cihaz-çekimi açar */
+  relayAdresAl(function(adres){
+   if(adres&&!(location.protocol==='https:'&&adres.indexOf('https:')!==0)){
+    toast('🔁 CORS-engeli — relay üzerinden aşılıyor…');
+    fetch(adres.replace(/\/+$/,'')+'/relay/?url='+encodeURIComponent(u),{mode:'cors'})
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})
+    .then(onizleBitir)
+    .catch(function(){toast('ℹ Relay de çekemedi — bot-paralel-tarıyor (2-3dk)')});
+    return;
+   }
+   toast('ℹ CORS-engeli: relay-KUR (Ayarlar→Kişisel-relay: python relay.py ya-da Workers) — bu-süre-bot-paralel-tarıyor (2-3dk)');
+  });
  });
 }
 function tetikle(url,msj,sil){
