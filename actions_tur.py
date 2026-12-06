@@ -57,7 +57,7 @@ KLASIK_BUTCESI = {
     "92.5.19.59": 240,
     "dizilla": 150,  # WAF 403 — hızlı başarısız
     "freedomx": 240, # kök M3U direkt gelir
-    "bigbull": 300,  # Actions IP kısıtında proxy-hop yavaş: geniş bütçe; aşarsa taşınır
+    "bigbull": 700,  # 558 stream çözümü tam sığar (bütçe-aşımı = kanal kaybı)
 }
 HIZLI_TAM_BUTCE = int(os.environ.get("HIZLI_BUTCE_SN", "900"))
 
@@ -177,6 +177,16 @@ def _bot_hostler():
     return hs
 
 
+def _grup_ciplak(g):
+    """Profesyonel önekten arındırılmış grup (taşıma-eşleşmeleri için):
+    '📡 Canlı Yayınlar | BigBull | Spor' → 'bigbull | spor'"""
+    g = (g or "").lower()
+    for on in ("📡 canlı yayınlar", "📺 diziler", "🎬 filmler"):
+        if g.startswith(on):
+            return g[len(on):].strip(" |")
+    return g
+
+
 def eski_tasimalar(basarisiz):
     """Önceki tum.m3u'dan, bu turda çekilemeyen kaynaklara ait entryleri döndürür.
     EVRENSEL KORUMA: bot_siteler'deki her kaynak-host'unun eski kanalları da
@@ -189,7 +199,7 @@ def eski_tasimalar(basarisiz):
     hostler = _bot_hostler()
     for e in eski:
         u = (e.get("url") or "").lower()
-        g = (e.get("group") or "").lower()
+        g = _grup_ciplak(e.get("group"))
         uh = _host(e.get("url") or "")
         eslesme = any(k(u, g) for _ad, k in kosullar) or \
             any(h and (uh == h or uh.endswith("." + h) or h in uh) for h in hostler)
