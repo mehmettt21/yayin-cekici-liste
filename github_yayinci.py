@@ -243,9 +243,29 @@ def _m3u_plus(kanallar):
     return ("\n".join(satir) + "\n").encode("utf-8")
 
 
-def _xtream_dosyalari():
+def _xtream_dosyalari(kimlik=None):
     """TR-filtreli Xtream uyumluluk dosyaları üretir.
-    Döndürür: get.php/liste.m3u (m3u_plus) + player_api.php (login)."""
+    Döndürür: get.php/liste.m3u (m3u_plus) + player_api.php (login).
+    kimlik None → kökteki kimlik.json okunur (UI'dan değiştirilebilir)."""
+    kim = {"kullanici": "yayin", "sifre": "cekici6703", "baglanti": 25}
+    if isinstance(kimlik, dict) and kimlik.get("kullanici"):
+        kim.update({k: kimlik[k] for k in ("kullanici", "sifre", "baglanti")
+                    if kimlik.get(k) is not None})
+    else:
+        try:
+            p = os.path.join(os.path.dirname(CIKTI) or ".", "kimlik.json")
+            if os.path.exists(p):
+                d = json.load(open(p, encoding="utf-8"))
+                if isinstance(d, dict) and d.get("kullanici"):
+                    kim["kullanici"] = str(d["kullanici"])
+                    kim["sifre"] = str(d.get("sifre") or kim["sifre"])
+                    kim["baglanti"] = int(d.get("baglanti") or 25)
+        except Exception:
+            pass
+    try:
+        kim["baglanti"] = max(1, min(25, int(kim.get("baglanti") or 25)))
+    except Exception:
+        kim["baglanti"] = 25
     jp = os.path.join(CIKTI, "yayinlar.json")
     kanallar = []
     try:
@@ -274,11 +294,11 @@ def _xtream_dosyalari():
     m3u = m3u_profesyonel(kanallar, vod_cift)
     hepsi_json = json_playlist(sirali, "hepsi (canli+dizi+film, profesyonel kaynak sirasi)")
     login = json.dumps({
-        "user_info": {"username": "yayin", "password": "cekici6703",
+        "user_info": {"username": kim["kullanici"], "password": kim["sifre"],
                       "message": "", "auth": 1, "status": "Active",
                       "exp_date": None, "is_trial": "0",
                       "active_conns": "0", "created_at": "0",
-                      "max_connections": "25",
+                      "max_connections": str(kim["baglanti"]),
                       "allowed_output_formats": ["m3u8", "ts"]},
         "server_info": {"url": "raw.githubusercontent.com", "port": "443",
                         "https_port": "443", "server_protocol": "https",
