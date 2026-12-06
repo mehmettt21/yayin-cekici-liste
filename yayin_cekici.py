@@ -399,6 +399,199 @@ def cloudstream_repo_mu(body):
         and not d.get("catalogs") and not isinstance(d.get("resources"), list)
 
 
+def _metinden_site_cek(metin, sinir=6):
+    """JS/JSON metninden kaynak-SITE uçları çıkarır (mainUrl öncelikli;
+    altyapı/CDN adresleri elenir)."""
+    bul, gor = [], set()
+    for m in re.finditer(r'(?:mainUrl|baseUrl|BASE_URL|MAIN_URL|apiUrl|API_URL|host|HOST)\s*[:=]\s*["\'](https?://[^"\']+?)["\']',
+                         metin):
+        u = m.group(1).strip().rstrip("/")
+        if u not in gor and _site_uygun_mu(u):
+            gor.add(u)
+            bul.append(u)
+    for m in re.finditer(r'https?://[A-Za-z0-9\.\-_]+\.[A-Za-z]{2,}(?::\d+)?(?:/[A-Za-z0-9\./_\-]*)?',
+                         metin):
+        u = m.group(0).rstrip("/")
+        if u not in gor and _site_uygun_mu(u):
+            gor.add(u)
+            bul.append(u)
+    return bul[:sinir]
+
+
+_ALTYAPI_HOST = ("github.com", "gitlab.com", "raw.githubusercontent", "jsdelivr",
+                 "schema.org", "w3.org", "android.com", "googleapis", "gstatic",
+                 "google.com", "facebook", "telegram", "t.me", "youtube",
+                 "discord", "twitter", "cloudflare-dns", "openssl", "apache",
+                 "example.com", "wikipedia", "sentry", "firebase", "gravatar",
+                 "akamai", "unpkg", "kotlinlang", "jetbrains", "mozilla",
+                 "adobe", "apple.com", "microsoft", "npmjs")
+
+
+def _site_uygun_mu(u):
+    h = u.split("://", 1)[-1].split("/")[0].lower()
+    return h and not any(x in h for x in _ALTYAPI_HOST)
+
+
+def try_cloudstream_repo(site, tarayici, opener, timeout, log):
+    """Cloudstream repo.json → eklenti (.cs3) JS'lerindeki kaynak-SITE
+    adreslerini çıkarır ve her siteyi DOĞRUDAN tarar (uzantı→yayın)."""
+    st, hd, body = fetch(opener, site, timeout=timeout)
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return []
+    eklentiler = []
+    for l in d.get("pluginLists") or []:
+        if isinstance(l, dict):
+            for k in ("url", "cs3", "plugin", "file"):
+                if isinstance(l.get(k), str) and l[k].startswith("http"):
+                    eklentiler.append(l[k])
+    for l in d.get("plugins") or []:
+        if isinstance(l, dict):
+            for k in ("url", "file", "cs3"):
+                if isinstance(l.get(k), str) and l[k].startswith("http"):
+                    eklentiler.append(l[k])
+    log("  ☁ Cloudstream repo: %d eklenti — kaynak-siteler çıkarılıyor…" % len(eklentiler))
+    ent = []
+    for cs in eklentiler[:8]:
+        try:
+            st2, hd2, b2 = fetch(opener, cs, timeout=timeout)
+            metin = decode(b2 or b'')
+        except Exception:
+            continue
+        for s in _metinden_site_cek(metin, 4):
+            if tarayici._derinlik >= 1 or len(ent) >= 1500:
+                break
+            try:
+                tarayici._derinlik += 1
+                e, yontem = tarayici.site_tara(s)
+                if e:
+                    log("  ✓ %s → %s yayın" % (s[:54], len(e)))
+                    ent += e
+            except Exception:
+                pass
+            finally:
+                tarayici._derinlik -= 1
+    return ent
+
+
+def try_nuvio_paket(site, tarayici, opener, timeout, log):
+    """Nuvio manifest → (1) Stremio-uyumlu addon manifestleri tam-tarama,
+    (2) scraper JS'lerindeki kaynak-siteleri çıkar-tara."""
+    st, hd, body = fetch(opener, site, timeout=timeout)
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return []
+    ent = []
+    for a in d.get("addons") or []:
+        if isinstance(a, dict) and isinstance(a.get("manifestUrl"), str):
+            stab = stremio_tabani(a["manifestUrl"])
+            if stab and len(ent) < 1200:
+                try:
+                    e = try_stremio(stab, opener, timeout, log, max_sn=180)
+                    if e:
+                        log("  ✓ addon %s → %s yayın" % (stab[:50], len(e)))
+                        ent += e
+                except Exception:
+                    pass
+    jsler = []
+    for s in d.get("scrapers") or []:
+        if isinstance(s, dict) and isinstance(s.get("filename"), str):
+            jsler.append(s["filename"])
+    log("  🧩 Nuvio: %d scraper — kaynak-siteler çıkarılıyor…" % len(jsler))
+    for js in jsler[:4]:
+        try:
+            st2, hd2, b2 = fetch(opener, js, timeout=timeout)
+            metin = decode(b2 or b'')
+        except Exception:
+            continue
+        for s in _metinden_site_cek(metin, 4):
+            if tarayici._derinlik >= 1 or len(ent) >= 1500:
+                break
+            try:
+                tarayici._derinlik += 1
+                e, yontem = tarayici.site_tara(s)
+                if e:
+                    log("  ✓ %s → %s yayın" % (s[:54], len(e)))
+                    ent += e
+            except Exception:
+                pass
+            finally:
+                tarayici._derinlik -= 1
+    return ent
+
+
+def try_apk(site, opener, timeout, log, limit=5000):
+    """APK dosyasının İÇİNDEN yayın-ayarları hasat eder:
+    assets/ + res/raw içindeki .m3u/.json/.txt yapıları (IPTV-apk'ları
+    kanal-listelerini paket içinde taşır)."""
+    import io as _io
+    import zipfile as _zipfile
+    st, hd, body = fetch(opener, site, timeout=max(timeout, 30))
+    if not body or len(body) < 800:
+        return []
+    if len(body) > 80 * 1024 * 1024:
+        log("  ⚠ APK çok büyük (%.0f MB) — atlandı" % (len(body) / 1048576))
+        return []
+    try:
+        zf = _zipfile.ZipFile(_io.BytesIO(body))
+    except Exception:
+        return []
+    adlar = zf.namelist()
+    if not any("AndroidManifest.xml" == n or n.endswith(".dex") for n in adlar[:60]):
+        return []
+    apk_ad = site.split("?")[0].rstrip("/").rsplit("/", 1)[-1]
+    apk_ad = re.sub(r"\.apk$", "", apk_ad, flags=re.I) or "APK"
+    log("  📦 APK paketi: %s (%.1f MB, %d dosya) — içindekiler taranıyor…"
+        % (apk_ad[:30], len(body) / 1048576, len(adlar)))
+    aday = []
+    for n in adlar:
+        nl = n.lower()
+        if ("assets/" in nl or "res/raw" in nl) and \
+                (nl.endswith((".m3u", ".m3u8", ".json", ".txt", ".xml", ".cfg"))):
+            try:
+                bilgi = zf.getinfo(n)
+            except Exception:
+                continue
+            if 0 < bilgi.file_size < 3 * 1024 * 1024:
+                aday.append(n)
+        if len(aday) >= 40:
+            break
+    out, gorulen = [], set()
+    for n in aday:
+        try:
+            metin = zf.read(n).decode("utf-8", "replace")
+        except Exception:
+            continue
+        parca = []
+        if "#EXTINF" in metin or n.lower().endswith((".m3u", ".m3u8")):
+            parca = _m3u_metin_ayristir(metin)
+        elif n.lower().endswith(".json"):
+            try:
+                parca = json_playlist_ayristir(json.loads(metin)) or []
+            except Exception:
+                parca = []
+        if not parca:
+            for m in re.finditer(r'https?://[^\s"\'<>]+', metin):
+                u = m.group(0)
+                if re.search(r"\.(m3u8|mp4|ts)(\?|$)", u) and u not in gorulen:
+                    gorulen.add(u)
+                    parca.append(mk_entry(u.rsplit("/", 1)[-1][:44] or "Yayın",
+                                          "APK | " + apk_ad, u))
+        for e in parca[:600]:
+            u = e.get("url")
+            if not u or u in gorulen:
+                continue
+            gorulen.add(u)
+            alt = (e.get("group") or "").strip()
+            grup = "APK | " + apk_ad + ((" | " + alt) if alt and alt != "JSON" else "")
+            out.append(mk_entry(e.get("name") or "Yayın", grup, u))
+        if len(out) >= limit:
+            break
+    return out
+
+
 def nuvio_manifest_mu(body):
     """Nuvio sağlayıcı-manifesti (scrapers/addons): CİHAZ-ÜZERİ KOD paketidir
     — statik yayın listesi İÇERMEZ (akışlar JS çalıştırılarak çözülür).
@@ -1097,6 +1290,7 @@ class Tarayici:
         self.workers = workers
         self.log_fn = log_fn or (lambda m: None)
         self.max_sn = max_sn
+        self._derinlik = 0
         self.entries = []
         self.rapor = []
         self.dosya_m3u = None
@@ -1111,6 +1305,15 @@ class Tarayici:
     def site_tara(self, site):
         opener = make_opener()
         o = origin_of(site)
+        # 0a) APK paketi — İÇİNDEN yayın-ayarları hasat edilir
+        if site.lower().split("?")[0].rstrip("/").endswith(".apk"):
+            try:
+                ent = try_apk(site, opener, self.timeout, self.log)
+                if ent:
+                    return ent, "APK paketi (içinden yayın-çekimi)"
+                self.log("  … APK içinde yayın-ayarı bulunamadı")
+            except Exception as e:
+                self.log(f"  … APK hatası: {e}")
         # 0) Stremio eklenti manifesti
         stab = stremio_tabani(site)
         if stab:
@@ -1118,25 +1321,31 @@ class Tarayici:
             if ent:
                 return ent, "Stremio eklenti (manifest)"
             self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
-        # 0c) Cloudstream kod paketi — dürüst hızlı sonuç
-        try:
-            if cloudstream_repo_mu(fetch_bytes(opener, site, self.timeout)) and \
-                    "repo.json" in site.lower():
-                self.log("  ☁ Cloudstream eklenti listesi (kod paketi) — "
-                         "doğrudan yayın içermez; kanallar katalog "
-                         "manifestlerinden alınır")
-                return [], "Cloudstream kod paketi (yayın yok)"
-        except Exception:
-            pass
-        # 0c2) Nuvio sağlayıcı paketi (scrapers/addons — JS kodu): dürüst hızlı
-        try:
-            if nuvio_manifest_mu(fetch_bytes(opener, site, self.timeout)):
-                self.log("  🧩 Nuvio sağlayıcı paketi (cihaz-üstü JS kod) — "
-                         "statik yayın listesi yok; bu kaynağın canlı/VOD "
-                         "içerikleri katalog manifestlerinden akar")
-                return [], "Nuvio kod paketi (yayın yok)"
-        except Exception:
-            pass
+        # 0c) Cloudstream repo → eklenti JS'lerinden kaynak-siteler → TARAMA
+        if self._derinlik == 0 and "repo.json" in site.lower():
+            try:
+                if cloudstream_repo_mu(fetch_bytes(opener, site, self.timeout)):
+                    ent = try_cloudstream_repo(site, self, opener, self.timeout,
+                                               self.log)
+                    if ent:
+                        return ent, "Cloudstream repo (eklenti→site-tarama)"
+                    self.log("  … Cloudstream eklentilerinden kaynak-site çıkmadı")
+                    return [], "Cloudstream repo (yayın yok)"
+            except Exception:
+                pass
+        # 0c2) Nuvio paketi → addon-manifestler + scraper JS kaynak-siteleri
+        if self._derinlik == 0:
+            try:
+                if nuvio_manifest_mu(fetch_bytes(opener, site, self.timeout)):
+                    ent = try_nuvio_paket(site, self, opener, self.timeout,
+                                          self.log)
+                    if ent:
+                        return ent, "Nuvio paketi (addon+scraper-tarama)"
+                    self.log("  … Nuvio paketinden yayın çıkmadı (scraper "
+                             "gizli-API'li olabilir)")
+                    return [], "Nuvio paketi (yayın yok)"
+            except Exception:
+                pass
         # 0d) Xtream panel — URL'de gömülü kimlik (kullanıcının eklediği panel linki)
         xu, xs = xtream_url_kimlik(site)
         if xu and xs:
