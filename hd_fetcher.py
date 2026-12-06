@@ -284,6 +284,8 @@ def cek(ROOT, log=print, film_limit=120, cozum_limit=60):
         fm = json.load(open(fp, encoding="utf-8"))
         eski = [k for k in fm.get("kanallar", [])
                 if "HD Cehennemi" not in (k.get("grup") or "")]
+        # diziler filmler.json'a sızmasın (tarihsel kirlilik guard'ı)
+        eski = [k for k in eski if "Diziler" not in (k.get("grup") or "")]
         adlar = {k["url"] for k in hd_tumu}
         eski = [k for k in eski if k.get("url") not in adlar]
         birlesik = hd_tumu + eski
