@@ -239,8 +239,9 @@ def manifest_mu(body):
         d = json.loads(decode(body))
     except Exception:
         return None
+    # Stremio resources: string VE dict karışık olabilir — alt-dizge bak
     if isinstance(d, dict) and d.get("id") and \
-            "stream" in [str(x) for x in (d.get("resources") or [])]:
+            any("stream" in str(x) for x in (d.get("resources") or [])):
         return d
     return None
 
@@ -322,7 +323,7 @@ def mhub_manifest_mu(body):
     if isinstance(d.get("addons"), list) and d["addons"]:
         return {"repo": d}
     if isinstance(d.get("catalogs"), list) or \
-            "catalog" in [str(x) for x in (d.get("resources") or [])]:
+            any("catalog" in str(x) for x in (d.get("resources") or [])):
         return {"addon": d}
     return None
 
