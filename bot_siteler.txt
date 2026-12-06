@@ -1,4 +1,3 @@
-# bot kaynak listesi — profesyonel sira (TvVoo > NTV > FreedomX > 92.5 > BigBull > Beyaz TV > HD Cehennemi)
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://ntv.cx
 https://freedomx.alwaysdata.net/izle
