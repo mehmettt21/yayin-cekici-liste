@@ -1,3 +1,4 @@
+# bot kaynak listesi — profesyonel sira
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://ntv.cx
 https://freedomx.alwaysdata.net/izle
@@ -6,3 +7,4 @@ https://katalog.bigbullapp.com/manifest.json
 https://repo.bigbullapp.com/repo.json
 https://beyazelma78.com/
 https://www.hdfilmcehennemi.nl
+https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json
