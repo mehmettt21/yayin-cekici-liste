@@ -20,6 +20,8 @@ ona yalnızca yerel ağdan erişilebilir.
 """
 
 import argparse
+import ssl
+import subprocess
 import gzip
 import json
 import os
@@ -39,6 +41,27 @@ URI_RX = re.compile(r'URI="([^"]+)"')
 
 BASLIK_DOSYA = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                             "relay_basliklar.json")
+
+
+# v3 SERTIFIKA-KATMANI: yukari-taraf (yayin-sunucusu) sertifikasi
+# bozuk/suresi-gecmis/self-signed olsa bile relay getirir — player
+# gecerli bir baglama baglanmis olur, yasin her playerde acilir.
+UNVER_CTX = ssl._create_unverified_context()
+SERTIFIKA_MOD = False
+
+
+def _sertifika_uret(cert_yol, ana_yol):
+    """Relay'in KENDI https sertifikasi (self-signed, 825 gun)."""
+    try:
+        r = subprocess.run(
+            ["openssl", "req", "-x509", "-newkey", "rsa:2048",
+             "-keyout", ana_yol, "-out", cert_yol,
+             "-days", "825", "-nodes",
+             "-subj", "/CN=YayinCekici-Relay/O=YayinCekici"],
+            capture_output=True, timeout=60)
+        return r.returncode == 0
+    except Exception:
+        return False
 
 
 def basliklar_oku():
@@ -159,7 +182,10 @@ class Handler(BaseHTTPRequestHandler):
         yol = urllib.parse.urlparse(self.path).path
         if yol == "/ping":
             govde = json.dumps({"ok": True, "ad": "YayinCekici Relay",
-                                "surum": 2}).encode("utf-8")
+                                "surum": 3,
+                                "https": bool(SERTIFIKA_MOD),
+                                "yukari-dogrulama": "kapali (bozuk-sertifikali sunucular da gecer)"
+                                }).encode("utf-8")
             self.send_response(200)
             self._cors()
             self.send_header("Content-Type", "application/json")
@@ -201,7 +227,8 @@ class Handler(BaseHTTPRequestHandler):
             baslik[str(k)] = str(v)
         req = urllib.request.Request(hedef, headers=baslik)
         try:
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with urllib.request.urlopen(req, timeout=25,
+                                        context=UNVER_CTX) as r:
                 govde = r.read()
                 tur = r.headers.get("Content-Type", "application/octet-stream")
                 kod = r.status
@@ -247,10 +274,12 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    global KEY, PORT
+    global KEY, PORT, SERTIFIKA_MOD
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, default=PORT)
     ap.add_argument("--key", default="")
+    ap.add_argument("--sertifika", action="store_true",
+                    help="relay'i HTTPS ile servis et (self-signed sertifika otomatik uretilir: relay_sertifika.pem)")
     args = ap.parse_args()
     KEY, PORT = args.key, args.port
     if sys.stdout and hasattr(sys.stdout, "reconfigure"):
@@ -259,8 +288,26 @@ def main():
         except Exception:
             pass
     sunucu = ThreadingHTTPServer(("0.0.0.0", PORT), Handler)
-    print("Mini relay hazir  ->  http://127.0.0.1:%d/?key=%s&url={url}" % (PORT, KEY or "-"))
-    print("Yerel ag IP'n icin: ipconfig (Windows) / ip a (Linux-Mac) -> http://<ip>:%d/?url={url}" % PORT)
+    protokol = "http"
+    if args.sertifika:
+        cert_yol, ana_yol = "relay_sertifika.pem", "relay_anahtar.pem"
+        import os as _os
+        if not (_os.path.exists(cert_yol) and _os.path.exists(ana_yol)):
+            print("🔒 Sertifika üretiliyor (openssl)…")
+            if _sertifika_uret(cert_yol, ana_yol):
+                print("✔ Sertifika hazir: %s" % cert_yol)
+            else:
+                print("⚠ openssl yok — http modunda devam ediliyor")
+        if _os.path.exists(cert_yol) and _os.path.exists(ana_yol):
+            baglam = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+            baglam.load_cert_chain(cert_yol, ana_yol)
+            sunucu.socket = baglam.wrap_socket(sunucu.socket, server_side=True)
+            protokol = "https"
+            SERTIFIKA_MOD = True
+            print("🔒 HTTPS modu AKTIF — ilk acilista tarayici 'guvenli degil' uyarir: GELISMIS > devami ile ilerle (self-signed). VLC/IPTV uygulamalari genelde sorunsuz kabul eder.")
+    print("Mini relay hazir  ->  %s://127.0.0.1:%d/?key=%s&url={url}" % (protokol, PORT, KEY or "-"))
+    print("Yerel ag IP'n icin: ipconfig (Windows) / ip a (Linux-Mac) -> %s://<ip>:%d/?url={url}" % (protokol, PORT))
+    print("Yukari-taraf sertifika-dogrulama: KAPALI — bozuk/suresi-gecmis sertifikali yayin sunuculari da relayden gecer.")
     print("Durdurmak icin Ctrl+C")
     try:
         sunucu.serve_forever()
