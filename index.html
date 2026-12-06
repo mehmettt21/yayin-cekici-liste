@@ -1388,7 +1388,7 @@ function onizleBitir(t){
   if(!ONIZLE_YAZILDI[t]&&kan.length){
    ONIZLE_YAZILDI[t]=1;
    var govde=JSON.stringify({tur:'dosya',dosya:'aninda-cekim',kanallar:kan.slice(0,2000),zaman:new Date().toISOString()});
-   ghYaz('istekler/istek-'+Date.now()+'.json',govde,'istek: dosya aninda-cekim '+t.slice(0,50),function(ok){if(ok)toast('💾 '+kan.length+' yayın kalıcı-kayda-yazıldı — bot ~1dk'da sabitler')});
+   ghYaz('istekler/istek-'+Date.now()+'.json',govde,'istek: dosya aninda-cekim '+t.slice(0,50),function(ok){if(ok)toast('💾 '+kan.length+' yayın kalıcı-kayda-yazıldı — bot ~1dk sabitler')});
   }
  }else toast('ℹ Liste-içi-yayın-yok — bot-paralel-işliyor');
 }
