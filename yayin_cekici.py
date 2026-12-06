@@ -270,6 +270,9 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
                          for r in (mf.get("resources") or []))
     except Exception:
         has_stream = "stream" in json.dumps(mf, default=str)[:40000]
+    if neden is not None and not has_stream:
+        neden[:] = [ad + " SADECE katalog/meta addon'u (poster/bilgi verir) — "
+                    "stream-içermiyor; yayın-linki başka addon'dadır"]
     log(f"  ✓ Stremio eklentisi: {ad} (v{mf.get('version', '?')})")
     metalar = []
     gorulen_meta = set()
@@ -329,6 +332,9 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
         return []
     metalar = metalar[:limit]
     log(f"  → {len(metalar)} içeriğin stream adresleri çözülüyor…")
+    if neden is not None and has_stream:
+        neden[:] = ["%d içeriğin stream'leri çözülüyor — doğrudan-HTTP-link arıyor "
+                    "(torrent/iframe-tabanlılar listeye giremez)" % len(metalar)]
     gorulen, out, kalan = set(), [], []
 
     def _isci_direkt(u):
@@ -396,11 +402,8 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
             ex2.shutdown(wait=False, cancel_futures=True)
     if not out and neden is not None:
         if has_stream:
-            neden.append("stream'ler torrent/iframe-tabanlı — doğrudan HTTP yayın-linki yok "
-                         "(debrid-uygulamaları çalar; statik-listeye giremez)")
-        else:
-            neden.append("bu Stremio addon'u SADECE katalog/meta (poster/bilgi verir) — "
-                         "stream-içermiyor; yayın-linki başka addon'dadır")
+            neden[:] = ["stream'ler torrent/iframe-tabanlı — doğrudan HTTP yayın-linki yok "
+                        "(debrid-uygulamaları çalar; statik-listeye giremez)"]
     return out
 
 
@@ -1573,7 +1576,7 @@ def try_json_playlist(site, opener, timeout, log):
 class Tarayici:
     def __init__(self, siteler, user="", password="", cikti_klasor=CIKTI_KLASOR,
                  timeout=12, max_pages=350, workers=12, log_fn=print,
-                 max_sn=None):
+                 max_sn=None, neden_kutu=None):
         self.siteler = [s.strip() for s in siteler if s and s.strip()]
         self.user = user or ""
         self.password = password or ""
@@ -1585,6 +1588,7 @@ class Tarayici:
         self.max_sn = max_sn
         self._derinlik = 0
         self.son_neden = ""
+        self.neden_kutu = neden_kutu if isinstance(neden_kutu, list) else None
         self.entries = []
         self.rapor = []
         self.dosya_m3u = None
@@ -1596,6 +1600,15 @@ class Tarayici:
         except Exception:
             pass
 
+    def _neden_koy(self, t):
+        """son_neden'i ayarla ve (bütçe-kill'e karşı) CANLI olarak dış-kutuya yaz."""
+        self.son_neden = t or ""
+        if self.neden_kutu is not None:
+            try:
+                self.neden_kutu[:] = [self.son_neden]
+            except Exception:
+                pass
+
     def site_tara(self, site):
         opener = make_opener()
         o = origin_of(site)
@@ -1606,7 +1619,7 @@ class Tarayici:
                 if ent:
                     return ent, "APK paketi (içinden yayın-çekimi)"
                 self.log("  … APK içinde yayın-ayarı bulunamadı")
-                self.son_neden = "APK içinde yayın-listesi yok (paket-gömülü değil ya da sunucudan çekiyor)"
+                self._neden_koy("APK içinde yayın-listesi yok (paket-gömülü değil ya da sunucudan çekiyor)")
             except Exception as e:
                 self.log(f"  … APK hatası: {e}")
         # 0) Stremio eklenti manifesti
@@ -1622,7 +1635,7 @@ class Tarayici:
             if ent:
                 return ent, "Stremio eklenti (manifest)"
             if kutu:
-                self.son_neden = kutu[0]
+                self._neden_koy(kutu[0])
             self.log("  … Stremio zinciri sonuç vermedi; standart yöntemler deneniyor")
         # 0c) Cloudstream repo → eklenti JS'lerinden kaynak-siteler → TARAMA
         if self._derinlik == 0 and "repo.json" in site.lower():
@@ -1633,7 +1646,7 @@ class Tarayici:
                     if ent:
                         return ent, "Cloudstream repo (eklenti→site-tarama)"
                     self.log("  … Cloudstream eklentilerinden kaynak-site çıkmadı")
-                    self.son_neden = "Cloudstream eklentilerinden kaynak-site çıkarılamadı"
+                    self._neden_koy("Cloudstream eklentilerinden kaynak-site çıkarılamadı")
                     return [], "Cloudstream repo (yayın yok)"
             except Exception:
                 pass
@@ -1647,7 +1660,7 @@ class Tarayici:
                         return ent, "Nuvio paketi (addon+scraper-tarama)"
                     self.log("  … Nuvio paketinden yayın çıkmadı (scraper "
                              "gizli-API'li olabilir)")
-                    self.son_neden = "Nuvio scraper'ları gizli-API (statik-çıkaramıyor) ya da boş"
+                    self._neden_koy("Nuvio scraper'ları gizli-API (statik-çıkaramıyor) ya da boş")
                     return [], "Nuvio paketi (yayın yok)"
             except Exception:
                 pass
@@ -1692,8 +1705,8 @@ class Tarayici:
         if ent:
             return ent, "Anonim otomatik tarama"
         if not self.son_neden:
-            self.son_neden = ("yayın bulunamadı — format tanınmadı, bağlantı ölü "
-                              "ya da sunucu bot-isteklerini engelliyor")
+            self._neden_koy("yayın bulunamadı — format tanınmadı, bağlantı ölü "
+                             "ya da sunucu bot-isteklerini engelliyor")
         return [], ""
 
     def tara(self):
@@ -1703,10 +1716,14 @@ class Tarayici:
             if not urlparse(site).scheme:
                 site = "http://" + site
             self.log(f"[{i}/{len(self.siteler)}] {site} taranıyor…")
+            self._neden_koy("")
             try:
                 entries, yontem = self.site_tara(site)
             except Exception as e:
                 entries, yontem = [], ""
+                if not self.son_neden:
+                    self._neden_koy("erişim/tarama hatası: %s — sunucu bot-isteklerini "
+                                    "engelliyor ya da bağlantı ölü" % str(e)[:70])
                 self.log(f"  ✗ Hata: {e}")
             if entries and not tek_site:
                 host = urlparse(site).netloc
