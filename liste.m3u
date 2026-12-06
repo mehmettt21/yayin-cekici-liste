@@ -138,7 +138,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F357442962000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TV8,5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="4K TR: TVNET HD" tvg-name="4K TR: TVNET HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TVNET HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1738739277000000000000
@@ -1968,12 +1968,638 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F114501523000000000000
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ RAW" tvg-name="TRT SPOR YILDIZ RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TRT SPOR YILDIZ RAW
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2689297527000000000000
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3428984703.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F300113394.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2576216897.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3840475653.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 HD (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F662179620.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 HD (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F593493860.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 UHD" tvg-name="BEIN SPORTS 2 UHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 2 UHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3694662475.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FHD" tvg-name="BEIN SPORTS 2 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 2 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2509466191.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FHD" tvg-name="BEIN SPORTS 2 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 2 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1447241506.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 HD" tvg-name="BEIN SPORTS 2 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 2 HD (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2851539143.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 SD" tvg-name="BEIN SPORTS 2 SD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 2 SD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3236362911.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3 UHD" tvg-name="BEIN SPORTS 3 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 3 UHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3410167560.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3 HD" tvg-name="BEIN SPORTS 3 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 3 HD (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2834514943.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3 HD" tvg-name="BEIN SPORTS 3 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 3 HD (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1797459602.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3 HD" tvg-name="BEIN SPORTS 3 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 3 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1700595801.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3 SD" tvg-name="BEIN SPORTS 3 SD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 3 SD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F206371329.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4 UHD" tvg-name="BEIN SPORTS 4 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 4 UHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2938268353.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4 FHD" tvg-name="BEIN SPORTS 4 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 4 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F450076655.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4 HD" tvg-name="BEIN SPORTS 4 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 4 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3640906370.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4 HD" tvg-name="BEIN SPORTS 4 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 4 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1872232768.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4 SD" tvg-name="BEIN SPORTS 4 SD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 4 SD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F109703960.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3831757618.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4000315601.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 5 HD" tvg-name="BEIN SPORTS 5 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2737963486.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 FHD" tvg-name="BEIN SPORTS MAX 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4071474743.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 HD" tvg-name="BEIN SPORTS MAX 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 1 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2832430535.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 HD" tvg-name="BEIN SPORTS MAX 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 1 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F225281423.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2 FHD" tvg-name="BEIN SPORTS MAX 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F258968235.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2 FHD" tvg-name="BEIN SPORTS MAX 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3407936242.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2 HD" tvg-name="BEIN SPORTS MAX 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 2 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2212659820.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS HABER RAW" tvg-name="BEIN SPORTS HABER RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS HABER RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1646632825.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS HABER FHD" tvg-name="BEIN SPORTS HABER FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS HABER FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2806079612.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS HABER FHD" tvg-name="BEIN SPORTS HABER FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS HABER FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1197336000.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS HABER HD" tvg-name="BEIN SPORTS HABER HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS HABER HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3989995533.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED 4K" tvg-name="BEIN SPORTS FEED 4K (2160p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS FEED 4K (2160p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2113462398.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS 1 FEED FHD (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2729088606.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS 1 FEED FHD (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1363827223.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS 1 FEED FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2233066433.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS 1 FEED FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1352421053.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 H265 FHD" tvg-name="BEIN SPORTS 1 H265 FHD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS 1 H265 FHD (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2403425031.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (KUTU)" tvg-name="BEIN SPORTS FEED FHD (KUTU) (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS FEED FHD (KUTU) (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F267105889.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (OZEL)" tvg-name="BEIN SPORTS FEED FHD (OZEL) (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS FEED FHD (OZEL) (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1453692314.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (UYDU)" tvg-name="BEIN SPORTS FEED FHD (UYDU) (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS FEED FHD (UYDU) (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1536730627.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED HD" tvg-name="BEIN SPORTS FEED HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS FEED",BEIN SPORTS FEED HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F499485497.m3u8
+#EXTINF:-1 tvg-id="BBC EARTH" tvg-name="BBC EARTH (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",BBC EARTH (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2618455562.m3u8
+#EXTINF:-1 tvg-id="BBC EARTH PREMIERE" tvg-name="BBC EARTH PREMIERE (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",BBC EARTH PREMIERE (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3542661904.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY CHANNEL" tvg-name="DISCOVERY CHANNEL (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY CHANNEL (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3079995901.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY CHANNEL HD" tvg-name="DISCOVERY CHANNEL HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY CHANNEL HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4017734592.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY ID" tvg-name="DISCOVERY ID" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY ID
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2095404060.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY IDX HD" tvg-name="DISCOVERY IDX HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY IDX HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F970098662.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY SCIENCE HD+" tvg-name="DISCOVERY SCIENCE HD+ (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY SCIENCE HD+ (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2818684271.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY WORLD" tvg-name="DISCOVERY WORLD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY WORLD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3624002307.m3u8
+#EXTINF:-1 tvg-id="DMAX HEVC" tvg-name="DMAX HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DMAX HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3928493138.m3u8
+#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DMAX (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3157210436.m3u8
+#EXTINF:-1 tvg-id="DMAX HD" tvg-name="DMAX HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DMAX HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F869937351.m3u8
+#EXTINF:-1 tvg-id="HISTORY HD" tvg-name="HISTORY HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",HISTORY HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4207487562.m3u8
+#EXTINF:-1 tvg-id="HISTORY CHANNEL" tvg-name="HISTORY CHANNEL (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",HISTORY CHANNEL (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2415331568.m3u8
+#EXTINF:-1 tvg-id="LOVE NATURE" tvg-name="LOVE NATURE (360p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",LOVE NATURE (360p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2593800839.m3u8
+#EXTINF:-1 tvg-id="LOVE NATURE HD" tvg-name="LOVE NATURE HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",LOVE NATURE HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3578706863.m3u8
+#EXTINF:-1 tvg-id="NAT GEO" tvg-name="NAT GEO (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",NAT GEO (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1960546091.m3u8
+#EXTINF:-1 tvg-id="NAT GEO" tvg-name="NAT GEO (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",NAT GEO (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1845660630.m3u8
+#EXTINF:-1 tvg-id="NAT GEO WILD" tvg-name="NAT GEO WILD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",NAT GEO WILD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1999823186.m3u8
+#EXTINF:-1 tvg-id="NAT GEO WILD HD" tvg-name="NAT GEO WILD HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",NAT GEO WILD HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1519237116.m3u8
+#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC HD" tvg-name="NATIONAL GEOGRAPHIC HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",NATIONAL GEOGRAPHIC HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1078355325.m3u8
+#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC WILD HD" tvg-name="NATIONAL GEOGRAPHIC WILD HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",NATIONAL GEOGRAPHIC WILD HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F132416616.m3u8
+#EXTINF:-1 tvg-id="TARIH TV" tvg-name="TARIH TV (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",TARIH TV (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3856957052.m3u8
+#EXTINF:-1 tvg-id="TRT BELGESEL HEVC" tvg-name="TRT BELGESEL HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",TRT BELGESEL HEVC (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3340997026.m3u8
+#EXTINF:-1 tvg-id="TRT BELGESEL RAW" tvg-name="TRT BELGESEL RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",TRT BELGESEL RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F836826697.m3u8
+#EXTINF:-1 tvg-id="TRT BELGESEL HD+" tvg-name="TRT BELGESEL HD+ (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",TRT BELGESEL HD+ (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2661394868.m3u8
+#EXTINF:-1 tvg-id="VIASAT HISTORY HEVC" tvg-name="VIASAT HISTORY HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",VIASAT HISTORY HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1165670263.m3u8
+#EXTINF:-1 tvg-id="VIASAT HISTORY HD" tvg-name="VIASAT HISTORY HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",VIASAT HISTORY HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1335130209.m3u8
+#EXTINF:-1 tvg-id="YABAN TV HD" tvg-name="YABAN TV HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",YABAN TV HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1788503935.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FHD (1080p 30fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1842018252.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1188258066.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1 HD" tvg-name="EXXEN SPOR 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1204200801.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 2 UHD" tvg-name="EXXEN SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3673037054.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 2 HD" tvg-name="EXXEN SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3377046146.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 2" tvg-name="EXXEN SPOR 2 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3961480108.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 3 FHD" tvg-name="EXXEN SPOR 3 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 3 FHD (1080p 30fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3807939453.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 3 FHD" tvg-name="EXXEN SPOR 3 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 3 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F851841067.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4 (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 4 (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2771024060.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 5 (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2555007244.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 6" tvg-name="EXXEN SPOR 6 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 6 (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3756665820.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 7" tvg-name="EXXEN SPOR 7 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 7 (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3800695404.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 8" tvg-name="EXXEN SPOR 8 (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 8 (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1624937917.m3u8
+#EXTINF:-1 tvg-id="TV 100 HEVC" tvg-name="TV 100 HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TV 100 HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3271096410.m3u8
+#EXTINF:-1 tvg-id="TV 100" tvg-name="TV 100 (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TV 100 (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F626790146.m3u8
+#EXTINF:-1 tvg-id="TV 100 HD" tvg-name="TV 100 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TV 100 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F504009173.m3u8
+#EXTINF:-1 tvg-id="24 TV FHD" tvg-name="24 TV FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",24 TV FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3822901239.m3u8
+#EXTINF:-1 tvg-id="24 TV HD" tvg-name="24 TV HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",24 TV HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3828793616.m3u8
+#EXTINF:-1 tvg-id="A HABER HEVC" tvg-name="A HABER HEVC (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",A HABER HEVC (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3766846723.m3u8
+#EXTINF:-1 tvg-id="A HABER RAW" tvg-name="A HABER RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",A HABER RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2511732024.m3u8
+#EXTINF:-1 tvg-id="A HABER HD" tvg-name="A HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",A HABER HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1064954896.m3u8
+#EXTINF:-1 tvg-id="A PARA RAW" tvg-name="A PARA RAW (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",A PARA RAW (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4202445834.m3u8
+#EXTINF:-1 tvg-id="APARA HD" tvg-name="APARA HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",APARA HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F931406409.m3u8
+#EXTINF:-1 tvg-id="BENGU TURK" tvg-name="BENGU TURK (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",BENGU TURK (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3030241554.m3u8
+#EXTINF:-1 tvg-id="BLOOMBERG" tvg-name="BLOOMBERG (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",BLOOMBERG (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2603224141.m3u8
+#EXTINF:-1 tvg-id="BLOOMBERGHT RAW" tvg-name="BLOOMBERGHT RAW (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",BLOOMBERGHT RAW (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3578150260.m3u8
+#EXTINF:-1 tvg-id="BLOOMBERG HT" tvg-name="BLOOMBERG HT (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",BLOOMBERG HT (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F223866535.m3u8
+#EXTINF:-1 tvg-id="CNN T RK HEVC" tvg-name="CNN T RK HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",CNN T RK HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2311285186.m3u8
+#EXTINF:-1 tvg-id="CNN T RK RAW" tvg-name="CNN T RK RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",CNN T RK RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3583754923.m3u8
+#EXTINF:-1 tvg-id="CNN T RK HD" tvg-name="CNN T RK HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",CNN T RK HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2056768647.m3u8
+#EXTINF:-1 tvg-id="EKOL TV" tvg-name="EKOL TV (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",EKOL TV (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F414950309.m3u8
+#EXTINF:-1 tvg-id="EKOL TV" tvg-name="EKOL TV (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",EKOL TV (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2706210049.m3u8
+#EXTINF:-1 tvg-id="EKOTURK HD" tvg-name="EKOTURK HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",EKOTURK HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F711944272.m3u8
+#EXTINF:-1 tvg-id="FLASH TV" tvg-name="FLASH TV (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",FLASH TV (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2687017841.m3u8
+#EXTINF:-1 tvg-id="FLASH TV HD" tvg-name="FLASH TV HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",FLASH TV HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2027331096.m3u8
+#EXTINF:-1 tvg-id="FLASH HABER TV" tvg-name="FLASH HABER TV (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",FLASH HABER TV (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3806979011.m3u8
+#EXTINF:-1 tvg-id="GLOBAL HABER HD" tvg-name="GLOBAL HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",GLOBAL HABER HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1224377838.m3u8
+#EXTINF:-1 tvg-id="HABER 61" tvg-name="HABER 61 (720p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",HABER 61 (720p 30fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2923004946.m3u8
+#EXTINF:-1 tvg-id="HABER GLOBAL HD" tvg-name="HABER GLOBAL HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",HABER GLOBAL HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1196626387.m3u8
+#EXTINF:-1 tvg-id="HABER TURK HEVC" tvg-name="HABER TURK HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",HABER TURK HEVC (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1857563183.m3u8
+#EXTINF:-1 tvg-id="HABERTURK RAW" tvg-name="HABERTURK RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",HABERTURK RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2129890787.m3u8
+#EXTINF:-1 tvg-id="HABER TURK HD" tvg-name="HABER TURK HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",HABER TURK HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2360854158.m3u8
+#EXTINF:-1 tvg-id="KRT" tvg-name="KRT (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",KRT (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F331685130.m3u8
+#EXTINF:-1 tvg-id="LIDER HABER" tvg-name="LIDER HABER (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",LIDER HABER (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F703698868.m3u8
+#EXTINF:-1 tvg-id="MEDYA HABER" tvg-name="MEDYA HABER (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",MEDYA HABER (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2230968262.m3u8
+#EXTINF:-1 tvg-id="NTV RAW" tvg-name="NTV RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",NTV RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2862710352.m3u8
+#EXTINF:-1 tvg-id="NTV HD" tvg-name="NTV HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",NTV HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2073292907.m3u8
+#EXTINF:-1 tvg-id="NTV HABER HEVC" tvg-name="NTV HABER HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",NTV HABER HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1712849933.m3u8
+#EXTINF:-1 tvg-id="NTV HABER HD" tvg-name="NTV HABER HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",NTV HABER HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1220417659.m3u8
+#EXTINF:-1 tvg-id="SOZCU TV" tvg-name="SOZCU TV (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",SOZCU TV (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F960578312.m3u8
+#EXTINF:-1 tvg-id="S ZC SZC TV" tvg-name="S ZC SZC TV (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",S ZC SZC TV (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2466905700.m3u8
+#EXTINF:-1 tvg-id="SOZCU SZC TV SD" tvg-name="SOZCU SZC TV SD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",SOZCU SZC TV SD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1098172953.m3u8
+#EXTINF:-1 tvg-id="TELE 1 SD" tvg-name="TELE 1 SD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TELE 1 SD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3382394739.m3u8
+#EXTINF:-1 tvg-id="TGRT HABER HEVC" tvg-name="TGRT HABER HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TGRT HABER HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1355881287.m3u8
+#EXTINF:-1 tvg-id="TGRT HABER UHD" tvg-name="TGRT HABER UHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TGRT HABER UHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3562740054.m3u8
+#EXTINF:-1 tvg-id="TGRT HABER HD" tvg-name="TGRT HABER HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TGRT HABER HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1907154704.m3u8
+#EXTINF:-1 tvg-id="TRT HABER HEVC" tvg-name="TRT HABER HEVC (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TRT HABER HEVC (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2057965553.m3u8
+#EXTINF:-1 tvg-id="TRT HABER RAW" tvg-name="TRT HABER RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TRT HABER RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F93108665.m3u8
+#EXTINF:-1 tvg-id="TRT HABER HD" tvg-name="TRT HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TRT HABER HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F603651638.m3u8
+#EXTINF:-1 tvg-id="TÜRKHABER TV" tvg-name="TÜRKHABER TV (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TÜRKHABER TV (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2012038243.m3u8
+#EXTINF:-1 tvg-id="TVNET HD" tvg-name="TVNET HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",TVNET HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1738739277.m3u8
+#EXTINF:-1 tvg-id="ULKE TV HD" tvg-name="ULKE TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",ULKE TV HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3641991612.m3u8
+#EXTINF:-1 tvg-id="ULKETV HD" tvg-name="ULKETV HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | HABER",ULKETV HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3203334343.m3u8
+#EXTINF:-1 tvg-id="S SPORT 1 UHD" tvg-name="S SPORT 1 UHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 UHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3531762195.m3u8
+#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3718336295.m3u8
+#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3346549722.m3u8
+#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2123273598.m3u8
+#EXTINF:-1 tvg-id="S SPORT 1 HD" tvg-name="S SPORT 1 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 HD (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F919993168.m3u8
+#EXTINF:-1 tvg-id="S SPORT 2 UHD" tvg-name="S SPORT 2 UHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 UHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3943651030.m3u8
+#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1234604880.m3u8
+#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1313768516.m3u8
+#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F936908274.m3u8
+#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1183409452.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS FHD" tvg-name="S SPORT PLUS FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4036046219.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 2 FHD" tvg-name="S SPORT PLUS 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3276709239.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 2 FHD" tvg-name="S SPORT PLUS 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2314183566.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 3 FHD" tvg-name="S SPORT PLUS 3 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 3 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3269372326.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3 (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 3 (1080p 30fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2058700447.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 4 HD" tvg-name="S SPORT PLUS 4 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 4 HD (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1507829436.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5 (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 5 (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 6 FHD" tvg-name="S SPORT PLUS 6 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 6 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4049147693.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 7 FHD" tvg-name="S SPORT PLUS 7 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 7 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1218628805.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 8 FHD" tvg-name="S SPORT PLUS 8 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 8 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F472518488.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 9 FHD" tvg-name="S SPORT PLUS 9 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 9 FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2781992112.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 10 FHD" tvg-name="S SPORT PLUS 10 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 10 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1024063139.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1 RAW" tvg-name="TRT SPOR 1 RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F601788690.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1 FHD" tvg-name="TRT SPOR 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2952828245.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1 HD" tvg-name="TRT SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2262969938.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1 HD" tvg-name="TRT SPOR 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F312904614.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1" tvg-name="TRT SPOR 1 (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2781429267.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1" tvg-name="TRT SPOR 1 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2114335424.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 2 HD" tvg-name="TRT SPOR 2 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 2 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3650641237.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR YILDIZ FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2081577417.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR YILDIZ FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F93054202.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR YILDIZ FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2750507083.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ HEVC" tvg-name="TRT SPOR YILDIZ HEVC (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR YILDIZ HEVC (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F114501523.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ HD" tvg-name="TRT SPOR YILDIZ HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR YILDIZ HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1423845809.m3u8
+#EXTINF:-1 tvg-id="A SPOR RAW" tvg-name="A SPOR RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2777121053.m3u8
+#EXTINF:-1 tvg-id="A SPOR FHD" tvg-name="A SPOR FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1561958971.m3u8
+#EXTINF:-1 tvg-id="A SPOR FHD" tvg-name="A SPOR FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F819272696.m3u8
+#EXTINF:-1 tvg-id="A SPOR FHD" tvg-name="A SPOR FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F911836506.m3u8
+#EXTINF:-1 tvg-id="A SPOR HEVC" tvg-name="A SPOR HEVC (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR HEVC (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2880529208.m3u8
+#EXTINF:-1 tvg-id="A SPOR HD" tvg-name="A SPOR HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771137539.m3u8
+#EXTINF:-1 tvg-id="A SPOR HD" tvg-name="A SPOR HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",A SPOR HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2556711030.m3u8
+#EXTINF:-1 tvg-id="HT SPOR HD" tvg-name="HT SPOR HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",HT SPOR HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2773338492.m3u8
+#EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR (1080p 24fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",HT SPOR (1080p 24fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1240193403.m3u8
+#EXTINF:-1 tvg-id="EUROSPORT 1 FHD" tvg-name="EUROSPORT 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",EUROSPORT 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3271328843.m3u8
+#EXTINF:-1 tvg-id="EUROSPORT 1 FHD" tvg-name="EUROSPORT 1 FHD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",EUROSPORT 1 FHD (720p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3458631461.m3u8
+#EXTINF:-1 tvg-id="EUROSPORT 1 HD" tvg-name="EUROSPORT 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",EUROSPORT 1 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2078862937.m3u8
+#EXTINF:-1 tvg-id="EUROSPORT 2 FHD" tvg-name="EUROSPORT 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",EUROSPORT 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2237464219.m3u8
+#EXTINF:-1 tvg-id="EUROSPORT 2 FHD" tvg-name="EUROSPORT 2 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",EUROSPORT 2 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2307325429.m3u8
+#EXTINF:-1 tvg-id="EUROSPORT 2 HD" tvg-name="EUROSPORT 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",EUROSPORT 2 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4117227962.m3u8
+#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD (1080p 60fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",NBA TV HD (1080p 60fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F545548133.m3u8
+#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD (1080p 60fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",NBA TV HD (1080p 60fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3513867536.m3u8
+#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",NBA TV (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2430655089.m3u8
+#EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3887658051.m3u8
+#EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2794936913.m3u8
+#EXTINF:-1 tvg-id="TJK TV HD" tvg-name="TJK TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3146429334.m3u8
+#EXTINF:-1 tvg-id="FB TV HD" tvg-name="FB TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",FB TV HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1540748539.m3u8
+#EXTINF:-1 tvg-id="FB TV HD" tvg-name="FB TV HD (576p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",FB TV HD (576p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F615308601.m3u8
+#EXTINF:-1 tvg-id="FB TV HD" tvg-name="FB TV HD (576p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",FB TV HD (576p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2512340558.m3u8
+#EXTINF:-1 tvg-id="FB TV SD" tvg-name="FB TV SD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",FB TV SD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3730681078.m3u8
+#EXTINF:-1 tvg-id="GS TV" tvg-name="GS TV (2160p 60fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",GS TV (2160p 60fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4240429325.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4137962062.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771511397.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F31596047.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 HEVC" tvg-name="SPOR SMART 1 HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3445708926.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 SD" tvg-name="SPOR SMART 1 SD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 SD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F660246670.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1" tvg-name="SPOR SMART 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3278735965.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 2 FHD" tvg-name="SPOR SMART 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2228088973.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 2 FHD" tvg-name="SPOR SMART 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F907165095.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 2 HD" tvg-name="SPOR SMART 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 2 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2726496671.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 UHD" tvg-name="TABII SPOR 1 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 UHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3107708522.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F184486327.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1097795141.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3830691316.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3665914763.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 HD" tvg-name="TABII SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2259480087.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 SD" tvg-name="TABII SPOR 1 SD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 1 SD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4022148175.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 2 HD" tvg-name="TABII SPOR 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 2 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2490165372.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 4 FHD" tvg-name="TABII SPOR 4 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 4 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2307885365.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 4 HD" tvg-name="TABII SPOR 4 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 4 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1375986171.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 5 FHD" tvg-name="TABII SPOR 5 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 5 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3035603077.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 6 FHD" tvg-name="TABII SPOR 6 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 6 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4082096725.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 6 HD" tvg-name="TABII SPOR 6 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TABII SPOR",TABII SPOR 6 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F270984838.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 RAW" tvg-name="TIVIBU SPOR 1 RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 1 RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1406262118.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 FHD" tvg-name="TIVIBU SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1528949791.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 FHD" tvg-name="TIVIBU SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2565972338.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 HD" tvg-name="TIVIBU SPOR 1 HD (1080p 24fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 1 HD (1080p 24fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2046583925.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 HD" tvg-name="TIVIBU SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 1 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3653515858.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 2 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F478254799.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 2 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3746683810.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 3 FHD" tvg-name="TIVIBU SPOR 3 FHD (1080p 24fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 3 FHD (1080p 24fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F568442751.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 3 FHD" tvg-name="TIVIBU SPOR 3 FHD (1080p 24fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 3 FHD (1080p 24fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3794924050.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 3 FHD" tvg-name="TIVIBU SPOR 3 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 3 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2186389950.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 3 HD" tvg-name="TIVIBU SPOR 3 HD (1080p 24fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 3 HD (1080p 24fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1004102408.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 3 HD" tvg-name="TIVIBU SPOR 3 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 3 HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2616624010.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 4 FHD" tvg-name="TIVIBU SPOR 4 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 4 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1343303170.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 4 HD" tvg-name="TIVIBU SPOR 4 HD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | TIVIBU SPOR",TIVIBU SPOR 4 HD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3307062704.m3u8
+#EXTINF:-1 tvg-id="ATV 4K" tvg-name="ATV 4K (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",ATV 4K (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2325261286.m3u8
+#EXTINF:-1 tvg-id="ATV RAW" tvg-name="ATV RAW (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",ATV RAW (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F962169494.m3u8
+#EXTINF:-1 tvg-id="KANAL D 4K" tvg-name="KANAL D 4K (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",KANAL D 4K (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1677679684.m3u8
+#EXTINF:-1 tvg-id="KANAL D RAW" tvg-name="KANAL D RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",KANAL D RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4193250917.m3u8
+#EXTINF:-1 tvg-id="NOW 4K" tvg-name="NOW 4K (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",NOW 4K (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2578197593.m3u8
+#EXTINF:-1 tvg-id="NOW RAW" tvg-name="NOW RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",NOW RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2769713183.m3u8
+#EXTINF:-1 tvg-id="SHOW TV 4K" tvg-name="SHOW TV 4K (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",SHOW TV 4K (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F879588960.m3u8
+#EXTINF:-1 tvg-id="SHOW TV RAW" tvg-name="SHOW TV RAW (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",SHOW TV RAW (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3317405854.m3u8
+#EXTINF:-1 tvg-id="STAR TV 4K" tvg-name="STAR TV 4K (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",STAR TV 4K (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2192971293.m3u8
+#EXTINF:-1 tvg-id="STAR TV RAW" tvg-name="STAR TV RAW (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",STAR TV RAW (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3954790015.m3u8
+#EXTINF:-1 tvg-id="TRT 1 4K" tvg-name="TRT 1 4K (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",TRT 1 4K (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3059837792.m3u8
+#EXTINF:-1 tvg-id="TV8 4K" tvg-name="TV8 4K (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",TV8 4K (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2693299013.m3u8
+#EXTINF:-1 tvg-id="TV8 RAW" tvg-name="TV8 RAW (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",TV8 RAW (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1991010324.m3u8
+#EXTINF:-1 tvg-id="TV8.5 4K" tvg-name="TV8.5 4K (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",TV8.5 4K (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1886743624.m3u8
+#EXTINF:-1 tvg-id="TV8.5 RAW" tvg-name="TV8.5 RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL 4K • RAW",TV8.5 RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2412205937.m3u8
+#EXTINF:-1 tvg-id="ATV HEVC" tvg-name="ATV HEVC (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",ATV HEVC (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3511150491.m3u8
+#EXTINF:-1 tvg-id="ATV FHD" tvg-name="ATV FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",ATV FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2861010641.m3u8
+#EXTINF:-1 tvg-id="ATV HD" tvg-name="ATV HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",ATV HD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1332310706.m3u8
+#EXTINF:-1 tvg-id="KANAL D HEVC" tvg-name="KANAL D HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",KANAL D HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1371306270.m3u8
+#EXTINF:-1 tvg-id="KANAL D FHD" tvg-name="KANAL D FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",KANAL D FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4113822297.m3u8
+#EXTINF:-1 tvg-id="KANAL D HD" tvg-name="KANAL D HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",KANAL D HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1130441933.m3u8
+#EXTINF:-1 tvg-id="NOW HEVC" tvg-name="NOW HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",NOW HEVC (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1170183149.m3u8
+#EXTINF:-1 tvg-id="NOW FHD" tvg-name="NOW FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",NOW FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F919108696.m3u8
+#EXTINF:-1 tvg-id="NOW HD" tvg-name="NOW HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",NOW HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F161305206.m3u8
+#EXTINF:-1 tvg-id="SHOW TV HEVC" tvg-name="SHOW TV HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",SHOW TV HEVC (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3537232978.m3u8
+#EXTINF:-1 tvg-id="SHOW TV FHD" tvg-name="SHOW TV FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",SHOW TV FHD (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3747646907.m3u8
+#EXTINF:-1 tvg-id="SHOW TV HD" tvg-name="SHOW TV HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",SHOW TV HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F351471337.m3u8
+#EXTINF:-1 tvg-id="STAR TV HEVC" tvg-name="STAR TV HEVC (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",STAR TV HEVC (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1134124382.m3u8
+#EXTINF:-1 tvg-id="STAR TV FHD" tvg-name="STAR TV FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",STAR TV FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F138632579.m3u8
+#EXTINF:-1 tvg-id="STAR TV HD" tvg-name="STAR TV HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",STAR TV HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2720556692.m3u8
+#EXTINF:-1 tvg-id="TRT 1 HEVC" tvg-name="TRT 1 HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TRT 1 HEVC (1080p 50fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194373112.m3u8
+#EXTINF:-1 tvg-id="TRT 1 FHD" tvg-name="TRT 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TRT 1 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F406666682.m3u8
+#EXTINF:-1 tvg-id="TRT 1 HD" tvg-name="TRT 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TRT 1 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1221669131.m3u8
+#EXTINF:-1 tvg-id="TV8 FHD" tvg-name="TV8 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TV8 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3849481299.m3u8
+#EXTINF:-1 tvg-id="TV8 HD" tvg-name="TV8 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TV8 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1702470161.m3u8
+#EXTINF:-1 tvg-id="TV8.5 FHD" tvg-name="TV8.5 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TV8.5 FHD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1908265816.m3u8
+#EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ULUSAL HEVC • FHD",TV8.5 HD (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3472698776.m3u8
+#EXTINF:-1 tvg-id="HALK TV HD" tvg-name="HALK TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",HALK TV HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771999100.m3u8
+#EXTINF:-1 tvg-id="KRT TV HD" tvg-name="KRT TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",KRT TV HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F535260022.m3u8
+#EXTINF:-1 tvg-id="TELE 1" tvg-name="TELE 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TELE 1
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1025979520.m3u8
+#EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TRABZON HABER 61 TV HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
+#EXTINF:-1 tvg-id="ULKE TV" tvg-name="ULKE TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",ULKE TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F216740557.m3u8
+#EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",ANIMAL PLANET HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3913298991.m3u8
+#EXTINF:-1 tvg-id="DOCUBOX HD" tvg-name="DOCUBOX HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",DOCUBOX HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3650386062.m3u8
+#EXTINF:-1 tvg-id="DOCUSCREEN" tvg-name="DOCUSCREEN" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",DOCUSCREEN
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F21456218.m3u8
+#EXTINF:-1 tvg-id="INVESTIGATION DISCOVERY" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",INVESTIGATION DISCOVERY
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1372455233.m3u8
+#EXTINF:-1 tvg-id="TGRT BELGESEL" tvg-name="TGRT BELGESEL" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TGRT BELGESEL
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1743993546.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 HD" tvg-name="BEIN SPORTS MAX 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS MAX 1 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1221587067.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 1 HD" tvg-name="S SPORT PLUS 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 1 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2559756791.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 1" tvg-name="S SPORT PLUS 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 1
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3526620942.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 2 UHD" tvg-name="TABII SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 2 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2159469231.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 2 FHD" tvg-name="TABII SPOR 2 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 2 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F114261141.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 3 UHD" tvg-name="TABII SPOR 3 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 3 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2546857708.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 3 FHD" tvg-name="TABII SPOR 3 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 3 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1001346341.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 3 HD" tvg-name="TABII SPOR 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 3 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1489430754.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 4 UHD" tvg-name="TABII SPOR 4 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 4 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4088175397.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 5 UHD" tvg-name="TABII SPOR 5 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 5 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3839332198.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 5 HD" tvg-name="TABII SPOR 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 5 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2661933413.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 6 UHD" tvg-name="TABII SPOR 6 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 6 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3713708963.m3u8
+#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1 UHD" tvg-name="EXXEN SPOR 1 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3814925371.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1 SD" tvg-name="EXXEN SPOR 1 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1 SD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2024568982.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1 FEED" tvg-name="EXXEN SPOR 1 FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1 FEED
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1091403912.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 4
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2162609211.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 5
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3179734411.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 6" tvg-name="EXXEN SPOR 6" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 6
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4196835163.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 7" tvg-name="EXXEN SPOR 7" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 7
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3343300331.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 8" tvg-name="EXXEN SPOR 8" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 8
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1159078202.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 FHD" tvg-name="TIVIBU SPOR 1 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 1 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2896658744.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1 HD" tvg-name="TIVIBU SPOR 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 1 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3654518007.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 1" tvg-name="TIVIBU SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 1
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1159899920.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 FHD" tvg-name="TIVIBU SPOR 2 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 2 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2502606333.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 2 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4151534486.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 2 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1465680660.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 5 HD" tvg-name="TIVIBU SPOR 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 5 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F163038510.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",SPOR SMART 1 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3763931520.m3u8
+#EXTINF:-1 tvg-id="SPOR SMART 1 HD" tvg-name="SPOR SMART 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",SPOR SMART 1 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1313563350.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ RAW" tvg-name="TRT SPOR YILDIZ RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TRT SPOR YILDIZ RAW
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2689297527.m3u8
+#EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",HT SPOR
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1395842438.m3u8
+#EXTINF:-1 tvg-id="NBA TV FHD" tvg-name="NBA TV FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",NBA TV FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2462143546.m3u8
+#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",NBA TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4247542706.m3u8
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Disney Jr.
-http://31.43.191.202:8008/sunshine/LOmncvJBhWsLPmWvmjQtC_WYl4KuOzrhbmdgSXpSfJ-j4GmAehey5tHGrILAKF3EgMZXS6ORyEAC0EkElzlDYEXQ1xLvGIrE4-0XTjBGeCYW-48UlncRU2ygDZVh_0eN2bYykkqv5X3y7bVqnhLwxBNHpQq3AEYg-z3rKr7qcvAsOUB2H9-RYnTZATG2woTleujRLBdHDIVMXeHT786g3H5WJ40l1SnJva8c7Uk7KXfhx0AcoENDkbschmgOUnuw/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/-Ep05WNlwlQ7OfhzT3gIgP1myPV6nJK1sQarozEm3YnY-0TTZirgpAo6B51TN7CRQEIGq-BpHSEzFvs_cnEnhOQCeEhtu4dscw-zp2PRQPsrbCMR-3QGw2FLooJD2IDDsciMjlW0GvG83_fyRhDliuDI92wiTGckYVqZGd3ZyV2QLPXFflvBkLMtZ0-nO74SujRRrjdfnwS6MDGdRgQHEtJqhq5iTf4T7y__fCjZp5fFsFZk3msOcBk7XlsSEv5R/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat Explore
@@ -1987,27 +2613,27 @@ https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Woman TV
 https://embedlp.becdn.net/womantv.m3u8
 #EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",BBC Earth
-http://185.156.74.195:8008/sunshine/YXeAt5D3gX9j68Q3ZtVBy2pypcisTzDL0OE97kQGBajfwa7KWvric40-fPuKvDGvXB21ElsIu41WOrcbMbvMbkj3T7W18ox_BXmYNV0Ng1qCX3Ot_Bl8icgZZA-6K7TYbnCka3QNYufR0EXF0uHzg_qvliduMxVdVs8Qpp_PVYcfBd6S9sPlKV_R08k3hEGUjSwiXumlkYETVIgrHVMSiDsfyFjsL7Xdb8Uha3VcqT9QZ8N6yHf0gE89ccdN5XYn/hls/index.m3u8
+http://185.156.74.195:8008/sunshine/38dZt9ICDw-_IfBmYFpYSG0CKlzDqBLYm2syAck-LcQqfp_BgrT3ZTZCm0jQgOo-qRjS1OgMgBH5LYuzBGJ0IWu_bMW9Kqg4wKg9p386dUiusSnL98_C7rvph1pLpNBBAeprnth0k8HcinJdsH0Qa27p8qViU3g-kADLfIEkc8hPX2nZls9dQjVeVuLRSVesGxdhxSJ53Ed3Fut5Z5uGtr6bEXWkjhcfYSl6YSO_bfi-ohYN0EB-tkZXMmuJLcaO/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Channel
-http://37.49.229.191:8008/sunshine/b9dqCZVUPnmki1b1gun03gVGSS57ZlKXYb0yrFEF4EGfIZqvKSvr0EUWdU_-d10tQaIpj5368ee9lN4e_XPfG7Q2yfmbJSm53UNiGePjT-yDm3tedsv6NvdvbsXU1DAlvXrYZYi3RNu05FVlcZAgvqsleH8y1YU4mJkr1Ed1YzBtgtH0NnnsONjCWVO4eDM3ypKPmx7Dmf2pUjw5zHG_mUQsF_U9oBRhjXQ8kYZ-8zg_keCWa8-5vczUHCIJHUic/hls/index.m3u8
+http://37.49.229.191:8008/sunshine/vW8tF6aSEJbowrxqumkBfKAhNs5Ilf7Cmo3Ht4MpIhwokEMXW7JwzNDSGNw-i_1vqpuEQK5-D_FLHKfUNGYYhx7_sKIqRMukqXE8uz6dGZffiXAIz16cVXqOLpqf3LqqXL5n2rKsGGtTdCCt9cz6tDn_ul4-7HMJYy5I7giyIpA7LoInfmcX70uMM-M1EA2uhwf2VKYS4u8WLj9yIlaZkXmHyYFFBzzesTd10k9NdF8GMG5zVPPM2nDBTaOGSvRI/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Science
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3ykTGkKTd-JbQM-OdwqF2n2HqQyaAM6mg65CSlVe8V5nE7KGwMJVz1pZXMGyE3amk4CvOMQypZE122XxwzbLekB2ZkcPQLZEnrDtTMSmmx11xV7LKAZW7Ysc3Eim2CKxqLnllrr9ut-_K1Z7bdKy2BAWc6a3Kj29MFabAeHPt_ixYEXGEdm-b7zA5gm1wQU-zbPAfMdzAyobpZkIoF-y5aTZqRR7gD_y4dSikv1zpAan1KlK1aVo5ePWDkuXPYlq/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mEomHlg6X2nneeAH0WXp7kVqPrjBHt3MitNcxM4iCxi3yYQzWQbAh_i8Fmwps6E3KuK2y8o9Ca-fA5DC--2t5abkjbub35Yj5gNSM1liN_OW7oYnEzJc-eT13iip3n5JCj4ocOUptToWn3txWvIzWYpEqguJKDhFkFzutkLaZ4o8mFfRQSAtTj-wKDCxuyEvhUupnTNeOBDraY-fRfmX_edMj__d2P_0-Psxqu1cJUtfqP3T6miXC15SO8OqDM0L/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Animal Planet
-http://37.49.225.50:8008/sunshine/QdCVpnJwvKSbtbqkPiBQwP1wvbMSTdv0Gja_GImDCTHcZ-SUK6nqk7RY4vuKqC84Wy4iPFB8rep7hsPrlNThqcQtadhVAxb8iR1GNJ8ij3PSxp6dexVLX2CnlGeaw_oRWGIh7NKofc5FlGbaeZwyCFmdZNdWhdBq2b5gP6auzaBNuki80kzmXnhOgkKQrPQ8y6rYmlIS2kU1WLrXsfx39d2Na-yDBgRzhzzWwfL1VfmtMeHswmcfxFuYiuoQ5-ek/hls/index.m3u8
+http://37.49.229.191:8008/sunshine/shNKpwy4Jgb5zAE7B2v9hPZDnm88BSvvz9z343m1xQTmBG91JZ2pd6oa62arymQfio8NCWCWi3JaiogniZo_4a144w8BEIKZLYR4hQUeIHeN4pGgpqO1vnProH_6yKJXJDoSGhxsB44QZI2x7V9F-DfTyZiVNYDZBnkLHGhs9SbStluSyOqc3RhSfmGS_uC1XHp0fHJcRbkt5YJi4VtVTrtY_F0K3cgg9sdi18PbXOF0ljUkTtzCUDwQuDzW8NuK/hls/index.m3u8
 #EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",History Channel
-http://109.205.187.47:8008/sunshine/z-AmMGOPYlOlvq7ikGQYiZlQ3BpgaEKHL8o4Jb2a9kk9cSrs57tfx5lundYjBcdP8b9WKgj9VZHGHI2codI_s8E7-spPbNuCRHzKLMoDtPmrA20j89Vgl2YZ5pHD7tUAAhfzm1ADiE95p8G5H8W3nrWvgsFEuJBx57aBfOUl1t-riowKYGxJerWeBtck-EBCqZETHSdjE5RMPJIm9nHbTuuGB5ooWfbXPhc-Zddvzz_I3uLo--ZytzKkFMDm9Nbn/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/RwZTBaBtL6vh79f_cW1QBXuxBAtLG5gOTV1u4911xXPtVHMIwKuUR1HBmMVqo724oOkRuBQIHJe4ce_5reXX05TZQTnzYG1ilwcWpw_hqyER_Op2Xr_nasTRHm5FFEHJlnzXJKgwRt7OefQ0ZvB03defEQEgbGHc0z_cx--tWJH8Mb0pO69Ji9UQbx1HDVyTbj-fCKHbkjpcuDGiJCIYv_EP4iEOwqLVqD2qEe99G-_PiFVy1-42NaB9BlMvD2aJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat History
-http://185.244.37.56:8008/sunshine/UZ_uRZHw85Lr5qZ_Xaabyu2pII4Tzh7iY_saiFq33QRJh4iFhh3wccyraj7dsKLlgSnc7__vk-SZb-5ECKZL6W1uK_165MgEm65DCk4bk2YJlEmqFR2GVDSnPLgioL0ZfrYEE9_jeEz1DK-TltFr9X7tL-RFXhU49z7W3MM5uJhKYcK6S3oU_gC_QcF2dnVAUrNhRHkdSZMThSW0Louj6nzTuoxxyjM-pa2F9PYSiwfDfpKQymZIOwrp19uh_Hbu/hls/index.m3u8
+http://31.43.191.165:8008/sunshine/DAneRJIvo-VemuDUzn-N-xDBjIm-gmd8ZNXC0KV-U_JZKLCo6zCGy9BBFJtF3YyJW_y0w35EuXkbQbBr9yQ2z2XLjG2GXzDn96qo3pgkO_2o_ySPvLnIbKOAVP7v_fiK5z2TBy4QnvIps_fwiSbp_E6RUPp81LCwn5IrcG8oVgkvQSF0Lko9n2adePlPkZ1yjlGLehqXa4SbM4s26vO-pOjiLRT8NU88IdN0pVCksOsyRdBZNN7PV7vmYgLR7zVx/hls/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Love Nature
-http://31.43.191.140:8008/sunshine/TzA0m8mNW3yyfjNjumcmVwuUmudmHv2IKHks_E-QwqVQty1VK8wQU1X5LT6qPH6MdHySxnGI8jbT_IBujsFBHzx7QC16qM2Q18_3a3d3hi6bgPtFQoVG5YQnwjZxlHa0DxGeE-Azs34NVJPsI7Tk5FQeBYaKdmfhtCDyy7W4JE5Ji6RQl0qnrbLeMPH1E-hho3Q0sm6ls6ImiReeiCS64iqfI5TrunSshIGTHozYTxmyVMtqlvf7APMLhf4VKxNx/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zScFrHQBayUZyPkLw4-Kwnd0-aLO3JkQlQo1Ewo61Wi6F5hHDd2ll5oRmwr-ugvM2VO7wjjSI-fCjGjZTOEEjcN_beIUu5a3uaQf82NeGR98W23Lq2U3NxPEi-LhymqiXNXOw-lVya0lgdOIhjfT-qT_LTyqSUnV6Uj6Vmr1jocO50VJCU32BV2pGvCnPnjRMqwkA7ZGbiQOThMfnTh9jSEiwALW4WmXjuyiN1pLOQSYOsum9-lvb3SKL_db2pUv/hls/index.m3u8
 #EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Yaban TV
-http://37.49.225.50:8008/sunshine/XMmhxJlVxZ6iMt7m2PbdbIOrHJZrMxN03QTewssE_LyNle9a_x6mch9QPxX0mjqvmyVElFuJR_EU8ajb7yMgENbvWtqCSPAR5E8L0OPRVfV6z1OBeA4pcPnP-dCl7rX6Li-tGmPEJKC-dN0iN26KudqXG2hCk2KsZwv_44V-Htgdr_2EjolBowwdFbc_DNrCA6UyBPJWawEwDJ9DlMqBDwX0hXYrikj1st5RRaIUcbP2xwIzvvoX2Fl4e8Rzf10Y/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/lnmVs0tIIB6A7ECOOvBVijhfM0bV2vba_DYnv0g3Penb8AdcoJxFJP-FwJYmfn91rc4_Dsc5oOy1wOCQe0UN5KYbgYyOqoB335Rj4J-UDiUMIqjR7D--I1irU3i1SoIUrRIe9H26MfMdBeKXZT4Tb3NP23Pxjz2JZvMalLdgk3a4nB0VRtsN-na8_1Th1_MKVZa184CSOl1hDebJZK9q55ZqCy0wPKNAqbpLlraxtnBuNdKMSA3ts5AO8pIsf6-v/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN İz
-http://109.205.187.47:8008/sunshine/_7Vtk0aq7WilHIzVJRUTnN6HfDjLpaYRoDy7WutcYqb-qgJcp5mtIwS9609btPMVfifhPGuX3CvJ2Qfpk_sswiThhSVrunndidWrj4yXQit6BIm6OjneMaUHi0cjlWuVcx8P22pZLfcZpNPY4yIfmgI6nXOIWYd79ymCRFQxPvqE6n7WyyJNwXDZm8IjXN6LPUIbyvfAiSRIjxJfvoO3Gxl2J45l0hQAFh6K2QGEHOJZV6uzCpUf7cbANb1XjCAv/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/6fNywtRBdLqlS6JQI28r4O85P3i0UVAjpAeJqBpo0f-OeYfPHMimgWXkZ5-oGQav_Avvv1ENqeje387VZamoKMGRQWoho2LuISpOyugIM9ZUL1dLxFhFCikPiGGK0hwN_JndEBoi94KjMqodn0DrsozShqsB1SPqmLGTbFd8NgILsj1o2GhHqK2FP1r5tWuLbYDxFfeq75DkluxTrNeUHQdziivIUeNmIDDlW-KUgqLKZMUiruzU-pd6T5k2E-X_/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN Gurme
-http://37.49.225.50:8008/sunshine/B4YM9m00V1vHeHpxN4haGKzT4VGkjPT4dN39hQNK2lbJlO-T5pIEdJJWxipI2EIAKUkbF0FGZq-4aPwLQJ-7UEROT0djm-_4i_b36TbzYQFErA4BPLB7IWG_OkKjqoWB9mZMAYqD6RlQE6D4Ouh59M9tb1oTiXyhYv0Ij2HC1lGI-MHCp6gJw9zNoeZXzAxgA6fMFa-qBgGUcXWQ0AJKpjU89Kbgm8wCcQ-3qOIL2mHU2JeCWeahUYClBrujmyRb/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/A1MBUiou42yq6sMbG3E3VXmSBZnqwAy61pyfojOV5QnjNy_yQlm57DKAoJOEIJ4_QfqE76IDQtgdLMXED3dXX1KKXW8SNz1cEO4ve-Ij2mt70EHo_wl0ksEHkWmTWLptUy0pvf_XG3RUVWR1Ya5NdSjV71rK4dW_je2hHggwA2jpl7Lklaf3Q2D_Vp6lpMbbC2wrU5frSBv2L21HtBfFlQcX_VO5ntFPu_g4GpIeGgCi_zn_y7NISWHvwwiwfSLj/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_tSs3RBBZGj-erff4QBkb8bMWfzQD2k38oiPJJ7LkJsdXvw_Q6yT4MTfUbzBI8ZUBKHZT1oubLTTrq5EmlrqXoqdHyb1LUMV-zBM0IBb21ZmtAb1gE54Xcm572TEId4nwHCR3f5VKusl1LAjMgOl3V9FeX7RKvtUvXupVUh69VXAbLTAX7RQRyCYPHcpXHynVsENfRIpk1etMQLNJst6PRMVfr0mmLz36mB_Dg90uFm4oomVlhXkHkidumRotIKS/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yXZ3F08yVgVa4taU7zktByrJb8CaeUd7eBfURW7nmJqN-130U2LWs_j0Egi3v1m4CYiG2Er_JnVbaXduK8L6K1wu-rMaoJI6qMMt_vX0etApnjtF5JF8tj9f8YrubpMT-jkdd3e9qVkDRhM6Kylhm-5myxBU_mBbfjJd65wDFDvhNTNPiGgT14y4TCNTfmVi92A4GVB_RmOG8J36Tr4vjgbGDMKkGpsRifAgjlulVcJJuZhWS8o9de2o7dPa1F9D/hls/index.m3u8
 #EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Business",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Culture",KRT
@@ -2069,11 +2695,11 @@ https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TurkHaber TV
 http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A News
-https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=4U9pN6rdBuzsuyhon7wg1w&e=1796624989
+https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=_NNDO7K88egsG8QafrzGBQ&e=1796625354
 #EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Kanal B
 https://tv.kanalb.tr/hls/kanalb/index.m3u8
 #EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Tele 1
-http://37.49.229.166:8008/sunshine/Gyan2QUuPX9-SAZamWdOvHWr370l1lY5Kzl62wDhWGpA8kEcj-iJ53J04hTIqW0znBtJKYHmojc2C2gj8F2a2ipOivmJZv7YPFnldjMqOe7i0-G00D21L2DbHOVg8mh2dj1u1O02q3Wa8jVBSBqpPNum_HVhOThzsy5FMF953wsf-9tMUJsN8GIBXX4AnTEu8M0E71LX366eWjPdz1uiX5GlaJBnPCLYTZX-Aw0I9WpaLz8Fecn2VUVfcYzjBLYm/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/QpeyRVn8AjC96fLcCSnEXU0vaxyc-EWn9Sfwprm8UFTm8FTbF0wyCvhOOyZua30pHD5q_NIjX4PTWnKdVIQQBeFH_y4klds-5PW0BCY3Fv5C7jA2HyWAUpO4Z_9vxiPty3uaxpGg3MDQW0FYfQJKi2zdo8BfdttcVztD1otjXkCtfwi_pTS7x1bNFqTSNjj-XAFmcAIxcDAfrlqLTrXssY5HLpeaBULIoMEAiFMrJJTJz3rPxv-ejqcX4xCVJXO_/hls/index.m3u8
 #EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Kral Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power TV
@@ -2107,7 +2733,7 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Trace Urban
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",MTV Live
-http://117.55.202.236:8008/sunshine/otuhisSWYYwgvNQmogQbt4IY-Q5_HZOE3a9EzUq1aJV1WWoUyxpXiO0LrhuiuWjIcZe0AAGKbvBETV0URFm5a7dQpjhbnUzt2AKcTNwH5T0KhQYTdKjeLiw1hnKdyuFlFRwCRWprQ2NVKrUHUhGC2QHDdPPu-lXioEFczzGX4cWi4aS-ka6g6z-XwBwnsriAaGz3Ze55sxeRTaE643L6WkaipUlAbAb_7BxAQQf0LD5BVHld5fNf4BuXRKg9WtX3/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/7m7w9_rZpar05u4-Gy6CU2vU82ACPnxriytapyVejV37-nefHMVsQTKkoFksvq7FU6wcrUp7rvF7zWeZQZjh5EHoW1zyHG4j0VVLeNxz3QOK9fEBtybt5C4cO9HddwZ_R8WVcV5eZ2V0RRMiglbl5pWbFmhz3WLS1MjRrn1AZZMAtl5D2YsImnUvX_SkCPPKVPtSiD_Ksj9QHEGXDDCF7nqGb8qCPuN6R0tVOlWOvZvt153_pXxTHQtvNvy30o3e/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor Yildiz
@@ -2127,43 +2753,43 @@ http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 #EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Trace Sport Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 1
-http://117.55.202.231:8008/sunshine/k9McSzAAbXfTnEVoVq_zkDzHTKL3Pb4_wtElw6n4_7isX2RCgHl9LHoZKWsSThZH7MKJa-We5hdQACsJkhbrLGi93TDL2_ToSyCxxwUZvRW1MNDzgFQq3yNTueE0bXIogSl_3dZaoz9P-nEOMjbyT2GPHoAh_Nxaxq_WhiV-JSRZ-_WQ9EUTraJXgE0aLAWaBj86FpaHnQLhv7TUsfnfXTrMEOSRtCeuB_a-KABTj1HWambXEpIX-Tby4omaBNS5/hls/index.m3u8
+http://117.55.202.231:8008/sunshine/4F4XBWc1xtec8S1ev7SLea5Iao7PRqaTqmWqfuUVAkb5RfGs1Hf95ZjJcb_GuIIl3FeFqFCQuLMc-7kxTA2SE9-Ryv-ju1sUO-ZT6mPh-jD53PZ-Q61HXE80uUbXUEAnVCa74_jE-kS01Y9G4wXsrc_s0SHp95w4P0yOz83LQQd2aERNjo9R67C4fTf0tAxazwNhpro8ZzWoNQbG6FtWat2THsKsem1yhE2o94J942ItCbuP3BhVlJdLmi2kXAHa/hls/index.m3u8
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 2
-http://37.49.229.166:8008/sunshine/GpN42R9IKUYPunji18NA0dLpc8zDwsnwKoLGv8ItEPwUCazvacXiVNqS32U8YWtACWemiQy27PouMMAvGOlT0H2MlqeoPUNUCXr_A98KF3HhTelSZWcviGITWWrK721sGg20cOVaYE2wZVtlT6DxEa4ZvJ7TtlzNJpLz8LBcCvJohbIbLTx19GDWFxTtHVuyr7Jx1kNf7fSCRXwj5aijuRVALmZqYyc96wud5CUl5utC0ku6QzKGz_4Nq34_Fs-X/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/sSLdHqLImG84CmyfJhHqtMUHrJDw0afvzzff_7KojfvJGSUJ5tsV7M0c08-iE0Pj0eGksQ-vtedAMqhBRX8HwSHpLysRDwA5odT5sg186uhiI4P8lw8IYfGXCp1zYLhZQndkb9dnUxcRhQ7CXDXk5Umt7etBg7DfVXZ8aK9W8pMlMptUoC6KTxSAnm7Y-FaQ0SIvhpBwwgFXuwUn1CCZo2i1wnEmCjPin6YR8bdLU0o-pT-tVxXPr5PKHbk7_HB3/hls/index.m3u8
 #EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",İdman TV
-http://31.43.191.165:8008/sunshine/-fCsgj-DIWVgNzdCU213k9q8OiWHv9GlEIEHfi3Pxi5hXRDmYpeiVAiRFD9V8-cpSNQ25A2mbVwE138MMzRW5DxoKBCrewcKMCD5GQm7nb9aUXiw-Sb73O6PvlnQF43quok_5Fp15TPh6s0CXDmgG2bZljtsbyKSj-jnHU8Bh37hV-fYIkxsTktL_0oL_C1WworZGd0KSDEMLTtuMagTqqoJkmUrYLhj9OskW8Rs44k4acMzd-9IeGiVkcQIyLcD/hls/index.m3u8
+http://31.43.191.165:8008/sunshine/0BXaJxX8DDI18BJnBuhmedCw46N9dycGthsF_kjuXmv3h7MDXYkt8sV3gC6qrYciMiMLHWe3senoiipoFj5dZmoaz9Ngzf3rYGqu1TkKkHz4D6sZ9qZtQ9Xpcb5qzo7O1VYfxwbW0yvEyFoWzORvli51WpbUZUAIV44Egfua5_EXYjauDdUn3q4wEH2jdiT6WDG94MNsvtkQedhASZNAYiiMBBQUdYb-7CtVp9boJFV05_tuXycjNUQwzkC_W4re/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 1
-http://109.205.187.47:8008/sunshine/gmOJCMmsE-H5vdaZcAOtVlD1xLoqsTbv2xYAdrjNiC-jSRw6L17gsgraYUaoWfyo0js2J5Thd0-y6qM55aOaPndpdFZYZELE0JbNckqcBgZX9G7mW5cFUsPnxsks3nhG1PPsuCKb0jBUa4xQXcmpRagAgX0JDP3qlyLQBvozTUIlS4g9Cqu_pDPbrPqmWWyunMeKOppPKEhlUCES8j2mT5jO2NceBTdQ8BMfLYJX4cUrYTjFF8hmKMvNvQupKfiy/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/oN03SuAUzuiK_UEPoFzv5p1G3XW1laf7uNueRGFG7y3hXHb4fMR5LMC1GcxRp-398HS70TAyL9xjJ-Isi5_4S-8Riv1YgWNhYnkoOl1UoMnbiopMinF7HOzEHFY90j5j78_upFieEQ3N0NDkchudd5fGHsszLU6jJbB1u8O6fnKdmEkLBfI_EcyZmd9Ykcjsl0UppQBKTRL5U-NVjY3pHF9QMCYlLzpadpHrd7R2QKHcBVMR1DlVkJYvLMNi9-nX/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 2
-http://31.43.191.140:8008/sunshine/Z5UebgxS3Th174jIiWYOfEKu74Z7LUe3EHKlhu4fJowXGlV0IPNZJ7hCfr98_Gk2OjHtQKoSGC2aOM4ZPIMrmx0FDp4WZjZ-G0fy31GMG_AX5WKSwOWy-YnoyV8vd5zt3aRvvEJdadqwU4AoEfbB8fMydUCQVe7JpVXF08y41-0vMjlazi7f7eicXv4bcqOk4M7K_dYnziRWqBpHGJrdV4cED96lGkehS48ZjKZxUk0gguGcG6JSk_sRcEtGIQrn/hls/index.m3u8
+http://31.43.191.68:8008/sunshine/d0pqB05YrshW-E7NtJq3ky69mesIaKftusW-t-bdls8aAGp-rfIXKzmwJKstTNo-Trw-7h9nQOf6t67VJLuSRXP0emzpL6_p-p7MrD7k2HTeOc0o68VHMkbRRCQPLzttd5EoAf-43Ae6XO-Z_nB81KuYqAP196U6e9tobcsLyuJl6ZVTLhhG90tA1pbCakAPFHM3Rz-VFcw3IKCFwPbXoFR0CytWU7vm-MMZQ_5zb7aO50E1U0GTwFsnQlbc7v8J/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 3
-http://31.43.191.140:8008/sunshine/Fv1pF6A18ZillF5Fpi-JFw_S3-MJUz0xDkflf4T_bNmDzTvCFSCT0s3b4bLqMvbLlpFv1Qrs9vKvypeH8gzMvjXha6iGY9QtHnELBsMQaLs4EvJBxE9mwTS5PShiUylRw6gWGCV3cOKGWghMMGDBjFHvli8dHNbU2T_cqDmBzbqGaw4tRbyfIa-P38c2ivHW_IlLouychFTOW6QoTwohlQ3edbs03Atk-SpBKbJzJzRdVxWeyi3-cZ1ubGHcGdsL/hls/index.m3u8
+http://37.49.225.50:8008/sunshine/xzMb-_760ph_uH95Wagjs1AoII5-LSSzocMkJMSqU5XuUxYCYxbtZlJ2vI5i9G6RjHuCSjIXu9r1Ausm7EOmIPqDgzv4VQWOawhyGwqdc1yk8xaul3K-8chsWTac309KYr7U9Im_cDnCnqXhwda42Kuyf_O1NH-fZS7ZBukfPVrAdiDrm7EePCpNo_JuDCSg0ocZCZ_qTztONFGil7Tcw1PenxNsQY6oTEg-6LWy5CI2hWuEKLi4rsLp3F1Of2gx/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 4
-http://185.244.37.56:8008/sunshine/VgZiTtQa76tdq7vjy1uVFxhjxAsjofEAihhJzg-IK15xQjP1hIZ8WlaNFqKTustxkIlTa2E6-0rjYqZNLzI1ix4y3dPQaV171043sbzlAZKRq1AMgBJhbOlitWfXyAvoKehDgMBjNc-pV97_MSjotS1HasjZ7eUPcJmxFMj0Uw_YVdaZgyB0jEET2aaGNugIgpbFto0YE5LfFV7NahzE8h_YoGN4a2upyLwvlYNFNskfSmnhyiYPVTDuYvhnNJAs/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/JfK-k7OWCU05JIH5rnJhJsvr6ctyVdTBH5pY9L3-8iAa8wZ2RQs17eSjN-Adr0odh2orA0WLbxeiAXwkvVQ1xsvg9oCwVuDoKhdYY8HDQ35hAA30h15n5njyHIWJNaH7iAdBuwuuVAuafOwxoe0g-UCu8cuy6R3aO4L53aKYz8x9rqGqVPCpTKLv6Z-Yid-QRtrrHu8GkfDhssRdu05SY7VMplFmYzrzK0yjjhomM4qznFaPJpy-x7K30b__YUxK/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 5
-http://37.49.225.50:8008/sunshine/6cT7Hl9EIYCf_aUAWThrc74z-K6pu5G2FJN2zd7NP67Op6Xckg8iaIu4mGmo0ark2aqXLqgeflf97tllD_306R23fQWb4B2-mUfr2qLnvkMGEm0och8v6ZFsU0l9EgB5WtUIj5xEZQaAhP1OPv7ymfqCGLykEOkz23A9om28vxHimCVmA64HCWPA6IT9e_vz_ig3QBPgWyxjTgWgD8mZTOu-yvLup8-647IJxZ75k6kqlAu0UERDWMnIrLVznKMs/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/iL8VtCZ69wkDAN8QOSLBfTS0zAoTOn8zwdoqpXpRpDOZO0HemH2-NB6ZL6Rpb5rVY2OZbmh0vAzJYA_P5nQX2H5j62QobnDoioNaGnarV5FeUctPDSiDSS7RpE9Slc1lrI12YuQazuZ3zl6d7u7HoygUxSgyKOclNOB64ajnAb25drqkuW1fsLSs3w8krNT3Mf9v8KXqbZO8_m_RBN84qblwdot6WYqmmcuHbFxYsTId0zrMtVkmRgK69fPexTb_/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 1
-http://31.43.191.140:8008/sunshine/cSWe9JVpbCOlcIs2S4xfi6nMRIQlkuTvlU8TGmWF6ASQqjQnoBavV4JW_r5d80dNs3laHf28cFAaxEXVJ2z1hyhCzX8TksJz6Qk_aRLVu_BHFvFfi7kYK3yYUh5gf--MrBNJdOMFbv4ejk0PCNts7eEzu4P0Z2Q62KyszIBwW5ZERTsw2-A1GWKtrVB8ZAXKnGQoaE4GYtfaDJ8laCyZKrVq3MUlptMD603tFTzQGnxM9F2YJFkipZPUbsxH7W1d/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/IxH2qkPoQT1ehqvg83ZMeSTY3TobbR1aKtmwbvnmRQkk8JvGH9j6ql5XFgOcA0fVzJggtUHI76jiYFUsYMQvaW4SzQ5XPXun7Ufx5ZeXhEIypkuQKYp0vRUllxWCFT0y665rII2vE1CAFE3RO-5fZ9m1qOwyUp5VuhXoWvgmjjsEKKWCEnFmdZRaxwUxQkG3fY0BOhSiVLWA_3Y1ug6Cin1WxzXCYLIzNcIUSDYL7_zZhNVTSYZ7j-o5brIv1VJk/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 2
-http://109.205.187.47:8008/sunshine/evEo16zOYlbN0PPZ7QeR5k5TaTo2LuBvcwT0fp2Fd_5pffc_LpzZZnOqPiTEH4cuW7Mp82HpehKTr4EtUsLDcgc4x1ylEec_xujoPeurZjSq8tVGje6ngKflXYSHZ_mEywMvHBCHiQb_CVFxH1slne_5Jf_tft-F65tq9OiH77C9oxNHSlGGkcGOL0jKK0wYKm68f8ySIqdaPQ9CdL4ejVrets8W2SWuCi7X2VssQKcmXiNIUr6ZXOTBUGOStLqV/hls/index.m3u8
+http://109.205.187.47:8008/sunshine/qxV_TIy5O6HczlHxf3M_IRojgJtHkf42BKKKJAFBopq_iDqiQ69qQo70FzQDTK7hYjhrmiCVnzIfKT0pfNUoHbX4hX2KbkI8HiNu9RIX9CkIWG3le64sitz8kZLti5Dpj0GSlMB-tWHJnwHalJdb14KZndmysK6g1P1AWvsvbenG2A-tDXlk7DVVLWt1XoldijTRWsxhFy6z-BgzxN2NMjxThSWlVIWgXUR1dVbvcKkjmsq4OB-Xtneptexm_wGE/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 1
-http://31.43.191.68:8008/sunshine/HnykuYskPu538K2aUDsYorVj5PN25AMaVFe3jMBb1qDQJisxU956GKg1gHTi49ZWP8U3YsCBHknGtNPVzUI9WS7hqRuAWhL_w9nhMt0uAZEvkjgZF-q4ZYfRimt2j6qx6XTtbZoiFyxCuiZAlqg2olCMQBp3T0NhO54kfpReRF7bPEl8PCWnM4R0v4uKOkT9ctqiXUD4P50tkRpEEttJzOIT5qw39ZctnP8dGSWnt4IoJ9ckvHfGU1_miMPZzg0q/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/_LNcb_wT2c8oyaWR336EKbJBscaEE6rJuceFnLagJoAmC132UhkrAmgDy3BxEhvnrbqp7SttV25auRj1PdkrizjASBgV2caQAP4PwSWRER9RibuNLXf6QIeMDrni67jVqpVr3XvfOxoplr8zh1iQMyQVKhXL7wIIwPg-xoQdHGpUT5jBMGobFsO9WNFW8u5vpiHxAcrSNoN7UQklr-80GF8hJlHDq8tLM3TjnqJaBZu5vdGWxg-x-SNtC5KfRnke/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 2
-http://37.49.229.166:8008/sunshine/hBjsxvoIn58Qvg53df8UGMfcNoEj_3hKUWuZMP7amWo3UOn2gpRBDQz7ZdXlLuetAx1j4nrtBU9wh0Ci1PUVjPMFl5BzAMGuKmfuPJvfFS5qnMzwcuN-jqAM1jFgIg_sEU9BzQiR14DiHenZL0a8H6u1UDJWS_mJdTR_2jk_6WTfQAoCeE-Hcd1sqTuD1QcpLpfjs9u8UgOTddp0D-oonRaFdHPTGi-qY4RdMy2h2mRj3vYktMUzYOdoVhO5aKc0/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/q9hYY8Pyg0eMFdmf2CmrxWZuSuZd97HoaFstzWMlpcZ_DyAA3s4KEnp5dF94Web4skKQnscKK3O1ykZVlo4W5sZHRHyz6gycZysCm1EYvhaivdsQpjO8uRNgTvI7TRAVQTQMMEkqcvAmLwJ9pxrmc5k5WlocMBOxNv9Hivwm_AJPR06WXoqPTjSeKT65HfYMKfBCiWaey9QE4bKg-DfDqUJpQWKdXV3zWuQdkJYmrN3bl-wmsRWUguNB9LN_FBbm/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 3
-http://37.49.229.166:8008/sunshine/RuFs6xnWV-lKKEETaYvzc6Oh_TfQuMf46_7BfStl9w68CCl8hi8ohsgPdhApUAZTZ65P0spVOcBsEFYYDNRTaTNKnI06sk3jz_JdPNmDLcJSUvEvEhc1zfYOwzHaJoUGyJ-9GXsRmqocU4lefb9Yzly5WPsPeZc8vPF5msIxtaE3DrCWlGmxuFsSezGWoZHA47IURQgMYVy-BVl9F3CyH6REmhWsDbBt6S-c3q_x7Kw7ES4zR9XAjnuU4r2AK3pY/hls/index.m3u8
+http://37.49.229.191:8008/sunshine/hqWVG_egz2HlHipdf7JHPbELvqWwelYIhm7gQFNIbwZc8fx9gdZZAZxNTKC89VQexyivPT6nguMm6ybACBh60JsnYztQ1OGi2xTTmFStNV9yooMMcyToewx9QCOxeZFm7x41J8N8atrUSzfJ73pV2XpDpVFJJFcfn5_3Wd8KVqSDZ6fe_F2aKmZ_6gZio6gN1P6ze4MssbbiFERlyITVktEgaeOERRXF-fSchIhOokedzEsLMvsTY12Bgh7y-zqz/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor
-http://117.55.202.231:8008/sunshine/Ouf3D0d4kv508d8w8K-3mNq01-VZ_RZyTxyZPzeX1IortdDI8ZG_2HoExshsrNY29n4g6NA1WL-jIUdfzU-vek4bxxl5OpLkg_BGZADX8Wg8-DLRoZYJhz5bPy7SxPD4a9P47oKEMY3oDOjhVt-PW8p-yWcQNiyGaaE1gpLNfA4tu3uvcn_HPk2rio4IoUERiMGXOODwr-1moeJS0pRsyf84CpmCxWqPP6CqlX1F07t9CdNupQJ3CoU7yV9JBtxP/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JZvXrneyHWimcD_drBUT-NVSyY4cmylNvW9gKwfpHZnuPGWVjLKOeldINjiQIVPflUzl1ors96LEqXBK90TTqR4pKm_IUOs81gllJk_IaK5Wmt7CzqIgSDwn5_JoqAFguZXK_oRpp-yULcngXwYyOP23Q1Vp5rJzx38twvsaMiuBuVdt6fPu3UqJvhTOpJqxTEFoIgQjWUrSD3cEZABrt1GUjSheZOrDK-ObEMawq-eU3RN9HG1rIWUh8QFdFrdm/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor 1
-http://185.156.74.190:8008/sunshine/Qk8lISKa7nJ8EcBOswX1DCHMhYFXWghqRIEBSF8jUMHbGhSk7YrZH5QVcTylFD8OUHusMAROxiakUnfsE5ZI6rtr63GiTIJTvvSOUTUecoGwgpuyAmaqH8tSI_ZOqo_wEf1PNdm7azXtjtk2ZVl3wek-PMCGmYyhmw4NlH6A4o6nhgTRFwyyM8j7O2N0g9Vi4w19cek9LrysRmT5lsXblVyN7ELw_K2-8QGQN1tIMSgUwv25Hu5rtjAc4UHipLXX/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MUjZm9k6lfn6FPEZ3n4Bb5P3xIDzyXyTxEbQhbaXI0RLWcDPvO7gqWHXdEJYJydgfpvfvwzXDBbGUjstLQtDbMv-pwt_Vr1Px0raj6Mn_ZrKkfptly720Bnnqnr7fvuDdpwHLXxR1C_WKqmFlTfq4RDzClWJ1jUKtbtseWaJC8K1HDjoks8WM-JmKcB5J1qsLwBmoMMFN2q70HjC_zspslNv7MrC95Qg3PzZPTJUZrYqSNeVteIKZLYLAKSUcFcg/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 1
-http://37.49.229.191:8008/sunshine/p1_ox9Eip4KY_WJegP8CX0MoSc5ZrPKTR6l4fAW-jUaG_TlM9IWJqiCWSCHrJKIHvFc3KlQXa0SNEWJ3iajKzrrLfO73iq4YUS8aQEKHzUL_qzynlgrPVRQVcJW9ZGSZe9wPJC6xPsXGYIHj68YiXht7SUQ7SRKH3KU7idYEWEPBDYBhaXIEMAvavSXE2uAQ4C_C0Jaluf-l689F65ZrsINGd1mfLANTe-XWXcyerkYiVw3Sx3NyiOWL2mbGGSwE/hls/index.m3u8
+http://31.43.191.168:8008/sunshine/JOpbznJjCi8LWVxz3-Kvg8_zMoFf2R0N0fxNFHDDQaQN-7coNid-mwUL-BUddGRbAa2pZoAGuZh9zaSyC5qlg0Uny3S1SOKGpLTGqQcbcy7_4LcmxKd2CeRs7xgyO11YItrPiiNselVlYaMRWWX8POFZ0FbOxCQFEzqAvAUFtBRE4MhPjSvqzLkzNEdGwWJDtpcxxXjb3mCG0K6c12biPCai1H1jFdu3Y3UfxNjaKnXHi-vKZr7xX2psplQDzuO8/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 2
-http://117.55.202.231:8008/sunshine/X_jYWVhX_izugMQWHrK5oIW4vlQoC0Sh9iCWfEXVJzq6e8eQCdIY98CEbzJoIgoSWYT8vOCFDT07sUTM82EjcujZuwiN97fFmyi3W6rkzvrK4A4ldixegvMfwJzvExRee5niocTrboYhqCsLwuwd9PI669iSCz91ZJfU8UZSfK6AC1JwXgZ-GBaW-09aY45yWAzXXXe3W0AAIeWgfaQwwCz7VvyC-0srCgxNueWgh9Khx7Pt9ln5mcg_D3Pzdzfx/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/JBozXUGbAKbLEfg-ZfgXUa_XCUV7246eFF4IbNaRJZUqCVKNL_uIrCudUdTILTua8vZlLBFpJrs_-sABoxSv539iORZpOl_fAfMDhG2nptsSDc8PASd-AkAOt42p2XSBAklW7vMrVfKDB3MYPOOyiR9953yHoTGiQsMqahdkfdJabmVJy2jjPmVaImfgQpX1WwBqSCykasAE_Ec_AZ29jO6nVxzAnpt2l1mAf6h_2L2eIi_VQt5j3I9yxOLJ91HE/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 1
-http://109.205.187.150:8008/sunshine/c6Ws0rr8iiZ1Y5ruUe-o1itn06HUEQBF5ygA0V3toxzaNQL24iLn77RPFH0gEtdCyC1jhiJRuSvvkHjgpDJe_33IaiXkn02PfDvNhej7imCusVWuFURiVlykuoHpQ2Ljwixw_fMfKN5ErT2HOELpNePEx6IIfYdQfQ2ViQwJ-A9-ZuD8DjdQGfw7A_y41z3w80J1SZDxQdd0oxKXWARlR40Vc89ychWHjQfV3obUtZU3UB2oyyI7ApzFnABJoSMy/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/Mf88-PKKLKdOAhgiTd2Q1kqK9d5PCpek_31j4CWDjmFOk0DNDFUPDCx6VBEzg2qruKB1ojOHuTY7FLVaUTBeomEopFujAz-qu_9OR7F7bp8hgt5wjJZ3BOzJ2h7rKl-IbLFo8rvuFuzri1CU9YIlu0T823oXuAK8C-rzVizBe7yrYPfCPTMPhMHCk8Fqp_K5SVg0lq7JZgUexYsTE8IsmC0PaCAeQKA-4xjQP_AMkshjhRtsWilf5OG3V_-sdQGf/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 2
-http://31.43.191.140:8008/sunshine/F3t5tYrgTip3wTBz-aDi6xiTkg6Xibtv0hdKJN1N-w4E6oishrdRigUou6IB-5uusuEQSU7RghgvKFA5Ozf-7le0uCaP5Zfctt_FxGIH7jsw7WjvN4r_OVI2Spg6bHWSJgeN8xv96bfWe5ATVEKAIs9Bua0jvHk53qaIFN4k9JPOASabQhdHQkxOkFgktMQZubUxlSjl-EZmmDLk3UHKO_WVR2ZeXZiUpQ0wXlaTYttULyzWXnfgdgzHemj3w9yq/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/G-EuE2g0tK8xQlonCZlRaIF8WtJt503uojZwOYC8i7sFzZFuXw5t8x-YuT6RVPTZRGixJlVpGzEAykrcoWBLAR2Ii2nBUs-nYmmauYCzfwMTElU1KOmDgGV84QLo5PiArUBdicFCB0SXUO-ercRFTG7UmxANdcrlxCPLTK1T3hKOcwTjKjccj-AbEYlkKO18sf8Z6dmRaGwq4sQWpD3c7-e8WszItlS6iioD_mMqnTZFkeriMpRBok-e4Uyw1j_T/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV
@@ -2176,7 +2802,7 @@ https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web&ce=3
 https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
 #EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",5
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8,5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
@@ -2247,19 +2873,99 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",BabyTV Turkiye
-http://37.49.225.50:8008/sunshine/gjzizMDmXf6iWgipi-7YsK-WxuBgK9ic4s3w7KlImWI1m8ZBUeX1hGZrYeZfB5gtBDv7dsK_kXSjlbJ2-9w2BV5X7zbgnh73Y6Amruu5YrPS-KkCqoL62VVKThgeBLVohDoOyEQMzeC9IYe_VeCl55JN5SvpSG84ZbQ_RLxAdE5OZOgnjHFUG5vLJog5BA_ajHTNLJXC-tOkqYlciZDPFGJcSpM5GTmbxKRs9IAPKdm9mClKBks9a4jfhfUhkhmq/hls/index.m3u8
+http://185.156.74.195:8008/sunshine/6H54xvx2kAmwzy0BiMK7hHYooaBKMp9VnZ-UiXgA5z-EEZtBqfYhpQuMYOiVw_J3QnbSTAQHmp58LPb125DcO5qypDETKsceGo1JZR015abu2kM_antOr8h5ZxDYynvCW93AzP9szI2fuaeG-0zPA405QFzXuOju1rphGk-9mcjVC-CpB3-QUDUOuhGJzwq8TfIX6Db4CCOn2g5K9ZVBLysp1zivglaFjNh8guzBHq-QE8mDawA2Kw2pjOlSkQyP/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Cartoonito
-http://138.226.249.33:8008/sunshine/3HEC1U0zXW_JbWjuVsQDFZcOq5MhN_WBK4JsB_V65tNfb90XYunc-kS1qwjLCsrCtBPpom5_FsvsW0iA8jNQCqTJA71bKhlNabmJAshjtR1zePe2k75HhZm1wBPdsSlFOIQZVxu1329tbEHrCB3lDhvDY2srlP8M3T53X5JnhiuAkSk4fmd6TD162OWY29TLOzD_0PFZsXgKR4SQt1q8IH2qte41vIYYZh2OSQkhE1VwnUlLoJgsOLZWz63N_9qb/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/SaOwRUTZZJW57KJkZps1Voa8pxAIiY0JTRNCTp1Z1njqUkivAjXanjBthQ6VwpfL0j0JKkk3K-kyoHFrm-w9FVpmgSlneFE8VtkgS8TfXm_--OYtHDPrXqlNOobbmJGSCg0bLPaZ01Fqw59qUoo51k2E-Xk7xwkHa2rswempHFaojNOxstcccX0qbz4oo5XmOKHOCJ8hYGO_-KmoOxrpyST4z25PiT-7h0xOL4udt3Z1dJvD0ZYAcqAXq7Zkt3Bo/hls/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Nickelodeon
-http://31.43.191.140:8008/sunshine/49o3hJl4SdWFCJr-EQVSci-f_6xpnI-NLPX6p0hlrrzW1r58C1S4O8VA1eJxN9zz6bk8ueIuAii14NW9IFicXcas1EKhj65ESRcG3pyji2Alp43kcXb1DnF1ZhZ-3KStaph0K5mRCK1qtFGDZDySbcld-yWKokGuoRY-CSmafU2iQ5Q80Kb7dC3LnBcTSbv9yGJMG-HIfn8Nax1C-eQDrXTCA00lVUMkiYx_5AexlDqiXRV1U-2uCVqNrgRbe18x/hls/index.m3u8
+http://185.156.74.190:8008/sunshine/yrfThnFKyoge_T7s54-nv54BdGBI5JRNaDn_e0itetXQjdM7NYMZoQZx6TuHcFWXB4_GO1WeBHKSy6MqGxQnAY05cT9LlmgMIseFCd98exdoxJ8JPU8C6RBHeG2_B9uxQbHPNI46WZ0u--mXFa5Ug2yRjqW_2LWWSiYzXyGKQDpu3cThZdov5roDbPiiakqGvYgkNWzI68OFomQ5TCjEKBvNA46ROTHKbGozZxsOy-RJnOQ2ZOJ2G4Tr2NJcN2wS/hls/index.m3u8
 #EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Da Vinci
-http://117.55.202.236:8008/sunshine/YK7hWiyl1UW-s2iuFuVbgTiE86iVRWHPUOrFMXQHyjR5wVf43gMFcbND664xt7HmcGg0oHoUtZexKVGNmjAinxW6PAbXu6wgghUADAk0zKUNrxSrRcyFCsh9RY5R1m_jq2nUz2gtI14CltBP-tIml1JP4uJdPXUSk8VRBJ_Zj1qBW4luSacQPbh3ojI2J9nwco7PG2w_fqO_0d34NBCUjkhxMCxdGuU10OI7gc_wsNywP0o2poq1jFSq1e9bO3Sb/hls/index.m3u8
+http://185.156.74.190:8008/sunshine/M4hCo2uJ8yMYTSlFVqYaIteUgTKDzhxz73O5s2cNgU2I_j7JyCXWe9rXKd2zlTnZMWx2tHZmKZYW94fQiPk74ez06jOyNwzXyN2PnG14qLPZv0aW3BcSiGhz_vRz-sbGX4vCtAHpkP-3ve87IaD5Oj-rss-aEBon2fREZ3exOUXjQTrlH9PAhkI9q025vEb_lxYvE-A20U12G1B0PD_kKsOmL27XFCazuhHIRNTnXkG1Q2PkmJMG6LmK_svsCmzo/hls/index.m3u8
 #EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Çocuk Smart
-http://37.49.229.166:8008/sunshine/hRe2RfGjRCpZxjp9v2OET0I3RmNIrnNbmtLYckBdljGIJDRWcFaQWQ3lcnYDFqkAi3PVwhAbycGLTcEr0IBRUCrEoCYTzS1DxFtp8kfBZSj9LyaKhW1-S9_aKhmGsBmLbnB3d2xX9QnZ8jffqWDaBzkhAcrvyd-iMguzsl3Q7Ydg3xSKN54OVGydeJbVEIiV12unZexh05Do-_NtafCoTlNQqZ0PP-U5cXgBIfU4mL6aBdyxBVnYWAAi4yvnFWzW/hls/index.m3u8
+http://37.49.229.166:8008/sunshine/ftWmm1hlTqjLAxtRLGYVmUgjG0p5rf8KdapMSB6lzIEnAg2XjYE-c4uw8ABqtr3E7xChWTSNWqV3EM-dl9Eew9j-4fdXwiV55TgbHHIDTvsUstAD810B1YGygf5NBHUf6zgC63mHfQWtFc7pZ-05r9kPik0Xv_I1Dpq3eLPX4jMBR7QUhIPJehZf1ReON6WzbTsWyTFXBVC5N8qglZFzQfU647Zt6CJm0jEeVUvDlEyLxi36NNeLJlKjGkAjCmBT/hls/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Istanbul Basaksehir Vs Fenerbahce" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Istanbul Basaksehir Vs Fenerbahce
+https://beyazelma78.com/api/embed?u=LZT5pTCIPghmNIQbaPt9ly0vbeIz1vgoq8tVA2NmX6uN3mcYlPQhJeUW6Qf8ngJRXEMwPaTMCNyc00QCQLFKO5zwsU-Ss5QiAh5XzTjocIviwy3taZ7MoygKgL6piHiaYN9kaWGdOY4zug
+#EXTINF:-1 tvg-id="" tvg-name="Tottenham Vs Arsenal" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Tottenham Vs Arsenal
+https://beyazelma78.com/api/embed?u=eK29AhfJN1smgpTkwIAxC0JJSZBrSZpU6AavNJL7GSncp2CmdeT6lO03wzOVJABUb0f8DvKBqOOwgvMq4mSTIn4twy3I-Yjj9bpnJKc4j5w
+#EXTINF:-1 tvg-id="" tvg-name="Getafe Vs Valencia" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Getafe Vs Valencia
+https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7mOATUhEt0kIg9Cg5yAAXLCtOyHYtP5PvlVDXyKg4j9Ox_V6-H1j2zhpY73Gu
+#EXTINF:-1 tvg-id="" tvg-name="Juventus Vs Udinese" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Juventus Vs Udinese
+https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBwWG071urQhQc_pGCSJR7fF8wY_FigP27nVE1J6IYylMuRZ3Uqlr8Gmmml8w
+#EXTINF:-1 tvg-id="" tvg-name="Rennes Vs Brest" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Rennes Vs Brest
+https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
+#EXTINF:-1 tvg-id="" tvg-name="Paris Fc Vs Le Mans 1796586300000" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Paris Fc Vs Le Mans 1796586300000
+https://beyazelma78.com/api/embed?u=bgOD7AZRVZFZwDJYM0AdvWD4PK5Q0CzglVdzY6REFIWbdRnKLfgH1MkpuWV3QI6yCjDnyQxEWsF_YSJ0AEZGeSQUX7gERcx3ju0pxQpfipew-fHBiaK6eK8
+#EXTINF:-1 tvg-id="" tvg-name="River Plate Vs Independiente" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",River Plate Vs Independiente
+https://beyazelma78.com/api/embed?u=6O5KHz5dcyiUxLJoQQPjef4uxoX7HrJxa6EIQR4BKtz8FguNkcrTlYJ023ZP9os863BGXmbht6unFwyqCyvnAlUBroW-4o89JRwEiBvQ
+#EXTINF:-1 tvg-id="" tvg-name="Plymouth P Vs Barnet" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Plymouth P Vs Barnet
+https://beyazelma78.com/api/embed?u=-f0-FM3AgrV1993FRvep_PrZu4x_304rhPA3WPl4no7OyEXtFL9dMmq8ZCUbfPWVSAMEn4VtZyLEa8Y-gbJLvlIwtQYjdBnyobN7
+#EXTINF:-1 tvg-id="" tvg-name="St Etienne Vs Nancy 1796586300000" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",St Etienne Vs Nancy 1796586300000
+https://beyazelma78.com/api/embed?u=LXwG7K1ktjLF4gKEhyWEg5AQrW37oN2IahDew3iyQfcw8x5U2MghVBgw0iqrwT2mwgjbmb7dZho-k57uCWUKtY6ZLvey0_4sXTFy2_vh-6RfDEDc
+#EXTINF:-1 tvg-id="" tvg-name="Igdir Fk Vs Sivasspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Igdir Fk Vs Sivasspor
+https://beyazelma78.com/api/embed?u=L_deNmN0Q6jNzc_lVJl4reBNpKsAV5CkBBf5pb3Gzg_0eRJrsN3wFNUvjBuqQpLDZbl51CjhV4ciy1AtzSeYtyaqlumLie9uLDYHCutYC-g
+#EXTINF:-1 tvg-id="" tvg-name="Bein Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Bein Sports 4
+https://beyazelma78.com/api/embed?u=FTPtQHUr8jkpIAb6VYafoJZQ05qCiFMZZIxdahPpEpkhcDJlf8uzjvqsENaRk2E2bdDTSq3EG41eKvf8GlyouL0p6tVHwOU9d8HMdnSsjcg
+#EXTINF:-1 tvg-id="" tvg-name="Bein Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Bein Sports 5
+https://beyazelma78.com/api/embed?u=MxY_s2lMjKnXml-2YHVs_J7P-5S7aIfRKOIblPGCElm4Wh05p_RgvSbriCr5BBuNwTMqZxRFcNmPLGQzSpFJxRHMfi3XEFmK2FcAz3MGFP64oUGtNI7KV4bsLg
+#EXTINF:-1 tvg-id="" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport 1
+https://beyazelma78.com/api/embed?u=zUHRXTCX3qheuD7vF6n2F8nNndTSzKxClZwdce2A4gK5nmyYnV6xROYgMpxImWfP39KeInR6HZdm-2vtAYBVHULbFluNmQL2PGY
+#EXTINF:-1 tvg-id="" tvg-name="S Sport2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport2
+https://beyazelma78.com/api/embed?u=kmUgrrrgeWxwNbbzKSGSs_-zBShVzjA804A0PCEMhMZROceml1h8hcaotBmOYyGZ6_vLPEGA-fQ4fiA1NiGxtCAsdKDJZ5PIa4DRTIYHdYpVgcSTini3htyIXsJZ
+#EXTINF:-1 tvg-id="" tvg-name="S Sport 3" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport 3
+https://beyazelma78.com/api/embed?u=-HMAwUH3Gx9s7bF3hYeAVXH5c11TcpASer27Vefdur6hyjqylTflFNP_50yZ3pcahaaxkBTi2T26i6MWwaHmuzxmy_J110K9uULcg9ny
+#EXTINF:-1 tvg-id="" tvg-name="S Sport 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport 4
+https://beyazelma78.com/api/embed?u=MWWp1P0lBEMPZEShUyLQlEP3QYMV-PI3GiUVUl3T6n7DeRoFvjOBVHYgY85Qmp2YChMJdTUkuXQy5Ilt4bcadWsgvzgxG538-ohRT0gs
+#EXTINF:-1 tvg-id="" tvg-name="S Sport 5" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport 5
+https://beyazelma78.com/api/embed?u=bI3tMt3DjWevcqZYqZ0b9-Cl2HRjYkLwyp9sU0VrK7Fsxw3FQZXz6-FkEhRfMkHOPCyk176OiD5ptUhivkmN9ovkddQCdo2pnga1KDqb
+#EXTINF:-1 tvg-id="" tvg-name="S Sport6" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport6
+https://beyazelma78.com/api/embed?u=5By-yAKc0VFS7BT8sybOXb3cAXEzDBeb4k9_BmAsvtPQV6dGOZyrEan7CZ4baK0_Z1KaH2JU8QwsGbW4-iEDJPI5Mi6XN-2KmB0Qgcy2
+#EXTINF:-1 tvg-id="" tvg-name="Atv" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Atv
+https://beyazelma78.com/api/embed?u=VcpMecX420zFFqhSFPva8_X1PY_ErdDxDxAA9aVcilQzxzXwbzObEhH-ToFlqNwuk_dJFtwUyVpJCXRuXcs1i3hh-Doriw
+#EXTINF:-1 tvg-id="" tvg-name="A Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",A Spor
+https://beyazelma78.com/api/embed?u=sdy5eXBPkxbDdog_60clPvR6r6OLLTNJCH0gIhX_35llIOmv8Ycs0D9IMOo0aDWBnVsEZcgDDFhyVHwwMwAE5TWYwqAl9zDM9lfz
+#EXTINF:-1 tvg-id="" tvg-name="A Haber" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",A Haber
+https://beyazelma78.com/api/embed?u=ztp0_3TxLh_ZBMuyJKcFaXbLZNaj_Hws6aQwGdAWQBnCtfaBW7XunW0QzNx5GCF-AFnzzEoXBLrI9c4ql9OZvPWpyFWEqAC8yA
+#EXTINF:-1 tvg-id="" tvg-name="Tv8" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tv8
+https://beyazelma78.com/api/embed?u=i5voKz58e-zSJ60cZ3eD7v-G86MPj3k-IifEcH3lG4Mg7kpyPT51WYvZMjJWCatBDUTwaSI4GugYkPlBwkNjC5EVLbNkyh0nqA
+#EXTINF:-1 tvg-id="" tvg-name="Tv 85" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tv 85
+https://beyazelma78.com/api/embed?u=1Xd7wBDKOCVRVMJkVfHXus4ynnnHWiKEJbSyy0hMPVMqU40dqid02Wcw7310nQtaBanxgla-WbyDpLxy184G3JF-DRWCzHcQhQ
+#EXTINF:-1 tvg-id="" tvg-name="Exxen Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Exxen Spor
+https://beyazelma78.com/api/embed?u=2Gk6JE4hIMs5xUhdEth8VZaMEQLJ5GwXnoTTCzeaThxDS3rT1Ic7trXq0peXSX-iRp4jO_PxCIgeoWQWJF-_IRT7tFMsos00gDshXL7okdLL
+#EXTINF:-1 tvg-id="" tvg-name="Exxen Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Exxen Spor 2
+https://beyazelma78.com/api/embed?u=XXm1o2WdMwctsFZb0QIqq9lhf3OYmY3EtaQmfWQ3XM6RSSL1SGwKdPzbOavK_OH6sSbiCtUHXbC8vVhVgFZ3s8OSOya9mZgvZY6z4E30ZkC9PudhQMfkS3I5sPJMqDZHRwgfUOllRywO
+#EXTINF:-1 tvg-id="" tvg-name="Trt 1" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Trt 1
+https://beyazelma78.com/api/embed?u=jgBLeW1nmSCDd7z20RzIvaXeQa0QOA83JA4iJH0zRNTqHxDF_jeGYmX1lKZrfySyXgQgZKOniuSHyjNij29JegNB7Q6k740xQrUsufU
+#EXTINF:-1 tvg-id="" tvg-name="Trt Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Trt Spor
+https://beyazelma78.com/api/embed?u=hBQ6msvqaaEyKGL_A6HuR1JmuoWt74oT2kI82SatOZVzbCcmp4y4bmZh-XyFz8GY4yEiWHqa6a95cwZTt8QgWsb7-RkJBEakTmFXsei2Fnk
+#EXTINF:-1 tvg-id="" tvg-name="Trt Turk" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Trt Turk
+https://beyazelma78.com/api/embed?u=9NaDjtCJroYK_kPW32CgJt2kkp7oW-mohX1_Xc3n-Sx8ck8AwbflyEIrUngpjBIE7hnw_Y1qhPAztDyNuEGH2YW8gp64oLMZYzIlwbxZM80
+#EXTINF:-1 tvg-id="" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tabii Spor 1
+https://beyazelma78.com/api/embed?u=-mNONECaWRVwSuNsIQz4KX4VWam7ZpwiPnQuhYcAB2oc5MDDA3hKag1SIMUmbUdeQ8IRgZyLSIn4uXfm8Knu03VX2ins90mP1iYr08Y
+#EXTINF:-1 tvg-id="" tvg-name="Tabii Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tabii Spor 2
+https://beyazelma78.com/api/embed?u=DLLTHcYPSrhkkjqR1UkhSbArxTH7pC4-IYJc93Lf87DWLzSgKyvhZ3HPoMecwIVDiyPs6hzEFTRh8X85naMcJkf8xcAeQOiB5QPyzHwhTxGJs0p-_A
+#EXTINF:-1 tvg-id="" tvg-name="Tabii Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tabii Spor 3
+https://beyazelma78.com/api/embed?u=f9kTCxbyyVQajPd5rKaDJ2IG92l5LtaeuLZJZ5_pNyB24y3kqUFvCQ7umIXnt1CeaTSwj3kiENfAlTT-gG5W-EsjcNvvLOtBzNdsEpQ
+#EXTINF:-1 tvg-id="" tvg-name="Tabii Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tabii Spor 4
+https://beyazelma78.com/api/embed?u=ni_TRiBO4DoK-1IyL-tojJq6mQT9pxq9p7-9Hw3mkl9Yr3JL4tYtq65Rse1-ZODPONx-Xw6mKmUSn4pNVIjn0FeBwfzsNmD8NcThBjXtqr_EzdrScg
+#EXTINF:-1 tvg-id="" tvg-name="Tabii Spor 5" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tabii Spor 5
+https://beyazelma78.com/api/embed?u=RdTqPwNKBOV65UzgThnYjszyByByGF6IGiZdzN3VmQP0WQuNW7MHdxAU5vTr-CEhfh9rB1HgTxTIxyzRkPsr9AzXufk3CgWlQw52dNE
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor
+https://beyazelma78.com/api/embed?u=YTNG2TRWQAA4vKKqCIl4sT7V1ZL6VQJDJpPokvTgq-5bms1bf0qdbrzg_VKhfJ6qJx6a33gyBbIqlJ932cf25jeg9rg_en4r_psStA5GQiM
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor 2
+https://beyazelma78.com/api/embed?u=x94gTzBzEkNt6ViJ7A7zwjRdEAnSMmzrswR4ZHSnQVCPykmR-A_pFHCjAEgLnbhfIfG9kbN9Loq714T4_9Djdnm7KsXW5VaydY8mNu8w3tc
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor 3
+https://beyazelma78.com/api/embed?u=HP6lGRl29RDx3cqjvpDNKDBnkp97ItO5yQybk4xrYukj2QNU0Wm9eQuERcMyMSDidvAcC33ppkZPNLj8EiLaISiH-qxmGdXfR0nuxnHiW8M
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor 4
+https://beyazelma78.com/api/embed?u=ykqgf5SuwQrCYOyseezwTgeerItMABfF-gbqoRkRC2Sad2VQ8vM7XnYPi312LdbSfSIcjytrbZ3LmyUns8iZ6jwzfEKsZtxNYFHinMJgFHA
+#EXTINF:-1 tvg-id="" tvg-name="Tv 100" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tv 100
+https://beyazelma78.com/api/embed?u=ynG7hiEaBgMBX5NwNA5jBH4Xj3GIB_hIDggsnSKw5yVweS1xql5GKLxr5_T8p4IH46cFDXKkIuLp6IGhf4TTw3l-MqxxZ_pqp0aV6hMI
+#EXTINF:-1 tvg-id="" tvg-name="Ufc" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Ufc
+https://beyazelma78.com/api/embed?u=ttYtAFTyqPDelhtBnGUnJBSZWDp328hbJarbsr4BwP-zRyfOIoy0TrknDYUWssKG_f2kdt7LAlJBkEnrL6ErWOVcXf2rfA
+#EXTINF:-1 tvg-id="" tvg-name="Dazn" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Dazn
+https://beyazelma78.com/api/embed?u=eEv4_Ht_LAdKT4NA6VvW0BGpw0Mo05pGTazc4lNVc_M5fkYGv4PvvoohobdtBKMfMPJ0Jld78DdXuItfJTa2FxS8Jhn0xErqCw
 #EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 1
 https://iptv.zlive.st/live/bein-turkey-1.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟣 Mor Spor 2
@@ -4663,7 +5369,7 @@ https://anthology-live.duckdns.org/live/trtsporyildiz.m3u8?username=anthology&pa
 #EXTINF:-1 tvg-id="A Spor HD" tvg-name="A Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",A Spor HD
 https://anthology-live.duckdns.org/live/aspor.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="HT Spor HD" tvg-name="HT Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",HT Spor HD
-https://anthology-live.duckdns.org/live/htspor.m3u8?username=anthology&password=falsisdevwashere&source=kool7
+https://anthology-live.duckdns.org/live/htspor.m3u8?username=anthology&password=falsisdevwashere&source=kool1
 #EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",TV8.5 HD
 https://anthology-live.duckdns.org/live/85tr.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="FB TV HD" tvg-name="FB TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",FB TV HD
@@ -4671,11 +5377,11 @@ https://anthology-live.duckdns.org/live/fbtv.m3u8?username=anthology&password=fa
 #EXTINF:-1 tvg-id="Sports TV HD" tvg-name="Sports TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Sports TV HD
 https://anthology-live.duckdns.org/live/sportstv.m3u8?username=anthology&password=falsisdevwashere&source=kool1
 #EXTINF:-1 tvg-id="CBC Sport HD" tvg-name="CBC Sport HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",CBC Sport HD
-https://anthology-live.duckdns.org/live/cbcsport.m3u8?username=anthology&password=falsisdevwashere&source=direct
+https://anthology-live.duckdns.org/live/cbcsport.m3u8?username=anthology&password=falsisdevwashere
 #EXTINF:-1 tvg-id="iDMAN Tv HD" tvg-name="iDMAN Tv HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",iDMAN Tv HD
 https://anthology-live.duckdns.org/live/idmantv.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="TJK TV HD" tvg-name="TJK TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",TJK TV HD
-http://tjktv.ercdn.net/tjktv.m3u8
+https://anthology-live.duckdns.org/live/tjktv.m3u8?username=anthology&password=falsisdevwashere&source=backup
 #EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",NBA TV HD
 https://anthology-live.duckdns.org/live/nbatv.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="BeIN Sports 1 HD" tvg-name="BeIN Sports 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",BeIN Sports 1 HD
@@ -4699,17 +5405,15 @@ https://anthology-live.duckdns.org/live/ssport2.m3u8?username=anthology&password
 #EXTINF:-1 tvg-id="S Sport Plus HD" tvg-name="S Sport Plus HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",S Sport Plus HD
 https://anthology-live.duckdns.org/live/ssportplus.m3u8?username=anthology&password=falsisdevwashere&source=taraftarium
 #EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-name="Tivibu Spor HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor HD
-https://anthology-live.duckdns.org/live/tivibuspor1.m3u8?username=anthology&password=falsisdevwashere&source=kool1
-#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-name="Tivibu Spor 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 1 HD
-http://109.205.187.150:8008/sunshine/q9Pwizrr9KtSOE0DUciowPGDzxPQZ-ff85A5g3vO9UjdA-GOAp4_Vj_KFUM5yv-pxSPgrLW9RMwO4MO-ECAbhu_j8EgBilogSe9YKQqn8_OTAv-OAxnR9NGYCNsjD_OXvuv6plsNww9ICxpANsP3B1iVGyEjCwQk3Im3fZXHsbeyyvQCd7IsS8QSZIjZXAj78xuBdLdhQZULMhTFVvD4sfkeTNESe5YM16D0ETncT3oImRdvC7BrkIJpqPkBXCpa/hls/index.m3u8
+https://anthology-live.duckdns.org/live/tivibuspor1.m3u8?username=anthology&password=falsisdevwashere&source=kool7
 #EXTINF:-1 tvg-id="Tivibu Spor 2 HD" tvg-name="Tivibu Spor 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 2 HD
 http://31.43.191.154:8008/sunshine/EVIfpCF8XWMjgoL7MJC2bLtvt6WxpUCddPMYDvI-xOpyMuHNw5QXoQANlm9v-8lphhmTqBg-fP9uU8JiberIQoB_zIYv-ZBns2ePa579t18N4eDnnWU1WDEFQ9gGrOmVjPLIiPOLuS65LovXeguApzs8d7I2GqyrK7Pm1Ql0GzJPv_sZ6pjuoB345nic4oMznKFE5RFATwq0OJ7YtLQxgdyXMTjr26-aRp5TuiQciGGjRRZj-HYSj7-AtNh-OuEG/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 3 HD" tvg-name="Tivibu Spor 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 3 HD
-https://anthology-live.duckdns.org/live/tivibuspor3.m3u8?username=anthology&password=falsisdevwashere&source=kool6
+https://anthology-live.duckdns.org/live/tivibuspor3.m3u8?username=anthology&password=falsisdevwashere&source=kool7
 #EXTINF:-1 tvg-id="Tivibu Spor 4 HD" tvg-name="Tivibu Spor 4 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Tivibu Spor 4 HD
 http://138.226.249.33:8008/sunshine/VfIvi00tMqkEjccvpULrKScfy9hmjB0aS9JUuVvoJpMsimgbFzfEZCfG5zl2u-3XDJwZLy6W3ICOtZBDWMkv13KOexD6uxwUeoQC1vd7GlcaNTlVWsl2294thHqjmiyqqqIxfS8SS-226qOmEafxw8zQOt3jYsoXOpRqWUVjpwU8Pm80Eo-2uiQxYP0PoDitHm72ThPyqvkizoR9Q-Aysnu758-fMzb_jyKuxCHCNKLB5vgYvD6gL3s8d5HTfe1C/hls/index.m3u8
 #EXTINF:-1 tvg-id="Smart Spor 1 HD" tvg-name="Smart Spor 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Smart Spor 1 HD
-https://anthology-live.duckdns.org/live/smartspor1.m3u8?username=anthology&password=falsisdevwashere&source=alemdarsport
+https://anthology-live.duckdns.org/live/smartspor1.m3u8?username=anthology&password=falsisdevwashere&source=direct
 #EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Spor 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Smart Spor 2 HD
 http://138.226.249.33:8008/sunshine/sucY0WQK6VRxDiUZ5FDweih4TTVa-qvxuDa7r3dJNhln-2QECUA_smhHYOiw4h1mCcgpXbuxrObdn0jwxHMES_UgrymOAka27Hg8C2VWbBTnPfHWm0MQvaNfBN1DvKFJ8q88BhGcRakMSqF_6KNCETbLcWPn5LH76TMYgpyG9Enh_wNezPcsLVqATFqwwNZ3JJaP3pVqt_OFHPQe2IcvAv8vK_LHjkbsNxDxY8SQ28DB_L458kk7sZKJuBqsiM-0/hls/index.m3u8
 #EXTINF:-1 tvg-id="Euro Sport 1 HD" tvg-name="Euro Sport 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | Nuvio | Nuvio Sports Live | Spor",Euro Sport 1 HD
