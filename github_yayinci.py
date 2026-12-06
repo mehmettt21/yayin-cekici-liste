@@ -125,8 +125,11 @@ def kategori_grubu(k):
     """Profesyonel kaynak-başlığı: her yayın kendi kaynak sitesinin başlığı
     altında, sabit öncelik sırasıyla listelenir.
     📡 Canlı Yayınlar | TvVoo | Sport · 📡 Canlı Yayınlar | FreedomX | BEIN SPORTS
-    🎬 Filmler | HD Cehennemi | TR Dublaj · 🎬 Filmler | Arşiv | Aksiyon | TR Dublaj"""
+    🎬 Filmler | HD Cehennemi | TR Dublaj · 🎬 Filmler | Arşiv | Aksiyon | TR Dublaj
+    (IDEMPOTENT: zaten profesyonel başlık → aynen döner; çift-uygulama olmaz)"""
     g = (k.get("grup") or "").strip()
+    if g.startswith(("📡 Canlı Yayınlar", "📺 Diziler", "🎬 Filmler")):
+        return g
     u = str(k.get("url") or "")
     if "Diziler" in g:
         baslik = "📺 Diziler"
@@ -169,37 +172,59 @@ def _satir_kategori(satir):
     return satir
 
 
+def _profesyonel_sirali(kanallar, vod_cift=None):
+    """Profesyonel sıralı kayıt listesi: kategori + kaynak başlığı + sabit
+    öncelik + URL-dedup. m3u ve JSON çıktıları bu TEK listeden üretilir."""
+    kayit = []
+    for k in (kanallar or []):
+        gg = kategori_grubu(k)
+        e = {"ad": k.get("ad") or "Kanal", "grup": gg,
+             "tvg": k.get("tvg") or "", "url": k.get("url") or ""}
+        if k.get("embed"):
+            e["embed"] = 1
+        kayit.append(e)
+    for e_line, u in (vod_cift or []):
+        m = re.search(r'group-title="([^"]*)"', e_line)
+        ad = e_line[e_line.rfind(",") + 1:].strip() if "," in e_line else "İçerik"
+        kayit.append({"ad": ad, "grup": (m.group(1) if m else "VOD"),
+                      "tvg": "", "url": u})
+    gor, tek = set(), []
+    for e in kayit:
+        if e["url"] and e["url"] in gor:
+            continue
+        if e["url"]:
+            gor.add(e["url"])
+        tek.append(e)
+    tek.sort(key=lambda e: (
+        0 if e["grup"].startswith("📡") else
+        (1 if e["grup"].startswith("📺") else 2),
+        KAYNAK_RANK.get(e["grup"].split(" | ")[1] if e["grup"].count(" | ") >= 1 else "", 6),
+        e["grup"]))
+    return tek
+
+
 def m3u_profesyonel(kanallar, vod_cift=None):
     """Profesyonel playlist: kategori + KAYNAK BAŞLIĞI + sabit öncelik sırası.
     (EXTINF, URL) çiftleri üretir; URL-dedup; aynı başlık içinde orijinal sıra."""
-    satirlar = []
-    for k in (kanallar or []):
-        ad = (k.get("ad") or "Kanal").replace('"', "'")
-        gg = kategori_grubu(k)
-        satirlar.append(('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
-                         'group-title="%s",%s' % (k.get("tvg") or "", ad, gg, ad),
-                         k.get("url") or ""))
-    for cift in (vod_cift or []):
-        satirlar.append(cift)
-    gor = set()
-
-    def _sira(t):
-        m = re.search(r'group-title="([^"]*)"', t[0])
-        gg = m.group(1) if m else ""
-        kat = 0 if gg.startswith("📡") else (1 if gg.startswith("📺") else 2)
-        bolum = gg.split(" | ")
-        kr = KAYNAK_RANK.get(bolum[1] if len(bolum) > 1 else "", 6)
-        return (kat, kr, gg)
-
-    satirlar.sort(key=_sira)
     out = ["#EXTM3U"]
-    for e, u in satirlar:
-        if u and u in gor:
-            continue  # URL-dedup (çift üretim yolları korunur)
-        gor.add(u)
-        out.append(e)
-        out.append(u)
+    for e in _profesyonel_sirali(kanallar, vod_cift):
+        ad = (e["ad"] or "Kanal").replace('"', "'")
+        out.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
+                   'group-title="%s",%s' % (e.get("tvg") or "", ad, e["grup"], ad))
+        out.append(e["url"])
     return ("\n".join(out) + "\n").encode("utf-8")
+
+
+def json_playlist(sirali, etiket=""):
+    """Profesyonel playlist'in JSON hâli — aynı içerik, aynı sıra.
+    IPTV araçları + player + harici script'ler için: hepsi.json."""
+    d = {"olusturma": time.strftime("%Y-%m-%dT%H:%M:%S"),
+         "format": "yayin-cekici-json-playlist-v1",
+         "toplam": len(sirali)}
+    if etiket:
+        d["kaynak"] = etiket
+    d["kanallar"] = sirali
+    return json.dumps(d, ensure_ascii=False).encode("utf-8")
 
 
 def _m3u_plus(kanallar):
@@ -241,7 +266,9 @@ def _xtream_dosyalari():
                 i += 2
             else:
                 i += 1
+    sirali = _profesyonel_sirali(kanallar, vod_cift)
     m3u = m3u_profesyonel(kanallar, vod_cift)
+    hepsi_json = json_playlist(sirali, "hepsi (canli+dizi+film, profesyonel kaynak sirasi)")
     login = json.dumps({
         "user_info": {"username": "yayin", "password": "cekici6703",
                       "message": "", "auth": 1, "status": "Active",
@@ -255,7 +282,8 @@ def _xtream_dosyalari():
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
     # liste.m3u: uzantısı .m3u — TÜM IPTV programlarının direkt kabul ettiği form
-    return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login}
+    return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login,
+            "hepsi.json": hepsi_json}
 
 
 BILINEN_HOST = [("ntv.cx", "ntv.cx"),
