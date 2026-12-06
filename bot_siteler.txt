@@ -14,6 +14,6 @@ https://nuvio-sports-live.onrender.com/%7B%22lang%22%3A%22tr%22%2C%22source%22%3
 https://raw.githubusercontent.com/dustincos/nuvio-badges/main/badges.json
 https://raw.githubusercontent.com/dwivedisankalp97/nuvio-svg-badges/refs/heads/main/dist/v17/badges.json
 https://falsisdev.github.io/anthology/stremio/manifest.json
-https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/addon/manifest.json
 https://turkify-addon.vercel.app/manifest.json
-https://heisenbergbackaaahh.de.deplexo.com/a/manifest.json
+https://v3-cinemeta.strem.io/manifest.json
+https://lastbabe.velixir.run/e/1793738988/0a241fe25e680a7e6e0a3c85befef291/manifest.json
