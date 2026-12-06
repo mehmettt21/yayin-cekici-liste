@@ -57,7 +57,7 @@ KLASIK_BUTCESI = {
     "92.5.19.59": 240,
     "dizilla": 150,  # WAF 403 — hızlı başarısız
     "freedomx": 240, # kök M3U direkt gelir
-    "bigbull": 180,  # Actions IP'lerini kısıtlıyor — başarısızsa eski kanallar taşınır
+    "bigbull": 300,  # Actions IP kısıtında proxy-hop yavaş: geniş bütçe; aşarsa taşınır
 }
 HIZLI_TAM_BUTCE = int(os.environ.get("HIZLI_BUTCE_SN", "900"))
 
