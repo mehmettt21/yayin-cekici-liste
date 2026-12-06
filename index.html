@@ -2,16 +2,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Yayın Çekici Web — Sabit</title>
 <style>
-:root{--bg:#0a0b12;--kart:#14151f;--kart2:#0e0f18;--cizgi:#ffffff18;--yazi:#f4f1ec;--ikinci:#a9a6b0;--vurgu:#e8b96f;--vyazi:#21170e}
-*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:var(--bg);color:var(--yazi);font-family:system-ui,'Segoe UI',Roboto,sans-serif;padding:14px 12px 46px}
+:root{--bg:#0a0b12;--kart:#14151f;--kart2:#0e0f18;--cizgi:#ffffff18;--yazi:#f4f1ec;--ikinci:#a9a6b0;--vurgu:#e8b96f;--vurgu2:#c69d69;--vyazi:#21170e;--fontg:system-ui,'Segoe UI',Roboto,sans-serif;--fontb:Georgia,'Times New Roman',serif;--fontm:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:var(--bg);color:var(--yazi);font-family:var(--fontg);padding:14px 12px 46px}
 header{display:flex;gap:12px;align-items:center;max-width:860px;margin:0 auto 12px}
-.logo{width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;background:linear-gradient(145deg,var(--vurgu),#c69d69);border-radius:12px;color:var(--vyazi);font-size:19px}
-h1{font-size:1.3rem;margin:0}.hbas p{margin:3px 0 0;color:var(--ikinci);font-size:.72rem}
+.logo{width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;background:linear-gradient(145deg,var(--vurgu),var(--vurgu2));border-radius:12px;color:var(--vyazi);font-size:19px}
+h1{font-size:1.3rem;margin:0;font-family:var(--fontb);letter-spacing:.4px}.hbas p{margin:3px 0 0;color:var(--ikinci);font-size:.72rem}
 .kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:16px;margin:12px auto;max-width:860px}
-.kart h2{margin:0 0 10px;font-size:.95rem}
+.kart h2{margin:0 0 10px;font-size:.95rem;font-family:var(--fontb);letter-spacing:.4px}
 .kart p{margin:4px 0;color:var(--ikinci);font-size:.8rem}
 .dl{display:flex;gap:9px;flex-wrap:wrap}
-.btn{border:0;border-radius:12px;background:linear-gradient(110deg,var(--vurgu),#c69d69);color:var(--vyazi);font-weight:800;font-size:.85rem;padding:11px 16px;text-decoration:none;display:inline-block;cursor:pointer;font-family:inherit}
+.btn{border:0;border-radius:12px;background:linear-gradient(110deg,var(--vurgu),var(--vurgu2));color:var(--vyazi);font-weight:800;font-size:.85rem;padding:11px 16px;text-decoration:none;display:inline-block;cursor:pointer;font-family:inherit}
 .btn2{background:var(--kart2);color:var(--yazi);border:1px solid var(--cizgi)}
 .kirmizi{background:#8f2b21;color:#fff}
 .ara{display:flex;gap:8px;margin-bottom:12px}
@@ -22,7 +22,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 .cip.aktif{background:var(--vurgu);color:var(--vyazi);border-color:transparent}
 .izge{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px}
 .kartk{position:relative;background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:13px 12px 12px;cursor:pointer}
-.kartk b{display:block;font-size:.88rem;line-height:1.35;word-break:break-word;padding-right:26px}
+.kartk b{display:block;font-size:.88rem;line-height:1.35;word-break:break-word;padding-right:26px;font-family:var(--fontb);letter-spacing:.2px}
 .kartk small{display:block;margin-top:6px;color:var(--ikinci);font-size:.65rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .kartk small.kaynak{color:var(--vurgu);font-weight:800;font-size:.68rem;margin-top:8px}
 .fav{position:absolute;top:8px;right:8px;border:0;background:none;font-size:1.05rem;color:var(--ikinci);padding:2px}
@@ -43,22 +43,38 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 #yaprak button{width:100%;margin-bottom:8px}
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--vurgu);color:var(--vyazi);font-weight:800;padding:10px 18px;border-radius:12px;display:none;z-index:60;font-size:.85rem;max-width:88%;text-align:center}
 .bilgi{color:var(--ikinci);font-size:.74rem;line-height:1.7}
-.kod{background:var(--kart2);border:1px dashed var(--vurgu);border-radius:10px;padding:10px 12px;font-size:.78rem;word-break:break-all;color:#e8d5b0;margin-top:6px}
+.kod{background:var(--kart2);border:1px dashed var(--vurgu);border-radius:10px;padding:10px 12px;font-size:.78rem;word-break:break-all;color:#e8d5b0;margin-top:6px;font-family:var(--fontm)}
 .kartk .oynat-ica{position:absolute;right:9px;bottom:9px;width:30px;height:30px;border-radius:50%;background:#000000b3;color:#ffd98a;display:flex;align-items:center;justify-content:center;font-size:.85rem;pointer-events:none}
 #yAlt{display:none;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 2px}
 #yAlt .cip{padding:6px 10px;font-size:.66rem}
+#yAd{font-family:var(--fontb);letter-spacing:.3px}
+.kaynak,.cip,.satir .ad{font-variant-numeric:tabular-nums}
 </style></head><body>
 <header><div class="logo">▶</div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div></header>
 
 <div class="kart">
+ <h2>🎨 GÖRÜNÜM — tema &amp; yazı</h2>
+ <p>20 tema · 4 yazı tipi — seçimin cihazında saklanır:</p>
+ <div class="cips" id="temacips" style="padding-bottom:4px"></div>
+ <div class="cips" id="fontcips" style="margin-top:8px"></div>
+</div>
+
+<div class="kart">
  <h2>🔑 IPTV GİRİŞ BİLGİLERİ (kullanıcı adı + şifre)</h2>
  <p>Uygulaması <b>"Xtream / Kullanıcı adı-Şifre"</b> soruyorsa — Playlist URL isteyen uygulamalarda alttaki bağlantıyı kullan:</p>
- <div class="satir"><div class="ad">👤 Kullanıcı adı: <b>yayin</b> · 🔒 Şifre: <b>cekici6703</b> · 👥 Bağlantı: <b>25</b></div>
+ <div class="satir"><div class="ad">👤 Kullanıcı adı: <b id="kAd">yayin</b> · 🔒 Şifre: <b id="kSifre">cekici6703</b> · 👥 Bağlantı: <b id="kBag">25</b></div>
   <button class="btn kucuk" id="kCopy">📋 Kopyala</button></div>
  <div class="kod" id="geturl">https://mehmettt21.github.io/yayin-cekici-liste/get.php?username=yayin&amp;password=cekici6703&amp;type=m3u_plus</div>
  <div class="dl" style="margin-top:10px">
   <button class="btn kucuk" id="urlCopy">📋 Playlist URL kopyala</button>
  </div>
+ <div class="ara" style="margin-top:12px">
+  <input id="kYeniAd" placeholder="Yeni kullanıcı adı" autocomplete="off" style="flex:1;min-width:110px">
+  <input id="kYeniSifre" placeholder="Yeni şifre" autocomplete="off" style="flex:1;min-width:110px">
+  <input id="kYeniBag" placeholder="Bağ. (≤25)" inputmode="numeric" autocomplete="off" style="max-width:110px">
+  <button class="btn" id="kKaydet" style="width:auto;padding:0 16px">Kaydet</button>
+ </div>
+ <p class="bilgi" id="kNot" style="display:none">ℹ Kimlik istek-kuyruğuna girer; birkaç dakika içinde get.php/player_api yeni bilgilerle yenilenir — sonra uygulamada YENİ bilgilerle giriş yap.</p>
  <p style="margin-top:8px">🌐 <b>Tüm kanallar (tüm ülkeler + film/dizi):</b></p>
  <div class="kod">https://mehmettt21.github.io/yayin-cekici-liste/tum.m3u</div>
  <div class="dl" style="margin-top:6px"><button class="btn kucuk" id="tumCopy">📋 TÜM kanallar URL kopyala</button></div>
@@ -125,6 +141,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
   </select>
   <button class="btn kucuk btn2" id="yCanli" style="display:none;padding:5px 10px;font-size:.7rem">⇥ Canlıya dön</button>
   <button class="btn kucuk btn2" id="yPip" style="display:none;padding:5px 10px;font-size:.7rem">🖼 PiP</button>
+  <button class="btn kucuk btn2" id="ySes" style="display:none;padding:5px 10px;font-size:.7rem">🔊 Ses aç</button>
  </div>
  <div id="yDurum" style="display:none;margin:4px 0 6px;font-size:.78rem;color:#e8d5b0;align-items:center;gap:8px;flex-wrap:wrap"></div>
  <iframe id="yFrame" style="display:none;border:0;height:48vh" allow="autoplay; fullscreen; encrypted-media" referrerpolicy="no-referrer"></iframe>
@@ -152,6 +169,67 @@ try{FAV=JSON.parse(localStorage.getItem('web_fav'))||{}}catch(e){}
 var $=function(i){return document.getElementById(i)};
 function toast(m){var t=$('toast');t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2600)}
 function kisalt(g){var p=g.split(' | ');return p.length>1?p[p.length-1]:g}
+/* ---------- GÖRÜNÜM: 20 tema + 4 yazı tipi (localStorage-kalıcı) ---------- */
+var TEMALAR=[
+ {ad:'🌌 Karanlık Altın',bg:'#0a0b12',kart:'#14151f',kart2:'#0e0f18',cizgi:'#ffffff18',yazi:'#f4f1ec',ikinci:'#a9a6b0',vurgu:'#e8b96f',vurgu2:'#c69d69',vyazi:'#21170e'},
+ {ad:'⚡ Gece Neon',bg:'#0d0221',kart:'#190b2e',kart2:'#120524',cizgi:'#ff2a6d33',yazi:'#f5f0ff',ikinci:'#9d8fbf',vurgu:'#ff2a6d',vurgu2:'#c21d55',vyazi:'#2b0010'},
+ {ad:'🌲 Orman',bg:'#0b1410',kart:'#122019',kart2:'#0d1912',cizgi:'#ffffff16',yazi:'#eaf3ec',ikinci:'#93a89a',vurgu:'#6fd08c',vurgu2:'#3f9c5d',vyazi:'#0a1f10'},
+ {ad:'🌊 Okyanus',bg:'#081420',kart:'#0e1f33',kart2:'#0a1828',cizgi:'#ffffff16',yazi:'#e9f2fb',ikinci:'#8fa9c0',vurgu:'#4fb3ff',vurgu2:'#2b7fc4',vyazi:'#061527'},
+ {ad:'🌸 Sakura',bg:'#fdf2f6',kart:'#ffffff',kart2:'#f7e4ec',cizgi:'#00000014',yazi:'#3d2231',ikinci:'#977086',vurgu:'#e0567f',vurgu2:'#c13a63',vyazi:'#ffffff'},
+ {ad:'🌇 Gün Batımı',bg:'#1a0f0a',kart:'#261409',kart2:'#1d0f07',cizgi:'#ffffff17',yazi:'#fdeee0',ikinci:'#b8927e',vurgu:'#ff7e47',vurgu2:'#d34f1d',vyazi:'#2a0f04'},
+ {ad:'📖 Kitap',bg:'#f5efe2',kart:'#fffdf7',kart2:'#ece4d2',cizgi:'#00000017',yazi:'#2f2a20',ikinci:'#7d745f',vurgu:'#a2672c',vurgu2:'#7f4c1a',vyazi:'#ffffff'},
+ {ad:'🪙 Gümüş',bg:'#0f1115',kart:'#171a20',kart2:'#111318',cizgi:'#ffffff14',yazi:'#eef0f4',ikinci:'#9aa0ac',vurgu:'#cfd8e3',vurgu2:'#9fb0c0',vyazi:'#10141b'},
+ {ad:'🦇 Draco',bg:'#12111a',kart:'#1c1a28',kart2:'#15131f',cizgi:'#bd93f926',yazi:'#f2effb',ikinci:'#9187b0',vurgu:'#bd93f9',vurgu2:'#8f68d4',vyazi:'#191325'},
+ {ad:'❄ Kuzey',bg:'#212832',kart:'#2b3441',kart2:'#242c37',cizgi:'#ffffff15',yazi:'#e6ebf2',ikinci:'#9aa7b8',vurgu:'#88c0d0',vurgu2:'#5f9fb5',vyazi:'#1b232e'},
+ {ad:'🪸 Mercan',bg:'#160d12',kart:'#221319',kart2:'#1a0e13',cizgi:'#ffffff16',yazi:'#fbeef3',ikinci:'#b38a99',vurgu:'#ff5c7a',vurgu2:'#d13a5b',vyazi:'#25070f'},
+ {ad:'🍵 Çay',bg:'#0e1512',kart:'#16211c',kart2:'#111a15',cizgi:'#ffffff15',yazi:'#edf3ee',ikinci:'#94a79a',vurgu:'#a3c96d',vurgu2:'#74a043',vyazi:'#10180d'},
+ {ad:'🍮 Karamel',bg:'#120f0c',kart:'#1c1712',kart2:'#16120e',cizgi:'#ffffff14',yazi:'#f6efe4',ikinci:'#a8977f',vurgu:'#d9a24a',vurgu2:'#a8792f',vyazi:'#1a1206'},
+ {ad:'🧊 Buz',bg:'#eef4fa',kart:'#ffffff',kart2:'#e1ebf5',cizgi:'#00000016',yazi:'#17293b',ikinci:'#5f7a94',vurgu:'#1479c9',vurgu2:'#0e5e9c',vyazi:'#ffffff'},
+ {ad:'🔮 Mor Sis',bg:'#120f1a',kart:'#1c1830',kart2:'#151221',cizgi:'#ffffff17',yazi:'#efeaf8',ikinci:'#9c92b8',vurgu:'#a78bfa',vurgu2:'#7c5cd6',vyazi:'#17112a'},
+ {ad:'🌋 Lava',bg:'#140a09',kart:'#1f100d',kart2:'#180c0a',cizgi:'#ffffff16',yazi:'#f9ebe7',ikinci:'#b28d85',vurgu:'#ff4e2e',vurgu2:'#cc3517',vyazi:'#250906'},
+ {ad:'🌱 Nane',bg:'#f0faf5',kart:'#ffffff',kart2:'#e0f2ea',cizgi:'#00000014',yazi:'#123528',ikinci:'#5e8a75',vurgu:'#0fa36b',vurgu2:'#0b7d50',vyazi:'#ffffff'},
+ {ad:'🏰 Şato',bg:'#0a1024',kart:'#111a3a',kart2:'#0c1330',cizgi:'#ffffff15',yazi:'#e9ecfb',ikinci:'#8d97c4',vurgu:'#f0c75e',vurgu2:'#c99b32',vyazi:'#10152e'},
+ {ad:'🍑 Kayısı',bg:'#fff7ec',kart:'#ffffff',kart2:'#f7e9d4',cizgi:'#00000015',yazi:'#3d2c16',ikinci:'#93806a',vurgu:'#e8862e',vurgu2:'#c2691a',vyazi:'#ffffff'},
+ {ad:'👻 Hayalet',bg:'#000000',kart:'#0d0d0d',kart2:'#070707',cizgi:'#ffffff12',yazi:'#f2f2f2',ikinci:'#8f8f8f',vurgu:'#e0e0e0',vurgu2:'#a8a8a8',vyazi:'#0a0a0a'}];
+var FONTLAR=[
+ {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
+ {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
+ {ad:'Mono',g:"ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,monospace",b:"ui-monospace,'Cascadia Mono',Menlo,Consolas,monospace"},
+ {ad:'Yuvarlak',g:"'Trebuchet MS','Segoe UI',Verdana,sans-serif",b:"'Trebuchet MS',Verdana,sans-serif"}];
+function temaUygula(i){
+ var t=TEMALAR[i];if(!t)return;var s=document.documentElement.style;
+ ['bg','kart','kart2','cizgi','yazi','ikinci','vurgu','vurgu2','vyazi'].forEach(function(p){s.setProperty('--'+p,t[p])});
+ try{localStorage.setItem('tema',''+i)}catch(e){}
+ temaCiz();
+}
+function temaCiz(){
+ var d=$('temacips');if(!d)return;d.innerHTML='';
+ var akt=parseInt((function(){try{return localStorage.getItem('tema')}catch(e){return null}})()||'0',10)||0;
+ TEMALAR.forEach(function(t,i){
+  var b=document.createElement('button');b.className='cip'+(i===akt?' aktif':'');
+  b.textContent=t.ad;b.onclick=function(){temaUygula(i)};d.appendChild(b);
+ });
+}
+function fontUygula(i){
+ var f=FONTLAR[i];if(!f)return;var s=document.documentElement.style;
+ s.setProperty('--fontg',f.g);s.setProperty('--fontb',f.b);
+ try{localStorage.setItem('yaziTipi',''+i)}catch(e){}
+ fontCiz();
+}
+function fontCiz(){
+ var d=$('fontcips');if(!d)return;d.innerHTML='';
+ var akt=parseInt((function(){try{return localStorage.getItem('yaziTipi')}catch(e){return null}})()||'0',10)||0;
+ FONTLAR.forEach(function(f,i){
+  var b=document.createElement('button');b.className='cip'+(i===akt?' aktif':'');
+  b.textContent='✍ '+f.ad;b.style.fontFamily=f.g;b.onclick=function(){fontUygula(i)};d.appendChild(b);
+ });
+}
+(function(){
+ var ti=0;try{ti=parseInt(localStorage.getItem('tema')||'0',10)||0}catch(e){}
+ temaUygula(ti);
+ var fi=0;try{fi=parseInt(localStorage.getItem('yaziTipi')||'0',10)||0}catch(e){}
+ fontUygula(fi);
+})();
 function token(){try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
 var PENDING=null;
 function tokenIste(cb){
@@ -317,6 +395,7 @@ function cipsYil(){
 var SECMELI=null;
 /* ---------- medya player (tüm formatlar) ---------- */
 var HL=null,DASH=null;
+function sesCipiGoster(){var s=$('ySes');if(s)s.style.display='inline-block'}
 function oynatDur(){
  if(WSG){try{clearTimeout(WSG)}catch(e){}WSG=null}
  OYNADI=false;HL_RETRY_A=0;HL_MEDIA_A=0;YENIDEN=null;
@@ -331,6 +410,7 @@ function oynatDur(){
  try{$('yPlayer').playbackRate=1}catch(e){}
  $('yCanliEtiket').style.display='none';$('yCanli').style.display='none';
  $('yPip').style.display='none';
+ var _ys=$('ySes');if(_ys)_ys.style.display='none';
 }
 function scr(u,cb){
  var s=document.createElement('script');s.src=u;s.onload=cb;s.onerror=cb;document.head.appendChild(s)
@@ -406,7 +486,7 @@ function oynat(u,meta,zorla){
   if(v.canPlayType('application/vnd.apple.mpegurl')){
    v.src=u;pipKur();$('yHiz').style.display='none';v.play().catch(function(){
     v.muted=true;v.play().catch(function(){});
-    toast('🔇 Ses tarayıcı tarafından engellendi — 🔊 butonuyla aç');
+    sesCipiGoster();
    });return
   }
   scr('https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js',function(){
@@ -418,7 +498,7 @@ function oynat(u,meta,zorla){
    HL.loadSource(u);HL.attachMedia(v);pipKur();
    HL.on(Hls.Events.MANIFEST_PARSED,function(){hlsKaliteKur();
     v.play().catch(function(){v.muted=true;v.play().catch(function(){});
-     toast('🔇 Ses engellendi — 🔊 butonuyla aç')})});
+     sesCipiGoster()})});
    HL.on(Hls.Events.LEVEL_LOADED,function(_,d){
     CANLI_MI=!!(d&&d.details&&d.details.live);
     $('yCanliEtiket').style.display=CANLI_MI?'inline-block':'none';
@@ -446,7 +526,7 @@ function oynat(u,meta,zorla){
  };
  v.play().catch(function(){
   v.muted=true;v.play().catch(function(){});
-  toast('🔇 Ses engellendi — 🔊 butonuyla aç');
+  sesCipiGoster();
  });
 }
 function hlsKurtar(data,u,meta){
@@ -479,6 +559,7 @@ $('yCanli').onclick=function(){
  }catch(e){}
 };
 $('yHiz').onchange=function(){try{$('yPlayer').playbackRate=parseFloat($('yHiz').value)||1}catch(e){}};
+$('ySes').onclick=function(){try{var v=$('yPlayer');v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){});$('ySes').style.display='none'}catch(e){}};
 function sunucuCiz(k){
  var sb=$('ySunucular'),sun=k.sunucular||[];
  if(sun.length>0){
@@ -636,7 +717,38 @@ function kop(metin,msj){
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(metin).then(function(){toast(msj)})}
  else{var t=document.createElement('textarea');t.value=metin;document.body.appendChild(t);t.select();try{document.execCommand('copy');toast(msj)}catch(e){}t.remove()}
 }
-$('kCopy').onclick=function(){kop('Kullanıcı adı: yayin\nŞifre: cekici6703\nBağlantı: 25','🔑 Giriş bilgileri kopyalandı')};
+/* ---------- XTREAM KİMLİK: göster + değiştir (istek-kuyruğu) ---------- */
+var KIMLIK={kullanici:'yayin',sifre:'cekici6703',baglanti:25};
+function kimlikYaz(){
+ $('kAd').textContent=KIMLIK.kullanici;$('kSifre').textContent=KIMLIK.sifre;$('kBag').textContent=KIMLIK.baglanti;
+ $('geturl').textContent='https://mehmettt21.github.io/yayin-cekici-liste/get.php?username='+encodeURIComponent(KIMLIK.kullanici)+'&password='+encodeURIComponent(KIMLIK.sifre)+'&type=m3u_plus';
+}
+fetch('kimlik.json?t='+Date.now()).then(function(r){return r.json()}).then(function(k){
+ if(k&&k.kullanici){KIMLIK={kullanici:String(k.kullanici),sifre:String(k.sifre||'cekici6703'),baglanti:parseInt(k.baglanti,10)||25};kimlikYaz()}
+}).catch(function(){});
+$('kCopy').onclick=function(){kop('Kullanıcı adı: '+KIMLIK.kullanici+'\nŞifre: '+KIMLIK.sifre+'\nBağlantı: '+KIMLIK.baglanti,'🔑 Giriş bilgileri kopyalandı')};
+$('kKaydet').onclick=function(){
+ var kul=$('kYeniAd').value.trim(),sif=$('kYeniSifre').value.trim(),bag=parseInt($('kYeniBag').value,10)||25;
+ if(!/^[A-Za-z0-9_]{3,20}$/.test(kul)){toast('⚠ Kullanıcı adı 3-20 karakter (harf/rakam/_) olmalı');return}
+ if(!/^[A-Za-z0-9_@#.?*-]{3,20}$/.test(sif)){toast('⚠ Şifre 3-20 karakter (harf/rakam/_@#.?*-) olmalı');return}
+ if(bag<1||bag>25){toast('⚠ Bağlantı 1-25 arası olmalı');return}
+ var b=$('kKaydet');if(b.disabled)return;b.disabled=true;
+ var dosya='istekler/kimlik-'+Date.now()+'.json';
+ var govde=JSON.stringify({tur:'kimlik',kullanici:kul,sifre:sif,baglanti:bag,zaman:new Date().toISOString()});
+ ghYaz(dosya,govde,'istek: kimlik degisti ('+kul+')',
+  function(ok,kod){
+   b.disabled=false;
+   if(ok){
+    toast('✔ Kimlik isteği kuyruğa alındı — birkaç dk içinde geçerli olur');$('kNot').style.display='block';
+    KIMLIK={kullanici:kul,sifre:sif,baglanti:bag};kimlikYaz();
+    tetikle('','🔑 Kimlik turları başladı — get.php yakında yenilenecek');
+   }else if(kod===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
+   else if(kod===403)toast('✗ Yetki yok — anahtarda ☑repo izni gerekli');
+   else if(kod===409)toast('⏳ Çakışma — bekleyip tekrar dene');
+   else if(kod===0)toast('✗ Ağ hatası — internet bağlantısını kontrol et');
+   else toast('✗ Kaydedilemedi (HTTP '+kod+')');
+  });
+};
 $('urlCopy').onclick=function(){kop(document.getElementById('geturl').textContent.replace(/&amp;/g,'&'),'📋 Playlist URL kopyalandı')};
 $('tumCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/tum.m3u','📋 TÜM kanallar URL kopyalandı')};
 $('hepsiCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/hepsi.m3u','📋 HEPSİ URL kopyalandı (canlı+film+dizi)')};
