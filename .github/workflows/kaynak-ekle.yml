@@ -7,6 +7,10 @@ on:
         description: 'Eklenecek site/liste linki (bos birakilirsa sadece tazeleme)'
         required: false
         default: ''
+      sil:
+        description: 'Silinecek kaynak linki (kanallari listeden cikarilir)'
+        required: false
+        default: ''
   schedule:
     - cron: '0 * * * *'
 
@@ -32,6 +36,8 @@ jobs:
           python-version: '3.11'
 
       - name: Tarama turu
+        env:
+          KAYNAK_SIL: ${{ github.event.inputs.sil }}
         run: python actions_tur.py "${{ github.event.inputs.url }}"
 
       - name: Yayinla (commit + push)
