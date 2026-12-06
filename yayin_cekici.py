@@ -350,7 +350,8 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None):
         for s in d.get("streams") or []:
             u = s.get("url")
             if isinstance(u, str) and re.match(r"^(https?|rtmp|rtsp)://", u, re.I):
-                grup = f"{ad} | {jener}" if jener else ad
+                grup = f"{ad} | {jener}" \
+                    if jener and jener.strip() != ad else ad
                 return mk_entry(mad, grup, u)
         return None
 
@@ -396,6 +397,23 @@ def cloudstream_repo_mu(body):
         return False
     return isinstance(d, dict) and isinstance(d.get("pluginLists"), list) \
         and not d.get("catalogs") and not isinstance(d.get("resources"), list)
+
+
+def nuvio_manifest_mu(body):
+    """Nuvio sağlayıcı-manifesti (scrapers/addons): CİHAZ-ÜZERİ KOD paketidir
+    — statik yayın listesi İÇERMEZ (akışlar JS çalıştırılarak çözülür).
+    Dürüst-hızlı sonuç döner: sonsuz bekleme/yanlış-şikayet olmaz."""
+    try:
+        d = json.loads(decode(body))
+    except Exception:
+        return False
+    if not isinstance(d, dict):
+        return False
+    for anahtar in ("scrapers", "addons"):
+        l = d.get(anahtar)
+        if isinstance(l, list) and l:
+            return True
+    return False
 
 
 def fetch_bytes(opener, url, timeout):
@@ -1108,6 +1126,15 @@ class Tarayici:
                          "doğrudan yayın içermez; kanallar katalog "
                          "manifestlerinden alınır")
                 return [], "Cloudstream kod paketi (yayın yok)"
+        except Exception:
+            pass
+        # 0c2) Nuvio sağlayıcı paketi (scrapers/addons — JS kodu): dürüst hızlı
+        try:
+            if nuvio_manifest_mu(fetch_bytes(opener, site, self.timeout)):
+                self.log("  🧩 Nuvio sağlayıcı paketi (cihaz-üstü JS kod) — "
+                         "statik yayın listesi yok; bu kaynağın canlı/VOD "
+                         "içerikleri katalog manifestlerinden akar")
+                return [], "Nuvio kod paketi (yayın yok)"
         except Exception:
             pass
         # 0d) Xtream panel — URL'de gömülü kimlik (kullanıcının eklediği panel linki)
