@@ -616,6 +616,18 @@ def tam_tur():
             print("♻ Çekilemeyen kaynaklardan %s eski kanal taşındı: %s"
                   % (len(ekle), ", ".join(sorted(basarisiz))), flush=True)
 
+    # ── URL dedup: aynı kaynak iki kez listelenmişse (veya iki site aynı
+    #    kanalı vermişse) sadece ilk kopya kalır ──────────────────────────
+    gorulen, tek = set(), []
+    for e in ent:
+        u = e.get("url")
+        if u and u not in gorulen:
+            gorulen.add(u)
+            tek.append(e)
+    if len(tek) < len(ent):
+        print("♻ %s kopya kayıt ayıklandı" % (len(ent) - len(tek)), flush=True)
+    ent = tek
+
     if not ent:
         print("✗✗ TARAMA 0 KANAL DÖNDÜRDÜ — çıktılar ESKİ SÜRÜMDE BIRAKILDI.",
               flush=True)
