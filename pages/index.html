@@ -171,6 +171,47 @@ if(location.protocol==='content:'||location.protocol==='file:'){
  var _h=document.querySelector('header');_h.parentNode.insertBefore(_b,_h.nextSibling);
 }
 /* ---------- kanallar ---------- */
+var GOR_SAY=0,CHUNK=100;
+function kartHTML(i){
+ var k=KANALLAR[i];
+ var par=k.grup.split(' | ');
+ var kaynak=kayn(k);
+ var kat=par.length>1?par.slice(1).join(' › '):k.grup;
+ var orta = k.puan ? ('<small class="kaynak">⭐ '+k.puan+(k.yil?' · '+k.yil:'')+(k.kalite?' · '+k.kalite:'')+'</small>')
+  : ((k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>');
+ return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small></div>';
+}
+function izgeTik(e){
+ var hedef=e.target;
+ var f=hedef&&hedef.dataset&&hedef.dataset.f;
+ if(f!==undefined&&hedef.classList.contains('fav')){
+  var k=KANALLAR[+f];if(FAV[k.url])delete FAV[k.url];else FAV[k.url]=1;
+  try{localStorage.setItem('web_fav',JSON.stringify(FAV))}catch(e){}
+  ciz();return;
+ }
+ var kart=hedef.closest?hedef.closest('.kartk'):null;
+ if(kart&&kart.dataset.i!==undefined)ac(+kart.dataset.i);
+}
+if(window.addEventListener){window.addEventListener('scroll',function(){
+ if(!GORUNEN.length||GOR_SAY>=GORUNEN.length)return;
+ if(window.innerHeight+window.scrollY>document.body.offsetHeight-600){
+  izgeEkle();
+ }
+},{passive:true})}
+function izgeEkle(){
+ var iz=$('izge');
+ var son=iz.querySelector('[data-son]');if(son)son.remove();
+ var bit=GOR_SAY+CHUNK,parca=[];
+ for(;GOR_SAY<bit&&GOR_SAY<GORUNEN.length;GOR_SAY++)parca.push(kartHTML(GORUNEN[GOR_SAY]));
+ var div=document.createElement('div');div.innerHTML=parca.join('');
+ while(div.firstChild)iz.appendChild(div.firstChild);
+ if(GOR_SAY<GORUNEN.length){
+  var daha=document.createElement('p');daha.setAttribute('data-son','1');
+  daha.className='bilgi';daha.style.textAlign='center';
+  daha.textContent='⏳ '+(GORUNEN.length-GOR_SAY)+' içerik daha — aşağı kaydırın';
+  iz.appendChild(daha);
+ }
+}
 function ciz(){
  var a=$('ara').value.toLocaleLowerCase('tr');GORUNEN=[];
  KANALLAR.forEach(function(k,i){
@@ -184,28 +225,12 @@ function ciz(){
   $('kaynakBaslik').textContent='📡 '+KAYNAK+' — '+GORUNEN.length+' içerik';
   $('kaynakBaslik').style.display='block';
  } else $('kaynakBaslik').style.display='none';
- $('izge').innerHTML=GORUNEN.map(function(i){
-  var k=KANALLAR[i];
-  var par=k.grup.split(' | ');
-  var kaynak=kayn(k);
-  var kat=par.length>1?par.slice(1).join(' › '):k.grup;
-  var orta = k.puan ? ('<small class="kaynak">⭐ '+k.puan+(k.yil?' · '+k.yil:'')+(k.kalite?' · '+k.kalite:'')+'</small>')
-   : ((k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>');
-  return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small></div>';
- }).join('')||'<p class="bilgi">Sonuç yok</p>';
- Array.prototype.forEach.call($('izge').querySelectorAll('img.pstr'),function(im){im.onerror=function(){im.style.display='none'}});
- Array.prototype.forEach.call($('izge').children,function(el){
-  el.onclick=function(e){
-   var f=e.target&&e.target.dataset&&e.target.dataset.f;
-   if(f!==undefined&&e.target.classList.contains('fav')){
-    var k=KANALLAR[+f];if(FAV[k.url])delete FAV[k.url];else FAV[k.url]=1;
-    try{localStorage.setItem('web_fav',JSON.stringify(FAV))}catch(e){}
-    ciz();return;
-   }
-   ac(+el.dataset.i);
-  };
- });
+ GOR_SAY=0;
+ $('izge').innerHTML='';
+ izgeEkle();
+ if(GORUNEN.length===0)$('izge').innerHTML='<p class="bilgi">Sonuç yok</p>';
 }
+$('izge').onclick=izgeTik;
 function cipsCiz(){
  var say={},liste=[['','Tümü'],['FAV','⭐']];
  KANALLAR.forEach(function(k){say[k.grup]=(say[k.grup]||0)+1});
