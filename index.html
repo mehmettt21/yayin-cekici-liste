@@ -102,6 +102,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
  <button class="cip" id="mFilm">🎬 Filmler</button>
  <button class="cip" id="mDizi">📺 Diziler</button>
 </div>
+<div class="cips" id="katcips" style="max-width:860px;margin:0 auto"></div>
 <div class="cips" id="cips" style="max-width:860px;margin:0 auto"></div>
 <div class="cips" id="cipsyil" style="max-width:860px;margin:0 auto"></div>
 <div class="cips" id="kaynakcips" style="max-width:860px;margin:0 auto"></div>
@@ -141,7 +142,7 @@ input,textarea{font-family:inherit;padding:11px 13px;background:var(--kart2);bor
 </div>
 <div id="toast"></div>
 <script>
-var KANALLAR=[],GORUNEN=[],GRUP='',FAV={},MOD='tr',JSONAD='yayinlar.json';
+var KANALLAR=[],GORUNEN=[],GRUP='',FAV={},MOD='tr',JSONAD='yayinlar.json',KAT='';
 try{FAV=JSON.parse(localStorage.getItem('web_fav'))||{}}catch(e){}
 var $=function(i){return document.getElementById(i)};
 function toast(m){var t=$('toast');t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2600)}
@@ -216,6 +217,7 @@ function ciz(){
  var a=$('ara').value.toLocaleLowerCase('tr');GORUNEN=[];
  KANALLAR.forEach(function(k,i){
   if(GRUP&&k.grup!==GRUP)return;
+  if(KAT&&katOf(k)!==KAT)return;
   if(a&&(k.ad||'').toLocaleLowerCase('tr').indexOf(a)<0)return;
   if(YIL&&String(k.yil||'')!==YIL)return;
   if(KAYNAK&&kayn(k)!==KAYNAK)return;
@@ -231,6 +233,20 @@ function ciz(){
  if(GORUNEN.length===0)$('izge').innerHTML='<p class="bilgi">Sonuç yok</p>';
 }
 $('izge').onclick=izgeTik;
+function katOf(k){var g=String(k.grup||'');if(g.indexOf('Diziler')>=0)return 'dizi';if(g.indexOf('Filmler')>=0)return 'film';return 'canli'}
+function kategoriCiz(){
+ var sb=$('katcips');if(!sb)return;
+ var say={canli:0,dizi:0,film:0};
+ KANALLAR.forEach(function(k){say[katOf(k)]++});
+ var liste=[['','Tümü ('+KANALLAR.length+')'],['canli','📡 Canlı Yayınlar ('+say.canli+')'],['dizi','📺 Diziler ('+say.dizi+')'],['film','🎬 Filmler ('+say.film+')']];
+ sb.innerHTML=liste.map(function(o,i){
+  var akt=(o[0]===''&&!KAT)||(o[0]!==''&&KAT===o[0]);
+  return '<button class="cip'+(akt?' aktif':'')+'" data-c="'+i+'">'+o[1]+'</button>';
+ }).join('');
+ Array.prototype.forEach.call(sb.children,function(c){
+  c.onclick=function(){var o=liste[+c.dataset.c];KAT=o[0];GRUP='';YIL='';KAYNAK='';kategoriCiz();cipsCiz();cipsYil();cipsKaynak();ciz();window.scrollTo(0,0)};
+ });
+}
 function cipsCiz(){
  var say={},liste=[['','Tümü'],['FAV','⭐']];
  KANALLAR.forEach(function(k){say[k.grup]=(say[k.grup]||0)+1});
@@ -240,7 +256,7 @@ function cipsCiz(){
   return '<button class="cip'+(akt?' aktif':'')+'" data-g="'+i+'">'+o[1].replace(/</g,'&lt;')+'</button>';
  }).join('');
  Array.prototype.forEach.call($('cips').children,function(c){
-  c.onclick=function(){var o=liste[+c.dataset.g];GRUP=o[0];YIL='';KAYNAK='';cipsCiz();cipsYil();cipsKaynak();ciz();window.scrollTo(0,0)};
+  c.onclick=function(){var o=liste[+c.dataset.g];GRUP=o[0];YIL='';KAYNAK='';KAT='';kategoriCiz();cipsCiz();cipsYil();cipsKaynak();ciz();window.scrollTo(0,0)};
  });
 }
 var YIL='';
@@ -479,16 +495,16 @@ function yukle(){
    fetch('filmler.json?t='+Date.now()).then(function(r){return r.json()}),
    fetch('diziler.json?t='+Date.now()).then(function(r){return r.json()})
   ]).then(function(a){
-   KANALLAR=[].concat(a[0].kanallar||[],a[1].kanallar||[],a[2].kanallar||[]);
+   KANALLAR=[].concat(a[0].kanallar||[],a[2].kanallar||[],a[1].kanallar||[]); /* canlı→diziler→filmler */
    $('ust').textContent='Sabit adres · '+(KANALLAR.length)+' içerik (⭐ canlı+film+dizi — hepsi oynatıcıda)';
-   GRUP='';YIL='';KAYNAK='';cipsCiz();cipsYil();cipsKaynak();ciz();
+   GRUP='';YIL='';KAYNAK='';KAT='';cipsCiz();cipsYil();cipsKaynak();kategoriCiz();ciz();
   }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
   return;
  }
  fetch(JSONAD+'?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
  var etik={tr:' (TR)',tum:' (TÜM ülkeler + VOD)',ntv:' (📡 NTVSTREAM)',film:' (🎬 Filmler — VOD)',dizi:' (📺 Diziler — VOD)',hepsi:' (⭐ canlı+film+dizi)'};
  KANALLAR=d.kanallar||[];$('ust').textContent='Sabit adres · '+(d.toplam||KANALLAR.length)+' kanal'+(etik[MOD]||'');
- GRUP='';YIL='';KAYNAK='';cipsCiz();cipsYil();cipsKaynak();ciz();
+ GRUP='';YIL='';KAYNAK='';KAT='';cipsCiz();cipsYil();cipsKaynak();kategoriCiz();ciz();
  }).catch(function(){$('ust').textContent='Liste yüklenemedi — birkaç sn sonra yenile'});
 }
 var MODLAR={tr:{j:'yayinlar.json',m:'get.php',d:'⬇ M3U İNDİR (🇹🇷 TR + VOD)'},
