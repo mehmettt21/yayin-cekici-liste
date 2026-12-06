@@ -314,7 +314,7 @@ def kimlik_dogrula(d):
     return True, {"kullanici": kul, "sifre": sif, "baglanti": bag}
 
 
-def istekleri_isle(ent, butce_sn=150):
+def istekleri_isle(ent, butce_sn=150, purge_cb=None):
     """istekler/*.json kuyruğu — UI'dan gelen ekle/sil istekleri (KAYIP-SIZ).
     UI dosyayı eski-kopya-yazması yerine TEKİL istek-dosyası bırakır; burada
     işlenir: ekle → kaynak_ekle + tarama (kanallar ent'e girer); sil → kaynak_sil.
@@ -338,6 +338,15 @@ def istekleri_isle(ent, butce_sn=150):
         u = (ist.get("url") or "").strip()
         tur = ist.get("tur") or ("sil" if os.path.basename(d).startswith("sil-") else "ekle")
         if not u and tur != "kimlik":
+            os.remove(d)
+            continue
+        if tur == "sil":
+            kaynak_sil(u)
+            if purge_cb:
+                try:
+                    purge_cb(u)
+                except Exception:
+                    pass
             os.remove(d)
             continue
         if tur == "kimlik":
@@ -384,6 +393,48 @@ def istekleri_isle(ent, butce_sn=150):
                 print("ℹ İstek deneme %d boş döndü — saatlik tur yeniden dener: %s"
                       % (deneme, u[:70]), flush=True)
     return ent
+
+
+def _istek_tuket(url):
+    """hizli_tur bu kaynağı DOĞRUDAN taradı — eşleşen istek-dosyasını tüket
+    (saatlik turda boşuna yeniden taramasın)."""
+    import glob as _glob
+    qp = os.path.join(ROOT, "istekler")
+    if not os.path.isdir(qp):
+        return
+    for d in _glob.glob(os.path.join(qp, "istek-*.json")):
+        try:
+            ist = json.load(open(d, encoding="utf-8"))
+        except Exception:
+            continue
+        if (ist.get("url") or "").strip().lower() == url.strip().lower():
+            os.remove(d)
+            print("✅ İstek dosyası tüketildi (hızlı tur karşıladı): %s"
+                  % url[:60], flush=True)
+
+
+def _hizli_istek_isle(butce_sn=200):
+    """Dedicated hızlı-turlar (ntv/hdf/beyaz) sonrası kuyruğu da beklemeden
+    işler: sil→temizle_tur, kimlik→kimlik.json, ekle→tarama+listelere-yaz."""
+    silinen = []
+    ek_ent = istekleri_isle([], butce_sn=butce_sn, purge_cb=silinen.append)
+    for su in silinen:
+        try:
+            temizle_tur(su)
+        except Exception as _e:
+            print("⚠ temizle:", _e, flush=True)
+    if not ek_ent:
+        return
+    eski_tum = m3u_oku("tum.m3u")
+    urlset = {e["url"] for e in eski_tum}
+    yeni = [x for x in ek_ent if x.get("url") not in urlset]
+    if not yeni:
+        return
+    tum_ent = eski_tum + yeni
+    tr_ent = ba.turkiye_filtresi(tum_ent)
+    ciktilari_yaz(tr_ent, tum_ent)
+    cikti_tazele(tr_ent)
+    print("✔ Kuyruk-kanalları yazıldı: +%d" % len(yeni), flush=True)
 
 
 def m3u_oku(yol):
@@ -632,12 +683,15 @@ def hizli_tur(url):
     u = url.lower()
     if "ntv.cx" in u:
         ntv_tur(url)
+        _hizli_istek_isle()
         return
     if "hdfilmcehennemi" in u:
         hdf_tur(url)
+        _hizli_istek_isle()
         return
     if "beyazelma" in u:
         beyaz_tur(url)
+        _hizli_istek_isle()
         return
     kaynak_ekle(url)
     print("⚡ HIZLI TUR — kaynak:", url, flush=True)
@@ -648,18 +702,35 @@ def hizli_tur(url):
         return ent
 
     ok, sure, ent = guvenli_cek("hizli", _is, butce_ayir("hizli", HIZLI_TAM_BUTCE))
-    if not ok:
-        print("⚠ Hızlı tur süresi aşıldı/hata (%s) — kaynak kayıtlı, listeler"
-              " dokunulmadı; saatlik turlar yeniden deneyecek." % ent, flush=True)
+    if ok and ent:
+        _istek_tuket(url)   # istek-dosyası bu tarama ile karşılandı
+    # kalan kuyruk da beklemeden: sil→temizle, kimlik→uygula, diğer-ekle→tara
+    silinen = []
+    ek_ent = istekleri_isle([], butce_sn=200, purge_cb=silinen.append)
+    for su in silinen:
+        try:
+            temizle_tur(su)   # silinen kaynak kanalları ANINDA düşer
+        except Exception as _e:
+            print("⚠ temizle:", _e, flush=True)
+    eklenen = []
+    if ok and ent:
+        eski_tum = m3u_oku("tum.m3u")
+        urlset = {e["url"] for e in eski_tum}
+        eklenen = [e for e in ent if e["url"] not in urlset]
+        print("   📥 Kaynak %s kanal verdi (%.0f sn)" % (len(ent), sure),
+              flush=True)
+    if ek_ent:
+        eski_tum = m3u_oku("tum.m3u")
+        urlset = {e["url"] for e in eski_tum}
+        eklenen += [x for x in ek_ent if x.get("url") not in urlset]
+        print("   📥 Kuyruk %s kanal verdi" % len(ek_ent), flush=True)
+    if not eklenen:
+        print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
+              " turlar yeniden deneyecek.", flush=True)
         return
-    if not ent:
-        print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı, listeler"
-              " dokunulmadı; saatlik turlar yeniden deneyecek.", flush=True)
-        return
-    print("   📥 Kaynak %s kanal verdi (%.0f sn)" % (len(ent), sure), flush=True)
     eski_tum = m3u_oku("tum.m3u")
     urlset = {e["url"] for e in eski_tum}
-    eklenen = [e for e in ent if e["url"] not in urlset]
+    eklenen = [e for e in eklenen if e.get("url") not in urlset]
     tum_ent = eski_tum + eklenen
     tr_ent = ba.turkiye_filtresi(tum_ent)
     print("🇹🇷 Yeni eklenen: {} kanal → listelerde toplam: TR={}, TÜM={}"
