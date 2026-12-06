@@ -261,7 +261,21 @@ function cipsCiz(){
 }
 var YIL='';
 var KAYNAK='';
-function kayn(k){return k.kaynak||String(k.grup||'').split(' | ')[0]||'Bilinmeyen kaynak'}
+function kayn(k){var h='';try{h=(new URL(k.url||'')).hostname.replace('www.','')}catch(e){}
+ if(h.indexOf('ntv.cx')>=0)return 'ntv.cx';
+ if(h.indexOf('tvvoo')>=0||h.indexOf('elfhosted')>=0)return 'tvvoo';
+ if(h.indexOf('freedomx')>=0)return 'freedomx.alwaysdata.net';
+ if(h.indexOf('bigbull')>=0)return 'bigbullapp.com';
+ if(h.indexOf('beyazelma')>=0)return 'beyazelma78.com';
+ if(h.indexOf('92.5')>=0)return '92.5.19.59';
+ if(h.indexOf('hdfilmcehennemi')>=0)return 'hdfilmcehennemi.nl';
+ if(h.indexOf('geil')>=0)return 'geil.to';
+ var g=String(k.grup||'');
+ if(g.indexOf('HD Cehennemi')>=0)return 'hdfilmcehennemi.nl';
+ if(g.indexOf('BigBull')>=0)return 'bigbullapp.com';
+ if(g.indexOf('beyazelma')>=0)return 'beyazelma78.com';
+ if(g.indexOf('Arşiv')>=0)return 'Arşiv';
+ return g.split(' | ')[0]||'Bilinmeyen kaynak'}
 function cipsKaynak(){
  var sb=$('kaynakcips');if(!sb)return;
  var say={};
