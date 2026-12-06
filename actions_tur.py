@@ -330,6 +330,14 @@ def cikti_tazele(tr_ent):
                     b.write(a.read())
         gy.TR_FILTRE = False  # tr_ent zaten filtreli — eski _tr_mi kayıpları önle
         gy._vod_hazirla()  # filmler.m3u/diziler.m3u + hepsi.m3u (cikti/)
+        # TEK-KAYNAK GARANTİSİ: hepsi.m3u = get.php ile birebir aynı içerik
+        # (canlı+VOD her linkte aynı; iki ayrı üretim yolundan sapma olamaz)
+        gp = os.path.join(ROOT, "get.php")
+        if os.path.exists(gp):
+            with open(gp, "rb") as a:
+                veri = a.read()
+            with open(os.path.join(ROOT, "cikti", "hepsi.m3u"), "wb") as b:
+                b.write(veri)
         # VOD çıktılarını köke tazele (repo kökündeki filmler/diziler güncel kalsın)
         for ad in ("filmler.json", "filmler.m3u", "diziler.json",
                    "diziler.m3u", "hepsi.m3u"):
@@ -348,6 +356,15 @@ def cikti_tazele(tr_ent):
                         b.write(a.read())
         for yol, icerik in gy._xtream_dosyalari().items():
             yaz(yol, icerik)  # get.php/liste.m3u/player_api.php — VOD append'li
+        # hepsi.m3u = get.php'nin SON hali (zincirin en sonunda kopyala)
+        gp = os.path.join(ROOT, "get.php")
+        if os.path.exists(gp):
+            with open(gp, "rb") as a:
+                bayt = a.read()
+            with open(os.path.join(ROOT, "hepsi.m3u"), "wb") as b:
+                b.write(bayt)
+            with open(os.path.join(ROOT, "cikti", "hepsi.m3u"), "wb") as b:
+                b.write(bayt)
         kd = gy._kaynak_durumu()
         icerik = json.dumps(kd, ensure_ascii=False).encode("utf-8")
         for base in (ROOT, os.path.join(ROOT, "cikti")):
