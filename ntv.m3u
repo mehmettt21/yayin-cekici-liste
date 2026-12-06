@@ -921,6 +921,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%205%20FH
 https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Prima Sport 4 FHD RO" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Prima Sport 4 FHD RO
 https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%204%20FHD%20RO&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="TN Live CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",TN Live CZ
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTjRlYllFSWNVT3NHVndaZ2lMdmtMNQ~~
 #EXTINF:-1 tvg-id="" tvg-name="OnePlay Sport 4 CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",OnePlay Sport 4 CZ
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTWxlTGdPMDAxVkF0c25CSEVFS09WdA~~
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 1 FHD RO" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Digi Sport 1 FHD RO
@@ -959,6 +961,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Premier%20League%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 360 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Sport 360 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%20360%20HD%20FR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 4 CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport 4 CZ
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTnVOMEI3QURHVHp2ZXFUTWt0RWlFUQ~~
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 5 CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport 5 CZ
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT2RKUHJNSnZ6VmhpQTJMTUphYzF6Mg~~
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Sport HD FR
@@ -967,6 +971,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%20HD%20FR&cod
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%203%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Live 4 FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Live 4 FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%204%20FR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 6 CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport 6 CZ
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTXpTK08wTXJaUEhLSU0rVjA0ZmNiMQ~~
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 7 CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport 7 CZ
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTzhldTJrSlRZSVBlK2pSMCtlc25qbw~~
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Live 5 FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Live 5 FR
@@ -975,6 +981,10 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%205%20FR&code=
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%206%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Live 7 FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Live 7 FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%207%20FR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 8 CZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport 8 CZ
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTUtybzR4QmU3Wnl3UlROd3NEQkI3Nw~~
+#EXTINF:-1 tvg-id="" tvg-name="JOJ SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",JOJ SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTnVxdEs0M1FmeDZ5MTdubXkyVE51Qg~~
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Live 9 FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Live 9 FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%209%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Live 10 FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canal+ Live 10 FR
@@ -983,42 +993,66 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2010%20FR&code
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%203%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Dajto SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Dajto SK
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT2JxMS9GQ0ZGQWxhUEVkcVhSaW5ISw~~
+#EXTINF:-1 tvg-id="" tvg-name="JOJ Šport SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",JOJ Šport SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUDdjSis5UFI0REhpY3dNV3hRK1lRTQ~~
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 4 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 4 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 5 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 5 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%205%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 6 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 6 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%206%20HD%20FR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 1 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 1 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUE1udHppL0hBUmNtZ1ZSWURkWklpdw~~
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 2 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 2 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT3FOTmFaTlJ2ek9JV3dTUGlHazhtSQ~~
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 7 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 7 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%207%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 8 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 8 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%208%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 9 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 9 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%209%20HD%20FR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 3 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 3 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTjhFUzFDN0lJRHpaL3BTMnVNN1lMWg~~
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 4 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 4 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTno4L3B1VDRteno5RGFGdWFmRVRjdw~~
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports Max 10 HD FR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports Max 10 HD FR
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%2010%20HD%20FR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports N LAM" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",beIN Sports N LAM
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20N%20LAM&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Canvas FHD BE" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Canvas FHD BE
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canvas%20FHD%20BE&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 7 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 7 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUCthTU1EY1dlcnFDc3Q1UmxuWnhaSQ~~
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 8 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 8 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTlpzbzRNZGlsS2JweU1uVnVNekVYZQ~~
 #EXTINF:-1 tvg-id="" tvg-name="Combate HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Combate HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Combate%20HD%20BR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="TNT HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",TNT HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20HD%20BR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",ESPN 2 HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Voyo Special 9 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Voyo Special 9 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUHNTeExoMTcxbHgwQXRrdmd4NldGZg~~
+#EXTINF:-1 tvg-id="" tvg-name="Nova Sport 3 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Nova Sport 3 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUE42cTM0ZklPN3Q3NjdmK3E1YStGZA~~
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 3 FHD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",ESPN 3 FHD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20BR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",ESPN 4 HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%204%20HD%20BR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Brasil HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",ESPN Brasil HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Brasil%20HD%20BR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Nova Sport 4 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Nova Sport 4 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUHZxYmRvZU1UVHdlSjVVNDdIZGFzVw~~
+#EXTINF:-1 tvg-id="" tvg-name="Nova Sport 5 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Nova Sport 5 SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTmM4UW9QZHVkRmdhamhtRnpPVmc4dg~~
 #EXTINF:-1 tvg-id="" tvg-name="Premiere 2 HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Premiere 2 HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Premiere%202%20HD%20BR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Premiere 3 HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Premiere 3 HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Premiere%203%20HD%20BR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Premiere 4 HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Premiere 4 HD BR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Premiere%204%20HD%20BR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport SK
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUFVuOEhZbytJMldPdEVSL0JUSzBOQQ~~
 #EXTINF:-1 tvg-id="" tvg-name="Canal+ Sport 2 SK" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Canal+ Sport 2 SK
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT1BaQXV5aTQwaDI1eU5SR0ZmV1ozeA~~
 #EXTINF:-1 tvg-id="" tvg-name="Premiere 5 HD BR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Premiere 5 HD BR
@@ -1169,48 +1203,74 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%207%20NZ&code=&use
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%208%20NZ&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 4 Romania" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Digi Sport 4 Romania
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT0FSVWJ3ZnFFT0lQWXBhUnkrV2hBYw~~
+#EXTINF:-1 tvg-id="" tvg-name="Diema Sport Bulgaria" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Diema Sport Bulgaria
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTjJhWjh4amU3NmVrdUVCWlFtS3YyOA~~
 #EXTINF:-1 tvg-id="" tvg-name="Sky Sport 9 NZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Sky Sport 9 NZ
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%209%20NZ&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Sky Sport Select NZ" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Sky Sport Select NZ
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Select%20NZ&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="ASTRO CRICKET HD" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",ASTRO CRICKET HD
 https://cdnlivetv.tv/api/v1/channels/player/?name=ASTRO%20CRICKET%20HD&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Diema Sport 2 Bulgaria" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Diema Sport 2 Bulgaria
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT3lURHFGYTVRTXB1OHFaYnl6SWJEVw~~
+#EXTINF:-1 tvg-id="" tvg-name="Diema Sport 3 Bulgaria" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Diema Sport 3 Bulgaria
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTlVvSlB1Qzd4WlpSTVVNMmxsbWtDVA~~
 #EXTINF:-1 tvg-id="" tvg-name="bTV Action HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",bTV Action HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=bTV%20Action%20HD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="bTV HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",bTV HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=bTV%20HD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Diema Sport 2 HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Diema Sport 2 HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Diema Bulgaria" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Diema Bulgaria
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTWtZcVdVbUdLQ3k0THlTY25vTkFTdg~~
+#EXTINF:-1 tvg-id="" tvg-name="Diema Family Bulgaria" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Diema Family Bulgaria
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTWtNVlhqU3l5NGxzSFFSZmhsdUJ2eg~~
 #EXTINF:-1 tvg-id="" tvg-name="Diema Sport 3 FHD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Diema Sport 3 FHD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%203%20FHD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Eurosport 1 HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Eurosport 1 HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Eurosport%201%20HD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Eurosport 2 FHD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Eurosport 2 FHD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Eurosport%202%20FHD%20BG&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Dubai Sports 1 UAE" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Dubai Sports 1 UAE
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUGlTYXVIcVFUTkNEL1hoY2I1TDgyNw~~
+#EXTINF:-1 tvg-id="" tvg-name="Dubai Sports 2 UAE" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Dubai Sports 2 UAE
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT21jR0I5UEo2VzVnbytGTW15dG1wLw~~
 #EXTINF:-1 tvg-id="" tvg-name="Max Sport 1 FHD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Max Sport 1 FHD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%201%20FHD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Max Sport 2 FHD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Max Sport 2 FHD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Max Sport 3 FHD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Max Sport 3 FHD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20FHD%20BG&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Dubai Sports 3 UAE" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Dubai Sports 3 UAE
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwUDl1bkQ2MWlYN1JXMDRYTkRKdVcyYw~~
+#EXTINF:-1 tvg-id="" tvg-name="Dubai Racing 2 UAE" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Dubai Racing 2 UAE
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTXJ5TWt2NzcrQktsc2ZqQzdJcWFveQ~~
 #EXTINF:-1 tvg-id="" tvg-name="Max Sport 4 FHD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Max Sport 4 FHD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Nova News HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Nova News HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20News%20HD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Nova Sport HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Nova Sport HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sport%20HD%20BG&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="DSTV Mzansi Magic" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",DSTV Mzansi Magic
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTk1JQ1JDM3BvaTkxL3JEUlNKdDhjQQ~~
+#EXTINF:-1 tvg-id="" tvg-name="DSTV M-Net" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",DSTV M-Net
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTnAxOTh4Ump6dEJNcGUvQXBoVHR2eg~~
 #EXTINF:-1 tvg-id="" tvg-name="Ring HD BG" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Ring HD BG
 https://cdnlivetv.tv/api/v1/channels/player/?name=Ring%20HD%20BG&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 1 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 1 HD GR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cosmote%20Sport%201%20HD%20GR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 4 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 4 HD GR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cosmote%20Sport%204%20HD%20GR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="DSTV kykNET & kie" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",DSTV kykNET & kie
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTnliR05MRi9RbWJqWjhNVkdkSVZNMA~~
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 5 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 5 HD GR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cosmote%20Sport%205%20HD%20GR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 6 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 6 HD GR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cosmote%20Sport%206%20HD%20GR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 7 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 7 HD GR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cosmote%20Sport%207%20HD%20GR&code=&user=ntvstream&plan=free
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Life Channel" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",Discovery Life Channel
+https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwT0lvMHMvS3RvdmhDZk1zWDhNemNsOQ~~
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 8 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 8 HD GR
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cosmote%20Sport%208%20HD%20GR&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Cosmote Sport 9 HD GR" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Cosmote Sport 9 HD GR
