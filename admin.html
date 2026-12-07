@@ -1,0 +1,208 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEHMETPLAY — ADMİN KONSOLU</title>
+<style>
+:root{--bg:#0a0b12;--kart:#14151f;--kart2:#0e0f18;--cizgi:#ffffff18;--yazi:#f4f1ec;--ikinci:#a9a6b0;--vurgu:#e8b96f;--vyazi:#21170e;--fontg:system-ui,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:var(--bg);color:var(--yazi);font-family:var(--fontg);padding:12px}
+header{display:flex;gap:10px;align-items:center;max-width:920px;margin:0 auto 10px}
+.logo{width:44px;height:44px;display:grid;place-items:center;background:linear-gradient(145deg,var(--vurgu),#c69d69);border-radius:12px;color:var(--vyazi);font-weight:900}
+.hbas{flex:1}.hbas h1{margin:0;font-size:1.2rem;letter-spacing:1.4px}.hbas p{margin:2px 0 0;color:var(--ikinci);font-size:.7rem}
+.rozet{border:1px solid var(--cizgi);background:var(--kart2);border-radius:12px;padding:8px 12px;font-size:.72rem;font-weight:800;color:var(--vurgu)}
+nav.tabs{display:flex;gap:4px;max-width:920px;margin:0 auto 10px;position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);border-radius:14px;padding:4px;border:1px solid var(--cizgi)}
+.tab{flex:1;border:0;background:none;color:var(--ikinci);padding:10px 2px;border-radius:11px;font-weight:800;font-size:.82rem;font-family:inherit;cursor:pointer}
+.tab.aktif{background:var(--kart);color:var(--vurgu)}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:14px;margin:10px auto;max-width:920px}
+.ara{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap;align-items:center}
+input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);border:1px solid var(--cizgi);border-radius:11px;color:var(--yazi);outline:0;font-size:.9rem}
+.btn{border:0;border-radius:11px;background:linear-gradient(115deg,var(--vurgu),#c69d69);color:var(--vyazi);font-weight:800;font-size:.85rem;padding:10px 14px;cursor:pointer;font-family:inherit;width:auto}
+.btn2{background:var(--kart2);color:var(--yazi);border:1px solid var(--cizgi)}
+.sayfa{display:none}.sayfa.aktif{display:block}
+.bilgi{color:var(--ikinci);font-size:.8rem;line-height:1.6}
+.satirU{display:flex;gap:6px;align-items:center;border:1px solid var(--vurgu);border-radius:10px;padding:9px 10px;flex-wrap:wrap}
+.satirO{display:flex;gap:6px;align-items:center;border:1px solid var(--cizgi);border-radius:10px;padding:8px 10px;flex-wrap:wrap}
+.miniStat{flex:1;min-width:90px;text-align:center;padding:10px 4px;border-radius:14px;background:var(--kart2);border:1px solid var(--cizgi)}
+.miniStat b{display:block;font-size:1.05rem;color:var(--vurgu)}.miniStat small{font-size:.56rem;color:var(--ikinci);font-weight:700}
+.yesil{color:#66bb6a}.kirmizi{color:#ef5350}
+</style></head><body>
+<header><div class="logo">MP</div><div class="hbas"><h1>MEHMETPLAY — ADMİN KONSOLU</h1><p id="durum">Bağlanıyor…</p></div><span class="rozet" id="rozet">👑</span></header>
+<div id="gate"><div class="kart">
+ <h2 style="margin:0 0 6px;font-size:.95rem">🔐 ADMİN-GİRİŞİ</h2>
+ <p class="bilgi">Site-token'ın-bu-cihazda-kayıtlıysa-otomatik-açılır. Değilse: site-Ayarlar'daki-token-ile-aynı-token'ı-gir.</p>
+ <div class="ara"><input id="tokG" type="password" placeholder="GitHub-token (ghp_…)" style="flex:1"><button class="btn" id="tokK">Bağlan</button></div>
+ <p class="bilgi" id="tokHata" style="color:#ef5350"></p>
+</div></div>
+<div id="app" style="display:none">
+<nav class="tabs">
+ <button class="tab aktif" data-t="uyelik">👤 Üyelik</button>
+ <button class="tab" data-t="icerik">📡 İçerik-APK</button>
+ <button class="tab" data-t="durum">📊 Durum</button>
+</nav>
+<section class="sayfa aktif" id="s-uyelik">
+ <div class="kart">
+  <h2 style="margin:0 0 6px;font-size:.9rem">⏳ BEKLEYEN-İSTEKLER <small id="bekSay" style="color:var(--vurgu)"></small></h2>
+  <p class="bilgi">Üye-appten-sadece-isim+şifre-kayıt-olanlar-BURAYA-düşer (30-sn-otomatik-yenilenir). Tek-tuş-onay:</p>
+  <div class="ara">Varsayılan-plan: <select id="uyeDef"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option></select><button class="btn btn2" id="bekYen">↻</button></div>
+  <div id="bekListe"></div>
+ </div>
+ <div class="kart">
+  <h2 style="margin:0 0 6px;font-size:.9rem">✔ ONAYLILAR</h2>
+  <div id="onayListe"></div>
+ </div>
+</section>
+<section class="sayfa" id="s-icerik">
+ <div class="kart">
+  <h2 style="margin:0 0 6px;font-size:.9rem">📡 APK-İÇERİK-KONTROLÜ</h2>
+  <p class="bilgi">Buraya-yazdığın-apk-v3.4+-tarafından-≤3-dk-içinde-canlı-alınır (girişte-otomatik; sonra-3dk-poll).</p>
+  <div class="ara"><input id="m3uG" placeholder="Global-M3U-URL (boş=CDN-listeleri)" style="flex:1;min-width:160px"></div>
+  <div class="ara"><input id="epgG" placeholder="XMLTV-EPG-URL (opsiyonel)" style="flex:1;min-width:150px"></div>
+  <div class="ara"><input id="duyG" placeholder="📢 APK-bildirim/duyuru-metni" style="flex:1;min-width:160px"></div>
+  <button class="btn" id="cfgK">💾 APK-ye-GÖNDER (vip_config.json)</button>
+  <p class="bilgi" id="cfgDurum"></p>
+ </div>
+ <div class="kart">
+  <h2 style="margin:0 0 6px;font-size:.9rem">📦 SÜRÜMLER</h2>
+  <p class="bilgi">APK-v3.4 · WGT-v3.4 · web-/vip/ — üye-dosyalarını-senin-verdiğin-ZIP'ten-kuruyor; içerik/duyuru/üyelik-BURADAN-yönetiliyor.</p>
+ </div>
+</section>
+<section class="sayfa" id="s-durum">
+ <div class="kart"><h2 style="margin:0 0 8px;font-size:.9rem">📊 CANLI-DURUM</h2><div class="ara" id="statGrid" style="margin-top:4px"></div>
+ <p class="bilgi" id="statZaman"></p></div>
+</section>
+</div>
+<script>
+var REPO='mehmettt21/yayin-cekici-liste',KV='https://textdb.dev/api/data/vip-istekler-x7k2';
+var UYELER=[],ISTEKLER=[];
+function $(i){return document.getElementById(i)}
+function tok(){try{return localStorage.getItem('ghp')||''}catch(e){return ''}}
+function ghOku(yol,cb){
+ fetch('https://api.github.com/repos/'+REPO+'/contents/'+yol+'?t='+Date.now(),{headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'}})
+ .then(function(r){if(!r.ok)throw r.status;return r.json()})
+ .then(function(d){try{cb(JSON.parse(decodeURIComponent(escape(atob(d.content)))) )}catch(e){cb(null)}})
+ .catch(function(){cb(null)});
+}
+function ghYaz(yol,govde,msj,cb){
+ fetch('https://api.github.com/repos/'+REPO+'/contents/'+yol,{method:'PUT',
+  headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'},
+  body:JSON.stringify({message:msj,content:btoa(unescape(encodeURIComponent(govde)))})})
+ .then(function(r){cb(r.ok)}).catch(function(){cb(false)});
+}
+function kalan(b){if(!b||b>='9999')return '♾ SINIRSIZ';var g=Math.ceil((Date.parse(b+'T23:59:59')-Date.now())/864e5);return g>0?g+' gün':'SÜRE-BİTTİ'}
+/* ---- BEKLEYEN (KV) ---- */
+function istekOku(){
+ fetch(KV+'?t='+Date.now()).then(function(r){return r.text()}).then(function(t){
+  var d={};try{d=JSON.parse(t)||{}}catch(e){}
+  ISTEKLER=(d&&d.istekler)||[];bekCiz();
+ }).catch(function(){ISTEKLER=[];bekCiz()});
+}
+function bekCiz(){
+ var el=$('bekListe');if(!el)return;
+ $('bekSay').textContent=ISTEKLER.length?('('+ISTEKLER.length+')'):'';
+ if(!ISTEKLER.length){el.innerHTML='<p class="bilgi">⏳ Bekleyen-yok — üye-kayıt-olunca-30-sn-içinde-buraya-düşer.</p>';return}
+ var s='';
+ ISTEKLER.forEach(function(u,i){
+  s+='<div class="satirU" style="margin-bottom:6px"><b style="color:var(--vurgu)">'+String(u.ad||'').replace(/</g,'&lt;')+'</b><small style="color:var(--ikinci)">'+String(u.zaman||'').slice(0,16).replace('T',' ')+'</small><button class="btn" data-onay="'+i+'" style="margin-left:auto">✔ ONAYLA</button><button class="btn btn2" data-red="'+i+'">✗</button></div>';
+ });
+ el.innerHTML=s;
+ Array.prototype.forEach.call(el.querySelectorAll('[data-onay]'),function(b){b.onclick=function(){karar(+b.dataset.onay,$('uyeDef').value)}});
+ Array.prototype.forEach.call(el.querySelectorAll('[data-red]'),function(b){b.onclick=function(){karar(+b.dataset.red,null)}});
+}
+function karar(i,plan){
+ var u=ISTEKLER[i];if(!u)return;
+ ISTEKLER.splice(i,1);
+ fetch(KV,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({istekler:ISTEKLER})}).then(function(){istekOku()});
+ if(!plan){bekCiz();return}
+ var bitis=(plan==='sinirsiz')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
+ ghOku('uyeler.json',function(d){
+  var l=(d&&d.uyeler)||[];
+  var v=null;l.forEach(function(x){if(x.eh===u.eh||x.kod===u.kod)v=x});
+  var kay={kod:u.kod,ad:u.ad,eh:u.eh,plan:(plan==='sinirsiz'?'sinirsiz':plan+'-gun'),bitis:bitis,onay:new Date().toISOString().slice(0,19)};
+  if(v){v.ad=kay.ad;v.plan=kay.plan;v.bitis=kay.bitis;v.onay=kay.onay}else l.push(kay);
+  ghYaz('uyeler.json',JSON.stringify({uyeler:l,guncelleme:new Date().toISOString().slice(0,19)}),'vip-uyelik-onay: '+u.ad+' ('+kay.plan+')',function(ok){
+   $('durum').textContent=ok?('✔ '+u.ad+'-onaylandı — app-≤2dk-açılır'):'✗ uyeler.json-yazılamadı (token?)';
+   onayOku();
+  });
+ });
+}
+/* ---- ONAYLILAR ---- */
+function onayOku(){
+ ghOku('uyeler.json',function(d){
+  UYELER=(d&&d.uyeler)||[];
+  var el=$('onayListe');if(!el)return;
+  if(!UYELER.length){el.innerHTML='<p class="bilgi">Henüz-onaylı-üye-yok.</p>';return}
+  var s='';
+  UYELER.forEach(function(u,i){
+   var kk=kalan(u.bitis);
+   s+='<div class="satirO" style="margin-bottom:6px"><b style="color:var(--vurgu)">'+String(u.ad||'').replace(/</g,'&lt;')+'</b><small style="color:var(--ikinci)">'+String(u.plan||'?')+' · '+kk+'</small><button class="btn btn2" data-sil="'+i+'" style="margin-left:auto">🗑 Sil</button></div>';
+  });
+  el.innerHTML=s;
+  Array.prototype.forEach.call(el.querySelectorAll('[data-sil]'),function(b){
+   b.onclick=function(){var i=+b.dataset.sil;var ad=UYELER[i].ad;UYELER.splice(i,1);
+    ghYaz('uyeler.json',JSON.stringify({uyeler:UYELER,guncelleme:new Date().toISOString().slice(0,19)}),'vip-uyelik-sil: '+ad,function(ok){onayOku()})};
+  });
+ });
+}
+/* ---- İÇERİK-APK ---- */
+function cfgDoldur(){
+ ghOku('vip_config.json',function(d){d=d||{};$('m3uG').value=d.m3u_url||'';$('epgG').value=d.epg_url||'';$('duyG').value=d.duyuru||''});
+}
+$('cfgK').onclick=function(){
+ var d={m3u_url:($('m3uG').value||'').trim(),epg_url:($('epgG').value||'').trim(),duyuru:($('duyG').value||'').trim()};
+ $('cfgDurum').textContent='⏳ yazılıyor…';
+ ghYaz('vip_config.json',JSON.stringify(d),'vip-config: admin-guncelle (apk-canli-alir)',function(ok){
+  $('cfgDurum').textContent=ok?'✔ Gönderildi — üye-appleri-≤3-dk-içinde-uygular':'✗ yazılamadı (token?)';
+ });
+};
+/* ---- DURUM ---- */
+function durumOku(){
+ var stat=[['Kanal-CDN','…'],['Digi-canlı','…'],['VOD-film','…'],['Onaylı-üye','…'],['Bekleyen','…'],['Son-bot','…']];
+ $('statGrid').innerHTML=stat.map(function(x){return '<div class="miniStat"><b>…</b><small>'+x[0]+'</small></div>'}).join('');
+ Promise.all([
+  fetch('https://mehmettt21.github.io/yayin-cekici-liste/get.php?t='+Date.now()).then(function(r){return r.text()}).catch(function(){return ''}),
+  fetch('https://mehmettt21.github.io/yayin-cekici-liste/filmler.json?t='+Date.now()).then(function(r){return r.json()}).catch(function(){return {}}),
+  ghOku('uyeler.json',function(d){}),
+  fetch(KV+'?t='+Date.now()).then(function(r){return r.text()}).catch(function(){return '{}'})
+ ]).then(function(r){
+  var get=r[0]||'',fil=(r[1].kanallar||[]).length;
+  var stat=[];
+  stat.push(['Kanal-CDN',get?(get.match(/#EXTINF/g)||[]).length:'—']);
+  stat.push(['Digi-canlı',get?(get.match(/digitaliptvx \|/g)||[]).length:'—']);
+  stat.push(['VOD-film',fil||'—']);
+  stat.push(['Onaylı-üye',UYELER.length]);
+  stat.push(['Bekleyen',ISTEKLER.length]);
+  fetch('https://api.github.com/repos/'+REPO+'/commits?per_page=1',{headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'}})
+  .then(function(x){return x.json()}).then(function(cs){
+   var c=(cs&&cs[0]&&cs[0].commit&&cs[0].commit.committer.date)||'';
+   stat.push(['Son-bot',c?c.slice(5,16).replace('T',' '):'—']);
+   $('statGrid').innerHTML=stat.map(function(x){return '<div class="miniStat"><b>'+x[1]+'</b><small>'+x[0]+'</small></div>'}).join('');
+   $('statZaman').textContent='Son-kontrol: '+new Date().toLocaleTimeString('tr-TR');
+  }).catch(function(){
+   $('statGrid').innerHTML=stat.map(function(x){return '<div class="miniStat"><b>'+x[1]+'</b><small>'+x[0]+'</small></div>'}).join('');
+  });
+ });
+}
+/* ---- TABS + GATE ---- */
+Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){
+ b.onclick=function(){var t=b.dataset.t;
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.classList.toggle('aktif',x===b)});
+  Array.prototype.forEach.call(document.querySelectorAll('.sayfa'),function(s){s.classList.toggle('aktif',s.id==='s-'+t)});
+  if(t==='durum')durumOku();
+  if(t==='icerik')cfgDoldur();
+ }});
+function panelAc(){
+ $('gate').style.display='none';$('app').style.display='block';$('rozet').textContent='👑 BAĞLI';
+ $('durum').textContent='Admin-paneli-canlı (bekleyenler-30-sn-otomatik)';
+ istekOku();onayOku();
+ setInterval(istekOku,30000);
+}
+$('tokK').onclick=function(){
+ var t=($('tokG').value||'').trim();if(!t){$('tokHata').textContent='Token-boş';return}
+ fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'token '+t,'Accept':'application/vnd.github+json'}})
+ .then(function(r){if(!r.ok)throw r.status;return r.json()})
+ .then(function(){try{localStorage.setItem('ghp',t)}catch(e){}panelAc()})
+ .catch(function(s){$('tokHata').textContent='✗ Bağlanamadı (HTTP '+(s||'?')+') — token-rolü: repo-content-read/write'});
+};
+(function(){
+ var t=tok();
+ if(t){panelAc()}else{$('durum').textContent='Token-bekleniyor';$('gate').style.display='block'}
+})();
+</script></body></html>
