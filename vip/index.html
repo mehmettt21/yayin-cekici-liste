@@ -110,6 +110,11 @@ var RELAY='',DIL='tr';
 function $(i){return document.getElementById(i)}
 function relayUrl(u){if(!RELAY)return u;return RELAY.replace(/\/+$/,'')+'/relay/?url='+encodeURIComponent(u)}
 function fetchcdn(yol,metin){var i=0;function d(){if(i>=CDN.length)return Promise.reject('cdn');return fetch(CDN[i]+yol+'?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return metin?r.text():r.json()}).catch(function(){i++;return d()})}return d()}
+function m3uFetch(u,i){ /* admin-M3U-ciker: CORS-yoksa-relay-fallback (v3.5) */
+ i=i||0;var L=[u,'https://api.allorigins.win/raw?url='+encodeURIComponent(u)];
+ if(i>=L.length)return Promise.reject('m3u-cors');
+ return fetch(L[i],{mode:'cors'}).then(function(r){if(!r.ok)throw 0;return r.text()}).catch(function(){return m3uFetch(u,i+1)})
+}
 function mesaj(t){var m=$('pMsg');m.textContent=t;m.style.display='block';setTimeout(function(){m.style.display='none'},2800)}
 var I={tr:{'kanal-ara':'🔍 Kanal-ara…','icerik-ara':'🔍 İçerik-ara…',canli:'Canlı',filmler:'Filmler',diziler:'Diziler',epg:'Rehber',ayarlar:'Ayarlar',onay:'ONAY-BEKLENİYOR',hos:'MEHMETPLAY VIP — Premium IPTV',kayit:'Kayıt-ol',giris:'Giriş',mail:'İsim',sifre:'Şifre',bitmis:'Süren-bitti — yenile',kodum:'Kodun',kopya:'📋 Kodu-kopyala',wa:'📤 WhatsApp',kontrol:'↻ Onayı-kontrol',bek:'Mehmet-onaylamadan içerik açılmaz',skel:'Liste-yükleniyor…'},en:{'kanal-ara':'🔍 Search channels…','icerik-ara':'🔍 Search VOD…',canli:'Live',filmler:'Movies',diziler:'Series',epg:'Guide',ayarlar:'Settings',onay:'AWAITING APPROVAL',hos:'MEHMETPLAY VIP — Premium IPTV',kayit:'Sign up',giris:'Sign in',mail:'Name',sifre:'Password',bitmis:'Expired — renew',kodum:'Your code',kopya:'📋 Copy code',wa:'📤 WhatsApp',kontrol:'↻ Check approval',bek:'Content opens after Mehmet approves',skel:'Loading…'}};
 function T(k){return (I[DIL]||I.tr)[k]||I.tr[k]||k}
@@ -206,10 +211,10 @@ function veriYukle(){
   var cfg={};try{cfg=JSON.parse(r[3]||'{}')}catch(e){}
   if(cfg.duyuru){var dv=$('duyuru');dv.textContent='📢 '+cfg.duyuru;dv.style.display='block'}
   var ycn=CAN.length;
-  if(cfg.m3u_url){fetch(cfg.m3u_url,{mode:'cors'}).then(function(x){return x.text()}).then(function(t){
+  if(cfg.m3u_url){m3uFetch(cfg.m3u_url).then(function(t){
    var parsed=m3uParse(t),gor={};CAN.forEach(function(k){gor[k.url]=1});
    parsed.forEach(function(k){if(!gor[k.url]){k.grup='VIP-M3U | '+k.grup;CAN.push(k)}});
-   bildirim(ycn,CAN.length);cizTab()}).catch(function(){cizTab()})}
+   window._M3U_=cfg.m3u_url;bildirim(ycn,CAN.length);cizTab()}).catch(function(){cizTab()})}
   else{bildirim(ycn,CAN.length);cizTab()}
   if(cfg.epg_url)epgYukle(cfg.epg_url);
  }).catch(function(){['gCanli','gFilm','gDizi'].forEach(function(id){var g=$(id);if(g)g.innerHTML='<p class="bilgi">⚠ CDN-erişilemedi — ↻</p>'})})
@@ -369,11 +374,12 @@ function configPoll(){
   var dv=$('duyuru');
   if(dv){if(cfg.duyuru){dv.textContent='📢 '+cfg.duyuru;dv.style.display='block'}else dv.style.display='none'}
   if(cfg.m3u_url&&cfg.m3u_url!==window._M3U_){window._M3U_=cfg.m3u_url;
-   fetch(cfg.m3u_url,{mode:'cors'}).then(function(x){return x.text()}).then(function(t2){
+   m3uFetch(cfg.m3u_url).then(function(t2){
     var parsed=m3uParse(t2),gor={};CAN.forEach(function(k){gor[k.url]=1});
     var n=0;parsed.forEach(function(k){if(!gor[k.url]){k.grup='VIP-M3U | '+k.grup;CAN.push(k);n++}});
     if(n){cizTab();mesaj('🔔 Admin-liste: +'+n+' yeni-yayın')}
-   }).catch(function(){})}
+   }).catch(function(){try{if(!window._M3U_H){window._M3U_H=1;mesaj('⚠ Admin-M3U-alınamadı — linki-kontrol-et (🔍-Test-adminde)')}}catch(e){}})}
+  else if(!cfg.m3u_url&&window._M3U_){CAN=CAN.filter(function(k){return String(k.grup||'').indexOf('VIP-M3U | ')!==0});window._M3U_='';cizTab();mesaj('🔁 Admin-ekstra-listeyi-sıfırladı — CDN-listeleri-aktif')}
  }).catch(function(){})
 }
 configPoll();setInterval(configPoll,180000);
