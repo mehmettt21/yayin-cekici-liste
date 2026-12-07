@@ -330,7 +330,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <p class="bilgi">ℹ Bu-bilgiler-<b>SADECE-cihazında</b> durur (repoya-YAZILMAZ). Kaydettikten-sonra-sohbetten <b>«digi-bağla»</b>-de: bilgiler-<b>GitHub-Actions-SECRET</b>-olarak-bağlanır (repoda-hiç-görünmez) → bot-giriş-yapıp-yayınları-çeker. Hesap-yoksa: kayıt-sadece-sitenin-Telegram-botundan (yönetici-onaylı).</p>
  <div class="ayrac" style="margin:14px 0 10px"></div>
  <div class="etik" style="color:var(--vurgu);font-size:.82rem">👑 MEHMETPLAY VIP — ADMIN (sadece-sen)</div>
- <p class="bilgi" style="margin-bottom:8px"><b>App</b>: <a class="btn btn2" href="vip/" target="_blank" style="padding:6px 10px;width:auto">🎬 VIP-uygulamasını-aç</a> · üyeler-e-posta+şifre-kayıt-olur, sana-<b>VIP-XXXX-XXXX</b>-kodu-gönderir → aşağıda-onayla. <b>Global-M3U</b>: URL-ver → TÜM-üyeler-o-listeyi-izler. <b>Duyuru/EPG</b>: opsiyonel.</p>
+ <p class="bilgi" style="margin-bottom:8px"><b>App</b>: <a class="btn btn2" href="vip/" target="_blank" style="padding:6px 10px;width:auto">🎬 VIP-uygulamasını-aç</a> · üye-sadece-<b>isim+şifre</b>-kayıt-olur → sana-İSTEK-LİNKİ-gönderir → sen-linki-açınca-aşağıya-DÜŞER → <b>tek-tuş-✔</b>. Varsayılan-plan: <select id="uyeDef" style="min-width:100px;padding:6px"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option></select></p>
  <div class="ara"><input id="vcfgM3u" placeholder="Global-M3U-URL (boş=CDN-listeleri)" style="flex:1;min-width:150px"><input id="vcfgEpg" placeholder="XMLTV-EPG-URL (ops.)" style="flex:1;min-width:130px"></div>
  <div class="ara"><input id="vcfgDuy" placeholder="📢 Duyuru-metni (ops.)" style="flex:1"><button class="btn" id="vcfgK" style="width:auto">💾 VIP-Ayar-Yaz</button></div>
  <div id="uyeListe" style="margin-top:8px"></div>
@@ -1070,14 +1070,14 @@ function istekOku(){
 var ISTEKLER=[];
 function istekListeCiz(){
  var el=$('uyeListe');if(!el)return;
- if(!ISTEKLER.length){el.innerHTML='<p class="bilgi">Bekleyen-istek-yok.</p>';return}
+ if(!ISTEKLER.length){el.innerHTML='<p class="bilgi">⏳ Bekleyen-istek-yok — üye-linkini-gönderince-buraya-DÜŞER.</p>';return}
  var s='<div style="display:flex;flex-direction:column;gap:6px">';
  ISTEKLER.forEach(function(u,i){
-  s+='<div style="display:flex;gap:6px;align-items:center;border:1px solid var(--cizgi);border-radius:10px;padding:8px 10px;flex-wrap:wrap"><b style="color:var(--vurgu)">'+String(u.ad||'').replace(/</g,'&lt;')+'</b><small style="color:var(--ikinci)">'+String(u.kod||'')+' · '+String(u.zaman||'').slice(0,16).replace('T',' ')+'</small><select data-plan="'+i+'" style="min-width:92px;padding:6px"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option></select><button class="btn" data-onay="'+i+'" style="width:auto;padding:6px 12px">✔</button><button class="btn btn2" data-red="'+i+'" style="width:auto;padding:6px 10px">✗</button></div>';
+  s+='<div style="display:flex;gap:6px;align-items:center;border:1px solid var(--vurgu);border-radius:10px;padding:9px 10px;flex-wrap:wrap"><b style="color:var(--vurgu)">'+String(u.ad||'').replace(/</g,'&lt;')+'</b><small style="color:var(--ikinci)">'+String(u.zaman||'').slice(0,16).replace('T',' ')+'</small><button class="btn" data-onay="'+i+'" style="width:auto;padding:7px 14px;margin-left:auto">✔ ONAYLA ('+($('uyeDef')?$('uyeDef').value:'7')+'-gün-çekirdek)</button><button class="btn btn2" data-red="'+i+'" style="width:auto;padding:7px 10px">✗</button></div>';
  });
  s+='</div>';el.innerHTML=s;
  Array.prototype.forEach.call(el.querySelectorAll('[data-onay]'),function(b){
-  b.onclick=function(){istekKarar(+b.dataset.onay, el.querySelector('[data-plan="'+b.dataset.onay+'"]').value)};
+  b.onclick=function(){istekKarar(+b.dataset.onay, $('uyeDef')?$('uyeDef').value:'7')};
  });
  Array.prototype.forEach.call(el.querySelectorAll('[data-red]'),function(b){
   b.onclick=function(){istekKarar(+b.dataset.red, null)};
@@ -1096,7 +1096,7 @@ function istekKarar(i,plan){
   .then(function(d){
    UYELER=(d&&d.uyeler)||[];
    var v=null;UYELER.forEach(function(x){if(x.eh===u.eh||x.kod===u.kod)v=x});
-   var kay={kod:u.kod,ad:u.ad,eh:u.eh,plan:plan,bitis:bitis,onay:new Date().toISOString().slice(0,19)};
+   var kay={kod:u.kod,ad:u.ad,eh:u.eh,plan:(plan==='sinirsiz'?'sinirsiz':plan+'-gun'),bitis:bitis,onay:new Date().toISOString().slice(0,19)};
    if(v){v.ad=kay.ad;v.plan=kay.plan;v.bitis=kay.bitis;v.onay=kay.onay}else UYELER.push(kay);
    uyeYaz('onay '+u.ad+' ('+plan+')');
   }).catch(function(){UYELER=[{kod:u.kod,ad:u.ad,eh:u.eh,plan:plan,bitis:bitis}];uyeYaz('ilk-onay')});
@@ -1113,6 +1113,30 @@ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/vip_
 .then(function(d){if($('vcfgM3u'))$('vcfgM3u').value=d.m3u_url||'';if($('vcfgEpg'))$('vcfgEpg').value=d.epg_url||'';if($('vcfgDuy'))$('vcfgDuy').value=d.duyuru||''})
 .catch(function(){});
 try{uyeOku();istekOku()}catch(e){}
+/* ---- 92: İSTEK-LİNKİ-KATCHER: üye-linkini-sen-açınca-otomatik-panele-düşer ---- */
+(function(){
+ try{
+  var h=location.hash||'';
+  if(h.indexOf('#vipistek')!==0)return;
+  var p={},par=h.slice(1).split('&');
+  for(var i=1;i<par.length;i++){var kv=par[i].split('=');p[kv[0]]=decodeURIComponent(kv[1]||'')}
+  if(!p.eh)return;
+  var kay={ad:p.ad||'Üye',eh:p.eh,kod:p.kod||'',zaman:new Date().toISOString().slice(0,19)};
+  fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/istekler.json?t='+Date.now())
+  .then(function(r){return r.json()})
+  .then(function(d){
+   var l=(d&&d.istekler)||[];
+   if(!l.some(function(x){return x.eh===kay.eh})){l.push(kay);l=l.slice(-30)}
+   ghYaz('istekler.json',JSON.stringify({istekler:l,guncelleme:new Date().toISOString().slice(0,19)}),'vip-istek-DUSTU: '+kay.ad,function(ok){
+    toast(ok?'📥 Üyelik-isteği-panele-DÜŞTÜ: '+kay.ad:'✗ yazılamadı');
+    try{istekOku()}catch(e){}
+    history.replaceState(null,'',location.pathname+location.search);
+   });
+  }).catch(function(){
+   ghYaz('istekler.json',JSON.stringify({istekler:[kay]}),'vip-istek-DUSTU-ilk',function(){try{istekOku()}catch(e){}});
+  });
+ }catch(e){}
+})();
 
 
 function sunucuCiz(k){
