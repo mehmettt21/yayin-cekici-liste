@@ -776,6 +776,7 @@ def digi_tur(url):
     import digi_fetcher
     print("🔑 DIGI girişli-tur başlıyor…", flush=True)
     sonuc = None
+    t0 = time.time()
     try:
         sonuc = digi_fetcher.cek(uu, pp, log=_log_pref("digi"))  # hizli-istek;
         # mp-köprüsü-gereksiz (dönüş-değeri-direkt: liste ya da hata-metni)
@@ -791,8 +792,8 @@ def digi_tur(url):
             ciktilari_yaz(tr_ent, tum_ent)
             cikti_tazele(tr_ent)
         _istek_sonuc_ekle({"url": url, "sonuc": "+%d kanal (girişli)" % len(eklenen)})
-        print("✔ digi girişli tamam —", len(eklenen), "yayın / %.0f sn" % sure,
-              flush=True)
+        print("✔ digi girişli tamam —", len(eklenen), "yayın / %.0f sn"
+              % (time.time() - t0), flush=True)
     else:
         _istek_sonuc_ekle({"url": url, "sonuc": "giriş/yayın-başarısız",
                            "neden": str(sonuc)[:220] or "çekim-başarısız"})
