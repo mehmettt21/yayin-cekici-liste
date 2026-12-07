@@ -26,7 +26,7 @@ def _m3u_metin(t, out):
             out.append({"name": (ad or "digitaliptvx-%02d" % (len(out) + 1)),
                         "group": ("digitaliptvx | " + grp) if grp
                         else "digitaliptvx | Canlı",
-                        "tvg": logo or "", "url": satir})
+                        "tvg": "", "logo": logo or "", "url": satir})
             ad = grp = logo = None
 
 
@@ -46,7 +46,8 @@ def _json_gez(obj, out):
                     break
             out.append({"name": str(ad)[:80] if ad else
                         "digitaliptvx-%02d" % (len(out) + 1),
-                        "group": "digitaliptvx | Canlı", "tvg": "", "url": u})
+                        "group": "digitaliptvx | Canlı", "tvg": "",
+                        "logo": "", "url": u})
         for v in obj.values():
             _json_gez(v, out)
     elif isinstance(obj, list):
@@ -91,7 +92,8 @@ def cek(u, p, log=print):
         gor.add(url)
         out.append({"name": (str(ad)[:80] if ad else
                              "digitaliptvx-%02d" % (len(out) + 1)),
-                    "group": "digitaliptvx | Canlı", "tvg": "", "url": url})
+                    "group": "digitaliptvx | Canlı", "tvg": "",
+                    "logo": "", "url": url})
 
     html = s.get("https://digitaliptvx.com/izle", timeout=25).text
     log("authlu /izle: %d B" % len(html))
