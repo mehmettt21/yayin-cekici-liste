@@ -47,7 +47,9 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
 .sk{height:110px;border-radius:var(--rad);background:linear-gradient(100deg,var(--kart2) 40%,var(--kart) 50%,var(--kart2) 60%);background-size:200% 100%;animation:sk 1.1s infinite linear}
 @keyframes sk{from{background-position:180% 0}to{background-position:-80% 0}}
 #ply{position:fixed;inset:0;background:#000;z-index:99;display:none}
-#ply video{width:100%;height:100%;background:#000;max-height:100dvh}
+.ptrans{display:flex;gap:5px;align-items:center;padding:6px 8px;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(0,0,0,.28)}
+.ptrans .btn2{padding:6px 9px;font-size:.78rem}
+#ply video{width:100%;height:100%;background:#000;max-height:100dvh;transition:object-fit .15s}
 .pbar{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:8px;z-index:2;flex-wrap:wrap}
 .pmsg{position:absolute;bottom:18px;left:12px;right:12px;color:#fff;text-align:center;font-size:.85rem;z-index:2}
 .teater #video{object-fit:cover}
@@ -91,6 +93,11 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
  <div class="ara"><input id="pinG" type="password" maxlength="4" placeholder="0000" style="width:110px"><button class="btn btn2" id="pinK">Kaydet</button><button class="btn btn2" id="pinS">Kaldır</button></div>
  <h2 style="margin:14px 0 8px;font-size:.9rem">🌐 KİŞİSEL-RELAY</h2>
  <div class="ara"><input id="relayG" placeholder="https://…workers.dev" style="flex:1"><button class="btn btn2" id="relayK">Kaydet</button></div>
+ <h2 style="margin:14px 0 8px;font-size:.9rem">📺 OYNATICI-EKRANI</h2><div class="cips" id="ekCips"></div>
+ <h2 style="margin:14px 0 8px;font-size:.9rem">⚙️ DAVRANIŞ</h2>
+ <div class="ara"><label style="flex:1"><input type="checkbox" id="yOto"> Kanal-açılınca-YATAY-otomatik-aç</label></div>
+ <div class="ara"><label style="flex:1"><input type="checkbox" id="oRetry"> Yayın-donunca-kendiliğinden-yenile</label></div>
+ <p class="bilgi">Oynatıcıda: ◀-Geri · ⏸/⏹ · ⏪⏩10sn · 🔊 · hız (0.5x-2x, filmde) · sarma-çubuğu · ▦-ekran-modu · 🖥-yatay · ⛶-tam-ekran · PiP. Donanım-GERİ-tuşu-playerı-kapatır.</p>
  <h2 style="margin:14px 0 8px;font-size:.9rem">👤 ÜYELİK</h2>
  <p class="bilgi">E-posta: <b id="uyMail">—</b> · Kod: <b id="uyKod">—</b> · Plan: <b id="uyPlan">—</b> · Kalan: <b id="uyKalan">—</b></p>
  <button class="btn btn2" id="cikis">🚪 Çıkış</button>
@@ -98,9 +105,16 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
 </div></section>
 </div>
 <div id="ply"><div class="pbar">
- <button class="btn btn2" id="pKapat">✕</button><button class="btn btn2" id="pDene">↻</button>
+ <button class="btn btn2" id="pKapat">◀ Geri</button><button class="btn btn2" id="pDene">↻</button>
  <button class="btn btn2" id="pPip">⧉ PiP</button><button class="btn btn2" id="pTeater">▢ Theater</button>
+ <button class="btn btn2" id="pEkran">▦ Sığdır</button><button class="btn btn2" id="pYatay">🖥 Yatay</button><button class="btn btn2" id="pFull">⛶ Tam-ekran</button>
+ <select id="pHz" style="display:none"><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x</option></select>
  <select id="pKal" style="display:none"></select><select id="pSes" style="display:none"></select><select id="pAlty" style="display:none"></select>
+</div>
+<div class="ptrans">
+ <button class="btn btn2" id="pGeri10">⏪10</button><button class="btn btn2" id="pPlay">⏸</button><button class="btn btn2" id="pStop">⏹</button><button class="btn btn2" id="pIleri10">⏩10</button><button class="btn btn2" id="pSesB">🔊</button>
+ <input id="pSeek" type="range" min="0" max="100" value="0" step="0.1" style="flex:1;min-width:120px;display:none">
+ <span id="pZaman" class="bilgi" style="min-width:70px;display:none"></span>
 </div><video id="video" controls playsinline autoplay></video><div class="pmsg" id="pMsg" style="display:none"></div></div>
 <script src="hls.min.js"></script><script src="mpegts.min.js"></script><script src="dash.min.js"></script>
 <script>
@@ -258,10 +272,19 @@ function gridDoldur(gid,liste,dahaId){
  Array.prototype.forEach.call(g.querySelectorAll('.kartk'),function(c){c.onclick=function(){oynat(decodeURIComponent(c.dataset.u),c.dataset.a)}});
 }
 function filtrele(liste,araId){var a=($(araId).value||'').toLocaleLowerCase('tr'),out=[];for(var i=0;i<liste.length;i++){var k=liste[i];if(TS[TAB]&&(String(k.grup||'').split(' | ')[1]||'').trim()!==TS[TAB])continue;if(a&&(k.ad||'').toLocaleLowerCase('tr').indexOf(a)<0)continue;out.push(k)}return out}
+var KAT='',KATLAR=[['','🎬 Tümü'],['spor','⚽ Spor'],['sinema','🍿 Sinema'],['belgesel','🌍 Belgesel'],['diger','📰 Diğer']];
+function katK(k){var s=(String(k.ad||'')+' '+String(k.grup||'')).toLocaleLowerCase('tr');
+ if(/spor|bein ?sp|beşiktaş|fenerbah|galatasaray|trabzon|s ?sport|trendyol|süper ?lig|eurosport|smart ?spor|tivibu|dazn|nba|ufc|arena sport|tabii sp/.test(s))return 'spor';
+ if(/sinema|cinema|movie|vizyon|aksiyon|korku|komedi|macera|film /.test(s))return 'sinema';
+ if(/belgesel|nat ?geo|discovery|history|animal|earth|docu|iz tv|trt belgesel/.test(s))return 'belgesel';
+ return 'diger'}
+(function(){var g=document.createElement('div');g.className='cips';g.id='katCips';g.style.margin='0 0 6px';var r=$('chCanli');if(r&&r.parentNode)r.parentNode.insertBefore(g,r)})();
 function cizTab(){
  var cfg={canli:[CAN,'gCanli','araCanli','chCanli','dCanli'],film:[FIL,'gFilm','araFilm','chFilm','dFilm'],dizi:[DIZ,'gDizi','araDizi','chDizi','dDizi']}[TAB];
  if(!cfg)return;
  var liste=filtrele(cfg[0],cfg[2]);
+ if(TAB==='canli'){try{chipsCiz($('katCips'),KATLAR,KAT,function(x){KAT=x;cizTab()})}catch(e){}
+  if(KAT)liste=liste.filter(function(k){return katK(k)===KAT})}
  if(GRUP_FAV)liste=liste.filter(function(k){return FAV[k.url]});
  var say={},ilk=[['','Tümü ('+liste.length+')']];
  liste.forEach(function(k){var t=(String(k.grup||'').split(' | ')[1]||'').trim();if(t)say[t]=(say[t]||0)+1});
@@ -300,8 +323,18 @@ function heroKur(){
 /* ---- ÇOKLU-FORMAT PLAYER + PiP + kalite + altyazı + teater + kısayol ---- */
 var hls=null,mp=null,dp=null,SU='',SA='';
 function plyDur(){try{if(hls){hls.destroy();hls=null}if(mp){mp.pause();mp.unload();mp.detachMediaElement();mp.destroy();mp=null}if(dp){dp.reset();dp=null}var v=$('video');v.pause();v.removeAttribute('src');v.load()}catch(e){}}
+var EKMODS=[['contain','▦ Sığdır'],['cover','📺 Doldur'],['fill','📏 Gerçek']],EK=0,YATAY=0,ORETRY=1;
+try{EK=+(localStorage.getItem('vip_ekmod')||0);YATAY=(localStorage.getItem('vip_yatay')||'0')==='1';ORETRY=(localStorage.getItem('vip_oretry')||'1')==='1'}catch(e){}
+function ekUygula(){var m=EKMODS[EK]||EKMODS[0];try{$('video').style.objectFit=m[0];$('pEkran').textContent=m[1]}catch(e){}try{localStorage.setItem('vip_ekmod',EK)}catch(e){}}
+function yatayKilit(ac){try{if(ac){if(document.documentElement.requestFullscreen&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(function(){});if(screen.orientation&&screen.orientation.lock)screen.orientation.lock('landscape').then(function(){$('pYatay').textContent='🖥 Yatay ✓'}).catch(function(){});$('pYatay').textContent='🖥 Yatay ✓'}else{try{screen.orientation.unlock()}catch(e){};if(document.fullscreenElement)document.exitFullscreen();$('pYatay').textContent='🖥 Yatay'}}catch(e){}}
+function autoDene(){ /* donma/hata→kendiliğinden-↻ (ayar-kapalıysa-hayır) */
+ try{if(ORETRY&&(window._RT||0)<2){window._RT=(window._RT||0)+1;setTimeout(function(){try{oynat(SU,SA)}catch(e){}},2200)}}catch(e){}}
 function oynat(u,ad){
  SU=u;SA=ad||'';$('ply').style.display='block';$('pMsg').style.display='none';plyDur();
+ try{window._RT=0}catch(e){}
+ try{history.pushState({mpP:1},'')}catch(e){}
+ EK=+(localStorage.getItem('vip_ekmod')||0);ekUygula();
+ if(YATAY)yatayKilit(1);
  var v=$('video'),uL=String(u);
  try{GEC=[{ad:ad||uL,url:uL}].concat(GEC.filter(function(x){return x.url!==uL})).slice(0,24);localStorage.setItem('vip_gec',JSON.stringify(GEC))}catch(e){}
  var H=window.Hls,M=window.mpegts,D=window.dashjs,kal=$('pKal'),ses=$('pSes'),alt=$('pAlty');
@@ -320,15 +353,38 @@ function oynat(u,ad){
     var ao='<option value="-1">—</option>';hls.subtitleTracks.forEach(function(a,i){ao+='<option value="'+i+'">'+(a.name||a.lang||i)+'</option>'});alt.innerHTML=ao;
     alt.onchange=function(){hls.subtitleTrack=+alt.value}}
    v.play().catch(function(){})});
-  hls.on(H.Events.ERROR,function(ev,d){if(d.fatal)mesaj('⚠ HLS ('+d.type+') — ↻ / relay')});
+  hls.on(H.Events.ERROR,function(ev,d){if(d.fatal){mesaj('⚠ HLS ('+d.type+') — kendiliğinden-yeniliyor…');autoDene()}});
  }else if(/\.(ts|flv)(\?|$)/i.test(uL)&&M&&M.isSupported()){
   mp=M.createPlayer({type:/\.flv/i.test(uL)?'flv':'mpegts',isLive:true,url:relayUrl(uL)},{liveBufferLatencyChasing:true});
   mp.attachMediaElement(v);mp.load();mp.play();
-  mp.on(M.Events.ERROR,function(){mesaj('⚠ TS/FLV-akış — ↻ / relay')});
- }else if(/\.mpd(\?|$)/i.test(uL)&&D){dp=D.MediaPlayer().create();dp.initialize(v,relayUrl(uL),true);dp.on('error',function(){mesaj('⚠ DASH — ↻ / relay')});
- }else{v.src=relayUrl(uL);v.play().catch(function(){mesaj('⚠ Native-açılamadı — relay')})}
+  mp.on(M.Events.ERROR,function(){mesaj('⚠ TS/FLV — kendiliğinden-yeniliyor…');autoDene()});
+ }else if(/\.mpd(\?|$)/i.test(uL)&&D){dp=D.MediaPlayer().create();dp.initialize(v,relayUrl(uL),true);dp.on('error',function(){mesaj('⚠ DASH — kendiliğinden-yeniliyor…');autoDene()});
+ }else{v.src=relayUrl(uL);v.play().catch(function(){mesaj('⚠ Native — kendiliğinden-yeniliyor…');autoDene()})}
 }
-$('pKapat').onclick=function(){plyDur();$('ply').style.display='none'};
+$('pKapat').onclick=function(){plyDur();$('ply').style.display='none';try{if(history.state&&history.state.mpP)history.back()}catch(e){}};
+window.addEventListener('popstate',function(){ /* donanım-geri → player-kapanır */
+ try{if($('ply').style.display==='block'){plyDur();$('ply').style.display='none'}}catch(e){}
+});
+$('pEkran').onclick=function(){EK=(EK+1)%EKMODS.length;ekUygula()};
+$('pYatay').onclick=function(){YATAY=!YATAY;try{localStorage.setItem('vip_yatay',YATAY?'1':'0')}catch(e){}yatayKilit(YATAY)};
+$('pFull').onclick=function(){try{if(document.fullscreenElement)document.exitFullscreen();else $('ply').requestFullscreen&&$('ply').requestFullscreen()}catch(e){}};
+$('pPlay').onclick=function(){var v=$('video');try{v.paused?v.play():v.pause()}catch(e){}};
+$('pStop').onclick=function(){try{plyDur()}catch(e){}$('pPlay').textContent='▶';mesaj('⏹ Durduruldu — ↻-devam')};
+$('pGeri10').onclick=function(){var v=$('video');if(isFinite(v.duration)&&v.duration>0)v.currentTime=Math.max(0,v.currentTime-10);else mesaj('⚠ Canlı-akışta-geri-sarma-yok')};
+$('pIleri10').onclick=function(){var v=$('video');if(isFinite(v.duration)&&v.duration>0)v.currentTime=Math.min(v.duration-1,v.currentTime+10);else mesaj('⚠ Canlı-akışta-ileri-sarma-yok')};
+$('pSesB').onclick=function(){var v=$('video');v.muted=!v.muted};
+$('pHz').onchange=function(){try{$('video').playbackRate=+$('pHz').value}catch(e){}};
+$('pSeek').oninput=function(){var v=$('video');if(isFinite(v.duration)&&v.duration>0)v.currentTime=v.duration*(+$('pSeek').value)/100};
+(function(){var v=$('video');
+ function fmt(s){s=Math.max(0,s|0);return (s/60|0)+':'+('0'+(s%60)).slice(-2)}
+ v.addEventListener('playing',function(){try{window._RT=0}catch(e){}});
+ v.addEventListener('play',function(){$('pPlay').textContent='⏸'});
+ v.addEventListener('pause',function(){$('pPlay').textContent='▶'});
+ v.addEventListener('volumechange',function(){$('pSesB').textContent=v.muted?'🔇':'🔊'});
+ v.addEventListener('timeupdate',function(){
+  if(isFinite(v.duration)&&v.duration>0){$('pSeek').style.display='block';$('pZaman').style.display='inline-block';$('pSeek').value=v.currentTime/v.duration*100;$('pZaman').textContent=fmt(v.currentTime)+' / '+fmt(v.duration);$('pHz').style.display='inline-block'}
+  else{$('pSeek').style.display='none';$('pZaman').style.display='none';$('pHz').style.display='none'}});
+})();
 $('pDene').onclick=function(){oynat(SU,SA)};
 $('pPip').onclick=function(){var v=$('video');if(document.pictureInPictureElement)document.exitPictureInPicture();else if(v.requestPictureInPicture)v.requestPictureInPicture().catch(function(){mesaj('⚠ PiP-yok')});else mesaj('⚠ PiP-desteklenmiyor')};
 $('pTeater').onclick=function(){$('ply').classList.toggle('teater')};
@@ -358,6 +414,8 @@ function ayarKur(){
  chipsCiz($('temaCips'),TEMALAR.map(function(t,i){return [i,t[0]]}),ti,function(v){temaUygula(+v,fi)});
  chipsCiz($('fontCips'),FONTLAR.map(function(t,i){return [i,t[0]]}),fi,function(v){temaUygula(ti,+v)});
  chipsCiz($('gorCips'),[['grid','▦ Grid'],['liste','☰ Liste']],gm,function(v){localStorage.setItem('vip_gor',v);$('gorCips').dataset.mod=v;cizTab()});
+ chipsCiz($('ekCips'),EKMODS.map(function(m,i){return [i,m[1]]}),EK,function(vv){EK=+vv;ekUygula()});
+ try{$('yOto').checked=YATAY;$('yOto').onchange=function(){YATAY=$('yOto').checked;try{localStorage.setItem('vip_yatay',YATAY?'1':'0')}catch(e){}};$('oRetry').checked=ORETRY;$('oRetry').onchange=function(){ORETRY=$('oRetry').checked;try{localStorage.setItem('vip_oretry',ORETRY?'1':'0')}catch(e){}}}catch(e){}
  $('gorCips').dataset.mod=gm;
  chipsCiz($('dilCips'),[['tr','🇹🇷 Türkçe'],['en','🇬🇧 English']],dil,function(v){DIL=v;localStorage.setItem('vip_dil',v);dilUyg()});
  $('relayG').value=RELAY;$('relayK').onclick=function(){RELAY=($('relayG').value||'').trim();try{localStorage.setItem('vip_relay',RELAY)}catch(e){}mesaj('🌐 Relay')};
