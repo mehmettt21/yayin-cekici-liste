@@ -519,7 +519,9 @@ def m3u_oku(yol):
             g = m.group(1) if m else "Diger"
             m2 = re.search(r'tvg-id="([^"]*)"', s)
             tvg = m2.group(1) if m2 else ""
-            bek = {"name": ad, "group": g, "tvg": tvg, "url": ""}
+            m4 = re.search(r'tvg-logo="([^"]*)"', s)
+            bek = {"name": ad, "group": g, "tvg": tvg,
+                   "logo": (m4.group(1) if m4 else ""), "url": ""}
         elif s and not s.startswith("#") and bek:
             bek["url"] = s
             ent.append(bek)
@@ -530,7 +532,9 @@ def m3u_oku(yol):
 def kanal_listesi(ent):
     cik = []
     for e in ent:
-        k = {"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
+        _tv = str(e.get("tvg") or "")
+        k = {"ad": e["name"], "grup": e["group"], "tvg": _tv,
+             "logo": e.get("logo") or (_tv if _tv.startswith("http") else ""),
              "url": e["url"]}
         if e.get("embed"):
             k["embed"] = 1
@@ -788,16 +792,19 @@ def digi_tur(url):
         eklenen = [e for e in sonuc if e["url"] not in urlset]
         # Türk-portalı: turkiye_filtresi digi-gruplarını düşürebilir → CANLI
         # digi-yayınlarını TR/get.php listesine ZORLA-ekle (portal-Ölü-grubu hariç)
+        # digi-satırlarını HER TUR TAZELE: eski-digi-düş → fresh-logo'lu-ekle
+        # (portal-"Ölü Kanallar" grubu hariç; logolar + canlılık yenilenir)
         force = [e for e in sonuc if "ölü" not in e["group"].lower()]
-        tr_ent = ba.turkiye_filtresi(eski_tum + eklenen)
-        zaten = {e["url"] for e in tr_ent}
-        ekl_tr = [e for e in force if e["url"] not in zaten]
-        if eklenen or ekl_tr:
-            tr_ent = tr_ent + ekl_tr
-            tum_ent = eski_tum + eklenen
-            ciktilari_yaz(tr_ent, tum_ent)
-            cikti_tazele(tr_ent)
-        _istek_sonuc_ekle({"url": url, "sonuc": "+%d kanal (girişli)" % len(ekl_tr)})
+        tr_ent = [e for e in ba.turkiye_filtresi(eski_tum + eklenen)
+                  if "digitaliptvx | " not in (e.get("group") or "")]
+        eski_tum = [e for e in eski_tum
+                    if "digitaliptvx | " not in (e.get("group") or "")]
+        tr_ent = tr_ent + force
+        tum_ent = eski_tum + eklenen
+        ciktilari_yaz(tr_ent, tum_ent)
+        cikti_tazele(tr_ent)
+        _istek_sonuc_ekle({"url": url,
+                           "sonuc": "+%d kanal (girişli · logo-taze)" % len(force)})
         print("✔ digi girişli tamam —", len(eklenen), "yayın / %.0f sn"
               % (time.time() - t0), flush=True)
     else:
