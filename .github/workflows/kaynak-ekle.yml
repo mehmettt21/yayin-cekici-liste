@@ -43,6 +43,8 @@ jobs:
         env:
           KAYNAK_SIL: ${{ github.event.inputs.sil }}
           VOD_ZORLA: ${{ github.event.inputs.vod }}
+          DIGI_U: ${{ secrets.DIGI_U }}
+          DIGI_P: ${{ secrets.DIGI_P }}
         run: python actions_tur.py "${{ github.event.inputs.url }}"
 
       - name: Yayinla (commit + push)
