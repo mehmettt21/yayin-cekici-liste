@@ -328,17 +328,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
   <button class="btn btn2" id="digiKayit" style="width:auto;padding:0 14px">Kaydet</button>
  </div>
  <p class="bilgi">ℹ Bu-bilgiler-<b>SADECE-cihazında</b> durur (repoya-YAZILMAZ). Kaydettikten-sonra-sohbetten <b>«digi-bağla»</b>-de: bilgiler-<b>GitHub-Actions-SECRET</b>-olarak-bağlanır (repoda-hiç-görünmez) → bot-giriş-yapıp-yayınları-çeker. Hesap-yoksa: kayıt-sadece-sitenin-Telegram-botundan (yönetici-onaylı).</p>
- <div class="ayrac" style="margin:14px 0 10px"></div>
- <div class="etik" style="color:var(--vurgu);font-size:.82rem">👤 ÜYELİK ADMİN PANELİ — MEHMETPLAY TV</div>
- <p class="bilgi" style="margin-bottom:8px">Üye-appleri-<b>MP-XXXX-XXXX</b>-kodu-görür (sana-WhatsApp-iletilir) → aşağıya-yaz + plan-seç + Onayla → <b>uyeler.json</b> (CDN ~1dk) → üyenin-appi-otomatik-açılır. Paneller: 7/15/30-gün-otomatik-kapanır, ♾-sınırsız.</p>
- <div class="ara" style="margin-top:6px">
-  <input id="uyeKod" placeholder="MP-XXXX-XXXX" autocomplete="off" style="flex:1;min-width:130px">
-  <input id="uyeAd" placeholder="Üye-adı" autocomplete="off" style="flex:1;min-width:90px">
-  <select id="uyePlan" style="min-width:96px"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option></select>
-  <button class="btn" id="uyeOnay" style="width:auto;padding:0 14px">✔ Onayla</button>
- </div>
- <div id="uyeListe" style="margin-top:8px"></div>
- <button class="btn btn2" id="uyeYenile" style="margin-top:6px">↻ Liste-yenile</button>
+
 
 </div>
 
@@ -1036,54 +1026,7 @@ $('relTest').onclick=function(){
 $('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
 try{$('digiU').value=(localStorage.getItem('digiU')||'')}catch(e){}
 $('digiKayit').onclick=function(){try{localStorage.setItem('digiU',$('digiU').value.trim());localStorage.setItem('digiP',$('digiP').value)}catch(e){}toast('🔑 digitaliptvx-giriş cihaza-kaydedildi — sohbetten «digi-bağla»-de')};
-/* ---- 88: MEHMETPLAY TV ÜYELİK-ADMİN-PANELİ (tanımlar-önce, çağrı-en-son) ---- */
-var UYELER=[];
-function uyeKalan(b){if(!b||b>='9999')return '♾ SINIRSIZ';var g=Math.ceil((Date.parse(b+'T23:59:59')-Date.now())/864e5);return g>0?g+' gün':'SÜRE-BİTTİ'}
-function uyeOku(){
- fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
- .then(function(r){return r.json()})
- .then(function(d){UYELER=(d&&d.uyeler)||[];uyeListeCiz()})
- .catch(function(){var el=$('uyeListe');if(el)el.innerHTML='<p class="bilgi">⚠ uyeler.json-okunamadı — ↻-bas</p>'});
-}
-function uyeListeCiz(){
- var el=$('uyeListe');if(!el)return;
- if(!UYELER.length){el.innerHTML='<p class="bilgi">Henüz-üye-yok — ilk-kodu-onayla.</p>';return}
- var s='<div style="display:flex;flex-direction:column;gap:6px">';
- UYELER.forEach(function(u,i){
-  s+='<div style="display:flex;gap:8px;align-items:center;border:1px solid var(--cizgi);border-radius:10px;padding:8px 10px;flex-wrap:wrap"><b style="font-family:var(--fontm);color:var(--vurgu)">'+String(u.kod).replace(/</g,'&lt;')+'</b><span>'+String(u.ad||'').replace(/</g,'&lt;')+'</span><small style="color:var(--ikinci)">'+String(u.plan||'?')+' · '+uyeKalan(u.bitis)+'</small><button class="btn btn2" data-usil="'+i+'" style="width:auto;padding:4px 10px;margin-left:auto">🗑 Sil</button></div>';
- });
- s+='</div>';el.innerHTML=s;
- Array.prototype.forEach.call(el.querySelectorAll('[data-usil]'),function(b){
-  b.onclick=function(){UYELER.splice(+b.dataset.usil,1);uyeYaz('üye-silindi')};
- });
-}
-function uyeYaz(msj){
- ghYaz('uyeler.json',JSON.stringify({uyeler:UYELER,guncelleme:new Date().toISOString().slice(0,19)}),'uyelik: '+msj,function(ok){
-  toast(ok?'👤 uyeler.json-güncellendi (CDN ~1dk)':'✗ yazılamadı (token?)');
-  if(ok)uyeOku();
- });
-}
-$('uyeOnay').onclick=function(){
- var kod=($('uyeKod').value||'').trim().toUpperCase(),ad=($('uyeAd').value||'').trim(),plan=$('uyePlan').value;
- if(!/^MP-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(kod)){toast('✗ Kod-formatı: MP-XXXX-XXXX');return}
- var bitis=(plan==='sinirsiz')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
- fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
- .then(function(r){return r.json()})
- .then(function(d){
-  UYELER=(d&&d.uyeler)||[];
-  var varsa=null;UYELER.forEach(function(u){if(u.kod===kod)varsa=u});
-  var kay={kod:kod,ad:ad||'Üye',plan:plan,bitis:bitis,onay:new Date().toISOString().slice(0,19)};
-  if(varsa){varsa.ad=kay.ad;varsa.plan=kay.plan;varsa.bitis=kay.bitis;varsa.onay=kay.onay}
-  else UYELER.push(kay);
-  uyeYaz('onay '+kod+' ('+plan+')');
-  $('uyeKod').value='';$('uyeAd').value='';
- }).catch(function(){
-  UYELER=[{kod:kod,ad:ad||'Üye',plan:plan,bitis:bitis,onay:new Date().toISOString().slice(0,19)}];
-  uyeYaz('ilk-onay '+kod);
- });
-};
-$('uyeYenile').onclick=function(){uyeOku()};
-try{uyeOku()}catch(e){}
+
 
 function sunucuCiz(k){
  var sb=$('ySunucular'),sun=k.sunucular||[];
