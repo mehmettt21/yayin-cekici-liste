@@ -138,7 +138,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F357442962000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TV8,5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="4K TR: TVNET HD" tvg-name="4K TR: TVNET HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TVNET HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1738739277000000000000
@@ -2012,6 +2012,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4000315601.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 HD" tvg-name="BEIN SPORTS 5 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2737963486.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 SD (25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3391353734.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1230448192.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 FHD" tvg-name="BEIN SPORTS MAX 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 1 FHD (1080p 25fps)
@@ -2118,6 +2120,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1788503935.m3u8
 #EXTINF:-1 tvg-id="DISCOVERY ID" tvg-name="DISCOVERY ID" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BELGESEL",DISCOVERY ID
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2095404060.m3u8
+#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FHD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1842018252.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FHD (1080p 50fps)
@@ -2290,8 +2294,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2781992112.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 10 FHD" tvg-name="S SPORT PLUS 10 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 10 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1024063139.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5 (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT PLUS 5 (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1 RAW" tvg-name="TRT SPOR 1 RAW (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 RAW (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F601788690.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1 FHD" tvg-name="TRT SPOR 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 FHD (720p 25fps)
@@ -2353,6 +2355,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 #EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV (1080p 60fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",NBA TV (1080p 60fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4247542706.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV FHD (1080p 30fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2322888064.m3u8
+#EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV FHD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3887658051.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2794936913.m3u8
@@ -2368,8 +2372,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3730681078.m3u8
 #EXTINF:-1 tvg-id="GS TV" tvg-name="GS TV (2160p 60fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",GS TV (2160p 60fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4240429325.m3u8
-#EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TJK TV FHD (1080p 30fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2322888064.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4137962062.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR SMART",SPOR SMART 1 FHD (1080p 25fps)
@@ -2530,6 +2532,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771999100.m3u8
 #EXTINF:-1 tvg-id="NTV HABER HEVC" tvg-name="NTV HABER HEVC" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",NTV HABER HEVC
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1712849933.m3u8
+#EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TRABZON HABER 61 TV HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
 #EXTINF:-1 tvg-id="HISTORY HD" tvg-name="HISTORY HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",HISTORY HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4207487562.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL HEVC" tvg-name="TRT BELGESEL HEVC" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TRT BELGESEL HEVC
@@ -2538,8 +2542,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3694662475.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 3 SD" tvg-name="BEIN SPORTS 3 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS 3 SD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F206371329.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 HD" tvg-name="BEIN SPORTS MAX 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS MAX 1 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1221587067.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 5
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 6 FHD" tvg-name="S SPORT PLUS 6 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 6 FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4049147693.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 8 FHD" tvg-name="S SPORT PLUS 8 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 8 FHD
@@ -2570,8 +2574,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1208369995.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FEED" tvg-name="EXXEN SPOR 1 FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1 FEED
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1091403912.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2 UHD" tvg-name="EXXEN SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 2 UHD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3673037054.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 4
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2162609211.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 5
@@ -2594,24 +2598,20 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1423845809.m3u8
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",HT SPOR
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1395842438.m3u8
-#EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TRABZON HABER 61 TV HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 HD" tvg-name="BEIN SPORTS MAX 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS MAX 1 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1221587067.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 2 UHD" tvg-name="EXXEN SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 2 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3673037054.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 1" tvg-name="SPOR SMART 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",SPOR SMART 1
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3278735965.m3u8
-#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN TV
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TIVIBU SPOR 2 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4151534486.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS 5 SD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3391353734.m3u8
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Disney Jr.
-http://31.43.191.154:8008/sunshine/STIUxk3MmY4HEqhvyllQ8IdZl2f8DB8Na-Q4h8mCk6QNEMNEMeWR65ZMnBshO1tjNnHVVutuxrDdn0vVWZT35xBT21uA2v_i_Kco3fR9Px1AHpY9z8bUcEvsZ_87_ziglUl0SUXTP1ZjSC7DV0wZIkd5eujcd5Yxy1fJQ-FKsZn34fHBlRBgWnVoyF2KvEBzdQZZkmEKb154vVQaqrtmWAgF130DrayP2pz3KZHuBWR8TjA05nZX4OK36QRPVby3/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/qr2A2Z5uoA2Za__wgwwNwrtV4PkQOyPpIkGCapWh-Cv4Zcw8wyt8h5AO7_nPSd0gn52pQGXdleaieb1qV4eD7TbWvU_6_5hjWI6OfCHjU8slf-RV3uyJ6QqXfd0TZmjpK4ikqkNO-713elVL4WtSc6XsnBFR2xWppecbvyb1VIY7giMMOsgd_9LaKV7df0JKvm2y8-JAXMGnE5Axi99v7vVOvNTu6viQxcDLbQpCLjTaLeiB2BLpovz0fZ3VEKUv/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat Explore
@@ -2625,29 +2625,31 @@ https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Woman TV
 https://embedlp.becdn.net/womantv.m3u8
 #EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",BBC Earth
-http://185.244.37.56:8008/sunshine/0SjVro2P83bG5RqOt8mie81CnXzvuo5ss5-_0jyOSMkku6f8Y2CVRAmZsBskqQ3eFx524LRKnb4OaGXidziHkPUMxNp_VZzXzgWIA_W2TpSoP7zw8whfziWRd5IfPemBGzUkXlgfAJOj0tPdSKKKJGcOd7DALmyggMYEWh83eFTVNen-q3_n8TUNECQy_gqeWOId9usgl3NBwWVxdcP-GwT5S-kpr1aLLt8BSX2A9QvRvAbIAkUsfx8NSLG_8__m/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/wYM-Hkv_GaAhkRH9sC1SHq6kUrUhwa3ae40YVtK5V9J_pcBQxpTSrhD7U7OW1hE33XAiPj5hUgOcXjey6oaZ_yTakbn8ayU7Wr4F2lDW5WOHWQjU6efRzt4M97A59q-EHkRuyZSTP4eIBh3I6IvOYZR_aoj6gUvWHVEX4iotyUtfCXCa7GkLi042QcnbBhFeD8GCCXII0BgcdF8as_U8c_2l_jK3xt4vAQbebkoISzYQbNhfNjvt5LCTUqrCigof/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Channel
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AUBKux58zWIpZsQCkG_o_6UQ1sQDSTJkAY0ryff2ojPbNU3MQ0Vpzx-xL6PaFsB_7A-MmQtvhoqrMLxU0AS9dDXUK6OMj5wOqCE1bKzu0I-9tkOBMfA-flstdgY1jMknPlLSLWASL_FW3U0hWmgJY4ARE7FZGmVEYOge3fTqpm6ueiUZpisoHPmFPhDE8meTycqfWfmGV1Rlcn5VHe7suBV1Ohcj5c8OF_nxVhjAZVNbN9sKR-quOoq9am1kpHGm/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/naNSoQVhWC4waV3UT0HwpZFERpQMdrquvz4IdX65PEoLkxT8qkeqdr-iMEBiyddBXpxD8MmEHIk147LtkrNcR0R9v4cFqxLW01AAoedywmPplt2WWMUG7w7hMd41LxvwAIleACaXA1D_u7waKIJ9FGV8wLLNRIZN6amy136RRdqZjaH6UjeDZW3mOl7rsYCM-AcWACykqCfWy00ygpVSA71tUHdSd49gFlMul0oNYAXy59Bv0VNqwH_A8tzIDeOg/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Science
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/E_Da2eP_1tJjq3yafhkt-d6Dx2BDDfenQw6N8TIe2p5H7mGnFqXV23a4HFwVg8ChZTD570MoIVZbCKGoZ-_b2oagGhEKkDzU7qP9cP7ypWzWQvRtxcPv1yDG3xM0AbqlufpCn93lbrU6XQ_yOLHGnXeMktGlM4cioigGVVXpASC07TfflSA9Bv_u3w3_IhSKnnQE-0GX_Vj1lWnvEmd3MiSDXu3lMbodZ88WP8FsWkrmv1XltH2PxX_4EvkIkgDc/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jQO1C4syiBfP5H_L3wviefsarDEtzbEJJIJJoWeRy56e5NjuUQ60eMl7KjnHnYQsy9IY6rYT-Tfs0W2_qcRJKvvZ_m0URTYRhUStZ541U0pcJp5KX8smGAgAB999_Yg4inYufcRI55rcWk4azNsTR0fGyowEanUSYQkHMRdvz7oX7PTzG_1ESZ3jA-iCdrsVOAyVDEIAPwqgYi174_ZhU1p7gYtNSIjIIY9LtlHlEO1FHBI83Q_zXWMy2rd8BuSj/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Animal Planet
-http://109.205.187.150:8008/sunshine/aAniFDDPE6StwaJBNcCEbRQqZYf3XBCCQG2IcTSQf6mdTHju03YrndaP6VmE5p4IaLkrFOhfdGNcttB3qIekI_T17RpS5EVaQPWa-kw8EFHCUuqnKF1J0EH2NipcVDaVjdh4IQ0QPzQkm9TBuYBcnak04W5vx0G1YfTCfbJwtkktVz2ZN9UubeH7ipbblT9FnUJzRdK1UhupGhRq8v5t6-6YIVkey_bH3OPhlwHbfRwfx1HCIGP4Qh7b_KvR4uF3/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/Z0x2cjMyvLh7RrfrrFtce6nGOFNn2URilUssphu_sDMR_KOOooCgfu9vpEMrVSOTrQYx-vhwnWm-CwoG5wJquMHZdtRkhKRl7hy0dP1Sp-tRvG-l5BlEKuf_NYPGcgZqdAhLysZ0b9NQhQ7Ia-0Qbju3F2tKmtZExBz-dewNizvFAwUfk5figVnux1hn4tq4WYr8hNynFxGE5WgNiKq-x0TgXIXUW-v6xvWDKfzPJa7L2p0raHnmL28Z2EjbnWP0/hls/index.m3u8
 #EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",History Channel
-http://185.244.37.56:8008/sunshine/Z4N7ItTu1ml-rT-kZhxeNRtJTdOvnqSuFBA2uy-oacfrxk_hRX3PuS6yoS7WzHxpS8UE6O_SCvaQ_GtwkP7joEMFBZeSKtV-dTPhJM61mpr-xVTLkG0xowoaMwaJSYJplAO8AxjHk_1kberhyV5qo-eP1R-EDPOmBa1oZavwvxlqiVXW_3V2IIhM5ah0Ilrgiv1b9lsrlpplPw-El8R4GNMTU0V730KqZZu5bNXx7GAI853WtRIQD1bTt4L5Jz0I/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/fZRPXAyFaPQ8zilHYDU23G1ALCH7N0kJJn4JQO7OcxgDrZbdt2a5FiQixPN0RTpQOZQfOEe9KoKXqg3ak-uXq6niWaTlo2EXBbqxI7JDHSfn48s7CuEJuD-hDse-4q8fqmbCaWn-n1nxzefyukKqauG7My7mlxZVjrVMpb5gaMauWsv5Ult760pyn3j5fBkM_3iEdgeO7ekUDEhoZg_zk6xa-kxC46AZbqp586Jb-2ab3X-LlExtt0B1Edhu0ukZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat History
-http://185.244.37.56:8008/sunshine/gTkxeFqfyyZ1GI7QRqDAkaFVqFFUlXztbqGeeobZjj6-PEw13V2mpHflbMKPMWSTQWJyIYpFE6y8wfdwN5z3mYpB12A3cqmwD11j6HtdYjJDKobIKlFUTyxWwrFE_kjG_KH3awIODCvaQfwuJjBqvHsrDopeYKn-2DwtPTcBQQvGm0WD7fdPfzmwES28sZqFST20GWSM7q4VwiVkC8EbIM_o9aWY86N61rkA-l59TS74tmYQhLtHnX7bwfTiU3tC/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/wk_lceaSUHUwb0RYAn8rNkEcnnTAae6BEktXpk0TznTdl6848HbNgCsL4O5143hd-VwH2fMkhhbSLuAWtV5pijTKLWwPG0QVVuqeMnI8CWyFUY3ILWjCPtYSRukeKg1OK1rxAvIihy5V_RAdbkt4UvUo5NU1mzXsa7Xs5WWQYF18ei-4TBPGdWsUmUGGEDavqfqdI0jFSuY7WX3xqX5O0PYtyLqGHn7CBo2hVAnp72KNZm3RD6WStZtc69o4m5y7/hls/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Love Nature
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gR0zgCTwM09izB5FMTsRYQdH4_NqCal7bE-udJt_fmquoaZxdEoiBsIQygEwSdRe9mEo_csI7X_5oWhfXOeVNhSMI-YFgfEkNnUa-i4Ux4KT-wDWNmYrDE-CyO8p5h5rHc-GQhapYXW7rNv3oF1yUOOH7eyoA6k2WubiPH5JHcFzYxkIpSWyYgDFL5mVI32hWpp_aJg0oJHPLhHq8Q1QeAFiyw6Ha6CEZvjufgAyFSGxXl8GwOLL5unymI6VBRPC/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/oYj51PMUcw6OKhXmlJcNhf-XYggIKRovfX7XWA3NhDX802pFvTdhPLK87gt9s2ByKT1eXgcSDtExxbdSX7z_L8DHysu0Ii7A1NLtXNnAgb29vq64-YefO--FMLAfBq37AQhBRF5TU62ZhEqe9ecedcccVyXzbifdoG8vX3OosVBnLJQ4xvLw41lzaVFmjcK0jn02HPq6AIzeMddv4IrUe8H5m9KhExk08x8KxwN_dBsOrRDl6uTyfh2x4WHkKE8H/hls/index.m3u8
 #EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Yaban TV
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LhcGyc--0wbogsw6wJQMWE4NHp_tqxUhtm1l1gRbyH_X_V8mDH11_s42dltCH1VmmV-DpsBo5PoL6Wr6grumD2RaleyrCINXhA0kW96hMzX1ttN7daZWx0WTSR4O24PiGJloZxspaSpy06TGAJfzPqu9Tr7Tu4musOBCpCYxSFeFs3i5qJLJqmdTuTCcmUlR17OaEKbVA7ZfBl4x_aX6cFMuRelB-YnLVi7534CxuuH9eASPdqY3ppexfdCy_iWF/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/EUYlJDcWxHU6AcHPgkvzvyDIirOAKac9ZlozxdvSjVpZQ-MaS3TzVdj_rJPLLq1erWI80RFmJy1a5DU-htEuNXh7DvSKmdEuIRXUeIsU2194ywb-2TFbpTKD6jXbZgV3oSXqLpVwTM7DnlqVoVjwXd2u4xMiZ9uVRybCwN4zh_l17oALMD-pTwmyE-TzEveZnc7r30wSarlZre7wpIYerpFi08A7QMXPEUEP9duB65yvhHPW5mNY0LH0k1XfjfLR/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN İz
-http://109.205.187.150:8008/sunshine/S7C2Pn6tlmw9bzLpnwZVo4Yqb-io8E2uuuT7bqUglM5YbKhHsCoQbSNr0KBgb4dO6W1WP3330VUH1hbLPK27zooifkANzdnETr7GtbvI4CtOCcC37RZwGQFchdroyblWsRJ-XZENUgow6GcmNfz-gZvliY6KK1CWuVwKvEUd6e_SibTR8jGqHHWkO0nFMTYJlh7AyckgybcOoKMqSemwsNvKp-1O31FzYwm-ad7_qVy6rj3UGKDCJyexZKyX--3t/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/zp9lvjXgr5tORmr7BM3UK4l178BDlK92SgK4c5y1Mfz7lOi0PwrXqmHL1SdU3WL4soScAe5JzolHr9kmUchOOeC52hwI6aF5rbQ33otTYL9QpdUbsJB8vBeIAiaYBFGwmAyU57pI_3Yh_G4Znp5_c8mmx78kItm1V00bGu_a4lSwklaTwyjfdIMJgQjEAQ0_OnfOfn5_C0bOJkb1sr84mGc-NzdjKUukLFtDytO_iqZaMJDXJRRAfbJItSPCmTnS/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN Gurme
-http://31.43.191.154:8008/sunshine/zoaJ6lmIK6eahDhppyF8SM714NcxFnOZxmxB1r5BW9WruwUTSQcrp2-OOQTONDVKQ8cSvvIVsf6m9gvuUW2RRaiNRR7XCcxMvR7InZkqmLhVjFYS4sFATbdvDUw6Gc-ftuMEhZJUHO4g72eu6My_MtnuSe_bDGpXoAP-nqut1z_wScREI-r5vFE1DJDlLdoeGQTdYkFkZn_4NBsdZsOzJmD5SMqfNFLr6UgsDlbY8b3qQdMKJ-aHhWWrtdbzjfgg/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/Tj0GXd9GuMAW_b3t_qfrW7CQ6-wyEGTwlK1QtXvn_gbwFDCXFPIBcg_554tCW0wWQW3DCWZqAqPZRL3xqQjwNq4LfFLVCBsb0dt6qYy-DIa1rl95LRGk3KzlI-Jwrb2E3evHL0JGRiTpcEGqCHmtcxKqJ5wxET9w5i53x_kOlV2QQkaWG7PVwHbdc67se002Qa_AgCSAVnxj2mJItp2Rfq3ij1MJ7Xq_HR949BlAo0ouaRayV_9R82v3egtiHa00/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9TNtYAYzQnusJO2UCFaNyxK32R2TFUTePkVfZ0dKlXhk-3BWI2H2tgo8uul1SFCxK0Xt14NrUtOEnluhCUXGLMFGOeWuKLDAvpYhmdOyqAHiiPpMFNqaE2vuKqKkN5et2DonkEPY3obGs9HODPD6HLRK4qskll0bSDYRBK0hic4pHVKK2qJW_iJGMjm7-Ww26Bqc-qnmtNyfmfwwVpREERrgPKStYQtQ8edtySxk8hce3BEvQqILPptj_VY2bq3d/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jR_5bgHh-OGPL1WWGaaqIVKJ2lUFc9lAAQ0Jlp_U3wzZ3nFQBj_O3cZtwT7Yc6sClga8_K26IF1pPasTHYvlP9itTb7A4iOoxuv5I2h_mp4zEaIQbmJc1bhiS7_dHqsYcc1I06ApOmWX8JgEmfiugFsLI8juVNEhk9pafya9vdaU56WOn4hu-a4YQsZLS_N7qvHxze07AeLJJrgFzBZKC88P8G9Xc4irPasD7Bs52EtXLLBI6Ndi7UdePY_VnML_/hls/index.m3u8
 #EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Business",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Culture",KRT
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Entertainment",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Entertainment",Kanal 7
@@ -2705,11 +2707,11 @@ https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",TurkHaber TV
 http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",A News
-https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=v6nVjlsusAdpXzhM70E99A&e=1796686028
+https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=EKa3NILpg7MUAkXM0GmEQQ&e=1796700738
 #EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Kanal B
 https://tv.kanalb.tr/hls/kanalb/index.m3u8
 #EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Tele 1
-http://31.43.191.154:8008/sunshine/yOF93YryAZzUBe6VzmPPOlIxpIv8eWo6qlUZj3viYt3DzWDG3ZRf4s4iA-2VfbKgj-lTsVROp2jjxDHysEvVM2R5XZ2yP9BrRZOTM6-HJyjZNYvmPSFOYOWZSRDjGjeekUVzRwQnzJCWWe0zzmbO_esdC1LOMYQcNTmusALp973-WiEIFqyF34e12RZgXG1KlHxUrEYlC4botjAN1HhxOJe_B7qbP90iQ_pTYMRKRwCGIeJ9ZaOkakKlZhm4flUm/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/KzkGIOuO0QQKMzJFM6batfWtIrh6t-F3PxE8m9gfjnYGaMrh3AKV1YP1htKGgRmiuuGHVXv0N0mVZ7M7dS8SL0tMP3IW5rLBQ2Y8mmLDEqCRd2-bFD4EYxQPNNYIT75CLGQJV4aO_zw7SkHRbWTpTQDroinaM-1dpqZ9gSX5ZgmC2lQLnNkJjAGtdqQ6gfGvoJUpcPM8MYJx_LCqt2V1PR-ecZ7B1wmemSS0L4inTZ0RjWATPlfEHonOc662J8Le/hls/index.m3u8
 #EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Kral Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power TV
@@ -2743,7 +2745,7 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Trace Urban
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",MTV Live
-http://31.43.191.154:8008/sunshine/t4jyKbbr1Iply5AeW20Up2KIifCsJq4JzZziHTvnNPV8RRfPsoQ6dbV--BexGuaVi-vgCMiQTn9ik3VoFo6Mgeqp9WQ6MVgzBA65Ilzydcgky-rJdpGW2BdN7WX6tU3AKnlLvYnMg6X0mBVwnYSK4dpPtIV3ulkYBL5Lgh-9l5ECn_hD_HYWa1HB26efHqfz0EM5fbmuw7C2_ZVwmf8yBU52YxUlPU8Db-ZuNQNnR0L_68bdrF4sHMvgav7EUDgh/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/RKjggaqMs3ll-AKP8PAzD8cUTF6HNyzVAJAkX6r3N1CK-VY2dfAy0vT0XNoC6Tniop85QVNCFjZMUmUOn8gmNMCAVqsrHncZHaJPoC5wPuwTXtV5x72uvxlGhAMeBeobS0dh_UW3WtzRDA2TKpmRH4lw2OQtlUrwm8LfnDUbi428hWMmfcMb1TTo-34zUe2oFWWV2SxGQgnd4RGHLa1Ij4oqBzMrZdUvZpMdF8o1an56jv86yoIFOcH-KUkkdq0w/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor Yildiz
@@ -2763,43 +2765,43 @@ http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 #EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Trace Sport Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 1
-http://31.43.191.154:8008/sunshine/cIg6X7NIfZ5jxklq30J8S4Yw0DZSeBIRJC3_1AOC9Dc_yvRykWfRM2d9sxW6VNy28rO3n4aPFylFJr3n_og9MaD0Yn3DawsOKWCl0It5KCGLnvxyilIJz7ygMmq_OEAnTlGtrxazuJPVdGV3rYQ2C0DVDwmRrxu0O8SiY4FJvxEUSoc3V1i5pBJEKx7gdVcfxQob8N0rQn9-MGVxhGutCxG-uclRkCe_FgmU5sFAfDOfde1XgUlX_a-2da4OCwxA/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YLNLBVM6jLqK9_ECwl0w1DDhZ8N27WQLn6a3Achvd1uY0YRNcWl__5OZ8KlqsoTY8yy_g5DplGj5Ezw1lwwrcS4YejwGVxCWlOZE2UzLYMabqQSkObng_Qi1gO9hTz2ZHkB4vbAtEUk9UYHdQwftQ-xHdu2WF9c1h4LzM1ScPUk2opJLzEqT-reuuSdsY3pjPtdGi5LTMs4yVyDJXycx8g0lqDjvHf9b4KBWLs9PpKrw_koeDiN3bmU3EiDMavKl/hls/index.m3u8
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6gmVrFia3z5x2xOD582s5AzV2_RNkcXy-dKedMEOAiMxlvILTSt-UtJ4vE7chvOrH2gOZR9VCWMDIzs16fam-bpkzgu89IS9ZsULvoN4Kf79qpzP-IyD-hqjsePezl4hZ3TgUOBCQKP-GxodH_wipRFbNAfFWQSzwhMNJkAZ7DBIhg9Q8033FvH3Z-XHaYN7whHTxNZepElbi2Iim_rIpnT1jY86Om0z1isEiHnqH_uxtQB8fWdfqdor0w970Gpb/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/3ile7a1vMzRa4IeMx_FTIGckZntR7czJC-a3AKuVR1zhKzC_dvcFvATVX3r5JfFhvUsQjGfoAnhwMzYY5pz8CtKTNRhqdH-XYmXmX5iFVqObbG3V4QzCSoGCVqP8AlYDZII378oGN1eDGDFF-n0TqJ-Oy-EdlGiggW9dSrN6QP2oQGUkM9_ZVQH5uIN7_2Wvwzet7Mk8evrcvYK5XBb9Fi3Pli6hsM1qEixrWKF_NdYOr8Wkn0qdaQNNhRqc5WoS/hls/index.m3u8
 #EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",İdman TV
-http://31.43.191.154:8008/sunshine/gnvxosQCJ-nMbsBk6XeDZGnAHHqBE2Gv-sdwpuFrUasZj1QaUw84AF-qSZw6bEj8fzUf06JO_659z0fsnb15Z_Vyb8lPkRh0u685xqlsN7NnBYAps5Ith-kE-nRVgmRI4lSh5I9Jj9-4PblzwkW1fcr7uvYVyQzkDLjDjqXrgHBuV7rpVy92dPUc1-CGgvy17GFq5w11e8pvYzgujCQy7N8W_MwY_7KSj4EUg8VwkEaJQ0NZAddPvLPE5R6Kl9KF/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/AbzfXx2V5bPcf9SHX-c9JTDS3ZSnrqBxrffMTb0VKpQs27dbhfK-Esb3mduii9S8-Y34QcqzYsamHeweazerpbhBmqZU8tRtK2YFnHRRTDP3dJoMw1uuC_u3CpViZHFyGt0Bk3qp7GFdMDLDswtF0_ePxRnHxfrHbNUrcNcdM3uH70WJXc8wjE9iUC2GYcNmm4qW4fbj0LT-91IswatZBEiOB27YDlOtSpSCY_wDn3WuVhWnlZ4rjk8KX9LKy8oZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 1
-http://109.205.187.150:8008/sunshine/JVeIppDnTvytKIE-g59XwCj79KTiE58dTq2YpVfRWLVL1tqVWxF5EO5LIK1jY43X7AaIWYDFPUqunjyQN16ZVnQjaqjZa_NZKHNXWivl2o3TcPJlXAalTlfOOwehh6z1aOBx6_8DAmOol_hDFbQ_0AyoRocX3U1O1dfGVpd7MKvk8W7dbS_GhUL0qBnvv2JNpuENj9N6oVQ4WQkEFgmB8uq98epgdQFRLNDBEJF_oMfKW6v8aq5dMTUxZxhxZq1Q/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/ixxM6H7F1FLv2BgSxYthxDX2XL-h3cSPg2VC-YyaubrUnR7JCpIctyGnoN3CFmG9sT8G186M4Na1gOGLDGDh5r3s9WZSc6lmnVF2OkIXkESOFtQiw7UTSLBOtrQ8a0Q0MyurDPMQpQTR29ogSssIvWXGtK5LDcgw1ow44QLF1upDy0OwTwf3AkIz8jcuZiZNC106BtCum9_YmEW5DDhrsYchr8eoMQ4z_bKqH7Gk3hfdFk701b-NOaJ88YXJTY3r/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Y0t2g0IrXiWQU_z73W8FfbUgYP3f9t5KoQYadLcurIimSBHS_SSV5BugYgu8Sbxq-4eqmG4BnDrivpqcy8kY4-g4eDQOft6HgI8mq4KElMweeKS182dMXhwgZ7sAdrpH1RxwhpDYV9eWfvg1LQXYDy_6F8DV8J5yM2nmXQJRL0YOoodgFFHRTbP01gVkvqYnNHxAHKmdjftNc_2DHqpjfH6ChcNkNydHDqBcD3wDer_fCcIjLAbNmn9DpfbIf0L5/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/Ou-60rJoOF_dv2R2fvlf_CQu7eGNPI4WSrMAfJ-PVYsU9xrADuJ6SLc0RmtYsk9wj38AglTGVcQnZ6mowMjJiJEZleFNQX7iZQOCKpavFOhe0zEvQsOrEphBaf443hoQw0IZ6Y1x2sqnbZ-QCLd7VsmGEAw9MecMJNFvjfytd3JOxliLYOqwLF1Tb41t6GO4yX8bN-sEqgoEGPWAJXkjJwWN3jVgcMb6tJ4ASTtSAWdPKQHSpI2mI9mObGvI4WXv/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 3
-http://31.43.191.154:8008/sunshine/FkeCGAl0Pz3rdj3ekMGO12uAkcY48ygXvXBCk0TRKaX6Hm9OWM1lUfIoNujwCro1zY1Dm3AIIGKUR9YW8b3BhCsA4fGv3YJCcyrZd1ZlJczHa9BrGojLr0kEB7bvYyybOou4EQVPgkADvaB6o0Sm3aWXJvKpPYBSPWDlBv5-q1kM9yGrV3ZXOfbihc2QpEphmwkfEkHdvq3fOB1KDaz0yCEBxHBciNpq7LeuciU7ucz3DNeJax8OegAejktn_yxX/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3wzhKyMt_SXdcPG_q_huLvQHuHayScPC8SDQfl8bitS8VVJ9D1lxFyCZijwWMPWNIhunHEahIekbAPfNsS2MSEA3Sqio4-qs_FFajHzDoSL30HQObBCV0-ko-9_4fLerdk7sDat7n9BFDgHKoV7hSTLYbybqnZo4u46rr0Yj-Rib-MbauQTsbQ0QBWOr6ZYDzoSC1gaOcgZ1PUob1Tl-e_HA4pTDRaRAfqoIn77cMMhFffwrQUhIxoY5RJG4LM95/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 4
-http://185.244.37.56:8008/sunshine/8SZMRtycKk2EVxx3ndVw_dFek6UoT0qsD5kdlyRx4lsw4LORLi03STt1MAFTWFh13roh8aawXU-oTffipvlOR23tc1XTLAMiVsBFUv0usBC3jwzEF4tWHxip30I2Kn_ajPfWFnX_-sFaouxiMBSuw5qyVSLsJ3BiWT-2ON7NXvEC9Hmy4NUM6IAl2oMyw34aWy1ecKDtrI_AdIPFsnG9gQclU9GjY8LWPAJdg9LD6O_zAieFfybGbZCHhcU6RwCt/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/ZB_hOYuvRM3rjA-EhBMP1HR918YJLpSc5caDDlgXy52roCF7e21_AuYIva9OlgOT1pTmkeouZ1lxA4Gzumw2CDsJKEgwVLsAp4Joo72tFCAfreYhAe6AP-jKL8bEeeLXk7dxexugPRWbURIL8MY6370bvbrkqiQNvx00XH8sfsPK1VVm9gS6RTwxYiuFYc5b1ApRCglDbnFymnAjULPv4AcXxuxEOiSC_0IysqWlTErPNcGe3zrY44SkOtkHSUUQ/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 5
-http://185.244.37.56:8008/sunshine/aUHCnCa8jCXo5-DGVKTpAkG-V3URgHwT5OJ6F7bXNTc7CnHzyc91tocGXk0DYQlBupkRhwFNgDjSBmnX5ltGwLsK-R8vNgP79Ks-p9mn0dhZT_EQ6xLM9Ef1Gj-IwiSU5UrOjiz7GJOGwA8xBTSqTXIwu1bVq93Wu8lJ8fqcpZmBhJm-NEl-BfIJRRQZnGGHUl86JnHR5tWY0dXdNdjHmpxH9xmZr9MEM9MGC4Rfx7LsfTSvowBy9UnF2bKSD5iN/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/OXeZSf151BCwpQJucaDqqG3suJM-0cJLBoCoiPae-NZaLAfnJO2NgGr3b96fV4Fxp1zz_hw-g0mO2bGHSmr7YkFGyYmVox_D1RVAqmQuTvGAbgLj6wlKSBlDHoypcYWYpsvEx1VbF5zcGJ9Ywb_HuNBBldvuBAg-sl318eLrqwFHw8KR9Kmj0YPAscHT07KJTUEFmg0Mu4hfjwGzwhpOXzmwGINs0uf-0723gJi4svMjZcbuhag3dSNa4TPBBhU1/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WhwSA7zHvKGP04fDuoDguWEk3H50kHuiDIV68cg4mTT26VvhOVLMWrP4JBUfHsDkQnTzB8gdgglOefi2fenalAuapflV9-BAovUlP5iJLfhG0MHO724pp40rAQr5YpQ0iR8o2WYqwUXhihlTqWXV3YWwDY43RGma2Kl85RNREIZxdGp01lMu1AC3JjB-ZHOtXGXroc2P-5-_POQ-LJtqQUx-gMhY3IlcRcSp2YVRFEfUC7nDl2rq0ywi3jv6svNF/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/IM_xbsChkWmLcMpiPg4rj_UzRfjKAlqUk5IG5ymHdv896fvQedeaD-iNdTWKPi725GMWFNGXTCN06eh0dJ9C2UcJgOL6X7-dmXSLtN-o9XbNZbpsk-W0_399_THJmgMCYO1fRrTOKOGmTuWUZjCdsUHOhKDwli7Mxj8Nl_rnSJ7bSRMUqiU1FlyZdTmztl3OfBrPUGkXDGenbfaZ5Za-da9m8LTYoz0gmkOl2m0Y0k1EWsAb5ZzMfzvZNOn6pr1I/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 2
-http://185.244.37.56:8008/sunshine/7GUR-gtlufVbSDkb_2IDllHhwC_eG1aM4rYfc8zk93JuNqcYwxbPhBr0Kc4UHRPlbTt_9KXyl5N94KNsSVHOa88wixEoewjt-baaojYkbMt6zVn37ufBif7PWjWlY_3NUEgPxgI-c-ZDjAtclQ-Q2CK89ZLFb1-Fzu4q74w6sPv7RhuRvanJmGCzsSahZDpb6tSjrTc1e17hgQNn83t2NRBMiiUw7OopFow-2wjzq5HV1K2oD33oyDGRMK09LelA/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/bv4N4QVZRIaPBf3LRnHJ8NFZZQ8B_wSQLb7ru8o7VgCrZO4KHhqtT0Hgsf2_X3El5nwLJ-OUHTaNvIPrWhjb3RO2grY3Pib65GiKzom6-m6PMT6-jQdcJXjlFSpyBjR41OVy-s4iRIp2q_EmHY76nCzd6z6o9Iy_rhijxBiZc9pOVT4ETPq_uMzzJuhEHs9ATBwB-EAz5IjcUJj2KZ0t3erEsAfsolurGit7k9yiIYO2xm4iJrAgc2lGu3XO5gW0/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JBZCkrovspi8lnpmFQAVyUxtnCOYwVaTlGbZpxJE8ORteAteUY2fWLAA5K5Kjurspa8C041SI6_QALR5nl51UUOMdYQMV9iM6-fmc-QuyIi5bAFlR8_TxG7Z9vBn0SnwDqImxzjqYdrf35DAEghcoR8ajnXmSgepCXnUf1o41nn5x-pjq8kxDeCOz9WpB2cvA4q6Bzl_HxkIFEjouRXkvlPzZk61PjWHC-lElt3oVxTb2uI-W8J7VasvF-10oLQ7/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nijhQIwmSMolqTAm-OuziVCAdG5of3gwBmlGsjrlEDYQBW5KlVXw-AZK2rvkISs6eVaV5Q7aTAGMoOv7aqWob6d51u5ZSYIB57kxJiGNmjvTumJppmdGxOb8Ovnxjm8_7ZfUybnUHOZXeLOFXQAf02Y-IuMtG-gIH8ZGk3y7bNmZepLh1_EbbjBP3ZDxGXxIJE1xi36oOyzuJUtR7gXbWUVt6KaMjSmBMWqCTdTwR1DmtSKmCmjIXPxVO9Dv3pnA/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 2
-http://31.43.191.154:8008/sunshine/9Pu0ajrUIGovHDpwpzsxX_ijN1MOwx2mVRY7SWP0VVQCk6DBVGolHu5eD86KH7jvNiGOVVnBPWJ0qcJ-w5Y1AO2lBoTGrbberll4jUVaG-d2gFt3D-a-paZsXeEUIlKLCn8iRzr3aUoA3AJG9XA3gcBJOrkWU6fMAW1Uxga74SgdSOyL34ZoX6v_TgGHRF-wbgxhFSyDI2lJkCT9wAqKt9_QVwjZbgoGfYiMG5YsDPpZHZ1SVVfZ2_qpjycMXMA3/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/0NbkclclhnoCrM_nnbSulR61DTGW8EabOQgYfrnME7fwmxbwaO7XzOLRGlaiWT7Qkld-NqhUifK0cqpQL6WVaupF9Hve3dCCD-r8DZC6srukX2xXU5eEdqF4cLsE8WrFGrNC3qGEyEc184SGajM_KypIDWf3zqwy9YT-aC_PPzBqFUOYjMxsJlVt1bo2uzOawsaeangOBq7fzgya-cAqbHv_c7wKLpZt7LbQBHPgFxsvr5OCAkUrE6dpGQCgrg2M/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 3
-http://185.244.37.56:8008/sunshine/g3doPIU2_S-VWpmC8eXrU1_9FGzuM60qY-AkAN7ov7QRpnXr7lfBoeqVrev853oi-rx1hU0jg6ihxPTpkRv8O8i4AwuOgDgUFqxx25k4ycch6sv1s74pj6Hf9Ouex7FR95tgyiXSHZBYdB-xByK1mvuQg5giynZ1xiOI0Wvz0nA4vo1_hveTeQrCRqMzaBFMdw-219b6b2OrWLBCPO261pfnHgkaXRSidrfNOMU8SbB7EjZ8bstMvVC_W0xYg8ND/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/MmRQEfYMUzJalEGvLYiydBflD2p5naWGU3nXEl_Get6n5vfQalvWyOcfeJd65gI4yCh750IR6qqU2FCGhZnaDT44TCj7L69nqezMhWbhAWjZbAIS_1TEgmQlilsaoCeCHQQEApFxdNcnsQcV912j1Xp-C-7FPkNn0V7hPW2PTjxHgnFlJR6iihfPotbIOPJUnPiGj89SAzF2pGYbBly8CTOy4fOudIgi2cEyddGf6FOORj_FZ-bDVDkrke7gfu_d/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6RSc8QjfDNnhU-3xc7E8_Xj6irSgfWTkgLim8TOy3ZevpJDJq_RYG7pOygdmWx4QppPgYAt9Cnqi76Jk1XcTNOJHdh7aIwnYIFJilHcLv8djV42m4YATOLfnMAtElzrfx39pjjQrCAQhtenyBV5D3qHgLX6ELuPisEhzmL-VbO-51B02og8JP342KSEtwpOU8MSoee6ukPOypLJIPTSdaR7BhmrljlrVbVndSrbv5rVPo8unBXZri0zO1oWlJlGb/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TLblkiVUGQ5wTK0vhtgM6Qcg1DiaFxhNEDY2tTCrx_AYqRo82D53nWKNDwDFH9HLKZ5QIypqHJgFWxD6IoantFjD7BFqa09I5nSiXlgjK83mTkESEyWhdQ92tVNRtuIsQU1Z99z9ebjM5maJQ5r-iLf1Ph44jWV0puZ5SxCMqNScm5RPbQZnTbLXMzce-jPW06R5MD4yZGv7KIS3d8TzmPghJmlAqJWdFLuNVCWFvDO9shSPE6nftfb-V8J8_2pj/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mahV3ozh-TkTI5rd95-IDsVQvqgbnmfynANeL533bhqSyYnJ4MW5KGPbvZ6YzzFKU1km1WHgmTqTEgLuv-zYCNIfZmB2RPJsMsRDjybumJXuMoWJfmrW_yjYOY2ngcNf4BqbXRn_eV_bW6WMo8f7YM_dGO-MPTBiXWLmnIckPocRNBtsjayxrxQMV3CCmVu3Xih1gpZqE1M_5JZo0EhiIcm_VW6jYHrNyMy6Ym-UnyiC5VbiJ54tc3W_pLp9QQdU/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vXGX-ZrWQ2WOZd0JEHc-_bvTmXPa8xl2ZEX9v_njWr6rFF5ne3S_o4oQGTPqhMcBPAWRvjqW05sn_Ijto1zQLqZ3HxGFJ-IFmXk5JBoC5QqaxXJgQjVbg6aa1taSrQYvj_AUmsi9TStjKd3ZZ3-4FWvhhJUETwBepf5_GgMMmyu1OD3tjiAaDXgAd8rTO9ppB8CIAxrr5HSFIWVq-2Ceiedu7fPgYCeTvWTwYQ5ig7KAGN-XKFgbijYOrdtTC-7k/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wT3yNNPK7L6Zxm4usET2daZRtZCZ0c1ZimGCHJbPkHY_lwhvV4zKM8VYDGG0CC1cNEUaRRCZqW55P_SK6SZir5SgXlyZnXcO74544crjY2MNpEWh7JPUGVwAMsg349Pt5kCzJdAxNvcMskUN7Td8oq-fB379OiXXPGnD1z99MmvFbVXhUZPgfWU9zpKmCcs66RwtddNHT3-ZVg60xDGKi4Vg8rVY5Sg4Y2gpJby038q1Yn9oO8KXlsLfZNw0AuvI/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iT69DQ3Mk3JGlqUiY07DPTA5RWU9OWcZiiULmLNgKHG7YLR0vDImEMWpZ12ck5eyra4V3IR8dhzn5Fiae0dr87GB0QlKNSGkHtAFUhqzI7ff5Z4Zv7iEwR-jW5odVEpQPlAjrFR4GnawlEpxzUbRVWaDqNNUTIH_0czG1roI1Q2lIpLlrwKG0rK03JV3NQ4XZB1CitWdmPLeDopi4LdI6BrxjPlKzI5GcuHDQ5N_3ZkXOBJmbii5VQ_futcn_K9X/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q2q2XE1_HYrT9OM-VNyFuB-RqrlybphxOEku6WH15w1TXThuFXi-BuBQPaSk6e1nFzErt4potnRfqbo3H3AZaATrj9Daq9p3rAWRySx6UKbo29rTqC1V4H1AW6T4HRk4CV8naP8Gu4XwlQSYmu-Yq7VkOoHJqP3DouwRP6JrIrKN2CfDRN-I_dtfr0G04JThutcQpR3Xj5TF6FXiW16VOEfal5JOQluk1GAUbnlpCaWYaEnVXhECffiMZnfs4XXp/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7bEBTBXZbQr_41ji1xmVyWw2-d1P175TzGH5B4ah6c2koTMVUSyZElNZqyRFYT794aMDp_4QJlTH7E16TbLDc_nKZvvDw4OU6XP_E7BvRHqJd59Cjzc7g4T_6Jq94Z3BjQcDf0CqwZKboHIBu8WogfC83spf_GtrFplEd9KvUgiv6TNDSOX0D6snia2b2t7gge_as0UP05pQedMrvBO2CNT6e7FXDy-jJKnICwS-tab5882nDndT2FrCHkwJqIAU/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 1
-http://31.43.191.154:8008/sunshine/f0HnOjoIcujTbWJQy6nTgKStcTeA89mCK0nXJU04ZDG5vJE0gO2L0Vd-nhmkHxMf8KREOEWY2-lz7FralRbZK0lRMXTNE4GOYRmGlC0tnkrYRNHKHfx8NPVwQUWhC6cUEjxgka5Y76T74uKKL4XhQ5R7Lv9tlstueOblzReo9ZHuquaadX0my4dpZYGtcQnt6RpXWIYgENYTGuV59a-4iBuZzDfFRsA5krpJXxk1QeKbA_JcNcCxxxjDZmXpAla2/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/KahTg_lH0JUf2PZo92DRg6CWGASdIAQZKqhWXdpqj7i6EgvGZ-9pRtkae4yUIjk_9mb2x36iG2bsrOneaVLMJgYmGJtM1ancVFY7q4ZUdhiOX4_ADqETzafStJH4D4oX8lHw0URJrfqIx8-fkwJ5S7td5eaAcoyPO1NlnxdsRNRiuc0PvelPC6DbsjyI-E2rh7QJHOutPVJeUv3PcrJucfsxxwu_Hfj1xBf1UNcr0BHCzRVwVbpbx4ot_CKnXFUb/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 2
-http://31.43.191.154:8008/sunshine/MZ9hRl7qQUSKEYRJ2gqzU4-xhpYqvAZ5gLYLDTgi5KsNA3WJksjTavRGkaAaN2fQrGBc924gLZZYeXZ_yz2NPYleEfzKVSjBx80iPtNaVlPO5FiK4BM7D9HZGjwGbR4GxoDzXdmCETILxSJJ_fiNVBvWvJY8VvXCw_5TqzltjxGXY0h9KqCRSAxdf-xXg1e3kd2r1Glqp0xAnhOidFmIc4UK6HVUqK3WHXypL6coYkyz85YI4vrO8QsiX9MYWs3p/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/ZCqdpXpt3_0oYU35jYtHQg4ctahBarpfpaSjsImsYm1BHtR2YWLYdLpE2IcSdroxBarEa9jY2uiGCrjRoSHlT4qkI5GRf7Hw4_33Ib3VCdyB7i1_Ra5tItpRjhxFpRikjTjKZ6eSSBd_4GtqQaQLvPp191oM1qR2w4KqagptjhH7BT5nWIQOBUAl2tk_c9ejKJS3MxwuKLvxnIVwQa4RMlPQ3hQeFV7EALvWBbcz33JzuxcQOZzpK5G5E0jqpDDT/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV
@@ -2812,7 +2814,7 @@ https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web&ce=3
 https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
 #EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",5
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8,5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
@@ -2883,22 +2885,20 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",BabyTV Turkiye
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1v7ggfH9WGazy5KEsMx8ZM9YEAHK8kiJu10tmIwoUWkgsVzBulj7UP-kkv3phNQYkW0z2gD4VV9U8XX07BgjV7pVx8gpU15VojHL5vTzJNTAvnTfIewgK2zNwwu4yvV73Hu3jPIZFgOqbpDeZk8Yml79BBvshXh1LrF5BBlXiwaebCk9Dx3ENoxn11Sb3bdL0R_yv_TUtpD99jZ2Y0rlCk7Cq9bnq3KaiRwkPGktV3GEQbQ8Qh_62tK7GrCDfWPZ/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WZvxVUeEleyJ43BPtNg4dlp6Mhf7q_MlxLRJTb9cgKFWiQqqYHO_wlu9ivON_VQIyLvPbJJX2pkXhNi9al-fPT94PDwuqwmhJOtF6WivUWbb2caTpEHS5vj7RpuVH3qnfgSVJSNC3pCeysqW6v3Q-_ayYwUrFwVt4yYNwNnOmQv-bOGSMSaHilXqlgTXMZGAe49Agi9CfnzMHM06lqHBz8L05VbnPl953Kb4ZSAetGUd1TZ73IBKJFiQgj7l-Wqg/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Cartoonito
-http://31.43.191.154:8008/sunshine/9qhKP7_91bHweS1BCjkV45D3uxZwcwIWh8SSQ_D1jsxZR6Xgkswul6sZIZnYWCz-fXFnG2AflnYhl9lVLSyRke6jl1qWucxX7fyabAzPOpfm1v8DCMEsg5yLd3Rzxeh0I6d7fdu9PwWzyncBZ-rOrJpgZnXCyB4Rc9qOBCDKwWJ3B2cOJ6M7neoVXzo5Hix38HGbQLStE048jz80EFZI_OgMdP60y03YA85qdQzcFPBkaZXwg_t7UPBmCvVW-uu1/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/-AW-UIvt0AX8_agRx6EqNyXIKG5BENOHijW78bd9X2hL9JGcD6qSWFcCt6ZeOiu3-8Gakki4vsfaBH5j0V8pjMFSTYeHczftdSWihA7XjsVJI1INXuvXZVvFYBJL2SxT23b1BwhY6eVq9e16SB6eOFEHB9Md8mHQzMkt9du7UZb5ayJmZn-9D0fpDoi-hNp_xpo4CwNsak7bxgOFUGIvOLyk0aFn8rWFLKGxR3PS6lFUUhtEmvvBqFRDSicn89gD/hls/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Nickelodeon
-http://185.244.37.56:8008/sunshine/G9GcLgRdsotYrQ6l0zQ4Y84beSKRSlp2YsstMk51ddbE0hx_8lTIgUpizpa775BSnxmLi9W6tGO_Bt-qSLqJiPXYDmKIORBvFMSQoUXptPVvCBlaL1smkx9vH_BIpdfWecMvORCTOzazR17UB-zSyvCp8P3p55hYOOFQyCcV1999yMxiRuz7RWcM3M9V2rcX42D09PSWGhS5T88Dx8Hqsmazg2LGFrp1JjB5ZdtE8BwbyHewgP-vP_9uypRx_Xso/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/sLfPhZdR0ysqMbDO5XWPRtDqMYqKyEUvgey2-E0XKV8OjbJ35BUxIcnnhwQAMRaims1pysMYldFut1yjuw-ddjc_HRelQN-VAMCD6usNdoKCUat9tnV1wvwwGdh8z7XxV7CtUKHmEIs4NTmgR_cx683T3YSiEa2w_zgGO2NVaLVuL7HTX8RSKXql77CDbMGFDvFNQ964gp-EIsxIY0vrnjCvZPBHn6Nog4tvvD94DXHJyhQf2jt1Ph7VSCMAasLO/hls/index.m3u8
 #EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Da Vinci
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/70Ftz2RW_wbUK9MHnxbg89vRIwP67voksB-kY_GqS2kcueq1DNPMsKb6Rwl7mZ1TSOSBsQlAinJbJw5sNQF-w6cJoA3UKfnFf_hiFGW2Ejc7z9KR5ax06ElkW_DFdV0XvwjEs0YZ5xrtERAgTlepqrQukaTV74-7m1ODXULeha3-uZI5JBRIzLicZKRwrogcZjmqttErZicFsUTX3RL6LDOPSb8KuBxn2-MopMjDgWdUd0e0NZgOf07WKDbTVfi7/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_UnFayySJYF7oQTWG3W-taP2Woex8Q9ItT9NVnuPv6DMQlivyOLWQ1V46wFgekTMIsavhpISaO5JbPRwkGIT9X9Grjb_RlTjjPw4KzIMPMO4qWpmkXLlH1VTyomqxp1gk0zB6lSY6AxjXVZxmPZ8LZtx-WFqzmNIc75EwgAgtsxGTkq9XMKU2EDhl057V1E6FfhkvyYy4UH2vHcVkE7BixLnqYrqevONSEiQg9sO22rIPbNpofvjvK3fdtqmp-Qe/hls/index.m3u8
 #EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Çocuk Smart
-http://185.244.37.56:8008/sunshine/Nl1Ip8k2V_LzGYohfuO38wlrfuO4-ATMiSt5MjTVFYBSdmXaa8ATpM2kf98xOl9mTBUMm4Skh4173UdghKJX2e7ZbRzEb0au9Bp5V96wLmBHPbTlhCHr5SSvp8XWv7v7GPpDuOP3g-HSzcbZFjlFHMOhAF74bcyAZFoQxIRDAKAA7rQGjrPc9KDbLFHL-sZov7Hc9LDbG1zGyWCJ5CS77L8mTG82brK_wVU-v5Z3ldZLSN4l2fYyh_H4ZFI2C6U4/hls/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Batman Petrol Vs Keciorengucu" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Batman Petrol Vs Keciorengucu
-https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
-#EXTINF:-1 tvg-id="" tvg-name="Kayserispor Vs Bodrumspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Kayserispor Vs Bodrumspor
+http://185.244.37.56:8008/sunshine/2CebALoZyB6f-5H4hcnFfog9sRNO-qe7PjR9Lj6W_VrtWFuyqQGQH3rDU86TZYar60F-KpsbLACsYLkBPaBhx01YWlNyGSP1Uzpk8VJ4gc477-k6JXEYO0jxQkAZgGI8glCf-2qN6tPZZbyqkx-_lqaolcmnLHXBXWpcBUCNXF7KXnTGsLTaAXV8mA1H7-l2jXzGWHC7O3plGoyWwFBKtLqhUHQGaNeMbVGgvRx-mp_98q4bHbiEpNtU66_r9IcE/hls/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Mardin 1969 Spor Vs Sariyer" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Mardin 1969 Spor Vs Sariyer
 https://beyazelma78.com/api/embed?u=bgOD7AZRVZFZwDJYM0AdvWD4PK5Q0CzglVdzY6REFIWbdRnKLfgH1MkpuWV3QI6yCjDnyQxEWsF_YSJ0AEZGeSQUX7gERcx3ju0pxQpfipew-fHBiaK6eK8
 #EXTINF:-1 tvg-id="" tvg-name="Igdir Fk Vs Sivasspor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Igdir Fk Vs Sivasspor
 https://beyazelma78.com/api/embed?u=L_deNmN0Q6jNzc_lVJl4reBNpKsAV5CkBBf5pb3Gzg_0eRJrsN3wFNUvjBuqQpLDZbl51CjhV4ciy1AtzSeYtyaqlumLie9uLDYHCutYC-g
@@ -2910,8 +2910,6 @@ https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7
 https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBwWG071urQhQc_pGCSJR7fF8wY_FigP27nVE1J6IYylMuRZ3Uqlr8Gmmml8w
 #EXTINF:-1 tvg-id="" tvg-name="Marsilya Vs Nice 1796672700000" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Marsilya Vs Nice 1796672700000
 https://beyazelma78.com/api/embed?u=eK29AhfJN1smgpTkwIAxC0JJSZBrSZpU6AavNJL7GSncp2CmdeT6lO03wzOVJABUb0f8DvKBqOOwgvMq4mSTIn4twy3I-Yjj9bpnJKc4j5w
-#EXTINF:-1 tvg-id="" tvg-name="24 Erzincanspor Vs Ankaragucu" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",24 Erzincanspor Vs Ankaragucu
-https://beyazelma78.com/api/embed?u=YTNG2TRWQAA4vKKqCIl4sT7V1ZL6VQJDJpPokvTgq-5bms1bf0qdbrzg_VKhfJ6qJx6a33gyBbIqlJ932cf25jeg9rg_en4r_psStA5GQiM
 #EXTINF:-1 tvg-id="" tvg-name="Pakhtakor Vs Tractor" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Pakhtakor Vs Tractor
 https://beyazelma78.com/api/embed?u=6O5KHz5dcyiUxLJoQQPjef4uxoX7HrJxa6EIQR4BKtz8FguNkcrTlYJ023ZP9os863BGXmbht6unFwyqCyvnAlUBroW-4o89JRwEiBvQ
 #EXTINF:-1 tvg-id="" tvg-name="Viking Vs Feyenoord" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Viking Vs Feyenoord
@@ -2928,14 +2926,14 @@ https://beyazelma78.com/api/embed?u=-f0-FM3AgrV1993FRvep_PrZu4x_304rhPA3WPl4no7O
 https://beyazelma78.com/api/embed?u=f9kTCxbyyVQajPd5rKaDJ2IG92l5LtaeuLZJZ5_pNyB24y3kqUFvCQ7umIXnt1CeaTSwj3kiENfAlTT-gG5W-EsjcNvvLOtBzNdsEpQ
 #EXTINF:-1 tvg-id="" tvg-name="Aek Vs Galatasaray" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Aek Vs Galatasaray
 https://beyazelma78.com/api/embed?u=jgBLeW1nmSCDd7z20RzIvaXeQa0QOA83JA4iJH0zRNTqHxDF_jeGYmX1lKZrfySyXgQgZKOniuSHyjNij29JegNB7Q6k740xQrUsufU
-#EXTINF:-1 tvg-id="" tvg-name="Gebzespor Vs Aliaga Fk" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Gebzespor Vs Aliaga Fk
-https://beyazelma78.com/api/embed?u=ykqgf5SuwQrCYOyseezwTgeerItMABfF-gbqoRkRC2Sad2VQ8vM7XnYPi312LdbSfSIcjytrbZ3LmyUns8iZ6jwzfEKsZtxNYFHinMJgFHA
-#EXTINF:-1 tvg-id="" tvg-name="Ankara Demir Vs Serik Bld" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Ankara Demir Vs Serik Bld
-https://beyazelma78.com/api/embed?u=x94gTzBzEkNt6ViJ7A7zwjRdEAnSMmzrswR4ZHSnQVCPykmR-A_pFHCjAEgLnbhfIfG9kbN9Loq714T4_9Djdnm7KsXW5VaydY8mNu8w3tc
+#EXTINF:-1 tvg-id="" tvg-name="24 Erzincanspor Vs Ankaragucu" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",24 Erzincanspor Vs Ankaragucu
+https://beyazelma78.com/api/embed?u=YTNG2TRWQAA4vKKqCIl4sT7V1ZL6VQJDJpPokvTgq-5bms1bf0qdbrzg_VKhfJ6qJx6a33gyBbIqlJ932cf25jeg9rg_en4r_psStA5GQiM
 #EXTINF:-1 tvg-id="" tvg-name="Bein Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Bein Sports 4
 https://beyazelma78.com/api/embed?u=FTPtQHUr8jkpIAb6VYafoJZQ05qCiFMZZIxdahPpEpkhcDJlf8uzjvqsENaRk2E2bdDTSq3EG41eKvf8GlyouL0p6tVHwOU9d8HMdnSsjcg
 #EXTINF:-1 tvg-id="" tvg-name="Bein Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Bein Sports 5
 https://beyazelma78.com/api/embed?u=MxY_s2lMjKnXml-2YHVs_J7P-5S7aIfRKOIblPGCElm4Wh05p_RgvSbriCr5BBuNwTMqZxRFcNmPLGQzSpFJxRHMfi3XEFmK2FcAz3MGFP64oUGtNI7KV4bsLg
+#EXTINF:-1 tvg-id="" tvg-name="Bein Sports Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Bein Sports Max 2
+https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
 #EXTINF:-1 tvg-id="" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport 1
 https://beyazelma78.com/api/embed?u=zUHRXTCX3qheuD7vF6n2F8nNndTSzKxClZwdce2A4gK5nmyYnV6xROYgMpxImWfP39KeInR6HZdm-2vtAYBVHULbFluNmQL2PGY
 #EXTINF:-1 tvg-id="" tvg-name="S Sport2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",S Sport2
@@ -2966,8 +2964,12 @@ https://beyazelma78.com/api/embed?u=XXm1o2WdMwctsFZb0QIqq9lhf3OYmY3EtaQmfWQ3XM6R
 https://beyazelma78.com/api/embed?u=hBQ6msvqaaEyKGL_A6HuR1JmuoWt74oT2kI82SatOZVzbCcmp4y4bmZh-XyFz8GY4yEiWHqa6a95cwZTt8QgWsb7-RkJBEakTmFXsei2Fnk
 #EXTINF:-1 tvg-id="" tvg-name="Trt Turk" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Trt Turk
 https://beyazelma78.com/api/embed?u=9NaDjtCJroYK_kPW32CgJt2kkp7oW-mohX1_Xc3n-Sx8ck8AwbflyEIrUngpjBIE7hnw_Y1qhPAztDyNuEGH2YW8gp64oLMZYzIlwbxZM80
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor 2
+https://beyazelma78.com/api/embed?u=x94gTzBzEkNt6ViJ7A7zwjRdEAnSMmzrswR4ZHSnQVCPykmR-A_pFHCjAEgLnbhfIfG9kbN9Loq714T4_9Djdnm7KsXW5VaydY8mNu8w3tc
 #EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor 3
 https://beyazelma78.com/api/embed?u=HP6lGRl29RDx3cqjvpDNKDBnkp97ItO5yQybk4xrYukj2QNU0Wm9eQuERcMyMSDidvAcC33ppkZPNLj8EiLaISiH-qxmGdXfR0nuxnHiW8M
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 4" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tivibu Spor 4
+https://beyazelma78.com/api/embed?u=ykqgf5SuwQrCYOyseezwTgeerItMABfF-gbqoRkRC2Sad2VQ8vM7XnYPi312LdbSfSIcjytrbZ3LmyUns8iZ6jwzfEKsZtxNYFHinMJgFHA
 #EXTINF:-1 tvg-id="" tvg-name="Tv 100" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Tv 100
 https://beyazelma78.com/api/embed?u=ynG7hiEaBgMBX5NwNA5jBH4Xj3GIB_hIDggsnSKw5yVweS1xql5GKLxr5_T8p4IH46cFDXKkIuLp6IGhf4TTw3l-MqxxZ_pqp0aV6hMI
 #EXTINF:-1 tvg-id="" tvg-name="Ufc" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Spor & Kanal",Ufc
@@ -5440,317 +5442,317 @@ https://digitaliptvx.com/resolver/play/1453692314.m3u8
 https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4
 #EXTINF:-1 tvg-id="GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub 2" tvg-name="GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub 2" tvg-logo="" group-title="📡 Canlı Yayınlar | videos.ctfassets.net",GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub 2
 https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4
-# === 📺 DİZİLER (VOD) ===
-#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory" tvg-logo="" group-title="📺 Diziler | HD Cehennemi | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory
+# === 📺 DİZİLER ===
+#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory" tvg-logo="" group-title="Diziler | HD Cehennemi | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory
 https://www.hdfilmcehennemi.nl/dizi/wolves-up-close-with-bertie-gregory-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Bass X Machina (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/de-gaulle-liberte@2x.webp" group-title="📺 Diziler | Arşiv | Animasyon | TR Dublaj",Bass X Machina (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Bass X Machina (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/de-gaulle-liberte@2x.webp" group-title="Diziler | Arşiv | Animasyon | TR Dublaj",Bass X Machina (2026)
 https://www.hdfilmcehennemi.nl/dizi/bass-x-machina-2026/
-#EXTINF:-1 tvg-id="" tvg-name="II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-private-life@2x.webp" group-title="📺 Diziler | Arşiv | Belgesel | TR Dublaj",II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)
+#EXTINF:-1 tvg-id="" tvg-name="II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-private-life@2x.webp" group-title="Diziler | Arşiv | Belgesel | TR Dublaj",II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)
 https://www.hdfilmcehennemi.nl/dizi/world-war-ii-behind-enemy-lines-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Cupertino (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/one-last-order@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",Cupertino (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Cupertino (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/one-last-order@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Cupertino (2026)
 https://www.hdfilmcehennemi.nl/dizi/cupertino-2026/
-#EXTINF:-1 tvg-id="" tvg-name="En Büyük Benim - The Greatest (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/anaesthesia@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",En Büyük Benim - The Greatest (2026)
+#EXTINF:-1 tvg-id="" tvg-name="En Büyük Benim - The Greatest (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/anaesthesia@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",En Büyük Benim - The Greatest (2026)
 https://www.hdfilmcehennemi.nl/dizi/the-greatest-2026-6/
-#EXTINF:-1 tvg-id="" tvg-name="Gordon (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-voice-of-hind-rajab@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",Gordon (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Gordon (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-voice-of-hind-rajab@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Gordon (2026)
 https://www.hdfilmcehennemi.nl/dizi/gordon-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur - Pride and Prejudice (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-time-for-drunken-horses@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",Aşk ve Gurur - Pride and Prejudice (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur - Pride and Prejudice (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-time-for-drunken-horses@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Aşk ve Gurur - Pride and Prejudice (2026)
 https://www.hdfilmcehennemi.nl/dizi/pride-and-prejudice-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Anestezi - Znieczulenie (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/campus-drivers@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",Anestezi - Znieczulenie (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Anestezi - Znieczulenie (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/campus-drivers@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Anestezi - Znieczulenie (2026)
 https://www.hdfilmcehennemi.nl/dizi/anaesthesia-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Toos Van der Valk'ın Kaçırılması (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-slightest-touch@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",Toos Van der Valk'ın Kaçırılması (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Toos Van der Valk'ın Kaçırılması (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-slightest-touch@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Toos Van der Valk'ın Kaçırılması (2026)
 https://www.hdfilmcehennemi.nl/dizi/toos-the-van-der-valk-kidnapping-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Kampüs Şoförleri - Campus Drivers (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/possible-love@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",Kampüs Şoförleri - Campus Drivers (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Kampüs Şoförleri - Campus Drivers (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/possible-love@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Kampüs Şoförleri - Campus Drivers (2026)
 https://www.hdfilmcehennemi.nl/dizi/campus-drivers-2026-3/
-#EXTINF:-1 tvg-id="" tvg-name="The Rainmaker (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="📺 Diziler | Arşiv | Dram | TR Dublaj",The Rainmaker (2025)
+#EXTINF:-1 tvg-id="" tvg-name="The Rainmaker (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",The Rainmaker (2025)
 https://www.hdfilmcehennemi.nl/dizi/the-rainmaker-hdfc-2025-2/
-#EXTINF:-1 tvg-id="" tvg-name="Dokuzdan Altıya (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="📺 Diziler | Arşiv | Komedi | TR Dublaj",Dokuzdan Altıya (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Dokuzdan Altıya (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="Diziler | Arşiv | Komedi | TR Dublaj",Dokuzdan Altıya (2026)
 https://www.hdfilmcehennemi.nl/dizi/nine-to-six-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Işık ve Gölge - ChiaroScuro (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="📺 Diziler | Arşiv | Komedi | TR Dublaj",Işık ve Gölge - ChiaroScuro (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Işık ve Gölge - ChiaroScuro (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="Diziler | Arşiv | Komedi | TR Dublaj",Işık ve Gölge - ChiaroScuro (2026)
 https://www.hdfilmcehennemi.nl/dizi/chiaroscuro-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Patron Çıldırdı (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="📺 Diziler | Arşiv | Komedi | TR Dublaj",Patron Çıldırdı (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Patron Çıldırdı (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="Diziler | Arşiv | Komedi | TR Dublaj",Patron Çıldırdı (2026)
 https://www.hdfilmcehennemi.nl/dizi/the-good-boss-2026/
-#EXTINF:-1 tvg-id="" tvg-name="The Blue Road - Puleungil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/bob-trevino-likes-it@2x.webp" group-title="📺 Diziler | Arşiv | Suç | TR Dublaj",The Blue Road - Puleungil (2026)
+#EXTINF:-1 tvg-id="" tvg-name="The Blue Road - Puleungil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/bob-trevino-likes-it@2x.webp" group-title="Diziler | Arşiv | Suç | TR Dublaj",The Blue Road - Puleungil (2026)
 https://www.hdfilmcehennemi.nl/dizi/the-blue-road-2026-1/
-# === 🎬 FİLMLER (VOD) ===
-#EXTINF:-1 tvg-id="" tvg-name="Venom 2 : Let There Be Carnage" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Venom 2 : Let There Be Carnage
+# === 🎬 FİLMLER ===
+#EXTINF:-1 tvg-id="" tvg-name="Venom 2 : Let There Be Carnage" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Venom 2 : Let There Be Carnage
 https://www.hdfilmcehennemi.nl/venom-let-there-be-carnage-hdf-hdf6-19/
-#EXTINF:-1 tvg-id="" tvg-name="Thor: Love and Thunder" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Thor: Love and Thunder
+#EXTINF:-1 tvg-id="" tvg-name="Thor: Love and Thunder" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Thor: Love and Thunder
 https://www.hdfilmcehennemi.nl/thor-love-and-thunder-hdf2-60222140/
-#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple
+#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple
 https://www.hdfilmcehennemi.nl/28-years-later-the-bone-temple-8/
-#EXTINF:-1 tvg-id="" tvg-name="Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent
+#EXTINF:-1 tvg-id="" tvg-name="Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent
 https://www.hdfilmcehennemi.nl/mononoke-the-movie-chapter-iii-the-curse-of-the-serpent-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Savaş Kupası - The Mosquito Bowl" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Savaş Kupası - The Mosquito Bowl
+#EXTINF:-1 tvg-id="" tvg-name="Savaş Kupası - The Mosquito Bowl" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Savaş Kupası - The Mosquito Bowl
 https://www.hdfilmcehennemi.nl/the-mosquito-bowl-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Steps - Kardeş Kardeş" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Steps - Kardeş Kardeş
+#EXTINF:-1 tvg-id="" tvg-name="Steps - Kardeş Kardeş" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Steps - Kardeş Kardeş
 https://www.hdfilmcehennemi.nl/steps-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Forge" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Forge
+#EXTINF:-1 tvg-id="" tvg-name="Forge" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Forge
 https://www.hdfilmcehennemi.nl/forge-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Your Mother Your Mother Your Mother" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Your Mother Your Mother Your Mother
+#EXTINF:-1 tvg-id="" tvg-name="Your Mother Your Mother Your Mother" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Your Mother Your Mother Your Mother
 https://www.hdfilmcehennemi.nl/your-mother-your-mother-your-mother-2026-2/
-#EXTINF:-1 tvg-id="" tvg-name="Geç Gelen Şöhret - Late Fame" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Geç Gelen Şöhret - Late Fame
+#EXTINF:-1 tvg-id="" tvg-name="Geç Gelen Şöhret - Late Fame" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Geç Gelen Şöhret - Late Fame
 https://www.hdfilmcehennemi.nl/late-fame-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Dasher" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Dasher
+#EXTINF:-1 tvg-id="" tvg-name="Dasher" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Dasher
 https://www.hdfilmcehennemi.nl/dasher-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Bir Banka Nasıl Soyulur - How to Rob a Bank" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Bir Banka Nasıl Soyulur - How to Rob a Bank
+#EXTINF:-1 tvg-id="" tvg-name="Bir Banka Nasıl Soyulur - How to Rob a Bank" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Bir Banka Nasıl Soyulur - How to Rob a Bank
 https://www.hdfilmcehennemi.nl/how-to-rob-a-bank-2026-hdfc/
-#EXTINF:-1 tvg-id="" tvg-name="By Any Means" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",By Any Means
+#EXTINF:-1 tvg-id="" tvg-name="By Any Means" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",By Any Means
 https://www.hdfilmcehennemi.nl/by-any-means-2026-5/
-#EXTINF:-1 tvg-id="" tvg-name="Colony - Koloni" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Colony - Koloni
+#EXTINF:-1 tvg-id="" tvg-name="Colony - Koloni" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Colony - Koloni
 https://www.hdfilmcehennemi.nl/colony-2026-17/
-#EXTINF:-1 tvg-id="" tvg-name="Sosyal Hesaplaşma - The Social Reckoning" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Sosyal Hesaplaşma - The Social Reckoning
+#EXTINF:-1 tvg-id="" tvg-name="Sosyal Hesaplaşma - The Social Reckoning" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Sosyal Hesaplaşma - The Social Reckoning
 https://www.hdfilmcehennemi.nl/the-social-reckoning-2026/
-#EXTINF:-1 tvg-id="" tvg-name="İyi Avukat - The Good Lawyer" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",İyi Avukat - The Good Lawyer
+#EXTINF:-1 tvg-id="" tvg-name="İyi Avukat - The Good Lawyer" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",İyi Avukat - The Good Lawyer
 https://www.hdfilmcehennemi.nl/the-good-lawyer-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Shang-Chi ve 10 Yüzük Efsanesi" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Shang-Chi ve 10 Yüzük Efsanesi
+#EXTINF:-1 tvg-id="" tvg-name="Shang-Chi ve 10 Yüzük Efsanesi" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Shang-Chi ve 10 Yüzük Efsanesi
 https://www.hdfilmcehennemi.nl/shang-chi-and-the-legend-of-the-ten-rings-hdf-hdf18-8539/
-#EXTINF:-1 tvg-id="" tvg-name="Way of the Warrior Kid" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Way of the Warrior Kid
+#EXTINF:-1 tvg-id="" tvg-name="Way of the Warrior Kid" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Way of the Warrior Kid
 https://www.hdfilmcehennemi.nl/way-of-the-warrior-kid-2026/
-#EXTINF:-1 tvg-id="" tvg-name="In the Grey" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",In the Grey
+#EXTINF:-1 tvg-id="" tvg-name="In the Grey" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",In the Grey
 https://www.hdfilmcehennemi.nl/in-the-grey-2026-52/
-#EXTINF:-1 tvg-id="" tvg-name="LEGO Star Wars: The Mandalorian" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",LEGO Star Wars: The Mandalorian
+#EXTINF:-1 tvg-id="" tvg-name="LEGO Star Wars: The Mandalorian" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",LEGO Star Wars: The Mandalorian
 https://www.hdfilmcehennemi.nl/lego-star-wars-the-mandalorian-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Kızlar Kızları Sever - Girls Like Girls" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Kızlar Kızları Sever - Girls Like Girls
+#EXTINF:-1 tvg-id="" tvg-name="Kızlar Kızları Sever - Girls Like Girls" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kızlar Kızları Sever - Girls Like Girls
 https://www.hdfilmcehennemi.nl/girls-like-girls/
-#EXTINF:-1 tvg-id="" tvg-name="Minyonlar ve Canavarlar - Minions & Monsters" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Minyonlar ve Canavarlar - Minions & Monsters
+#EXTINF:-1 tvg-id="" tvg-name="Minyonlar ve Canavarlar - Minions & Monsters" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Minyonlar ve Canavarlar - Minions & Monsters
 https://www.hdfilmcehennemi.nl/minions-monsters/
-#EXTINF:-1 tvg-id="" tvg-name="Tad'ın Sihirli Lambası - Tad and The Magic Lamp" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Tad'ın Sihirli Lambası - Tad and The Magic Lamp
+#EXTINF:-1 tvg-id="" tvg-name="Tad'ın Sihirli Lambası - Tad and The Magic Lamp" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Tad'ın Sihirli Lambası - Tad and The Magic Lamp
 https://www.hdfilmcehennemi.nl/tad-and-the-magic-lamp/
-#EXTINF:-1 tvg-id="" tvg-name="LifeHack" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",LifeHack
+#EXTINF:-1 tvg-id="" tvg-name="LifeHack" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",LifeHack
 https://www.hdfilmcehennemi.nl/lifehack-1/
-#EXTINF:-1 tvg-id="" tvg-name="Jackass Best and Last" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Jackass Best and Last
+#EXTINF:-1 tvg-id="" tvg-name="Jackass Best and Last" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Jackass Best and Last
 https://www.hdfilmcehennemi.nl/jackass-best-and-last-2026-14/
-#EXTINF:-1 tvg-id="" tvg-name="Savaşın Eşiğinde - The Brink of War" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Savaşın Eşiğinde - The Brink of War
+#EXTINF:-1 tvg-id="" tvg-name="Savaşın Eşiğinde - The Brink of War" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Savaşın Eşiğinde - The Brink of War
 https://www.hdfilmcehennemi.nl/the-brink-of-war-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Oak Caddesinin Sonu - The End of Oak Street" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Oak Caddesinin Sonu - The End of Oak Street
+#EXTINF:-1 tvg-id="" tvg-name="Oak Caddesinin Sonu - The End of Oak Street" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Oak Caddesinin Sonu - The End of Oak Street
 https://www.hdfilmcehennemi.nl/the-end-of-oak-street-6/
-#EXTINF:-1 tvg-id="" tvg-name="Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia
+#EXTINF:-1 tvg-id="" tvg-name="Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia
 https://www.hdfilmcehennemi.nl/unprotected-murder-in-galicia-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris
+#EXTINF:-1 tvg-id="" tvg-name="Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris
 https://www.hdfilmcehennemi.nl/the-hunchback-soul-of-paris-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Asla Teslim Olma - Never Surrender" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Asla Teslim Olma - Never Surrender
+#EXTINF:-1 tvg-id="" tvg-name="Asla Teslim Olma - Never Surrender" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Asla Teslim Olma - Never Surrender
 https://www.hdfilmcehennemi.nl/never-surrender-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Şarkıcı Balina - The Last Whale Singer" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Şarkıcı Balina - The Last Whale Singer
+#EXTINF:-1 tvg-id="" tvg-name="Şarkıcı Balina - The Last Whale Singer" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Şarkıcı Balina - The Last Whale Singer
 https://www.hdfilmcehennemi.nl/the-last-whale-singer-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Serseri- Urchin" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Serseri- Urchin
+#EXTINF:-1 tvg-id="" tvg-name="Serseri- Urchin" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Serseri- Urchin
 https://www.hdfilmcehennemi.nl/urchin-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Stop! That! Train!" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Stop! That! Train!
+#EXTINF:-1 tvg-id="" tvg-name="Stop! That! Train!" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Stop! That! Train!
 https://www.hdfilmcehennemi.nl/stop-that-train/
-#EXTINF:-1 tvg-id="" tvg-name="LEGO Disney Princess: Magical Mayhem" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",LEGO Disney Princess: Magical Mayhem
+#EXTINF:-1 tvg-id="" tvg-name="LEGO Disney Princess: Magical Mayhem" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",LEGO Disney Princess: Magical Mayhem
 https://www.hdfilmcehennemi.nl/lego-disney-princess-magical-mayhem-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Super Troopers 3" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Super Troopers 3
+#EXTINF:-1 tvg-id="" tvg-name="Super Troopers 3" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Super Troopers 3
 https://www.hdfilmcehennemi.nl/super-troopers-3-hdf-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Çarpışma Anı - Collision Course" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Çarpışma Anı - Collision Course
+#EXTINF:-1 tvg-id="" tvg-name="Çarpışma Anı - Collision Course" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Çarpışma Anı - Collision Course
 https://www.hdfilmcehennemi.nl/collision-course/
-#EXTINF:-1 tvg-id="" tvg-name="Kafir Gerbang Sukma" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Kafir Gerbang Sukma
+#EXTINF:-1 tvg-id="" tvg-name="Kafir Gerbang Sukma" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kafir Gerbang Sukma
 https://www.hdfilmcehennemi.nl/kafir-gerbang-sukma-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Matchbox the Movie" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Matchbox the Movie
+#EXTINF:-1 tvg-id="" tvg-name="Matchbox the Movie" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Matchbox the Movie
 https://www.hdfilmcehennemi.nl/matchbox-the-movie-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Amazonda Dehşet - Beware Boiuna" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Amazonda Dehşet - Beware Boiuna
+#EXTINF:-1 tvg-id="" tvg-name="Amazonda Dehşet - Beware Boiuna" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Amazonda Dehşet - Beware Boiuna
 https://www.hdfilmcehennemi.nl/beware-boiuna-2026-11/
-#EXTINF:-1 tvg-id="" tvg-name="Oğlumuz - The Child" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Oğlumuz - The Child
+#EXTINF:-1 tvg-id="" tvg-name="Oğlumuz - The Child" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Oğlumuz - The Child
 https://www.hdfilmcehennemi.nl/the-child-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Heartland" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Heartland
+#EXTINF:-1 tvg-id="" tvg-name="Heartland" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Heartland
 https://www.hdfilmcehennemi.nl/heartland-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex
+#EXTINF:-1 tvg-id="" tvg-name="Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex
 https://www.hdfilmcehennemi.nl/hot-wheels-let-s-race-attack-of-the-t-rex-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Esas Plan - Masterplan" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Esas Plan - Masterplan
+#EXTINF:-1 tvg-id="" tvg-name="Esas Plan - Masterplan" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Esas Plan - Masterplan
 https://www.hdfilmcehennemi.nl/masterplan-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Saldırı - Onslaught" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Saldırı - Onslaught
+#EXTINF:-1 tvg-id="" tvg-name="Saldırı - Onslaught" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Saldırı - Onslaught
 https://www.hdfilmcehennemi.nl/onslaught-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Kusursuz Yalancılar - Perfect Liars" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Kusursuz Yalancılar - Perfect Liars
+#EXTINF:-1 tvg-id="" tvg-name="Kusursuz Yalancılar - Perfect Liars" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kusursuz Yalancılar - Perfect Liars
 https://www.hdfilmcehennemi.nl/perfect-liars-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Son Yemek" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Son Yemek
+#EXTINF:-1 tvg-id="" tvg-name="Son Yemek" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Son Yemek
 https://www.hdfilmcehennemi.nl/last-dinner-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Firavun Faresi - The Mongoose" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Firavun Faresi - The Mongoose
+#EXTINF:-1 tvg-id="" tvg-name="Firavun Faresi - The Mongoose" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Firavun Faresi - The Mongoose
 https://www.hdfilmcehennemi.nl/the-mongoose-3/
-#EXTINF:-1 tvg-id="" tvg-name="Psycho Killer" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Psycho Killer
+#EXTINF:-1 tvg-id="" tvg-name="Psycho Killer" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Psycho Killer
 https://www.hdfilmcehennemi.nl/psycho-killer-2026-2/
-#EXTINF:-1 tvg-id="" tvg-name="Barbie Fındıkkıran - Barbie in the Nutcracker" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Barbie Fındıkkıran - Barbie in the Nutcracker
+#EXTINF:-1 tvg-id="" tvg-name="Barbie Fındıkkıran - Barbie in the Nutcracker" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Barbie Fındıkkıran - Barbie in the Nutcracker
 https://www.hdfilmcehennemi.nl/barbie-in-the-nutcracker-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange Çoklu Evren Çılgınlığında" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Doktor Strange Çoklu Evren Çılgınlığında
+#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange Çoklu Evren Çılgınlığında" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Doktor Strange Çoklu Evren Çılgınlığında
 https://www.hdfilmcehennemi.nl/doctor-strange-in-the-multiverse-of-madness-hdf4-75222118/
-#EXTINF:-1 tvg-id="" tvg-name="Predator Vahşi Topraklar" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Predator Vahşi Topraklar
+#EXTINF:-1 tvg-id="" tvg-name="Predator Vahşi Topraklar" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Predator Vahşi Topraklar
 https://www.hdfilmcehennemi.nl/predator-badlands-22/
-#EXTINF:-1 tvg-id="" tvg-name="The Conjuring Last Rites" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",The Conjuring Last Rites
+#EXTINF:-1 tvg-id="" tvg-name="The Conjuring Last Rites" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Conjuring Last Rites
 https://www.hdfilmcehennemi.nl/the-conjuring-last-rites-31/
-#EXTINF:-1 tvg-id="" tvg-name="Haps Crime Doesnt Pay" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Haps Crime Doesnt Pay
+#EXTINF:-1 tvg-id="" tvg-name="Haps Crime Doesnt Pay" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Haps Crime Doesnt Pay
 https://www.hdfilmcehennemi.nl/prison-2025-1/
-#EXTINF:-1 tvg-id="" tvg-name="Mr. K" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Mr. K
+#EXTINF:-1 tvg-id="" tvg-name="Mr. K" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Mr. K
 https://www.hdfilmcehennemi.nl/mr-k-2025-film/
-#EXTINF:-1 tvg-id="" tvg-name="Appofeniacs" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Appofeniacs
+#EXTINF:-1 tvg-id="" tvg-name="Appofeniacs" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Appofeniacs
 https://www.hdfilmcehennemi.nl/appofeniacs-2025/
-#EXTINF:-1 tvg-id="" tvg-name="A Final Exorcism" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",A Final Exorcism
+#EXTINF:-1 tvg-id="" tvg-name="A Final Exorcism" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",A Final Exorcism
 https://www.hdfilmcehennemi.nl/a-final-exorcism-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Proclivitas" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Proclivitas
+#EXTINF:-1 tvg-id="" tvg-name="Proclivitas" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Proclivitas
 https://www.hdfilmcehennemi.nl/proclivitas-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Derailed" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Derailed
+#EXTINF:-1 tvg-id="" tvg-name="Derailed" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Derailed
 https://www.hdfilmcehennemi.nl/derailed-2002/
-#EXTINF:-1 tvg-id="" tvg-name="Tenet" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Tenet
+#EXTINF:-1 tvg-id="" tvg-name="Tenet" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Tenet
 https://www.hdfilmcehennemi.nl/tenet-hd-film-izle-hdf-hdf1-19/
-#EXTINF:-1 tvg-id="" tvg-name="Gülümse 2" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Gülümse 2
+#EXTINF:-1 tvg-id="" tvg-name="Gülümse 2" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Gülümse 2
 https://www.hdfilmcehennemi.nl/smile-2-hdfc-93/
-#EXTINF:-1 tvg-id="" tvg-name="Kötü Deha - Bad Genius" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Kötü Deha - Bad Genius
+#EXTINF:-1 tvg-id="" tvg-name="Kötü Deha - Bad Genius" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kötü Deha - Bad Genius
 https://www.hdfilmcehennemi.nl/bad-genius-2/
-#EXTINF:-1 tvg-id="" tvg-name="Yalnız Öl" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Yalnız Öl
+#EXTINF:-1 tvg-id="" tvg-name="Yalnız Öl" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Yalnız Öl
 https://www.hdfilmcehennemi.nl/die-alone-1/
-#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh Diriliş" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Kötü Ruh Diriliş
+#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh Diriliş" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kötü Ruh Diriliş
 https://www.hdfilmcehennemi.nl/evil-dead-rise-6/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil Death Island" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Resident Evil Death Island
+#EXTINF:-1 tvg-id="" tvg-name="Resident Evil Death Island" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Resident Evil Death Island
 https://www.hdfilmcehennemi.nl/resident-evil-death-island-2/
-#EXTINF:-1 tvg-id="" tvg-name="Exorcist İnançlı" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Exorcist İnançlı
+#EXTINF:-1 tvg-id="" tvg-name="Exorcist İnançlı" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Exorcist İnançlı
 https://www.hdfilmcehennemi.nl/the-exorcist-believer/
-#EXTINF:-1 tvg-id="" tvg-name="Black Adam" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Black Adam
+#EXTINF:-1 tvg-id="" tvg-name="Black Adam" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Black Adam
 https://www.hdfilmcehennemi.nl/black-adam-1711122/
-#EXTINF:-1 tvg-id="" tvg-name="The Batman" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",The Batman
+#EXTINF:-1 tvg-id="" tvg-name="The Batman" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Batman
 https://www.hdfilmcehennemi.nl/the-batman-izle-hdf1-20/
-#EXTINF:-1 tvg-id="" tvg-name="Eternals" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Eternals
+#EXTINF:-1 tvg-id="" tvg-name="Eternals" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Eternals
 https://www.hdfilmcehennemi.nl/eternals-izle-hdf7-88/
-#EXTINF:-1 tvg-id="" tvg-name="Godzilla vs Kong" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Godzilla vs Kong
+#EXTINF:-1 tvg-id="" tvg-name="Godzilla vs Kong" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Godzilla vs Kong
 https://www.hdfilmcehennemi.nl/godzilla-ve-kong-hd-film-izle-hdf2-hdf1-32/
-#EXTINF:-1 tvg-id="" tvg-name="Alien Romulus" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Alien Romulus
+#EXTINF:-1 tvg-id="" tvg-name="Alien Romulus" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Alien Romulus
 https://www.hdfilmcehennemi.nl/alien-romulus-70/
-#EXTINF:-1 tvg-id="" tvg-name="Yenilmezler Son Oyun" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Yenilmezler Son Oyun
+#EXTINF:-1 tvg-id="" tvg-name="Yenilmezler Son Oyun" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Yenilmezler Son Oyun
 https://www.hdfilmcehennemi.nl/5-yenilmezler-son-oyun-full-hd-film-izle-hdf-21/
-#EXTINF:-1 tvg-id="" tvg-name="The Gorge" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",The Gorge
+#EXTINF:-1 tvg-id="" tvg-name="The Gorge" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Gorge
 https://www.hdfilmcehennemi.nl/the-gorge-2/
-#EXTINF:-1 tvg-id="" tvg-name="Geliş" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Geliş
+#EXTINF:-1 tvg-id="" tvg-name="Geliş" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Geliş
 https://www.hdfilmcehennemi.nl/1-gelis-film-izle-hdf-hdf-11/
-#EXTINF:-1 tvg-id="" tvg-name="Maşa ile Koca Ayıcıklar" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Maşa ile Koca Ayıcıklar
+#EXTINF:-1 tvg-id="" tvg-name="Maşa ile Koca Ayıcıklar" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Maşa ile Koca Ayıcıklar
 https://www.hdfilmcehennemi.nl/masha-and-the-bears-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Saplantı - Obsession" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Saplantı - Obsession
+#EXTINF:-1 tvg-id="" tvg-name="Saplantı - Obsession" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Saplantı - Obsession
 https://www.hdfilmcehennemi.nl/obsession-2026-hdfc-54/
-#EXTINF:-1 tvg-id="" tvg-name="Avatar 2" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Avatar 2
+#EXTINF:-1 tvg-id="" tvg-name="Avatar 2" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Avatar 2
 https://www.hdfilmcehennemi.nl/avatar-2-izle-hdf-550/
-#EXTINF:-1 tvg-id="" tvg-name="Korku Seansı 3 : Katil Şeytan izle" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Korku Seansı 3 : Katil Şeytan izle
+#EXTINF:-1 tvg-id="" tvg-name="Korku Seansı 3 : Katil Şeytan izle" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Korku Seansı 3 : Katil Şeytan izle
 https://www.hdfilmcehennemi.nl/korku-seansi-3-izle-hdf3-6/
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam: Eve Dönüş Yok" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Örümcek Adam: Eve Dönüş Yok
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam: Eve Dönüş Yok" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Örümcek Adam: Eve Dönüş Yok
 https://www.hdfilmcehennemi.nl/spider-man-no-way-home-hdf13-10/
-#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Zombi Ekspresi
+#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Zombi Ekspresi
 https://www.hdfilmcehennemi.nl/ssddtraintobusonfilmini-1080p-hd-izle-hdf-hdf-8/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil: Welcome to Raccoon City" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Resident Evil: Welcome to Raccoon City
+#EXTINF:-1 tvg-id="" tvg-name="Resident Evil: Welcome to Raccoon City" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Resident Evil: Welcome to Raccoon City
 https://www.hdfilmcehennemi.nl/resident-evil-welcome-to-raccoon-city-hdf14-7/
-#EXTINF:-1 tvg-id="" tvg-name="Fake Famous" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Fake Famous
+#EXTINF:-1 tvg-id="" tvg-name="Fake Famous" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Fake Famous
 https://www.hdfilmcehennemi.nl/fake-famous-2021/
-#EXTINF:-1 tvg-id="" tvg-name="True: Tricky Treat Day" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",True: Tricky Treat Day
+#EXTINF:-1 tvg-id="" tvg-name="True: Tricky Treat Day" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",True: Tricky Treat Day
 https://www.hdfilmcehennemi.nl/true-tricky-treat-day-2019/
-#EXTINF:-1 tvg-id="" tvg-name="Cold Blood Legacy" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Cold Blood Legacy
+#EXTINF:-1 tvg-id="" tvg-name="Cold Blood Legacy" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Cold Blood Legacy
 https://www.hdfilmcehennemi.nl/cold-blood-legacy-izle-hd-hdf-5/
-#EXTINF:-1 tvg-id="" tvg-name="Ufak Tefek Cinayetler" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Ufak Tefek Cinayetler
+#EXTINF:-1 tvg-id="" tvg-name="Ufak Tefek Cinayetler" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Ufak Tefek Cinayetler
 https://www.hdfilmcehennemi.nl/ufak-tefek-cinayetler-izle-4/
-#EXTINF:-1 tvg-id="" tvg-name="The Matrix Resurrections" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",The Matrix Resurrections
+#EXTINF:-1 tvg-id="" tvg-name="The Matrix Resurrections" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Matrix Resurrections
 https://www.hdfilmcehennemi.nl/the-matrix-resurrections-hdf-16/
-#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 9" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Hızlı ve Öfkeli 9
+#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 9" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hızlı ve Öfkeli 9
 https://www.hdfilmcehennemi.nl/hizli-ve-ofkeli-9-hd-film-izle-hdf-hdf6-8/
-#EXTINF:-1 tvg-id="" tvg-name="No Tears For The Dead" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",No Tears For The Dead
+#EXTINF:-1 tvg-id="" tvg-name="No Tears For The Dead" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",No Tears For The Dead
 https://www.hdfilmcehennemi.nl/pismanlik-film-izle-5/
-#EXTINF:-1 tvg-id="" tvg-name="Karaoğlan" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Karaoğlan
+#EXTINF:-1 tvg-id="" tvg-name="Karaoğlan" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Karaoğlan
 https://www.hdfilmcehennemi.nl/black-boy-2013/
-#EXTINF:-1 tvg-id="" tvg-name="The Iceman" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",The Iceman
+#EXTINF:-1 tvg-id="" tvg-name="The Iceman" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Iceman
 https://www.hdfilmcehennemi.nl/hd-the-iceman-izle-6/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil Damnation" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Resident Evil Damnation
+#EXTINF:-1 tvg-id="" tvg-name="Resident Evil Damnation" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Resident Evil Damnation
 https://www.hdfilmcehennemi.nl/hd-resident-evil-damnation-9/
-#EXTINF:-1 tvg-id="" tvg-name="Zombilerin Şafağı" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Zombilerin Şafağı
+#EXTINF:-1 tvg-id="" tvg-name="Zombilerin Şafağı" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Zombilerin Şafağı
 https://www.hdfilmcehennemi.nl/hd-olulerin-safagi-izle-7/
-#EXTINF:-1 tvg-id="" tvg-name="Gizli Ajan Kulübü - The Secret Agent Club" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Gizli Ajan Kulübü - The Secret Agent Club
+#EXTINF:-1 tvg-id="" tvg-name="Gizli Ajan Kulübü - The Secret Agent Club" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Gizli Ajan Kulübü - The Secret Agent Club
 https://www.hdfilmcehennemi.nl/the-secret-agent-club-1996/
-#EXTINF:-1 tvg-id="" tvg-name="Hayalet Köpek: Samurayın Yolu" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Hayalet Köpek: Samurayın Yolu
+#EXTINF:-1 tvg-id="" tvg-name="Hayalet Köpek: Samurayın Yolu" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hayalet Köpek: Samurayın Yolu
 https://www.hdfilmcehennemi.nl/ghost-dog-the-way-of-the-samurai/
-#EXTINF:-1 tvg-id="" tvg-name="Katiller" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Katiller
+#EXTINF:-1 tvg-id="" tvg-name="Katiller" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Katiller
 https://www.hdfilmcehennemi.nl/the-replacement-killers/
-#EXTINF:-1 tvg-id="" tvg-name="Hulkvs" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Hulkvs
+#EXTINF:-1 tvg-id="" tvg-name="Hulkvs" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hulkvs
 https://www.hdfilmcehennemi.nl/hulkvs-2009/
-#EXTINF:-1 tvg-id="" tvg-name="Çok Yakın ve Çok Özel" tvg-logo="" group-title="🎬 Filmler | HD Cehennemi | TR Dublaj",Çok Yakın ve Çok Özel
+#EXTINF:-1 tvg-id="" tvg-name="Çok Yakın ve Çok Özel" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Çok Yakın ve Çok Özel
 https://www.hdfilmcehennemi.nl/up-close-personal/
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)
 https://www.hdfilmcehennemi.nl/spider-man-brand-new-day-2/
-#EXTINF:-1 tvg-id="" tvg-name="Amansız - The Furious (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Amansız - The Furious (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Amansız - The Furious (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Amansız - The Furious (2026)
 https://www.hdfilmcehennemi.nl/the-furious-2026-31/
-#EXTINF:-1 tvg-id="" tvg-name="Avengers Endgame Encore (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-rainmaker-hdfc@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Avengers Endgame Encore (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Avengers Endgame Encore (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-rainmaker-hdfc@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Avengers Endgame Encore (2026)
 https://www.hdfilmcehennemi.nl/Avengers-Endgame-Encore/
-#EXTINF:-1 tvg-id="" tvg-name="Odyssey (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-death-of-robin-hood.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Odyssey (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Odyssey (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-death-of-robin-hood.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Odyssey (2026)
 https://www.hdfilmcehennemi.nl/the-odyssey-3/
-#EXTINF:-1 tvg-id="" tvg-name="Mayday (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Mayday (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Mayday (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Mayday (2026)
 https://www.hdfilmcehennemi.nl/mayday-hdf-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Köpek ve Yıldızlar - The Dog Stars (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/resident-evil-hdfc@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Köpek ve Yıldızlar - The Dog Stars (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Köpek ve Yıldızlar - The Dog Stars (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/resident-evil-hdfc@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Köpek ve Yıldızlar - The Dog Stars (2026)
 https://www.hdfilmcehennemi.nl/the-dog-stars-4/
-#EXTINF:-1 tvg-id="" tvg-name="Double Trouble (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mikaela@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Double Trouble (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Double Trouble (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mikaela@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Double Trouble (2026)
 https://www.hdfilmcehennemi.nl/double-trouble-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Robin Hood’un Ölümü - The Death of Robin Hood (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/street-fighter-hdfc.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Robin Hood’un Ölümü - The Death of Robin Hood (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Robin Hood’un Ölümü - The Death of Robin Hood (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/street-fighter-hdfc.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Robin Hood’un Ölümü - The Death of Robin Hood (2026)
 https://www.hdfilmcehennemi.nl/the-death-of-robin-hood-60/
-#EXTINF:-1 tvg-id="" tvg-name="Supergirl (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/disclosure-day@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Supergirl (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Supergirl (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/disclosure-day@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Supergirl (2026)
 https://www.hdfilmcehennemi.nl/supergirl-2026-hdfc-10/
-#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Street Fighter (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Street Fighter (2026)
 https://www.hdfilmcehennemi.nl/street-fighter-hdfc/
-#EXTINF:-1 tvg-id="" tvg-name="Sihirli Torba - The Man with the Bag (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Sihirli Torba - The Man with the Bag (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Sihirli Torba - The Man with the Bag (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Sihirli Torba - The Man with the Bag (2026)
 https://www.hdfilmcehennemi.nl/the-man-with-the-bag-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Soğuk Soygun - Mikaela (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-life-apart@2x.webp" group-title="🎬 Filmler | Arşiv | Aksiyon | TR Dublaj",Soğuk Soygun - Mikaela (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Soğuk Soygun - Mikaela (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-life-apart@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Soğuk Soygun - Mikaela (2025)
 https://www.hdfilmcehennemi.nl/mikaela-5/
-#EXTINF:-1 tvg-id="" tvg-name="Son Bir Sipariş - One Last Order (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/rob-lowe-the-outsider@2x.webp" group-title="🎬 Filmler | Arşiv | Belgesel | TR Dublaj",Son Bir Sipariş - One Last Order (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Son Bir Sipariş - One Last Order (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/rob-lowe-the-outsider@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Son Bir Sipariş - One Last Order (2026)
 https://www.hdfilmcehennemi.nl/one-last-order-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-poet@2x.webp" group-title="🎬 Filmler | Arşiv | Belgesel | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-poet@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)
 https://www.hdfilmcehennemi.nl/wolves-up-close-with-bertie-gregory-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/toos-the-van-der-valk-kidnapping@2x.webp" group-title="🎬 Filmler | Arşiv | Belgesel | TR Dublaj",Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/toos-the-van-der-valk-kidnapping@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)
 https://www.hdfilmcehennemi.nl/rob-lowe-the-outsider-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Açık Arazi Kazanın Ardından - An Open Field (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/dona-lurdes-o-filme@2x.webp" group-title="🎬 Filmler | Arşiv | Belgesel | TR Dublaj",Açık Arazi Kazanın Ardından - An Open Field (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Açık Arazi Kazanın Ardından - An Open Field (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/dona-lurdes-o-filme@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Açık Arazi Kazanın Ardından - An Open Field (2025)
 https://www.hdfilmcehennemi.nl/an-open-field-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Josephine (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-good-boss@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Josephine (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Josephine (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-good-boss@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Josephine (2026)
 https://www.hdfilmcehennemi.nl/josephine-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Clika Şöhretin Bedeli (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/fresh-meat@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Clika Şöhretin Bedeli (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Clika Şöhretin Bedeli (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/fresh-meat@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Clika Şöhretin Bedeli (2026)
 https://www.hdfilmcehennemi.nl/clika-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Olası Aşklar - Possible Love (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Olası Aşklar - Possible Love (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Olası Aşklar - Possible Love (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Olası Aşklar - Possible Love (2026)
 https://www.hdfilmcehennemi.nl/possible-love-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Tyson Fury (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/nine-to-six@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Tyson Fury (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Tyson Fury (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/nine-to-six@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Tyson Fury (2026)
 https://www.hdfilmcehennemi.nl/tyson-fury-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Hind Rajabın Sesi - The Voice of Hind Rajab (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-blue-road@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Hind Rajabın Sesi - The Voice of Hind Rajab (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Hind Rajabın Sesi - The Voice of Hind Rajab (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-blue-road@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Hind Rajabın Sesi - The Voice of Hind Rajab (2025)
 https://www.hdfilmcehennemi.nl/the-voiceof-hind-rajab-2025-3/
-#EXTINF:-1 tvg-id="" tvg-name="Günün Kurbanları - Victims of the Day (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-night-driver@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Günün Kurbanları - Victims of the Day (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Günün Kurbanları - Victims of the Day (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-night-driver@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Günün Kurbanları - Victims of the Day (2025)
 https://www.hdfilmcehennemi.nl/victims-of-the-day/
-#EXTINF:-1 tvg-id="" tvg-name="Özel Hayat - A Private Life (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Özel Hayat - A Private Life (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Özel Hayat - A Private Life (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Özel Hayat - A Private Life (2025)
 https://www.hdfilmcehennemi.nl/a-private-life-24/
-#EXTINF:-1 tvg-id="" tvg-name="Ayrı Bir Hayat - La vita accanto (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/whalefall@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Ayrı Bir Hayat - La vita accanto (2024)
+#EXTINF:-1 tvg-id="" tvg-name="Ayrı Bir Hayat - La vita accanto (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/whalefall@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Ayrı Bir Hayat - La vita accanto (2024)
 https://www.hdfilmcehennemi.nl/the-life-apart-2024/
-#EXTINF:-1 tvg-id="" tvg-name="Bizim Dansımız (2001)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cut@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Bizim Dansımız (2001)
+#EXTINF:-1 tvg-id="" tvg-name="Bizim Dansımız (2001)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cut@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Bizim Dansımız (2001)
 https://www.hdfilmcehennemi.nl/save-the-last-dance/
-#EXTINF:-1 tvg-id="" tvg-name="Fanny ve Alexandre - Fanny and Alexander (1982)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="🎬 Filmler | Arşiv | Dram | TR Dublaj",Fanny ve Alexandre - Fanny and Alexander (1982)
+#EXTINF:-1 tvg-id="" tvg-name="Fanny ve Alexandre - Fanny and Alexander (1982)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Fanny ve Alexandre - Fanny and Alexander (1982)
 https://www.hdfilmcehennemi.nl/fanny-and-alexander-1982/
-#EXTINF:-1 tvg-id="" tvg-name="Vahşinin Kalbi - Heart of the Beast (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",Vahşinin Kalbi - Heart of the Beast (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Vahşinin Kalbi - Heart of the Beast (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Vahşinin Kalbi - Heart of the Beast (2026)
 https://www.hdfilmcehennemi.nl/heart-of-the-beast/
-#EXTINF:-1 tvg-id="" tvg-name="The Further Mis-Adventures of Cliff Booth (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/louis-c-k-shameless@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",The Further Mis-Adventures of Cliff Booth (2026)
+#EXTINF:-1 tvg-id="" tvg-name="The Further Mis-Adventures of Cliff Booth (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/louis-c-k-shameless@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",The Further Mis-Adventures of Cliff Booth (2026)
 https://www.hdfilmcehennemi.nl/the-further-mis-adventures-of-cliff-booth-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-dog-stars@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-dog-stars@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)
 https://www.hdfilmcehennemi.nl/insidious-out-of-the-further-26/
-#EXTINF:-1 tvg-id="" tvg-name="Strung (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",Strung (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Strung (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Strung (2026)
 https://www.hdfilmcehennemi.nl/strung-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/double-trouble-hdfc@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",Clayface (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/double-trouble-hdfc@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Clayface (2026)
 https://www.hdfilmcehennemi.nl/clayface-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="İfşa Günü - Disclosure Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mayday-hdfc@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",İfşa Günü - Disclosure Day (2026)
+#EXTINF:-1 tvg-id="" tvg-name="İfşa Günü - Disclosure Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mayday-hdfc@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",İfşa Günü - Disclosure Day (2026)
 https://www.hdfilmcehennemi.nl/disclosure-day/
-#EXTINF:-1 tvg-id="" tvg-name="Sığınak (2016)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="🎬 Filmler | Arşiv | Gerilim | TR Dublaj",Sığınak (2016)
+#EXTINF:-1 tvg-id="" tvg-name="Sığınak (2016)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Sığınak (2016)
 https://www.hdfilmcehennemi.nl/1-siginak-izle-hdf-hdf-5/
-#EXTINF:-1 tvg-id="" tvg-name="En Uzun Noel - In a Holidaze (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/strung@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",En Uzun Noel - In a Holidaze (2026)
+#EXTINF:-1 tvg-id="" tvg-name="En Uzun Noel - In a Holidaze (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/strung@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",En Uzun Noel - In a Holidaze (2026)
 https://www.hdfilmcehennemi.nl/in-a-holidaze-2026/
-#EXTINF:-1 tvg-id="" tvg-name="The Gallerist (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-gallerist@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",The Gallerist (2026)
+#EXTINF:-1 tvg-id="" tvg-name="The Gallerist (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-gallerist@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",The Gallerist (2026)
 https://www.hdfilmcehennemi.nl/the-gallerist-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/ghost-soldier@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/ghost-soldier@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)
 https://www.hdfilmcehennemi.nl/diary-of-a-wimpy-kid-christmas-the-getaway-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Bir Şair - A Poet (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/chiaroscuro@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",Bir Şair - A Poet (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Bir Şair - A Poet (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/chiaroscuro@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Bir Şair - A Poet (2025)
 https://www.hdfilmcehennemi.nl/a-poet-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cupertino@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cupertino@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)
 https://www.hdfilmcehennemi.nl/bob-trevino-likes-it-2024-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Dona Lurdes: O Filme (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/victims-of-the-day@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",Dona Lurdes: O Filme (2024)
+#EXTINF:-1 tvg-id="" tvg-name="Dona Lurdes: O Filme (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/victims-of-the-day@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Dona Lurdes: O Filme (2024)
 https://www.hdfilmcehennemi.nl/dona-lurdes-o-filme-2024/
-#EXTINF:-1 tvg-id="" tvg-name="Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/beyond-rangoon@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)
+#EXTINF:-1 tvg-id="" tvg-name="Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/beyond-rangoon@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)
 https://www.hdfilmcehennemi.nl/scooby-doo-mecha-mutt-menace-2013/
-#EXTINF:-1 tvg-id="" tvg-name="12. Gece - Twelfth Night (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/pride-and-prejudice-hdfc@2x.webp" group-title="🎬 Filmler | Arşiv | Komedi | TR Dublaj",12. Gece - Twelfth Night (1996)
+#EXTINF:-1 tvg-id="" tvg-name="12. Gece - Twelfth Night (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/pride-and-prejudice-hdfc@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",12. Gece - Twelfth Night (1996)
 https://www.hdfilmcehennemi.nl/twelfth-night-1996/
-#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="🎬 Filmler | Arşiv | Korku | TR Dublaj",Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="Filmler | Arşiv | Korku | TR Dublaj",Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)
 https://www.hdfilmcehennemi.nl/evil-dead-burn-13/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="🎬 Filmler | Arşiv | Korku | TR Dublaj",Resident Evil (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Resident Evil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="Filmler | Arşiv | Korku | TR Dublaj",Resident Evil (2026)
 https://www.hdfilmcehennemi.nl/resident-evil-2026-3/
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/twelfth-night@2x.webp" group-title="🎬 Filmler | Arşiv | Macera | TR Dublaj",Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/twelfth-night@2x.webp" group-title="Filmler | Arşiv | Macera | TR Dublaj",Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)
 https://www.hdfilmcehennemi.nl/spidey-and-iron-man-avengers-team-up-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Secrets - Sırlar (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="🎬 Filmler | Arşiv | Türler | TR Dublaj",Secrets - Sırlar (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Secrets - Sırlar (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="Filmler | Arşiv | Türler | TR Dublaj",Secrets - Sırlar (2026)
 https://www.hdfilmcehennemi.nl/secrets-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Sırlar ve Yalanlar (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/josephine-hdfc@2x.webp" group-title="🎬 Filmler | Arşiv | Türler | TR Dublaj",Sırlar ve Yalanlar (1996)
+#EXTINF:-1 tvg-id="" tvg-name="Sırlar ve Yalanlar (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/josephine-hdfc@2x.webp" group-title="Filmler | Arşiv | Türler | TR Dublaj",Sırlar ve Yalanlar (1996)
 https://www.hdfilmcehennemi.nl/secrets-lies/
