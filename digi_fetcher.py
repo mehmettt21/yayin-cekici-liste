@@ -12,17 +12,22 @@ _API_UCLARI = ("/api/channels", "/api/streams", "/api/me", "/channels.json",
 
 
 def _m3u_metin(t, out):
-    ad = None
+    ad = grp = logo = None
     for satir in t.splitlines():
         satir = satir.strip()
         if satir.startswith("#EXTINF"):
             m = re.search(r',\s*([^,].{1,90})$', satir)
             ad = m.group(1).strip() if m else None
+            g = re.search(r'group-title="([^"]*)"', satir)
+            grp = g.group(1).strip() if g else None
+            l = re.search(r'tvg-logo="([^"]*)"', satir)
+            logo = l.group(1).strip() if l else None
         elif satir and not satir.startswith("#"):
             out.append({"name": (ad or "digitaliptvx-%02d" % (len(out) + 1)),
-                        "group": "digitaliptvx | Canlı", "tvg": "",
-                        "url": satir})
-            ad = None
+                        "group": ("digitaliptvx | " + grp) if grp
+                        else "digitaliptvx | Canlı",
+                        "tvg": logo or "", "url": satir})
+            ad = grp = logo = None
 
 
 def _json_gez(obj, out):
@@ -67,8 +72,17 @@ def cek(u, p, log=print):
         err = str(d.get("err") or ("HTTP %s" % r.status_code))
         log("🔒 digi giriş-RED:", err)
         return "giris-RED: " + err
-    log("🔑 digi giriş-OK — authlu-yüzeyler taranıyor")
+    log("🔑 digi giriş-OK — kişisel-M3U çekiliyor (/izle-m3u)")
     out, gor = [], set()
+    try:
+        r = s.get("https://digitaliptvx.com/izle-m3u", timeout=30)
+        if r.status_code == 200 and "#EXTM3U" in (r.text or "")[:20]:
+            _m3u_metin(r.text, out)
+            log("• /izle-m3u → %d yayın" % len(out))
+            if out:
+                return out
+    except Exception as _e:
+        log("⚠ /izle-m3u:", _e)
 
     def _ekle(ad, url):
         url = url.replace("\\/", "/").strip()
