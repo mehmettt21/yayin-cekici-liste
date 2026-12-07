@@ -126,10 +126,10 @@ var KOD='',EH='',AD='';
 function gate(durum){
  var g=$('gateIc');
  if(durum==='bekle'){
-  var u='https://wa.me/?text='+encodeURIComponent('MEHMETPLAY VIP üyelik-isteği\nKod: '+KOD+'\nE-posta: '+AD);
-  g.innerHTML='<h3 style="margin:0 0 6px">⏳ '+T('onay')+'</h3><p class="bilgi">'+T('bek')+'</p><div class="kod">'+KOD+'</div><p class="bilgi">'+T('mail')+': <b>'+AD+'</b> · şifren-sadece-bu-cihazda-hash'+'lenir</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="kopy">'+T('kopya')+'</button><button class="btn btn2" id="wago2">📤 WhatsApp</button><button class="btn btn2" id="yeniK">'+T('kontrol')+'</button></div>';
-  $('wago2').onclick=function(){window.open('https://wa.me/?text='+encodeURIComponent('MEHMETPLAY VIP üyelik-isteği\nİsim: '+AD+'\nKod: '+KOD),'_blank')};
-  $('kopy').onclick=function(){try{navigator.clipboard.writeText(KOD);mesaj('📋 Kopyalandı')}catch(e){try{var ta=document.createElement('textarea');ta.value=KOD;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);mesaj('📋 Kopyalandı')}catch(e2){}}};
+  var LNK=istekLink(AD,EH),u='https://wa.me/?text='+encodeURIComponent('MEHMETPLAY VIP üyelik-isteğim ↓ (linke-tıkla-onayla)\n'+LNK);
+  g.innerHTML='<h3 style="margin:0 0 6px">✅ İsteğin-OLUŞTU</h3><p class="bilgi">Aşağıdaki-butonla-isteği-Mehmet’-gönder → o-tıkladığında-paneline-DÜŞER → tek-tuşla-onaylar. (İstek-kodu-gerekmez.)</p><p class="bilgi">İsim: <b>'+AD+'</b></p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="wago2">📤 WhatsApp-la-GÖNDER</button><button class="btn btn2" id="kopy">📋 İstek-linkini-kopyala</button><button class="btn btn2" id="yeniK">↻ Onayı-kontrol-et</button></div>';
+  $('wago2').onclick=function(){window.open(u,'_blank')};
+  $('kopy').onclick=function(){try{navigator.clipboard.writeText(LNK);mesaj('📋 İstek-linki-kopyalandı')}catch(e){try{var ta=document.createElement('textarea');ta.value=LNK;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);mesaj('📋 İstek-linki-kopyalandı')}catch(e2){}}};
   $('yeniK').onclick=basla;
  }else{
   g.innerHTML='<h3 style="margin:0 0 6px">🎬 '+T('hos')+'</h3><p class="bilgi">'+T('mail')+' + '+T('sifre')+' → istek-admin-paneline-düşer → onay → premium-IPTV (7/15/30/♾).</p><div class="ara"><input id="adG" placeholder="'+T('mail')+'" style="flex:1;min-width:140px"><input id="sifG" type="password" placeholder="'+T('sifre')+'" style="flex:1;min-width:110px"><button class="btn" id="kayit">'+T('kayit')+'</button><button class="btn btn2" id="giris">'+T('giris')+'</button></div><div id="kodAlan"></div>';
@@ -150,21 +150,13 @@ function gate(durum){
  }
 }
 function uyelerOku(){return fetchcdn('uyeler.json').catch(function(){return {uyeler:[]}})}
+function istekLink(ad,eh){
+ return 'https://mehmettt21.github.io/yayin-cekici-liste/#vipistek&ad='+encodeURIComponent(ad)+'&eh='+encodeURIComponent(eh)+'&kod='+encodeURIComponent(kodFrom(eh));
+}
 function istekYaz(ad,eh){
- /* kayıt-isteği → istekler.json (admin-panelinde-✔/✗-butonlarıyla-çıkart) */
- var yaz=function(liste){
-  var govde=JSON.stringify({istekler:liste,guncelleme:new Date().toISOString().slice(0,19)});
-  fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/istekler.json',{method:'PUT',
-   headers:{'Authorization':'token '+($('ghp')?$('ghp').value:(window.GHP_TOKEN||'')),'Accept':'application/vnd.github+json'},
-   body:JSON.stringify({message:'vip-uyelik-istegi: '+ad,content:btoa(unescape(encodeURIComponent(govde)))})})
-  .then(function(r){if(r.ok)mesaj('✅ İsteğin-gönderildi');else return Promise.reject(0)})
-  .catch(function(){try{localStorage.setItem('vip_bekleyen',JSON.stringify({ad:ad,eh:eh}))}catch(e){}});
- };
- fetchcdn('istekler.json').then(function(d){
-  var l=(d&&d.istekler)||[];
-  if(l.some(function(x){return x.eh===eh||x.ad===ad}))mesaj('ℹ Zaten-bekliyor');
-  else{l.push({ad:ad,eh:eh,kod:kodFrom(eh),zaman:new Date().toISOString().slice(0,19)});yaz(l.slice(-20))}
- }).catch(function(){mesaj('⚠ İstek-dosyası-okunamadı — yerelde-bekletildi')});
+ /* İstek = LİNK (token-gerekmeyen-tek-güvenli-yol): üye-gönderir →
+    admin-tıklar → site-token'ıyla-istekler.json'a-düşer → panelde-görünür */
+ try{localStorage.setItem('vip_bekleyen',JSON.stringify({ad:ad,eh:eh,kod:kodFrom(eh)}))}catch(e){}
 }
 function basla(){
  var m='';try{m=localStorage.getItem('vip_mail')||''}catch(e){}
