@@ -285,6 +285,13 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  </div>
  <p class="bilgi">ℹ Adres-cihazında-<b>kalıcı</b> saklanır. Alternatif (PC/Termux-ayaktayken): <b>python relay.py --port 8899 --key ANAHTAR --sertifika</b> → https://IP:8899 gir.</p>
  <p class="bilgi">🔒 <b>Sertifika-modu (v3)</b>: relay bozuk/süresi-geçmiş sertifikalı yayın-sunucularını bypass-eder — her-playerde-açılır. (Workers-relay'de-platform-kuralı: sadece-yukarı-taraf-sertifikası-zaten-geçerli-olanlar; bozuklar-için-Termux-relayı.)</p>
+ <div class="etik" style="margin-top:12px">🔑 digitaliptvx-giriş (kapalı-portal-köprüsü)</div>
+ <div class="ara" style="margin-top:8px">
+  <input id="digiU" placeholder="Kullanıcı-adı" autocomplete="off" style="flex:1;min-width:110px">
+  <input id="digiP" type="password" placeholder="Şifre" autocomplete="off" style="flex:1;min-width:110px">
+  <button class="btn btn2" id="digiKayit" style="width:auto;padding:0 14px">Kaydet</button>
+ </div>
+ <p class="bilgi">ℹ Bu-bilgiler-<b>SADECE-cihazında</b> durur (repoya-YAZILMAZ). Kaydettikten-sonra-sohbetten <b>«digi-bağla»</b>-de: bilgiler-<b>GitHub-Actions-SECRET</b>-olarak-bağlanır (repoda-hiç-görünmez) → bot-giriş-yapıp-yayınları-çeker. Hesap-yoksa: kayıt-sadece-sitenin-Telegram-botundan (yönetici-onaylı).</p>
 </div>
 
 
@@ -918,6 +925,8 @@ $('relTest').onclick=function(){
  });
 };
 $('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
+try{$('digiU').value=(localStorage.getItem('digiU')||'')}catch(e){}
+$('digiKayit').onclick=function(){try{localStorage.setItem('digiU',$('digiU').value.trim());localStorage.setItem('digiP',$('digiP').value)}catch(e){}toast('🔑 digitaliptvx-giriş cihaza-kaydedildi — sohbetten «digi-bağla»-de')};
 function sunucuCiz(k){
  var sb=$('ySunucular'),sun=k.sunucular||[];
  if(sun.length>0){
@@ -1395,6 +1404,10 @@ function onizleBitir(t){
  var tt=String(t||'').replace(/^\s+/,'');
  if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
   toast('ℹ Stremio-addon manifesti — katalog-addonları yayın-VERMEZ (bot-de-bilgi-verir)');return;
+ }
+ if(tt.indexOf("/register':'/login'")>-1||tt.indexOf('Kayıtlar sadece')>-1){
+  toast('🔒 GİRİŞLİ kaynak: hesap-şart (kayıt-sadece-Telegram-botu) — hesabın-varsa Ayarlar→🔑 digitaliptvx-giriş');
+  return;
  }
  var kan=metinKanallar(t,'Önizleme');
  if(kan.length){
