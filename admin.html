@@ -99,11 +99,16 @@ function ghOku(yol,cb){
  .then(function(d){try{cb(JSON.parse(decodeURIComponent(escape(atob(d.content)))) )}catch(e){cb(null)}})
  .catch(function(){cb(null)});
 }
-function ghYaz(yol,govde,msj,cb){
- fetch('https://api.github.com/repos/'+REPO+'/contents/'+yol,{method:'PUT',
-  headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'},
-  body:JSON.stringify({message:msj,content:btoa(unescape(encodeURIComponent(govde)))})})
- .then(function(r){cb(r.ok)}).catch(function(){cb(false)});
+function ghYaz(yol,govde,msj,cb){ /* v99: sha-farkında (var-olan-dosya-PUT-sha-İSTER — 422-fix) */
+ var apiU='https://api.github.com/repos/'+REPO+'/contents/'+yol;
+ function bayt64(m){var b=new TextEncoder().encode(m),s='',CH=0x8000;for(var i=0;i<b.length;i+=CH)s+=String.fromCharCode.apply(null,b.subarray(i,i+CH));return btoa(s)}
+ fetch(apiU+'?ref=main&t='+Date.now(),{headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'}})
+ .then(function(r){if(r.status===401||r.status===403)throw new Error('yetki-'+r.status);return r.status===404?null:r.json()})
+ .then(function(f){
+  var g={message:msj,content:bayt64(govde),branch:'main'};if(f&&f.sha)g.sha=f.sha;
+  return fetch(apiU,{method:'PUT',headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(g)})})
+ .then(function(r){cb(r.ok,r.status)})
+ .catch(function(e){cb(false,(e&&e.message)||'hata')});
 }
 function kalan(b){if(!b||b>='9999')return '♾ SINIRSIZ';var g=Math.ceil((Date.parse(b+'T23:59:59')-Date.now())/864e5);return g>0?g+' gün':'SÜRE-BİTTİ'}
 /* ---- BEKLEYEN (KV) ---- */
@@ -125,20 +130,20 @@ function bekCiz(){
  Array.prototype.forEach.call(el.querySelectorAll('[data-onay]'),function(b){b.onclick=function(){karar(+b.dataset.onay,$('uyeDef').value)}});
  Array.prototype.forEach.call(el.querySelectorAll('[data-red]'),function(b){b.onclick=function(){karar(+b.dataset.red,null)}});
 }
-function karar(i,plan){
+function karar(i,plan){ /* v99: ÖNCE-yaz-sonra-KV-den-çıkar — yazılamazsa-istek-LİSTEDE-KALIR (kayıp-yok) */
  var u=ISTEKLER[i];if(!u)return;
- ISTEKLER.splice(i,1);
- fetch(KV,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({istekler:ISTEKLER})}).then(function(){istekOku()});
- if(!plan){bekCiz();return}
+ function kvCikar(){ISTEKLER.splice(i,1);fetch(KV,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({istekler:ISTEKLER})}).then(function(){istekOku()});bekCiz()}
+ if(!plan){kvCikar();return}
  var bitis=(plan==='sinirsiz')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
+ $('durum').textContent='⏳ '+u.ad+'-onaylanıyor (uyeler.json-a-yazılıyor)…';
  ghOku('uyeler.json',function(d){
   var l=(d&&d.uyeler)||[];
   var v=null;l.forEach(function(x){if(x.eh===u.eh||x.kod===u.kod)v=x});
   var kay={kod:u.kod,ad:u.ad,eh:u.eh,plan:(plan==='sinirsiz'?'sinirsiz':plan+'-gun'),bitis:bitis,onay:new Date().toISOString().slice(0,19)};
   if(v){v.ad=kay.ad;v.plan=kay.plan;v.bitis=kay.bitis;v.onay=kay.onay}else l.push(kay);
-  ghYaz('uyeler.json',JSON.stringify({uyeler:l,guncelleme:new Date().toISOString().slice(0,19)}),'vip-uyelik-onay: '+u.ad+' ('+kay.plan+')',function(ok){
-   $('durum').textContent=ok?('✔ '+u.ad+'-onaylandı — app-≤2dk-açılır'):'✗ uyeler.json-yazılamadı (token?)';
-   onayOku();
+  ghYaz('uyeler.json',JSON.stringify({uyeler:l,guncelleme:new Date().toISOString().slice(0,19)}),'vip-uyelik-onay: '+u.ad+' ('+kay.plan+')',function(ok,st){
+   if(ok){$('durum').textContent='✔ '+u.ad+'-onaylandı — app-≤2dk-içinde-kendiliğinden-açılır';kvCikar();onayOku()}
+   else{$('durum').textContent='✗ uyeler.json-YAZILAMADI (HTTP '+(st||'?')+') — istek-LİSTEDE-KALDI; birkaç-sn-sonra-tekrar-✔-bas';bekCiz()}
   });
  });
 }
