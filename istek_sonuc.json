@@ -1,12 +1,6 @@
 {
  "istekler": [
   {
-   "url": "https://v3-cinemeta.strem.io/manifest.json",
-   "sonuc": "0 kanal (deneme 1/3)",
-   "neden": "yayın bulunamadı",
-   "zaman": "2026-12-06T18:26:25"
-  },
-  {
    "url": "https://lastbabe.velixir.run/e/1793738988/0a241fe25e680a7e6e0a3c85befef291/manifest.json",
    "sonuc": "0 kanal (deneme 1/3)",
    "neden": "yayın bulunamadı",
@@ -71,7 +65,13 @@
    "sonuc": "GIRISLI kaynak — hesap-baglanmadi",
    "neden": "digitaliptvx KAPALI portal: giris-sarti (kayit sadece Telegram-botu + yonetici-onayi — cihazdan-yayin-cekimi hesapsiz IMKANSIZ). Hesabin varsa kullanici-adi/sifre'yi sohbetten ver: Actions-SECRET olarak baglanir (repoda gorunmez).",
    "zaman": "2026-12-07T13:44:22"
+  },
+  {
+   "url": "https://digitaliptvx.com/izle",
+   "sonuc": "giriş/yayın-başarısız",
+   "neden": "cekim-hatasi: No module named 'requests'",
+   "zaman": "2026-12-07T14:14:56"
   }
  ],
- "guncelleme": "2026-12-07T13:44:22"
+ "guncelleme": "2026-12-07T14:14:56"
 }
