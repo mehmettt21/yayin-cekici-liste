@@ -1,0 +1,95 @@
+{
+ "tur": "tam",
+ "zaman": "2026-12-07T20:23:21Z",
+ "sure_sn": 250,
+ "ajanlar": [
+  {
+   "emoji": "🔍",
+   "ad": "Keşif-Ajanı",
+   "rol": "Kaynak-tarama-komutanı",
+   "gorev": "paralel-tarama-başlatılıyor",
+   "durum": "calisiyor",
+   "sure_sn": 0,
+   "detay": "ajanlar-göreve-çağrılıyor",
+   "baslangic": "2026-12-07T20:19:10Z",
+   "bitis": "2026-12-07T20:19:10Z"
+  },
+  {
+   "emoji": "🔍",
+   "ad": "Keşif-Ajanı",
+   "rol": "Kaynak-tarama-komutanı",
+   "gorev": "11-paralel-görev",
+   "durum": "ok",
+   "sure_sn": 250,
+   "detay": "beyaz:✓ hdf:✓ 92.5.19.59:✗ bigbullapp.com:✓ freedomx:✓ //digitaliptvx.com/izle:✓ //raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json:✓ tvvoo:✓ ntv:✓",
+   "baslangic": "2026-12-07T20:19:11Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  },
+  {
+   "emoji": "📡",
+   "ad": "NTV-Ajanı",
+   "rol": "ntv.cx-SPA-uzmanı",
+   "gorev": "ntv-turu",
+   "durum": "ok",
+   "sure_sn": 16,
+   "detay": "1293-kanal",
+   "baslangic": "2026-12-07T20:23:05Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  },
+  {
+   "emoji": "🎥",
+   "ad": "HDF-Ajanı",
+   "rol": "hdfilmcehennemi-film-uzmanı",
+   "gorev": "film-turu",
+   "durum": "ok",
+   "sure_sn": 62,
+   "detay": "0-film",
+   "baslangic": "2026-12-07T20:22:19Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  },
+  {
+   "emoji": "🦋",
+   "ad": "Beyaz-Ajanı",
+   "rol": "beyazelma-uzmanı",
+   "gorev": "beyazelma-turu",
+   "durum": "ok",
+   "sure_sn": 111,
+   "detay": "39-yayın",
+   "baslangic": "2026-12-07T20:21:30Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  },
+  {
+   "emoji": "🎬",
+   "ad": "VOD-Ajanı",
+   "rol": "TMDB-film/dizi-kataloğu",
+   "gorev": "3-saatlik-periyot",
+   "durum": "beklemede",
+   "sure_sn": 0,
+   "detay": "bu-turda-atlandı (mevcut-katalog)",
+   "baslangic": "2026-12-07T20:23:21Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  },
+  {
+   "emoji": "📥",
+   "ad": "İstek-Ajanı",
+   "rol": "Kuyruk-işleyici",
+   "gorev": "UI-ekle/sil-istekleri",
+   "durum": "ok",
+   "sure_sn": 0,
+   "detay": "3687-kuyruk-dosyası-işlendi",
+   "baslangic": "2026-12-07T20:23:21Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  },
+  {
+   "emoji": "📦",
+   "ad": "Yayıncı-Ajanı",
+   "rol": "Liste-derleme+yayın",
+   "gorev": "ciktilar+get.php+VOD-append",
+   "durum": "ok",
+   "sure_sn": 250,
+   "detay": "TR=2597 TÜM=3549 yayınlandı",
+   "baslangic": "2026-12-07T20:19:11Z",
+   "bitis": "2026-12-07T20:23:21Z"
+  }
+ ]
+}
