@@ -786,12 +786,18 @@ def digi_tur(url):
         eski_tum = m3u_oku("tum.m3u")
         urlset = {e["url"] for e in eski_tum}
         eklenen = [e for e in sonuc if e["url"] not in urlset]
-        if eklenen:
+        # Türk-portalı: turkiye_filtresi digi-gruplarını düşürebilir → CANLI
+        # digi-yayınlarını TR/get.php listesine ZORLA-ekle (portal-Ölü-grubu hariç)
+        force = [e for e in sonuc if "ölü" not in e["group"].lower()]
+        tr_ent = ba.turkiye_filtresi(eski_tum + eklenen)
+        zaten = {e["url"] for e in tr_ent}
+        ekl_tr = [e for e in force if e["url"] not in zaten]
+        if eklenen or ekl_tr:
+            tr_ent = tr_ent + ekl_tr
             tum_ent = eski_tum + eklenen
-            tr_ent = ba.turkiye_filtresi(tum_ent)
             ciktilari_yaz(tr_ent, tum_ent)
             cikti_tazele(tr_ent)
-        _istek_sonuc_ekle({"url": url, "sonuc": "+%d kanal (girişli)" % len(eklenen)})
+        _istek_sonuc_ekle({"url": url, "sonuc": "+%d kanal (girişli)" % len(ekl_tr)})
         print("✔ digi girişli tamam —", len(eklenen), "yayın / %.0f sn"
               % (time.time() - t0), flush=True)
     else:
