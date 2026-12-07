@@ -744,6 +744,59 @@ def beyaz_tur(url):
           flush=True)
 
 
+def digi_tur(url):
+    """digitaliptvx.com: GIRISLI portal (kayit sadece Telegram-botu + onay).
+    DIGI_U/DIGI_P secret varsa giris yapip authlu-yayinlari listelere merge;
+    yoksa DURUST neden yazar ('format taninmadi' DEGIL)."""
+    kaynak_ekle(url)
+    uu, pp = os.environ.get("DIGI_U", ""), os.environ.get("DIGI_P", "")
+    if not (uu and pp):
+        _istek_sonuc_ekle({"url": url,
+                           "sonuc": "GIRISLI kaynak — hesap-baglanmadi",
+                           "neden": "digitaliptvx KAPALI portal: giris-sarti "
+                                    "(kayit sadece Telegram-botu + yonetici-"
+                                    "onayi — cihazdan-yayin-cekimi hesapsiz "
+                                    "IMKANSIZ). Hesabin varsa kullanici-adi/"
+                                    "sifre'yi sohbetten ver: Actions-SECRET "
+                                    "olarak baglanir (repoda gorunmez)."})
+        klas = os.path.join(ROOT, "istekler")
+        if os.path.isdir(klas):
+            for ad_ in os.listdir(klas):
+                if not ad_.startswith("istek-"):
+                    continue
+                try:
+                    j = json.load(open(os.path.join(klas, ad_),
+                                       encoding="utf-8"))
+                except Exception:
+                    continue
+                if "digitaliptvx" in json.dumps(j).lower():
+                    os.remove(os.path.join(klas, ad_))
+        print("🔒 digi: hesap-secret yok — dürüst-neden yazıldı", flush=True)
+        return
+    import digi_fetcher
+    print("🔑 DIGI girişli-tur başlıyor…", flush=True)
+    ok, sure, sonuc = guvenli_cek("digi",
+                                  lambda: digi_fetcher.cek(uu, pp,
+                                                           log=_log_pref("digi")),
+                                  butce_ayir("digi", HIZLI_TAM_BUTCE))
+    if ok and isinstance(sonuc, list) and sonuc:
+        eski_tum = m3u_oku("tum.m3u")
+        urlset = {e["url"] for e in eski_tum}
+        eklenen = [e for e in sonuc if e["url"] not in urlset]
+        if eklenen:
+            tum_ent = eski_tum + eklenen
+            tr_ent = ba.turkiye_filtresi(tum_ent)
+            ciktilari_yaz(tr_ent, tum_ent)
+            cikti_tazele(tr_ent)
+        _istek_sonuc_ekle({"url": url, "sonuc": "+%d kanal (girişli)" % len(eklenen)})
+        print("✔ digi girişli tamam —", len(eklenen), "yayın / %.0f sn" % sure,
+              flush=True)
+    else:
+        _istek_sonuc_ekle({"url": url, "sonuc": "giriş/yayın-başarısız",
+                           "neden": _sn_oku() or str(sonuc)[:200]})
+        print("⚠ digi turu sonuç vermedi:", str(sonuc)[:200], flush=True)
+
+
 def hizli_tur(url):
     """Yeni eklenen kaynak SADECE bu kaynak taranır, mevcut listeye eklenir."""
     u = url.lower()
@@ -757,6 +810,10 @@ def hizli_tur(url):
         return
     if "beyazelma" in u:
         beyaz_tur(url)
+        _hizli_istek_isle()
+        return
+    if "digitaliptvx" in u:
+        digi_tur(url)
         _hizli_istek_isle()
         return
     kaynak_ekle(url)
