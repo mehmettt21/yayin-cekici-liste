@@ -200,15 +200,18 @@ def _profesyonel_sirali(kanallar, vod_cift=None):
     for k in (kanallar or []):
         gg = kategori_grubu(k)
         e = {"ad": k.get("ad") or "Kanal", "grup": gg,
-             "tvg": k.get("tvg") or "", "url": k.get("url") or ""}
+             "tvg": k.get("tvg") or "", "url": k.get("url") or "",
+             "logo": k.get("logo") or ""}
         if k.get("embed"):
             e["embed"] = 1
         kayit.append(e)
     for e_line, u in (vod_cift or []):
         m = re.search(r'group-title="([^"]*)"', e_line)
+        ml = re.search(r'tvg-logo="([^"]*)"', e_line)
         ad = e_line[e_line.rfind(",") + 1:].strip() if "," in e_line else "İçerik"
         kayit.append({"ad": ad, "grup": (m.group(1) if m else "VOD"),
-                      "tvg": "", "url": u})
+                      "tvg": "", "url": u,
+                      "logo": (ml.group(1) if ml else "")})
     gor, tek = set(), []
     for e in kayit:
         if e["url"] and e["url"] in gor:
@@ -241,8 +244,9 @@ def m3u_profesyonel(kanallar, vod_cift=None):
             out.append(BOLUM_BASLIK[ust])
             onceki = ust
         ad = (e["ad"] or "Kanal").replace('"', "'")
-        out.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
-                   'group-title="%s",%s' % (e.get("tvg") or "", ad, e["grup"], ad))
+        out.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="%s" '
+                   'group-title="%s",%s' % (e.get("tvg") or "", ad,
+                                            e.get("logo") or "", e["grup"], ad))
         out.append(e["url"])
     return ("\n".join(out) + "\n").encode("utf-8")
 
@@ -265,8 +269,8 @@ def _m3u_plus(kanallar):
         ad = (k.get("ad") or "Kanal").replace('"', "'")
         g = (k.get("grup") or "Diger").replace('"', "'")
         tvg = k.get("tvg") or ""
-        satir.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="" '
-                     'group-title="%s",%s' % (tvg, ad, g, ad))
+        satir.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" tvg-logo="%s" '
+                     'group-title="%s",%s' % (tvg, ad, k.get("logo") or "", g, ad))
         satir.append(k.get("url") or "")
     return ("\n".join(satir) + "\n").encode("utf-8")
 
