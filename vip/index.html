@@ -362,5 +362,20 @@ function ayarKur(){
 }
 try{RELAY=localStorage.getItem('vip_relay')||'';DIL=localStorage.getItem('vip_dil')||'tr';PIN=localStorage.getItem('vip_pin')||'';temaUygula(+(localStorage.getItem('vip_tema')||0),+(localStorage.getItem('vip_font')||0));$('gorCips').dataset.mod=(localStorage.getItem('vip_gor')||'grid')}catch(e){}
 try{'serviceWorker' in navigator&&navigator.serviceWorker.register('sw.js')}catch(e){}
+function configPoll(){
+ /* SITE-KONTROL: admin.html-yazdıkça-APK-canlı-alır (3dk-poll) */
+ fetchcdn('vip_config.json',true).then(function(t){
+  var cfg={};try{cfg=JSON.parse(t||'{}')}catch(e){}
+  var dv=$('duyuru');
+  if(dv){if(cfg.duyuru){dv.textContent='📢 '+cfg.duyuru;dv.style.display='block'}else dv.style.display='none'}
+  if(cfg.m3u_url&&cfg.m3u_url!==window._M3U_){window._M3U_=cfg.m3u_url;
+   fetch(cfg.m3u_url,{mode:'cors'}).then(function(x){return x.text()}).then(function(t2){
+    var parsed=m3uParse(t2),gor={};CAN.forEach(function(k){gor[k.url]=1});
+    var n=0;parsed.forEach(function(k){if(!gor[k.url]){k.grup='VIP-M3U | '+k.grup;CAN.push(k);n++}});
+    if(n){cizTab();mesaj('🔔 Admin-liste: +'+n+' yeni-yayın')}
+   }).catch(function(){})}
+ }).catch(function(){})
+}
+configPoll();setInterval(configPoll,180000);
 basla();setInterval(basla,120000);
 </script></body></html>
