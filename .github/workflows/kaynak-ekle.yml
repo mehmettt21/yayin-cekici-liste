@@ -39,6 +39,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Bagimliliklar
+        run: pip install --quiet requests
+
       - name: Tarama turu
         env:
           KAYNAK_SIL: ${{ github.event.inputs.sil }}
