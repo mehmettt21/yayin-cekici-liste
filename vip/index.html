@@ -111,7 +111,7 @@ function $(i){return document.getElementById(i)}
 function relayUrl(u){if(!RELAY)return u;return RELAY.replace(/\/+$/,'')+'/relay/?url='+encodeURIComponent(u)}
 function fetchcdn(yol,metin){var i=0;function d(){if(i>=CDN.length)return Promise.reject('cdn');return fetch(CDN[i]+yol+'?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return metin?r.text():r.json()}).catch(function(){i++;return d()})}return d()}
 function mesaj(t){var m=$('pMsg');m.textContent=t;m.style.display='block';setTimeout(function(){m.style.display='none'},2800)}
-var I={tr:{'kanal-ara':'🔍 Kanal-ara…','icerik-ara':'🔍 İçerik-ara…',canli:'Canlı',filmler:'Filmler',diziler:'Diziler',epg:'Rehber',ayarlar:'Ayarlar',onay:'ONAY-BEKLENİYOR',hos:'MEHMETPLAY VIP — Premium IPTV',kayit:'Kayıt-ol',giris:'Giriş',mail:'E-posta',sifre:'Şifre',bitmis:'Süren-bitti — yenile',kodum:'Kodun',kopya:'📋 Kodu-kopyala',wa:'📤 WhatsApp',kontrol:'↻ Onayı-kontrol',bek:'Mehmet-onaylamadan içerik açılmaz',skel:'Liste-yükleniyor…'},en:{'kanal-ara':'🔍 Search channels…','icerik-ara':'🔍 Search VOD…',canli:'Live',filmler:'Movies',diziler:'Series',epg:'Guide',ayarlar:'Settings',onay:'AWAITING APPROVAL',hos:'MEHMETPLAY VIP — Premium IPTV',kayit:'Sign up',giris:'Sign in',mail:'E-mail',sifre:'Password',bitmis:'Expired — renew',kodum:'Your code',kopya:'📋 Copy code',wa:'📤 WhatsApp',kontrol:'↻ Check approval',bek:'Content opens after Mehmet approves',skel:'Loading…'}};
+var I={tr:{'kanal-ara':'🔍 Kanal-ara…','icerik-ara':'🔍 İçerik-ara…',canli:'Canlı',filmler:'Filmler',diziler:'Diziler',epg:'Rehber',ayarlar:'Ayarlar',onay:'ONAY-BEKLENİYOR',hos:'MEHMETPLAY VIP — Premium IPTV',kayit:'Kayıt-ol',giris:'Giriş',mail:'İsim',sifre:'Şifre',bitmis:'Süren-bitti — yenile',kodum:'Kodun',kopya:'📋 Kodu-kopyala',wa:'📤 WhatsApp',kontrol:'↻ Onayı-kontrol',bek:'Mehmet-onaylamadan içerik açılmaz',skel:'Liste-yükleniyor…'},en:{'kanal-ara':'🔍 Search channels…','icerik-ara':'🔍 Search VOD…',canli:'Live',filmler:'Movies',diziler:'Series',epg:'Guide',ayarlar:'Settings',onay:'AWAITING APPROVAL',hos:'MEHMETPLAY VIP — Premium IPTV',kayit:'Sign up',giris:'Sign in',mail:'Name',sifre:'Password',bitmis:'Expired — renew',kodum:'Your code',kopya:'📋 Copy code',wa:'📤 WhatsApp',kontrol:'↻ Check approval',bek:'Content opens after Mehmet approves',skel:'Loading…'}};
 function T(k){return (I[DIL]||I.tr)[k]||I.tr[k]||k}
 function dilUyg(){document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=T(e.dataset.i)});document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=T(e.dataset.ph)});document.documentElement.lang=DIL}
 /* ---- HASH (crypto.subtle; file://-fallback-sync) ---- */
@@ -127,15 +127,45 @@ function gate(durum){
  var g=$('gateIc');
  if(durum==='bekle'){
   var u='https://wa.me/?text='+encodeURIComponent('MEHMETPLAY VIP üyelik-isteği\nKod: '+KOD+'\nE-posta: '+AD);
-  g.innerHTML='<h3 style="margin:0 0 6px">⏳ '+T('onay')+'</h3><p class="bilgi">'+T('bek')+'</p><div class="kod">'+KOD+'</div><p class="bilgi">'+T('mail')+': <b>'+AD+'</b> · şifren-sadece-bu-cihazda-hash'+'lenir</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="kopy">'+T('kopya')+'</button><a class="btn btn2" id="wago" target="_blank">'+T('wa')+'</a><button class="btn btn2" id="yeniK">'+T('kontrol')+'</button></div>';
-  $('wago').href=u;$('kopy').onclick=function(){try{navigator.clipboard.writeText(KOD)}catch(e){}};$('yeniK').onclick=basla;
+  g.innerHTML='<h3 style="margin:0 0 6px">⏳ '+T('onay')+'</h3><p class="bilgi">'+T('bek')+'</p><div class="kod">'+KOD+'</div><p class="bilgi">'+T('mail')+': <b>'+AD+'</b> · şifren-sadece-bu-cihazda-hash'+'lenir</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="kopy">'+T('kopya')+'</button><button class="btn btn2" id="wago2">📤 WhatsApp</button><button class="btn btn2" id="yeniK">'+T('kontrol')+'</button></div>';
+  $('wago2').onclick=function(){window.open('https://wa.me/?text='+encodeURIComponent('MEHMETPLAY VIP üyelik-isteği\nİsim: '+AD+'\nKod: '+KOD),'_blank')};
+  $('kopy').onclick=function(){try{navigator.clipboard.writeText(KOD);mesaj('📋 Kopyalandı')}catch(e){try{var ta=document.createElement('textarea');ta.value=KOD;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);mesaj('📋 Kopyalandı')}catch(e2){}}};
+  $('yeniK').onclick=basla;
  }else{
-  g.innerHTML='<h3 style="margin:0 0 6px">🎬 '+T('hos')+'</h3><p class="bilgi">'+T('mail')+' + '+T('sifre')+' → cihaz-kodu → Mehmet-onayı (7/15/30/♾) → premium-IPTV.</p><div class="ara"><input id="mailG" placeholder="'+T('mail')+'" style="flex:1;min-width:140px"><input id="sifG" type="password" placeholder="'+T('sifre')+'" style="flex:1;min-width:110px"><button class="btn" id="kayit">'+T('kayit')+'</button><button class="btn btn2" id="giris">'+T('giris')+'</button></div><div id="kodAlan"></div>';
-  $('kayit').onclick=function(){var m=($('mailG').value||'').trim();if(!m||!m.indexOf('@')){alert(T('mail')+'?');return}AD=m;mailHash(m).then(function(h){EH=h;KOD=kodFrom(h);try{localStorage.setItem('vip_mail',m);localStorage.setItem('vip_eh',h)}catch(e){}gate('bekle')})};
+  g.innerHTML='<h3 style="margin:0 0 6px">🎬 '+T('hos')+'</h3><p class="bilgi">'+T('mail')+' + '+T('sifre')+' → istek-admin-paneline-düşer → onay → premium-IPTV (7/15/30/♾).</p><div class="ara"><input id="adG" placeholder="'+T('mail')+'" style="flex:1;min-width:140px"><input id="sifG" type="password" placeholder="'+T('sifre')+'" style="flex:1;min-width:110px"><button class="btn" id="kayit">'+T('kayit')+'</button><button class="btn btn2" id="giris">'+T('giris')+'</button></div><div id="kodAlan"></div>';
+  $('kayit').onclick=function(){
+   var ad=($('adG').value||'').trim(),sf=($('sifG').value||'');
+   if(!ad){alert(T('mail')+'?');return}
+   if(sf.length<4){alert(T('sifre')+': min-4');return}
+   AD=ad;
+   mailHash(ad+'::'+sf).then(function(h){
+    EH=h;KOD=kodFrom(h);
+    try{localStorage.setItem('vip_mail',ad);localStorage.setItem('vip_eh',h)}catch(e){}
+    /* istek-DOSYAYA-YAZ (admin-panelinde-belirir) — offline'sa-yerelde-bekler */
+    istekYaz(ad,h);
+    gate('bekle');
+   });
+  };
   $('giris').onclick=basla;
  }
 }
 function uyelerOku(){return fetchcdn('uyeler.json').catch(function(){return {uyeler:[]}})}
+function istekYaz(ad,eh){
+ /* kayıt-isteği → istekler.json (admin-panelinde-✔/✗-butonlarıyla-çıkart) */
+ var yaz=function(liste){
+  var govde=JSON.stringify({istekler:liste,guncelleme:new Date().toISOString().slice(0,19)});
+  fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/contents/istekler.json',{method:'PUT',
+   headers:{'Authorization':'token '+($('ghp')?$('ghp').value:(window.GHP_TOKEN||'')),'Accept':'application/vnd.github+json'},
+   body:JSON.stringify({message:'vip-uyelik-istegi: '+ad,content:btoa(unescape(encodeURIComponent(govde)))})})
+  .then(function(r){if(r.ok)mesaj('✅ İsteğin-gönderildi');else return Promise.reject(0)})
+  .catch(function(){try{localStorage.setItem('vip_bekleyen',JSON.stringify({ad:ad,eh:eh}))}catch(e){}});
+ };
+ fetchcdn('istekler.json').then(function(d){
+  var l=(d&&d.istekler)||[];
+  if(l.some(function(x){return x.eh===eh||x.ad===ad}))mesaj('ℹ Zaten-bekliyor');
+  else{l.push({ad:ad,eh:eh,kod:kodFrom(eh),zaman:new Date().toISOString().slice(0,19)});yaz(l.slice(-20))}
+ }).catch(function(){mesaj('⚠ İstek-dosyası-okunamadı — yerelde-bekletildi')});
+}
 function basla(){
  var m='';try{m=localStorage.getItem('vip_mail')||''}catch(e){}
  $('rozet').textContent='…';
