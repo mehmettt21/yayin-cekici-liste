@@ -521,7 +521,7 @@ function kartHTML(i){
  var kat=par.length>1?par.slice(1).join(' › '):k.grup;
  var orta = k.puan ? ('<small class="kaynak">⭐ '+k.puan+(k.yil?' · '+k.yil:'')+(k.kalite?' · '+k.kalite:'')+'</small>')
   : ((k.kalite||(k.diller&&k.diller.length))?'<small class="kaynak">🎞 '+(k.kalite||'')+(k.diller&&k.diller.length?(k.kalite?' · ':'')+'🔊 '+k.diller.join('/').toUpperCase():'')+'</small>':'<small class="kaynak">📡 '+kaynak.replace(/</g,'&lt;')+'</small>');
- return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small>'+(katOf(k)==='canli'?'<span class="oynat-ica">▶</span>':'')+'</div>';
+ return '<div class="kartk" data-i="'+i+'"><button class="fav'+(FAV[k.url]?' dolu':'')+'" data-f="'+i+'">'+(FAV[k.url]?'★':'☆')+'</button>'+(k.logo?'<img class="pstr" loading="lazy" referrerpolicy="no-referrer" src="'+String(k.logo).replace(/"/g,'')+'" onerror="this.style.display=\'none\'">':'')+(k.poster?'<img class="pstr" loading="lazy" src="'+String(k.poster).replace(/"/g,'')+'">':'')+'<b>'+k.ad+'</b>'+orta+'<small>'+kat.replace(/</g,'&lt;')+'</small>'+(katOf(k)==='canli'?'<span class="oynat-ica">▶</span>':'')+'</div>';
 }
 function izgeTik(e){
  var hedef=e.target;
@@ -1594,19 +1594,20 @@ function zipAc(u8,g){
 function metinKanallar(metin,grup){
  var out=[],gor={};
  function it(k){if(k&&k.url&&!gor[k.url]){gor[k.url]=1;out.push(k)}}
- var satirlar=metin.split(/\r?\n/),ad='',gr='';
+ var satirlar=metin.split(/\r?\n/),ad='',gr='',lg='';
  for(var i=0;i<satirlar.length;i++){
   var s=satirlar[i];
   if(s.charAt(0)==='#'){
    if(s.indexOf('#EXTINF')===0){
     var mg=s.match(/group-title="([^"]*)"/);gr=mg?mg[1]:'';
+    var ml=s.match(/tvg-logo="([^"]*)"/);lg=ml?ml[1]:'';
     ad=s.slice(s.lastIndexOf(',')+1).trim();
    }
    continue;
   }
   var u=s.trim();
-  if(u.indexOf('http')===0)it({ad:ad||dosyaAdi(u),grup:gr?grup+' | '+gr:grup,url:u});
-  ad='';gr='';
+  if(u.indexOf('http')===0)it({ad:ad||dosyaAdi(u),grup:gr?grup+' | '+gr:grup,logo:lg,url:u});
+  ad='';gr='';lg='';
  }
  try{
   var d=JSON.parse(metin);
