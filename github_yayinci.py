@@ -130,13 +130,13 @@ def kategori_grubu(k):
     🎬 Filmler | HD Cehennemi | TR Dublaj · 🎬 Filmler | Arşiv | Aksiyon | TR Dublaj
     (IDEMPOTENT: zaten profesyonel başlık → aynen döner; çift-uygulama olmaz)"""
     g = (k.get("grup") or "").strip()
-    if g.startswith(("📡 Canlı Yayınlar", "📺 Diziler", "🎬 Filmler")):
+    if g.startswith(("📡 Canlı Yayınlar", "Filmler", "Diziler")):
         return g
     u = str(k.get("url") or "")
     if "Diziler" in g:
-        baslik = "📺 Diziler"
+        baslik = "Diziler"
     elif "Filmler" in g:
-        baslik = "🎬 Filmler"
+        baslik = "Filmler"
     else:
         baslik = "📡 Canlı Yayınlar"
     parca = [p.strip() for p in g.split("|")]
@@ -221,7 +221,7 @@ def _profesyonel_sirali(kanallar, vod_cift=None):
         tek.append(e)
     tek.sort(key=lambda e: (
         0 if e["grup"].startswith("📡") else
-        (1 if e["grup"].startswith("📺") else 2),
+        (1 if e["grup"].startswith(("📺", "Diziler")) else 2),
         KAYNAK_RANK.get(e["grup"].split(" | ")[1] if e["grup"].count(" | ") >= 1 else "", 6),
         e["grup"]))
     return tek
@@ -229,7 +229,9 @@ def _profesyonel_sirali(kanallar, vod_cift=None):
 
 BOLUM_BASLIK = {"📡": "# === 📡 CANLI YAYINLAR ===",
                 "📺": "# === 📺 DİZİLER (VOD) ===",
-                "🎬": "# === 🎬 FİLMLER (VOD) ==="}
+                "🎬": "# === 🎬 FİLMLER (VOD) ===",
+                "D": "# === 📺 DİZİLER ===",
+                "F": "# === 🎬 FİLMLER ==="}
 
 
 def m3u_profesyonel(kanallar, vod_cift=None):
