@@ -1,12 +1,6 @@
 {
  "istekler": [
   {
-   "url": "https://v3-cinemeta.strem.io/manifest.json",
-   "sonuc": "0 kanal (deneme 1/3)",
-   "neden": "Cinemeta SADECE katalog/meta addon'u (poster/bilgi verir) — stream-içermiyor; yayın-linki başka addon'dadır",
-   "zaman": "2026-12-06T18:32:02"
-  },
-  {
    "url": "https://lastbabe.velixir.run/e/1793738988/0a241fe25e680a7e6e0a3c85befef291/manifest.json",
    "sonuc": "0 kanal (deneme 1/3)",
    "neden": "manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü (addon-sunucusu bot-isteklerini engelliyor ya da link ölü)",
@@ -70,7 +64,12 @@
    "url": "https://digitaliptvx.com/izle",
    "sonuc": "+787 kanal (girişli)",
    "zaman": "2026-12-07T14:16:49"
+  },
+  {
+   "url": "https://digitaliptvx.com/izle",
+   "sonuc": "+768 kanal (girişli)",
+   "zaman": "2026-12-07T14:19:10"
   }
  ],
- "guncelleme": "2026-12-07T14:16:49"
+ "guncelleme": "2026-12-07T14:19:10"
 }
