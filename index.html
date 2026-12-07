@@ -1034,8 +1034,8 @@ $('relTest').onclick=function(){
 $('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
 try{$('digiU').value=(localStorage.getItem('digiU')||'')}catch(e){}
 $('digiKayit').onclick=function(){try{localStorage.setItem('digiU',$('digiU').value.trim());localStorage.setItem('digiP',$('digiP').value)}catch(e){}toast('🔑 digitaliptvx-giriş cihaza-kaydedildi — sohbetten «digi-bağla»-de')};
-/* ---- 90: VIP-ADMIN (tanımlar-önce; çağrılar-en-son) ---- */
-var UYELER=[];
+/* ---- 90+93: VIP-ADMIN (bekleyen=textdb-KV; otomatik-poll) ---- */
+var UYELER=[],ISTEK_KV='vip-istekler-x7k2';
 function uyeKalan(b){if(!b||b>='9999')return '♾ SINIRSIZ';var g=Math.ceil((Date.parse(b+'T23:59:59')-Date.now())/864e5);return g>0?g+' gün':'SÜRE-BİTTİ'}
 function uyeOku(){
  fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
@@ -1062,10 +1062,17 @@ function uyeYaz(msj){
 }
 /* bekleyen-istekleri-oku → her-satıra-[plan+✔/✗] */
 function istekOku(){
- fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/istekler.json?t='+Date.now())
- .then(function(r){return r.json()})
- .then(function(d){ISTEKLER=(d&&d.istekler)||[];istekListeCiz()})
+ /* bekleyenler = ANONIM-KV (üye-direkt-yazar) — 45sn-otomatik-poll'li */
+ fetch('https://textdb.dev/api/data/'+ISTEK_KV+'?t='+Date.now())
+ .then(function(r){return r.text()})
+ .then(function(t){var d={};try{d=JSON.parse(t)||{}}catch(e){}ISTEKLER=(d&&d.istekler)||[];istekListeCiz()})
  .catch(function(){ISTEKLER=[];istekListeCiz()});
+}
+function istekKvYaz(liste,msj){
+ fetch('https://textdb.dev/api/data/'+ISTEK_KV,{method:'POST',headers:{'Content-Type':'text/plain'},
+  body:JSON.stringify({istekler:liste})}).then(function(r){
+  if(!r.ok)toast('⚠ KV-yazılamadı');istekOku();
+ }).catch(function(){toast('⚠ KV-yazılamadı')});
 }
 var ISTEKLER=[];
 function istekListeCiz(){
@@ -1085,9 +1092,15 @@ function istekListeCiz(){
 }
 function istekKarar(i,plan){
  var u=ISTEKLER[i];if(!u)return;
- /* 1) istek-listeden-düş */
+ /* 1) KV-bekleyen-ÇIKAR (tek-kaynak) */
  ISTEKLER.splice(i,1);
- ghYaz('istekler.json',JSON.stringify({istekler:ISTEKLER,guncelleme:new Date().toISOString().slice(0,19)}),'vip-istek: '+(plan?'onay':'red')+' '+u.ad,function(){});
+ istekKvYaz(JSON.parse(JSON.stringify(ISTEKLER)), 'cikar');
+ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/istekler.json?t='+Date.now())
+ .then(function(r){return r.json()})
+ .then(function(d){
+  var ars=(d&&d.istekler)||[];ars.push({ad:u.ad,eh:u.eh,kod:u.kod,karar:plan?'onay':'red',plan:plan||'',zaman:new Date().toISOString().slice(0,19)});
+  ghYaz('istekler.json',JSON.stringify({istekler:ars.slice(-40),guncelleme:new Date().toISOString().slice(0,19)}),'vip-istek-arsiv: '+(plan?'onay':'red')+' '+u.ad,function(){});
+ }).catch(function(){});
  /* 2) onaysa → uyeler.json'a-ekle */
  if(plan){
   var bitis=(plan==='sinirsiz')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
@@ -1113,30 +1126,8 @@ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/vip_
 .then(function(d){if($('vcfgM3u'))$('vcfgM3u').value=d.m3u_url||'';if($('vcfgEpg'))$('vcfgEpg').value=d.epg_url||'';if($('vcfgDuy'))$('vcfgDuy').value=d.duyuru||''})
 .catch(function(){});
 try{uyeOku();istekOku()}catch(e){}
-/* ---- 92: İSTEK-LİNKİ-KATCHER: üye-linkini-sen-açınca-otomatik-panele-düşer ---- */
-(function(){
- try{
-  var h=location.hash||'';
-  if(h.indexOf('#vipistek')!==0)return;
-  var p={},par=h.slice(1).split('&');
-  for(var i=1;i<par.length;i++){var kv=par[i].split('=');p[kv[0]]=decodeURIComponent(kv[1]||'')}
-  if(!p.eh)return;
-  var kay={ad:p.ad||'Üye',eh:p.eh,kod:p.kod||'',zaman:new Date().toISOString().slice(0,19)};
-  fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/istekler.json?t='+Date.now())
-  .then(function(r){return r.json()})
-  .then(function(d){
-   var l=(d&&d.istekler)||[];
-   if(!l.some(function(x){return x.eh===kay.eh})){l.push(kay);l=l.slice(-30)}
-   ghYaz('istekler.json',JSON.stringify({istekler:l,guncelleme:new Date().toISOString().slice(0,19)}),'vip-istek-DUSTU: '+kay.ad,function(ok){
-    toast(ok?'📥 Üyelik-isteği-panele-DÜŞTÜ: '+kay.ad:'✗ yazılamadı');
-    try{istekOku()}catch(e){}
-    history.replaceState(null,'',location.pathname+location.search);
-   });
-  }).catch(function(){
-   ghYaz('istekler.json',JSON.stringify({istekler:[kay]}),'vip-istek-DUSTU-ilk',function(){try{istekOku()}catch(e){}});
-  });
- }catch(e){}
-})();
+setInterval(function(){try{istekOku()}catch(e){}},45000);
+
 
 
 function sunucuCiz(k){
