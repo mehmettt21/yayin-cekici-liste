@@ -58,11 +58,12 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
 <section class="sayfa" id="s-icerik">
  <div class="kart">
   <h2 style="margin:0 0 6px;font-size:.9rem">📡 APK-İÇERİK-KONTROLÜ</h2>
-  <p class="bilgi">Buraya-yazdığın-apk-v3.4+-tarafından-≤3-dk-içinde-canlı-alınır (girişte-otomatik; sonra-3dk-poll).</p>
-  <div class="ara"><input id="m3uG" placeholder="Global-M3U-URL (boş=CDN-listeleri)" style="flex:1;min-width:160px"></div>
+  <p class="bilgi">M3U-linkini-yapıştır → 🔍-Test (kanal-sayısını-görürsün) → 💾-GÖNDER. APK-v3.5+ ≤3-dk-içinde-canlı-alır (girişte+3dk-poll). APK-CDN-listesini-zaten-yüklüyor — buraya-EKSTRA-liste-koy; alanı-boşaltıp-gönderince-ekstralar-APK-dan-da-silinir.</p>
+  <div class="ara"><input id="m3uG" placeholder="Global-M3U-URL (boş=CDN-listeleri)" style="flex:1;min-width:150px"><button class="btn btn2" id="m3uTst">🔍 Test</button><button class="btn btn2" id="m3uSite">⭐ Site-M3U</button></div>
   <div class="ara"><input id="epgG" placeholder="XMLTV-EPG-URL (opsiyonel)" style="flex:1;min-width:150px"></div>
   <div class="ara"><input id="duyG" placeholder="📢 APK-bildirim/duyuru-metni" style="flex:1;min-width:160px"></div>
   <button class="btn" id="cfgK">💾 APK-ye-GÖNDER (vip_config.json)</button>
+  <button class="btn btn2" id="cfgApk">📱 APK-sayfasını-aç (canlı-test)</button>
   <p class="bilgi" id="cfgDurum"></p>
  </div>
  <div class="kart">
@@ -163,11 +164,31 @@ function onayOku(){
 function cfgDoldur(){
  ghOku('vip_config.json',function(d){d=d||{};$('m3uG').value=d.m3u_url||'';$('epgG').value=d.epg_url||'';$('duyG').value=d.duyuru||''});
 }
+function cfgM3uDen(u,cb){ /* M3U-test: direkt→relay-fallback (APK-ile-ayni-mantik) */
+ var L=[u,'https://api.allorigins.win/raw?url='+encodeURIComponent(u)],i=0;
+ function d(){if(i>=L.length){cb(null);return}
+  fetch(L[i],{mode:'cors'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){cb(t||null)}).catch(function(){i++;d()})}
+ d();
+}
+$('m3uTst').onclick=function(){
+ var u=($('m3uG').value||'').trim();
+ if(!u){$('cfgDurum').textContent='Önce-M3U-linkini-yapıştır';return}
+ $('cfgDurum').textContent='⏳ link-test-ediliyor…';
+ cfgM3uDen(u,function(t){
+  if(!t){$('cfgDurum').textContent='✗ Link-alınamadı (CORS/yanlış) — APK-relay-fallback-deneyecek ama-linki-kontrol-et';return}
+  var sl=t.split(/\r?\n/),n=0,gr={},i=0;
+  for(i=0;i<sl.length;i++){var s=sl[i].trim();if(s.indexOf('#EXTINF')===0){n++;var mg=s.match(/group-title="([^"]*)"/);if(mg)gr[mg[1]]=1}}
+  var gk=Object.keys(gr);
+  $('cfgDurum').textContent='✓ '+n+'-kanal'+(gk.length?' · '+gk.length+'-grup ('+gk.slice(0,3).join(', ')+(gk.length>3?'…':'')+')':'')+' — şimdi-💾-GÖNDER';
+ });
+};
+$('m3uSite').onclick=function(){$('m3uG').value='https://mehmettt21.github.io/yayin-cekici-liste/get.php';$('m3uTst').onclick()};
+$('cfgApk').onclick=function(){window.open('https://mehmettt21.github.io/yayin-cekici-liste/vip/','_blank')};
 $('cfgK').onclick=function(){
- var d={m3u_url:($('m3uG').value||'').trim(),epg_url:($('epgG').value||'').trim(),duyuru:($('duyG').value||'').trim()};
+ var d={m3u_url:($('m3uG').value||'').trim(),epg_url:($('epgG').value||'').trim(),duyuru:($('duyG').value||'').trim(),guncelleme:new Date().toISOString()};
  $('cfgDurum').textContent='⏳ yazılıyor…';
  ghYaz('vip_config.json',JSON.stringify(d),'vip-config: admin-guncelle (apk-canli-alir)',function(ok){
-  $('cfgDurum').textContent=ok?'✔ Gönderildi — üye-appleri-≤3-dk-içinde-uygular':'✗ yazılamadı (token?)';
+  $('cfgDurum').textContent=ok?'✔ Gönderildi — APK-≤3-dk-içinde-alır (📱-butonuyla-canlı-doğrula)':'✗ yazılamadı (token?)';
  });
 };
 /* ---- DURUM ---- */
