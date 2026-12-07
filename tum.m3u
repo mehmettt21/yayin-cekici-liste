@@ -138,7 +138,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F357442962000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TV8,5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="4K TR: TVNET HD" tvg-name="4K TR: TVNET HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",4K TR: TVNET HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1738739277000000000000
@@ -2684,7 +2684,7 @@ https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jV1hqBXmLpVnw0s3R5
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TV8,5
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Teve2
 https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
@@ -5236,25 +5236,25 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extensi
 https://digitaliptvx.com/duzenle/play/1907/main/yaban-tv.m3u8
 #EXTINF:-1 tvg-id="Yaban TV Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-name="Yaban TV Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Avcılık & Doğa Sporu",Yaban TV Yedek (720p | 25 FPS | 2.04 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/yaban-tv.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Channel (1080p | 25 FPS | 5.97 Mbps)" tvg-name="Tarih & Suç',Discovery Channel (1080p | 25 FPS | 5.97 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Channel (1080p | 25 FPS | 5.97 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Channel (1080p | 25 FPS | 5.97 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Discovery Channel (1080p | 25 FPS | 5.97 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/discovery-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Channel Yedek (1080p | 25 FPS | 1.71 Mbps)" tvg-name="Tarih & Suç',Discovery Channel Yedek (1080p | 25 FPS | 1.71 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Channel Yedek (1080p | 25 FPS | 1.71 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Channel Yedek (1080p | 25 FPS | 1.71 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Discovery Channel Yedek (1080p | 25 FPS | 1.71 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/discovery-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery ID (1080p | 25 FPS | 4.00 Mbps)" tvg-name="Tarih & Suç',Discovery ID (1080p | 25 FPS | 4.00 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery ID (1080p | 25 FPS | 4.00 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery ID (1080p | 25 FPS | 4.00 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Discovery ID (1080p | 25 FPS | 4.00 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/discovery-id.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery ID Yedek (720p | 25 FPS | 2.67 Mbps)" tvg-name="Tarih & Suç',Discovery ID Yedek (720p | 25 FPS | 2.67 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery ID Yedek (720p | 25 FPS | 2.67 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery ID Yedek (720p | 25 FPS | 2.67 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Discovery ID Yedek (720p | 25 FPS | 2.67 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/discovery-id.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery Science (1080p | 25 FPS | 1.98 Mbps)" tvg-name="Tarih & Suç',Discovery Science (1080p | 25 FPS | 1.98 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery Science (1080p | 25 FPS | 1.98 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery Science (1080p | 25 FPS | 1.98 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Discovery Science (1080p | 25 FPS | 1.98 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/discovery-science.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Discovery World (1080p | 25 FPS | 3.29 Mbps)" tvg-name="Tarih & Suç',Discovery World (1080p | 25 FPS | 3.29 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Discovery World (1080p | 25 FPS | 3.29 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Discovery World (1080p | 25 FPS | 3.29 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Discovery World (1080p | 25 FPS | 3.29 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/discovery-world.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",History Channel (1080p | 25 FPS | 1.23 Mbps)" tvg-name="Tarih & Suç',History Channel (1080p | 25 FPS | 1.23 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',History Channel (1080p | 25 FPS | 1.23 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="History Channel (1080p | 25 FPS | 1.23 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",History Channel (1080p | 25 FPS | 1.23 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/history-channel.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Tarih TV (1080p | 25 FPS | 3.56 Mbps)" tvg-name="Tarih & Suç',Tarih TV (1080p | 25 FPS | 3.56 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Tarih TV (1080p | 25 FPS | 3.56 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Tarih TV (1080p | 25 FPS | 3.56 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih TV (1080p | 25 FPS | 3.56 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/tarih-tv.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Viasat History (1080p | 25 FPS | 1.94 Mbps)" tvg-name="Tarih & Suç',Viasat History (1080p | 25 FPS | 1.94 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Viasat History (1080p | 25 FPS | 1.94 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Viasat History (1080p | 25 FPS | 1.94 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Viasat History (1080p | 25 FPS | 1.94 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/viasat-history.m3u8
-#EXTINF:-1 tvg-id="Tarih & Suç",Viasat History Yedek (1080p | 25 FPS | 1.23 Mbps)" tvg-name="Tarih & Suç',Viasat History Yedek (1080p | 25 FPS | 1.23 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Tarih & Suç',Viasat History Yedek (1080p | 25 FPS | 1.23 Mbps)
+#EXTINF:-1 tvg-id="Tarih & Suç" tvg-name="Viasat History Yedek (1080p | 25 FPS | 1.23 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Bilim, Tarih & Suç",Viasat History Yedek (1080p | 25 FPS | 1.23 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/viasat-history.m3u8
 #EXTINF:-1 tvg-id="Animal Planet (720p | 25 FPS | 1.64 Mbps)" tvg-name="Animal Planet (720p | 25 FPS | 1.64 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Belgesel - Doğa & Yaban",Animal Planet (720p | 25 FPS | 1.64 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/animal-planet.m3u8
@@ -5476,17 +5476,17 @@ https://digitaliptvx.com/duzenle/play/1907/main/powerturk-slow.m3u8
 https://digitaliptvx.com/duzenle/play/1907/main/powerturk-taptaze.m3u8
 #EXTINF:-1 tvg-id="Ahmet Kaya (1080p | 30 FPS | 7.52 Mbps)" tvg-name="Ahmet Kaya (1080p | 30 FPS | 7.52 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Sanatçı Kanalları",Ahmet Kaya (1080p | 30 FPS | 7.52 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/ahmet-kaya.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Ekin Türk TV (576p | 50 FPS | 1.69 Mbps)" tvg-name="Arabesk & Genel TV',Ekin Türk TV (576p | 50 FPS | 1.69 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Ekin Türk TV (576p | 50 FPS | 1.69 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Ekin Türk TV (576p | 50 FPS | 1.69 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Ekin Türk TV (576p | 50 FPS | 1.69 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/ekin-turk-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",Milyon TV (1080p | 25 FPS | 8.00 Mbps)" tvg-name="Arabesk & Genel TV',Milyon TV (1080p | 25 FPS | 8.00 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',Milyon TV (1080p | 25 FPS | 8.00 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="Milyon TV (1080p | 25 FPS | 8.00 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Milyon TV (1080p | 25 FPS | 8.00 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/milyon-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TMB TV (1080p | 38 FPS | 1.92 Mbps)" tvg-name="Arabesk & Genel TV',TMB TV (1080p | 38 FPS | 1.92 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TMB TV (1080p | 38 FPS | 1.92 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TMB TV (1080p | 38 FPS | 1.92 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",TMB TV (1080p | 38 FPS | 1.92 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/tmb-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TMB TV Yedek (1080p | 25 FPS | 1.95 Mbps)" tvg-name="Arabesk & Genel TV',TMB TV Yedek (1080p | 25 FPS | 1.95 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TMB TV Yedek (1080p | 25 FPS | 1.95 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TMB TV Yedek (1080p | 25 FPS | 1.95 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",TMB TV Yedek (1080p | 25 FPS | 1.95 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/tmb-tv.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TRT Müzik (720p | 25 FPS | 4.50 Mbps)" tvg-name="Arabesk & Genel TV',TRT Müzik (720p | 25 FPS | 4.50 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TRT Müzik (720p | 25 FPS | 4.50 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TRT Müzik (720p | 25 FPS | 4.50 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",TRT Müzik (720p | 25 FPS | 4.50 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/trt-muzik.m3u8
-#EXTINF:-1 tvg-id="Arabesk & Genel TV",TRT Müzik Yedek (576p | 25 FPS | 4.32 Mbps)" tvg-name="Arabesk & Genel TV',TRT Müzik Yedek (576p | 25 FPS | 4.32 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",Arabesk & Genel TV',TRT Müzik Yedek (576p | 25 FPS | 4.32 Mbps)
+#EXTINF:-1 tvg-id="Arabesk & Genel TV" tvg-name="TRT Müzik Yedek (576p | 25 FPS | 4.32 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Müzik - Türkü, Arabesk & Genel TV",TRT Müzik Yedek (576p | 25 FPS | 4.32 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/trt-muzik.m3u8
 #EXTINF:-1 tvg-id="Fix Cinema Action (800p | 25 FPS | 3.74 Mbps)" tvg-name="Fix Cinema Action (800p | 25 FPS | 3.74 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Sinema - Fix Cinema",Fix Cinema Action (800p | 25 FPS | 3.74 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/fix-cinema-action.m3u8
@@ -5746,9 +5746,9 @@ https://digitaliptvx.com/duzenle/play/1907/main/trt-spor-2.m3u8
 https://digitaliptvx.com/duzenle/play/1907/main/trt-spor-yildiz.m3u8
 #EXTINF:-1 tvg-id="TRT Spor Yıldız Yedek (720p | 25 FPS | 1.89 Mbps)" tvg-name="TRT Spor Yıldız Yedek (720p | 25 FPS | 1.89 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Spor - Ulusal & Şifresiz",TRT Spor Yıldız Yedek (720p | 25 FPS | 1.89 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/trt-spor-yildiz.m3u8
-#EXTINF:-1 tvg-id="TV8,5 (1080p | 50 FPS | 7.60 Mbps)" tvg-name="TV8,5 (1080p | 50 FPS | 7.60 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Spor - Ulusal & Şifresiz",TV8,5 (1080p | 50 FPS | 7.60 Mbps)
+#EXTINF:-1 tvg-id="TV8,5 (1080p | 50 FPS | 7.60 Mbps)" tvg-name="5 (1080p | 50 FPS | 7.60 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Spor - Ulusal & Şifresiz",5 (1080p | 50 FPS | 7.60 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/tv8-5.m3u8
-#EXTINF:-1 tvg-id="TV8,5 Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-name="TV8,5 Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Spor - Ulusal & Şifresiz",TV8,5 Yedek (720p | 25 FPS | 2.04 Mbps)
+#EXTINF:-1 tvg-id="TV8,5 Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-name="5 Yedek (720p | 25 FPS | 2.04 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Spor - Ulusal & Şifresiz",5 Yedek (720p | 25 FPS | 2.04 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/yedek/tv8-5.m3u8
 #EXTINF:-1 tvg-id="Automoto La Chaîne (540p | 25 FPS | 1.52 Mbps)" tvg-name="Automoto La Chaîne (540p | 25 FPS | 1.52 Mbps)" tvg-logo="" group-title="📡 Canlı Yayınlar | digitaliptvx.com | Spor - Uluslararası & NBA",Automoto La Chaîne (540p | 25 FPS | 1.52 Mbps)
 https://digitaliptvx.com/duzenle/play/1907/main/automoto-la-chaine.m3u8
