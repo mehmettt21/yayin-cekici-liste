@@ -1132,7 +1132,7 @@ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/vip_
 $('admSifK').onclick=function(){
  var s=($('admSif').value||'');
  if(s.length<4){toast('✗ Şifre-min-4');return}
- var t=(localStorage.getItem('ghp')||'');
+ var t=(localStorage.getItem('gh_token')||'');
  if(!t){toast('✗ Önce-siteye-giriş (token)');return}
  (async function(){
   const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('MP-ADMIN::'+s));
