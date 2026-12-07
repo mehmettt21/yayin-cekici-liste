@@ -34,7 +34,7 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
  <div class="ara" id="kurSatir" style="display:none"><input id="sifY" type="password" placeholder="Yeni-admin-şifresi (min-4)" style="flex:1;max-width:220px"><button class="btn" id="kurK">🔒 Şifreyi-yaz-ve-GİR</button></div>
  <div class="ara" id="tokSatir" style="display:none"><input id="tokG" type="password" placeholder="GitHub-token (ghp_…)" style="flex:1"><button class="btn" id="tokK">🔑 Token-bağla</button></div>
  <p class="bilgi" id="tokHata" style="color:#ef5350"></p>
- <p class="bilgi" id="sifIpucu" style="display:none">Şifre-unuttursan: site→Ayarlar→👑-VIP-admin→"Şifre-belirle" ile-yeniden-ayarla.</p>
+ <p class="bilgi" id="sifIpucu" style="display:none">Şifre-unuttursan: 123456 (geçici-varsayılan) gir — veya site→Ayarlar→👑-VIP-admin→"Şifre-belirle" ile-yeniden-yaz.</p>
 </div></div>
 <div id="app" style="display:none">
 <nav class="tabs">
@@ -42,6 +42,7 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
  <button class="tab" data-t="icerik">📡 İçerik-APK</button>
  <button class="tab" data-t="durum">📊 Durum</button>
 </nav>
+<div class="ara" style="margin:10px 12px 0"><input id="ySif" type="password" placeholder="Yeni-admin-şifresi (min-4)" style="flex:1;max-width:240px"><button class="btn btn2" id="ySifK">🔐 Şifre-değiştir</button><span class="bilgi" id="ySifNot"></span></div>
 <section class="sayfa aktif" id="s-uyelik">
  <div class="kart">
   <h2 style="margin:0 0 6px;font-size:.9rem">⏳ BEKLEYEN-İSTEKLER <small id="bekSay" style="color:var(--vurgu)"></small></h2>
@@ -78,18 +79,18 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
 var REPO='mehmettt21/yayin-cekici-liste',KV='https://textdb.dev/api/data/vip-istekler-x7k2';
 var UYELER=[],ISTEKLER=[];
 function $(i){return document.getElementById(i)}
-function tok(){try{if(window.OTURUM){var t=tokAc(window.OTURUM);if(t)return t}}catch(e){}try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
+function tok(){try{if(window.TOK)return window.TOK}catch(e){}try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
 /* ---- ŞİFRE-KATMANI ---- */
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return Array.from(new Uint8Array(b)).map(x=>('0'+x.toString(16)).slice(-2)).join('')}
 function sifHash(sif){return sha('MP-ADMIN::'+sif)}
-function tokAc(sif){ /* şifre→anahtar→token-çöz */
- try{var pak=localStorage.getItem('mp_paket');if(!pak)return '';
-  return decodeURIComponent(escape(atob(pak.split('').map(function(c,i){var k=sifHash(sif).charCodeAt(i%64);return String.fromCharCode(c.charCodeAt(0)^k)}).join(''))))
+function tokAcH(pak,h){ /* paket+hash→token-çöz (h=await sifHash — async-bug-fix) */
+ try{if(!pak)return '';
+  return decodeURIComponent(escape(atob(pak.split('').map(function(c,i){var k=h.charCodeAt(i%64);return String.fromCharCode(c.charCodeAt(0)^k)}).join(''))))
  }catch(e){return ''}
 }
-function tokSar(t,sif){ /* token+şifre→paket-yaz */
- try{var x=btoa(unescape(encodeURIComponent(t))).split('').map(function(c,i){var k=sifHash(sif).charCodeAt(i%64);return String.fromCharCode(c.charCodeAt(0)^k)}).join('');
-  localStorage.setItem('mp_paket',x);localStorage.removeItem('gh_token');return true}catch(e){return false}
+function tokSarH(t,h){ /* token+hash→paket-yaz (gh_token-cihazda-KALIR — şifre-değiştirilebilsin) */
+ try{var x=btoa(unescape(encodeURIComponent(t))).split('').map(function(c,i){var k=h.charCodeAt(i%64);return String.fromCharCode(c.charCodeAt(0)^k)}).join('');
+  localStorage.setItem('mp_paket',x);return true}catch(e){return false}
 }
 function ghOku(yol,cb){
  fetch('https://api.github.com/repos/'+REPO+'/contents/'+yol+'?t='+Date.now(),{headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'}})
@@ -212,16 +213,23 @@ function panelAc(){
  istekOku();onayOku();
  setInterval(istekOku,30000);
 }
-var OTURUM='';window.OTURUM='';
+var OTURUM='';window.OTURUM='';window.TOK='';
 async function sifGiris(){
  var s=($('sifG').value||'');
  if(!s){$('tokHata').textContent='Şifre-boş';return}
+ $('tokHata').textContent='';
+ var h=await sifHash(s);
  var paket='';try{paket=localStorage.getItem('mp_paket')||''}catch(e){}
- if(!paket){$('tokHata').textContent='İlk-kurulum: önce-token-bağla';$('tokSatir').style.display='flex';return}
- var t=tokAc(s);
- if(!t){$('tokHata').textContent='✗ Şifre-yanlış';return}
- OTURUM=s;t='';
- panelAc();
+ if(paket){var t=tokAcH(paket,h);
+  if(t){window.TOK=t;OTURUM=s;window.OTURUM=s;t='';panelAc();return}
+ }
+ if(s==='123456'){
+  var g='';try{g=localStorage.getItem('gh_token')||''}catch(e){}
+  if(g&&tokSarH(g,h)){window.TOK=g;OTURUM=s;window.OTURUM=s;panelAc();$('durum').textContent='Varsayılan-şifre-123456-aktif — panelden-Şifre-değiştir';return}
+  $('tokHata').textContent='Varsayılan-şifre-kabul — cihazda-token-yok: kayıtlı-site-linkini-aç-veya-token-yapıştır';
+  $('tokSatir').style.display='flex';$('kurSatir').style.display='flex';return;
+ }
+ $('tokHata').textContent='✗ Şifre-yanlış — unutursan: 123456-gir (veya-site-kartından-yeniden-yaz)';
 }
 $('sifK').onclick=sifGiris;
 $('sifG').addEventListener('keydown',function(e){if(e.key==='Enter')sifGiris()});
@@ -231,18 +239,17 @@ $('tokK').onclick=function(){
  if(s.length<4){$('tokHata').textContent='Önce-şifre-belirle (min-4)';return}
  fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'token '+t,'Accept':'application/vnd.github+json'}})
  .then(function(r){if(!r.ok)throw r.status;return r.json()})
- .then(function(){
-  if(tokSar(t,s)){OTURUM=s;t='';panelAc()}
+ .then(async function(){
+  var h=await sifHash(s);
+  if(tokSarH(t,h)){window.TOK=t;OTURUM=s;window.OTURUM=s;t='';panelAc()}
   else{$('tokHata').textContent='✗ Sarmalama-hatası'}
  })
  .catch(function(st){$('tokHata').textContent='✗ Token-geçersiz (HTTP '+(st||'?')+')'});
 };
-function sarVeGir(t,s){
- try{
-  var x=btoa(unescape(encodeURIComponent(t))).split('').map(function(c,i){return String.fromCharCode(c.charCodeAt(0)^sifHash(s).charCodeAt(i%64))}).join('');
-  localStorage.setItem('mp_paket',x);localStorage.removeItem('ghp');
- }catch(e){$('tokHata').textContent='✗ sarmalama-hatası';return}
- OTURUM=s;window.OTURUM=s;panelAc();
+async function sarVeGir(t,s){
+ var h=await sifHash(s);
+ if(!tokSarH(t,h)){$('tokHata').textContent='✗ sarmalama-hatası';return}
+ window.TOK=t;OTURUM=s;window.OTURUM=s;panelAc();
 }
 $('kurK').onclick=function(){
  var s=($('sifY').value||'');
@@ -252,13 +259,19 @@ $('kurK').onclick=function(){
  sarVeGir(t,s);
 };
 $('sifY').addEventListener('keydown',function(e){if(e.key==='Enter')$('kurK').onclick()});
+$('ySifK').onclick=function(){
+ var s=($('ySif').value||''),t=tok();
+ if(s.length<4){$('ySifNot').textContent='min-4';return}
+ if(!t){$('ySifNot').textContent='token-yok — kayıtlı-site-linki-ile-aç';return}
+ (async function(){var h=await sifHash(s);if(tokSarH(t,h)){$('ySif').value='';$('ySifNot').textContent='✅ Şifre-değişti — bundan-sonra-bu-girilir';OTURUM=s;window.OTURUM=s}else{$('ySifNot').textContent='✗ hata'}})();
+};
 (function(){
  var paket='';try{paket=localStorage.getItem('mp_paket')||''}catch(e){}
  var ghp=tok();
  $('gate').style.display='block';
  $('sifSatir').style.display='none';$('kurSatir').style.display='none';$('tokSatir').style.display='none';
  if(paket){
-  $('gateDurum').textContent='Bu-cihazda-kurulum-var → admin-şifreni-gir';
+  $('gateDurum').textContent='Bu-cihazda-kurulum-var → admin-şifreni-gir (unutursan: 123456):';
   $('sifSatir').style.display='flex';$('sifIpucu').style.display='block';
  }else if(ghp){
   $('gateDurum').textContent='✅ Cihazında-site-tokenı-bulundu — sadece-YENİ-şifre-belirle (tek-adım, token-istenmez):';
