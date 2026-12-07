@@ -775,11 +775,13 @@ def digi_tur(url):
         return
     import digi_fetcher
     print("🔑 DIGI girişli-tur başlıyor…", flush=True)
-    ok, sure, sonuc = guvenli_cek("digi",
-                                  lambda: digi_fetcher.cek(uu, pp,
-                                                           log=_log_pref("digi")),
-                                  butce_ayir("digi", HIZLI_TAM_BUTCE))
-    if ok and isinstance(sonuc, list) and sonuc:
+    sonuc = None
+    try:
+        sonuc = digi_fetcher.cek(uu, pp, log=_log_pref("digi"))  # hizli-istek;
+        # mp-köprüsü-gereksiz (dönüş-değeri-direkt: liste ya da hata-metni)
+    except Exception as _e:
+        sonuc = "cekim-hatasi: %s" % _e
+    if isinstance(sonuc, list) and sonuc:
         eski_tum = m3u_oku("tum.m3u")
         urlset = {e["url"] for e in eski_tum}
         eklenen = [e for e in sonuc if e["url"] not in urlset]
@@ -793,7 +795,7 @@ def digi_tur(url):
               flush=True)
     else:
         _istek_sonuc_ekle({"url": url, "sonuc": "giriş/yayın-başarısız",
-                           "neden": _sn_oku() or str(sonuc)[:200]})
+                           "neden": str(sonuc)[:220] or "çekim-başarısız"})
         print("⚠ digi turu sonuç vermedi:", str(sonuc)[:200], flush=True)
 
 
