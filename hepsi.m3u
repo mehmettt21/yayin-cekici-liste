@@ -2010,8 +2010,6 @@ http://31.43.191.154:8008/sunshine/zoaJ6lmIK6eahDhppyF8SM714NcxFnOZxmxB1r5BW9Wru
 https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9TNtYAYzQnusJO2UCFaNyxK32R2TFUTePkVfZ0dKlXhk-3BWI2H2tgo8uul1SFCxK0Xt14NrUtOEnluhCUXGLMFGOeWuKLDAvpYhmdOyqAHiiPpMFNqaE2vuKqKkN5et2DonkEPY3obGs9HODPD6HLRK4qskll0bSDYRBK0hic4pHVKK2qJW_iJGMjm7-Ww26Bqc-qnmtNyfmfwwVpREERrgPKStYQtQ8edtySxk8hce3BEvQqILPptj_VY2bq3d/hls/index.m3u8
 #EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Business",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Culture",KRT
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Entertainment",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Entertainment",Kanal 7
@@ -2304,8 +2302,6 @@ https://andro.evrenesoglu219.click/checklist/androstreamlivets4.m3u8
 https://g1b.d72577a9dd0ec74.cfd/ex1/mono.m3u8
 #EXTINF:-1 tvg-id="🟡 Sarı Spor 2" tvg-name="🟡 Sarı Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 2
 https://e.totozifu.cyou/hls/913394/index.m3u8?t=OTEzMzk0fDE3OTY1ODkwNDR8fHx8MTExYThiZWY.BVttJKnF-yl4d2B6kKWqr19lXk72V958ZvfV1B9E_f0
-#EXTINF:-1 tvg-id="🟡 Sarı Spor 3" tvg-name="🟡 Sarı Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 3
-https://raw.githubusercontent.com/Playtvapp/Playdeneme/main/channels/Exxen_HD.m3u8
 #EXTINF:-1 tvg-id="🟡 Sarı Spor 6" tvg-name="🟡 Sarı Spor 6" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 6
 https://e.totozifu.cyou/hls/913386/index.m3u8?t=OTEzMzg2fDE3OTY1ODkwNjF8fHx8MTExYThiZWY.uNAE12bth-N_Kf2hKq15TxukMKWB50PI7cfhFf1_oBA
 #EXTINF:-1 tvg-id="🟡 Sarı Spor 7" tvg-name="🟡 Sarı Spor 7" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",🟡 Sarı Spor 7
