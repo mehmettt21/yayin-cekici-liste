@@ -333,14 +333,9 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <p class="bilgi" style="margin-bottom:8px"><b>App</b>: <a class="btn btn2" href="vip/" target="_blank" style="padding:6px 10px;width:auto">🎬 VIP-uygulamasını-aç</a> · üyeler-e-posta+şifre-kayıt-olur, sana-<b>VIP-XXXX-XXXX</b>-kodu-gönderir → aşağıda-onayla. <b>Global-M3U</b>: URL-ver → TÜM-üyeler-o-listeyi-izler. <b>Duyuru/EPG</b>: opsiyonel.</p>
  <div class="ara"><input id="vcfgM3u" placeholder="Global-M3U-URL (boş=CDN-listeleri)" style="flex:1;min-width:150px"><input id="vcfgEpg" placeholder="XMLTV-EPG-URL (ops.)" style="flex:1;min-width:130px"></div>
  <div class="ara"><input id="vcfgDuy" placeholder="📢 Duyuru-metni (ops.)" style="flex:1"><button class="btn" id="vcfgK" style="width:auto">💾 VIP-Ayar-Yaz</button></div>
- <div class="ara" style="margin-top:4px">
-  <input id="uyeKod" placeholder="VIP-XXXX-XXXX" autocomplete="off" style="flex:1;min-width:130px">
-  <input id="uyeAd" placeholder="Üye-adı/e-posta" autocomplete="off" style="flex:1;min-width:110px">
-  <select id="uyePlan" style="min-width:110px"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option><option value="premium">premium-özel</option></select>
-  <button class="btn" id="uyeOnay" style="width:auto;padding:0 14px">✔ Onayla</button>
- </div>
  <div id="uyeListe" style="margin-top:8px"></div>
- <button class="btn btn2" id="uyeYenile" style="margin-top:6px">↻ Üye-listesi-yenile</button>
+ <button class="btn btn2" id="uyeYenile" style="margin-top:6px">↻ Bekleyenleri-yenile</button>
+ <p class="bilgi">ℹ Bekleyen-istede-her-üye-için: plan-seç + <b>✔ Onayla</b> (ya-da ✗ Red). Onaylanan-app'inde-otomatik-açılır.</p>
 
 
 </div>
@@ -1065,22 +1060,50 @@ function uyeYaz(msj){
   if(ok)uyeOku();
  });
 }
-$('uyeOnay').onclick=function(){
- var kod=($('uyeKod').value||'').trim().toUpperCase(),ad=($('uyeAd').value||'').trim(),plan=$('uyePlan').value;
- if(!/^VIP-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(kod)){toast('✗ Format: VIP-XXXX-XXXX');return}
- var bitis=(plan==='sinirsiz'||plan==='premium')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
- fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
+/* bekleyen-istekleri-oku → her-satıra-[plan+✔/✗] */
+function istekOku(){
+ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/istekler.json?t='+Date.now())
  .then(function(r){return r.json()})
- .then(function(d){
-  UYELER=(d&&d.uyeler)||[];
-  var v=null;UYELER.forEach(function(u){if(u.kod===kod)v=u});
-  var k={kod:kod,ad:ad||'Üye',plan:plan,bitis:bitis,onay:new Date().toISOString().slice(0,19)};
-  if(v){v.ad=k.ad;v.plan=k.plan;v.bitis=k.bitis;v.onay=k.onay}else UYELER.push(k);
-  uyeYaz('onay '+kod);
-  $('uyeKod').value='';$('uyeAd').value='';
- }).catch(function(){UYELER=[{kod:kod,ad:ad||'Üye',plan:plan,bitis:bitis}];uyeYaz('ilk-onay')});
-};
-$('uyeYenile').onclick=uyeOku;
+ .then(function(d){ISTEKLER=(d&&d.istekler)||[];istekListeCiz()})
+ .catch(function(){ISTEKLER=[];istekListeCiz()});
+}
+var ISTEKLER=[];
+function istekListeCiz(){
+ var el=$('uyeListe');if(!el)return;
+ if(!ISTEKLER.length){el.innerHTML='<p class="bilgi">Bekleyen-istek-yok.</p>';return}
+ var s='<div style="display:flex;flex-direction:column;gap:6px">';
+ ISTEKLER.forEach(function(u,i){
+  s+='<div style="display:flex;gap:6px;align-items:center;border:1px solid var(--cizgi);border-radius:10px;padding:8px 10px;flex-wrap:wrap"><b style="color:var(--vurgu)">'+String(u.ad||'').replace(/</g,'&lt;')+'</b><small style="color:var(--ikinci)">'+String(u.kod||'')+' · '+String(u.zaman||'').slice(0,16).replace('T',' ')+'</small><select data-plan="'+i+'" style="min-width:92px;padding:6px"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option></select><button class="btn" data-onay="'+i+'" style="width:auto;padding:6px 12px">✔</button><button class="btn btn2" data-red="'+i+'" style="width:auto;padding:6px 10px">✗</button></div>';
+ });
+ s+='</div>';el.innerHTML=s;
+ Array.prototype.forEach.call(el.querySelectorAll('[data-onay]'),function(b){
+  b.onclick=function(){istekKarar(+b.dataset.onay, el.querySelector('[data-plan="'+b.dataset.onay+'"]').value)};
+ });
+ Array.prototype.forEach.call(el.querySelectorAll('[data-red]'),function(b){
+  b.onclick=function(){istekKarar(+b.dataset.red, null)};
+ });
+}
+function istekKarar(i,plan){
+ var u=ISTEKLER[i];if(!u)return;
+ /* 1) istek-listeden-düş */
+ ISTEKLER.splice(i,1);
+ ghYaz('istekler.json',JSON.stringify({istekler:ISTEKLER,guncelleme:new Date().toISOString().slice(0,19)}),'vip-istek: '+(plan?'onay':'red')+' '+u.ad,function(){});
+ /* 2) onaysa → uyeler.json'a-ekle */
+ if(plan){
+  var bitis=(plan==='sinirsiz')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
+  fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
+  .then(function(r){return r.json()})
+  .then(function(d){
+   UYELER=(d&&d.uyeler)||[];
+   var v=null;UYELER.forEach(function(x){if(x.eh===u.eh||x.kod===u.kod)v=x});
+   var kay={kod:u.kod,ad:u.ad,eh:u.eh,plan:plan,bitis:bitis,onay:new Date().toISOString().slice(0,19)};
+   if(v){v.ad=kay.ad;v.plan=kay.plan;v.bitis=kay.bitis;v.onay=kay.onay}else UYELER.push(kay);
+   uyeYaz('onay '+u.ad+' ('+plan+')');
+  }).catch(function(){UYELER=[{kod:u.kod,ad:u.ad,eh:u.eh,plan:plan,bitis:bitis}];uyeYaz('ilk-onay')});
+ }else toast('✗ '+u.ad+' reddedildi');
+ istekListeCiz();
+}
+$('uyeYenile').onclick=function(){istekOku();uyeOku()};
 $('vcfgK').onclick=function(){
  var d={m3u_url:($('vcfgM3u').value||'').trim(),epg_url:($('vcfgEpg').value||'').trim(),duyuru:($('vcfgDuy').value||'').trim()};
  ghYaz('vip_config.json',JSON.stringify(d),'vip-config: admin-ayar (m3u='+((d.m3u_url?'VAR':'bos'))+')',function(ok){toast(ok?'💾 vip_config ✓ — üyeler-2dk-içinde-uygular':'✗ yazılamadı')});
@@ -1089,7 +1112,7 @@ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/vip_
 .then(function(r){return r.json()})
 .then(function(d){if($('vcfgM3u'))$('vcfgM3u').value=d.m3u_url||'';if($('vcfgEpg'))$('vcfgEpg').value=d.epg_url||'';if($('vcfgDuy'))$('vcfgDuy').value=d.duyuru||''})
 .catch(function(){});
-try{uyeOku()}catch(e){}
+try{uyeOku();istekOku()}catch(e){}
 
 
 function sunucuCiz(k){
