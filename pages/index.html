@@ -328,6 +328,19 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
   <button class="btn btn2" id="digiKayit" style="width:auto;padding:0 14px">Kaydet</button>
  </div>
  <p class="bilgi">ℹ Bu-bilgiler-<b>SADECE-cihazında</b> durur (repoya-YAZILMAZ). Kaydettikten-sonra-sohbetten <b>«digi-bağla»</b>-de: bilgiler-<b>GitHub-Actions-SECRET</b>-olarak-bağlanır (repoda-hiç-görünmez) → bot-giriş-yapıp-yayınları-çeker. Hesap-yoksa: kayıt-sadece-sitenin-Telegram-botundan (yönetici-onaylı).</p>
+ <div class="ayrac" style="margin:14px 0 10px"></div>
+ <div class="etik" style="color:var(--vurgu);font-size:.82rem">👑 MEHMETPLAY VIP — ADMIN (sadece-sen)</div>
+ <p class="bilgi" style="margin-bottom:8px"><b>App</b>: <a class="btn btn2" href="vip/" target="_blank" style="padding:6px 10px;width:auto">🎬 VIP-uygulamasını-aç</a> · üyeler-e-posta+şifre-kayıt-olur, sana-<b>VIP-XXXX-XXXX</b>-kodu-gönderir → aşağıda-onayla. <b>Global-M3U</b>: URL-ver → TÜM-üyeler-o-listeyi-izler. <b>Duyuru/EPG</b>: opsiyonel.</p>
+ <div class="ara"><input id="vcfgM3u" placeholder="Global-M3U-URL (boş=CDN-listeleri)" style="flex:1;min-width:150px"><input id="vcfgEpg" placeholder="XMLTV-EPG-URL (ops.)" style="flex:1;min-width:130px"></div>
+ <div class="ara"><input id="vcfgDuy" placeholder="📢 Duyuru-metni (ops.)" style="flex:1"><button class="btn" id="vcfgK" style="width:auto">💾 VIP-Ayar-Yaz</button></div>
+ <div class="ara" style="margin-top:4px">
+  <input id="uyeKod" placeholder="VIP-XXXX-XXXX" autocomplete="off" style="flex:1;min-width:130px">
+  <input id="uyeAd" placeholder="Üye-adı/e-posta" autocomplete="off" style="flex:1;min-width:110px">
+  <select id="uyePlan" style="min-width:110px"><option value="7">7-gün</option><option value="15">15-gün</option><option value="30">30-gün</option><option value="sinirsiz">♾ Sınırsız</option><option value="premium">premium-özel</option></select>
+  <button class="btn" id="uyeOnay" style="width:auto;padding:0 14px">✔ Onayla</button>
+ </div>
+ <div id="uyeListe" style="margin-top:8px"></div>
+ <button class="btn btn2" id="uyeYenile" style="margin-top:6px">↻ Üye-listesi-yenile</button>
 
 
 </div>
@@ -1026,6 +1039,57 @@ $('relTest').onclick=function(){
 $('relayKayit').onclick=function(){var v=$('relayGir').value.trim();try{localStorage.setItem('ozelRelay',v)}catch(e){}RELAY_CACHE=null;RELAY_ZAMAN=0;toast(v?'🌐 Relay kaydedildi — kilitli yayınlar önce relay-denenecek':'Relay temizlendi')};
 try{$('digiU').value=(localStorage.getItem('digiU')||'')}catch(e){}
 $('digiKayit').onclick=function(){try{localStorage.setItem('digiU',$('digiU').value.trim());localStorage.setItem('digiP',$('digiP').value)}catch(e){}toast('🔑 digitaliptvx-giriş cihaza-kaydedildi — sohbetten «digi-bağla»-de')};
+/* ---- 90: VIP-ADMIN (tanımlar-önce; çağrılar-en-son) ---- */
+var UYELER=[];
+function uyeKalan(b){if(!b||b>='9999')return '♾ SINIRSIZ';var g=Math.ceil((Date.parse(b+'T23:59:59')-Date.now())/864e5);return g>0?g+' gün':'SÜRE-BİTTİ'}
+function uyeOku(){
+ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
+ .then(function(r){return r.json()})
+ .then(function(d){UYELER=(d&&d.uyeler)||[];uyeListeCiz()})
+ .catch(function(){var el=$('uyeListe');if(el)el.innerHTML='<p class="bilgi">⚠ okunamadı — ↻</p>'});
+}
+function uyeListeCiz(){
+ var el=$('uyeListe');if(!el)return;
+ if(!UYELER.length){el.innerHTML='<p class="bilgi">Henüz-üye-yok.</p>';return}
+ var s='<div style="display:flex;flex-direction:column;gap:6px">';
+ UYELER.forEach(function(u,i){
+  s+='<div style="display:flex;gap:8px;align-items:center;border:1px solid var(--cizgi);border-radius:10px;padding:8px 10px;flex-wrap:wrap"><b style="font-family:var(--fontm);color:var(--vurgu)">'+String(u.kod).replace(/</g,'&lt;')+'</b><span>'+String(u.ad||'').replace(/</g,'&lt;')+'</span><small style="color:var(--ikinci)">'+String(u.plan||'?')+' · '+uyeKalan(u.bitis)+'</small><button class="btn btn2" data-usil="'+i+'" style="width:auto;padding:4px 10px;margin-left:auto">🗑 Sil</button></div>';
+ });
+ s+='</div>';el.innerHTML=s;
+ Array.prototype.forEach.call(el.querySelectorAll('[data-usil]'),function(b){
+  b.onclick=function(){UYELER.splice(+b.dataset.usil,1);uyeYaz('üye-silindi')}});
+}
+function uyeYaz(msj){
+ ghYaz('uyeler.json',JSON.stringify({uyeler:UYELER,guncelleme:new Date().toISOString().slice(0,19)}),'vip-uyelik: '+msj,function(ok){
+  toast(ok?'👤 uyeler.json ✓ (CDN ~1dk)':'✗ yazılamadı (token?)');
+  if(ok)uyeOku();
+ });
+}
+$('uyeOnay').onclick=function(){
+ var kod=($('uyeKod').value||'').trim().toUpperCase(),ad=($('uyeAd').value||'').trim(),plan=$('uyePlan').value;
+ if(!/^VIP-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(kod)){toast('✗ Format: VIP-XXXX-XXXX');return}
+ var bitis=(plan==='sinirsiz'||plan==='premium')?'9999-12-31':new Date(Date.now()+(+plan)*864e5).toISOString().slice(0,10);
+ fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/uyeler.json?t='+Date.now())
+ .then(function(r){return r.json()})
+ .then(function(d){
+  UYELER=(d&&d.uyeler)||[];
+  var v=null;UYELER.forEach(function(u){if(u.kod===kod)v=u});
+  var k={kod:kod,ad:ad||'Üye',plan:plan,bitis:bitis,onay:new Date().toISOString().slice(0,19)};
+  if(v){v.ad=k.ad;v.plan=k.plan;v.bitis=k.bitis;v.onay=k.onay}else UYELER.push(k);
+  uyeYaz('onay '+kod);
+  $('uyeKod').value='';$('uyeAd').value='';
+ }).catch(function(){UYELER=[{kod:kod,ad:ad||'Üye',plan:plan,bitis:bitis}];uyeYaz('ilk-onay')});
+};
+$('uyeYenile').onclick=uyeOku;
+$('vcfgK').onclick=function(){
+ var d={m3u_url:($('vcfgM3u').value||'').trim(),epg_url:($('vcfgEpg').value||'').trim(),duyuru:($('vcfgDuy').value||'').trim()};
+ ghYaz('vip_config.json',JSON.stringify(d),'vip-config: admin-ayar (m3u='+((d.m3u_url?'VAR':'bos'))+')',function(ok){toast(ok?'💾 vip_config ✓ — üyeler-2dk-içinde-uygular':'✗ yazılamadı')});
+};
+fetch('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/vip_config.json?t='+Date.now())
+.then(function(r){return r.json()})
+.then(function(d){if($('vcfgM3u'))$('vcfgM3u').value=d.m3u_url||'';if($('vcfgEpg'))$('vcfgEpg').value=d.epg_url||'';if($('vcfgDuy'))$('vcfgDuy').value=d.duyuru||''})
+.catch(function(){});
+try{uyeOku()}catch(e){}
 
 
 function sunucuCiz(k){
