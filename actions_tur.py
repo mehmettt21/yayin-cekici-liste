@@ -817,23 +817,36 @@ def hizli_tur(url):
     """Yeni eklenen kaynak SADECE bu kaynak taranır, mevcut listeye eklenir."""
     u = url.lower()
     if "ntv.cx" in u:
+        _t0 = time.time()
         ntv_tur(url)
         _hizli_istek_isle()
+        ajan_kaydet('📡', 'NTV-Ajanı', 'ntv.cx-SPA-uzmanı', 'hızlı-turu', time.time() - _t0, 'ntv-turu+kuyruk', 'ok')
+        ajans_yaz('hizli')
         return
     if "hdfilmcehennemi" in u:
+        _t0 = time.time()
         hdf_tur(url)
         _hizli_istek_isle()
+        ajan_kaydet('🎥', 'HDF-Ajanı', 'hdfilmcehennemi-film-uzmanı', 'hızlı-turu', time.time() - _t0, 'film-turu+kuyruk', 'ok')
+        ajans_yaz('hizli')
         return
     if "beyazelma" in u:
+        _t0 = time.time()
         beyaz_tur(url)
         _hizli_istek_isle()
+        ajan_kaydet('🦋', 'Beyaz-Ajanı', 'beyazelma-uzmanı', 'hızlı-turu', time.time() - _t0, 'beyazelma+kuyruk', 'ok')
+        ajans_yaz('hizli')
         return
     if "digitaliptvx" in u:
+        _t0 = time.time()
         digi_tur(url)
         _hizli_istek_isle()
+        ajan_kaydet('🔐', 'Kimlik-Ajanı', 'digitaliptvx-Xtream', 'hızlı-turu', time.time() - _t0, 'kimlik-turu+kuyruk', 'ok')
+        ajans_yaz('hizli')
         return
     kaynak_ekle(url)
     print("⚡ HIZLI TUR — kaynak:", url, flush=True)
+    _t0t = time.time()
 
     def _is():
         tar = yc.Tarayici([url], cikti_klasor="/tmp/cikti", log_fn=_log_pref("hizli"))
@@ -866,6 +879,9 @@ def hizli_tur(url):
     if not eklenen:
         print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
               " turlar yeniden deneyecek.", flush=True)
+        ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama', 'hızlı-turu', time.time() - _t0t,
+                    '0-kanal — kaynak-kayıtlı, saatlik-turlar-deneyecek', 'uyari')
+        ajans_yaz('hizli')
         return
     eski_tum = m3u_oku("tum.m3u")
     urlset = {e["url"] for e in eski_tum}
@@ -877,6 +893,11 @@ def hizli_tur(url):
     ciktilari_yaz(tr_ent, tum_ent)
     cikti_tazele(tr_ent)
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
+    ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama', 'hızlı-turu', sure,
+                '%s-kanal' % (len(ent) if ok and isinstance(ent, list) else 0), 'ok' if ok else 'uyari')
+    ajan_kaydet('📦', 'Yayıncı-Ajanı', 'Liste-derleme+yayın', 'ciktilar+tazeleme',
+                time.time() - TUR_BAS, '+%s-yeni-kanal-yayınlandı' % len(eklenen), 'ok')
+    ajans_yaz('hizli')
 
 
 def tam_tur():
@@ -904,6 +925,8 @@ def tam_tur():
 
     sonuc = {}
     isler = []
+    ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama-komutanı',
+                'paralel-tarama-başlatılıyor', 0, 'ajanlar-göreve-çağrılıyor', 'calisiyor')
 
     # ── klasik siteler: HER SİTE kendi bütçeli sürecinde ────────────────
     for s in siteler:
@@ -965,6 +988,35 @@ def tam_tur():
         ok, sure, r = sonuc[ad]
         print("  • %-18s %s / %.0f sn" % (
             ad, "✅" if ok else "⚠ " + str(r)[:52], sure), flush=True)
+
+    # ── AJANS: ajan-raporları (v106) ──
+    _oks = [sonuc[x][0] for x in sonuc]
+    ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama-komutanı',
+                '%d-paralel-görev' % len(isler), time.time() - TUR_BAS,
+                ' '.join('%s:%s' % (x.split(':')[-1], '✓' if sonuc[x][0] else '✗')
+                         for x in sorted(sonuc)) or 'yok',
+                'ok' if any(_oks) else 'uyari')
+    _ok, _sure, _r = sonuc.get("ntv", (False, 0, "yok"))
+    if ntv_siteler:
+        ajan_kaydet('📡', 'NTV-Ajanı', 'ntv.cx-SPA-uzmanı', 'ntv-turu', _sure,
+                    ('%s-kanal' % len(_r)) if _ok and isinstance(_r, list) else str(_r)[:120],
+                    'ok' if _ok else 'uyari')
+    _ok, _sure, _r = sonuc.get("hdf", (False, 0, "yok"))
+    if hdf_siteler:
+        ajan_kaydet('🎥', 'HDF-Ajanı', 'hdfilmcehennemi-film-uzmanı', 'film-turu', _sure,
+                    ('%s-film' % _r) if _ok else str(_r)[:120], 'ok' if _ok else 'uyari')
+    _ok, _sure, _r = sonuc.get("beyaz", (False, 0, None))
+    if beyaz_siteler:
+        ajan_kaydet('🦋', 'Beyaz-Ajanı', 'beyazelma-uzmanı', 'beyazelma-turu', _sure,
+                    ('%s-yayın' % len(_r)) if _ok and isinstance(_r, list) else 'atlandı',
+                    'ok' if _ok else 'uyari')
+    _ok, _sure, _r = sonuc.get("vod", (False, 0, "yok"))
+    if vod_tam:
+        ajan_kaydet('🎬', 'VOD-Ajanı', 'TMDB-film/dizi-kataloğu', 'VOD-yenileme', _sure,
+                    'katalog-tamam' if _ok else str(_r)[:120], 'ok' if _ok else 'uyari')
+    else:
+        ajan_kaydet('🎬', 'VOD-Ajanı', 'TMDB-film/dizi-kataloğu', '3-saatlik-periyot', 0,
+                    'bu-turda-atlandı (mevcut-katalog)', 'beklemede')
 
     ent, basarisiz = [], set()
 
@@ -1029,7 +1081,10 @@ def tam_tur():
                   % (len(ekle), ", ".join(sorted(basarisiz))), flush=True)
 
     # ── İstek kuyruğu: UI ekle/sil istekleri (kayıpsız işleme) ──────────
+    _t0i = time.time()
     ent = istekleri_isle(ent)
+    ajan_kaydet('📥', 'İstek-Ajanı', 'Kuyruk-işleyici', 'UI-ekle/sil-istekleri',
+                time.time() - _t0i, '%d-kuyruk-dosyası-işlendi' % len(ent or []), 'ok')
 
     # ── URL dedup: aynı kaynak iki kez listelenmişse (veya iki site aynı
     #    kanalı vermişse) sadece ilk kopya kalır ──────────────────────────
@@ -1058,6 +1113,9 @@ def tam_tur():
     ciktilari_yaz(tr_ent, tum_ent)
     cikti_tazele(tr_ent)
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
+    ajan_kaydet('📦', 'Yayıncı-Ajanı', 'Liste-derleme+yayın', 'ciktilar+get.php+VOD-append',
+                time.time() - TUR_BAS, 'TR=%s TÜM=%s yayınlandı' % (len(tr_ent), len(tum_ent)), 'ok')
+    ajans_yaz('tam')
 
 
 def ana_kisa(url):
@@ -1071,6 +1129,7 @@ def temizle_tur(url):
     if not u:
         return
     print("🗑 SİLME TURU:", u, flush=True)
+    _t0s = time.time()
     kaynak_sil(u)
     h = _host(u)
     ul = u.lower()
@@ -1109,6 +1168,38 @@ def temizle_tur(url):
             print("⚠ ntv temizliği atlandı:", e, flush=True)
     print("✔ Silme turu bitti — TR=%s TÜM=%s (VOD dahil)" % (len(tr_ent),
           len(kalan) + len(_vod_satirlari()) // 2), flush=True)
+    ajan_kaydet('🧹', 'Temizlik-Ajanı', 'Silme+sağlık-işlemleri', 'kanal-düşürme',
+                time.time() - _t0s, 'kaynak-çıkarıldı, listeler-yenilendi', 'ok')
+    ajans_yaz('temizle')
+
+
+# ── v106 BOT-AJANSI: çoklu-ajan-kayıtları + ajans.json (profesyonel-rapor) ──────
+AJANS = []
+
+
+def _utcnow():
+    return datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def ajan_kaydet(emoji, ad, rol, gorev, sure, detay, durum):
+    sure = max(0, int(sure))
+    simdi = time.time()
+    AJANS.append({
+        "emoji": emoji, "ad": ad, "rol": rol, "gorev": gorev,
+        "durum": durum, "sure_sn": sure, "detay": str(detay)[:240],
+        "baslangic": datetime.fromtimestamp(simdi - sure).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "bitis": _utcnow()})
+
+
+def ajans_yaz(tur_tipi):
+    try:
+        rapor = {"tur": tur_tipi, "zaman": _utcnow(),
+                 "sure_sn": int(time.time() - TUR_BAS),
+                 "ajanlar": AJANS[-30:]}
+        yaz("ajans.json", json.dumps(rapor, ensure_ascii=False, indent=1).encode("utf-8"))
+        print("📋 ajans.json: %d ajan-kaydı — tur=%s" % (len(rapor["ajanlar"]), tur_tipi), flush=True)
+    except Exception as e:
+        print("⚠ ajans.json yazılamadı:", e, flush=True)
 
 
 def main():
