@@ -181,7 +181,8 @@ function basla(){
     $('uyMail').textContent=m;$('uyKod').textContent=KOD;$('uyPlan').textContent=ben.plan||'?';$('uyKalan').textContent=kk;
     $('gate').style.display='none';$('app').style.display='block';
     if(!CAN.length)veriYukle();else cizTab();
-   }else{gate('bekle');$('ust').textContent=(kk==='BİTTİ')?T('bitmis'):T('onay');$('rozet').textContent='🔒'}
+   }else{gate('bekle');$('ust').textContent=(kk==='BİTTİ')?T('bitmis'):T('onay');$('rozet').textContent='🔒';
+    try{window._istN=(window._istN||0)+1;if(AD&&EH&&window._istN%6===0)istekYaz(AD,EH)}catch(e){}}
   }).catch(function(){gate('bekle');$('rozet').textContent='⚠'})
  })
 }
