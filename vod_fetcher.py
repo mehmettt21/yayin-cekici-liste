@@ -223,9 +223,14 @@ def yaz_cikti(ROOT, filmler, diziler):
         sat = ["#EXTM3U"]
         for e in ent:
             logo = e.get("poster") or ""
+            # PLAIN-GRUP: emoji/VOD-öneklerini at ('Filmler | Tür | Dil') —
+            # app-keyword-eşleştiricileri (FİLMLER/DİZİLER sekmeleri) için
+            grp = re.sub(r'^[^A-Za-zÇĞİÖŞÜçğıöşü0-9]*\s*(?:VOD\s+)?'
+                         r'(Filmler|Diziler)', r'\1',
+                         (e.get("grup") or grup or "").strip())
             sat.append('#EXTINF:-1 tvg-id="" tvg-name="%s" tvg-logo="%s" '
                        'group-title="%s",%s' % (e["ad"].replace('"', "'"),
-                                                logo, e["grup"],
+                                                logo, grp,
                                                 e["ad"].replace('"', "'")))
             sat.append(e["url"])
         return ("\n".join(sat) + "\n").encode("utf-8")
