@@ -78,7 +78,7 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
 var REPO='mehmettt21/yayin-cekici-liste',KV='https://textdb.dev/api/data/vip-istekler-x7k2';
 var UYELER=[],ISTEKLER=[];
 function $(i){return document.getElementById(i)}
-function tok(){try{if(window.OTURUM){var t=tokAc(window.OTURUM);if(t)return t}}catch(e){}try{return localStorage.getItem('ghp')||''}catch(e){return ''}}
+function tok(){try{if(window.OTURUM){var t=tokAc(window.OTURUM);if(t)return t}}catch(e){}try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
 /* ---- ŞİFRE-KATMANI ---- */
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return Array.from(new Uint8Array(b)).map(x=>('0'+x.toString(16)).slice(-2)).join('')}
 function sifHash(sif){return sha('MP-ADMIN::'+sif)}
@@ -89,7 +89,7 @@ function tokAc(sif){ /* şifre→anahtar→token-çöz */
 }
 function tokSar(t,sif){ /* token+şifre→paket-yaz */
  try{var x=btoa(unescape(encodeURIComponent(t))).split('').map(function(c,i){var k=sifHash(sif).charCodeAt(i%64);return String.fromCharCode(c.charCodeAt(0)^k)}).join('');
-  localStorage.setItem('mp_paket',x);localStorage.removeItem('ghp');return true}catch(e){return false}
+  localStorage.setItem('mp_paket',x);localStorage.removeItem('gh_token');return true}catch(e){return false}
 }
 function ghOku(yol,cb){
  fetch('https://api.github.com/repos/'+REPO+'/contents/'+yol+'?t='+Date.now(),{headers:{Authorization:'token '+tok(),'Accept':'application/vnd.github+json'}})
