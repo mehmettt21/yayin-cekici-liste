@@ -150,6 +150,17 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 .cip{border-radius:22px;padding:8px 15px;font-size:.76rem}
 .cip.aktif{box-shadow:0 4px 14px color-mix(in srgb,var(--vurgu) 40%,transparent)}
 #ara{border-radius:14px}
+@keyframes ajansNabiz{0%,100%{opacity:1}50%{opacity:.35}}
+.ajanTile{background:var(--kart2);border:1px solid var(--cizgi);border-radius:14px;padding:10px;text-align:center}
+.ajanTile .av{width:44px;height:44px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;background:linear-gradient(145deg,var(--vurgu),var(--vurgu2));box-shadow:0 3px 12px color-mix(in srgb,var(--vurgu) 30%,transparent)}
+.ajanTile b{display:block;font-size:.76rem;color:var(--yazi)}
+.ajanTile small{display:block;color:var(--ikinci);font-size:.62rem;line-height:1.5;margin-top:2px}
+.ajanDurum{display:inline-block;margin-top:5px;font-size:.58rem;font-weight:800;padding:2px 8px;border-radius:10px;letter-spacing:.4px}
+.ajanDurum.ok{background:#3fae5a22;color:#6fd68f}
+.ajanDurum.uyari{background:#e5a53c22;color:#e8b96f}
+.ajanDurum.beklemede{background:#88888822;color:var(--ikinci)}
+.ajanDurum.calisiyor{background:#3c8fe522;color:#7ab8f0;animation:ajansNabiz 1.2s infinite}
+.ajansFeedSatir{padding:3px 0;border-bottom:1px dashed var(--cizgi)}
 </style></head><body>
 <div class="ustsabit">
 <header><div class="logo"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div><span class="pro-rozet">PRO</span></header>
@@ -267,6 +278,20 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 
 </section>
 <section class="sayfa" id="p-kaynak">
+<div class="kart" id="ajansKart">
+ <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+  <div style="font-size:1.7rem">🤖</div>
+  <div style="flex:1;min-width:200px">
+   <h2 style="margin:0">MEHMET BOT-AJANSI <span id="ajansCanli" style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#3fae5a;box-shadow:0 0 0 3px #3fae5a33;animation:ajansNabiz 1.6s infinite"></span></h2>
+   <p class="bilgi" style="margin:2px 0 0">8-uzman-ajan · paralel-tarama · 7/24-saatlik-tur · canlı-rapor</p>
+  </div>
+  <button class="btn" id="ajansGorevle">⚡ AJANSI-GÖREVLE</button>
+ </div>
+ <div id="ajansUst" class="bilgi" style="margin:8px 0 2px"></div>
+ <div id="ajansGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px"></div>
+ <div class="etik" style="margin-top:12px">📜 Ajans-günlüğü (son-ajan-görevleri)</div>
+ <div id="ajansFeed" style="margin-top:6px;font-family:var(--fontm);font-size:.72rem;line-height:1.7;color:var(--ikinci);max-height:190px;overflow-y:auto"></div>
+</div>
 <div class="kart">
  <h2>Kaynaklar &amp; Tarama</h2>
  <p>Bot şunları düzenli tarayıp yayınları listelere ekler:</p>
@@ -1521,6 +1546,42 @@ function kaynakCiz(){
   if(d2)d2.onclick=function(){onizleCek(SITELER[+d2.dataset.dene])};
  });
 }
+/* ---- v106 BOT-AJANSI-PANELİ ---- */
+var AJANS_SON=null,AJANS_STAT=null;
+var AJANLAR=[
+ {ad:'Keşif-Ajanı',emoji:'🔍',rol:'Kaynak-tarama-komutanı'},
+ {ad:'İstek-Ajanı',emoji:'📥',rol:'Kuyruk-işleyici (ekle/sil)'},
+ {ad:'VOD-Ajanı',emoji:'🎬',rol:'TMDB-film/dizi-kataloğu'},
+ {ad:'HDF-Ajanı',emoji:'🎥',rol:'HDFilmcehennemi-uzmanı'},
+ {ad:'Beyaz-Ajanı',emoji:'🦋',rol:'Beyazelma-uzmanı'},
+ {ad:'NTV-Ajanı',emoji:'📡',rol:'ntv.cx-SPA-uzmanı'},
+ {ad:'Temizlik-Ajanı',emoji:'🧹',rol:'Ölü-kanal-sağlıkçısı'},
+ {ad:'Yayıncı-Ajanı',emoji:'📦',rol:'Liste-derleme+yayın'}];
+function ajansYukle(){
+ fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
+ fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
+  var k=0;((d&&d.kaynaklar)||[]).forEach(function(x){k+=x.kanal||0});
+  AJANS_STAT=AJANS_STAT||{};AJANS_STAT.kaynak=((d&&d.kaynaklar)||[]).length;AJANS_STAT.kanal=k;ajansCiz()}).catch(function(){});
+ try{Promise.all([fetch('filmler.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),fetch('diziler.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(f){
+  AJANS_STAT=AJANS_STAT||{};AJANS_STAT.film=((f[0]&&f[0].kanallar)||[]).length;AJANS_STAT.dizi=((f[1]&&f[1].kanallar)||[]).length;ajansCiz()})}catch(e){}
+}
+function ajansCiz(){
+ var g=$('ajansGrid');if(!g)return;
+ var kayit={};((AJANS_SON&&AJANS_SON.ajanlar)||[]).forEach(function(a){kayit[a.ad]=a});
+ var u=$('ajansUst');
+ if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
+ g.innerHTML=AJANLAR.map(function(a){
+  var k=kayit[a.ad],cal=window.BOT_CALISIYOR&&a.ad==='Keşif-Ajanı';
+  var durum=cal?'calisiyor':(k?(k.durum||'beklemede'):'beklemede');
+  var dtxt=cal?'ŞİMDİ-ÇALIŞIYOR':(k?({ok:'SAĞLIKLI ✓',uyari:'UYARI ⚠',beklemede:'BEKLEMEDE',calisiyor:'GÖREVDE'})[k.durum]||k.durum:'BEKLEMEDE');
+  return '<div class="ajanTile"><div class="av">'+a.emoji+'</div><b>'+a.ad+'</b><small>'+(k?(k.detay||a.rol):a.rol)+'</small><span class="ajanDurum '+durum+'">'+dtxt+'</span><small style="margin-top:3px">'+(k&&k.bitis?('son: '+k.bitis.slice(11,19)+' UTC'):'—')+'</small></div>';
+ }).join('');
+ var f=$('ajansFeed');
+ if(f){var kay=((AJANS_SON&&AJANS_SON.ajanlar)||[]).slice(-14).reverse();
+  f.innerHTML=kay.length?kay.map(function(a){return '<div class="ajansFeedSatir">'+(a.bitis||'').slice(11,19)+' '+a.emoji+' <b style="color:var(--yazi)">'+a.ad+'</b> — '+(a.detay||a.gorev||'')+' <span style="color:'+(a.durum==='ok'?'#6fd68f':'#e8b96f')+'">['+a.durum+']</span></div>'}).join(''):'<span class="bilgi">Günlük-ilk-turda-dolacak.</span>'}
+}
+$('ajansGorevle').onclick=function(){tetikle('','⚡ AJANS-tam-turu-başladı — ajanlar-görevde (2-3dk)');};
+ajansYukle();setInterval(ajansYukle,60000);
 var KDUR={},ISTEK_SONUC=[];
 function kaynakYukle(){
  fetch('bot_siteler.txt?t='+Date.now())
@@ -1791,7 +1852,7 @@ function botBekleBaslat(){
    }
    clearInterval(BOT_T);BOT_T=0;
    if(el)el.textContent='';
-   kaynakYukle();yukle();istekSonucYukle();runDurum();
+   kaynakYukle();yukle();istekSonucYukle();runDurum();ajansYukle();
    toast('✔ Bot-turu-TAMAM ('+Math.round((Date.now()-BOT_Z)/1000)+' sn) — listeler-tazelendi');
   }).catch(function(){});
  },12000);
@@ -2148,6 +2209,7 @@ function runDurum(){
  .then(function(d){
   var r=(d.workflow_runs||[])[0];
   window.BOT_CALISIYOR=!!(r&&(r.status==='in_progress'||r.status==='queued'));
+  try{ajansCiz()}catch(e){}
   if(r)$('runDurum').textContent='Son tarama: '+r.status+(r.conclusion?' ('+r.conclusion+')':'…');
  });
 }
@@ -2158,6 +2220,6 @@ if(location.hash && location.hash.indexOf('#ghp')===0){
  try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
 }
 fetch('guncellik.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){if(!$('ust').textContent.includes('kanal'))$('ust').textContent='Sabit adres · bot güncellemesi: '+d.guncelleme}).catch(function(){});
-yukle();kaynakYukle();runDurum();
+yukle();kaynakYukle();runDurum();ajansYukle();
 </script>
 </body></html>
