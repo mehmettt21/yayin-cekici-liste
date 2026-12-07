@@ -307,6 +307,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <div class="cips" id="renkcips" style="margin-top:8px"></div>
  <div class="etik">Yazı kalınlığı</div>
  <div class="cips" id="agcips" style="margin-top:8px"></div>
+ <div class="etik">Yazı boyutu</div>
+ <div class="cips" id="boycips" style="margin-top:8px"></div>
  <div class="etik">Kişisel relay (gelişmiş)</div>
  <div class="dl">
   <button class="btn" id="relDeploy">☁️ Tek-Tık Relay-Deploy (önerilen · ömürlük)</button>
@@ -435,7 +437,15 @@ var TEMALAR=[
  {ad:'🟣 Mor Ajans',bg:'#f4eefb',kart:'#ffffff',kart2:'#eae0f7',cizgi:'#00000012',yazi:'#251a33',ikinci:'#7c6a92',vurgu:'#9333ea',vurgu2:'#c026d3',vyazi:'#ffffff'},
  {ad:'💜 Neon Mor',bg:'#1c0f2e',kart:'#2a1745',kart2:'#221238',cizgi:'#ffffff14',yazi:'#f3ecfb',ikinci:'#a08bc0',vurgu:'#a855f7',vurgu2:'#ec4899',vyazi:'#1e0b33'},
  {ad:'🌌 Koyu Mor Sunum',bg:'#160d24',kart:'#221538',kart2:'#1b102c',cizgi:'#ffffff13',yazi:'#efe8f7',ikinci:'#9c8ab5',vurgu:'#b050d0',vurgu2:'#7c3aed',vyazi:'#1c0d2c'},
- {ad:'🎬 Magenta Gece',bg:'#12091d',kart:'#1d1230',kart2:'#170e26',cizgi:'#ffffff13',yazi:'#f2e9f7',ikinci:'#9c8ab5',vurgu:'#d946ef',vurgu2:'#a21caf',vyazi:'#230726'}];
+ {ad:'🎬 Magenta Gece',bg:'#12091d',kart:'#1d1230',kart2:'#170e26',cizgi:'#ffffff13',yazi:'#f2e9f7',ikinci:'#9c8ab5',vurgu:'#d946ef',vurgu2:'#a21caf',vyazi:'#230726'},
+ {ad:'🔴 Netflix Kırmızı',bg:'#0b0b0b',kart:'#181818',kart2:'#101010',cizgi:'#ffffff14',yazi:'#f5f5f5',ikinci:'#8f8f8f',vurgu:'#e50914',vurgu2:'#b00710',vyazi:'#ffffff'},
+ {ad:'💠 Emerald Suite',bg:'#04120c',kart:'#0a1f16',kart2:'#071710',cizgi:'#10b98126',yazi:'#ecfdf5',ikinci:'#6b9c8a',vurgu:'#10b981',vurgu2:'#059669',vyazi:'#01120b'},
+ {ad:'🪨 Karbon Pas',bg:'#0d0b0a',kart:'#1c1614',kart2:'#14100e',cizgi:'#f9731622',yazi:'#fdf5ef',ikinci:'#a89286',vurgu:'#f97316',vurgu2:'#ea580c',vyazi:'#2a1200'},
+ {ad:'🍪 Krem Karamel',bg:'#171310',kart:'#241d16',kart2:'#1c1610',cizgi:'#e8c87722',yazi:'#f7efe2',ikinci:'#a89878',vurgu:'#e8c877',vurgu2:'#c6a75e',vyazi:'#221a08'},
+ {ad:'🏁 Stadyum',bg:'#07100a',kart:'#0d1c12',kart2:'#0a150e',cizgi:'#ffffff15',yazi:'#eef7f0',ikinci:'#8aa896',vurgu:'#00c853',vurgu2:'#009624',vyazi:'#04240c'},
+ {ad:'📡 Yayın Mavisi',bg:'#050d1a',kart:'#0c1a30',kart2:'#091426',cizgi:'#38bdf826',yazi:'#e8f2ff',ikinci:'#7c9cc0',vurgu:'#38bdf8',vurgu2:'#0ea5e9',vyazi:'#04283f'},
+ {ad:'👑 Altın Kupa',bg:'#0f0c05',kart:'#1c1708',kart2:'#151106',cizgi:'#ffd54f24',yazi:'#fbf3df',ikinci:'#b0a075',vurgu:'#ffd54f',vurgu2:'#d4b02a',vyazi:'#241c02'},
+ {ad:'🌋 Volkan',bg:'#0e0605',kart:'#1c0d0b',kart2:'#150908',cizgi:'#ef444422',yazi:'#fbeae6',ikinci:'#a88d86',vurgu:'#ef4444',vurgu2:'#dc2626',vyazi:'#260605'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
@@ -466,12 +476,33 @@ var FONTLAR=[
  {ad:'Candara',g:"Candara,Corbel,'Segoe UI',sans-serif",b:"Candara,serif"},
  {ad:'Corbel',g:"Corbel,Selawik,'Segoe UI',sans-serif",b:"Corbel,serif"},
  {ad:'Avenir',g:"Avenir,'Avenir Next','Nunito Sans','Segoe UI',sans-serif",b:"Avenir,'Avenir Next',sans-serif"},
- {ad:'Siyah Başlık',g:"'Segoe UI Black','Arial Black',Impact,sans-serif",b:"'Segoe UI Black','Arial Black',sans-serif"}];
+ {ad:'Siyah Başlık',g:"'Segoe UI Black','Arial Black',Impact,sans-serif",b:"'Segoe UI Black','Arial Black',sans-serif"},
+ {ad:'Helvetica',g:"Helvetica,'Helvetica Neue',Arial,'Liberation Sans',sans-serif",b:"Helvetica,Arial,sans-serif"},
+ {ad:'Ubuntu',g:"Ubuntu,'Ubuntu Sans','DejaVu Sans',sans-serif",b:"Ubuntu,sans-serif"},
+ {ad:'Noto Sans',g:"'Noto Sans','Noto Sans TR',Roboto,sans-serif",b:"'Noto Sans',sans-serif"},
+ {ad:'Bahnschrift',g:"Bahnschrift,'DIN Alternate','Segoe UI',sans-serif",b:"Bahnschrift,sans-serif"},
+ {ad:'Cantarell',g:"Cantarell,'Noto Sans',sans-serif",b:"Cantarell,sans-serif"},
+ {ad:'Başlık+Gövde',g:"'Segoe UI Black','Arial Black',sans-serif",b:"'Segoe UI','Helvetica Neue',sans-serif"}];
 var RENKLER=[
  {ad:'🎨 Tema',r:null},{ad:'Beyaz',r:'#ffffff'},{ad:'Krem',r:'#f6e7c8'},{ad:'Altın',r:'#e8c877'},
  {ad:'Yeşil',r:'#8fd6a0'},{ad:'Turkuaz',r:'#7fd8d8'},{ad:'Gök',r:'#9cc8ff'},{ad:'Lavanta',r:'#c9b8f0'},
  {ad:'Pembe',r:'#f2a0c0'},{ad:'Turuncu',r:'#f2b077'},{ad:'Kırmızı',r:'#f29a8f'}];
 var AGIRLIKLAR=[{ad:'Normal',w:'400'},{ad:'Kalın',w:'700'},{ad:'Çok Kalın',w:'900'}];
+var BOYUTLAR=[{ad:'Küçük',p:'14.5'},{ad:'Normal',p:'16'},{ad:'Büyük',p:'18'},{ad:'Daha Büyük',p:'20'}];
+function boyUygula(i){
+ var b=BOYUTLAR[i]||BOYUTLAR[1];var s=document.documentElement.style;
+ s.fontSize=b.p+'px';
+ try{localStorage.setItem('yaziBoyut',''+i)}catch(e){}
+ boyCiz();
+}
+function boyCiz(){
+ var d=$('boycips');if(!d)return;d.innerHTML='';
+ var akt=parseInt((function(){try{return localStorage.getItem('yaziBoyut')}catch(e){return null}})()||'1',10);if(isNaN(akt))akt=1;
+ BOYUTLAR.forEach(function(b,i){
+  var c=document.createElement('button');c.className='cip'+(i===akt?' aktif':'');
+  c.textContent=b.ad;c.onclick=function(){boyUygula(i)};d.appendChild(c);
+ });
+}
 function agUygula(i){
  var a=AGIRLIKLAR[i]||AGIRLIKLAR[0];var s=document.documentElement.style;
  s.setProperty('--agirlik',a.w);
@@ -537,6 +568,8 @@ function renkCiz(){
  renkUygula(ri);
  var ai=0;try{ai=parseInt(localStorage.getItem('yaziAgirlik')||'0',10)||0}catch(e){}
  agUygula(ai);
+ var bi=1;try{bi=parseInt(localStorage.getItem('yaziBoyut')||'1',10);if(isNaN(bi))bi=1}catch(e){}
+ boyUygula(bi);
 })();
 function token(){try{return localStorage.getItem('gh_token')||''}catch(e){return ''}}
 var PENDING=null;
@@ -1654,7 +1687,7 @@ function onizleBirlestir(){
  if(taze.length)KANALLAR=taze.map(function(k){return{ad:k.ad,grup:'⚡ Anında | '+(k.grup||'Önizleme'),url:k.url,tvg:k.ad||''}}).concat(KANALLAR);
 }
 var ONIZLE_YAZILDI={};
-function onizleBitir(t){
+function onizleBitir(t,baz){
  var tt=String(t||'').replace(/^\s+/,'');
  if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
   toast('ℹ Stremio-addon manifesti — katalog-addonları yayın-VERMEZ (bot-de-bilgi-verir)');return;
@@ -1663,7 +1696,7 @@ function onizleBitir(t){
   toast('🔒 GİRİŞLİ kaynak: hesap-şart (kayıt-sadece-Telegram-botu) — hesabın-varsa Ayarlar→🔑 digitaliptvx-giriş');
   return;
  }
- var kan=metinKanallar(t,'Önizleme');
+ var kan=metinKanallar(t,'Önizleme',baz);
  if(kan.length){
   onizleKaydet(kan);onizleBirlestir();
   try{ciz()}catch(e){}
@@ -1706,30 +1739,36 @@ function genelRelayCek(u,cb){
  }
  dene();
 }
-function onizleCek(u){
+function onizleCek(u){ /* v105-SAĞLAM: 12sn-zaman-aşımı + 2-direkt-deneme + kişisel/genel-relay-zinciri */
  toast('⚡ Cihaz-direkt-çekim deneniyor…');
- fetch(u,{mode:'cors'}).then(function(r){
-  if(!r.ok)throw new Error('HTTP '+r.status);
-  return r.text();
- }).then(onizleBitir).catch(function(){
-  /* CORS/engel — ZİNCİR: kişisel-relay → genel-relay'ler (kurulum-yok) → bot */
-  relayAdresAl(function(adres){
-   var kis=(adres&&!(location.protocol==='https:'&&adres.indexOf('https:')!==0))?
-    adres.replace(/\/+$/,'')+'/relay/?url='+encodeURIComponent(u):null;
-   function genelDene(){
-    toast('🌐 Genel-relay-zinciri deneniyor (deploy-gerekmez)…');
-    genelRelayCek(u,function(t){
-     if(t)onizleBitir(t);
-     else toast('ℹ CORS-engeli-aşılamadı (relay-yok/genel-relayler-ölü) — bot-paralel-tarıyor (2-3dk) · GARANTİLİ-için: Ayarlar→Relay (Termux-tek-satır ya-da Workers)');
-    });
-   }
-   if(kis){
-    toast('🔁 CORS-engeli — relay üzerinden aşılıyor…');
-    fetch(kis,{mode:'cors'})
-    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})
-    .then(onizleBitir)
-    .catch(genelDene);
-   }else genelDene();
+ function zamanli(cb,sure){
+  var ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+  var tid=ctl?setTimeout(function(){try{ctl.abort()}catch(e){}},sure||12000):null;
+  fetch(u,{mode:'cors',signal:ctl?ctl.signal:undefined})
+  .then(function(r){if(tid)clearTimeout(tid);if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})
+  .then(function(t){if(tid)clearTimeout(tid);cb(t&&t.length>10?t:null)})
+  .catch(function(){if(tid)clearTimeout(tid);cb(null)});
+ }
+ zamanli(function(t1){
+  if(t1){onizleBitir(t1,u);return}
+  toast('🔁 Direkt-çekim-yanıt-vermedi — tekrar-deneniyor…');
+  zamanli(function(t2){
+   if(t2){onizleBitir(t2,u);return}
+   relayAdresAl(function(adres){
+    var kis=(adres&&!(location.protocol==='https:'&&adres.indexOf('https:')!==0))?adres.replace(/\/+$/,'')+'/relay/?url='+encodeURIComponent(u):null;
+    function genelDene(){
+     toast('🌐 Genel-relay-zinciri (CANLI-testli: allorigins-raw→get→codetabs→cors-lol)…');
+     genelRelayCek(u,function(t3){
+      if(t3)onizleBitir(t3,u);
+      else toast('ℹ CORS-engeli-aşılamadı — bot-paralel-tarıyor (2-3dk); kalıcı-sonuç-listelere-düşer');
+     });
+    }
+    if(kis){
+     toast('🔁 Kişisel-relay…');
+     fetch(kis,{mode:'cors'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})
+     .then(function(t4){onizleBitir(t4,u)}).catch(genelDene);
+    }else genelDene();
+   });
   });
  });
 }
@@ -1845,35 +1884,58 @@ function zipAc(u8,g){
  if(typeof DecompressionStream==='undefined')return Promise.reject(new Error('tarayici-desteklemiyor'));
  return new Response(new Blob([parca]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer().then(function(b){return new Uint8Array(b)});
 }
-function metinKanallar(metin,grup){
+function metinKanallar(metin,grup,baz){ /* v105-SAĞLAM: göreli-çözüm + escape-katmanları + HTML-attr + base64 + çok-format */
  var out=[],gor={};
- function it(k){if(k&&k.url&&!gor[k.url]){gor[k.url]=1;out.push(k)}}
- var satirlar=metin.split(/\r?\n/),ad='',gr='',lg='';
+ function it(k){if(k&&k.url&&String(k.url).length>10&&!gor[k.url]&&!kotuHost(k.url)){gor[k.url]=1;out.push(k)}}
+ function coz(u){
+  u=String(u||'').trim();if(!u)return '';
+  if(/^https?:\/\//i.test(u))return u;
+  if(u.indexOf('//')===0)return 'https:'+u;
+  if(!baz)return '';
+  try{
+   if(u.indexOf('/')===0)return baz.slice(0,baz.indexOf('/',baz.indexOf('://')+3))+u;
+   return baz.slice(0,baz.lastIndexOf('/')+1)+u;
+  }catch(e){return ''}
+ }
+ function turk(u){return /\.(m3u8|m3u|mpd|mp4|ts|flv)(\?|#|$)/i.test(u)}
+ var T=String(metin||'');
+ var satirlar=T.split(/\r?\n/),ad='',gr='',lg='';
  for(var i=0;i<satirlar.length;i++){
-  var s=satirlar[i];
-  if(s.charAt(0)==='#'){
-   if(s.indexOf('#EXTINF')===0){
-    var mg=s.match(/group-title="([^"]*)"/);gr=mg?mg[1]:'';
-    var ml=s.match(/tvg-logo="([^"]*)"/);lg=ml?ml[1]:'';
-    ad=s.slice(s.lastIndexOf(',')+1).trim();
+  var s2=satirlar[i];
+  if(s2.charAt(0)==='#'){
+   if(s2.indexOf('#EXTINF')===0){
+    var mg=s2.match(/group-title="([^"]*)"/);gr=mg?mg[1]:'';
+    var ml=s2.match(/tvg-logo="([^"]*)"/);lg=ml?ml[1]:'';
+    ad=s2.slice(s2.lastIndexOf(',')+1).trim();
    }
    continue;
   }
-  var u=s.trim();
-  if(u.indexOf('http')===0)it({ad:ad||dosyaAdi(u),grup:gr?grup+' | '+gr:grup,logo:lg,url:u});
+  var u=s2.trim();var um=coz(u);
+  if(um)it({ad:ad||dosyaAdi(um),grup:gr?grup+' | '+gr:grup,logo:lg,url:um});
   ad='';gr='';lg='';
  }
  try{
-  var d=JSON.parse(metin);
-  var diziler=Array.isArray(d)?[d]:[d.channels,d.items,d.data,d.result,d.live,d.movies,d.series];
+  var d=JSON.parse(T);
+  var diziler=Array.isArray(d)?[d]:[d.channels,d.items,d.data,d.result,d.live,d.movies,d.series,d.streams,d.sources,d.playlist];
   diziler.forEach(function(x){if(!Array.isArray(x))return;x.forEach(function(o){
-   if(o&&typeof o==='object'){var uu=o.url||o.src||o.link||o.stream||o.stream_url||'';
-    if(typeof uu==='string'&&uu.indexOf('http')===0)it({ad:String(o.name||o.title||o.display_name||'Yayın'),grup:grup,url:uu})}})});
+   if(o&&typeof o==='object'){var uu=o.url||o.src||o.link||o.stream||o.stream_url||o.file||o.videourl||o.video_url||o.playlist_url||'';
+    if(typeof uu==='string'){var um2=coz(uu);if(um2)it({ad:String(o.name||o.title||o.display_name||'Yayın'),grup:grup,url:um2})}}})});
  }catch(e){}
  if(!out.length){
+  var Tn=T.replace(/\\u002[fF]/g,'/').replace(/\\\//g,'/').replace(/&#x2[fF];/gi,'/');
   var rx=/https?:\/\/[^\s"'<>\\]+/g,m2;
-  while((m2=rx.exec(metin))){var u3=m2[0];
-   if(/\.(m3u8|mp4|ts)(\?|$)/.test(u3))it({ad:dosyaAdi(u3),grup:grup,url:u3})}
+  while((m2=rx.exec(Tn))){var u3=m2[0].replace(/[,)\]}]+$/,'');
+   if(turk(u3))it({ad:dosyaAdi(u3),grup:grup,url:u3})}
+  if(!out.length){
+   var rxa=/(?:src|data-src|data-url|data-video|file|source|videoUrl|videoSrc)\s*[:=]\s*["']([^"']{12,})["']/gi,ma;
+   while((ma=rxa.exec(Tn))){var u4=coz(ma[1]);if(turk(u4))it({ad:dosyaAdi(u4),grup:grup,url:u4})}
+  }
+  if(!out.length){
+   var rxb=/[A-Za-z0-9+\/]{48,}={0,2}/g,mb;
+   while((mb=rxb.exec(T))){try{var dk=atob(mb[0]);
+    var rxc=/https?:\/\/[^\s"'<>\\]+/g,mx;
+    while((mx=rxc.exec(dk))){if(turk(mx[0]))it({ad:dosyaAdi(mx[0]),grup:grup,url:mx[0]})}}catch(e){}}
+  }
  }
  return out;
 }
