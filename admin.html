@@ -1,5 +1,7 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
 <title>MEHMETPLAY — ADMİN KONSOLU</title>
 <style>
 :root{--bg:#0a0b12;--kart:#14151f;--kart2:#0e0f18;--cizgi:#ffffff18;--yazi:#f4f1ec;--ikinci:#a9a6b0;--vurgu:#e8b96f;--vyazi:#21170e;--fontg:system-ui,'Segoe UI',Roboto,sans-serif}
@@ -29,7 +31,8 @@ input,select{font-family:inherit;padding:10px 12px;background:var(--kart2);borde
  <h2 style="margin:0 0 6px;font-size:.95rem">🔐 ADMİN-GİRİŞİ (şifre)</h2>
  <p class="bilgi" id="gateDurum"></p>
  <div class="ara" id="sifSatir"><input id="sifG" type="password" placeholder="Admin-şifresi" style="flex:1;max-width:240px"><button class="btn" id="sifK">🔓 Giriş</button></div>
- <div class="ara" id="tokSatir" style="display:none"><input id="tokG" type="password" placeholder="GitHub-token (ilk-kurulum — bir-kerelik)" style="flex:1"><button class="btn" id="tokK">🔑 Token-bağla</button></div>
+ <div class="ara" id="kurSatir" style="display:none"><input id="sifY" type="password" placeholder="Yeni-admin-şifresi (min-4)" style="flex:1;max-width:220px"><button class="btn" id="kurK">🔒 Şifreyi-yaz-ve-GİR</button></div>
+ <div class="ara" id="tokSatir" style="display:none"><input id="tokG" type="password" placeholder="GitHub-token (ghp_…)" style="flex:1"><button class="btn" id="tokK">🔑 Token-bağla</button></div>
  <p class="bilgi" id="tokHata" style="color:#ef5350"></p>
  <p class="bilgi" id="sifIpucu" style="display:none">Şifre-unuttursan: site→Ayarlar→👑-VIP-admin→"Şifre-belirle" ile-yeniden-ayarla.</p>
 </div></div>
@@ -234,15 +237,35 @@ $('tokK').onclick=function(){
  })
  .catch(function(st){$('tokHata').textContent='✗ Token-geçersiz (HTTP '+(st||'?')+')'});
 };
+function sarVeGir(t,s){
+ try{
+  var x=btoa(unescape(encodeURIComponent(t))).split('').map(function(c,i){return String.fromCharCode(c.charCodeAt(0)^sifHash(s).charCodeAt(i%64))}).join('');
+  localStorage.setItem('mp_paket',x);localStorage.removeItem('ghp');
+ }catch(e){$('tokHata').textContent='✗ sarmalama-hatası';return}
+ OTURUM=s;window.OTURUM=s;panelAc();
+}
+$('kurK').onclick=function(){
+ var s=($('sifY').value||'');
+ if(s.length<4){$('tokHata').textContent='Şifre-min-4';return}
+ var t=tok();
+ if(!t){$('tokHata').textContent='Cihazda-token-yok → token-satırı';$('tokSatir').style.display='flex';return}
+ sarVeGir(t,s);
+};
+$('sifY').addEventListener('keydown',function(e){if(e.key==='Enter')$('kurK').onclick()});
 (function(){
  var paket='';try{paket=localStorage.getItem('mp_paket')||''}catch(e){}
+ var ghp=tok();
  $('gate').style.display='block';
+ $('sifSatir').style.display='none';$('kurSatir').style.display='none';$('tokSatir').style.display='none';
  if(paket){
   $('gateDurum').textContent='Bu-cihazda-kurulum-var → admin-şifreni-gir';
-  $('tokSatir').style.display='none';$('sifIpucu').style.display='block';
+  $('sifSatir').style.display='flex';$('sifIpucu').style.display='block';
+ }else if(ghp){
+  $('gateDurum').textContent='✅ Cihazında-site-token'ı-bulundu — sadece-YENİ-şifre-belirle (tek-adım, token-istenmez):';
+  $('kurSatir').style.display='flex';
  }else{
   $('gateDurum').textContent='İLK-KURULUM (bir-kerelik): admin-şifre-belirle + GitHub-token-bağla → bundan-sonra-sadece-şifre.';
-  $('tokSatir').style.display='flex';
+  $('kurSatir').style.display='flex';$('tokSatir').style.display='flex';
  }
 })();
 </script></body></html>
