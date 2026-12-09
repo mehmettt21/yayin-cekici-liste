@@ -123,6 +123,32 @@ def _kaynak_gorunur(u, g):
     return an if an and an != "bilinmeyen" else "Diğer"
 
 
+CANLI_KATEGORI = (
+    ("Spor", r"(spor|sport|futbol|football|basket|\bnba\b|ufc|dazn|tivibu|eurosport|arena.?sport|goal|sporx|fanatik|ma[cç]\b)"),
+    ("Haber", r"(haber|news|cnn|euronews|bloomberg|\bntv\b|tgrt|halk\s?tv|tele\s?1|son.?dakika|ulusal\s?kanal|trt.?world)"),
+    ("Belgesel", r"(belgesel|docu|discovery|nat.?geo|national.?geograph|history|animal.?planet|bbc.?earth|viasat|davinci|dkiss|wild)"),
+    ("Müzik", r"(müzik|muzik|music|dream.?t.?rk|power.?tv|number.?1|number1|mtv|viva|kral|radyo|radio)"),
+    ("Çocuk", r"(çocuk|cocuk|kids|child|cartoon|nick|minika|baby|disney|boomerang|pikaboo|toy)"),
+    ("Sinema", r"(sinema|movie|cinema|filmbox|bein.?movies|imax|\bfilm\b)"),
+    ("Ulusal", r"(trt\s?1|trt\s?2|trt2|\batv\b|show\s?tv|showtv|\bfox\b|star\s?tv|\bstar\b|tv8|kanal\s?d|kanald|\bnow\b|tv2|\ba2\b|tvem|ulke\s?tv|beyaz\s?tv|flash\s?tv|\b360\b|kon\s?tv|tv4|teve2|\be2\b|\btrt\b)"),
+    ("Yerel", r"(yerel|kanal\s?\d\d|city\s?tv|bursa|izmir|antalya|eski[sş]ehir|konya|kayseri|adana|trabzon|samsun|denizli|mersin|malatya|hatay|kocaeli)"),
+)
+
+
+def _canli_kategori(ad, g=""):
+    """Canlı-kanal-ADINDAN içerik-kategorisi (v110, kullanıcı-istegi):
+    Spor/Belgesel/Haber/Ulusal/Müzik/Çocuk/Sinema/Yerel — sıra önemli
+    (NTV Spor→Spor, TRT Haber→Haber, TRT 1→Ulusal, TRT Müzik→Müzik…)."""
+    m = ((ad or "") + " " + (g or "")).lower()
+    for kat, rx in CANLI_KATEGORI:
+        try:
+            if re.search(rx, m):
+                return kat
+        except Exception:
+            pass
+    return "Diğer"
+
+
 def kategori_grubu(k):
     """Profesyonel kaynak-başlığı: her yayın kendi kaynak sitesinin başlığı
     altında, sabit öncelik sırasıyla listelenir.
@@ -130,7 +156,9 @@ def kategori_grubu(k):
     🎬 Filmler | HD Cehennemi | TR Dublaj · 🎬 Filmler | Arşiv | Aksiyon | TR Dublaj
     (IDEMPOTENT: zaten profesyonel başlık → aynen döner; çift-uygulama olmaz)"""
     g = (k.get("grup") or "").strip()
-    if g.startswith(("📡 Canlı Yayınlar", "Filmler", "Diziler")):
+    if g.startswith(("📡 Canlı Yayınlar", "📡 Spor", "📡 Belgesel", "📡 Haber",
+                     "📡 Ulusal", "📡 Müzik", "📡 Çocuk", "📡 Sinema", "📡 Yerel",
+                     "📡 Diğer", "Filmler", "Diziler")):
         return g
     u = str(k.get("url") or "")
     if "Diziler" in g:
@@ -173,22 +201,20 @@ def kategori_grubu(k):
                                           "cloudstream", "dosya", "📁 dosya")]
             alt = " | ".join(p for p in parca if p)
             return ("%s | %s | %s" % (baslik, paket, alt)) if alt else ("%s | %s" % (baslik, paket))
-        kaynak = _kaynak_gorunur(u, g)
-        while parca and parca[0].lower() in BASLIK_DUS:
-            parca = parca[1:]
-        # ilk parça kaynak-başlığının kendisiyse tekrar etmesin ("WioSpor | WioSpor" olmasın)
-        if parca and parca[0].strip().lower() == kaynak.lower():
-            parca = parca[1:]
-        alt = " | ".join(p for p in parca if p)
+        # v110 İÇERİK-KATEGORİSİ (kullanıcı-istegi): canlı yayınlar
+        # Spor/Belgesel/Haber/Ulusal/Müzik/Çocuk/Sinema/Yerel/Diğer başlıklarına
+        # ayrılır; kaynak-bilgisi hostname'den görünür, chip'ler sade kategori
+        return "📡 " + _canli_kategori(k.get("ad") or "", g)
     return "%s | %s" % (baslik, kaynak) if not alt else "%s | %s | %s" % (baslik, kaynak, alt)
 
 
-def _satir_kategori(satir):
-    """EXTINF satırının group-title'ını üst-kategoriye çevirir (VOD satırları)."""
+def _satir_kategori(satir, url=""):
+    """EXTINF satırının group-title'ını üst-kategoriye çevirir (VOD satırları).
+    v110: url de geçirilir → kaynak-başlığı (Geil vs) doğru bulunur."""
     if satir.startswith("#EXTINF"):
         m = re.search(r'group-title="([^"]*)"', satir)
         if m:
-            yeni = kategori_grubu({"grup": m.group(1), "url": ""})
+            yeni = kategori_grubu({"grup": m.group(1), "url": url})
             return satir[:m.start()] + 'group-title="%s"' % yeni + satir[m.end():]
     return satir
 
@@ -354,7 +380,13 @@ BILINEN_HOST = [("ntv.cx", "ntv.cx"),
                 ("elfhosted", "tvvoo"),
                 ("tvvoo", "tvvoo"),
                 ("hdfilmcehennemi", "hdfilmcehennemi.nl"),
-                ("geil", "geil.to")]
+                ("geil", "geil.to"),
+                # v110: VOD-embed-oyuncu-domainleri → Geil (film-grubu "Diğer" olmasın)
+                ("dood", "geil.to"), ("filemoon", "geil.to"),
+                ("luluvdo", "geil.to"), ("mixdrop", "geil.to"),
+                ("supervideo", "geil.to"), ("veev", "geil.to"),
+                ("vidoza", "geil.to"), ("vidsonic", "geil.to"),
+                ("voe", "geil.to")]
 BILINEN_GRUP = [("wiospor", "WioSpor"), ("geil", "geil.to"), ("tvvoo", "tvvoo"),
                 ("ntv.cx", "ntv.cx"), ("beyazelma", "beyazelma78.com"),
                 ("bigbull", "bigbullapp.com"),
