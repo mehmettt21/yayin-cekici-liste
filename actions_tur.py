@@ -682,7 +682,7 @@ def cikti_tazele(tr_ent):
 
 
 def _log_pref(pref):
-    def log(m):
+    def log(m, **kw):  # v108g: flush-kwarg-kabullü (vod_fetcher log(...,flush=True) çağrıları)
         print("[%s] %s" % (pref, m), flush=True)
     return log
 
