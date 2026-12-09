@@ -537,6 +537,8 @@ def kanal_listesi(ent):
         k = {"ad": e["name"], "grup": e["group"], "tvg": _tv,
              "logo": e.get("logo") or (_tv if _tv.startswith("http") else ""),
              "url": e["url"]}
+        if e.get("kaynak"):  # v114b: addon-atribüsyonu (kaynak_durum-birebir)
+            k["kaynak"] = e["kaynak"]
         if e.get("embed"):
             k["embed"] = 1
         cik.append(k)
