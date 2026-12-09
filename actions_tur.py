@@ -50,6 +50,7 @@ KAYNAK_BUTCESI = {
     "beyaz": 240,    # beyazelma78
     "vod": 720,      # film/dizi + TMDB (sadece %3==0 saatlerde tam çalışır)
     "hizli": 600,    # hızlı turda tek kaynak
+    "arsiv": 300,    # v108 arşiv-ajanı (tüm-arşiv-süpürme)
 }
 KLASIK_BUTCESI = {
     "geil": 780,     # 1000 stream çözümü ~11 dk; aşarsa eski taşınır (drain kurtarır)
@@ -876,6 +877,23 @@ def hizli_tur(url):
         urlset = {e["url"] for e in eski_tum}
         eklenen += [x for x in ek_ent if x.get("url") not in urlset]
         print("   📥 Kuyruk %s kanal verdi" % len(ek_ent), flush=True)
+    # ── v108 ARSİV-SÜPÜRGE-FAZI: kaynağın-TÜM-arşivi (sitemap+kategori+sayfalama) ──
+    def _arsiv_is():
+        import arsiv_ajani
+        return arsiv_ajani.arsiv_tara(url, log=_log_pref("arsiv"))
+    _oka, _surea, _aent = guvenli_cek("arsiv", _arsiv_is,
+                                      butce_ayir("arsiv", HIZLI_TAM_BUTCE))
+    _aent = _aent if (_oka and isinstance(_aent, list)) else []
+    if _aent:
+        eski_tum = m3u_oku("tum.m3u")
+        urlset = {e["url"] for e in eski_tum}
+        _aent = [x for x in _aent if x.get("url") not in urlset]
+        eklenen = eklenen + _aent
+        print("🧨 ARSİV-AJANI: +%s kanal (arşiv-süpürmesi)" % len(_aent), flush=True)
+    ajan_kaydet('🗺', 'Haritacı-Ajanı', 'sitemap/kategori/sayfalama-keşfi', 'arşiv-haritası',
+                _surea, 'harita-çıkarıldı', 'ok' if _oka else 'uyari')
+    ajan_kaydet('📚', 'Arşiv-Ajanı', 'tüm-arşiv-süpürme', 'derin-çekim (60-sayfaya-kadar)',
+                _surea, '+%s-yayın' % len(_aent), 'ok' if _aent else 'uyari')
     if not eklenen:
         print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
               " turlar yeniden deneyecek.", flush=True)
@@ -1094,6 +1112,29 @@ def tam_tur():
         else:
             print("⚠ VOD turu atlandı (%s) — eski VOD verileri kalır" % r,
                   flush=True)
+
+    # ── v108 ARSİV-KURTARMA: başarısız-klasik-kaynakların arşivi süpürülür ──
+    if basarisiz:
+        _rk = []
+        for _s in [s for s in siteler
+                   if (klasik_esle(s)[1] or s) in basarisiz][:3]:
+            def _ris(_s=_s):
+                import arsiv_ajani
+                return arsiv_ajani.arsiv_tara(_s,
+                        log=_log_pref("arsiv:" + ana_kisa(_s)), butce_sn=100)
+            _oka, _surea, _aent = guvenli_cek("arsiv:" + ana_kisa(_s), _ris, 140)
+            _aent = _aent if (_oka and isinstance(_aent, list)) else []
+            ajan_kaydet('📚', 'Arşiv-Ajanı', 'tüm-arşiv-süpürme',
+                        'kurtarma:' + ana_kisa(_s), _surea,
+                        '+%s-yayın' % len(_aent), 'ok' if _aent else 'uyari')
+            if _aent:
+                _rk.extend(_aent)
+                basarisiz.discard(klasik_esle(_s)[1] or _s)
+        if _rk:
+            urlset = {e["url"] for e in ent}
+            _rk = [x for x in _rk if x.get("url") not in urlset]
+            ent = ent + _rk
+            print("🧨 ARSİV-KURTARMA: +%s kanal" % len(_rk), flush=True)
 
     # ── çekilemeyen kaynakların eski kanallarını taşı ───────────────────
     if basarisiz:
