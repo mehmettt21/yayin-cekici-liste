@@ -177,6 +177,18 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <div id="kasa"></div>
 <section class="hero"><h2>Tüm yayınlar <b>tek linkte</b></h2><p>Canlı TV · Film · Dizi — Xtream uyumlu, uygulama kurulumu gerektirmez</p><div class="hero-cta"><button class="btn" id="heroList">📋 Playlist URL kopyala</button><a class="btn btn2" href="hepsi.m3u" download="hepsi-liste.m3u">⬇ HEPSİ .m3u indir</a></div></section>
 
+<div id="saatKart" style="max-width:860px;margin:12px auto 0;padding:16px 20px;border:1px solid var(--cizgi);border-radius:20px;background:radial-gradient(460px 130px at 88% -50%,color-mix(in srgb,var(--vurgu) 15%,transparent),transparent 65%),var(--kart);display:flex;align-items:center;gap:18px;flex-wrap:wrap;box-shadow:0 10px 30px color-mix(in srgb,var(--vurgu) 9%,#00000012)">
+ <div id="saatBuyuk" style="font-family:var(--fontb);font-size:2.5rem;line-height:1;letter-spacing:2px;background:linear-gradient(100deg,var(--vurgu),var(--vurgu2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums;min-width:200px">--:--:--</div>
+ <div style="flex:1;min-width:170px">
+  <div id="saatSelam" style="font-size:.88rem;font-weight:800;color:var(--yazi)">…</div>
+  <div id="saatTarih" style="font-size:.75rem;color:var(--ikinci);margin-top:3px">…</div>
+ </div>
+ <div style="text-align:right">
+  <div style="font-size:.6rem;font-weight:800;letter-spacing:.8px;color:var(--ikinci)">SIRADAKİ OTOMATİK TUR</div>
+  <div id="saatGeri" style="font-size:1.05rem;font-weight:800;color:var(--vurgu);font-variant-numeric:tabular-nums;margin-top:2px">--</div>
+ </div>
+</div>
+
 <div class="ist">
  <div class="stat"><i class="sicn"><svg viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 3.5 12 6.5l3.5-3"/></svg></i><b id="stTop">—</b><span>KANAL</span></div>
  <div class="stat"><i class="sicn"><svg viewBox="0 0 24 24"><circle cx="12" cy="11" r="2"/><path d="M8.5 14.5a5 5 0 0 1 0-7M15.5 7.5a5 5 0 0 1 0 7M5.6 17.4a9 9 0 0 1 0-12.8M18.4 4.6a9 9 0 0 1 0 12.8"/></svg></i><b id="stKaynak">—</b><span>KAYNAK</span></div>
@@ -1407,6 +1419,24 @@ $('rastgeleBtn').onclick=function(){
   try{r.start()}catch(e){din=false;b.textContent='🎤 Sesli-Ara'}
  };
 })();
+/* v113 harikulade-saat+tarih (Europe/Istanbul, canlı, 1000ms) */
+var _SF=null,_GF=null;
+try{_SF=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})}catch(e){}
+try{_GF=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){}
+function saatCiz(){
+ var s=new Date();
+ var b=$('saatBuyuk');
+ if(b)b.textContent=_SF?_SF.format(s):(''+s.getHours()+':'+s.getMinutes()+':'+s.getSeconds());
+ var h=s.getHours();
+ var sl=$('saatSelam');
+ if(sl)sl.textContent=(h<6?'🌙 İyi geceler':(h<12?'🌅 Günaydın':(h<18?'☀ İyi günler':'🌆 İyi akşamlar')))+' — yayın-ekranı-canlı 📡';
+ var tr=$('saatTarih');
+ if(tr)tr.textContent=_GF?_GF.format(s)+' (İstanbul)':s.toDateString();
+ var gr=$('saatGeri');
+ if(gr){var kalan=3600-(s.getMinutes()*60+s.getSeconds());
+  gr.textContent=Math.floor(kalan/60)+'dk '+(kalan%60)+'sn'}
+}
+saatCiz();setInterval(saatCiz,1000);
 /* ---------- modlar ---------- */
 function istKur(){
  try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
