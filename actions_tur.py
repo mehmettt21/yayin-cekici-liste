@@ -1246,7 +1246,9 @@ def tam_tur():
         _t0g = time.time()
         _kat_say = {}
         for _e in tr_ent:
-            _k = gy._canli_kategori(_e.get("ad") or "", _e.get("grup") or "")
+            # ham-entity alanları name/group (kanal_listesi-sonrası ad/grup olur)
+            _k = gy._canli_kategori(_e.get("name") or _e.get("ad") or "",
+                                    _e.get("group") or _e.get("grup") or "")
             _kat_say[_k] = _kat_say.get(_k, 0) + 1
         _ust = ", ".join("%s=%s" % (_k, _v) for _k, _v in
                          sorted(_kat_say.items(), key=lambda _x: -_x[1])[:4])
