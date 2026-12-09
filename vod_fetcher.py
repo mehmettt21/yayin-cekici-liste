@@ -283,7 +283,15 @@ def dizileri_cek(log=print, t0=None, butce_sn=720):
 
 
 def yaz_cikti(ROOT, filmler, diziler):
-    """filmler.{json,m3u} + diziler.{json,m3u} → cikti/ ve kök."""
+    """filmler.{json,m3u} + diziler.{json,m3u} → cikti/ ve kök.
+    v108j: TR-Dublaj-grup-zenginleştirme (kullanıcı-kuralı: TR-Dublaj-filtresi
+    'TR Dublaj'-grup-şart — Türkçe-dilli-kayıtlar filtrede-HAYA-KALMASIN)."""
+    for e in filmler:
+        if "tr" in (e.get("diller") or []):
+            e["grup"] = "🎬 Filmler | TR Dublaj"
+    for e in diziler:
+        if "tr" in (e.get("diller") or []):
+            e["grup"] = "📺 Diziler | TR Dublaj"
     def m3u(ent, grup):
         sat = ["#EXTM3U"]
         for e in ent:
@@ -355,7 +363,7 @@ def cek(ROOT, log=print, zorla=False):
         rapor["zaman"] = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
         with open(os.path.join(ROOT, "vod_rapor.json"), "w", encoding="utf-8") as f:
             json.dump(rapor, f, ensure_ascii=False, indent=1)
-        log("📋 vod_rapor.json:", rapor, flush=True)
+        log("📋 vod_rapor.json: " + json.dumps(rapor, ensure_ascii=False)[:300], flush=True)
     except Exception as e:
         log("⚠ vod_rapor yazılamadı:", e)
     return filmler, diziler
