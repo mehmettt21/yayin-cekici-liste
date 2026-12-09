@@ -1007,7 +1007,9 @@ def tam_tur():
     if vod_tam:
         def _vod_is():
             import vod_fetcher
-            return vod_fetcher.cek(ROOT, log=_log_pref("vod"))
+            # v108f: checkout dosya-mtime'ları tazeler → taze_mi-guard ASLA
+            # aşilmezdi (VOD günlerdir donmuştu). Actions'ta zorla=True.
+            return vod_fetcher.cek(ROOT, log=_log_pref("vod"), zorla=True)
         isler.append(("vod", _vod_is, butce_ayir("vod")))
     else:
         print("ℹ VOD bu saatte atlanıyor — repodaki güncel filmler/diziler"
