@@ -283,7 +283,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
   <div style="font-size:1.7rem">🤖</div>
   <div style="flex:1;min-width:200px">
    <h2 style="margin:0">MEHMET BOT-AJANSI <span id="ajansCanli" style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#3fae5a;box-shadow:0 0 0 3px #3fae5a33;animation:ajansNabiz 1.6s infinite"></span></h2>
-   <p class="bilgi" style="margin:2px 0 0">12-uzman-ajan · VOD-süpürge-ekibi · 7/24-saatlik-tur · canlı-rapor</p>
+   <p class="bilgi" style="margin:2px 0 0">14-uzman-ajan · ARŞİV-süpürme-tümeni · eklediğin-AN-tüm-arşiv-süpürülür</p>
   </div>
   <button class="btn" id="ajansGorevle">⚡ AJANSI-GÖREVLE</button>
  </div>
@@ -1560,7 +1560,9 @@ var AJANLAR=[
  {ad:'Film-Ajanı',emoji:'🎥',rol:'TMDB-film-kataloğu (paralel-8)'},
  {ad:'Dizi-Ajanı',emoji:'📺',rol:'Sezon/bölüm-süpürme (paralel-8)'},
  {ad:'Süpürge-Ajanı',emoji:'🧨',rol:'Başarısız-iyileştirme (deneme=4)'},
- {ad:'Sağlık-Ajanı',emoji:'🛡',rol:'VOD-veri-sağlığı-denetçisi'}];
+ {ad:'Sağlık-Ajanı',emoji:'🛡',rol:'VOD-veri-sağlığı-denetçisi'},
+ {ad:'Haritacı-Ajanı',emoji:'🗺',rol:'Sitemap/kategori/sayfalama-keşfi'},
+ {ad:'Arşiv-Ajanı',emoji:'📚',rol:'Tüm-arşiv-süpürme (60-sayfa)'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
