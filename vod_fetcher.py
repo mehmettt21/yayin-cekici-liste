@@ -87,10 +87,11 @@ def _diller_etiket(ss):
     return sorted(dil)
 
 
-def filmleri_cek(log=print):
+def filmleri_cek(log=print, t0=None, butce_sn=720):
     """TMDB popüler film kataloğu + geil sunucuları → film kayıtları.
-    v107: PARALEL-8-işçi + 2-KATMANLI-SÜPÜRGE (başarısızlar deneme=4 ile
-    yeniden-avlanır) + VOD_STAT-istatistikleri."""
+    v108h: bütçe-farkındalıklı — süpürge-bütçe-dar-işe-yaramazsa-atlanır
+    (1.katman-sonucu KESİN yazılır; bütçe-katili-işlemi-öldürmez)."""
+    t0 = t0 if t0 is not None else time.time()
     katalog, cursor, sayfa = [], None, 0
     while sayfa < FILM_SAYFA:
         u = TMDB + "/catalog/video/movie.json?language=tr"
@@ -155,10 +156,14 @@ def filmleri_cek(log=print):
     log("   ✔ film 1.katman: %d/%d kaynaklı" % (len(out), len(katalog)))
 
     # ── SÜPÜRGE: 1.katmanda kaynak-bulunamayanlar deneme=4 ile yeniden avlanır
-    if len(out) < len(katalog):
+    _butce_dar = t0 is not None and (time.time() - t0) > butce_sn * 0.35
+    if len(out) < len(katalog) and not _butce_dar:
         basarisiz = [katalog[i] for i, r in enumerate(r_lis) if not r]
         log("   🧨 SÜPÜRGE: %d başarısız-film 2.katmanda (deneme=4)…" % len(basarisiz),
             flush=True)
+        if t0 is not None and (time.time() - t0) > butce_sn * 0.45:
+            log("   🧨 SÜPÜRGE-kısaltıldı (bütçe) — kurtarılanlar-ekleniyor", flush=True)
+            return out
         with ThreadPoolExecutor(max_workers=8) as ex:
             kurt = [r for r in ex.map(lambda m: isi(m, 4), basarisiz) if r]
         VOD_STAT["film_supurge"] = len(kurt)
@@ -168,7 +173,7 @@ def filmleri_cek(log=print):
     return out
 
 
-def dizileri_cek(log=print):
+def dizileri_cek(log=print, t0=None, butce_sn=720):
     """TMDB dizi kataloğu → sezonlar → bölümler → geil sunucuları.
     v107: TAM-PARALEL (seri-meta-6, sezon-8, bölüm-8 işçi) + 2-KATMANLI-SÜPÜRGE
     + VOD_STAT. Eski-sıralı-kod: 16-seri-için-dakikalar-sürüp-15-bölüm-bırakıyordu."""
@@ -261,8 +266,10 @@ def dizileri_cek(log=print):
     VOD_STAT["bolum_ok"] = len(out)
     log("   ✔ bölüm 1.katman: %d/%d kaynaklı" % (len(out), len(bolumler)), flush=True)
 
-    # ── SÜPÜRGE: bölüm-2.katman (deneme=4)
-    if len(out) < len(bolumler):
+    # ── SÜPÜRGE: bölüm-2.katman (deneme=4) — bütçe-darsa-ATLA (yazım-GARANTİ)
+    _dizi_gecen = time.time() - t0
+    log("   ⏱ dizi-fazı: %.0f sn / %s sn bütçe" % (_dizi_gecen, butce_sn), flush=True)
+    if len(out) < len(bolumler) and _dizi_gecen <= butce_sn * 0.62:
         basarisiz = [bolumler[i] for i, r in enumerate(r_lis) if not r]
         log("   🧨 SÜPÜRGE: %d başarısız-bölüm 2.katmanda (deneme=4)…" % len(basarisiz),
             flush=True)
@@ -335,9 +342,9 @@ def cek(ROOT, log=print, zorla=False):
             pass
     t0 = time.time()
     log("🎬 Film kataloğu çekiliyor…")
-    filmler = filmleri_cek(log)
+    filmler = filmleri_cek(log, t0=t0, butce_sn=720)
     log("📺 Dizi kataloğu çekiliyor…")
-    diziler = dizileri_cek(log)
+    diziler = dizileri_cek(log, t0=t0, butce_sn=720)
     say = yaz_cikti(ROOT, filmler, diziler)
     log("✔ VOD: %d film, %d bölüm (%.0f sn) → %s" % (
         say.get("filmler", 0), say.get("diziler", 0), time.time() - t0,
