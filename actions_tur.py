@@ -1077,14 +1077,14 @@ def tam_tur():
         ajan_kaydet('🧨', 'Süpürge-Ajanı', 'başarısız-iyileştirme (deneme=4-2.katman)', 'ölü-aday-avı', _sure,
                     'film:+%s bölüm:+%s kurtarıldı' % (
                         _vr.get("film_supurge", 0), _vr.get("bolum_supurge", 0)),
-                    'ok' if (_vr.get("film_supurge", 0) + _vr.get("bolum_supurge", 0)) > 0 else 'beklemede')
+                    'ok' if (_vr.get("film_supurge", 0) + _vr.get("bolum_supurge", 0)) > 0 else 'hazir')
         ajan_kaydet('🛡', 'Sağlık-Ajanı', 'VOD-veri-sağlığı-denetçisi', 'poster/ozet/dil-dogrulama', 0,
                     'film:%s bölüm:%s canlı-katalogda — detay:vod_rapor.json' % (
                         _vr.get("film_ok", "?"), _vr.get("bolum_ok", "?")),
                     'ok' if _ok else 'uyari')
     else:
         ajan_kaydet('🎬', 'VOD-Ajanı', 'VOD-katman-koordinatörü', '3-saatlik-periyot', 0,
-                    'bu-turda-atlandı (mevcut-katalog)', 'beklemede')
+                    'bu-turda-atlandı (mevcut-katalog) — HAZIR', 'hazir')
 
     ent, basarisiz = [], set()
 
@@ -1367,11 +1367,46 @@ def ajan_kaydet(emoji, ad, rol, gorev, sure, detay, durum):
         "bitis": _utcnow()})
 
 
+TUM_AJANLAR = [
+    ("🔍", "Keşif-Ajanı", "Kaynak-tarama-komutanı"),
+    ("📥", "İstek-Ajanı", "Kuyruk-işleyici (ekle/sil)"),
+    ("🎬", "VOD-Ajanı", "TMDB-film/dizi-kataloğu"),
+    ("🎥", "HDF-Ajanı", "HDFilmcehennemi-uzmanı"),
+    ("🦋", "Beyaz-Ajanı", "Beyazelma-uzmanı"),
+    ("📡", "NTV-Ajanı", "ntv.cx-SPA-uzmanı"),
+    ("🧹", "Temizlik-Ajanı", "Ölü-kanal-sağlıkçısı"),
+    ("📦", "Yayıncı-Ajanı", "Liste-derleme+yayın"),
+    ("🎥", "Film-Ajanı", "TMDB-film-kataloğu (paralel-8)"),
+    ("📺", "Dizi-Ajanı", "Sezon/bölüm-süpürme (paralel-8)"),
+    ("🧨", "Süpürge-Ajanı", "Başarısız-iyileştirme (deneme=4)"),
+    ("🛡", "Sağlık-Ajanı", "VOD-veri-sağlığı-denetçisi"),
+    ("🗺", "Haritacı-Ajanı", "Sitemap/kategori/sayfalama-keşfi"),
+    ("📚", "Arşiv-Ajanı", "Tüm-arşiv-süpürme (60-sayfa)"),
+    ("🧯", "Çıktı-Doktoru", "get.php+JSON-sağlık-denetimi"),
+    ("🔗", "Kopya-Avçısı", "Canlı-vs-VOD-kopya-taraması"),
+    ("🧭", "Kategorici", "Kategori-dağılım-uzmanı"),
+    ("⏱", "Bütçe-Denetmeni", "Kaynak-süre-bütçesi-denetçisi"),
+    ("📊", "Raporcu", "Tur-raporu-yazıcısı (vod_rapor)"),
+    ("🔔", "Değişim-İzleyicisi", "Liste-değişim-deltası (sayım.json)"),
+]
+
+
 def ajans_yaz(tur_tipi):
+    """v111c: 20-ajanın-TAMAMI her-turda-yazar — bu-turda-görevi-olmayanlar
+    'hazir'-durumuyla (ASLA 'beklemede' değil, kullanıcı-kuralı)."""
     try:
+        _kayit = list(AJANS[-30:])
+        _var = {x.get("ad") for x in _kayit}
+        for _em, _ad, _rol in TUM_AJANLAR:
+            if _ad not in _var:
+                _kayit.append({
+                    "emoji": _em, "ad": _ad, "rol": _rol,
+                    "gorev": "görev-havuzu", "durum": "hazir", "sure_sn": 0,
+                    "detay": "HAZIR — bir-sonraki-turda-görevde",
+                    "baslangic": _utcnow(), "bitis": _utcnow()})
         rapor = {"tur": tur_tipi, "zaman": _utcnow(),
                  "sure_sn": int(time.time() - TUR_BAS),
-                 "ajanlar": AJANS[-30:]}
+                 "ajanlar": _kayit}
         yaz("ajans.json", json.dumps(rapor, ensure_ascii=False, indent=1).encode("utf-8"))
         print("📋 ajans.json: %d ajan-kaydı — tur=%s" % (len(rapor["ajanlar"]), tur_tipi), flush=True)
     except Exception as e:
