@@ -15,6 +15,10 @@ on:
         description: '"1" ise film/dizi katalogu tam yenilenir'
         required: false
         default: ''
+      arsiv:
+        description: '"1" ise tum kaynaklarin arsivi supurulur (Arsiv-Ajani)'
+        required: false
+        default: ''
   schedule:
     - cron: '0 * * * *'
 
@@ -48,6 +52,7 @@ jobs:
           VOD_ZORLA: ${{ github.event.inputs.vod }}
           DIGI_U: ${{ secrets.DIGI_U }}
           DIGI_P: ${{ secrets.DIGI_P }}
+          ARSIV: ${{ github.event.inputs.arsiv }}
         run: python actions_tur.py "${{ github.event.inputs.url }}"
 
       - name: Yayinla (commit + push)
