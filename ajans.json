@@ -1,40 +1,106 @@
 {
- "tur": "hizli",
- "zaman": "2026-12-09T15:36:24Z",
- "sure_sn": 120,
+ "tur": "arsiv",
+ "zaman": "2026-12-09T15:39:57Z",
+ "sure_sn": 154,
  "ajanlar": [
   {
-   "emoji": "🦋",
-   "ad": "Beyaz-Ajanı",
-   "rol": "beyazelma-uzmanı",
-   "gorev": "hızlı-turu",
-   "durum": "ok",
-   "sure_sn": 81,
-   "detay": "beyazelma+kuyruk",
-   "baslangic": "2026-12-09T15:34:25Z",
-   "bitis": "2026-12-09T15:35:46Z"
-  },
-  {
-   "emoji": "🗺",
-   "ad": "Haritacı-Ajanı",
-   "rol": "sitemap/kategori/sayfalama-keşfi",
-   "gorev": "beyazelma78.com",
-   "durum": "ok",
-   "sure_sn": 38,
-   "detay": "harita-çıkarıldı",
-   "baslangic": "2026-12-09T15:35:46Z",
-   "bitis": "2026-12-09T15:36:24Z"
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "tvvoo.stremio-italia.eu",
+   "durum": "uyari",
+   "sure_sn": 3,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:37:24Z",
+   "bitis": "2026-12-09T15:37:27Z"
   },
   {
    "emoji": "📚",
    "ad": "Arşiv-Ajanı",
    "rol": "tüm-arşiv-süpürme",
-   "gorev": "beyazelma78.com",
-   "durum": "ok",
-   "sure_sn": 38,
-   "detay": "+194-yeni-yayın",
-   "baslangic": "2026-12-09T15:35:46Z",
-   "bitis": "2026-12-09T15:36:24Z"
+   "gorev": "freedomx.alwaysdata.net",
+   "durum": "uyari",
+   "sure_sn": 34,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:37:27Z",
+   "bitis": "2026-12-09T15:38:01Z"
+  },
+  {
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "92.5.19.59",
+   "durum": "uyari",
+   "sure_sn": 104,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:38:02Z",
+   "bitis": "2026-12-09T15:39:46Z"
+  },
+  {
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "katalog.bigbullapp.com",
+   "durum": "uyari",
+   "sure_sn": 2,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:39:46Z",
+   "bitis": "2026-12-09T15:39:48Z"
+  },
+  {
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "repo.bigbullapp.com",
+   "durum": "uyari",
+   "sure_sn": 1,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:39:48Z",
+   "bitis": "2026-12-09T15:39:49Z"
+  },
+  {
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "raw.githubusercontent.com",
+   "durum": "uyari",
+   "sure_sn": 0,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:39:50Z",
+   "bitis": "2026-12-09T15:39:50Z"
+  },
+  {
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "repo.bigbullapp.com",
+   "durum": "uyari",
+   "sure_sn": 1,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:39:51Z",
+   "bitis": "2026-12-09T15:39:52Z"
+  },
+  {
+   "emoji": "📚",
+   "ad": "Arşiv-Ajanı",
+   "rol": "tüm-arşiv-süpürme",
+   "gorev": "ddizimom.biz",
+   "durum": "uyari",
+   "sure_sn": 5,
+   "detay": "+0-yeni-yayın",
+   "baslangic": "2026-12-09T15:39:52Z",
+   "bitis": "2026-12-09T15:39:57Z"
+  },
+  {
+   "emoji": "🗺",
+   "ad": "Haritacı-Ajanı",
+   "rol": "sitemap/kategori/sayfalama-keşfi",
+   "gorev": "8-kaynak",
+   "durum": "uyari",
+   "sure_sn": 154,
+   "detay": "tüm-arşivler-süpürüldü → +0-yeni-yayın",
+   "baslangic": "2026-12-09T15:37:23Z",
+   "bitis": "2026-12-09T15:39:57Z"
   }
  ]
 }
