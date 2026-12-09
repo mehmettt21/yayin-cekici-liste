@@ -1,18 +1,18 @@
 {
- "tur": "temizle",
- "zaman": "2026-12-09T15:26:49Z",
- "sure_sn": 0,
+ "tur": "hizli",
+ "zaman": "2026-12-09T15:31:40Z",
+ "sure_sn": 151,
  "ajanlar": [
   {
-   "emoji": "🧹",
-   "ad": "Temizlik-Ajanı",
-   "rol": "Silme+sağlık-işlemleri",
-   "gorev": "kanal-düşürme",
+   "emoji": "🦋",
+   "ad": "Beyaz-Ajanı",
+   "rol": "beyazelma-uzmanı",
+   "gorev": "hızlı-turu",
    "durum": "ok",
-   "sure_sn": 0,
-   "detay": "kaynak-çıkarıldı, listeler-yenilendi",
-   "baslangic": "2026-12-09T15:26:49Z",
-   "bitis": "2026-12-09T15:26:49Z"
+   "sure_sn": 151,
+   "detay": "beyazelma+kuyruk",
+   "baslangic": "2026-12-09T15:29:09Z",
+   "bitis": "2026-12-09T15:31:40Z"
   }
  ]
 }
