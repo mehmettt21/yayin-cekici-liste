@@ -413,6 +413,11 @@ def try_stremio(base, opener, timeout, log, limit=1200, max_sn=None, neden=None)
             log(f"  ⚠ retry geçişi atlandı: {type(_re).__name__}")
         finally:
             ex2.shutdown(wait=False, cancel_futures=True)
+    # v114b: KAYNAK-ATRİBÜSYONU — addon-yayınları kendi-manifest-URL'sine
+    # yazılır (panel-kaynak_durum bu-URL ile birebir-eşleşir; CDN-hostlere
+    # dağılıp "4 yayın" görmek yerine gerçek-sayacı gösterir)
+    for _e in out:
+        _e["kaynak"] = base + "manifest.json"
     if not out and neden is not None:
         if has_stream:
             neden[:] = ["stream'ler torrent/iframe-tabanlı — doğrudan HTTP yayın-linki yok "
@@ -505,6 +510,9 @@ def try_cloudstream_repo(site, tarayici, opener, timeout, log):
                 pass
             finally:
                 tarayici._derinlik -= 1
+    # v114b: paket-içi-tüm-yayınlar → paket-URL'sine-attribute (panel-gerçek-sayım)
+    for _e in ent:
+        _e["kaynak"] = site
     return ent
 
 
@@ -552,6 +560,9 @@ def try_nuvio_paket(site, tarayici, opener, timeout, log):
                 pass
             finally:
                 tarayici._derinlik -= 1
+    # v114b: paket-içi-tüm-yayınlar → paket-URL'sine-attribute (panel-gerçek-sayım)
+    for _e in ent:
+        _e["kaynak"] = site
     return ent
 
 
