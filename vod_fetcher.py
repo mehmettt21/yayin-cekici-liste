@@ -354,6 +354,12 @@ def cek(ROOT, log=print, zorla=False):
     log("📺 Dizi kataloğu çekiliyor…")
     diziler = dizileri_cek(log, t0=t0, butce_sn=720)
     say = yaz_cikti(ROOT, filmler, diziler)
+    try:
+        yz = yaz_cikti(ROOT, filmler, diziler)
+        log("💾 VOD-yazımı: filmler=%s, diziler=%s → cikti/+kök" % (
+            yz.get("filmler", 0), yz.get("diziler", 0)), flush=True)
+    except Exception as e:
+        log("⚠ VOD yaz_cikti başarısız: %s" % e, flush=True)
     log("✔ VOD: %d film, %d bölüm (%.0f sn) → %s" % (
         say.get("filmler", 0), say.get("diziler", 0), time.time() - t0,
         "filmler.json + diziler.json"))
