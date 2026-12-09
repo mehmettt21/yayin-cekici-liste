@@ -1,16 +1,6 @@
 {
  "istekler": [
   {
-   "url": "https://digitaliptvx.com/izle",
-   "sonuc": "+443 kanal (girişli · logo-taze)",
-   "zaman": "2026-12-07T15:03:04"
-  },
-  {
-   "url": "https://ddizimom.biz/",
-   "sonuc": "+1 kanal",
-   "zaman": "2026-12-09T14:49:45"
-  },
-  {
    "url": "https://www.dizibox.live/",
    "sonuc": "0 kanal (deneme 1/3)",
    "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
@@ -69,7 +59,19 @@
    "sonuc": "0 kanal (deneme 2/3)",
    "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
    "zaman": "2026-12-09T20:26:23"
+  },
+  {
+   "url": "https://dizifilmizle.to/",
+   "sonuc": "0 kanal (deneme 3/3)",
+   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
+   "zaman": "2026-12-09T20:40:41"
+  },
+  {
+   "url": "https://dizifilmizle.to/",
+   "sonuc": "3 denemede sonuç vermedi — KALICI RED",
+   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor · bu linki YENIDEN eklersen sıfır-denemeyle tarama yeniden başlar",
+   "zaman": "2026-12-09T20:40:41"
   }
  ],
- "guncelleme": "2026-12-09T20:26:23"
+ "guncelleme": "2026-12-09T20:40:41"
 }
