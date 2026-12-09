@@ -814,6 +814,40 @@ def digi_tur(url):
         print("⚠ digi turu sonuç vermedi:", str(sonuc)[:200], flush=True)
 
 
+def _arsiv_faz_ve_yaz(url, eklenen):
+    """v108d ORTAK-ARŞİV-FAZI: kaynağın tüm arşivini (sitemap+kategori+sayfalama)
+    süpürür, yeni-kanalları MEVCUT LİSTEYE yazar (ciktilar+tazele). Her-tur-tipi
+    (hizli-genel + 4-özel-kaynak) BU HELPER'I kullanır — atlama-yok."""
+    def _arsiv_is():
+        import arsiv_ajani
+        return arsiv_ajani.arsiv_tara(url, log=_log_pref("arsiv"))
+    _oka, _surea, _aent = guvenli_cek("arsiv", _arsiv_is,
+                                      butce_ayir("arsiv", HIZLI_TAM_BUTCE))
+    _aent = _aent if (_oka and isinstance(_aent, list)) else []
+    ajan_kaydet('🗺', 'Haritacı-Ajanı', 'sitemap/kategori/sayfalama-keşfi',
+                ana_kisa(url), _surea, 'harita-çıkarıldı', 'ok' if _oka else 'uyari')
+    ajan_kaydet('📚', 'Arşiv-Ajanı', 'tüm-arşiv-süpürme', ana_kisa(url), _surea,
+                '+%s-yeni-yayın' % len(_aent), 'ok' if _aent else 'uyari')
+    if _aent:
+        eski_tum = m3u_oku("tum.m3u")
+        urlset = {e["url"] for e in eski_tum}
+        _aent = [x for x in _aent if x.get("url") not in urlset]
+        eklenen = eklenen + _aent
+        print("🧨 ARSİV-AJANI: +%s kanal (arşiv-süpürmesi)" % len(_aent), flush=True)
+    if eklenen:
+        eski_tum = m3u_oku("tum.m3u")
+        urlset = {e["url"] for e in eski_tum}
+        _yeniler = [e for e in eklenen if e.get("url") not in urlset]
+        if _yeniler:
+            tum_ent = eski_tum + _yeniler
+            tr_ent = ba.turkiye_filtresi(tum_ent)
+            ciktilari_yaz(tr_ent, tum_ent)
+            cikti_tazele(tr_ent)
+            print("✔ ARSİV-fazı-çıktıları-yazıldı — TR=%s TÜM=%s"
+                  % (len(tr_ent), len(tum_ent)), flush=True)
+    return eklenen
+
+
 def hizli_tur(url):
     """Yeni eklenen kaynak SADECE bu kaynak taranır, mevcut listeye eklenir."""
     u = url.lower()
@@ -822,6 +856,7 @@ def hizli_tur(url):
         ntv_tur(url)
         _hizli_istek_isle()
         ajan_kaydet('📡', 'NTV-Ajanı', 'ntv.cx-SPA-uzmanı', 'hızlı-turu', time.time() - _t0, 'ntv-turu+kuyruk', 'ok')
+        _arsiv_faz_ve_yaz(url, [])
         ajans_yaz('hizli')
         return
     if "hdfilmcehennemi" in u:
@@ -829,6 +864,7 @@ def hizli_tur(url):
         hdf_tur(url)
         _hizli_istek_isle()
         ajan_kaydet('🎥', 'HDF-Ajanı', 'hdfilmcehennemi-film-uzmanı', 'hızlı-turu', time.time() - _t0, 'film-turu+kuyruk', 'ok')
+        _arsiv_faz_ve_yaz(url, [])
         ajans_yaz('hizli')
         return
     if "beyazelma" in u:
@@ -836,6 +872,7 @@ def hizli_tur(url):
         beyaz_tur(url)
         _hizli_istek_isle()
         ajan_kaydet('🦋', 'Beyaz-Ajanı', 'beyazelma-uzmanı', 'hızlı-turu', time.time() - _t0, 'beyazelma+kuyruk', 'ok')
+        _arsiv_faz_ve_yaz(url, [])
         ajans_yaz('hizli')
         return
     if "digitaliptvx" in u:
@@ -843,6 +880,7 @@ def hizli_tur(url):
         digi_tur(url)
         _hizli_istek_isle()
         ajan_kaydet('🔐', 'Kimlik-Ajanı', 'digitaliptvx-Xtream', 'hızlı-turu', time.time() - _t0, 'kimlik-turu+kuyruk', 'ok')
+        _arsiv_faz_ve_yaz(url, [])
         ajans_yaz('hizli')
         return
     kaynak_ekle(url)
@@ -877,23 +915,8 @@ def hizli_tur(url):
         urlset = {e["url"] for e in eski_tum}
         eklenen += [x for x in ek_ent if x.get("url") not in urlset]
         print("   📥 Kuyruk %s kanal verdi" % len(ek_ent), flush=True)
-    # ── v108 ARSİV-SÜPÜRGE-FAZI: kaynağın-TÜM-arşivi (sitemap+kategori+sayfalama) ──
-    def _arsiv_is():
-        import arsiv_ajani
-        return arsiv_ajani.arsiv_tara(url, log=_log_pref("arsiv"))
-    _oka, _surea, _aent = guvenli_cek("arsiv", _arsiv_is,
-                                      butce_ayir("arsiv", HIZLI_TAM_BUTCE))
-    _aent = _aent if (_oka and isinstance(_aent, list)) else []
-    if _aent:
-        eski_tum = m3u_oku("tum.m3u")
-        urlset = {e["url"] for e in eski_tum}
-        _aent = [x for x in _aent if x.get("url") not in urlset]
-        eklenen = eklenen + _aent
-        print("🧨 ARSİV-AJANI: +%s kanal (arşiv-süpürmesi)" % len(_aent), flush=True)
-    ajan_kaydet('🗺', 'Haritacı-Ajanı', 'sitemap/kategori/sayfalama-keşfi', 'arşiv-haritası',
-                _surea, 'harita-çıkarıldı', 'ok' if _oka else 'uyari')
-    ajan_kaydet('📚', 'Arşiv-Ajanı', 'tüm-arşiv-süpürme', 'derin-çekim (60-sayfaya-kadar)',
-                _surea, '+%s-yayın' % len(_aent), 'ok' if _aent else 'uyari')
+    # ── v108d ORTAK-ARŞİV-FAZI (helper: süpür+merge+yaz) ──
+    eklenen = _arsiv_faz_ve_yaz(url, eklenen)
     if not eklenen:
         print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
               " turlar yeniden deneyecek.", flush=True)
