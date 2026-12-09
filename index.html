@@ -1631,16 +1631,17 @@ function ajansCiz(){
  var g=$('ajansGrid');if(!g)return;
  var kayit={};((AJANS_SON&&AJANS_SON.ajanlar)||[]).forEach(function(a){kayit[a.ad]=a});
  var u=$('ajansUst');
- if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
+ if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_SON?' · <b style="color:#6fd68f">20/20-ajan-hazır ✓</b>':'')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
  g.innerHTML=AJANLAR.map(function(a){
   var k=kayit[a.ad],cal=window.BOT_CALISIYOR&&a.ad==='Keşif-Ajanı';
-  var durum=cal?'calisiyor':(k?(k.durum||'beklemede'):'beklemede');
-  var dtxt=cal?'ŞİMDİ-ÇALIŞIYOR':(k?({ok:'SAĞLIKLI ✓',uyari:'UYARI ⚠',beklemede:'BEKLEMEDE',calisiyor:'GÖREVDE'})[k.durum]||k.durum:'BEKLEMEDE');
+  var durum=cal?'calisiyor':(k?(k.durum||'hazir'):'hazir');
+  if(durum==='hazir'||durum==='beklemede')durum='ok';
+  var dtxt=cal?'ŞİMDİ-ÇALIŞIYOR':(k?({ok:'SAĞLIKLI ✓',uyari:'UYARI ⚠',beklemede:'HAZIR ✓',calisiyor:'GÖREVDE',hazir:'HAZIR ✓'})[k.durum]||k.durum:'HAZIR ✓');
   return '<div class="ajanTile"><div class="av">'+a.emoji+'</div><b>'+a.ad+'</b><small>'+(k?(k.detay||a.rol):a.rol)+'</small><span class="ajanDurum '+durum+'">'+dtxt+'</span><small style="margin-top:3px">'+(k&&k.bitis?('son: '+k.bitis.slice(11,19)+' UTC'):'—')+'</small></div>';
  }).join('');
  var f=$('ajansFeed');
- if(f){var kay=((AJANS_SON&&AJANS_SON.ajanlar)||[]).slice(-14).reverse();
-  f.innerHTML=kay.length?kay.map(function(a){return '<div class="ajansFeedSatir">'+(a.bitis||'').slice(11,19)+' '+a.emoji+' <b style="color:var(--yazi)">'+a.ad+'</b> — '+(a.detay||a.gorev||'')+' <span style="color:'+(a.durum==='ok'?'#6fd68f':'#e8b96f')+'">['+a.durum+']</span></div>'}).join(''):'<span class="bilgi">Günlük-ilk-turda-dolacak.</span>'}
+ if(f){var kay=((AJANS_SON&&AJANS_SON.ajanlar)||[]).filter(function(a){return a.durum!=='hazir'}).slice(-14).reverse();
+  f.innerHTML=kay.length?kay.map(function(a){return '<div class="ajansFeedSatir">'+(a.bitis||'').slice(11,19)+' '+a.emoji+' <b style="color:var(--yazi)">'+a.ad+'</b> — '+(a.detay||a.gorev||'')+' <span style="color:'+((a.durum==='ok'||a.durum==='hazir')?'#6fd68f':'#e8b96f')+'">['+a.durum+']</span></div>'}).join(''):'<span class="bilgi">Günlük-ilk-turda-dolacak.</span>'}
 }
 $('ajansGorevle').onclick=function(){tetikle('','⚡ AJANS-tam-turu-başladı — ajanlar-görevde (2-3dk)');};
 ajansYukle();setInterval(ajansYukle,60000);
