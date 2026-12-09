@@ -82,9 +82,9 @@ header{position:static;max-width:none;margin:0;border:0;background:none;box-shad
 .tab:active{transform:scale(.97)}
 .tab.aktif{color:var(--vurgu)}
 .tab.aktif::after{content:'';position:absolute;left:16%;right:16%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,var(--vurgu),var(--vurgu2));box-shadow:0 -4px 14px color-mix(in srgb,var(--vurgu) 35%,transparent)}
-.sayfa{display:none}
-.sayfa.aktif{display:block;animation:sgir .1s ease}
-#p-izleme.aktif{animation:none}
+.sayfa{display:none;contain:layout style}
+.sayfa.aktif{display:block} /* v112: animasyonsuz-ANINDA-geçiş (0ms) */
+#p-vod.aktif,#p-kaynak.aktif{content-visibility:auto;contain-intrinsic-size:auto 1800px}
 #izge{content-visibility:auto;contain-intrinsic-size:auto 900px}
 #izgeV{content-visibility:auto;contain-intrinsic-size:auto 900px}
 #kasa{max-width:860px;margin:0 auto}
@@ -330,7 +330,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <section class="sayfa" id="p-ayar">
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
- <p>46 premium tema (görsel-referanslı setler dahil) · 30 yazı tipi · kalınlık & renk — cihazında saklanır:</p>
+ <p>66 premium tema (OLED/Terminal/Aurora/Sakura-seti dahil) · 36 yazı tipi · kalınlık & renk — cihazında saklanır:</p>
  <div class="etik">Tema</div>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="etik">Yazı tipi</div>
@@ -477,7 +477,19 @@ var TEMALAR=[
  {ad:'🏁 Stadyum',bg:'#07100a',kart:'#0d1c12',kart2:'#0a150e',cizgi:'#ffffff15',yazi:'#eef7f0',ikinci:'#8aa896',vurgu:'#00c853',vurgu2:'#009624',vyazi:'#04240c'},
  {ad:'📡 Yayın Mavisi',bg:'#050d1a',kart:'#0c1a30',kart2:'#091426',cizgi:'#38bdf826',yazi:'#e8f2ff',ikinci:'#7c9cc0',vurgu:'#38bdf8',vurgu2:'#0ea5e9',vyazi:'#04283f'},
  {ad:'👑 Altın Kupa',bg:'#0f0c05',kart:'#1c1708',kart2:'#151106',cizgi:'#ffd54f24',yazi:'#fbf3df',ikinci:'#b0a075',vurgu:'#ffd54f',vurgu2:'#d4b02a',vyazi:'#241c02'},
- {ad:'🌋 Volkan',bg:'#0e0605',kart:'#1c0d0b',kart2:'#150908',cizgi:'#ef444422',yazi:'#fbeae6',ikinci:'#a88d86',vurgu:'#ef4444',vurgu2:'#dc2626',vyazi:'#260605'}];
+ {ad:'🌋 Volkan',bg:'#0e0605',kart:'#1c0d0b',kart2:'#150908',cizgi:'#ef444422',yazi:'#fbeae6',ikinci:'#a88d86',vurgu:'#ef4444',vurgu2:'#dc2626',vyazi:'#260605'},
+ {ad:'⚫ OLED Saf',bg:'#000000',kart:'#0a0a0a',kart2:'#050505',cizgi:'#ffffff12',yazi:'#f2f2f2',ikinci:'#8a8a8a',vurgu:'#ffffff',vurgu2:'#c9c9c9',vyazi:'#000000'},
+ {ad:'🖥 Terminal',bg:'#060d07',kart:'#0c1a0e',kart2:'#09130a',cizgi:'#00ff6622',yazi:'#d8f5e2',ikinci:'#4f9e6a',vurgu:'#00ff66',vurgu2:'#00cc52',vyazi:'#00220c'},
+ {ad:'🌌 Aurora',bg:'#071018',kart:'#0d1a24',kart2:'#0a141d',cizgi:'#2dd4bf22',yazi:'#e6f7f5',ikinci:'#7fa8b0',vurgu:'#2dd4bf',vurgu2:'#a78bfa',vyazi:'#04201c'},
+ {ad:'🐋 Derin Okyanus',bg:'#020d1a',kart:'#062033',kart2:'#041627',cizgi:'#22d3ee22',yazi:'#dff3ff',ikinci:'#7aa5c0',vurgu:'#22d3ee',vurgu2:'#0284c7',vyazi:'#032030'},
+ {ad:'🌸 Sakura',bg:'#fdf2f5',kart:'#ffffff',kart2:'#fbe4ea',cizgi:'#1a1a1a12',yazi:'#3b1f2b',ikinci:'#9c7a86',vurgu:'#e75480',vurgu2:'#c13d64',vyazi:'#ffffff'},
+ {ad:'☕ Espresso',bg:'#151009',kart:'#221a10',kart2:'#1a140c',cizgi:'#ffffff14',yazi:'#f3e9db',ikinci:'#a5907c',vurgu:'#c98a4b',vurgu2:'#9c6a30',vyazi:'#1d1105'},
+ {ad:'🏜 Kum Pasteli',bg:'#f6f0e6',kart:'#fffdf7',kart2:'#eee4d3',cizgi:'#1a1a1a12',yazi:'#3a3226',ikinci:'#91856f',vurgu:'#c2884a',vurgu2:'#9a6a30',vyazi:'#ffffff'},
+ {ad:'🍋 Limonata',bg:'#fbf9e4',kart:'#ffffff',kart2:'#f4f0c8',cizgi:'#1a1a1a12',yazi:'#33320f',ikinci:'#8f8c5e',vurgu:'#84cc16',vurgu2:'#65a30d',vyazi:'#1a2606'},
+ {ad:'🧊 Buz Mavisi',bg:'#f0f7fa',kart:'#ffffff',kart2:'#e2eff5',cizgi:'#1a1a1a12',yazi:'#152832',ikinci:'#6f8fa0',vurgu:'#0891b2',vurgu2:'#0e7490',vyazi:'#ffffff'},
+ {ad:'🎭 Tiyatro',bg:'#0f0e14',kart:'#1c1a26',kart2:'#15131e',cizgi:'#eab30822',yazi:'#f1eff8',ikinci:'#9c99ad',vurgu:'#eab308',vurgu2:'#ca8a04',vyazi:'#221a02'},
+ {ad:'🦊 Tilki Ateşi',bg:'#14121a',kart:'#1f1c28',kart2:'#181521',cizgi:'#ff713922',yazi:'#f4efe9',ikinci:'#a3948f',vurgu:'#ff7139',vurgu2:'#ff3e6c',vyazi:'#2b1005'},
+ {ad:'🧸 Şeker Pastel',bg:'#faf3f7',kart:'#ffffff',kart2:'#f5e3ee',cizgi:'#1a1a1a12',yazi:'#331f2e',ikinci:'#96819a',vurgu:'#f472b6',vurgu2:'#a78bfa',vyazi:'#ffffff'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
@@ -1781,13 +1793,21 @@ function anahtarYenile(){
  tokenIste(function(){toast('🔑 Anahtar kaydedildi — şimdi tekrar dene')});
 }
 var SON_TETIK=0;
+var SEK_SCROLL={};
 function sekDegistir(ad){
+ /* v112 HIZLI-GEÇİŞ: scroll-hafıza + 0ms-render (animasyon-yok, render-cache-zaten-var) */
+ var onceki=null;
+ ['izleme','vod','baglanti','kaynak','ayar'].forEach(function(a){
+  var s=$('p-'+a);
+  if(s&&s.classList.contains('aktif'))onceki=a;
+ });
+ if(onceki)SEK_SCROLL[onceki]=window.scrollY||0;
  ['izleme','vod','baglanti','kaynak','ayar'].forEach(function(a){
   var s=$('p-'+a);if(s)s.classList.toggle('aktif',a===ad);
   var t=$('tab-'+a);if(t)t.classList.toggle('aktif',a===ad);
  });
  try{localStorage.setItem('sekme',ad)}catch(e){}
- window.scrollTo(0,0)
+ try{window.scrollTo(0,SEK_SCROLL[ad]||0)}catch(e){window.scrollTo(0,0)}
 }
 ['izleme','vod','baglanti','kaynak','ayar'].forEach(function(a){
  var b=$('tab-'+a);if(b)b.onclick=function(){sekDegistir(a)}
