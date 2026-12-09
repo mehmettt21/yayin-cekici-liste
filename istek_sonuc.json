@@ -2,12 +2,6 @@
  "istekler": [
   {
    "url": "https://digitaliptvx.com/izle",
-   "sonuc": "GIRISLI kaynak — hesap-baglanmadi",
-   "neden": "digitaliptvx KAPALI portal: giris-sarti (kayit sadece Telegram-botu + yonetici-onayi — cihazdan-yayin-cekimi hesapsiz IMKANSIZ). Hesabin varsa kullanici-adi/sifre'yi sohbetten ver: Actions-SECRET olarak baglanir (repoda gorunmez).",
-   "zaman": "2026-12-07T13:44:22"
-  },
-  {
-   "url": "https://digitaliptvx.com/izle",
    "sonuc": "giriş/yayın-başarısız",
    "neden": "cekim-hatasi: No module named 'requests'",
    "zaman": "2026-12-07T14:14:56"
@@ -65,7 +59,13 @@
    "sonuc": "3 denemede sonuç vermedi — KALICI RED",
    "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor · bu linki YENIDEN eklersen sıfır-denemeyle tarama yeniden başlar",
    "zaman": "2026-12-09T15:31:40"
+  },
+  {
+   "url": "https://dizisol.com/",
+   "sonuc": "0 kanal (deneme 1/3)",
+   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
+   "zaman": "2026-12-09T19:30:29"
   }
  ],
- "guncelleme": "2026-12-09T15:31:40"
+ "guncelleme": "2026-12-09T19:30:29"
 }
