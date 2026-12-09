@@ -1660,7 +1660,8 @@ var AJANLAR=[
  {ad:'Kategorici',emoji:'🧭',rol:'Kategori-dağılım-uzmanı'},
  {ad:'Bütçe-Denetmeni',emoji:'⏱',rol:'Kaynak-süre-bütçesi-denetçisi'},
  {ad:'Raporcu',emoji:'📊',rol:'Tur-raporu-yazıcısı (vod_rapor)'},
- {ad:'Değişim-İzleyicisi',emoji:'🔔',rol:'Liste-değişim-deltası (sayım.json)'}];
+ {ad:'Değişim-İzleyicisi',emoji:'🔔',rol:'Liste-değişim-deltası (sayım.json)'},
+ {ad:'Addon-Ajanı',emoji:'🧩',rol:'Stremio/Nuvio/Cloudstream-JSON-uzmanı'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
@@ -1864,7 +1865,7 @@ var ONIZLE_YAZILDI={};
 function onizleBitir(t,baz){
  var tt=String(t||'').replace(/^\s+/,'');
  if(tt.charAt(0)==='{'&&tt.indexOf('"catalogs"')>-1){
-  toast('ℹ Stremio-addon manifesti — katalog-addonları yayın-VERMEZ (bot-de-bilgi-verir)');return;
+  toast('ℹ Stremio/Nuvio/Cloudstream-JSON-addons: katalog→meta→stream-TAM-çekiliyor (torrent-only streamler HTTP-listeye giremez — dürüst-limit)');return;
  }
  if(tt.indexOf("/register':'/login'")>-1||tt.indexOf('Kayıtlar sadece')>-1){
   toast('🔒 GİRİŞLİ kaynak: hesap-şart (kayıt-sadece-Telegram-botu) — hesabın-varsa Ayarlar→🔑 digitaliptvx-giriş');
