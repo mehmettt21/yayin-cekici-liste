@@ -4387,81 +4387,391 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642316_&extensi
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extension=ts
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
-#EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano Vs Athletic Bilbao" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Rayo Vallecano Vs Athletic Bilbao
-https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7mOATUhEt0kIg9Cg5yAAXLCtOyHYtP5PvlVDXyKg4j9Ox_V6-H1j2zhpY73Gu
-#EXTINF:-1 tvg-id="" tvg-name="S Bratislava Vs Shakhtar" tvg-logo="" group-title="beyazelma78 | Canlı Maç",S Bratislava Vs Shakhtar
-https://beyazelma78.com/api/embed?u=-f0-FM3AgrV1993FRvep_PrZu4x_304rhPA3WPl4no7OyEXtFL9dMmq8ZCUbfPWVSAMEn4VtZyLEa8Y-gbJLvlIwtQYjdBnyobN7
-#EXTINF:-1 tvg-id="" tvg-name="Real Betis Vs Como" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Real Betis Vs Como
-https://beyazelma78.com/api/embed?u=-mNONECaWRVwSuNsIQz4KX4VWam7ZpwiPnQuhYcAB2oc5MDDA3hKag1SIMUmbUdeQ8IRgZyLSIn4uXfm8Knu03VX2ins90mP1iYr08Y
-#EXTINF:-1 tvg-id="" tvg-name="Lask Vs Fenerbahce" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Lask Vs Fenerbahce
-https://beyazelma78.com/api/embed?u=jgBLeW1nmSCDd7z20RzIvaXeQa0QOA83JA4iJH0zRNTqHxDF_jeGYmX1lKZrfySyXgQgZKOniuSHyjNij29JegNB7Q6k740xQrUsufU
-#EXTINF:-1 tvg-id="" tvg-name="B Dortmund Vs Inter" tvg-logo="" group-title="beyazelma78 | Canlı Maç",B Dortmund Vs Inter
-https://beyazelma78.com/api/embed?u=DLLTHcYPSrhkkjqR1UkhSbArxTH7pC4-IYJc93Lf87DWLzSgKyvhZ3HPoMecwIVDiyPs6hzEFTRh8X85naMcJkf8xcAeQOiB5QPyzHwhTxGJs0p-_A
-#EXTINF:-1 tvg-id="" tvg-name="Psv Vs Atl Madrid" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Psv Vs Atl Madrid
-https://beyazelma78.com/api/embed?u=f9kTCxbyyVQajPd5rKaDJ2IG92l5LtaeuLZJZ5_pNyB24y3kqUFvCQ7umIXnt1CeaTSwj3kiENfAlTT-gG5W-EsjcNvvLOtBzNdsEpQ
-#EXTINF:-1 tvg-id="" tvg-name="Stuttgart Vs Lille" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Stuttgart Vs Lille
-https://beyazelma78.com/api/embed?u=ni_TRiBO4DoK-1IyL-tojJq6mQT9pxq9p7-9Hw3mkl9Yr3JL4tYtq65Rse1-ZODPONx-Xw6mKmUSn4pNVIjn0FeBwfzsNmD8NcThBjXtqr_EzdrScg
-#EXTINF:-1 tvg-id="" tvg-name="Lens Vs Bodoglimt" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Lens Vs Bodoglimt
-https://beyazelma78.com/api/embed?u=RdTqPwNKBOV65UzgThnYjszyByByGF6IGiZdzN3VmQP0WQuNW7MHdxAU5vTr-CEhfh9rB1HgTxTIxyzRkPsr9AzXufk3CgWlQw52dNE
-#EXTINF:-1 tvg-id="" tvg-name="Castellon Vs Eibar" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Castellon Vs Eibar
-https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBwWG071urQhQc_pGCSJR7fF8wY_FigP27nVE1J6IYylMuRZ3Uqlr8Gmmml8w
-#EXTINF:-1 tvg-id="" tvg-name="Arkadag Vs Al Jazira 1796910300000" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Arkadag Vs Al Jazira 1796910300000
-https://beyazelma78.com/api/embed?u=6O5KHz5dcyiUxLJoQQPjef4uxoX7HrJxa6EIQR4BKtz8FguNkcrTlYJ023ZP9os863BGXmbht6unFwyqCyvnAlUBroW-4o89JRwEiBvQ
-#EXTINF:-1 tvg-id="" tvg-name="Palmeiras Vs Toluca" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Palmeiras Vs Toluca
-https://beyazelma78.com/api/embed?u=FTPtQHUr8jkpIAb6VYafoJZQ05qCiFMZZIxdahPpEpkhcDJlf8uzjvqsENaRk2E2bdDTSq3EG41eKvf8GlyouL0p6tVHwOU9d8HMdnSsjcg
-#EXTINF:-1 tvg-id="" tvg-name="Umraniyespor Vs Boluspor" tvg-logo="" group-title="beyazelma78 | Canlı Maç",Umraniyespor Vs Boluspor
-https://beyazelma78.com/api/embed?u=L_deNmN0Q6jNzc_lVJl4reBNpKsAV5CkBBf5pb3Gzg_0eRJrsN3wFNUvjBuqQpLDZbl51CjhV4ciy1AtzSeYtyaqlumLie9uLDYHCutYC-g
-#EXTINF:-1 tvg-id="" tvg-name="Bein Sports 1 4K" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Bein Sports 1 4K
-https://beyazelma78.com/api/embed?u=LZT5pTCIPghmNIQbaPt9ly0vbeIz1vgoq8tVA2NmX6uN3mcYlPQhJeUW6Qf8ngJRXEMwPaTMCNyc00QCQLFKO5zwsU-Ss5QiAh5XzTjocIviwy3taZ7MoygKgL6piHiaYN9kaWGdOY4zug
-#EXTINF:-1 tvg-id="" tvg-name="Bein Sports 3" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Bein Sports 3
-https://beyazelma78.com/api/embed?u=eK29AhfJN1smgpTkwIAxC0JJSZBrSZpU6AavNJL7GSncp2CmdeT6lO03wzOVJABUb0f8DvKBqOOwgvMq4mSTIn4twy3I-Yjj9bpnJKc4j5w
-#EXTINF:-1 tvg-id="" tvg-name="Bein Sports 5" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Bein Sports 5
-https://beyazelma78.com/api/embed?u=MxY_s2lMjKnXml-2YHVs_J7P-5S7aIfRKOIblPGCElm4Wh05p_RgvSbriCr5BBuNwTMqZxRFcNmPLGQzSpFJxRHMfi3XEFmK2FcAz3MGFP64oUGtNI7KV4bsLg
-#EXTINF:-1 tvg-id="" tvg-name="Bein Sports Max 1" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Bein Sports Max 1
-https://beyazelma78.com/api/embed?u=bgOD7AZRVZFZwDJYM0AdvWD4PK5Q0CzglVdzY6REFIWbdRnKLfgH1MkpuWV3QI6yCjDnyQxEWsF_YSJ0AEZGeSQUX7gERcx3ju0pxQpfipew-fHBiaK6eK8
-#EXTINF:-1 tvg-id="" tvg-name="Bein Sports Max 2" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Bein Sports Max 2
-https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
-#EXTINF:-1 tvg-id="" tvg-name="S Sport 1" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",S Sport 1
-https://beyazelma78.com/api/embed?u=zUHRXTCX3qheuD7vF6n2F8nNndTSzKxClZwdce2A4gK5nmyYnV6xROYgMpxImWfP39KeInR6HZdm-2vtAYBVHULbFluNmQL2PGY
-#EXTINF:-1 tvg-id="" tvg-name="S Sport2" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",S Sport2
-https://beyazelma78.com/api/embed?u=kmUgrrrgeWxwNbbzKSGSs_-zBShVzjA804A0PCEMhMZROceml1h8hcaotBmOYyGZ6_vLPEGA-fQ4fiA1NiGxtCAsdKDJZ5PIa4DRTIYHdYpVgcSTini3htyIXsJZ
-#EXTINF:-1 tvg-id="" tvg-name="S Sport 3" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",S Sport 3
-https://beyazelma78.com/api/embed?u=-HMAwUH3Gx9s7bF3hYeAVXH5c11TcpASer27Vefdur6hyjqylTflFNP_50yZ3pcahaaxkBTi2T26i6MWwaHmuzxmy_J110K9uULcg9ny
-#EXTINF:-1 tvg-id="" tvg-name="S Sport 4" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",S Sport 4
-https://beyazelma78.com/api/embed?u=MWWp1P0lBEMPZEShUyLQlEP3QYMV-PI3GiUVUl3T6n7DeRoFvjOBVHYgY85Qmp2YChMJdTUkuXQy5Ilt4bcadWsgvzgxG538-ohRT0gs
-#EXTINF:-1 tvg-id="" tvg-name="S Sport 5" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",S Sport 5
-https://beyazelma78.com/api/embed?u=bI3tMt3DjWevcqZYqZ0b9-Cl2HRjYkLwyp9sU0VrK7Fsxw3FQZXz6-FkEhRfMkHOPCyk176OiD5ptUhivkmN9ovkddQCdo2pnga1KDqb
-#EXTINF:-1 tvg-id="" tvg-name="S Sport6" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",S Sport6
-https://beyazelma78.com/api/embed?u=5By-yAKc0VFS7BT8sybOXb3cAXEzDBeb4k9_BmAsvtPQV6dGOZyrEan7CZ4baK0_Z1KaH2JU8QwsGbW4-iEDJPI5Mi6XN-2KmB0Qgcy2
-#EXTINF:-1 tvg-id="" tvg-name="Atv" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Atv
-https://beyazelma78.com/api/embed?u=VcpMecX420zFFqhSFPva8_X1PY_ErdDxDxAA9aVcilQzxzXwbzObEhH-ToFlqNwuk_dJFtwUyVpJCXRuXcs1i3hh-Doriw
-#EXTINF:-1 tvg-id="" tvg-name="A Spor" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",A Spor
-https://beyazelma78.com/api/embed?u=sdy5eXBPkxbDdog_60clPvR6r6OLLTNJCH0gIhX_35llIOmv8Ycs0D9IMOo0aDWBnVsEZcgDDFhyVHwwMwAE5TWYwqAl9zDM9lfz
-#EXTINF:-1 tvg-id="" tvg-name="A Haber" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",A Haber
-https://beyazelma78.com/api/embed?u=ztp0_3TxLh_ZBMuyJKcFaXbLZNaj_Hws6aQwGdAWQBnCtfaBW7XunW0QzNx5GCF-AFnzzEoXBLrI9c4ql9OZvPWpyFWEqAC8yA
-#EXTINF:-1 tvg-id="" tvg-name="Tv8" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tv8
-https://beyazelma78.com/api/embed?u=i5voKz58e-zSJ60cZ3eD7v-G86MPj3k-IifEcH3lG4Mg7kpyPT51WYvZMjJWCatBDUTwaSI4GugYkPlBwkNjC5EVLbNkyh0nqA
-#EXTINF:-1 tvg-id="" tvg-name="Tv 85" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tv 85
-https://beyazelma78.com/api/embed?u=1Xd7wBDKOCVRVMJkVfHXus4ynnnHWiKEJbSyy0hMPVMqU40dqid02Wcw7310nQtaBanxgla-WbyDpLxy184G3JF-DRWCzHcQhQ
-#EXTINF:-1 tvg-id="" tvg-name="Exxen Spor" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Exxen Spor
-https://beyazelma78.com/api/embed?u=2Gk6JE4hIMs5xUhdEth8VZaMEQLJ5GwXnoTTCzeaThxDS3rT1Ic7trXq0peXSX-iRp4jO_PxCIgeoWQWJF-_IRT7tFMsos00gDshXL7okdLL
-#EXTINF:-1 tvg-id="" tvg-name="Exxen Spor 2" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Exxen Spor 2
-https://beyazelma78.com/api/embed?u=XXm1o2WdMwctsFZb0QIqq9lhf3OYmY3EtaQmfWQ3XM6RSSL1SGwKdPzbOavK_OH6sSbiCtUHXbC8vVhVgFZ3s8OSOya9mZgvZY6z4E30ZkC9PudhQMfkS3I5sPJMqDZHRwgfUOllRywO
-#EXTINF:-1 tvg-id="" tvg-name="Trt Spor" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Trt Spor
-https://beyazelma78.com/api/embed?u=hBQ6msvqaaEyKGL_A6HuR1JmuoWt74oT2kI82SatOZVzbCcmp4y4bmZh-XyFz8GY4yEiWHqa6a95cwZTt8QgWsb7-RkJBEakTmFXsei2Fnk
-#EXTINF:-1 tvg-id="" tvg-name="Trt Turk" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Trt Turk
-https://beyazelma78.com/api/embed?u=9NaDjtCJroYK_kPW32CgJt2kkp7oW-mohX1_Xc3n-Sx8ck8AwbflyEIrUngpjBIE7hnw_Y1qhPAztDyNuEGH2YW8gp64oLMZYzIlwbxZM80
-#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tivibu Spor
-https://beyazelma78.com/api/embed?u=YTNG2TRWQAA4vKKqCIl4sT7V1ZL6VQJDJpPokvTgq-5bms1bf0qdbrzg_VKhfJ6qJx6a33gyBbIqlJ932cf25jeg9rg_en4r_psStA5GQiM
-#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tivibu Spor 2
-https://beyazelma78.com/api/embed?u=x94gTzBzEkNt6ViJ7A7zwjRdEAnSMmzrswR4ZHSnQVCPykmR-A_pFHCjAEgLnbhfIfG9kbN9Loq714T4_9Djdnm7KsXW5VaydY8mNu8w3tc
-#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tivibu Spor 3
-https://beyazelma78.com/api/embed?u=HP6lGRl29RDx3cqjvpDNKDBnkp97ItO5yQybk4xrYukj2QNU0Wm9eQuERcMyMSDidvAcC33ppkZPNLj8EiLaISiH-qxmGdXfR0nuxnHiW8M
-#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 4" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tivibu Spor 4
-https://beyazelma78.com/api/embed?u=ykqgf5SuwQrCYOyseezwTgeerItMABfF-gbqoRkRC2Sad2VQ8vM7XnYPi312LdbSfSIcjytrbZ3LmyUns8iZ6jwzfEKsZtxNYFHinMJgFHA
-#EXTINF:-1 tvg-id="" tvg-name="Tv 100" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Tv 100
-https://beyazelma78.com/api/embed?u=ynG7hiEaBgMBX5NwNA5jBH4Xj3GIB_hIDggsnSKw5yVweS1xql5GKLxr5_T8p4IH46cFDXKkIuLp6IGhf4TTw3l-MqxxZ_pqp0aV6hMI
-#EXTINF:-1 tvg-id="" tvg-name="Ufc" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Ufc
-https://beyazelma78.com/api/embed?u=ttYtAFTyqPDelhtBnGUnJBSZWDp328hbJarbsr4BwP-zRyfOIoy0TrknDYUWssKG_f2kdt7LAlJBkEnrL6ErWOVcXf2rfA
-#EXTINF:-1 tvg-id="" tvg-name="Dazn" tvg-logo="" group-title="beyazelma78 | Spor & Kanal",Dazn
-https://beyazelma78.com/api/embed?u=eEv4_Ht_LAdKT4NA6VvW0BGpw0Mo05pGTazc4lNVc_M5fkYGv4PvvoohobdtBKMfMPJ0Jld78DdXuItfJTa2FxS8Jhn0xErqCw
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/0g8ku62w0yb2s.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/2i97p_ju_029i.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/34oyci46fsc5w.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/turbopack-0sa34nc_ifw3s.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/2yl1jv4w6po1z.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/1ntn7efqc-iiw.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/2p9ebek2cwb4t.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/2ket22ms1x5z5.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/2qtfprvq_i30e.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/0cz1d0mv5g_q7.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/image?url=%2Fapplewhite-logo.png&amp;w=1200&amp;q=75
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/banners/banners-1793042898430-a70818478fb8.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/banners/banners-1793042898481-367d846d26ce.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/banners/banners-1793042898527-80ed8555151d.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/image?url=%2Fapplewhite-logo.png&amp;w=1200&amp;q=100
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/33cnk5ipd5rr5.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/leagues/la_liga.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2054.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2019.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/icons/league.svg
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1981.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2254.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/46659.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/69321.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/176.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2212.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/660.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2016.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/663.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1678.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/964.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1244.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1517.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2020.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/962.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/895.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/elma-logo.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1595.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/662.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/13410.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2017.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/676.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/665.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/886.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1241.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1680.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1042.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2217.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/670.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/698.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/699.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/707.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/733.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/690.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/693.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/673.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2102.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2042.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/46557.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/19290.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/7072.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2048.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/leagues/serie_b.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1277.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1300.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1278.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1279.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1281.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/12109.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1261.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/5648.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1254.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2340.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/62024.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/5488.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/3505.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/9937.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1631.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/310.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/41928.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1364.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/19664.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/8604.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1242.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1516.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/164.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/893.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/30199.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/215.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1001.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/890.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2033.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/54301.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2005.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1040.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/165.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/532.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2028.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1734.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/884.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/963.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2214.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1240.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/683.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/711.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1679.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1048.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1653.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/1101.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/34119.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2346.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2884.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/21774.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2227.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2238.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/34120.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/9153.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/39486.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2236.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2887.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/14051.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/6900.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/7285.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/19670.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2247.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/0e9-3l1vk7dcz.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/icons/stat-tv.svg
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/icons/stat-4k.svg
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/icons/stat-free.svg
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/icons/stat-247.svg
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-1-4k.png?v=1794166229107&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-1-4k.png?v=1794166222283&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-2-4k.png?v=1794400816970&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-3-4k.png?v=1793557563784&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-4-hd.png?v=1794400843137&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-5-hd-7fd6f7a3dc.png?v=1793542009424&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-max-1-hd-fd63b361ac.png?v=1794153498980&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-sports-max-2-hd-e436a0ab22.png?v=1794400949038&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport-1-hd.png?v=1794400981489&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport-2-hd.png?v=1793542009424&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport.png?v=1793965404887&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport-2-2-713ce9d255.png?v=1794152899036&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport-3-713ce9d255.png?v=1793965414440&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport-4-713ce9d255.png?v=1793965426211&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport-5-713ce9d255.png?v=1793965440624&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/s-sport6-713ce9d255.png?v=1793965451622&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/atv-hd.png?v=1794400706421&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/a-spor-hd.png?v=1794400731351&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/a-haber-3247699c43.png?v=1794513765559&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/a2-b1caa88471.png?v=1793542009424&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tv8-hd.png?v=1793542009424&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tv-85-hd.png?v=1794401039683&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/exxen-spor-hd.png?v=1794401084045&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/exxen-spor-hd.png?v=1794401103509&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/trt-1-hd.png?v=1793819949636&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/trt-spor-hd.png?v=1794400778036&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/trt-turk-e431934733.webp?v=1793542009424&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tabii-spor-hd.png?v=1794401139630&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tabii-spor-hd.png?v=1794401156101&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tabii-spor-hd.png?v=1793825418263&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tabii-spor-3-56bed38d50.webp?v=1794401172653&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tabii-spor-3-56bed38d50.webp?v=1793825442989&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tabii-spor-3-56bed38d50.webp?v=1794401188761&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tivibu-spor-hd.png?v=1794401245497&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tivibu-spor-hd.png?v=1794401255929&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tivibu-spor-hd.png?v=1794401266253&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tivibu-spor-hd.png?v=1794401283320&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/smart-spor-hd.png?v=1794401300288&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/tv-100.png?v=1793542009424&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/ufc-0650d6fa1c.svg?v=1793542009424
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/dazn-debbc27376.webp?v=1793695683528&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/09vao634ycj0p.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/2217v6z9x49ha.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/42sl7j4o35382.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/0orrue_9dmtqy.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/0l8d0g0ojyl4e.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/012-o5i_7367f.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/05_8usy3dnyr3.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/api/media/channels/bein-connect-1-3a253bbd10.png?v=1794400880047&amp;w=256
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/40598.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/681.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/12009.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/45024.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2572.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/685.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/664.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/3014.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2235.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2344.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2224.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/2219.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/logos/med/teams/3287.png
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/3_29_fw5om20p.js
+#EXTINF:-1 tvg-id="" tvg-name="Yayin" tvg-logo="" group-title="beyazelma78.com | 📚 Arşiv",Yayin
+https://beyazelma78.com/_next/static/chunks/3-ionl51mb5ns.js
