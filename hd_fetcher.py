@@ -406,7 +406,10 @@ def cek(ROOT, log=print, film_limit=400, cozum_limit=120):
         except Exception:
             pass
     # filmler.json + filmler.m3u'ya MERGE (TR grubu öne)
+    # v109: boş hdf-turu ASLA 0-yazmaz — eski filmler KORUNUR
     try:
+        if not hd_tumu:
+            raise RuntimeError("hd_tumu boş — eski filmler korunur")
         fp = os.path.join(ROOT, "cikti", "filmler.json")
         fm = json.load(open(fp, encoding="utf-8"))
         eski = [k for k in fm.get("kanallar", [])
