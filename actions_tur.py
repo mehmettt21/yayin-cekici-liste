@@ -1138,6 +1138,23 @@ def tam_tur():
             print("⚠ VOD turu atlandı (%s) — eski VOD verileri kalır" % r,
                   flush=True)
 
+    # ── v114 Addon-Ajanı: Stremio/Nuvio/Cloudstream-JSON-protokol sayımı ──
+    try:
+        _ad_ok, _ad_top = 0, 0
+        for _s in siteler:
+            _sl = _s.lower()
+            if 'manifest.json' in _sl or 'repo.json' in _sl:
+                _ana, _ad = klasik_esle(_s)
+                _o, _su, _r = sonuc.get("klasik:" + (_ad or _s), (False, 0, 'yok'))
+                _ad_ok += 1 if _o else 0
+                _ad_top += len(_r) if (_o and isinstance(_r, list)) else 0
+        ajan_kaydet('🧩', 'Addon-Ajanı', 'Stremio/Nuvio/Cloudstream-protokol-uzmanı',
+                    'manifest→katalog→meta→stream-zinciri', 0.1,
+                    '%d addon-kaynağı → %d-yayın (torrent-only-streamler-http-listeye-girmez)' % (_ad_ok, _ad_top),
+                    'ok' if _ad_top else 'uyari')
+    except Exception as _ae:
+        print('⚠ Addon-Ajanı atlandı: %s' % _ae, flush=True)
+
     # ── v108 ARSİV-KURTARMA: başarısız-klasik-kaynakların arşivi süpürülür ──
     if basarisiz:
         _rk = []
@@ -1388,6 +1405,7 @@ TUM_AJANLAR = [
     ("⏱", "Bütçe-Denetmeni", "Kaynak-süre-bütçesi-denetçisi"),
     ("📊", "Raporcu", "Tur-raporu-yazıcısı (vod_rapor)"),
     ("🔔", "Değişim-İzleyicisi", "Liste-değişim-deltası (sayım.json)"),
+    ("🧩", "Addon-Ajanı", "Stremio/Nuvio/Cloudstream-JSON-uzmanı"),
 ]
 
 
