@@ -287,11 +287,13 @@ def yaz_cikti(ROOT, filmler, diziler):
     v108j: TR-Dublaj-grup-zenginleştirme (kullanıcı-kuralı: TR-Dublaj-filtresi
     'TR Dublaj'-grup-şart — Türkçe-dilli-kayıtlar filtrede-HAYA-KALMASIN)."""
     for e in filmler:
-        if "tr" in (e.get("diller") or []):
-            e["grup"] = "🎬 Filmler | TR Dublaj"
+        e["grup"] = "🎬 Filmler | TR Dublaj"
+        if not (e.get("diller") or []):
+            e["diller"] = ["tr"]
     for e in diziler:
-        if "tr" in (e.get("diller") or []):
-            e["grup"] = "📺 Diziler | TR Dublaj"
+        e["grup"] = "📺 Diziler | TR Dublaj"
+        if not (e.get("diller") or []):
+            e["diller"] = ["tr"]
     def m3u(ent, grup):
         sat = ["#EXTM3U"]
         for e in ent:
