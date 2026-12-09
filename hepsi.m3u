@@ -308,6 +308,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1125523262000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED" tvg-name="BEIN SPORTS 1 FEED" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BEIN SPORTS 1 FEED
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2729088606000000000000
+#EXTINF:-1 tvg-id="BEIN SPOTS1 SD" tvg-name="BEIN SPOTS1 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BEIN SPOTS1 SD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F143239535000000000000
 #EXTINF:-1 tvg-id="BENGU TURK" tvg-name="BENGU TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BENGU TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3030241554000000000000
 #EXTINF:-1 tvg-id="BENGUTURK" tvg-name="BENGUTURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BENGUTURK
@@ -332,6 +334,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2540770089000000000000
 #EXTINF:-1 tvg-id="BLOOMBERG" tvg-name="BLOOMBERG" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BLOOMBERG
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2603224141000000000000
+#EXTINF:-1 tvg-id="BLOOMBERG HT" tvg-name="BLOOMBERG HT" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BLOOMBERG HT
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F223866535000000000000
 #EXTINF:-1 tvg-id="BLOOMBERG HT HD" tvg-name="BLOOMBERG HT HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BLOOMBERG HT HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F236989031000000000000
 #EXTINF:-1 tvg-id="BLOOMBERGHT RAW" tvg-name="BLOOMBERGHT RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BLOOMBERGHT RAW
@@ -354,6 +358,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F134086061000000000000
 #EXTINF:-1 tvg-id="CAILLOU TV" tvg-name="CAILLOU TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CAILLOU TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3626289230000000000000
+#EXTINF:-1 tvg-id="CAY TV" tvg-name="CAY TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CAY TV
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4090316698000000000000
 #EXTINF:-1 tvg-id="CBEEBIES HD" tvg-name="CBEEBIES HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CBEEBIES HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2672851185000000000000
 #EXTINF:-1 tvg-id="CEM TV" tvg-name="CEM TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CEM TV
@@ -364,6 +370,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F147576390000000000000
 #EXTINF:-1 tvg-id="CIFTCI TV" tvg-name="CIFTCI TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CIFTCI TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3185778667000000000000
+#EXTINF:-1 tvg-id="CINEMAXIMUM 1 ʜᴅ" tvg-name="CINEMAXIMUM 1 ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM 1 ʜᴅ
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2323247791000000000000
 #EXTINF:-1 tvg-id="CINEMAXIMUM 10 ʜᴅ" tvg-name="CINEMAXIMUM 10 ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM 10 ʜᴅ
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1009549075000000000000
 #EXTINF:-1 tvg-id="CINEMAXIMUM 2 ʜᴅ" tvg-name="CINEMAXIMUM 2 ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM 2 ʜᴅ
@@ -384,6 +392,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F91605144000000000000
 #EXTINF:-1 tvg-id="CINEMAXIMUM BOLLYWOOD ʜᴅ" tvg-name="CINEMAXIMUM BOLLYWOOD ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM BOLLYWOOD ʜᴅ
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2495744105000000000000
+#EXTINF:-1 tvg-id="CINEMAXIMUM DRAM ʜᴅ" tvg-name="CINEMAXIMUM DRAM ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM DRAM ʜᴅ
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2936937751000000000000
 #EXTINF:-1 tvg-id="CINEMAXIMUM GERILIM ʜᴅ" tvg-name="CINEMAXIMUM GERILIM ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM GERILIM ʜᴅ
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1360158680000000000000
 #EXTINF:-1 tvg-id="CINEMAXIMUM GIZEM ʜᴅ" tvg-name="CINEMAXIMUM GIZEM ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM GIZEM ʜᴅ
@@ -404,6 +414,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1772231645000000000000
 #EXTINF:-1 tvg-id="CINEVERSE AKS YON 7" tvg-name="CINEVERSE AKS YON 7" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEVERSE AKS YON 7
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1422013037000000000000
+#EXTINF:-1 tvg-id="CINEVERSE B L MKURGU 1" tvg-name="CINEVERSE B L MKURGU 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEVERSE B L MKURGU 1
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F759608989000000000000
 #EXTINF:-1 tvg-id="CINEVERSE B L MKURGU 2" tvg-name="CINEVERSE B L MKURGU 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEVERSE B L MKURGU 2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1793510477000000000000
 #EXTINF:-1 tvg-id="CINEVERSE B L MKURGU 3" tvg-name="CINEVERSE B L MKURGU 3" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEVERSE B L MKURGU 3
@@ -450,6 +462,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3278683973000000000000
 #EXTINF:-1 tvg-id="CNN TURK HD" tvg-name="CNN TURK HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CNN TURK HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4273153967000000000000
+#EXTINF:-1 tvg-id="COCUK 1 HD" tvg-name="COCUK 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",COCUK 1 HD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F204606561000000000000
 #EXTINF:-1 tvg-id="COCUK 2 HD" tvg-name="COCUK 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",COCUK 2 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2193427330000000000000
 #EXTINF:-1 tvg-id="COCUK 3 HD" tvg-name="COCUK 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",COCUK 3 HD
@@ -588,6 +602,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4253863829000000000000
 #EXTINF:-1 tvg-id="FMTV" tvg-name="FMTV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",FMTV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3681963823000000000000
+#EXTINF:-1 tvg-id="FORTUNA TV" tvg-name="FORTUNA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",FORTUNA TV
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4192931907000000000000
 #EXTINF:-1 tvg-id="FOX" tvg-name="FOX" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",FOX
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1498459094000000000000
 #EXTINF:-1 tvg-id="FOX CRIME HEVC" tvg-name="FOX CRIME HEVC" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",FOX CRIME HEVC
@@ -642,8 +658,14 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4207487562000000000000
 #EXTINF:-1 tvg-id="HORROR 1 HD" tvg-name="HORROR 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 1 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3611975312000000000000
+#EXTINF:-1 tvg-id="HORROR 2 HD" tvg-name="HORROR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 2 HD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1506105715000000000000
+#EXTINF:-1 tvg-id="HORROR 3 HD" tvg-name="HORROR 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 3 HD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2507102701000000000000
 #EXTINF:-1 tvg-id="HORROR 4 HD" tvg-name="HORROR 4 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 4 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2678739188000000000000
+#EXTINF:-1 tvg-id="HORROR 5 HD" tvg-name="HORROR 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 5 HD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1392529514000000000000
 #EXTINF:-1 tvg-id="HRT" tvg-name="HRT" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HRT
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2826493312000000000000
 #EXTINF:-1 tvg-id="HUNAT TV" tvg-name="HUNAT TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HUNAT TV
@@ -766,6 +788,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F750698535000000000000
 #EXTINF:-1 tvg-id="KENT TURK" tvg-name="KENT TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KENT TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F704689787000000000000
+#EXTINF:-1 tvg-id="KENT TÜRK" tvg-name="KENT TÜRK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KENT TÜRK
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3962582829000000000000
 #EXTINF:-1 tvg-id="KIBRIS GENÇ TV" tvg-name="KIBRIS GENÇ TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KIBRIS GENÇ TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3115477419000000000000
 #EXTINF:-1 tvg-id="KIBRIS KANAL T" tvg-name="KIBRIS KANAL T" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KIBRIS KANAL T
@@ -794,6 +818,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2220807783000000000000
 #EXTINF:-1 tvg-id="KRAL POP HD+" tvg-name="KRAL POP HD+" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KRAL POP HD+
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4012432749000000000000
+#EXTINF:-1 tvg-id="KRAL POP RADYO T RK E POP" tvg-name="KRAL POP RADYO T RK E POP" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KRAL POP RADYO T RK E POP
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3295096268000000000000
 #EXTINF:-1 tvg-id="KRAL SAKIR" tvg-name="KRAL SAKIR" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KRAL SAKIR
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1578872642000000000000
 #EXTINF:-1 tvg-id="KRAL TV" tvg-name="KRAL TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KRAL TV
@@ -846,6 +872,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2857813786000000000000
 #EXTINF:-1 tvg-id="MAX AKSIYON" tvg-name="MAX AKSIYON" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MAX AKSIYON
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3207486934000000000000
+#EXTINF:-1 tvg-id="MAX AKSIYON 2" tvg-name="MAX AKSIYON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MAX AKSIYON 2
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F372180559000000000000
 #EXTINF:-1 tvg-id="MAX ANIMASYON 1" tvg-name="MAX ANIMASYON 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MAX ANIMASYON 1
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3343751751000000000000
 #EXTINF:-1 tvg-id="MAX ANIMASYON 2" tvg-name="MAX ANIMASYON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MAX ANIMASYON 2
@@ -898,10 +926,14 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4058432171000000000000
 #EXTINF:-1 tvg-id="MINIKA GO" tvg-name="MINIKA GO" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MINIKA GO
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2937701421000000000000
+#EXTINF:-1 tvg-id="MONTAG & FREITAG BULLI" tvg-name="MONTAG & FREITAG BULLI" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MONTAG & FREITAG BULLI
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2862980701000000000000
 #EXTINF:-1 tvg-id="MOVIESMART FEST" tvg-name="MOVIESMART FEST" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MOVIESMART FEST
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2904422908000000000000
 #EXTINF:-1 tvg-id="MTV LIVE" tvg-name="MTV LIVE" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MTV LIVE
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F417807156000000000000
+#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",NBA TV
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2430655089000000000000
 #EXTINF:-1 tvg-id="NBA TV FHD" tvg-name="NBA TV FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",NBA TV FHD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2462143546000000000000
 #EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",NBA TV HD
@@ -990,6 +1022,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1783508809000000000000
 #EXTINF:-1 tvg-id="POWER T RK T RK E POP" tvg-name="POWER T RK T RK E POP" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",POWER T RK T RK E POP
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2703806315000000000000
+#EXTINF:-1 tvg-id="POWER TURK" tvg-name="POWER TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",POWER TURK
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538668348000000000000
 #EXTINF:-1 tvg-id="POWER TURK TV" tvg-name="POWER TURK TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",POWER TURK TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F176662368000000000000
 #EXTINF:-1 tvg-id="POWER TV" tvg-name="POWER TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",POWER TV
@@ -1062,6 +1096,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3828385424000000000000
 #EXTINF:-1 tvg-id="SAT 7 TURK" tvg-name="SAT 7 TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SAT 7 TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3343868905000000000000
+#EXTINF:-1 tvg-id="SAT 7 TÜRK" tvg-name="SAT 7 TÜRK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SAT 7 TÜRK
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4228046562000000000000
 #EXTINF:-1 tvg-id="SAT7 TURK" tvg-name="SAT7 TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SAT7 TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2978732943000000000000
 #EXTINF:-1 tvg-id="SATRANÇ TV" tvg-name="SATRANÇ TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SATRANÇ TV
@@ -1074,6 +1110,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3726238957000000000000
 #EXTINF:-1 tvg-id="SEMERKAND TV" tvg-name="SEMERKAND TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SEMERKAND TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F786317112000000000000
+#EXTINF:-1 tvg-id="SEMERKAND TV HD" tvg-name="SEMERKAND TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SEMERKAND TV HD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4096268883000000000000
 #EXTINF:-1 tvg-id="SEVIMLI DOSTLAR" tvg-name="SEVIMLI DOSTLAR" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SEVIMLI DOSTLAR
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4154723330000000000000
 #EXTINF:-1 tvg-id="SEZEN AKSU" tvg-name="SEZEN AKSU" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SEZEN AKSU
@@ -1132,6 +1170,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1134124382000000000000
 #EXTINF:-1 tvg-id="STAR HD SD" tvg-name="STAR HD SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",STAR HD SD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3209892863000000000000
+#EXTINF:-1 tvg-id="STAR TV" tvg-name="STAR TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",STAR TV
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F863472446000000000000
 #EXTINF:-1 tvg-id="STAR TV FHD" tvg-name="STAR TV FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",STAR TV FHD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2020035128000000000000
 #EXTINF:-1 tvg-id="STAR TV HD" tvg-name="STAR TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",STAR TV HD
@@ -1158,6 +1198,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3333865510000000000000
 #EXTINF:-1 tvg-id="TAY" tvg-name="TAY" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",TAY
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2927324913000000000000
+#EXTINF:-1 tvg-id="TAY TV" tvg-name="TAY TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",TAY TV
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1534287048000000000000
 #EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",TBMM TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1770699644000000000000
 #EXTINF:-1 tvg-id="TEK RUMEL TV" tvg-name="TEK RUMEL TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",TEK RUMEL TV
@@ -1404,48 +1446,6 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2655157451000000000000
 #EXTINF:-1 tvg-id="ZONGULDAK KANAL Z" tvg-name="ZONGULDAK KANAL Z" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",ZONGULDAK KANAL Z
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1467834090000000000000
-#EXTINF:-1 tvg-id="BEIN SPOTS1 SD" tvg-name="BEIN SPOTS1 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BEIN SPOTS1 SD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F143239535000000000000
-#EXTINF:-1 tvg-id="BLOOMBERG HT" tvg-name="BLOOMBERG HT" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",BLOOMBERG HT
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F223866535000000000000
-#EXTINF:-1 tvg-id="CAY TV" tvg-name="CAY TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CAY TV
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4090316698000000000000
-#EXTINF:-1 tvg-id="CINEMAXIMUM 1 ʜᴅ" tvg-name="CINEMAXIMUM 1 ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM 1 ʜᴅ
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2323247791000000000000
-#EXTINF:-1 tvg-id="CINEMAXIMUM DRAM ʜᴅ" tvg-name="CINEMAXIMUM DRAM ʜᴅ" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEMAXIMUM DRAM ʜᴅ
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2936937751000000000000
-#EXTINF:-1 tvg-id="CINEVERSE B L MKURGU 1" tvg-name="CINEVERSE B L MKURGU 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",CINEVERSE B L MKURGU 1
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F759608989000000000000
-#EXTINF:-1 tvg-id="COCUK 1 HD" tvg-name="COCUK 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",COCUK 1 HD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F204606561000000000000
-#EXTINF:-1 tvg-id="FORTUNA TV" tvg-name="FORTUNA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",FORTUNA TV
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4192931907000000000000
-#EXTINF:-1 tvg-id="HORROR 2 HD" tvg-name="HORROR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 2 HD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1506105715000000000000
-#EXTINF:-1 tvg-id="HORROR 3 HD" tvg-name="HORROR 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 3 HD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2507102701000000000000
-#EXTINF:-1 tvg-id="HORROR 5 HD" tvg-name="HORROR 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",HORROR 5 HD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1392529514000000000000
-#EXTINF:-1 tvg-id="KENT TÜRK" tvg-name="KENT TÜRK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KENT TÜRK
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3962582829000000000000
-#EXTINF:-1 tvg-id="KRAL POP RADYO T RK E POP" tvg-name="KRAL POP RADYO T RK E POP" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",KRAL POP RADYO T RK E POP
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3295096268000000000000
-#EXTINF:-1 tvg-id="MAX AKSIYON 2" tvg-name="MAX AKSIYON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MAX AKSIYON 2
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F372180559000000000000
-#EXTINF:-1 tvg-id="MONTAG & FREITAG BULLI" tvg-name="MONTAG & FREITAG BULLI" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",MONTAG & FREITAG BULLI
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2862980701000000000000
-#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",NBA TV
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2430655089000000000000
-#EXTINF:-1 tvg-id="POWER TURK" tvg-name="POWER TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",POWER TURK
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538668348000000000000
-#EXTINF:-1 tvg-id="SAT 7 TÜRK" tvg-name="SAT 7 TÜRK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SAT 7 TÜRK
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4228046562000000000000
-#EXTINF:-1 tvg-id="SEMERKAND TV HD" tvg-name="SEMERKAND TV HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",SEMERKAND TV HD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4096268883000000000000
-#EXTINF:-1 tvg-id="STAR TV" tvg-name="STAR TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",STAR TV
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F863472446000000000000
-#EXTINF:-1 tvg-id="TAY TV" tvg-name="TAY TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo",TAY TV
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1534287048000000000000
 #EXTINF:-1 tvg-id="4K TR: DISCOVERY CHANNEL HD" tvg-name="4K TR: DISCOVERY CHANNEL HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Documentary",4K TR: DISCOVERY CHANNEL HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4017734592000000000000
 #EXTINF:-1 tvg-id="4K TR: LOVE NATURE HD" tvg-name="4K TR: LOVE NATURE HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Documentary",4K TR: LOVE NATURE HD
@@ -1572,6 +1572,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1237460948000000000000
 #EXTINF:-1 tvg-id="MOVIE SMART CLASSIC" tvg-name="MOVIE SMART CLASSIC" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",MOVIE SMART CLASSIC
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3597292408000000000000
+#EXTINF:-1 tvg-id="MOVIE SMART PREMIUM" tvg-name="MOVIE SMART PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",MOVIE SMART PREMIUM
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3830353405000000000000
 #EXTINF:-1 tvg-id="MOVIE SMART PREMIUM 2" tvg-name="MOVIE SMART PREMIUM 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",MOVIE SMART PREMIUM 2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1194009782000000000000
 #EXTINF:-1 tvg-id="MOVIE SMART TURK" tvg-name="MOVIE SMART TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",MOVIE SMART TURK
@@ -1580,12 +1582,16 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1337239933000000000000
 #EXTINF:-1 tvg-id="MOVIESMART TURK" tvg-name="MOVIESMART TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",MOVIESMART TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3719397522000000000000
+#EXTINF:-1 tvg-id="SALON 3 SINEMAX" tvg-name="SALON 3 SINEMAX" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SALON 3 SINEMAX
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F915717266000000000000
 #EXTINF:-1 tvg-id="SINEMA 1001" tvg-name="SINEMA 1001" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA 1001
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3117683628000000000000
 #EXTINF:-1 tvg-id="SINEMA 1002" tvg-name="SINEMA 1002" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA 1002
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4269042044000000000000
 #EXTINF:-1 tvg-id="SINEMA AILE 2" tvg-name="SINEMA AILE 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA AILE 2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3131911051000000000000
+#EXTINF:-1 tvg-id="SINEMA AKSIYON 1" tvg-name="SINEMA AKSIYON 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA AKSIYON 1
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1293127897000000000000
 #EXTINF:-1 tvg-id="SINEMA AKSIYON 2" tvg-name="SINEMA AKSIYON 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA AKSIYON 2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F179563017000000000000
 #EXTINF:-1 tvg-id="SINEMA KOMEDI" tvg-name="SINEMA KOMEDI" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA KOMEDI
@@ -1598,12 +1604,6 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2789249461000000000000
 #EXTINF:-1 tvg-id="SINEMAX TURK" tvg-name="SINEMAX TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMAX TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4201568953000000000000
-#EXTINF:-1 tvg-id="MOVIE SMART PREMIUM" tvg-name="MOVIE SMART PREMIUM" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",MOVIE SMART PREMIUM
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3830353405000000000000
-#EXTINF:-1 tvg-id="SALON 3 SINEMAX" tvg-name="SALON 3 SINEMAX" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SALON 3 SINEMAX
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F915717266000000000000
-#EXTINF:-1 tvg-id="SINEMA AKSIYON 1" tvg-name="SINEMA AKSIYON 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Movies",SINEMA AKSIYON 1
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1293127897000000000000
 #EXTINF:-1 tvg-id="24 HABER HD+ SD" tvg-name="24 HABER HD+ SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",24 HABER HD+ SD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3828793616000000000000
 #EXTINF:-1 tvg-id="4K TR: A HABER HD" tvg-name="4K TR: A HABER HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",4K TR: A HABER HD
@@ -1644,6 +1644,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2923004946000000000000
 #EXTINF:-1 tvg-id="HABER GLOBAL" tvg-name="HABER GLOBAL" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",HABER GLOBAL
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2483036808000000000000
+#EXTINF:-1 tvg-id="HABER GLOBAL HD" tvg-name="HABER GLOBAL HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",HABER GLOBAL HD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4069774068000000000000
 #EXTINF:-1 tvg-id="HABER GLOBAL HD+ SD" tvg-name="HABER GLOBAL HD+ SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",HABER GLOBAL HD+ SD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4144668031000000000000
 #EXTINF:-1 tvg-id="HABER TURK" tvg-name="HABER TURK" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",HABER TURK
@@ -1682,8 +1684,6 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F93108665000000000000
 #EXTINF:-1 tvg-id="TÜRKHABER TV" tvg-name="TÜRKHABER TV" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",TÜRKHABER TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2012038243000000000000
-#EXTINF:-1 tvg-id="HABER GLOBAL HD" tvg-name="HABER GLOBAL HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | News",HABER GLOBAL HD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4069774068000000000000
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 1 HD" tvg-name="4K TR: EUROSPORT 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",4K TR: EUROSPORT 1 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2078862937000000000000
 #EXTINF:-1 tvg-id="EUROSPORT 1" tvg-name="EUROSPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",EUROSPORT 1
@@ -1718,6 +1718,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3840475653000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 (720PFEED)" tvg-name="BEIN SPORTS 1 (720PFEED)" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 1 (720PFEED)
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2233066433000000000000
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]" tvg-name="BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3428984703000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 +" tvg-name="BEIN SPORTS 1 +" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 1 +
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2576216897000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 50 FPS" tvg-name="BEIN SPORTS 1 50 FPS" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 1 50 FPS
@@ -1736,6 +1738,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3236362911000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 2 UHD" tvg-name="BEIN SPORTS 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 2 UHD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3694662475000000000000
+#EXTINF:-1 tvg-id="BEIN SPORTS 3" tvg-name="BEIN SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 3
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2834514943000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 3 HD" tvg-name="BEIN SPORTS 3 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 3 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1700595801000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 3 SD" tvg-name="BEIN SPORTS 3 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 3 SD
@@ -1758,6 +1762,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3831757618000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 (MATCH TIME)" tvg-name="BEIN SPORTS 5 (MATCH TIME)" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 5 (MATCH TIME)
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1230448192000000000000
+#EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 5 FHD
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4000315601000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 HD" tvg-name="BEIN SPORTS 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2737963486000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 5 SD
@@ -1862,6 +1868,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2643999032000000000000
 #EXTINF:-1 tvg-id="SARAN SPORT 1" tvg-name="SARAN SPORT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",SARAN SPORT 1
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3962972352000000000000
+#EXTINF:-1 tvg-id="SMART SPOR 1" tvg-name="SMART SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",SMART SPOR 1
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4137962062000000000000
 #EXTINF:-1 tvg-id="SPOR SMART" tvg-name="SPOR SMART" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",SPOR SMART
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1771511397000000000000
 #EXTINF:-1 tvg-id="SPOR SMART 2" tvg-name="SPOR SMART 2" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",SPOR SMART 2
@@ -1926,6 +1934,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3307062704000000000000
 #EXTINF:-1 tvg-id="TIVIBU SPOR 5 HD" tvg-name="TIVIBU SPOR 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TIVIBU SPOR 5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F163038510000000000000
+#EXTINF:-1 tvg-id="TIVIBU SPOR RAW" tvg-name="TIVIBU SPOR RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TIVIBU SPOR RAW
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1406262118000000000000
 #EXTINF:-1 tvg-id="TIVIBUSPOR 1 FHD" tvg-name="TIVIBUSPOR 1 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TIVIBUSPOR 1 FHD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896658744000000000000
 #EXTINF:-1 tvg-id="TIVIBUSPOR 1 HD" tvg-name="TIVIBUSPOR 1 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TIVIBUSPOR 1 HD
@@ -1958,16 +1968,6 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F114501523000000000000
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ RAW" tvg-name="TRT SPOR YILDIZ RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TRT SPOR YILDIZ RAW
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2689297527000000000000
-#EXTINF:-1 tvg-id="BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]" tvg-name="BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3428984703000000000000
-#EXTINF:-1 tvg-id="BEIN SPORTS 3" tvg-name="BEIN SPORTS 3" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 3
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2834514943000000000000
-#EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",BEIN SPORTS 5 FHD
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4000315601000000000000
-#EXTINF:-1 tvg-id="SMART SPOR 1" tvg-name="SMART SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",SMART SPOR 1
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4137962062000000000000
-#EXTINF:-1 tvg-id="TIVIBU SPOR RAW" tvg-name="TIVIBU SPOR RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | TvVoo | Sport",TIVIBU SPOR RAW
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1406262118000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3428984703.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 1 FHD (720p 25fps)
@@ -2010,8 +2010,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F109703960.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3831757618.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD (25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 SD (25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3391353734.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5 (1080p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS 5 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1230448192.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 FHD" tvg-name="BEIN SPORTS MAX 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | BEIN SPORTS",BEIN SPORTS MAX 1 FHD (1080p 25fps)
@@ -2106,6 +2104,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1188258066.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FEED" tvg-name="EXXEN SPOR 1 FEED (1080p 30fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 1 FEED (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1091403912.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 2 UHD" tvg-name="EXXEN SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 UHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3673037054.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 2" tvg-name="EXXEN SPOR 2 (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 2 (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3961480108.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 3 FHD" tvg-name="EXXEN SPOR 3 FHD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | EXXEN SPOR",EXXEN SPOR 3 FHD (720p 50fps)
@@ -2230,8 +2230,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2123273598.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 HD" tvg-name="S SPORT 1 HD (720p 50fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 1 HD (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F919993168.m3u8
-#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (720p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1234604880.m3u8
 #EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1313768516.m3u8
 #EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | S SPORT",S SPORT 2 HD (1080p 25fps)
@@ -2262,8 +2260,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2952828245.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1 HD" tvg-name="TRT SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2262969938.m3u8
-#EXTINF:-1 tvg-id="TRT SPOR 1" tvg-name="TRT SPOR 1 (720p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 (720p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2781429267.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1" tvg-name="TRT SPOR 1 (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR 1 (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2114335424.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 25fps)" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | SPOR KANALLARI",TRT SPOR YILDIZ FHD (1080p 25fps)
@@ -2490,8 +2486,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3856957052.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL RAW" tvg-name="TRT BELGESEL RAW" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TRT BELGESEL RAW
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F836826697.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 3 SD" tvg-name="BEIN SPORTS 3 SD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS 3 SD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F206371329.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS 5 FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4000315601.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 HD" tvg-name="BEIN SPORTS 5 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",BEIN SPORTS 5 HD
@@ -2516,8 +2510,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2058700447.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",S SPORT PLUS 5
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
-#EXTINF:-1 tvg-id="TABII SPOR 1 UHD" tvg-name="TABII SPOR 1 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 1 UHD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3107708522.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 2 UHD" tvg-name="TABII SPOR 2 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 2 UHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2159469231.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 3 UHD" tvg-name="TABII SPOR 3 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 3 UHD
@@ -2526,6 +2518,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1375986171.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 5 UHD" tvg-name="TABII SPOR 5 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TABII SPOR 5 UHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3839332198.m3u8
+#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 UHD" tvg-name="EXXEN SPOR 1 UHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1 UHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3814925371.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1 FHD
@@ -2536,8 +2530,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2024568982.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 1
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2 HD" tvg-name="EXXEN SPOR 2 HD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 2 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3377046146.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 4
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2162609211.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",EXXEN SPOR 5
@@ -2589,13 +2581,15 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",HT SPOR
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1395842438.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TJK TV FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2322888064.m3u8
+#EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD" tvg-logo="" group-title="📡 Canlı Yayınlar | FreedomX | ÖLÜ YAYIN",TJK TV FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3887658051.m3u8
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Animation",Disney Jr.
-http://31.43.191.202:8008/sunshine/_E-fiFXcaPlRwVx5yB4ol3GxS6RgUNg7cjLm73vOCEEVu3Jf7CeaR6fPJr_f42-cpHeG_am0RxCbfkEYxs_i6Ug2-rm7QtnEDTYlKBf6cGMjOTDndy6rtuUvONSdBbbTX-LEVIo10RXN6Wt40QtuKSulpYTw8pycSSAeMKa4Qo6vomnoLLkeoCJEEBlsnz8d2YfTsLQFgzIKUpe9xRBBpkBeCEgMGiO34kYUlFqzYawMq7Payrtnxxi5H2OFbJbB/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/ckWfNXfM0LPI67s3-_YoLnVh778YQlHJeSGLPO96SakRjC13GL60AU6gOOyVF-kwr1qHES37LA0XIHSEkKXuwzloL8aE_Zd51veUtFUs7Vd2MtX-mhu8HveQHYfpcBYhd4lAlRdCqG3DjnUPj1c7lOwzViAH1NYX02kv_m2zc97utsqV6lx5fHvxCPAM7bhqVLFW4u50udPyEgsZSdxCEcmss2HZCmOerN5N_j4PcabGGScGtiqVjfn4rdp0criy/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat Explore
@@ -2607,27 +2601,27 @@ https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Woman TV
 https://embedlp.becdn.net/womantv.m3u8
 #EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",BBC Earth
-http://31.43.191.140:8008/sunshine/hARrTIxD9pfF7QdT0cGQeI0nQfijC1_ThghOIebv8EgF5V_CDmDY4DXxcBSTcPo2772NPTwqhoKIb38xXDAl4oCM0eqe8QebrnS4D4VB6ASm1U0qaB4hhSbQH9SEmXGsrKWQcorvkOoM5T0PczdpKjGAqhDQ2X7C807D8jCbj8hy3B5pebEfXbOnM1qgLWZVBCmvATp7Qd7BQDDMCWIPbsaV0_k36_gFIwf5NToGdf9OhdPvYmtGmXOZ3xuCFf1j/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/NaF3EdY_ZgKaIyy5ATzUeNL_yIkplehrXBFHbIs_W0TL-egVYvbAfmTEHQVy34vT8Ue8Yg5YzEYXUULYLelEC_XMBEdzM-v9JNy60HmHoGA_EEsMu74I6tVrKwPJgexzgtmSs6PVINcjZ0mJDd3uGLJ1yu5W-1t4WyuwXrglFYzjw76qyt9Ig2QmAq78dasPEZfVDVY1fRWlNuGtpJmi-ijaVLzzuRq12Xm1Q8l4EHdZ0yB7RQCHfl-Mn2ZlWEuy/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Channel
-http://109.205.187.150:8008/sunshine/PgDRZiB56COT039HkTcVr-jsVZtpl7QDwxRwKiTTZHnbJZOD4j_RECu030HTtx31BFxo03lZrYiVEz4ie-pltKLmDq9s_7Uqs6Tlw10QzqRffihrF2y0MkXPZwBmX-ThwPaIGA_WymyqT_zkPC_g_i9q-RDKjwDPfQRDiiwhVMlkLD03OnsVyIu3U1ccZEADPz3B1q2hwJSlQyFuJ5Oyif8BeZM1XELyRhIYSY--ASrQX7OoWiSxVar_A9zfDJ8L/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/soygUoRzHMwid8x2C5jUwb0_gvh1mgrsFVXBtUlFrT10ISDo9SiZIT4f2lf-NyB5NYolxEMwt2qBg2T1YYDA-9ba-n3bEeEy_ziE7VK_EDaJnfth7tUlvuyuJ7m3Cgw-kguY4mJ9Nnvd5UlIaGOesGfyn-54vvYt4eKEs4C2n9gNC35Wpted16I6GFPbaWDj6pju5aG0iOJ8lOVn6epUVxU-4jLy2N5HNamYHZXy2b0kTRscq6pru7FDxLQt5ETw/hls/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Discovery Science
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/saQjS8V4Ig9VMoaNL1EUcJySfImbMuNIgVQMqKrd2HZy-bhjGLjBLeCWa2v3DoOB36-kihw2qZQEitYctua82bN5ImFnlvFYaAaIl0cfKXMu1mDk04WAeHxyNUnKkEyKyT1pTqBfzgSFsBLvqiFdXccuy_BctweVfSU9BaQB7MdZUcasp8pelfhqvMLn07QyufqDHEFCgmHIU5GKvraeYQpsCtoNJsBQrtrxZS3rFBx9_rt8lR7ZHf6-_v2A4Vef/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/2xBhyVIpgO2FstHiNYG9jFoZBlHUIZAGkyEMTRhpA9iRgcLgWZaRuKcMo82CgebVYyP_biX1HEnzy5XREjoS2CE_lL1LaUCaitzsCpGuFOK3mFf80SR6FK5JT3BohZys6l8zz85U9WtUSaktxQsjRHlPESAdNmSqFqYl0Jl6VTzbxP_CZKPmOkUCEmfN40KLLl8pgrZMC942GOejGJeuAYlqLsaeVcoL6xm_F7esxB6hrhIRn-tnZ5rCjoWriMHL/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Animal Planet
-http://109.205.187.150:8008/sunshine/iXR2dYtFvbIqFSEhGApZ82dXIH_ESBZRDYsxx4_051eu3k4NgeLlQwpSxzaeKNSw3_0wKvmRrVa8HcRq_uOoLmcEV_joEEA8VJwPAhTA8VaKRP3dN5LFthpSoLGynvJkCoSxwsZEaCF8RD3mM88ha62V3TZVJB0Fvtt9q2635KapclVVh4Qu1zcz0uKZtQ-5DrM_QrTpRkvolFDfMuMXOtkOs2Ig-8uoC1jYJqBH15v5ssrOOjr9qphaEBdBcqFa/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OzeEhSbVFa6HInB9byxKkLjUyyeN5pfbgqUmUJ0uaK2xO2eASwfDJmRlO3xhR1U-TQp4eXZCJmXuZa2uWHOQMVlFKNxHGn47kCTk9RjKOB0CVNfJ-7yQOO3S1CxWAbbNuTzIDuyjAV9PdTtoub81bALyY4O0fn3xQrzC1aOCBareYBGXlSyB1LwLrk-3hcj4WtnjUexIbiGt8J4G35a9Z1w8AEXCs9cafnnOQkN0cjmrbVV1jekKb8AoXNL2N67J/hls/index.m3u8
 #EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",History Channel
-http://185.244.37.56:8008/sunshine/avGg48wxAEE_flHsZX4GCar3zrzmiqkSj1VQUXeFxY1kWtXZ3Pv2a6Ec-clYDNFDabv0FdQFlxofFAbvUNPxegKjUa-wqd_k4gqFhjejJa7sU5F5NDQ9S_QV9ay2U8zWjxzD-i3CIBwYlHbctDVNnyfrYB8kwKznJByNZ_rnHTaQs6IbYXsdqRSLYtzSJrY6-DeooD1664jUT-93orozloFmQVyzXbgtQDrYeUZd4-d6h2VlyJA_log5sKpLv6LC/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/qfLZr_9d1pNYwQf9qXHTDzcQsBWJwTilxbCWW-kmXlzJlgEdoKEv6JnNYiokFSWSwosorjf9fQA4rNyrzaXF9oXK-zZ2N3GN6l8cLNZQTNsYyXjTp6YpqeFSrrTB7fnnWEn5JeyjXwVbQdyOfkP6frURVYiKcYWuGWKyDB1HFNyNENMLVKpzAeasvDlqvF6O_q9eFVQI12Kvk2q1YpD5sKDATykkZZOTtBf06gijOstPdKuDobBpEgCoqBLbjuQU/hls/index.m3u8
 #EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Viasat History
-http://185.244.37.56:8008/sunshine/QlAwYvsFIC3xfwHbpJIXOuoPIwPkK-2eUC-5n8SXF1VPpQObroZv8ufYsWqX6BVBUDHuGTV7FqO2vsjoQkQor4iVlXmGysWZuu7im851xdofYBmx1Qq3soM_0Giu3gsIVxFAJyviuYl0qjzonHBu95yuEPFX-dABYJZPNdACob9boPhaAU6SU2FdlIxj_petTfe9wWdeBpUdOutcjGxHog3tFaIp9oJoqHnQd1pymxne76Bm1rv6HjEsayOgNCJG/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/ndq16T3XldWmYsVz-Kq77pXO5VttVuScWNi0BFGQ62fSMnXe_iXZ32RBPzR8QLHCdeifoKb4ZZYLEa9CZlVvOoh6xC8U3_zRkZuU2F8zVQIXMGE-uA5IX33R_FWxcVCUYG2pdkaK2i26wWFAAPRYgvpmK1d-rONIt1hXvGNk-HRDEHIpgxL4a1qlMJqqzhn3aEnIq3LvrMkuPS1KOL_715l-i8gqVVC4zCSpVrlMvz3klBC92n-xsVV-qNpY1QXb/hls/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Love Nature
-http://31.43.191.140:8008/sunshine/TQXT9yi7t1wod4PDbQzfsSb3oGXiZz5P0xnYNhlA6yKdZIvSRfmsrZgGRzkZVQM_9OjcObCJ69nzvO8olxlj67APgirs-xFwUZ3H1wtVKxtp7h5s7lszl-zyhuGCqpJB4zPSABADE9wp6dldjTiN7FD4Wqtqx1GlbgjfGNw2t3GoKpGKXdqgizHGlH6UbG5MFKBzZAzq5K269Vk8zFLIqxVLa5IEhn6G42VvMcSxCOi6L27nfhh-DfnoMDj3kr53/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/h_tMDhCdqm1p6_lLxlX4Z5YM_k4iWIoRT2m-7ffkI3jx2vb_eoIMiMy29_UDh9zOfEnaFF3LJQnRDXUZns8YlT3psBeAl-ZSH4xrkaEbZxVetUU0dN0Qb96WPMGso6maxoKCQCCiRSx5Fejb_QVidi7g0VMf0EOML3WgRTTUcYuMnfiwK8MaZTvHUXP6CYPSHZ_ZasI7FYQsXS0XTY7f2bl-qf5s8JsnJgr8DpSuLxKFoNBAZa4rGODxsmb7bWI3/hls/index.m3u8
 #EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Yaban TV
-http://31.43.191.140:8008/sunshine/QKOlGVbJdabvBjUKnOpQm8YCf9_FLwtGpuBGcBkLyclFRDex7Wmomj9RJ8Zqx9pfhpYVV6NWuywdvzlTcX5nsiGXv88YN2OmjLml9fpUpRRv-iq-UF_uTJ2k1gjYS9t1FCyDUCCYScsT5Iguta_mEBYFLEDG-30dTx0xxUhuLksv6xkCBY582qWsSiS0IjDo9VrJhxfGQrQS-Rhey4TRV0m3AeEqaAjIooO38_tbGrpRaUQBJZkakNvS8bIXd-mH/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hcYlYmubRMHsDhM5DxOV9nJXsYhZTo5DbQBoNlfWE6aMGs89rVSK37sjMuMx2oB35kXzxt_F7SoQpbHgAa-LWM-U8Exb0NpIjhlQxxUviAkmwkZjlcvvGWHv8GYuZ-rANckZ_5ILxmRqndnD5ldR0zt2aSbA2fUJBd4JNDbz7YrhqZKApCJir3ltu-04htGbLDBxk4aJQyEXgdM2-MAZ_P-MwhcjvuOjg2YCzlOGCJea9jhw-98iNduWT_x8rsHn/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN İz
-http://31.43.191.202:8008/sunshine/PNeqsWcL5o3Ty_0kdsjRJNZznk6Yg65X5mUx6EqXAbhOIaoNpkLP-eImKbT6dkWMYs2epC-UUQFyxvCtSDJX7rKB8Z0BisYvFbAsK68FJ6-TJScG6Wb-4ZmJmGMHXN3pKotvMMA4-YB-rBE0Dz1HLIP-aK1a7b-HxU_sQkKsm47QRxvPtuFDw0k14S9-vMFPKIuqUDutM7HxWflmR8GUpJ3bvl_0nIWyK9l2aBRqsmWH7xG2YPYulxQQd_PmbN4n/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/MyJhpiYn5YlzhEFTF8tRTbRQTSp36fnDLQW2EuZF9zSESrRaZwUq7H46lT6QSwHZsu7qQucBcEXABqZay5HetLnHPV3vb0kunH7yWbMYOebXakCNx8mRDTac33FvSa_lCDMS31DYTxK0D1RmvIg7xpOjwuMvYPYTm3BAreIH8lzU89mXiC494q5NYxIPevFE4YmrOgUYC9YXX3PM_CSFctR42PDcm5YmoYNcfz1S6dxWhz_GP1_igGs26LX1x0xd/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",beIN Gurme
-http://185.244.37.56:8008/sunshine/3Tm3YAVy26Q2FkchYK6ohZ5z_aaTWzNE5dw2LtIb59GFgj3Vs064eQPkrMIeAsaa7rkarVpnlI796q7KMDjQgRT7Jv51UiNYVrt30_kx32dnAWjsV0JEvfupa9d7Hwz0aqwoFDskDOmzdxKgGLvoL_3SF-EqnMaE3IQXBkgh-JHq2jnWfyujnP78suLHvx6-w0BbKMmV-3k5ln_Hdp1xenqVeqve7okVbbKl9v6aKgB4HOBTh5AHiX3p0vTAx8kZ/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/sLXaLVw0REdWeiCI7uUuIw_RhT4ATkoPUaFrnX9n5c9Q1n9P3g5_5EGdaJBa93JOyuTHhPxlx87Sh2u0ut-NSE_Y3sWH38dX3tIOhlh-YijfTxvotUs6LBD2E-NO72RE30-q1VCEq1YvKD33HRWioTA2vOYCgtdHWyDuo2ELs8L1ysElgsInftMGyAc5E8CUQTjUA0GwEwonApkHwDnP5luNdOkw8C8olAT4otpgIsIezgiFCQedBlAPKfuup6JS/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/M3TEmcr-c2NQhuvCdHQZE0cTxjLP4-eYiGOmhOjl9SiXHbKpD0f713Y9IhiKUS_ESkRj3ZvlTR2RqZeKvs7VOAompl2UODipRR0N7Wh9mi6rkN9U9n449TrHF9ic3MRza_DLnKmuliDUqTTrRpemNvRROPSMS2KUZGCpRcdvxxFv0OO6XOSJvQV00TMOnPsRoO0b-Q7Ic6aPtbGVmmjbVZQqErqPIK_HAmME1e8kullt07Ns_GZcLDd0ST9CNgg2/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_qV8mq_Ie-ORvuoku-nHqjTT70PT8ei_5MKQZQyHEad5Q5MCz4KYqVmySD8EoZ1S6lnL2vTuD4svBk17Lc8bP9ABFftgmGs5dd1rPt7xfRTdRua0hp1TivwbrpH_Df-mnN-Na8S7Pn9jpLNOQVvLsriaXSE9morl25ASEYUshfWxuZVm64LpkQnYdoasOvL1ya-tpY49qVmywi_E5do_jkUsgjIY8iFtatx3c7R4b8oeE19MASUgOu5UJA6xDnng/hls/index.m3u8
 #EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Business",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Culture",KRT
@@ -2693,7 +2687,7 @@ http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Kanal B
 https://tv.kanalb.tr/hls/kanalb/index.m3u8
 #EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Haber",Tele 1
-http://31.43.191.154:8008/sunshine/P09i2KnPiVOGiAxlgvN97R4_3MkOx2zIhPcOGSRQHYko4RtPzW2vNLgc3yKXC9uPsCU_oCB6dXaQkONr0hkXPZsGRs5BCgZvdODwlakeHc7unWzb5NbLC0bI5lMGegkPsMco-3pGON_H2U-87NlG6IeCGiCsjbwP_4ae2GDtYBs-tlba_CzQNRcsRw1clfRS_JUdcS8NrBqh8ECcwN5r3ZJ_XnN08K-OYnMVu3R4QlXOuFLa54Nu2D1VYQoChCpO/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/Y906X-qYzkfnu_HuWVwWwsysrFTVxhKC0SdvTw2QKfNDsNs0r4KvCw6Ki3hapWaa5XGHNvLMR_AQqaYsoik6bTdKzLwcMGoDZG_pCRPMMPZ0aoRNmOIMg7npiYMYPPxouQHtXpKktYs_YeSKVo4PrOmGzNcwnqzrfbHtLQgLmME96br09eh15q5QAwkrU8f80-W3TmRqknU3ivrfYGgjE4yQymbacLRMq-yxyAO_apsOboEaE1D7WbdGfiLlpZBp/hls/index.m3u8
 #EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Kral Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Power TV
@@ -2727,7 +2721,7 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",Trace Urban
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Müzik",MTV Live
-http://138.226.249.33:8008/sunshine/PoZBQakGWRZfVxKR2nNXmyU-_DfGq65J-yu1rtRE-JfupFRK3wQ0vGpAgW_PH-Rx-sDO5zrS6hb-BIrAcC_IRraFKFBKlSS-iwEusUlmmEMTR1XUKjsHzi6_Wg4Fu6197SgQSVXw-3v098UB-3NhVU4KE7mjYI_YY3a6DbkSmpNAHlX67EPBgoJs_eEt98vQYNTymfIHdLyiMHYtVBwIJfBP4qQoYivJsBaTCeTIH-MxbIjNMIytnrIFq5jnGaCV/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/SkyJs6JDznOEBbQ9rMGIMnSWyhLS5Zt-VmT-_lItMtId4yqUHt_MJocYxngOyd4DCObOZhu95cseJX6YP3xBiI1cPsjIz_Lc1kRl93oXyNQJgW4R5zOAX0jDalX0X2J_d99e9TvOAMAgvIIS9sPn5PpP4eFdkBZGX-Syz7UILuRACQizN7A9tu-edXEnRTiPWEUwBAhXEbdud30Ev0QqmZE4UWmBou1zGEBDFU8JxeuhNHHqrra77iUwau5d4utO/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",TRT Spor Yildiz
@@ -2749,43 +2743,43 @@ http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 #EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Trace Sport Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 1
-http://31.43.191.154:8008/sunshine/v8uH2or4K1_HWswAaBc3MCoARQhrKbLBvJxeV2J9K5rXRfA_v-ZmRfIje1eUuEGaSzB-W49v-288YPkf-fdS44HikOQUiBlabbI4mV3b7hj0qo37us99WwXntlAVI_Xf13Qc4l9gJ4XEn7TeqQTQ7MSV-kEKeVGmZo6wh1ByPrAm6taU7vKDD7E69BQjmQ1c0XuVUGLaJrvfo59RK1MGXCO1pEbYww_2YK2kHULX1VBm2mvb8W1hqRay_vvO_Z4X/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2KOIZSd7YUu-DK6bTmQJTsL35Yae8AuNHwE7IhkZfhV2WBXw--WEicdI_67JqP9vwi_bjRSG2II3eNd19CNRoYMmJiUhT57h7yikTzhhBRZCjmDzldT7FI5-5EuKu69MnG717ZiqTwt4vsKz82RViQL1kYVVCw4eSnzRaOrhL-XpmVEI5f1Z5MITobUn6hc_BVeX-D1lA_juEp8e07lhzaXsej0eQNk6AzWcNY9Y_-GyCBUTHnVmR_D70x5Qoc39/hls/index.m3u8
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",S Sport 2
-http://31.43.191.140:8008/sunshine/fG7j1KROQRP5V9leNQW3U4EJBb23onyibTtxka_2_VDygA5dyNFj1ycx1_KX06zqJrcBRxal2MFylTgwXhlZUuz_HP5ooZUr6ZKoTXz8xVXXfkDTTFLmJlB2e9JONDTESE2YUvz__uq38l-nJh0pBJmveMU3WN7mFlGD0cf9GXkv5cVgGD2sQsSPdNLcuXW8kDuMbLrlafRUGaG9fg9wbLz1gc6O5JwZGjR0Vs6j1s0v-fVDglt0YJZTlOHzSDgY/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/7rkOu54F9b8imjegTNDQAf_XqHmweJq5voZJuYQI0_IY5LFImS_qsjelh4ltv4nplkxUX-AWEto9LfxmHo5fmYAT08KMvKpSy-14rpnG6C0waqYiFfWN7sjwAycwy4XJgSq8T_YoTeis-2qu-CmrDiKBeLsZWpWKlRmnvP1HcWMSQNX_qeNlatsSc4xSLbd_B832PhGnJohB8tKurEfIpF7L2gJB1gvmxopgfkYP0irMhX9v0lo-rxTFY0mX3Nw7/hls/index.m3u8
 #EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",İdman TV
-http://31.43.191.202:8008/sunshine/Giudw7jpV_YKjX6N30qCU0fAMtPchAA4CMFKY4JLewT1smx6ZMRhU3VfeEYKx_ZbPSRaXSBZ-kCdjw7SJtU-crqXSLqO5O5IitqG2tHxnwELIex1Dm9u69YzDJF2JokBKkVTor0prpB1CZA5C_Yi-GRqynkN5RJ48WXbRwC_EmEOLUEfQYofHgpnkVWPDRm1MlgAz9jFHA2sKw2v8tmdxwmb8_NlACDrI4tf6WF34WPhQ9zz7Of-YLa-GQO-FvNw/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/l4qZXtRJw-J9Wbo8HJKF43hrJzXPQQLimMMYGvNNxNcXw0NnQq_QZvTF-MbgUVCRVx6dTRI-TcrTJ99nipaWI-yf9r9uG0evGZe6R1p7FMsn838N9v98A_Ib1OwHYY5tOSgEJFU5I9vvbSxZhZ6pWuRY2pFPjA-5fPcd20ultWpw3NehxGu87jaga6yd0e1um8hKXZKRlpYs7AnujKruGTmVLxkskwtbeh3Jv-MefbZ2uWKr7wVxXBZDHm2NGTB-/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 1
-http://138.226.249.33:8008/sunshine/hbII3pQiD9rgW7Ga2MPDEAZLdytr_3bzhdrpbsC0kB3kkKOvT64VhFIn9YgT-M1-scgBkCm6lJuCkBpbkyfSwV5SI2JzViGqcRTqEWV1ipBQNhrw7jWeWD1twYKp0fYripMe11v3ywl1rjcl3YjfkvaAxSKQzLfTg67j2Eor5P_CYadePqGjJ9UEN1dZDAP6NeqW21PYr7wAsI-3Jx_8JOT_JLp6NBOfD7SxR7HfoTu8QE3U_u0BidbhKJdHM3P1/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/-KfLKQPdkxLlexklwtgHN6G7g-1aA3R3Z0jzcY1tWnkLwxXZjuqka49djFnjLmDJz8NSzxyyq0zm9aFluQB1udM0IkrxX5RTfasmG0WTnvTYT5_xBtibIcYlXdcTDQBh1otFdSyKw6lZi0hmitEhYaVMpKc86SBNPoqC2bCAhbEFDvk7PovS4hQub6jcQ3PZaQ8Vl1Ip6xgKiEXV9UJ_qv5EtpZ9NpRMt2oEJZp5wqbourDNBa8qXDv2zkNmK8HF/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 2
-http://31.43.191.140:8008/sunshine/EsECoEkkxdEAWJ4J6KsGzvGsq1SHbbXXCT7kR9Aotz1K0YGF_hz0qZPq0-IzhR256riftWMuxA6LWL5KKAetrEy0BwyfX_LDdEriPsLmfq5spnG_Zhb7jJfWAYSCHY0Uk_RZpn0QnqYEojjkK8a_RJ1hpI4D59g4M3K_JF-Z6zgAOYG00HXJFh__lxKWOFMtJnHrDjVAA7c81wmcE34nQX6to-9xgy3qtkstQ_POTJCW0Qy2cTZ_IPhA9B-GGdnc/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/MPSHMKu3p0VLmvWYHN5-cYNlHatCigp0P89Ze-UoNi_V2nedW7dG7MjSo1dW39ogesCf11gvgsa9_ez2ZLYpsPmfUOdPE0jnpAIp7h-WFcRKcsAyQCvzrHLheWZqO160hstdVEQtVDls4tQz8ozMQ7x9irz3f3OfbEtNOJsFBq8h4BinKf8t0fgBQak5KJqMHv9dNob8YwgoOpU-7rC5H8ncDcVEwvBLsPWqP6g8k2AFm2sbmqrUkYIr46xZKGpK/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 3
-http://31.43.191.140:8008/sunshine/9XWZnVu0_G6oeouk_Zyuec2X5B-zFExTxEf8VPVtaw4FDqlz_vuQqdzw6kscf-KmMQZ3DGM64-cFQK-ail87I-9PGktKzim6Pb4ZUCs23p0QBGTWIVX2M770QHVeEKEQVidWWEv9L3YN0s1124VCzmtPeWN-lLL8byYX1_iw7rZ_GGwvU44pNF3juFzSHwCUFpsx012pESz0pW_VhgFmjuaszmDE_M5lWMVzowkEGPkg1iXMNf9LPBGomcPSSt3E/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/uMAm2u3yyfLFHU2WudwXBtdCOJT0s3jZ-iFSSEKFc_y-5ldIOlNySsbMtGkEQoaV5ANRpc4VPwUpJqsYVTHAQ2T9SpxFHC6m_FOFYk8tT691SkOEUY67onZ9naEzrC3ZHzdJ0tvdvzdS9zaQck-35vxcCT0qKT-r0wZ9Q1XNRkLp6hWWwvdNPF1CM1GVyGVmjY15yKEwevWKqgntgVsV0mKC2vyNix8V3IYB3TyQitV1Dq3oNqj_WehPatEAo-0P/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 4
-http://185.244.37.56:8008/sunshine/6-HtXeb9WBMJrmtSOxgiacwADhgdAW3HQsuNqD085-RDyECVR54oQj_32ZKxpXByhKuJXbaaRMm2yHQYqXnT4_9rZCd-AjITeh2NcrM2WIhkx_H9jmlaxaLUpVh09VEFO60CsMWyXUIA1-RSMNN14xifqf9O-rwbln8qXqMKNVGock8EvJnp0rqhvkR3CuObawxw3F8PV7yUAAUjnCVYyDeXg1po9kWC014_NfDSXM270NJkC4jHrPBUGj02aFJd/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/oprP-0d8GSlUKi6EUi5jWEinkzRFVVHvr6ub_LhCEijDTqtPat6qD_k1ricQEsHK23oqltwfnBbKuTfJn1TCcf0DgHvFPigsMpiSWVoBZ_7dk9amLZG4Q3C7m_dqW_Fhrt1v9KFgDJgL6TO_rWBYW2FLDfWrDOxbR8rT-WGlrbKn9szFi5cVXGMPZ0cxmaZtqHS5zZnCNwB-u7_6Vbw2GvhWJzg9dY81HdLTxC6-AzOpHj02ivK5MWlvW24DqfBg/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports 5
-http://185.244.37.56:8008/sunshine/CFAa5GjZay4ChgKJunfSvlGzvBQg0S9ZzfHqU3PNok9AG18t_Pc1mBqwOa2Ay7iDCymrz7mkqEFCtvnhjRtr5gS9w7ayNs0u2pumozgHMESXCSdqsQbX6QPd_glDzmnoYGavvmU6PFiqGWBkNyJv8yEJcrnIYD6Yc5NPeOiG5dyPXbwIS4HfPv-M1RTReY6Hre8XNCWhiX13ZGvHCLylXcIlJyESXvfZddDekZ6bpDSn7jxQ34DGMfvlpUJDZQnI/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/RQkYZCwspWg61diJC6vPsHi7xFjlc9NJwpILprctW4JpyIpvLet0ffiufX-oczJqzERgMUhTY500K66JFxfLsEyKQPXT-D1OaIi39ln55wl4aAC_9LM5gtCE_I5OuIY78SZkHnZB3bi8gPkaMnrm1ij-WkuUANES8IphtZhvbqbSpIJoeZ_ymzKJmJvUsbQUMcdm2G_vijaySSTd7NQKQDZkpkRN0Z1sM1siAx4SFs616T4XP7mKu-V0HSim6MAd/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 1
-http://31.43.191.140:8008/sunshine/7qLZqmesvYICQXni-0BswJrVnlKKLySabFLr1xilJZchY0Or36_V2Y1y71YSZUBxXYCxVjFCnhWPt80RP1Cpvo-TH6THHFLb9Y0_zaLs4nltPTwXSobbMt7aixOLduJgQ5ccbOMRCP7NO6N93kZInTgdtT9UNMu3r7UVKQy35aNH-TXWWC0Utij7DMJhUOQ2YpSlbX-ekKbuJHt6XVPHY1Y1-ckQ8ssfCSyYLsRjUnB_EJSXGOA3WxqCRjjZJ5y0/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/_KoU8Xe8Bz69mYfdYAUEymxlu8MgbxDIrpvAEZjC0O32AhUU5a2PnVH3NqwoyxT0b8l4inWWaK72Pxxy81fkRY9itU8P-ALzR-QKKiio-hQi9eFZsjDQgfar2ovJAQv4pSjGVnDav5aqxhwrMdgMOLxL2rpsAwxinZav_ccnujLVqyyoaDghUmyOjfaq8CjMZ4XBsgEprSDPUwQJ3BlMEvkv6PBwclPMcVd9jjwyYZ7wKrUU8-UyWbkm6be2FMTl/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",beIN Sports Max 2
-http://185.244.37.56:8008/sunshine/wL8ghnwA0W39UPSgcFDoCTL69DeFVQJBKGBvBNjNoWx_G52wXHyOuuVEOJMGEKr8GFzhnW0mCEB99mY70n9a1N8EtLDCyR1G3ScNNA8lyMCFCYUKup9sThuLtErMomsKTVxQE9KkO7bfWNFGEM82PuDjr0ZOnJpEBEA7mApWGIhB_LD1JicOPGLKDHFBRdpThDUnB0NC_VHALuLoVidJE3MmtX4Pnhl7r37yu6gbOTybpiXeE__k6rmOPTadAccX/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/lfKdhbm0QZWRJFS9gHEoZ8BIp4ypPnK_oIrp6S5C6ckTIp0IaJpV0xJLg1qRzUv4nJj0CtZWba4OaGrfXQd1PB7tYBbNCNIgow9Jm_DFhMXi4BQBwDwW1jeVWSiQ_eRGOzHoSdjQ_YG5Cw7AtmTdtGMGfQTzopuzSdXZI7-85EX-W6ED483UP-9PzMhexPtxnKyBJl7Q2EMX8ZWGkrrzdzuV4Z-r6f92rfomLwjaCcWGtf1Cn4Ljal4IN_GUxmiB/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/n-DIaAcxCX0WJXwb0ZV2iCUVwerQA8NvcSFfDKSq1HSlrWrIFUpSEjuyZzkHiIc2A5V4Cn8RQmecztzmuw1iUcG0J2Yn--rjG8njCfyRkLRySYv-TlMIHZQja3lA4dhq8b6TwTHS9_648tCODWdp65C-VrG-8yhGwsUufEICBY_opCVFM5btqIuPmlbQDL23ezoeSVH0rASf3rYZdVN079_elHtwCHBV0p7-HqHGfYs1hk4pvWiLnTvQz13bWfgB/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/W5WkVfy5D-qEfUY-Ia1prlJdtLVV3Xy-TesHtG6QiFoyh2qpMeJ7W6VYj0LmHOkI-vfhgJVUPVMaHC_AI7mW9BMDXyDEqr1JbVkUQY8t1OYYSvsvjZHK9ECFW2yB-v8jm3TAPOpJMIyQkd4I7uDnNjb6aCMcBIFbPCO_L2Deax8YvVdW-w9JmjFD69KJO4ezSNgWrErq5QVwZvQ8t2U5Vw8XcIu_c_xw6pPvThNsFG8KHtF__L9gfDvF9F58n3SX/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5ukePs_U-2lpFJItJekEWdY-CaA-rhXWPPs5jp7wVnm-bKIzKs3SyhpseuJ3Q5ZXgjYnhLtur1Y52ELzJwwJi8jb8ZLDStMgOnK7-fuKxJFjz-RxQ9pgVWPxsz6cE0k43X1AsIMX0aAMAYAKL1GPzYv27PPGEWRWYFBwVsWxz4-c8tjNnIIf1OKTuKekxxquBLXWyETCKbk77MmnXjg4V4naYJR31Tpe8gZENSLuPBk_-KNU_s7DPGbfjaMX3JYJ/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/0RkchUqTvnjmKIa2lBT8JYiV2KpzDChLL8jStt7mklpRpU2U8CNLVuqygd2gU85awAsvtjme-g4Qf2sZrbEtRMnDL3JAIX8-TK2psP9YFzpKWY9eIwCyWeaVR4KBUSuOPMhMJqzQVSE5HXMI0FYmLcUtdNY2sqnLNVgRgCFm_yz4mPsFcVjZK2nWHfHCrTwlzIZHWDdzRTom0Qt0S1mv9UNoRAWJDoGdMHEUM8fDHJszK-jut1luFS8vq7q-Eps3/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tivibu Spor 3
-http://185.244.37.56:8008/sunshine/cgx1DbLPWKsbKmjZZF8H2Vfv9CtmbKigBE1_wd6zSJjEkifPK9AzhB8QDp-d90NgkDU4BFPK2xCZQLyDGh0DZeTrB12fNncNFk4pKtKFiK3XgKoCWyltAvcZ1rNsvbgXv7xVObBVJI3fKbNm__kyeLyzIDSZYdJGvEpEdt4t5Qn7sygjrLpQT7gxqRhqL_uLHnNFjAsrjHiBjYS8OCXf0t55trGor8qCIUpqtO2FceEftAosX4xzsuK8wfuxq8g7/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/xy-9lm2oL3CzLHYaPXw5xmGvxNMa9EGnnqOpHHpO0sIta15f52UXwYmYzzzu87VXoMOU92ruVCSzIJB4Fgrv4XFhjlPQ6f68J-mNK9KE7OqwHGRzedsTrxN92Y5SuKHlph26LkxF7dAAvP003p0sng3kZepdwlMV6i8RXpD886KvFjpnaokJXMl2wEPZY4tqQr8PEhWUmokz-bOm8-pQr5BDqQm2ucENs7GLbVqXTDUtofhd7ZBfrrGKWXMh51nC/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JKEsgspx3btg8MkQZdwTXbOms-T8CPtAj_OscSvNx9vJAAoRNWS-2t4hQrcfkQS1M2MHHkaEUI7apNn8iDKucdUb4gVzlmFxx7XLJx-SisP33I11q_rnYoLWCX5cnKek9dQEomjtfvpf-XCmW1cVnqUOHN5FAXWoEgdy0AZBjnCYdG016PhZQoq4YFMrrXxrlU1g0ym9ZJ6NOT5ApA-Kkp9UWrPESw2l1IlDIeQQ8c1iUksE-oujz5RxziHonJYe/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ghYdJ3Je2EcS081XCtOMnI8uuThoVsXqTVzBw3q59uUyl8NSC_DQmMDpmxdulrP-NU95J20Iewu1JxyeiFdvLqG7VCa6rCdPRROtHIiHjUuo_jqU5YIvwD8UVpxmd8x5Whz_6bI-xSf109KQ2s0H_-ctG0HMKz85-sFylyZxsGpUXs0nbp2_qUNpvcoLjPHu7YOhG2P97oViKxTDWXI1wNC6KpvUap-UiYJ5oD5gpJtTvMCBKQhr6r2JQU7scAka/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Tabii Spor 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2vDHaZkhOCMjlNhM0WJtxaOD5ycXQeS539j-w9AnP-G_8DAx955mRYE7MbZuP-HYcThIgpy3Vv0ZQH8t0hXS4RA-lZg58hT3ixjD3A1sVOUNtsdiiqgmd1KVbRuc4w_CAkfvhbmtDbNR41ul0Esu74v98FVwu7KX8Fo1IRUI4TNCxn28TIrw-RLQOfSODMz1RQlNey1i8BtvHILHVp031OVhEVTc4f8KZoby4_1fNGueVnp8FLcPZ-LPnNtfmt_J/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CKrQF62ivhu1ky_WE1g4WJedh364opPAu1NKHGKhrHdp-DXtyIxBEfmQnC3Mx-ORtO69ld6xb-d6k4fgVktG_2EbJze2FITERvyfnNmPLdVK1OD02sgNyFWFg2eAdjShFK3SwnoLBV5mOcYo7gUFkNUezbD6OcxQY9gJK_5unaMPVKLxI3Tam3JcElH9S4uJSpJCzIlSIVa4l8wZ3hNK11w8rJjraxdpqKvHhFKD-iejj02e-_O_BZAlbts53PJk/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vAx-lZYXXRJScFJck8asSR6-Z0kp2Pz-fLlzHxU2Sa8k_88lByvIaN7dUK1C2ne_OSx7agguma_hD3SqNXp4Ghh1i78eOjLWuTkhLGpJCw5O8Qkk2phip_GUlFzyMubnPWuRqO5DLLpowxlsN-Kg1yFi4yG3uj0vPdkIkXsKISlagWR-gHglKhAOajCvSXF971771-si6mjSCH_Z7LjlTudqwgEJbCezxRR0BKFoccVu9Ft1Hf1_PA2e6gXdaBA7/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/V-OTsIKGU3YpPBUXF6edBiA2Jovh00fhXwpZQWB0SN7gGaOpX-yjW1rWZkNG7Eu4h0tLF4xI5i7aZ3ZpjcRtuBbgEJLaaXm5-sLis16bjNjSTPsP4ScNm3e2Qa2A-1cs_XjiICmQYG2fOKDQSmyNd0rA49qA0RGYqMorHrlbNAgqCIYrAYk82wxrd3F75LwmXqW3W-1LJi_TmZ09AU-4eRRW3Br0PHiQbvhmynKPQXacuxxZGosPmxrsEmAq1C0D/hls/index.m3u8
 #EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Spor Smart 2
-http://138.226.249.33:8008/sunshine/njApnSYmNq0zv7RIrGsMSz9me0RuJigTxdVngM9F4cKnWFHjry_WBaKzUXRFBvz7Ei9-_kRwKgsnzVGmsZyE8ThPGUaiBfX16Eib5lnCmsbuKo3v9mTtO-iNkX5K6nD72fYaLMkPZ5ad-6FEn4t_qwX6WMTgzR6ocXckBix1EylvEdYMbAI52IdzSHStpWokiK5tE5b9ck-OTJqkganVnlJyBwc4WlgIdSxVL3h0VTNNS_IwbWuQnBQKvP3MRqxu/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/B6zicKV9jrTZexyr5YeniwyNX5WaSfFVp2bJoSBFHM03PEPWD4j6fz-JElvcUYSqo_G3rbObzu3T-5Coe2oACUUw39hsg7yU2I9T85oOgI029NHCPqQAKVW8doJVay0cIjssUjMQBi4WMMx9lMJ8sFc-Pir5jU5vJqtAWS1FZp6t-hgBxPLeQ26l0LQmynmSTWJ0oo6Tk4cxTLH3gsd59KhXqxy6wrhSkxyt5w79sqRgrVDTcuBYNU57EE10qG78/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 1
-http://138.226.249.33:8008/sunshine/_133q0kSdJ3wPDfsQmAnR9svGritb3QMIxYgihVdsUQQyf4ACrFlFlJGMILkVFj9PTuQGoYec8OLMC1QOkS2bGOAJf-HAGgscke2m56KwJ1gSG_OWsj29j3gST4XDMu9JdYbzx5pgB9vNAG_44IhYkk3hYLOgITpQ9oJ2Z2hWCgzm4lHgfqr54tOhRBcYIlIfniegvT6D-_qepolzD9q2Dp56F6x4t0ZH81J8E5Ny9Sfsko_4fiyxJ6ZrkuhKwj2/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/bsfXVa2wSDBnaj5qrRvj9QOSW1ikpKFc6hkHvTf035qZdrPji_n-GOzWfFBD7iad8NeUAhJQvkDDEs0RdZV3s1ftADJsN_ESCOCMKvirFDYEOMCOL0fDDCAuO21I8M5GI6J8zLhDrcJfBB9amJvmwQlSKr2GPkr0JSibO_QF2IVjergzRW5dy9WxsOLiZPG673DEcd5L_-58nqOtFSqfFnZ3TaRvcc270_sa73HWHLrAhKE0Y18dE4gYD0C8QVta/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Spor",Eurosport 2
-http://31.43.191.154:8008/sunshine/0xdujPN6UgFYIoLrZCwIhs-lSD87e3I3YKH2QSUrw_nYcL1snmBuXzsAeEMLyg5paeXcQXZSf5FC5vzwUfQXCqaAvXecdIlrvPpqc8Egk9f5AYzIUPi9od-TeIQJWPh3e91MbGIjEfgNmDSRS22NJVwdYMUYjLTjMTouPcWxmypBjnLr-MAkbK_brorkgtqmpMw-TyCDjNL4QD3wXyTGuaEw-nnPJR0V8OE4NI7dIAVy7yct1U08JRlQncKYSDHQ/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/Fn0DSb7l-Ax6t2gI_NX3A7u6LSekhM4OqW9R_Gffxnfxuc4oI90KaI5h6vXSAXJGMioVU9DQmsyC_rX2VvnTfwZ6o6-eBtctpyGAK2hinbSKw32frbdYECYT7WgoCWdZGnuKQ7Ga7X8ttvfQwpgD3JIqc6gZrrHaVWuQvelSbEFztH4q9DTuvkSxhxh4wg2BjZ71Xrl2_fzZQGbf7NqIXNzGEIvk2HZtoTlz9GYfjsX5wTHS7eDb8mtf8VeuV22t/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV
@@ -2844,6 +2838,8 @@ http://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Aras TV
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV Alanya
+https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Benguturk TV" tvg-name="Benguturk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Benguturk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",Bi Kanal
@@ -2858,10 +2854,6 @@ https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ERTV" tvg-name="ERTV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ERTV
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:-1 tvg-id="ETV Kayseri" tvg-name="ETV Kayseri" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ETV Kayseri
-https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Ulusal",ATV Alanya
-https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Undefined",PowerTurk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Çocuk
@@ -2871,19 +2863,19 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",BabyTV Turkiye
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3hg1FuDITNmJMjdu7dqKGwsiccGfxx-F5jrVVbDPj6_G1xiS3ljNZedWG99w-_21OpM1PVjHoKFpXbNwVH82jJeGwNP9ubJw4fUnrF7F4sLRAwwO51Ai-NE0uReBDE05bBZGpr04h78bdCHLuzUyz8bil3xb8pYDbjV6_VT2GIIYqam5i8IiX1FBzeYsrUQ51MWfT8-VotcSpLmFjLorBhaREKnOc9CSzTmNLtHuM3Wf4QeOso0cdw_co9PKMdmi/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/I-8cI_ZNn5MjQb8pxdsk3ApkpaGvj8iolCbfhIr9TO-MiADTqq-sJG1LPqPD9kVr6RC3YmZsaCoVpQogcs1CL0-B3J2T4fU39u3ff1SZkasylhdnZBLGFSeKYcR13NdEUJGsXYtyy9yhYUJvy-kUtiM75aZKuosr4G3Hd9iQo27Zlt66qfry-dus5BdpflJclFT2tSZbw6KbZ50HNAzLnautcPydCLm-iz1uRtamQ-9bsnE9HFrmLQYs5gfy4zrW/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Cartoonito
-http://138.226.249.33:8008/sunshine/Nb4Xc63M-B_Cpr67merFQKorYj9P4wY8Xdd4muu3GC4tGvWa67YjGUrbzvSZ5o2hr3PMCv-Wka3ICTRRU0Sq1goTPsUbepeSp5GN55fuoeFeT6ZOk6gDJDNh1k-h2AlSXRDi9Wqns7-0xYRI2X0cpC32gAjHhkxAtl1HOwSAceBQmB5d0VzMgJbYyEmdNYV_SkIOmpz_gqrueYQlUO3PBCdd2fajUzf51taBaH4x4j7d-PIVSelKDGXzLggMmNNn/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/nLuBWR4edNa7XJLSW1ANLbB01q3emQLVcnd3g0qlnJlizPVvPD1rWXVEqIkLDavyEIYh01PYeDTi9pkCx4YkuVwpsdgbRUzc8ZbcqJuzoK85lKl-Qj7u8yzv1M6Gh5TKhtGe5zQYZd6HBFF-ARVNRStzm1q5qkY3f9mQGiwy4csBagJtEdDrZ-qn0WpbErBiO99_EwhWbbY4laWSjp3iH635BzkWdjf15Jk7lpDT1jQsLTp3SZsmoU4h-efzGnTI/hls/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Nickelodeon
-http://31.43.191.202:8008/sunshine/e3B7Zr7bTLgy7SRxiM5sONkP037kX8m9GOGaFz8fPjceBuRcQDntv2iblwA9CYBkWN8lBuu_TWeW0vI7ebD3s508cDgIMtocS2twMutAqa-2bzcfPpDeDOrZAdcd-fjVUhyIvpOD98Fm-NUSg05WTZQpean9V942hsjIQljYOAOc3F-_DffU5qFO-8MAim83dSqc7UizhRKEWlC7EBG4nFmODcFbRBqCE_cfoir8baiir7anNAnB1IBR07aCZso7/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/suTMdgPfJy_2e7Mhk9q_mbRb0xkkJdTl80apQQvkp_klHhqvitEXTMWYm-5De1VaKGXUQNwpl1pIvzw6SQYoHRZJGwwZLu2PRn3zfoFRTEtDA8YhbtYZc-l7Gxe-Fno7DHDN8OmyIPJnrE-Ehrc9Pw7lw0qWNBLBcv-No8taTpWyRtavGRqH_Zb05k0sc_yp-UU81FCND7Ovhjsf35XcrhX5GiDqMbN-V2CbExvuMW0qqO98qheqfKerc3GdPdJl/hls/index.m3u8
 #EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Da Vinci
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AkP1A23WXHEXQwK_-ssMitFpUVjIjqIZ4USmcaLOI104CgbTkQRK5d3IqGyU-P07ZQ_bHu3LDp0LFkpvQnUhYDUaciLd44bAS5PqHJSQDyG-wjpyChNGDceNGQQMr1G3MjdJowMa0HPWJMYr72nFS6f5UvZxwuqELvWwKoK79Vayhawcm_KvIM_Aoxv1ERNzc4IPYagNTMPVH09tb2lZ1vJP2OWtKMQ8Gdr_V_Scm37IyjcVwu0acKYwcJ1BTm0p/hls/index.m3u8
+http://117.55.202.236:8008/sunshine/uUTEP1x4d7hv6LYTOngMqpf_VEcDoRw9Y4oTJ2TXOTOnqULG472HwsfId9DnskzGzcTQHcz765mi-Mvaem97bjvwAul9c-ZE7icK9cU_boNd5Qnall2SxjLrZxLSDAIMhXxR7oamT8R0hUm30hzFUwvbXAC6bCmhBW6Fu1zvzdgcJ_tciSRkCFMrRYM0Q_81VDm0oewHcxnPU-VktU5PClIRr7hg4xeI1cAftgkSUWAy5Ultelx3dei5tAPhnXUv/hls/index.m3u8
 #EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Canlı Yayınlar | BigBull | Çocuk",Çocuk Smart
-http://185.244.37.56:8008/sunshine/QSSsx0TZ5ROSEjLYGzf5yAi177cGoRDGKsU6wN4e2ZGq6f7R8_PJpAq1L9sDAYLEbKlyv9sOLEOPuNIDXmTnG9HDW-39wC5zv8Cq3cCqPkkAYW_rlJJoUbCBVeMfvRqZBa_Ow9bYcc4eTiUO5j2lxjyw9_0dTFZpu7AVWLSaYtxtZjH6sHCR_mZ-TdmAGWGDvRc48rzZS31ZpOLore0vbk9-I5HjUj9rCNhR2S2ij6Rt0Ls3MjmlDU0tcGhWnToI/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/lQfwzLjdd-Z8jdzm-lnCY_5uvGReFGgtba5Nq287RR9juXSss7tSUzPuJBN-t5W3pjo7nokpkbj3PtP9H7xUBK4YvHrjSTzxbzpZ_ZnDXCmdF97XE3OrzgKoYeX88Ho3ywWBDmiVZpOyI9ACQi-kq82QCOQhtm13BiZsTcFWSZxuwW5wRqia2i9GQ4KPtNHU9puPwzAah1RK0l99w29WbJD33pZS1OXhdjaO3HbS7KAQA5BB5tY6ttmimmK08iYV/hls/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano Vs Athletic Bilbao" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",Rayo Vallecano Vs Athletic Bilbao
 https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7mOATUhEt0kIg9Cg5yAAXLCtOyHYtP5PvlVDXyKg4j9Ox_V6-H1j2zhpY73Gu
 #EXTINF:-1 tvg-id="" tvg-name="S Bratislava Vs Shakhtar" tvg-logo="" group-title="📡 Canlı Yayınlar | Beyaz TV | Canlı Maç",S Bratislava Vs Shakhtar
@@ -5744,317 +5736,3 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642316_&extensi
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extension=ts
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Canlı Yayınlar | WioSpor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
-# === 📺 DİZİLER ===
-#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory" tvg-logo="" group-title="Diziler | HD Cehennemi | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory
-https://www.hdfilmcehennemi.nl/dizi/wolves-up-close-with-bertie-gregory-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Bass X Machina (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/de-gaulle-liberte@2x.webp" group-title="Diziler | Arşiv | Animasyon | TR Dublaj",Bass X Machina (2026)
-https://www.hdfilmcehennemi.nl/dizi/bass-x-machina-2026/
-#EXTINF:-1 tvg-id="" tvg-name="II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-private-life@2x.webp" group-title="Diziler | Arşiv | Belgesel | TR Dublaj",II. Dünya Savaşı Düşman Hatlarının Arkasında (2026)
-https://www.hdfilmcehennemi.nl/dizi/world-war-ii-behind-enemy-lines-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Cupertino (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/one-last-order@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Cupertino (2026)
-https://www.hdfilmcehennemi.nl/dizi/cupertino-2026/
-#EXTINF:-1 tvg-id="" tvg-name="En Büyük Benim - The Greatest (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/anaesthesia@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",En Büyük Benim - The Greatest (2026)
-https://www.hdfilmcehennemi.nl/dizi/the-greatest-2026-6/
-#EXTINF:-1 tvg-id="" tvg-name="Gordon (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-voice-of-hind-rajab@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Gordon (2026)
-https://www.hdfilmcehennemi.nl/dizi/gordon-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur - Pride and Prejudice (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-time-for-drunken-horses@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Aşk ve Gurur - Pride and Prejudice (2026)
-https://www.hdfilmcehennemi.nl/dizi/pride-and-prejudice-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Anestezi - Znieczulenie (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/campus-drivers@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Anestezi - Znieczulenie (2026)
-https://www.hdfilmcehennemi.nl/dizi/anaesthesia-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Toos Van der Valk'ın Kaçırılması (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-slightest-touch@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Toos Van der Valk'ın Kaçırılması (2026)
-https://www.hdfilmcehennemi.nl/dizi/toos-the-van-der-valk-kidnapping-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Kampüs Şoförleri - Campus Drivers (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/possible-love@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",Kampüs Şoförleri - Campus Drivers (2026)
-https://www.hdfilmcehennemi.nl/dizi/campus-drivers-2026-3/
-#EXTINF:-1 tvg-id="" tvg-name="The Rainmaker (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="Diziler | Arşiv | Dram | TR Dublaj",The Rainmaker (2025)
-https://www.hdfilmcehennemi.nl/dizi/the-rainmaker-hdfc-2025-2/
-#EXTINF:-1 tvg-id="" tvg-name="Dokuzdan Altıya (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="Diziler | Arşiv | Komedi | TR Dublaj",Dokuzdan Altıya (2026)
-https://www.hdfilmcehennemi.nl/dizi/nine-to-six-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Işık ve Gölge - ChiaroScuro (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="Diziler | Arşiv | Komedi | TR Dublaj",Işık ve Gölge - ChiaroScuro (2026)
-https://www.hdfilmcehennemi.nl/dizi/chiaroscuro-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Patron Çıldırdı (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="Diziler | Arşiv | Komedi | TR Dublaj",Patron Çıldırdı (2026)
-https://www.hdfilmcehennemi.nl/dizi/the-good-boss-2026/
-#EXTINF:-1 tvg-id="" tvg-name="The Blue Road - Puleungil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/bob-trevino-likes-it@2x.webp" group-title="Diziler | Arşiv | Suç | TR Dublaj",The Blue Road - Puleungil (2026)
-https://www.hdfilmcehennemi.nl/dizi/the-blue-road-2026-1/
-# === 🎬 FİLMLER ===
-#EXTINF:-1 tvg-id="" tvg-name="Venom 2 : Let There Be Carnage" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Venom 2 : Let There Be Carnage
-https://www.hdfilmcehennemi.nl/venom-let-there-be-carnage-hdf-hdf6-19/
-#EXTINF:-1 tvg-id="" tvg-name="Thor: Love and Thunder" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Thor: Love and Thunder
-https://www.hdfilmcehennemi.nl/thor-love-and-thunder-hdf2-60222140/
-#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",28 Yıl Sonra: Kemik Tapınağı - 28 Years Later The Bone Temple
-https://www.hdfilmcehennemi.nl/28-years-later-the-bone-temple-8/
-#EXTINF:-1 tvg-id="" tvg-name="Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Mononoke The Movie Chapter Ⅲ - The Curse of the Serpent
-https://www.hdfilmcehennemi.nl/mononoke-the-movie-chapter-iii-the-curse-of-the-serpent-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Savaş Kupası - The Mosquito Bowl" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Savaş Kupası - The Mosquito Bowl
-https://www.hdfilmcehennemi.nl/the-mosquito-bowl-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Steps - Kardeş Kardeş" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Steps - Kardeş Kardeş
-https://www.hdfilmcehennemi.nl/steps-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Forge" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Forge
-https://www.hdfilmcehennemi.nl/forge-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Your Mother Your Mother Your Mother" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Your Mother Your Mother Your Mother
-https://www.hdfilmcehennemi.nl/your-mother-your-mother-your-mother-2026-2/
-#EXTINF:-1 tvg-id="" tvg-name="Geç Gelen Şöhret - Late Fame" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Geç Gelen Şöhret - Late Fame
-https://www.hdfilmcehennemi.nl/late-fame-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Dasher" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Dasher
-https://www.hdfilmcehennemi.nl/dasher-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Bir Banka Nasıl Soyulur - How to Rob a Bank" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Bir Banka Nasıl Soyulur - How to Rob a Bank
-https://www.hdfilmcehennemi.nl/how-to-rob-a-bank-2026-hdfc/
-#EXTINF:-1 tvg-id="" tvg-name="By Any Means" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",By Any Means
-https://www.hdfilmcehennemi.nl/by-any-means-2026-5/
-#EXTINF:-1 tvg-id="" tvg-name="Colony - Koloni" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Colony - Koloni
-https://www.hdfilmcehennemi.nl/colony-2026-17/
-#EXTINF:-1 tvg-id="" tvg-name="Sosyal Hesaplaşma - The Social Reckoning" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Sosyal Hesaplaşma - The Social Reckoning
-https://www.hdfilmcehennemi.nl/the-social-reckoning-2026/
-#EXTINF:-1 tvg-id="" tvg-name="İyi Avukat - The Good Lawyer" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",İyi Avukat - The Good Lawyer
-https://www.hdfilmcehennemi.nl/the-good-lawyer-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Shang-Chi ve 10 Yüzük Efsanesi" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Shang-Chi ve 10 Yüzük Efsanesi
-https://www.hdfilmcehennemi.nl/shang-chi-and-the-legend-of-the-ten-rings-hdf-hdf18-8539/
-#EXTINF:-1 tvg-id="" tvg-name="Way of the Warrior Kid" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Way of the Warrior Kid
-https://www.hdfilmcehennemi.nl/way-of-the-warrior-kid-2026/
-#EXTINF:-1 tvg-id="" tvg-name="In the Grey" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",In the Grey
-https://www.hdfilmcehennemi.nl/in-the-grey-2026-52/
-#EXTINF:-1 tvg-id="" tvg-name="LEGO Star Wars: The Mandalorian" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",LEGO Star Wars: The Mandalorian
-https://www.hdfilmcehennemi.nl/lego-star-wars-the-mandalorian-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Kızlar Kızları Sever - Girls Like Girls" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kızlar Kızları Sever - Girls Like Girls
-https://www.hdfilmcehennemi.nl/girls-like-girls/
-#EXTINF:-1 tvg-id="" tvg-name="Minyonlar ve Canavarlar - Minions & Monsters" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Minyonlar ve Canavarlar - Minions & Monsters
-https://www.hdfilmcehennemi.nl/minions-monsters/
-#EXTINF:-1 tvg-id="" tvg-name="Tad'ın Sihirli Lambası - Tad and The Magic Lamp" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Tad'ın Sihirli Lambası - Tad and The Magic Lamp
-https://www.hdfilmcehennemi.nl/tad-and-the-magic-lamp/
-#EXTINF:-1 tvg-id="" tvg-name="LifeHack" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",LifeHack
-https://www.hdfilmcehennemi.nl/lifehack-1/
-#EXTINF:-1 tvg-id="" tvg-name="Jackass Best and Last" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Jackass Best and Last
-https://www.hdfilmcehennemi.nl/jackass-best-and-last-2026-14/
-#EXTINF:-1 tvg-id="" tvg-name="Savaşın Eşiğinde - The Brink of War" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Savaşın Eşiğinde - The Brink of War
-https://www.hdfilmcehennemi.nl/the-brink-of-war-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Oak Caddesinin Sonu - The End of Oak Street" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Oak Caddesinin Sonu - The End of Oak Street
-https://www.hdfilmcehennemi.nl/the-end-of-oak-street-6/
-#EXTINF:-1 tvg-id="" tvg-name="Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Korunmasız Galiçya'da Cinayet - Unprotected Murder in Galicia
-https://www.hdfilmcehennemi.nl/unprotected-murder-in-galicia-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Notre Dameın Kamburu Parisin Ruhu - The Hunchback Soul of Paris
-https://www.hdfilmcehennemi.nl/the-hunchback-soul-of-paris-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Asla Teslim Olma - Never Surrender" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Asla Teslim Olma - Never Surrender
-https://www.hdfilmcehennemi.nl/never-surrender-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Şarkıcı Balina - The Last Whale Singer" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Şarkıcı Balina - The Last Whale Singer
-https://www.hdfilmcehennemi.nl/the-last-whale-singer-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Serseri- Urchin" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Serseri- Urchin
-https://www.hdfilmcehennemi.nl/urchin-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Stop! That! Train!" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Stop! That! Train!
-https://www.hdfilmcehennemi.nl/stop-that-train/
-#EXTINF:-1 tvg-id="" tvg-name="LEGO Disney Princess: Magical Mayhem" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",LEGO Disney Princess: Magical Mayhem
-https://www.hdfilmcehennemi.nl/lego-disney-princess-magical-mayhem-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Super Troopers 3" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Super Troopers 3
-https://www.hdfilmcehennemi.nl/super-troopers-3-hdf-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Çarpışma Anı - Collision Course" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Çarpışma Anı - Collision Course
-https://www.hdfilmcehennemi.nl/collision-course/
-#EXTINF:-1 tvg-id="" tvg-name="Kafir Gerbang Sukma" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kafir Gerbang Sukma
-https://www.hdfilmcehennemi.nl/kafir-gerbang-sukma-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Matchbox the Movie" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Matchbox the Movie
-https://www.hdfilmcehennemi.nl/matchbox-the-movie-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Amazonda Dehşet - Beware Boiuna" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Amazonda Dehşet - Beware Boiuna
-https://www.hdfilmcehennemi.nl/beware-boiuna-2026-11/
-#EXTINF:-1 tvg-id="" tvg-name="Oğlumuz - The Child" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Oğlumuz - The Child
-https://www.hdfilmcehennemi.nl/the-child-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Heartland" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Heartland
-https://www.hdfilmcehennemi.nl/heartland-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hot Wheels Hadi Yarışalım! T-Rex ile Mücadele - Hot Wheels Let's Race: Attack of the T-Rex
-https://www.hdfilmcehennemi.nl/hot-wheels-let-s-race-attack-of-the-t-rex-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Esas Plan - Masterplan" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Esas Plan - Masterplan
-https://www.hdfilmcehennemi.nl/masterplan-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Saldırı - Onslaught" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Saldırı - Onslaught
-https://www.hdfilmcehennemi.nl/onslaught-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Kusursuz Yalancılar - Perfect Liars" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kusursuz Yalancılar - Perfect Liars
-https://www.hdfilmcehennemi.nl/perfect-liars-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Son Yemek" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Son Yemek
-https://www.hdfilmcehennemi.nl/last-dinner-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Firavun Faresi - The Mongoose" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Firavun Faresi - The Mongoose
-https://www.hdfilmcehennemi.nl/the-mongoose-3/
-#EXTINF:-1 tvg-id="" tvg-name="Psycho Killer" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Psycho Killer
-https://www.hdfilmcehennemi.nl/psycho-killer-2026-2/
-#EXTINF:-1 tvg-id="" tvg-name="Barbie Fındıkkıran - Barbie in the Nutcracker" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Barbie Fındıkkıran - Barbie in the Nutcracker
-https://www.hdfilmcehennemi.nl/barbie-in-the-nutcracker-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange Çoklu Evren Çılgınlığında" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Doktor Strange Çoklu Evren Çılgınlığında
-https://www.hdfilmcehennemi.nl/doctor-strange-in-the-multiverse-of-madness-hdf4-75222118/
-#EXTINF:-1 tvg-id="" tvg-name="Predator Vahşi Topraklar" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Predator Vahşi Topraklar
-https://www.hdfilmcehennemi.nl/predator-badlands-22/
-#EXTINF:-1 tvg-id="" tvg-name="The Conjuring Last Rites" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Conjuring Last Rites
-https://www.hdfilmcehennemi.nl/the-conjuring-last-rites-31/
-#EXTINF:-1 tvg-id="" tvg-name="Haps Crime Doesnt Pay" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Haps Crime Doesnt Pay
-https://www.hdfilmcehennemi.nl/prison-2025-1/
-#EXTINF:-1 tvg-id="" tvg-name="Mr. K" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Mr. K
-https://www.hdfilmcehennemi.nl/mr-k-2025-film/
-#EXTINF:-1 tvg-id="" tvg-name="Appofeniacs" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Appofeniacs
-https://www.hdfilmcehennemi.nl/appofeniacs-2025/
-#EXTINF:-1 tvg-id="" tvg-name="A Final Exorcism" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",A Final Exorcism
-https://www.hdfilmcehennemi.nl/a-final-exorcism-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Proclivitas" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Proclivitas
-https://www.hdfilmcehennemi.nl/proclivitas-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Derailed" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Derailed
-https://www.hdfilmcehennemi.nl/derailed-2002/
-#EXTINF:-1 tvg-id="" tvg-name="Tenet" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Tenet
-https://www.hdfilmcehennemi.nl/tenet-hd-film-izle-hdf-hdf1-19/
-#EXTINF:-1 tvg-id="" tvg-name="Gülümse 2" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Gülümse 2
-https://www.hdfilmcehennemi.nl/smile-2-hdfc-93/
-#EXTINF:-1 tvg-id="" tvg-name="Kötü Deha - Bad Genius" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kötü Deha - Bad Genius
-https://www.hdfilmcehennemi.nl/bad-genius-2/
-#EXTINF:-1 tvg-id="" tvg-name="Yalnız Öl" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Yalnız Öl
-https://www.hdfilmcehennemi.nl/die-alone-1/
-#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh Diriliş" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Kötü Ruh Diriliş
-https://www.hdfilmcehennemi.nl/evil-dead-rise-6/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil Death Island" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Resident Evil Death Island
-https://www.hdfilmcehennemi.nl/resident-evil-death-island-2/
-#EXTINF:-1 tvg-id="" tvg-name="Exorcist İnançlı" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Exorcist İnançlı
-https://www.hdfilmcehennemi.nl/the-exorcist-believer/
-#EXTINF:-1 tvg-id="" tvg-name="Black Adam" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Black Adam
-https://www.hdfilmcehennemi.nl/black-adam-1711122/
-#EXTINF:-1 tvg-id="" tvg-name="The Batman" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Batman
-https://www.hdfilmcehennemi.nl/the-batman-izle-hdf1-20/
-#EXTINF:-1 tvg-id="" tvg-name="Eternals" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Eternals
-https://www.hdfilmcehennemi.nl/eternals-izle-hdf7-88/
-#EXTINF:-1 tvg-id="" tvg-name="Godzilla vs Kong" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Godzilla vs Kong
-https://www.hdfilmcehennemi.nl/godzilla-ve-kong-hd-film-izle-hdf2-hdf1-32/
-#EXTINF:-1 tvg-id="" tvg-name="Alien Romulus" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Alien Romulus
-https://www.hdfilmcehennemi.nl/alien-romulus-70/
-#EXTINF:-1 tvg-id="" tvg-name="Yenilmezler Son Oyun" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Yenilmezler Son Oyun
-https://www.hdfilmcehennemi.nl/5-yenilmezler-son-oyun-full-hd-film-izle-hdf-21/
-#EXTINF:-1 tvg-id="" tvg-name="The Gorge" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Gorge
-https://www.hdfilmcehennemi.nl/the-gorge-2/
-#EXTINF:-1 tvg-id="" tvg-name="Geliş" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Geliş
-https://www.hdfilmcehennemi.nl/1-gelis-film-izle-hdf-hdf-11/
-#EXTINF:-1 tvg-id="" tvg-name="Maşa ile Koca Ayıcıklar" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Maşa ile Koca Ayıcıklar
-https://www.hdfilmcehennemi.nl/masha-and-the-bears-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Saplantı - Obsession" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Saplantı - Obsession
-https://www.hdfilmcehennemi.nl/obsession-2026-hdfc-54/
-#EXTINF:-1 tvg-id="" tvg-name="Avatar 2" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Avatar 2
-https://www.hdfilmcehennemi.nl/avatar-2-izle-hdf-550/
-#EXTINF:-1 tvg-id="" tvg-name="Korku Seansı 3 : Katil Şeytan izle" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Korku Seansı 3 : Katil Şeytan izle
-https://www.hdfilmcehennemi.nl/korku-seansi-3-izle-hdf3-6/
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam: Eve Dönüş Yok" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Örümcek Adam: Eve Dönüş Yok
-https://www.hdfilmcehennemi.nl/spider-man-no-way-home-hdf13-10/
-#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Zombi Ekspresi
-https://www.hdfilmcehennemi.nl/ssddtraintobusonfilmini-1080p-hd-izle-hdf-hdf-8/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil: Welcome to Raccoon City" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Resident Evil: Welcome to Raccoon City
-https://www.hdfilmcehennemi.nl/resident-evil-welcome-to-raccoon-city-hdf14-7/
-#EXTINF:-1 tvg-id="" tvg-name="Fake Famous" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Fake Famous
-https://www.hdfilmcehennemi.nl/fake-famous-2021/
-#EXTINF:-1 tvg-id="" tvg-name="True: Tricky Treat Day" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",True: Tricky Treat Day
-https://www.hdfilmcehennemi.nl/true-tricky-treat-day-2019/
-#EXTINF:-1 tvg-id="" tvg-name="Cold Blood Legacy" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Cold Blood Legacy
-https://www.hdfilmcehennemi.nl/cold-blood-legacy-izle-hd-hdf-5/
-#EXTINF:-1 tvg-id="" tvg-name="Ufak Tefek Cinayetler" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Ufak Tefek Cinayetler
-https://www.hdfilmcehennemi.nl/ufak-tefek-cinayetler-izle-4/
-#EXTINF:-1 tvg-id="" tvg-name="The Matrix Resurrections" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Matrix Resurrections
-https://www.hdfilmcehennemi.nl/the-matrix-resurrections-hdf-16/
-#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 9" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hızlı ve Öfkeli 9
-https://www.hdfilmcehennemi.nl/hizli-ve-ofkeli-9-hd-film-izle-hdf-hdf6-8/
-#EXTINF:-1 tvg-id="" tvg-name="No Tears For The Dead" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",No Tears For The Dead
-https://www.hdfilmcehennemi.nl/pismanlik-film-izle-5/
-#EXTINF:-1 tvg-id="" tvg-name="Karaoğlan" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Karaoğlan
-https://www.hdfilmcehennemi.nl/black-boy-2013/
-#EXTINF:-1 tvg-id="" tvg-name="The Iceman" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",The Iceman
-https://www.hdfilmcehennemi.nl/hd-the-iceman-izle-6/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil Damnation" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Resident Evil Damnation
-https://www.hdfilmcehennemi.nl/hd-resident-evil-damnation-9/
-#EXTINF:-1 tvg-id="" tvg-name="Zombilerin Şafağı" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Zombilerin Şafağı
-https://www.hdfilmcehennemi.nl/hd-olulerin-safagi-izle-7/
-#EXTINF:-1 tvg-id="" tvg-name="Gizli Ajan Kulübü - The Secret Agent Club" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Gizli Ajan Kulübü - The Secret Agent Club
-https://www.hdfilmcehennemi.nl/the-secret-agent-club-1996/
-#EXTINF:-1 tvg-id="" tvg-name="Hayalet Köpek: Samurayın Yolu" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hayalet Köpek: Samurayın Yolu
-https://www.hdfilmcehennemi.nl/ghost-dog-the-way-of-the-samurai/
-#EXTINF:-1 tvg-id="" tvg-name="Katiller" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Katiller
-https://www.hdfilmcehennemi.nl/the-replacement-killers/
-#EXTINF:-1 tvg-id="" tvg-name="Hulkvs" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Hulkvs
-https://www.hdfilmcehennemi.nl/hulkvs-2009/
-#EXTINF:-1 tvg-id="" tvg-name="Çok Yakın ve Çok Özel" tvg-logo="" group-title="Filmler | HD Cehennemi | TR Dublaj",Çok Yakın ve Çok Özel
-https://www.hdfilmcehennemi.nl/up-close-personal/
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Örümcek Adam Yepyeni Bir Gün - Spider Man Brand New Day (2026)
-https://www.hdfilmcehennemi.nl/spider-man-brand-new-day-2/
-#EXTINF:-1 tvg-id="" tvg-name="Amansız - The Furious (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-odyssey@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Amansız - The Furious (2026)
-https://www.hdfilmcehennemi.nl/the-furious-2026-31/
-#EXTINF:-1 tvg-id="" tvg-name="Avengers Endgame Encore (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-rainmaker-hdfc@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Avengers Endgame Encore (2026)
-https://www.hdfilmcehennemi.nl/Avengers-Endgame-Encore/
-#EXTINF:-1 tvg-id="" tvg-name="Odyssey (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-death-of-robin-hood.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Odyssey (2026)
-https://www.hdfilmcehennemi.nl/the-odyssey-3/
-#EXTINF:-1 tvg-id="" tvg-name="Mayday (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/spider-man-brand-new-day@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Mayday (2026)
-https://www.hdfilmcehennemi.nl/mayday-hdf-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Köpek ve Yıldızlar - The Dog Stars (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/resident-evil-hdfc@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Köpek ve Yıldızlar - The Dog Stars (2026)
-https://www.hdfilmcehennemi.nl/the-dog-stars-4/
-#EXTINF:-1 tvg-id="" tvg-name="Double Trouble (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mikaela@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Double Trouble (2026)
-https://www.hdfilmcehennemi.nl/double-trouble-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Robin Hood’un Ölümü - The Death of Robin Hood (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/street-fighter-hdfc.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Robin Hood’un Ölümü - The Death of Robin Hood (2026)
-https://www.hdfilmcehennemi.nl/the-death-of-robin-hood-60/
-#EXTINF:-1 tvg-id="" tvg-name="Supergirl (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/disclosure-day@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Supergirl (2026)
-https://www.hdfilmcehennemi.nl/supergirl-2026-hdfc-10/
-#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Street Fighter (2026)
-https://www.hdfilmcehennemi.nl/street-fighter-hdfc/
-#EXTINF:-1 tvg-id="" tvg-name="Sihirli Torba - The Man with the Bag (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Sihirli Torba - The Man with the Bag (2026)
-https://www.hdfilmcehennemi.nl/the-man-with-the-bag-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Soğuk Soygun - Mikaela (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-life-apart@2x.webp" group-title="Filmler | Arşiv | Aksiyon | TR Dublaj",Soğuk Soygun - Mikaela (2025)
-https://www.hdfilmcehennemi.nl/mikaela-5/
-#EXTINF:-1 tvg-id="" tvg-name="Son Bir Sipariş - One Last Order (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/rob-lowe-the-outsider@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Son Bir Sipariş - One Last Order (2026)
-https://www.hdfilmcehennemi.nl/one-last-order-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/a-poet@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory (2026)
-https://www.hdfilmcehennemi.nl/wolves-up-close-with-bertie-gregory-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/toos-the-van-der-valk-kidnapping@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Rob Lowe Sıra Dışı Bir Kariyer - Rob Lowe: The Outsider (2026)
-https://www.hdfilmcehennemi.nl/rob-lowe-the-outsider-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Açık Arazi Kazanın Ardından - An Open Field (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/dona-lurdes-o-filme@2x.webp" group-title="Filmler | Arşiv | Belgesel | TR Dublaj",Açık Arazi Kazanın Ardından - An Open Field (2025)
-https://www.hdfilmcehennemi.nl/an-open-field-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Josephine (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-good-boss@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Josephine (2026)
-https://www.hdfilmcehennemi.nl/josephine-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Clika Şöhretin Bedeli (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/fresh-meat@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Clika Şöhretin Bedeli (2026)
-https://www.hdfilmcehennemi.nl/clika-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Olası Aşklar - Possible Love (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Olası Aşklar - Possible Love (2026)
-https://www.hdfilmcehennemi.nl/possible-love-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Tyson Fury (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/nine-to-six@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Tyson Fury (2026)
-https://www.hdfilmcehennemi.nl/tyson-fury-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Hind Rajabın Sesi - The Voice of Hind Rajab (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-blue-road@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Hind Rajabın Sesi - The Voice of Hind Rajab (2025)
-https://www.hdfilmcehennemi.nl/the-voiceof-hind-rajab-2025-3/
-#EXTINF:-1 tvg-id="" tvg-name="Günün Kurbanları - Victims of the Day (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-night-driver@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Günün Kurbanları - Victims of the Day (2025)
-https://www.hdfilmcehennemi.nl/victims-of-the-day/
-#EXTINF:-1 tvg-id="" tvg-name="Özel Hayat - A Private Life (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/clayface@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Özel Hayat - A Private Life (2025)
-https://www.hdfilmcehennemi.nl/a-private-life-24/
-#EXTINF:-1 tvg-id="" tvg-name="Ayrı Bir Hayat - La vita accanto (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/whalefall@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Ayrı Bir Hayat - La vita accanto (2024)
-https://www.hdfilmcehennemi.nl/the-life-apart-2024/
-#EXTINF:-1 tvg-id="" tvg-name="Bizim Dansımız (2001)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cut@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Bizim Dansımız (2001)
-https://www.hdfilmcehennemi.nl/save-the-last-dance/
-#EXTINF:-1 tvg-id="" tvg-name="Fanny ve Alexandre - Fanny and Alexander (1982)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="Filmler | Arşiv | Dram | TR Dublaj",Fanny ve Alexandre - Fanny and Alexander (1982)
-https://www.hdfilmcehennemi.nl/fanny-and-alexander-1982/
-#EXTINF:-1 tvg-id="" tvg-name="Vahşinin Kalbi - Heart of the Beast (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/heart-of-the-beast@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Vahşinin Kalbi - Heart of the Beast (2026)
-https://www.hdfilmcehennemi.nl/heart-of-the-beast/
-#EXTINF:-1 tvg-id="" tvg-name="The Further Mis-Adventures of Cliff Booth (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/louis-c-k-shameless@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",The Further Mis-Adventures of Cliff Booth (2026)
-https://www.hdfilmcehennemi.nl/the-further-mis-adventures-of-cliff-booth-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-dog-stars@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Ruhlar Bölgesi Aramızdalar - Insidious Out of the Further (2026)
-https://www.hdfilmcehennemi.nl/insidious-out-of-the-further-26/
-#EXTINF:-1 tvg-id="" tvg-name="Strung (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/secrets@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Strung (2026)
-https://www.hdfilmcehennemi.nl/strung-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/double-trouble-hdfc@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Clayface (2026)
-https://www.hdfilmcehennemi.nl/clayface-2026-1/
-#EXTINF:-1 tvg-id="" tvg-name="İfşa Günü - Disclosure Day (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/mayday-hdfc@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",İfşa Günü - Disclosure Day (2026)
-https://www.hdfilmcehennemi.nl/disclosure-day/
-#EXTINF:-1 tvg-id="" tvg-name="Sığınak (2016)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/in-a-holidaze@2x.webp" group-title="Filmler | Arşiv | Gerilim | TR Dublaj",Sığınak (2016)
-https://www.hdfilmcehennemi.nl/1-siginak-izle-hdf-hdf-5/
-#EXTINF:-1 tvg-id="" tvg-name="En Uzun Noel - In a Holidaze (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/strung@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",En Uzun Noel - In a Holidaze (2026)
-https://www.hdfilmcehennemi.nl/in-a-holidaze-2026/
-#EXTINF:-1 tvg-id="" tvg-name="The Gallerist (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-gallerist@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",The Gallerist (2026)
-https://www.hdfilmcehennemi.nl/the-gallerist-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/ghost-soldier@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Saftirik Greg'in Günlüğü Tam Bir Felaket! - Diary of a Wimpy Kid Christmas: The Getaway (2026)
-https://www.hdfilmcehennemi.nl/diary-of-a-wimpy-kid-christmas-the-getaway-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Bir Şair - A Poet (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/chiaroscuro@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Bir Şair - A Poet (2025)
-https://www.hdfilmcehennemi.nl/a-poet-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/cupertino@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Bob Trevinonun Favorisi - Bob Trevino Likes It (2025)
-https://www.hdfilmcehennemi.nl/bob-trevino-likes-it-2024-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Dona Lurdes: O Filme (2024)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/victims-of-the-day@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Dona Lurdes: O Filme (2024)
-https://www.hdfilmcehennemi.nl/dona-lurdes-o-filme-2024/
-#EXTINF:-1 tvg-id="" tvg-name="Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/beyond-rangoon@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",Scooby-Doo! Mekanik Köpek Tehlikesi - Scooby-Doo! Mecha Mutt Menace (2013)
-https://www.hdfilmcehennemi.nl/scooby-doo-mecha-mutt-menace-2013/
-#EXTINF:-1 tvg-id="" tvg-name="12. Gece - Twelfth Night (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/pride-and-prejudice-hdfc@2x.webp" group-title="Filmler | Arşiv | Komedi | TR Dublaj",12. Gece - Twelfth Night (1996)
-https://www.hdfilmcehennemi.nl/twelfth-night-1996/
-#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/evil-dead-burn.webp" group-title="Filmler | Arşiv | Korku | TR Dublaj",Kötü Ruh : Cehennem Ateşi - Evil Dead Burn (2026)
-https://www.hdfilmcehennemi.nl/evil-dead-burn-13/
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/the-furious@2x.webp" group-title="Filmler | Arşiv | Korku | TR Dublaj",Resident Evil (2026)
-https://www.hdfilmcehennemi.nl/resident-evil-2026-3/
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/twelfth-night@2x.webp" group-title="Filmler | Arşiv | Macera | TR Dublaj",Örümcek Adam ve Demir Adam: Yenilmezler Güçlerini Birleştiriyor! - Spidey and Iron Man: Avengers Team Up! (2025)
-https://www.hdfilmcehennemi.nl/spidey-and-iron-man-avengers-team-up-2025/
-#EXTINF:-1 tvg-id="" tvg-name="Secrets - Sırlar (2026)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/my-crazy-feminist-girlfriend@2x.webp" group-title="Filmler | Arşiv | Türler | TR Dublaj",Secrets - Sırlar (2026)
-https://www.hdfilmcehennemi.nl/secrets-2026/
-#EXTINF:-1 tvg-id="" tvg-name="Sırlar ve Yalanlar (1996)" tvg-logo="https://www.hdfilmcehennemi.nl/images/list/poster/josephine-hdfc@2x.webp" group-title="Filmler | Arşiv | Türler | TR Dublaj",Sırlar ve Yalanlar (1996)
-https://www.hdfilmcehennemi.nl/secrets-lies/
