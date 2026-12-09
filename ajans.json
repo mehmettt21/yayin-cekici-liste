@@ -1,6 +1,6 @@
 {
  "tur": "tam",
- "zaman": "2026-12-09T06:21:19Z",
+ "zaman": "2026-12-09T14:40:54Z",
  "sure_sn": 250,
  "ajanlar": [
   {
@@ -11,19 +11,19 @@
    "durum": "calisiyor",
    "sure_sn": 0,
    "detay": "ajanlar-göreve-çağrılıyor",
-   "baslangic": "2026-12-09T06:17:09Z",
-   "bitis": "2026-12-09T06:17:09Z"
+   "baslangic": "2026-12-09T14:36:43Z",
+   "bitis": "2026-12-09T14:36:43Z"
   },
   {
    "emoji": "🔍",
    "ad": "Keşif-Ajanı",
    "rol": "Kaynak-tarama-komutanı",
-   "gorev": "12-paralel-görev",
+   "gorev": "11-paralel-görev",
    "durum": "ok",
    "sure_sn": 250,
-   "detay": "beyaz:✓ hdf:✓ 92.5.19.59:✗ bigbullapp.com:✓ freedomx:✓ //digitaliptvx.com/izle:✓ //raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json:✓ tvvoo:✓ ntv:✓ vod:✓",
-   "baslangic": "2026-12-09T06:17:09Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "detay": "beyaz:✓ hdf:✓ 92.5.19.59:✗ bigbullapp.com:✓ freedomx:✓ //digitaliptvx.com/izle:✓ //raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json:✓ tvvoo:✓ ntv:✓",
+   "baslangic": "2026-12-09T14:36:43Z",
+   "bitis": "2026-12-09T14:40:53Z"
   },
   {
    "emoji": "📡",
@@ -31,10 +31,10 @@
    "rol": "ntv.cx-SPA-uzmanı",
    "gorev": "ntv-turu",
    "durum": "ok",
-   "sure_sn": 25,
+   "sure_sn": 22,
    "detay": "1293-kanal",
-   "baslangic": "2026-12-09T06:20:54Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "baslangic": "2026-12-09T14:40:31Z",
+   "bitis": "2026-12-09T14:40:53Z"
   },
   {
    "emoji": "🎥",
@@ -42,10 +42,10 @@
    "rol": "hdfilmcehennemi-film-uzmanı",
    "gorev": "film-turu",
    "durum": "ok",
-   "sure_sn": 54,
+   "sure_sn": 21,
    "detay": "0-film",
-   "baslangic": "2026-12-09T06:20:25Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "baslangic": "2026-12-09T14:40:32Z",
+   "bitis": "2026-12-09T14:40:53Z"
   },
   {
    "emoji": "🦋",
@@ -53,21 +53,21 @@
    "rol": "beyazelma-uzmanı",
    "gorev": "beyazelma-turu",
    "durum": "ok",
-   "sure_sn": 81,
+   "sure_sn": 117,
    "detay": "39-yayın",
-   "baslangic": "2026-12-09T06:19:58Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "baslangic": "2026-12-09T14:38:56Z",
+   "bitis": "2026-12-09T14:40:53Z"
   },
   {
    "emoji": "🎬",
    "ad": "VOD-Ajanı",
    "rol": "TMDB-film/dizi-kataloğu",
-   "gorev": "VOD-yenileme",
-   "durum": "ok",
+   "gorev": "3-saatlik-periyot",
+   "durum": "beklemede",
    "sure_sn": 0,
-   "detay": "katalog-tamam",
-   "baslangic": "2026-12-09T06:21:19Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "detay": "bu-turda-atlandı (mevcut-katalog)",
+   "baslangic": "2026-12-09T14:40:53Z",
+   "bitis": "2026-12-09T14:40:53Z"
   },
   {
    "emoji": "📥",
@@ -76,9 +76,9 @@
    "gorev": "UI-ekle/sil-istekleri",
    "durum": "ok",
    "sure_sn": 0,
-   "detay": "3924-kuyruk-dosyası-işlendi",
-   "baslangic": "2026-12-09T06:21:19Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "detay": "3802-kuyruk-dosyası-işlendi",
+   "baslangic": "2026-12-09T14:40:53Z",
+   "bitis": "2026-12-09T14:40:53Z"
   },
   {
    "emoji": "📦",
@@ -87,9 +87,9 @@
    "gorev": "ciktilar+get.php+VOD-append",
    "durum": "ok",
    "sure_sn": 250,
-   "detay": "TR=2676 TÜM=3632 yayınlandı",
-   "baslangic": "2026-12-09T06:17:09Z",
-   "bitis": "2026-12-09T06:21:19Z"
+   "detay": "TR=2637 TÜM=3592 yayınlandı",
+   "baslangic": "2026-12-09T14:36:44Z",
+   "bitis": "2026-12-09T14:40:54Z"
   }
  ]
 }
