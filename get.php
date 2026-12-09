@@ -134,8 +134,38 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1519237116.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL RAW" tvg-name="TRT BELGESEL RAW" tvg-logo="" group-title="📡 Belgesel",TRT BELGESEL RAW
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F836826697.m3u8
+#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Belgesel",Viasat Explore
+https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Belgesel",TLC
+https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
+#EXTINF:-1 tvg-id="Insight TV" tvg-name="Insight TV" tvg-logo="" group-title="📡 Belgesel",Insight TV
+https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Belgesel",Woman TV
 https://embedlp.becdn.net/womantv.m3u8
+#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Belgesel",BBC Earth
+http://185.156.74.195:8008/sunshine/2L0HVRyMHJRmeZVMqNX8b5Pk3ZjEtkH0IHOEy0wX4nBPy72cykXTOKIQejmVjyVgIutOsykRgwomY5qwaOGZqiYkTg2CW2locX7B7QK6VHVrhk6jhKTJtHfWUzT0YVZw_8sM1cv1zcHtJFf87E3zYYGjvd7Y-8-1DyOzQJ0DtG4jS3GUyXAx7NzZA8hUBxlXzbsAihT3bLiAMCcwBomWFVzh2DH8o5ukDyq2R9H5hqUvoEvJ6CwlyxsVal-Sauet/hls/index.m3u8
+#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Belgesel",Discovery Channel
+http://31.43.191.165:8008/sunshine/y4Qx2QRwbJytOXC6FzM4WVElqVLhSGRzeWxaBTMHjPFy_tVqvCNreOL0rBeXdDzTBFLLxrYY07_uqBcdMk91M8TT3lQojV241DUlOvM30DyIqWZ3RSDTDvo4alzAv6c3tzqBQ-AuehczzuuwqYE0GhsnINSp9YLxZq_jqlDMGEiK8h1I3zFSTbttJF2NdpRgoZV2P04SLmMZA7CLYQqFg-tdl2hobzwCW6GShW7Kv_w6T9bIzsUQkQPXIuM9YPbi/hls/index.m3u8
+#EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Belgesel",Discovery Science
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wGpqwL-i7MPJrDQqz9Cw9kMFd0uH0BC_q4U6H5zCgmsORWde9yK-MoHiD890LZ4iFH55igmrkkkdBLSTqa6Nhk70hZ4wPEHMWAv5noxzSvZh2kichyxZp-EvSpyJ0h9p-Rh4hHtYfRZfTwcW3DTWB3RfmlUoBIvfGLgSpK-FHORB3okIjVNA4-BRB86QheARXcDzwJ6m8UFah6Na5NbqiGTDBXZw-2JNGjFtl7323F0jkc2Z6lECJJiB349fOITF/hls/index.m3u8
+#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Belgesel",Animal Planet
+http://37.49.225.50:8008/sunshine/1h2LFxnzMkd8kZ551I0f87IsjID_zDU0T2DN2-7W5putzm2pHRTU5H1FyssHcewgL0riXZPg8jN-T5hheHfZnQ6ld8IupoC41CVrt9epJEJXUVtIaG45jGcCoizFnIV_p1mIMHdsAV-j5liv-hxhi3yguySgko5u6sOCRuFQq4el4Frjt20xzXLlYzuBmce2vOABFTWavcfvk5aVOHPnJnOQ1pL8p1cLptgbcWH8yoCIaAVyIna6N2K3Nk5GryCr/hls/index.m3u8
+#EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Belgesel",History Channel
+http://109.205.187.47:8008/sunshine/hjelPW7FOV0dfoi0iUTL3boNx2avXk3LNTFMl3rj-ExqbqHwTMWIC5sTG_A8DbExeJrKtVQQx1348hoOhzI1fVS0Wn7SNx6VSJdsCuSH8jOYjG7Kx__75Q1yZHbyXBn7jDJdjybo9xxsyyfj5OGMR1O4j_wI9wlhzFQS-wzPWQHFIrRsD3w9Dw8zSPHW34IOcTcR0dlJW2M6J_nYINRebRAHtbTgBkEy0q5n6n9u7KHGWUoTHFMpTKRnSLpNx23B/hls/index.m3u8
+#EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Belgesel",Viasat History
+http://185.244.37.56:8008/sunshine/UMOg4VG0jbZtgfJLiExcolzJTshQFLdeYc-iBvU-xN26Saib4dTWZsAs7_4UIiRW7FignwFk8erI_Ve8dGYMFun59ZIgFV-grLp4y5k3aB2KeY1RvY0aCDoIFhV_KA9He3rN5422GlZEVcbSnbHAKsjGyTSgB0uXR0OJ5NEXhOAeObugd6PVY_bb2YW9i5JX8SM07hSioc-1ix5yGgFymbYOFQ6uU9KubvKtP2iBc9rA9KWiOMzZPVhrcu2LG7Ox/hls/index.m3u8
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Belgesel",Love Nature
+http://31.43.191.140:8008/sunshine/c2h2YWwu888ZZhvRv6BYD91Keyr-jb4BJ3zN8i41lnTxoe9S3UUFcEt8hpfG6RYjo-W9pgYT3T1iZlk63PGMvkOWZfxo8zpO3zTgseL_Yv2He3jhx-72JeMtbC5KlhkhgEQzs8KUVSB2BLx3tpU4y5EZ2kx66wUN_tUIHCzKawXOrJNHTYsHp-iq8Zpy3j4QBASgZ4-JX6Y-ZoQCQJMZe9mgW15rD3TyrrtFClRBz-DIAs-u_rkRi58CHWfE4HFY/hls/index.m3u8
+#EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Belgesel",Yaban TV
+http://31.43.191.140:8008/sunshine/fA_2TON6a6WKmxS5eaquiFkzIvMAXFOtmR7aeQ_56oSTCsasZWSxCShb_vru4lhRWlzI9NwTg5B01rzK3PYGmK0ZXK7RZFxPZhBYrlJ08hlqGIOaQ3u_zT6AWlpqwC66gk_dpHO04Y0HkkuhqE2ZOuVMMIcu7XoU1Wl9MDurY2myxlgAm4OwvfzJpJ_Ngc1aCHeApcWAvoJnzeVjNIRfXDyh1xV-xkOoIuJVVNPSc5RnWGXLmM-_ud03zuTzSxzU/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Belgesel",beIN İz
+http://109.205.187.47:8008/sunshine/iMPcVSdZJj3k1yakQaj1u9XdvyXRqQYov2_DR-IrCOVWT4YqCD0l_rKCEfMDNMYEHPOQKxWF8oegyfwW5FJ5cUpHCSCHbWeLvag60gC0I7S6q0vhMSkP-8eoxo8ZiYIAp_-vTXZGQbpAZoxxgIU4AZs39WPER6KB8J0uGICj_LbNsPFMI_zlHlXGAvNGUFv_iFps0bDmG98IAp34C5coSoxMjKYVADuO3Cv23lfKl1R9JbBhF6eou7krFPueXJGm/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Belgesel",beIN Gurme
+http://37.49.225.50:8008/sunshine/P6QTHHt6-zEzNq_nmurIS2m_DMhbXHLv42WSnbAQGxiRT3xTRsfTwXke7Y8-maT5-zqbi3xfBif__e5rK9-8F3j1BMhm4KgdOlTkop6k1uoAobNot3UZOY5d43wVsoeI1vKpHXtb8jc4hCia2KgiVVnH_aVeYxag1_9NPvrc40-BXvAicS0ywvrtxtxLRg2WndUdLECSC4FDzILWoUozblOcoUf--jyByJM6WRkKKYeEoE5T-tN6s6RzU3ncIYu5/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Belgesel",Tarih TV
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/G0HybklYcSRdFI6jrvwJ0_6M95yprsuzW127VSx0F-mX8Jkth_rrfT6v3NRP5hQz5wfqhYw5kLCZO6-f8laGOE8LCfVOY9xwOVc0-QspN0ZLBqLA9lN176fYwBOT41izlVYYSdAeINGKdQjsk5wQN7iiEA2SKx9Mmi72FUi0Q21P4fbBzhSWXvgFTMZClddwnFLdou7MYxaoS2ikonIfhrxsHLb8t4kBo2xxv0GmIWDsAfo52fn6aAtuaRk5c3Tx/hls/index.m3u8
 #EXTINF:-1 tvg-id="24" tvg-name="24" tvg-logo="" group-title="📡 Diğer",24
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1702937932000000000000
 #EXTINF:-1 tvg-id="24 KITCHEN" tvg-name="24 KITCHEN" tvg-logo="" group-title="📡 Diğer",24 KITCHEN
@@ -1058,20 +1088,62 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F535260022.m3u8
 #EXTINF:-1 tvg-id="TARIH TV" tvg-name="TARIH TV" tvg-logo="" group-title="📡 Diğer",TARIH TV
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3856957052.m3u8
+#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Diğer",EXXEN TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD" tvg-logo="" group-title="📡 Diğer",TJK TV FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2322888064.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD" tvg-logo="" group-title="📡 Diğer",TJK TV FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3887658051.m3u8
+#EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Diğer",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web
+#EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Diğer",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="" group-title="📡 Diğer",TV5
+https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
+#EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" tvg-logo="" group-title="📡 Diğer",TV Den
+https://canli.tvden.com.tr/hls/live.m3u8
+#EXTINF:-1 tvg-id="İlke TV" tvg-name="İlke TV" tvg-logo="" group-title="📡 Diğer",İlke TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Diğer",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Diğer",Sercem TV
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" tvg-logo="" group-title="📡 Diğer",YOL TV
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="4U TV" tvg-name="4U TV" tvg-logo="" group-title="📡 Diğer",4U TV
+https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TYT Türk" tvg-name="TYT Türk" tvg-logo="" group-title="📡 Diğer",TYT Türk
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
+#EXTINF:-1 tvg-id="Kanal Avrupa" tvg-name="Kanal Avrupa" tvg-logo="" group-title="📡 Diğer",Kanal Avrupa
+http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
+#EXTINF:-1 tvg-id="Aksu TV" tvg-name="Aksu TV" tvg-logo="" group-title="📡 Diğer",Aksu TV
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Diğer",Altas TV
+http://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Diğer",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Diğer",Aras TV
+http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Benguturk TV" tvg-name="Benguturk TV" tvg-logo="" group-title="📡 Diğer",Benguturk TV
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Diğer",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-id="Cay TV (1080i)" tvg-name="Cay TV (1080i)" tvg-logo="" group-title="📡 Diğer",Cay TV (1080i)
+http://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" tvg-logo="" group-title="📡 Diğer",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Diğer",Deniz Postasi TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 tvg-id="Elsharq TV" tvg-name="Elsharq TV" tvg-logo="" group-title="📡 Diğer",Elsharq TV
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ERTV" tvg-name="ERTV" tvg-logo="" group-title="📡 Diğer",ERTV
+https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
+#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Diğer",KRT
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Diğer",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Diğer",PowerTurk TV
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="24 HABER HD+ SD" tvg-name="24 HABER HD+ SD" tvg-logo="" group-title="📡 Haber",24 HABER HD+ SD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3828793616000000000000
 #EXTINF:-1 tvg-id="4K TR: A HABER HD" tvg-name="4K TR: A HABER HD" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD
@@ -1312,12 +1384,64 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3382394739.m3u8
 #EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Haber",TRABZON HABER 61 TV HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
+#EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Haber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Haber",NTV
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 tvg-id="CNN Turk" tvg-name="CNN Turk" tvg-logo="" group-title="📡 Haber",CNN Turk
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Haber",Habertürk TV
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Haber",A Haber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Haber",Haber Global
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+#EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Haber",Halk TV
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Haber",Bloomberg HT
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
+#EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Haber",24 TV
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Haber",TVNET
+https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="Flash Haber" tvg-name="Flash Haber" tvg-logo="" group-title="📡 Haber",Flash Haber
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ekoturk" tvg-name="Ekoturk" tvg-logo="" group-title="📡 Haber",Ekoturk
 https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Haber",TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+#EXTINF:-1 tvg-id="Lider Haber TV" tvg-name="Lider Haber TV" tvg-logo="" group-title="📡 Haber",Lider Haber TV
+http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
+#EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Haber",A Para
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
+#EXTINF:-1 tvg-id="Almahriah TV" tvg-name="Almahriah TV" tvg-logo="" group-title="📡 Haber",Almahriah TV
+https://starmenajo.com/hls/almahriah/index.m3u8
+#EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Haber",AS TV
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+#EXTINF:-1 tvg-id="DHA" tvg-name="DHA" tvg-logo="" group-title="📡 Haber",DHA
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1 tvg-id="Finans Turk TV" tvg-name="Finans Turk TV" tvg-logo="" group-title="📡 Haber",Finans Turk TV
+https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+#EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" tvg-logo="" group-title="📡 Haber",Guneydogu TV
+http://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" tvg-logo="" group-title="📡 Haber",Haber61 TV
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
+#EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" tvg-logo="" group-title="📡 Haber",Life TV
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mekameleen TV" tvg-name="Mekameleen TV" tvg-logo="" group-title="📡 Haber",Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="OlayTurk TV" tvg-name="OlayTurk TV" tvg-logo="" group-title="📡 Haber",OlayTurk TV
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Haber",TurkHaber TV
+http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Haber",Kanal B
+https://tv.kanalb.tr/hls/kanalb/index.m3u8
+#EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Haber",Tele 1
+http://37.49.229.166:8008/sunshine/oxZiLqnn7ZOczhtXzWZ_esO12BLIJOq6ohJrUXw6pwvTU3Ni9F5lnx5Ntbg80DkTS7fFYsCHjWeeFoKEktt_kPjspqYhlGNBSNU98COzBW2vtLvwKF0_gXgiVCdgH97pqWXUMwZXtf2gHapnbOqr8nc9HrIZrOSfj1mcnXVBuVaoNTR4mfqVO8bKbJQQDDKGyxpZdI7EdfFpZQH8Ix2bxKsKnrENZcbmwVYVEfScVPhuEwh5SH7BdXKnAPMg9OGU/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: DREAM T RK" tvg-name="4K TR: DREAM T RK" tvg-logo="" group-title="📡 Müzik",4K TR: DREAM T RK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4266683025000000000000
 #EXTINF:-1 tvg-id="4K TR: NUMBER1 TURK HD" tvg-name="4K TR: NUMBER1 TURK HD" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TURK HD
@@ -1380,16 +1504,38 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3440401226000000000000
 #EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Müzik",Kral Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Müzik",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Müzik",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" tvg-logo="" group-title="📡 Müzik",Dream Turk
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Müzik",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Müzik",Number 1 Türk
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" tvg-logo="" group-title="📡 Müzik",Med Muzik
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Müzik",Number 1 Ask
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="" group-title="📡 Müzik",Number 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Müzik",Number 1 Dance
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Power Dance" tvg-name="Power Dance" tvg-logo="" group-title="📡 Müzik",Power Dance
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Power Love" tvg-name="Power Love" tvg-logo="" group-title="📡 Müzik",Power Love
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" tvg-logo="" group-title="📡 Müzik",PowerTurk Akustik
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" tvg-logo="" group-title="📡 Müzik",PowerTurk Slow
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" tvg-logo="" group-title="📡 Müzik",PowerTurk Taptaze
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Müzik",Trace Urban
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Müzik",MTV Live
+http://117.55.202.236:8008/sunshine/d2Cx-hKkuqBarsgF53iCO_CD6ke0vPmp8PDzuefr5M_JGayk5amax0nS_v9qfm95fz8e3GWihwFBZpfsMOrCP62QCzyghds8nqwFwbAWmF7JFbrfUDIE9qacwZW35wuHg8f4J29m7dJDN8vhAbR7eFw5b0Q4wlPDNTdQZBkQBlz_fJbj6K4sbOPeUqY-YYmmhXPxcYQKe-32u-NCPBqYcWI3JQkafEXV-JW2vaIMa9p26-W76zcgk6eQKev9IGTP/hls/index.m3u8
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION" tvg-name="BEIN MOVIES ACTION" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3041245607000000000000
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION 2" tvg-name="BEIN MOVIES ACTION 2" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2
@@ -2122,6 +2268,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3526620942.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 3
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2058700447.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 5
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 UHD" tvg-name="TABII SPOR 1 UHD" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 UHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3107708522.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 2 UHD" tvg-name="TABII SPOR 2 UHD" tvg-logo="" group-title="📡 Spor",TABII SPOR 2 UHD
@@ -2136,14 +2284,10 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3814925371.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1 FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1208369995.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 1 HD" tvg-name="EXXEN SPOR 1 HD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1204200801.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 SD" tvg-name="EXXEN SPOR 1 SD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1 SD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2024568982.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2 HD" tvg-name="EXXEN SPOR 2 HD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 2 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3377046146.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 4
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2162609211.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 5
@@ -2164,6 +2308,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1159899920.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 2 FHD" tvg-name="TIVIBU SPOR 2 FHD" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2502606333.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4151534486.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1465680660.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 3 HD" tvg-name="TIVIBU SPOR 3 HD" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 3 HD
@@ -2196,8 +2342,60 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Spor",TRT Spor Yildiz
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Spor",A Spor
+https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
+#EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Spor",HT Spor
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Spor",FB TV
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Spor",Ekol Sports
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
+#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Spor",TJK TV
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Spor",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="Türkmen Spor" tvg-name="Türkmen Spor" tvg-logo="" group-title="📡 Spor",Türkmen Spor
 http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
+#EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Spor",Trace Sport Stars
+https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Spor",S Sport 1
+http://117.55.202.231:8008/sunshine/R3lP5kl1FFx3OWBw6XrP9ARK0uWaATxXag59s3Zgyxx8ke9SQXexqXzuvRBdh43yQoHQaMbT9lsADq-hU4F03LJrje2XqvHKwPkzn6Kh19hHjlwEQzRHanDIOHPEor9aITjaOF-MwK1TdHlKFT-g9P-HhmMU73RTIMqBqqQI4hJZVnLVCKeBLK3TMLMeFsm7fSRfJmNjJt4SSj9Z3nCiG4ocM9x5cK7a5Vvf4Fy4L9Zh9k2myPCttEovdMqfaT-r/hls/index.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Spor",S Sport 2
+http://109.205.187.47:8008/sunshine/f1TGSW4JES2afI8EpJTAr_2g_khDei4v0iRIOeTN5grgd4ojp6ufWjCGqTJNHB57gLHq0RCZuwX124NpijEC_T-3DkqqeilRxwql5LnXIFWBdC0LJPNzuQjnWB_rWu2K4PnWfHxp9OGjDS69_kt_Zz0cOOA2VZLo0JNVE_aquctFIfBh1rECmfpv6JJJU1VaSIsA9OTW9p69Dea_wPkhNb7rUQVYKxYwuTMmgYXgME1YERniafKF_wzHvusBmqMs/hls/index.m3u8
+#EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Spor",İdman TV
+http://31.43.191.154:8008/sunshine/OmjyJQta-67ou1IEDXQjXNQ5aUoEGGEYsblE_wSnBS6Yl22V_Qh24cVpw_gx01F6PNtMzN4xaGaBE13hJFlg_u8m_dXNqhmzpM2_l1ffmmLGhAoi2uNRL7yHrtz5--PCAGkQOeIGmGcEt0kfHU1R62--TSg8e0ryUZMRogfpgc8L1FaVuA_jxwbbT_AauiN-KyBs7vmVlBYXzuVT4gcjtLdpXC-12PU4mFPdhE42Lm9Z9EL8u_DSdfNd4Xa0L_7K/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Spor",beIN Sports 1
+http://37.49.229.166:8008/sunshine/cTCICPx-j4uolNaStV9j9YfWLV6YoID7KYKZnwq7VVC95iH726UGa_1VAOQeG2ZWg384jbJqUpWReWhnBnTxUWnmPOmU8CWTMl5SBnJZUWnKrqRgV3_vyz_YPs4c03qEqDOpYTAv_Y9xiQfv2C4YjTIQd7kBHdszWootUan00TGqaf4RpOnSC32jTi5NJNCxHmYLYWpnzsIL6CK_AymQ4CxbWRivrUGFXhGuDgJ4jLzTmxMe8U-6KuN1-NxA6AAA/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Spor",beIN Sports 2
+http://31.43.191.140:8008/sunshine/E_FRNyqzTHLfH6JdjJALsofU_NNZMYwOZszzjoYfGxvfdwqD4GXD7v-CViU09Z1L-ea4fRH915eQEIyrbk66D22awxJsiaDE4tsnniRXDidrh1_9-cE6ByO0b-ORbsJA7xWA033Sp7dvJVuJsi_Gbe4gKta6m_iNGTQbgrw978A5NQCEASeWWW6j9F7ZxlmNN10HsKDIxhvVDcbPOfTXi_VODcLmeYSm72KNobpI77K9fUkBDIjpctluAwmmleBx/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Spor",beIN Sports 3
+http://31.43.191.140:8008/sunshine/gK2DF5bbvwIemRwAtX2A4b1PGr8jTTj4mjOZlTIM1X4zjsGEMov71mdD7Z10oBaHESSyZEhRAQf83DpngqNLoU3Liph3DwBVFZnckIxHuhhZxAgwCUnGyWXT2tBR8hvi3zI5P66Qpb39bYCiQ5EYS-MtnTaLtdYmhJYmAD1r9EijDuhUifCrxZQmyU8h8xN-e55W1EMdTtjMGH0dQIOeXtvBp61v55bDXDimLh8nOzfc1NlI-vHz3qH3zScPA6dj/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Spor",beIN Sports 4
+http://185.244.37.56:8008/sunshine/ONuarufYcQk3G4vRir-Y5QWDfdF7nFD9Xpzj10bosisp1LWDFxjyibJPSLK9DrOxjttwdXj5P7QRe64AGexgiWNOvsDwo_XWAvuNs5rnlC4NDc964eAop0m4lC1RKGYwbiWRnWUM-x_Tu3dhOU6gqzfDvi6HzLAyHjCurcWu20q2RFGrvMiKAK2vLilPT9x2x8dRHs5PcjmVSb4KGrmERaDKT_XFllWMrXDdcR-k4ITcd1JZYYb9SKEsLtJ9lvEh/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Spor",beIN Sports 5
+http://185.244.37.56:8008/sunshine/HSXqsRXhMJiysebUVjgZkggV4yJnOYIGL5scF5EemoAXiHnE6GXoNrCriqVXOaHBtYi8IDFewdE4hL92TMb9fnzhfW3RAvbtSz5TT-ZaXKLAXWrQTQsMvBMDODK_DR6ukxahHEMphp6DMOHLDhz1-t7JzsMEAw5yc3RdsSS9q7smaqPmAz7WDOhpxDbtG5IqxWBTZAk9zGGDC5g05VnHM5itQGuVjfN3YUvQlWQ99DcO1VFjKiftyZMGCyHKV3AS/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Spor",beIN Sports Max 1
+http://37.49.225.50:8008/sunshine/BSn1DDOCKj95qLGDPwxy-1ibjMOGNpFZkRCD4SIjAmnhDSbJQ-KFXLKQHQKVKrIY3mBOZdUsvYHXHLL6SSF8Xu6MFCWjBQ1yL2QOZ9sBJ3dgMD0dEg-MmGlrQN3VtR0gJ3PPrEkQ_C1phhSNTB9aMoIRqSt7mxQlnhBXWh6WGBWy2vgH07Xnc7wMm4FVJLGqVNmEav-t9KuQYLvRLD1QvSosfX1m-b4Lt_olJdys2hOCXbKepsMAizScovzf6HOo/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Spor",beIN Sports Max 2
+http://109.205.187.47:8008/sunshine/Jk_reD9NLt9eXmOoEh7N3BkqY9bDSV-AMOHW1oEvtiYHBpi-o38G5uMXiuCX7zXDwYJ1XbdKKeyqs-PnMzfRVu9XtJOqvr9R-rTgBJIIqopTpFuHv0Qfqr2WkkyhzOumHJvg-yhN_2jMhmWl8qg6dMLJrtEG-R9OmKp5sxrzg7zIFNlwKuFX1vEon3BIMo1PEwne169_k473cu000iSZZ7EMaBm8pV1NeGSOEg2WWDkT57lUmFdLugSz7r6me1A7/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Spor",Tivibu Spor 1
+http://31.43.191.68:8008/sunshine/440jLuyyweAODvYttdXYfwLvIdY8ByNM3RdolUY3SxQtUn2DRZpSs9zfopurrnbAuJ1TC5e_CJxB_O_CCvd2o-jeZ8zPZuKNvtr9YfRTWSZvUwWIhgEI0F6Yxhs4NT-C_JeDMRTjNtBRZyqz-jBMdhn_rR4GsV0qVYW-wfWkNPieniZnfdAlS4Q1DNi0lTEDtEjM7MtjcmOexVMqrrJJrZ3h752zXUS0Opzg8LI2J_uWyMfjt6q3jroxHsaWLSg7/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Spor",Tivibu Spor 2
+http://185.156.74.195:8008/sunshine/D3hj7lAb7eZvKn1tdObHsC975MpOZ3n1POTeXF3QnfM4aQtyGJF8_ezMOmOaVrv55ce2cRTNBgNSUN2MFlASV6gNgaj_Vof4fAsbArfBQR9Mxe7gGqgoNizCRIbvgMH17UNDYdcOd8ddCFTW__DlTzNF9ibhQnnhob6oIkEap3O3sdlhNF_0QRHr9sg282AstPoOdAZ5D11OqVrbmsjUKxXPaoPbbyve1ow3iLmskGPaxI5dmrMMvPfbs8cEwTm3/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Spor",Tivibu Spor 3
+http://37.49.229.166:8008/sunshine/oEZA2WMpTPaAcYJ5bCn1s_R_H3wUqJdWADHVLnTjEspGkVy0kOHZWhIvHJ0Qjfgydx6g5oM5v-kjGagloS0Cj7Sk7hLRKgdWUf_TWeh5CPoWRi5YoUBWYUZiz-kWmHwHsySmXLn5HHaDwibEAQTBOXmb7HcraTpPa4Gw5RYStPAVzrT2JIQ0yrX8NTEZcwk7ZPfAYRjH-zlFLwNZpry5hfkhbULZl_k8c5npD9GvkqCkjwFGd-fx6d9QqUYkYXRK/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Spor",Tabii Spor
+http://31.43.191.154:8008/sunshine/5SfaYTkSS5VqSeEKEl_nHbFLk5zz-9-Hd3feh6Xe7QyaFBwB8yhWao-DqEm9BOOPOQ8r5pjAPkS_FjYMwx6VEl6CvhO3btROD1e2JwEPqKFeg2lmEYuBHy8gaX2naMM3ZDRPLFY1pupzIT23KNZzhjSY8kfyjXLoCdPeQQADEcklDC01-kiliuJzJJ4o__3BbBJBaxMDDT4vlJrQxjgwnSiJ3eR-18AGiEC0vB4gV4Y0VqzivKzOAaI8UKXy9wvW/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Spor",Tabii Spor 1
+http://185.156.74.190:8008/sunshine/UoK7CxFsrIcYpR0bxKE9aP1U-_y6Ah_TJYUyoCJ9jOyCr00LaIdt_muk8RhSj12r5TUF8b5nGJJ8Aj7bRKelipIxhJtLs62KUi0m2b5ztS49sCzoF0RkHkIPxPdPQho-1UjDj3RjZCVcXR84wbfmhaCeNqEVlyv1XVg-4x5k86V9NMGJfMm2x7gILZpKyR0Vud2bN4gOVgmubkrw_GHiYZgGa7ICcNNQ2XBdMQdJJje_ZiKgovUuOGtZf-DjoWOY/hls/index.m3u8
+#EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Spor",Spor Smart 1
+http://31.43.191.168:8008/sunshine/QvQBP0vW8rtZsiKOGod24UgbcmJSmycfBm8MTMMXJuqK9ZG35o-br4C7PqYqyvHgnX62wLVU-1cOXPIZtnZIVLvlSRUKE-zlECoTRFEgUOe2QERPqnya14fnVW0CY8FtPcd0Cl6HFaKC5XvOaGR9MLUo7huhb-hwxSLUZ2yujAYPm5Tb73eHvmlYuKxliCWbER7sNE1ixQbziFai6BCodYpPMWTCciyH3pWZXTcPmxOY_xu0IsPHB2c8KroxRAV4/hls/index.m3u8
+#EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Spor",Spor Smart 2
+http://117.55.202.231:8008/sunshine/P8hmHq0yXrJayjph98fJR20G2bhHU3ojmlgF-flGrNSqaK2lVnA5aGMPJwmIFjzj4hUl4rlA8Y4dsBshWVaxhf8rWCwO1MNb70GOZU_wLJ9vXmVkg6zcIka7yTT2B7nd3_0x3i7BywbpRaXqJLsZYBQwH7ajqNYTfif5CbRmGqgCrVEGlyS8gDPVsj8X2rfBQA54i2-pkid5GWpZ7nXco62eW-U4tlWb6cqp704lcQMHwpwNrY4h2e5ENuOIaGxh/hls/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Spor",Eurosport 1
+http://109.205.187.150:8008/sunshine/hwARAvFB-r2U7JRoFCzUz_aN7FjloOpIoIgot1eUXXM1kPqyBL4wlbUe6-rHyLFmxV0ntN2Te6U_qxhyY-H6zS_JVWdWv9vt-xsxVrYnePmqLYh3xiC53zUNTfDXDNf8Z59S885O0mlSQhpx-8HDLOlCoOBmRabl-gmUHuSVBcmbhr6jSzlVrnDu-UYxuzdbj9Znqjcqtw5FCNI5LsJaD7s4TqD5wgNiiTZU1leriXvGpUU8CRltAywAeURyXxZT/hls/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Spor",Eurosport 2
+http://185.156.74.190:8008/sunshine/jvl2dJjw9zZo5085x-xxITE7YEYrdXDEC1xCfS6SpjU4hfzl9HexAyPgRafpRt13djHYwOzOXWQFM4xDkfijgWKDTMLWfiglFdgpstSa0dm6bhB-TPFqRajf3TwSRHmGHkcGb_MjQUqB9bZK6DwuZVWr8NHSTJ3fM7j-lZPtqlqA4VcPRgEBOUJWZu08u5EZG4Zmop3zyHmZ3ojBY9B4tCKBf__t1YvNs3Ph4Do8Rf1w0n6-wdI54fG_QiQR0hcA/hls/index.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivekral.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 2
@@ -4592,26 +4790,26 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642316_&extensi
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extension=ts
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Spor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
-#EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano Vs Athletic Bilbao" tvg-logo="" group-title="📡 Spor",Rayo Vallecano Vs Athletic Bilbao
-https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7mOATUhEt0kIg9Cg5yAAXLCtOyHYtP5PvlVDXyKg4j9Ox_V6-H1j2zhpY73Gu
-#EXTINF:-1 tvg-id="" tvg-name="Lask Vs Fenerbahce" tvg-logo="" group-title="📡 Spor",Lask Vs Fenerbahce
-https://beyazelma78.com/api/embed?u=jgBLeW1nmSCDd7z20RzIvaXeQa0QOA83JA4iJH0zRNTqHxDF_jeGYmX1lKZrfySyXgQgZKOniuSHyjNij29JegNB7Q6k740xQrUsufU
 #EXTINF:-1 tvg-id="" tvg-name="Arsenal Vs Real Madrid" tvg-logo="" group-title="📡 Spor",Arsenal Vs Real Madrid
 https://beyazelma78.com/api/embed?u=-f0-FM3AgrV1993FRvep_PrZu4x_304rhPA3WPl4no7OyEXtFL9dMmq8ZCUbfPWVSAMEn4VtZyLEa8Y-gbJLvlIwtQYjdBnyobN7
 #EXTINF:-1 tvg-id="" tvg-name="Liverpool Vs Porto" tvg-logo="" group-title="📡 Spor",Liverpool Vs Porto
 https://beyazelma78.com/api/embed?u=-mNONECaWRVwSuNsIQz4KX4VWam7ZpwiPnQuhYcAB2oc5MDDA3hKag1SIMUmbUdeQ8IRgZyLSIn4uXfm8Knu03VX2ins90mP1iYr08Y
-#EXTINF:-1 tvg-id="" tvg-name="B Dortmund Vs Inter" tvg-logo="" group-title="📡 Spor",B Dortmund Vs Inter
-https://beyazelma78.com/api/embed?u=DLLTHcYPSrhkkjqR1UkhSbArxTH7pC4-IYJc93Lf87DWLzSgKyvhZ3HPoMecwIVDiyPs6hzEFTRh8X85naMcJkf8xcAeQOiB5QPyzHwhTxGJs0p-_A
-#EXTINF:-1 tvg-id="" tvg-name="Psv Vs Atl Madrid" tvg-logo="" group-title="📡 Spor",Psv Vs Atl Madrid
-https://beyazelma78.com/api/embed?u=f9kTCxbyyVQajPd5rKaDJ2IG92l5LtaeuLZJZ5_pNyB24y3kqUFvCQ7umIXnt1CeaTSwj3kiENfAlTT-gG5W-EsjcNvvLOtBzNdsEpQ
 #EXTINF:-1 tvg-id="" tvg-name="Stuttgart Vs Lille" tvg-logo="" group-title="📡 Spor",Stuttgart Vs Lille
 https://beyazelma78.com/api/embed?u=ni_TRiBO4DoK-1IyL-tojJq6mQT9pxq9p7-9Hw3mkl9Yr3JL4tYtq65Rse1-ZODPONx-Xw6mKmUSn4pNVIjn0FeBwfzsNmD8NcThBjXtqr_EzdrScg
-#EXTINF:-1 tvg-id="" tvg-name="Lens Vs Bodoglimt" tvg-logo="" group-title="📡 Spor",Lens Vs Bodoglimt
-https://beyazelma78.com/api/embed?u=RdTqPwNKBOV65UzgThnYjszyByByGF6IGiZdzN3VmQP0WQuNW7MHdxAU5vTr-CEhfh9rB1HgTxTIxyzRkPsr9AzXufk3CgWlQw52dNE
-#EXTINF:-1 tvg-id="" tvg-name="Castellon Vs Eibar" tvg-logo="" group-title="📡 Spor",Castellon Vs Eibar
-https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBwWG071urQhQc_pGCSJR7fF8wY_FigP27nVE1J6IYylMuRZ3Uqlr8Gmmml8w
+#EXTINF:-1 tvg-id="" tvg-name="Roma Vs Sporting Lisbon" tvg-logo="" group-title="📡 Spor",Roma Vs Sporting Lisbon
+https://beyazelma78.com/api/embed?u=f9kTCxbyyVQajPd5rKaDJ2IG92l5LtaeuLZJZ5_pNyB24y3kqUFvCQ7umIXnt1CeaTSwj3kiENfAlTT-gG5W-EsjcNvvLOtBzNdsEpQ
+#EXTINF:-1 tvg-id="" tvg-name="Aek Vs Galatasaray" tvg-logo="" group-title="📡 Spor",Aek Vs Galatasaray
+https://beyazelma78.com/api/embed?u=jgBLeW1nmSCDd7z20RzIvaXeQa0QOA83JA4iJH0zRNTqHxDF_jeGYmX1lKZrfySyXgQgZKOniuSHyjNij29JegNB7Q6k740xQrUsufU
+#EXTINF:-1 tvg-id="" tvg-name="Southampton Vs Burnley" tvg-logo="" group-title="📡 Spor",Southampton Vs Burnley
+https://beyazelma78.com/api/embed?u=sUIkJjtf81lj2vujMElFOhKNF85JNkz5dOeZxVe3qUk7mOATUhEt0kIg9Cg5yAAXLCtOyHYtP5PvlVDXyKg4j9Ox_V6-H1j2zhpY73Gu
 #EXTINF:-1 tvg-id="" tvg-name="Umraniyespor Vs Boluspor" tvg-logo="" group-title="📡 Spor",Umraniyespor Vs Boluspor
 https://beyazelma78.com/api/embed?u=L_deNmN0Q6jNzc_lVJl4reBNpKsAV5CkBBf5pb3Gzg_0eRJrsN3wFNUvjBuqQpLDZbl51CjhV4ciy1AtzSeYtyaqlumLie9uLDYHCutYC-g
+#EXTINF:-1 tvg-id="" tvg-name="B Dortmund Vs Inter" tvg-logo="" group-title="📡 Spor",B Dortmund Vs Inter
+https://beyazelma78.com/api/embed?u=DLLTHcYPSrhkkjqR1UkhSbArxTH7pC4-IYJc93Lf87DWLzSgKyvhZ3HPoMecwIVDiyPs6hzEFTRh8X85naMcJkf8xcAeQOiB5QPyzHwhTxGJs0p-_A
+#EXTINF:-1 tvg-id="" tvg-name="Lens Vs Bodoglimt" tvg-logo="" group-title="📡 Spor",Lens Vs Bodoglimt
+https://beyazelma78.com/api/embed?u=RdTqPwNKBOV65UzgThnYjszyByByGF6IGiZdzN3VmQP0WQuNW7MHdxAU5vTr-CEhfh9rB1HgTxTIxyzRkPsr9AzXufk3CgWlQw52dNE
+#EXTINF:-1 tvg-id="" tvg-name="Arkadag Vs Al Jazira" tvg-logo="" group-title="📡 Spor",Arkadag Vs Al Jazira
+https://beyazelma78.com/api/embed?u=6O5KHz5dcyiUxLJoQQPjef4uxoX7HrJxa6EIQR4BKtz8FguNkcrTlYJ023ZP9os863BGXmbht6unFwyqCyvnAlUBroW-4o89JRwEiBvQ
 #EXTINF:-1 tvg-id="" tvg-name="Bein Sports 1 4K" tvg-logo="" group-title="📡 Spor",Bein Sports 1 4K
 https://beyazelma78.com/api/embed?u=LZT5pTCIPghmNIQbaPt9ly0vbeIz1vgoq8tVA2NmX6uN3mcYlPQhJeUW6Qf8ngJRXEMwPaTMCNyc00QCQLFKO5zwsU-Ss5QiAh5XzTjocIviwy3taZ7MoygKgL6piHiaYN9kaWGdOY4zug
 #EXTINF:-1 tvg-id="" tvg-name="Bein Sports 3" tvg-logo="" group-title="📡 Spor",Bein Sports 3
@@ -4626,6 +4824,8 @@ https://beyazelma78.com/api/embed?u=bgOD7AZRVZFZwDJYM0AdvWD4PK5Q0CzglVdzY6REFIWb
 https://beyazelma78.com/api/embed?u=IemebHAIiddwmFXlFgPCNmClUqXzhtglVLA2fJ5Hp5JYRK-uTLxEdW9_nSGkD0_8UXRZ7l8APmLQgxpLIxuQjvgEmYF_kxRw1S0jKoLHfrgPmxyffg
 #EXTINF:-1 tvg-id="" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Spor",S Sport 1
 https://beyazelma78.com/api/embed?u=zUHRXTCX3qheuD7vF6n2F8nNndTSzKxClZwdce2A4gK5nmyYnV6xROYgMpxImWfP39KeInR6HZdm-2vtAYBVHULbFluNmQL2PGY
+#EXTINF:-1 tvg-id="" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Spor",S Sport 2
+https://beyazelma78.com/api/embed?u=vNYJE6wQCmZU40YFWfBTnIwC5YYtEJHy9L0WI3_ggRBwWG071urQhQc_pGCSJR7fF8wY_FigP27nVE1J6IYylMuRZ3Uqlr8Gmmml8w
 #EXTINF:-1 tvg-id="" tvg-name="S Sport2" tvg-logo="" group-title="📡 Spor",S Sport2
 https://beyazelma78.com/api/embed?u=kmUgrrrgeWxwNbbzKSGSs_-zBShVzjA804A0PCEMhMZROceml1h8hcaotBmOYyGZ6_vLPEGA-fQ4fiA1NiGxtCAsdKDJZ5PIa4DRTIYHdYpVgcSTini3htyIXsJZ
 #EXTINF:-1 tvg-id="" tvg-name="S Sport 3" tvg-logo="" group-title="📡 Spor",S Sport 3
@@ -4662,8 +4862,6 @@ https://beyazelma78.com/api/embed?u=x94gTzBzEkNt6ViJ7A7zwjRdEAnSMmzrswR4ZHSnQVCP
 https://beyazelma78.com/api/embed?u=HP6lGRl29RDx3cqjvpDNKDBnkp97ItO5yQybk4xrYukj2QNU0Wm9eQuERcMyMSDidvAcC33ppkZPNLj8EiLaISiH-qxmGdXfR0nuxnHiW8M
 #EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor 4" tvg-logo="" group-title="📡 Spor",Tivibu Spor 4
 https://beyazelma78.com/api/embed?u=ykqgf5SuwQrCYOyseezwTgeerItMABfF-gbqoRkRC2Sad2VQ8vM7XnYPi312LdbSfSIcjytrbZ3LmyUns8iZ6jwzfEKsZtxNYFHinMJgFHA
-#EXTINF:-1 tvg-id="" tvg-name="Smart Spor" tvg-logo="" group-title="📡 Spor",Smart Spor
-https://beyazelma78.com/api/embed?u=6O5KHz5dcyiUxLJoQQPjef4uxoX7HrJxa6EIQR4BKtz8FguNkcrTlYJ023ZP9os863BGXmbht6unFwyqCyvnAlUBroW-4o89JRwEiBvQ
 #EXTINF:-1 tvg-id="" tvg-name="Tv 100" tvg-logo="" group-title="📡 Spor",Tv 100
 https://beyazelma78.com/api/embed?u=ynG7hiEaBgMBX5NwNA5jBH4Xj3GIB_hIDggsnSKw5yVweS1xql5GKLxr5_T8p4IH46cFDXKkIuLp6IGhf4TTw3l-MqxxZ_pqp0aV6hMI
 #EXTINF:-1 tvg-id="" tvg-name="Ufc" tvg-logo="" group-title="📡 Spor",Ufc
@@ -4968,16 +5166,42 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1908265816.m3u8
 #EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8.5 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3472698776.m3u8
+#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Ulusal",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
+#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Ulusal",ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Ulusal",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Ulusal",Show TV
+https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web&ce=3
+#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Ulusal",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
 #EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="" group-title="📡 Ulusal",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Ulusal",TV8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Ulusal",TV8,5
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
+#EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Ulusal",Teve2
+https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Ulusal",360
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Ulusal",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Ulusal",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Ulusal",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TV4" tvg-name="TV4" tvg-logo="" group-title="📡 Ulusal",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TV264" tvg-name="TV264" tvg-logo="" group-title="📡 Ulusal",TV264
+https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Ulusal",ATV Alanya
+https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="ADANA TV" tvg-name="ADANA TV" tvg-logo="" group-title="📡 Yerel",ADANA TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F225124967000000000000
 #EXTINF:-1 tvg-id="AKSARAY KANAL 68" tvg-name="AKSARAY KANAL 68" tvg-logo="" group-title="📡 Yerel",AKSARAY KANAL 68
@@ -5108,8 +5332,30 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F792228122000000000000
 #EXTINF:-1 tvg-id="TRT DIYANET COCUK" tvg-name="TRT DIYANET COCUK" tvg-logo="" group-title="📡 Çocuk",TRT DIYANET COCUK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1101849390000000000000
+#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Çocuk",Cartoon Network
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="minikaGO" tvg-name="minikaGO" tvg-logo="" group-title="📡 Çocuk",minikaGO
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Çocuk",minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+#EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Çocuk",BabyTV Turkiye
+http://37.49.225.50:8008/sunshine/rCevJI5uq2t4YT_hvIn9olEWDbIi7eSjNqjYjt_Los43XjrxBGRbqg73AbsQNtcnB7A6aiz3ENMrN3DxmR3Ajg0rQoiTNQBl_r3pwvso25Pj-7YSlpdGrjNHaRPWZTymCovpvyXCcq3hQjQm5jxC4iAjoxR4BiA5vVPAoVKrtbZAY9f9boPQFkeGtMA2bH53w0XD1uvxgy40-AG4jFyzRNlz2OSL5N7f7qNxffWIiP1lVFR7ACbfipO1i3LMmOug/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Çocuk",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Çocuk",Disney Jr.
+http://31.43.191.202:8008/sunshine/3itDpMnfbOmPn1d-8AmMcUz1WxDxdLJrhfxpmDeWTVlakw3P8MyKujyxIpdWmPLyHqvWiZpj4vhjhovt2T_1tFyCU41MekXku-qlD6tSBLB4NIZqJj2ooTUadzoJofWnfG0V4Vl-gf1z_kvwqIpFrS2758Wf1AsswM_OjoHcj7jUPZzUyx6VKevPC6C8JVvj9jskfx2VPzdhH2nUyo6E-gUW0XbMPGq05ro6veshLFml90jEqvBRIySy3_2X9XcU/hls/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Çocuk",Cartoonito
+http://138.226.249.33:8008/sunshine/YugX2wWD0QIG9656Y2YOrupgnO-VzkoQnUJ5WYA_hQIfOD1fvFSCAulPl-UkGutw2yNxczuPidJJUe88QXqCkw1J9LXTlcLSo0rgALW-lb5BC2ZjN7ShmbacMga38xdTys4VGp7WivsvD_8xe2LWi9L3B8-bQACT5z-PmaekAD0Rw0nl4qSN_rsyiBERcSxatUMvQOfiYcPYx8zZiwlh-u10bi-rn1Njb1y2kfdolMh07Pqj9jPEiTQKq5WYtBTP/hls/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Çocuk",Nickelodeon
+http://37.49.225.50:8008/sunshine/w9mNNl_Es6eJRRBOUOpNWQ0hoQ0On3kw6l_Vjt69ieLEL0H8S63JHe_wF5-yW7FYcbw28EdIT6qwTGp4NfyDCprtEbbBlWphR7DwcuRw4T_X6_WeoygeM93zGL5M5-y54GyxkxAG4DvpE3OJRYojyQ1djMv9IH4VRiCqzpr2WkrxqkpNJplnm8kPrWwJ6Mx5rhhWUEpK1jbEU1fEBG3r4Q8LwpUYOp6Qv1ZwjrzI1GDjIoMJ5t5NIoX0ZOJi5C5L/hls/index.m3u8
+#EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Çocuk",Da Vinci
+http://117.55.202.236:8008/sunshine/0EZGGUOyT3iKr9jeaoe6_n1_lIQyU7m7MK1u422h3A-akWWZ7K8kBXoJSf-mK2qvaEptuxJIQa_RDoeD_poH-YvvQ74tQXChqNw9A28gXjLv4i1jAIvlaPemrw_E9LKlrgOUReZNMLt6QDHfa0TQNl1VvpLYr5N57LBJ_f2Idnhur8NQrFEuKTq4DF3ll-wOon74-FslgNud3SGt9VsrABEb0wabsT4ZqL3eQLxa9Q4VUUVgPD8XV8AUmW5h8k2T/hls/index.m3u8
+#EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Çocuk",Çocuk Smart
+http://31.43.191.168:8008/sunshine/f66w-GW0QRF7ZCRznLiVjt4MDAuyu9XaZ8NeznQEQfNyEFZtQA_rDblLV6PWIx7-ymZyCe03QIZWUBOPuIhqvBjLZIz-jxkq1vT5_284xC255b6GFBGJVeeF8coq2tKTF-NJLE7axDreWrxCAAbRlhn78BNwnYDGtijaF-4OIRke9U1QL09MLSlPsw1NYwW8VU5FVpztkT2j3kVqdalV8Jir6zyRT9WP_BaFUwHjKwxAmbkpUx9SNLaSgV6zlT0R/hls/index.m3u8
 # === 📺 DİZİLER ===
 #EXTINF:-1 tvg-id="" tvg-name="Yüzüklerin Efendisi: Güç Yüzükleri S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/7daMA65eFTxcTg58E0YoCMyAj63.jpg" group-title="Diziler | Geil | TR Dublaj",Yüzüklerin Efendisi: Güç Yüzükleri S01B01
 https://dood.yt/w/tEX6l5himx
@@ -5531,236 +5777,6 @@ https://dood.yt/w/mr9HE0iUeL
 https://dood.yt/w/uInDt8Av28
 #EXTINF:-1 tvg-id="" tvg-name="Stranger Things S05B08" tvg-logo="https://image.tmdb.org/t/p/w500/hjVNQA2a12OxkpDEOQTBMbKVZ1K.jpg" group-title="Diziler | Geil | TR Dublaj",Stranger Things S05B08
 https://dood.yt/w/0r8aLJiBXQ
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S01B01
-https://dood.yt/w/RfVzNTQOTC
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S01B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S01B02
-https://dood.yt/w/XScsB7SIH4
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S01B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S01B03
-https://dood.yt/w/VAXmgXCvBt
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S01B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S01B04
-https://dood.yt/w/ulfZFxbc72
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S01B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S01B05
-https://dood.yt/w/noT4Tk98rW
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S01B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S01B06
-https://dood.yt/w/pbZctV7JlF
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B01
-https://dood.yt/w/T8BVFcmhfo
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B02
-https://dood.yt/w/OjS0PG86BL
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B03
-https://dood.yt/w/vL0QUcxy2n
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B04
-https://dood.yt/w/gHbA7D2zyV
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B05
-https://dood.yt/w/qPsZuEC3xe
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B06
-https://dood.yt/w/2MhIttzttH
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B07
-https://dood.yt/w/XN5bT6SUuG
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B08
-https://dood.yt/w/awZpiiCENk
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B09
-https://dood.yt/w/szB3iSWnRr
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B10
-https://dood.yt/w/77dprC5QKW
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B11
-https://dood.yt/w/3yOCKDcPpk
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B12
-https://dood.yt/w/1l7j40WnAS
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S02B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S02B13
-https://dood.yt/w/EzFrAVa2EA
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B01
-https://dood.yt/w/8MzYBTMTGu
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B02
-https://dood.yt/w/2DCGoY9tX4
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B03
-https://dood.yt/w/2qyG8lijf5
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B04
-https://dood.yt/w/Ksmfl9Qp7O
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B05
-https://dood.yt/w/BxslgK8IJb
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B06
-https://dood.yt/w/vBTLVLW1VM
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B07
-https://dood.yt/w/cd2ik1Gr45
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B08
-https://dood.yt/w/7RRcbCtx1B
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B09
-https://dood.yt/w/08bBkCildB
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B10
-https://dood.yt/w/fHBTqncVS6
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B11
-https://dood.yt/w/TTS0uf7Ea4
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B12
-https://dood.yt/w/AykhYRBdqf
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B13
-https://dood.yt/w/poyGQ3xUlp
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B14" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B14
-https://dood.yt/w/MghZQNY0e5
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B15" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B15
-https://dood.yt/w/yNY3j8kTJH
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03B16" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S03B16
-https://dood.yt/w/5argEsCmFV
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B01
-https://dood.yt/w/u9VNAxzJ3C
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B02
-https://dood.yt/w/TG432V8akT
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B03
-https://dood.yt/w/YwsJpI3vJ6
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B04
-https://dood.yt/w/K7bBKxTwyX
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B05
-https://dood.yt/w/f821tk3RWp
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B06
-https://dood.yt/w/DsCh76gnk9
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B07
-https://dood.yt/w/e5P25zFc5C
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B08
-https://dood.yt/w/aMNwH9bllR
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B09
-https://dood.yt/w/06L7jlYfqU
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B10
-https://dood.yt/w/OrEhcKW8yb
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B11
-https://dood.yt/w/XGWBPTrjJL
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B12
-https://dood.yt/w/uen1z8Gste
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B13
-https://dood.yt/w/TxMAPWnLxk
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B14" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B14
-https://dood.yt/w/B5DetqsUFE
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B15" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B15
-https://dood.yt/w/Wzl4hnL2ug
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S04B16" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S04B16
-https://dood.yt/w/mKcm7sLFHw
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B01
-https://dood.yt/w/mjaFSmu5tQ
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B02
-https://dood.yt/w/uD6qMwwzah
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B03
-https://dood.yt/w/eUHc7UXZJB
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B04
-https://dood.yt/w/4F6Ludsxrx
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B05
-https://dood.yt/w/nFIIHpD0N7
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B06
-https://dood.yt/w/073fbOUpTZ
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B07
-https://dood.yt/w/7eJrSkEEyQ
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B08
-https://dood.yt/w/yew2BaXbBV
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B09
-https://dood.yt/w/REALD5s1x0
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B10
-https://dood.yt/w/6wgzbGRPir
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B11
-https://dood.yt/w/ZmijWolq2n
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B12
-https://dood.yt/w/kf07A1AyUd
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B13
-https://dood.yt/w/kddINFnyFO
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B14" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B14
-https://dood.yt/w/sc7vfYXBPN
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B15" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B15
-https://dood.yt/w/hyxyMdccgb
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05B16" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S05B16
-https://dood.yt/w/fjZ53SBs08
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B01
-https://dood.yt/w/omCmu34JnF
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B02
-https://dood.yt/w/Z8eJ6y4Xnu
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B03
-https://dood.yt/w/J67rVfqxW6
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B04
-https://dood.yt/w/jTplAZ1WEC
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B05
-https://dood.yt/w/bUm1c2OATA
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B06
-https://dood.yt/w/HbhDEnpCnr
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B07
-https://dood.yt/w/3w6semfWZo
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B08
-https://dood.yt/w/7zl7t2G9DL
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B09
-https://dood.yt/w/595E4yC3CE
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B10
-https://dood.yt/w/sqMoJ0lndJ
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B11
-https://dood.yt/w/M3teTgix4l
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B12
-https://dood.yt/w/ctYiggBiVM
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B13
-https://dood.yt/w/W0OOJAhgVR
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B14" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B14
-https://dood.yt/w/GJVwNISUre
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B15" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B15
-https://dood.yt/w/SkmMsu1dj0
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S06B16" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S06B16
-https://dood.yt/w/VgsHHMOgMd
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B01
-https://dood.yt/w/RRmUREgmKT
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B02
-https://dood.yt/w/5TToKErfDc
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B03
-https://dood.yt/w/xTOhjRJnAT
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B04
-https://dood.yt/w/PKgnXcOFET
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B05
-https://dood.yt/w/Rw4LlbGPdc
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B06
-https://dood.yt/w/161qXbU19n
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B07
-https://dood.yt/w/YqywYR4LN7
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B08
-https://dood.yt/w/jFdGQJSeS2
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B09
-https://dood.yt/w/o3E4Hdfy2o
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B10
-https://dood.yt/w/ikfPodZsO5
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B11
-https://dood.yt/w/J5pN3dR67t
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B12
-https://dood.yt/w/w4TX7b24uI
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B13
-https://dood.yt/w/5XPcoUKP9L
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B14" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B14
-https://dood.yt/w/84lsbdzmmO
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B15" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B15
-https://dood.yt/w/aXSGj1zsz5
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S07B16" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S07B16
-https://dood.yt/w/762eNC8kr5
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B01" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B01
-https://dood.yt/w/9vju5F1Ob8
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B02" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B02
-https://dood.yt/w/QNtJMZyVa9
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B03" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B03
-https://dood.yt/w/Rx87IeE9un
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B04" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B04
-https://dood.yt/w/yIxFTcQwwk
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B05" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B05
-https://dood.yt/w/7hFTK0Guyy
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B06" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B06
-https://dood.yt/w/npL6J6ZVSY
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B07" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B07
-https://dood.yt/w/qmzew3p0yY
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B08" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B08
-https://dood.yt/w/iz34vtGGDH
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B09" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B09
-https://dood.yt/w/qvBJ2C5iPE
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B10" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B10
-https://dood.yt/w/dSyA5Khj3N
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B11" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B11
-https://dood.yt/w/D6nJiIv5Cu
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B12" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B12
-https://dood.yt/w/TQE8ZY3Q2C
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B13" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B13
-https://dood.yt/w/gJyEEmGWeq
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B14" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B14
-https://dood.yt/w/7LSZhhusua
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B15" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B15
-https://dood.yt/w/vPg7hfx2wR
-#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S08B16" tvg-logo="https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg" group-title="Diziler | Geil | TR Dublaj",The Walking Dead S08B16
-https://dood.yt/w/8fSl6NKVaM
 #EXTINF:-1 tvg-id="" tvg-name="Watch What Happens Live with Andy Cohen S01B02" tvg-logo="https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg" group-title="Diziler | Geil | TR Dublaj",Watch What Happens Live with Andy Cohen S01B02
 https://dood.yt/w/lzhrKvOj8C
 #EXTINF:-1 tvg-id="" tvg-name="Breaking Bad S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg" group-title="Diziler | Geil | TR Dublaj",Breaking Bad S01B01
@@ -6333,520 +6349,266 @@ https://dood.yt/w/q1wTfYOcmX
 https://dood.yt/w/4HAxNAAWku
 #EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B01" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B01
 https://dood.yt/w/JU6B9ru0VQ
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B01
-https://dood.yt/w/79g6n5sPBp
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B02
-https://dood.yt/w/n9i1dSjTv8
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B03
-https://dood.yt/w/MbntvRLPYE
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B04
-https://dood.yt/w/6XIZP3k2eV
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B05
-https://dood.yt/w/Egfaui3k9L
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B06
-https://dood.yt/w/Pwyb0GU5S8
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B07
-https://dood.yt/w/k2dR1221dO
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B08
-https://dood.yt/w/cHav55lSzl
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B09
-https://dood.yt/w/R2JLjB65nm
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B10
-https://dood.yt/w/8WwXh4jNkm
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B11
-https://dood.yt/w/J6sGjO2CRE
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B12
-https://dood.yt/w/hN185ifzTU
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S01B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S01B13
-https://dood.yt/w/1c02c4FsDe
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B01
-https://dood.yt/w/mXFufsgyGZ
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B02
-https://dood.yt/w/gfGZf3mTx4
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B03
-https://dood.yt/w/Ms4YcWYauz
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B04
-https://dood.yt/w/SU3dhV06yk
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B05
-https://dood.yt/w/JM8uOUBygX
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B06
-https://dood.yt/w/8vaLRNFkJB
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B07
-https://dood.yt/w/hFXnwTDzGi
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B08
-https://dood.yt/w/LIWgNHSXOj
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B09
-https://dood.yt/w/YsceQBiyxg
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B10
-https://dood.yt/w/D83MINqhsB
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B11
-https://dood.yt/w/1unjGIbDbY
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B12
-https://dood.yt/w/8yL50WDxNX
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S02B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S02B13
-https://dood.yt/w/G7DeypDljp
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B01
-https://dood.yt/w/1EIPA6iUSS
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B02
-https://dood.yt/w/XLGeFgpvae
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B03
-https://dood.yt/w/cTOLMJ1cHj
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B04
-https://dood.yt/w/mjFzkuLqKQ
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B05
-https://dood.yt/w/bydy37U747
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B06
-https://dood.yt/w/yQVfhM7klq
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B07
-https://dood.yt/w/s1BmFH8Nqs
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B08
-https://dood.yt/w/DZlsmMV8dq
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B09
-https://dood.yt/w/Y14CkgYiGL
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B10
-https://dood.yt/w/8hW4OVPvD0
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B11
-https://dood.yt/w/SODAw8PAF8
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B12
-https://dood.yt/w/AO90HNdUVI
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S03B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S03B13
-https://dood.yt/w/7Q5GTmMPwR
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B01
-https://dood.yt/w/OmbOoXKRad
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B02
-https://dood.yt/w/k5GvHrehz8
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B03
-https://dood.yt/w/grnzJI7G4u
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B04
-https://dood.yt/w/lGQ8zy7464
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B05
-https://dood.yt/w/SJbKSDIpOK
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B06
-https://dood.yt/w/4PHFTwGZ50
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B07
-https://dood.yt/w/aiyCPv2gI7
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B08
-https://dood.yt/w/Gna2psNcwv
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B09
-https://dood.yt/w/BaIAJ5hD5f
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B10
-https://dood.yt/w/FOsChiV0RG
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B11
-https://dood.yt/w/d9pKyQ75SL
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B12
-https://dood.yt/w/W7OufZ3uR5
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S04B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S04B13
-https://dood.yt/w/csVCgqvfzq
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B01
-https://dood.yt/w/vjbwjQLtaY
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B02
-https://dood.yt/w/2izkTvwGu6
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B03
-https://dood.yt/w/An4vBkvnK9
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B04
-https://dood.yt/w/41ziPqm7Tr
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B05
-https://dood.yt/w/hMDUt3VQLc
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B06
-https://dood.yt/w/RF9MYMD9Ro
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B07
-https://dood.yt/w/fep6cxf4hE
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B08
-https://dood.yt/w/u0FDsajgiF
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B09
-https://dood.yt/w/BLRyLSh1nb
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B10
-https://dood.yt/w/GXQfspkYz4
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B11
-https://dood.yt/w/1yiO15ZJGA
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B12
-https://dood.yt/w/hepCgcaqzG
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S05B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S05B13
-https://dood.yt/w/s4DxKoVeDw
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B01
-https://dood.yt/w/0VOnsT3Qyn
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B02
-https://dood.yt/w/3N6yPRKAJa
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B03
-https://dood.yt/w/seO6KejsAW
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B04
-https://dood.yt/w/ukDWg76rk9
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B05
-https://dood.yt/w/TArdu4WOqp
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B06
-https://dood.yt/w/WZvMuAIgl3
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B07
-https://dood.yt/w/vJxVzFxI67
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B08
-https://dood.yt/w/GFzl3SYHB8
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B09
-https://dood.yt/w/pfKPumepCI
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B10
-https://dood.yt/w/gavtpCVDQF
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B11
-https://dood.yt/w/NZgI5SmOb5
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B12
-https://dood.yt/w/RgxOVpEFWL
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S06B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S06B13
-https://dood.yt/w/UbdxjiNBTu
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B01
-https://dood.yt/w/L2DVomocYJ
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B02
-https://dood.yt/w/fEwgayKjaj
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B03
-https://dood.yt/w/tekZw6p7UQ
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B04
-https://dood.yt/w/nuuZujLvHX
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B05
-https://dood.yt/w/Ab2KLzvTrd
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B06
-https://dood.yt/w/d8LufZaNvn
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B07
-https://dood.yt/w/05EHquTLhU
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B08
-https://dood.yt/w/4M5xmXX8rr
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B09
-https://dood.yt/w/OH2hlfXLNp
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B10
-https://dood.yt/w/5MKJxWHrdY
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B11
-https://dood.yt/w/aBUlg788Wk
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B12
-https://dood.yt/w/hLgdpsemWj
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S07B13" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S07B13
-https://dood.yt/w/nCt1nCYoDM
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B01" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B01
-https://dood.yt/w/FnE6b0RYwR
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B02" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B02
-https://dood.yt/w/hl4CHN9T81
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B03" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B03
-https://dood.yt/w/cjUwO7Dizv
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B04" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B04
-https://dood.yt/w/1wfbOANY3L
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B05" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B05
-https://dood.yt/w/tOuq0upPww
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B06" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B06
-https://dood.yt/w/f2qoyB4n1Q
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B07" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B07
-https://dood.yt/w/KeuU7OCtsx
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B08" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B08
-https://dood.yt/w/Bc0kCRgEjE
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B09" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B09
-https://dood.yt/w/UtBR0SnybF
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B10" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B10
-https://dood.yt/w/eOvKyRV1ft
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B11" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B11
-https://dood.yt/w/Y0zZjbZrca
-#EXTINF:-1 tvg-id="" tvg-name="Doctor Who S08B12" tvg-logo="https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg" group-title="Diziler | Geil | TR Dublaj",Doctor Who S08B12
-https://dood.yt/w/f2VwADQ3rr
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B01
-https://dood.yt/w/91BrQGeyrm
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B02
-https://dood.yt/w/zmUwEz60Fb
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B03
-https://dood.yt/w/EDaDtFTb5d
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B04
-https://dood.yt/w/WCN66PhMpL
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B05
-https://dood.yt/w/IusjK8XNa0
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B06
-https://dood.yt/w/oQ0LgbcMNR
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B07
-https://dood.yt/w/tevamOLWJl
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B08
-https://dood.yt/w/f3m7G9ToTQ
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B09
-https://dood.yt/w/KDYuYT0ScD
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B10
-https://dood.yt/w/Qp5D2dBzUx
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B11
-https://dood.yt/w/XdqwtGDOhx
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B12
-https://dood.yt/w/VoBXAuY3IK
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B13
-https://dood.yt/w/DVeSNGf783
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B14
-https://dood.yt/w/KRNiYTfXyC
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B15
-https://dood.yt/w/GIQw52FkgA
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B16
-https://dood.yt/w/IMrARHgDIT
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B17
-https://dood.yt/w/YwlQjOhaM0
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B18
-https://dood.yt/w/431YfaMqyQ
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B19
-https://dood.yt/w/hoYqwOVppl
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B20
-https://dood.yt/w/HxYgNJBtbn
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B21
-https://dood.yt/w/1XjQCRWV9n
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S01B22" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S01B22
-https://dood.yt/w/cjUbVp8fg1
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B01
-https://dood.yt/w/MOtzK2vvZX
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B02
-https://dood.yt/w/uiUjMkKuh0
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B03
-https://dood.yt/w/fL62xuFnax
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B04
-https://dood.yt/w/MgiKPlB3yU
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B05
-https://dood.yt/w/sLsIhnOiSU
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B06
-https://dood.yt/w/bF1zBQPUfB
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B07
-https://dood.yt/w/sCeAZOOtLP
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B08
-https://dood.yt/w/2mFImBezCG
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B09
-https://dood.yt/w/yg8ZAsuJPL
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B10
-https://dood.yt/w/2zxP9B5Bym
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B11
-https://dood.yt/w/WuuQedhvuc
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B12
-https://dood.yt/w/MDzlkZoaum
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B13
-https://dood.yt/w/wgxhiUnjwX
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B14
-https://dood.yt/w/35c6djMvVp
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B15
-https://dood.yt/w/JZyskqIIvi
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B16
-https://dood.yt/w/hRTx4t05YZ
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B17
-https://dood.yt/w/53caa1v5RN
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B18
-https://dood.yt/w/G9YBvvZNHc
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B19
-https://dood.yt/w/nMhYIzssFE
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B20
-https://dood.yt/w/u7DHqv9XyU
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B21
-https://dood.yt/w/gmkWVA4syF
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S02B22" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S02B22
-https://dood.yt/w/1DFpBjjL6g
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B01
-https://dood.yt/w/Dhi3H19Wof
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B02
-https://dood.yt/w/WE09Rc5b7c
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B03
-https://dood.yt/w/78vlU3gi7k
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B04
-https://dood.yt/w/SU6ZmsZQiF
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B05
-https://dood.yt/w/CB09oMBdh1
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B06
-https://dood.yt/w/HG7QqOfoCa
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B07
-https://dood.yt/w/VWUsF3zfHh
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B08
-https://dood.yt/w/h7s2djsDDL
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B09
-https://dood.yt/w/814z06KItf
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B10
-https://dood.yt/w/GdPNsUVu2g
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B11
-https://dood.yt/w/zNFEKi7Ob0
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B12
-https://dood.yt/w/X2Yb317jQN
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B13
-https://dood.yt/w/RoCzmOjfbP
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B14
-https://dood.yt/w/OzP20ebRYT
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B15
-https://dood.yt/w/bRVhHHMDWR
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B16
-https://dood.yt/w/WiUUBN3BUY
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B17
-https://dood.yt/w/WNwft8U4Eb
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B18
-https://dood.yt/w/zN5Wmw7j7q
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B19
-https://dood.yt/w/gpnF2oG7HA
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B20
-https://dood.yt/w/ldi2tPff6a
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S03B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S03B21
-https://dood.yt/w/cPF28hFrmm
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B01
-https://dood.yt/w/26SyRCfTBI
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B02
-https://dood.yt/w/b0sRPgPQzH
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B03
-https://dood.yt/w/5sJTp4Vq8b
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B04
-https://dood.yt/w/bz73FIdVXy
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B05
-https://dood.yt/w/FTtxWiMpNn
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B06
-https://dood.yt/w/xxq1mZSf37
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B07
-https://dood.yt/w/np880MS8e0
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B08
-https://dood.yt/w/20oztIjt10
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B09
-https://dood.yt/w/TIRXbHOUA5
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B10
-https://dood.yt/w/lW0WibBNdN
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B11
-https://dood.yt/w/9OyknVqf3j
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B12
-https://dood.yt/w/oJHXsipIIk
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B13
-https://dood.yt/w/0aqQ7n6qup
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B14
-https://dood.yt/w/Svb3cedqaL
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B15
-https://dood.yt/w/BRusV46sRw
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B16
-https://dood.yt/w/PUizwy1HJI
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B17
-https://dood.yt/w/Hywc2gDIPp
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B18
-https://dood.yt/w/qsKYCljM3j
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B19
-https://dood.yt/w/6WinsLKuCE
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B20
-https://dood.yt/w/LEt46JQoyZ
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B21
-https://dood.yt/w/0j4RCSawl0
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B22" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B22
-https://dood.yt/w/igRExVxyKG
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S04B23" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S04B23
-https://dood.yt/w/v7i30lsLZd
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B01
-https://dood.yt/w/IogNOS43j7
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B02
-https://dood.yt/w/TR10wJXon4
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B03
-https://dood.yt/w/tSZs1pOn7x
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B04
-https://dood.yt/w/9hcv55Tobu
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B05
-https://dood.yt/w/hul3NVhXcX
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B06
-https://dood.yt/w/QWVp72Cem2
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B07
-https://dood.yt/w/mxQQBplLjS
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B08
-https://dood.yt/w/e7Crkd8N5R
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B09
-https://dood.yt/w/JcQvNPpQII
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B10
-https://dood.yt/w/N1ezb8GFfP
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B11
-https://dood.yt/w/VlOfz5ZPTx
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B12
-https://dood.yt/w/Qr1O6h6GyH
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B13
-https://dood.yt/w/ddUBIqTNkd
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B14
-https://dood.yt/w/QJWNxsNKbK
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B15
-https://dood.yt/w/PrM1ynWjq2
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B16
-https://dood.yt/w/Zu80hnVym8
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B17
-https://dood.yt/w/bAklAkaF5R
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B18
-https://dood.yt/w/bevbSkDcFy
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B19
-https://dood.yt/w/1drOhYLBUk
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B20
-https://dood.yt/w/Efm5xjGShR
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B21
-https://dood.yt/w/cc9CixVkUu
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S05B22" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S05B22
-https://dood.yt/w/zvMOMApEE8
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B01
-https://dood.yt/w/E6mdVkK5ZS
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B02
-https://dood.yt/w/1kae6BUbei
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B03
-https://dood.yt/w/FmjQvEwB5d
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B04
-https://dood.yt/w/u551q4pQlz
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B05
-https://dood.yt/w/G5rCcSMR2P
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B06
-https://dood.yt/w/Xz6PU1lyLj
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B07
-https://dood.yt/w/PYcq01WpHz
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B08
-https://dood.yt/w/N4J7MCWOqH
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B09
-https://dood.yt/w/nRfFQqdu4v
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B10
-https://dood.yt/w/ZgPv3HSJ7D
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B11
-https://dood.yt/w/LpqYCO7F22
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B12
-https://dood.yt/w/NQKsZbzOFB
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B13
-https://dood.yt/w/wnR2HKQu0R
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B14
-https://dood.yt/w/kynuixmAfy
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B15
-https://dood.yt/w/mbehPNSWLg
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B16
-https://dood.yt/w/3XD9aC4PXE
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B17
-https://dood.yt/w/adughe9PcV
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B18
-https://dood.yt/w/fHWwg8YzXw
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B19
-https://dood.yt/w/wIeDRwARJO
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B20
-https://dood.yt/w/xEzypWiOUv
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B21
-https://dood.yt/w/sMXYRStXw8
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S06B22" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S06B22
-https://dood.yt/w/HcUYv8gB0O
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B01" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B01
-https://dood.yt/w/Jf3vXdruM5
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B02" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B02
-https://dood.yt/w/qEYMQQWvqc
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B03" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B03
-https://dood.yt/w/DD99MrNWrb
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B04" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B04
-https://dood.yt/w/IZrr4YFYT1
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B05" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B05
-https://dood.yt/w/mp1drmpdjt
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B06" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B06
-https://dood.yt/w/g4ts3Ybp57
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B07" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B07
-https://dood.yt/w/tPbq7W0TrT
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B08" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B08
-https://dood.yt/w/joFADwEKyG
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B09" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B09
-https://dood.yt/w/EM4JYzJmOU
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B10" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B10
-https://dood.yt/w/9hiduBshI2
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B11" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B11
-https://dood.yt/w/NeV59l04On
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B12" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B12
-https://dood.yt/w/ljoghWwNZ2
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B13" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B13
-https://dood.yt/w/PY0nGSZ1O3
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B14" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B14
-https://dood.yt/w/CZ3quzNtCU
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B15" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B15
-https://dood.yt/w/Q9u55SJIta
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B16" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B16
-https://dood.yt/w/ADxsRwGZ3X
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B17" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B17
-https://dood.yt/w/DY8D95Nspc
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B18" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B18
-https://dood.yt/w/Dg5hynb2vO
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B19" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B19
-https://dood.yt/w/4Ucnogpyfp
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B20" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B20
-https://dood.yt/w/79uN8XD8Li
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B21" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B21
-https://dood.yt/w/0fB1waqQXq
-#EXTINF:-1 tvg-id="" tvg-name="The West Wing S07B22" tvg-logo="https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg" group-title="Diziler | Geil | TR Dublaj",The West Wing S07B22
-https://dood.yt/w/v7Qd0gNLB7
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B02" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B02
+https://dood.yt/w/IYnZnQ1ahB
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B03" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B03
+https://dood.yt/w/8dZByoxRSs
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B04" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B04
+https://dood.yt/w/JAbv8ANd9u
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B05" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B05
+https://dood.yt/w/kJfsYRZ4Ek
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B06" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B06
+https://dood.yt/w/JcbrIcjgVk
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B07" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B07
+https://dood.yt/w/WCcBJs987n
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B08" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B08
+https://dood.yt/w/wscOWloVtR
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B09" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B09
+https://dood.yt/w/MZ6M2BzjJ1
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B10" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B10
+https://dood.yt/w/3SuoSgu099
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B11" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B11
+https://dood.yt/w/T0FNFnHJyU
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B12" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B12
+https://dood.yt/w/C6WX5SHSpN
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B13" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B13
+https://dood.yt/w/RMXzFH9AKN
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B14" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B14
+https://dood.yt/w/ScD2eDEyYy
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B15" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B15
+https://dood.yt/w/pjLcXxswr0
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B16" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B16
+https://dood.yt/w/NwyHKhhkV2
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B17" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B17
+https://dood.yt/w/6QFHHEpGB6
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B18" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B18
+https://dood.yt/w/Js1Nlql9Pm
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B19" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B19
+https://dood.yt/w/7mgUrMCLxw
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B20" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B20
+https://dood.yt/w/68pD1Axk74
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B21" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B21
+https://dood.yt/w/BjsEzR16PU
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B22" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B22
+https://dood.yt/w/hg8Kq1vrtM
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B24" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B24
+https://dood.yt/w/1BdUjnmvGI
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S03B25" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S03B25
+https://dood.yt/w/kPtnk7CVcH
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B01" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B01
+https://dood.yt/w/0LQ4b3dccV
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B02" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B02
+https://dood.yt/w/PUOQGdjSPX
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B03" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B03
+https://dood.yt/w/hf0RAjrN7R
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B04" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B04
+https://dood.yt/w/nDcDwcdj9x
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B05" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B05
+https://dood.yt/w/YB62FBm43Y
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B06" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B06
+https://dood.yt/w/N2fI0mBXWJ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B07" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B07
+https://dood.yt/w/U4YOmGLFTK
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B08" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B08
+https://dood.yt/w/X1Fnz2Kccp
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B09" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B09
+https://dood.yt/w/lF6TBcRjgq
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B10" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B10
+https://dood.yt/w/qzoAYJOCXK
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B11" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B11
+https://dood.yt/w/IqXTqwkhft
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B12" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B12
+https://dood.yt/w/RUmo3X8by9
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B13" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B13
+https://dood.yt/w/XYAJf0lQZf
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B14" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B14
+https://dood.yt/w/BtrnHUzHZU
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B15" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B15
+https://dood.yt/w/fEXOpenBpB
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S04B16" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S04B16
+https://dood.yt/w/C7bnCiJIZG
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B01" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B01
+https://dood.yt/w/sQineUS6BN
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B02" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B02
+https://dood.yt/w/6imxoVpeHx
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B03" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B03
+https://dood.yt/w/IoeRuTYQBJ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B04" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B04
+https://dood.yt/w/rNHzCdoKo3
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B05" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B05
+https://dood.yt/w/IOzxVHwsHP
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B06" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B06
+https://dood.yt/w/PIzBRFARpZ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B07" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B07
+https://dood.yt/w/gtOGVHcsyM
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B08" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B08
+https://dood.yt/w/8eprLcahmC
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B09" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B09
+https://dood.yt/w/M0Q514c2jR
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B10" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B10
+https://dood.yt/w/5d3U9utorq
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B11" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B11
+https://dood.yt/w/YoDdY6PcYz
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B12" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B12
+https://dood.yt/w/l1qmlvPuq0
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B13" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B13
+https://dood.yt/w/KOZ3GfSo02
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B14" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B14
+https://dood.yt/w/iBY9jJGrmD
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B15" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B15
+https://dood.yt/w/flv1HuUmIM
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B16" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B16
+https://dood.yt/w/aXd2Kx2Lyz
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B17" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B17
+https://dood.yt/w/KVizncxWFk
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B18" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B18
+https://dood.yt/w/dSPQH4RC4X
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B19" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B19
+https://dood.yt/w/nbqEku9vMH
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B20" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B20
+https://dood.yt/w/oU03jcsZih
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B21" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B21
+https://dood.yt/w/tbTkOWitAt
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B22" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B22
+https://dood.yt/w/KbwbPlKw1a
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B23" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B23
+https://dood.yt/w/E2vrVwbwE5
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S05B24" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S05B24
+https://dood.yt/w/CdAjb3EEUV
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B01" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B01
+https://dood.yt/w/jtLw69Ffg1
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B03" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B03
+https://dood.yt/w/93dgkL1uuO
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B04" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B04
+https://dood.yt/w/NSDEt07cna
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B05" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B05
+https://dood.yt/w/vaqWNKTfEq
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B06" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B06
+https://dood.yt/w/MKbYXV2D6n
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B07" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B07
+https://dood.yt/w/wCArCuqP3O
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B08" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B08
+https://dood.yt/w/q9ctzyfuyy
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B09" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B09
+https://dood.yt/w/xb5fYeUF00
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B10" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B10
+https://dood.yt/w/Pxj8YHVYrf
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B11" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B11
+https://dood.yt/w/ldAOX7g6bO
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B12" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B12
+https://dood.yt/w/wcoeshB6Qb
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B13" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B13
+https://dood.yt/w/7LrgG1fYx0
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B14" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B14
+https://dood.yt/w/s4JxC4r5zl
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B15" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B15
+https://dood.yt/w/Mir7o2rcLr
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B16" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B16
+https://dood.yt/w/pPJuZsQcyo
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B17" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B17
+https://dood.yt/w/g4oDUGcSmT
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B18" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B18
+https://dood.yt/w/TmA2RHTK0Z
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B19" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B19
+https://dood.yt/w/ogT81ibFMg
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B20" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B20
+https://dood.yt/w/CLnZVbESXc
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B21" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B21
+https://dood.yt/w/KZiwiW0riC
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B22" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B22
+https://dood.yt/w/CawStZ6dih
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S06B23" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S06B23
+https://dood.yt/w/lKZPJEqsFW
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B01" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B01
+https://dood.yt/w/HviFC1ANYu
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B02" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B02
+https://dood.yt/w/KgyhbCkWbl
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B03" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B03
+https://dood.yt/w/e0Wnk4cGgZ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B04" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B04
+https://dood.yt/w/QahSbY3kM0
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B05" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B05
+https://dood.yt/w/kuHQEqfqLq
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B06" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B06
+https://dood.yt/w/G9CswvHNhA
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B07" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B07
+https://dood.yt/w/GVb5za6HOp
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B08" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B08
+https://dood.yt/w/oxfprKTIyB
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B09" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B09
+https://dood.yt/w/NL8oD6JrQe
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B10" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B10
+https://dood.yt/w/ZixhTKC3xE
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B11" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B11
+https://dood.yt/w/lebbZqSHhc
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B12" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B12
+https://dood.yt/w/ILBpCSGmoN
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B13" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B13
+https://dood.yt/w/gGmjtRfMUT
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B14" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B14
+https://dood.yt/w/D70q4bQoMZ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B15" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B15
+https://dood.yt/w/yyugVJd20W
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B16" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B16
+https://dood.yt/w/Ny1CF4waCQ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B17" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B17
+https://dood.yt/w/PRiBd9Tssq
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B18" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B18
+https://dood.yt/w/SXU6QU6Sde
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B19" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B19
+https://dood.yt/w/SWYzROaO6c
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B20" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B20
+https://dood.yt/w/kqN62LerOh
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B21" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B21
+https://dood.yt/w/bw5QABBIZh
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S07B22" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S07B22
+https://dood.yt/w/ICRA0N9LuR
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B01" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B01
+https://dood.yt/w/h2jknT2WUq
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B03" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B03
+https://dood.yt/w/AOTkVYok6K
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B04" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B04
+https://dood.yt/w/qhimCGCnmt
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B05" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B05
+https://dood.yt/w/a24TLU3jKz
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B06" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B06
+https://dood.yt/w/Ine9kTa6YL
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B07" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B07
+https://dood.yt/w/CUagpGBGKL
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B08" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B08
+https://dood.yt/w/20xrcSldv6
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B09" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B09
+https://dood.yt/w/h4VU7K2dTQ
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B10" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B10
+https://dood.yt/w/OnLYsG2IC2
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B11" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B11
+https://dood.yt/w/KC5QJ16wFi
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B12" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B12
+https://dood.yt/w/bxev9XnTHa
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B13" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B13
+https://dood.yt/w/I0u47mT12P
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B14" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B14
+https://dood.yt/w/amI8RTNmxl
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B15" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B15
+https://dood.yt/w/FhliTDWID8
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B16" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B16
+https://dood.yt/w/BzY9tStS7H
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B17" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B17
+https://dood.yt/w/iDG63UGE21
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B18" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B18
+https://dood.yt/w/d41tmaw27X
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B19" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B19
+https://dood.yt/w/MhgSfunXqR
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B20" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B20
+https://dood.yt/w/70MtcGeri8
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B21" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B21
+https://dood.yt/w/KJ5TITDsbT
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B22" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B22
+https://dood.yt/w/xY6vvdsXAH
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B23" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B23
+https://dood.yt/w/TDIGC15RVj
+#EXTINF:-1 tvg-id="" tvg-name="Grey's Anatomy S08B24" tvg-logo="https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg" group-title="Diziler | Geil | TR Dublaj",Grey's Anatomy S08B24
+https://dood.yt/w/p6Wu6qJ02Q
 #EXTINF:-1 tvg-id="" tvg-name="Law & Order: Special Victims Unit S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/imaKy0BLfX1iPzj9ZvbOD0D09m6.jpg" group-title="Diziler | Geil | TR Dublaj",Law & Order: Special Victims Unit S01B01
 https://dood.yt/w/14GOrIU8y0
 #EXTINF:-1 tvg-id="" tvg-name="Law & Order: Special Victims Unit S01B02" tvg-logo="https://image.tmdb.org/t/p/w500/imaKy0BLfX1iPzj9ZvbOD0D09m6.jpg" group-title="Diziler | Geil | TR Dublaj",Law & Order: Special Victims Unit S01B02
@@ -7570,6 +7332,8 @@ https://dood.yt/w/nsmAyBMUya
 #EXTINF:-1 tvg-id="" tvg-name="Simpsonlar S08B25" tvg-logo="https://image.tmdb.org/t/p/w500/ip1dqKRHD5kP1g3Q4cJxIrz1vVr.jpg" group-title="Diziler | Geil | TR Dublaj",Simpsonlar S08B25
 https://dood.yt/w/4c2DqrwlQW
 # === 🎬 FİLMLER ===
+#EXTINF:-1 tvg-id="" tvg-name="Zero A.D.: The Birth of Christ (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg" group-title="Filmler | Geil | TR Dublaj",Zero A.D.: The Birth of Christ (2026)
+https://dood.yt/w/9LYHzHLfsu
 #EXTINF:-1 tvg-id="" tvg-name="Batman: Knightfall Part 1: Knightfall (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg" group-title="Filmler | Geil | TR Dublaj",Batman: Knightfall Part 1: Knightfall (2026)
 https://dood.yt/w/EY2vWFMc8L
 #EXTINF:-1 tvg-id="" tvg-name="Avatar Aang: Son Hava Bükücü (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg" group-title="Filmler | Geil | TR Dublaj",Avatar Aang: Son Hava Bükücü (2026)
@@ -7616,8 +7380,8 @@ https://dood.yt/w/z1bF171FMf
 https://mixdrop.ps/f/z1pn4rkkidolx6
 #EXTINF:-1 tvg-id="" tvg-name="Bir Koyun Polisiyesi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yqr2EzcCGIkh367I7uD1oO9ePmO.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Koyun Polisiyesi (2026)
 https://dood.yt/w/d2RFzpMQ6Z
-#EXTINF:-1 tvg-id="" tvg-name="Aşk Hipotezi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk Hipotezi (2026)
-https://dood.yt/w/x5Ehrqttur
+#EXTINF:-1 tvg-id="" tvg-name="Lee Cronin'den Mumya (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/eCg1FNCwiUIkzyuiTtMMfjmx4Za.jpg" group-title="Filmler | Geil | TR Dublaj",Lee Cronin'den Mumya (2026)
+https://veev.to/e/by1nl8143d1n
 #EXTINF:-1 tvg-id="" tvg-name="Way of the Warrior Kid (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg" group-title="Filmler | Geil | TR Dublaj",Way of the Warrior Kid (2026)
 https://dood.yt/w/oiDFTGtqjS
 #EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/1Xkpx33q2wZ9DEfdJbz1l1id00A.jpg" group-title="Filmler | Geil | TR Dublaj",Clayface (2026)
@@ -7632,16 +7396,24 @@ https://dood.yt/w/jlLdr5U8AH
 https://mixdrop.ps/f/wllkd33wb9xpq7
 #EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi: Aramızdalar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg" group-title="Filmler | Geil | TR Dublaj",Ruhlar Bölgesi: Aramızdalar (2026)
 https://vidsonic.net/e/gki8t09lfs17
+#EXTINF:-1 tvg-id="" tvg-name="Sürüş - Yalancılar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/wkIk82YOiFSay7qdFjihSE99CLy.jpg" group-title="Filmler | Geil | TR Dublaj",Sürüş - Yalancılar (2026)
+https://dood.to/e/l9iqla0jxw4i
 #EXTINF:-1 tvg-id="" tvg-name="İsyan (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/2iUs37uU9kKMxme1S08JlJ7RqJw.jpg" group-title="Filmler | Geil | TR Dublaj",İsyan (2026)
 https://dood.yt/w/C05TI8yMS3
-#EXTINF:-1 tvg-id="" tvg-name="Resident Evil (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yXs3qdcTxteZnZZH78xvm7Q6iK2.jpg" group-title="Filmler | Geil | TR Dublaj",Resident Evil (2026)
-https://dood.yt/w/1ibJNMkU6c
+#EXTINF:-1 tvg-id="" tvg-name="Kötü Ruh: Cehennem Ateşi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iViNADqAm9NNfVeOsPUmF44ND35.jpg" group-title="Filmler | Geil | TR Dublaj",Kötü Ruh: Cehennem Ateşi (2026)
+https://dood.yt/w/uuhzxeNHtO
 #EXTINF:-1 tvg-id="" tvg-name="Minyonlar ve Canavarlar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/hNXw1I4GmLCbSdbnduoR7SVY8Jv.jpg" group-title="Filmler | Geil | TR Dublaj",Minyonlar ve Canavarlar (2026)
 https://dood.yt/w/iI9AJcgMdh
+#EXTINF:-1 tvg-id="" tvg-name="Resident Evil (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yXs3qdcTxteZnZZH78xvm7Q6iK2.jpg" group-title="Filmler | Geil | TR Dublaj",Resident Evil (2026)
+https://dood.yt/w/1ibJNMkU6c
 #EXTINF:-1 tvg-id="" tvg-name="Ebenezer: Bir Noel Şarkısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/vUEIcdHPXJ0JTkKqaxpoHKmx4mI.jpg" group-title="Filmler | Geil | TR Dublaj",Ebenezer: Bir Noel Şarkısı (2026)
 https://mixdrop.ps/f/r66w760rfl7kl6
 #EXTINF:-1 tvg-id="" tvg-name="In the Grey (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg" group-title="Filmler | Geil | TR Dublaj",In the Grey (2026)
 https://dood.yt/w/2aRSvPAg8J
+#EXTINF:-1 tvg-id="" tvg-name="Digger (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tPvspXZzprJhYu6jGXvX1myfmlj.jpg" group-title="Filmler | Geil | TR Dublaj",Digger (2026)
+https://dood.yt/w/hrtD4L902v
+#EXTINF:-1 tvg-id="" tvg-name="Saklambaç 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg" group-title="Filmler | Geil | TR Dublaj",Saklambaç 2 (2026)
+https://dood.yt/w/Xa1WXI777Q
 #EXTINF:-1 tvg-id="" tvg-name="Star Wars: Mandalorian ve Grogu (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/twJgioJt2pe3yUmmth5obRxRgnM.jpg" group-title="Filmler | Geil | TR Dublaj",Star Wars: Mandalorian ve Grogu (2026)
 https://dood.yt/w/jE8b7Gg6Rs
 #EXTINF:-1 tvg-id="" tvg-name="Savaş Kupası (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg" group-title="Filmler | Geil | TR Dublaj",Savaş Kupası (2026)
@@ -7660,22 +7432,32 @@ https://dood.yt/w/FFuSlebX9K
 https://dood.yt/w/hdlaH5PZox
 #EXTINF:-1 tvg-id="" tvg-name="Davet (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zs9BCL44LFPaQwWIvsIokP6r3mG.jpg" group-title="Filmler | Geil | TR Dublaj",Davet (2026)
 https://dood.yt/w/kBP0zJHPm3
+#EXTINF:-1 tvg-id="" tvg-name="Aşkın Büyüsü 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg" group-title="Filmler | Geil | TR Dublaj",Aşkın Büyüsü 2 (2026)
+https://dood.yt/w/I2K31kQwwq
 #EXTINF:-1 tvg-id="" tvg-name="Balina Düşüşü (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/uIkjsuUOMnliwh0l7OorEbzCvdz.jpg" group-title="Filmler | Geil | TR Dublaj",Balina Düşüşü (2026)
 https://dood.yt/w/cktmGxtP5P
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Yaşam (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iJliiWkqzr8sFJ7FHyJI5SeZXcr.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk ve Yaşam (2026)
+https://dood.yt/w/dfb2TSYpeA
+#EXTINF:-1 tvg-id="" tvg-name="Fall 2: Ölümcül Tırmanış (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zP0U2J7eyrbRhgmDWa0xcWTqvqR.jpg" group-title="Filmler | Geil | TR Dublaj",Fall 2: Ölümcül Tırmanış (2026)
+https://dood.yt/w/SLgni4NQNm
 #EXTINF:-1 tvg-id="" tvg-name="Köpek ve Yıldızlar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg" group-title="Filmler | Geil | TR Dublaj",Köpek ve Yıldızlar (2026)
 https://dood.yt/w/yeaKVBXdBs
+#EXTINF:-1 tvg-id="" tvg-name="Kâinatın Hâkimleri (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg" group-title="Filmler | Geil | TR Dublaj",Kâinatın Hâkimleri (2026)
+https://veev.to/e/ruypginnccta
 #EXTINF:-1 tvg-id="" tvg-name="Yıkım Ekibi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qDg6i7uqiq6K3PNHlVQz0MmZSX.jpg" group-title="Filmler | Geil | TR Dublaj",Yıkım Ekibi (2026)
 https://dood.yt/w/4tRUWLEWNm
+#EXTINF:-1 tvg-id="" tvg-name="The Rip (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg" group-title="Filmler | Geil | TR Dublaj",The Rip (2026)
+https://dood.yt/w/gBwsWq8Hx8
 #EXTINF:-1 tvg-id="" tvg-name="Merhamet Yok (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iWuSPdmKRj6qJWhNGewkbw3zPu7.jpg" group-title="Filmler | Geil | TR Dublaj",Merhamet Yok (2026)
 https://dood.yt/w/PrVofdudYS
 #EXTINF:-1 tvg-id="" tvg-name="Hope (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/bwJE5UPzgiANYmux3t1dccYU0yc.jpg" group-title="Filmler | Geil | TR Dublaj",Hope (2026)
 https://dood.yt/w/ebvn5eD2ku
-#EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg’in Günlüğü: Tam Bir Felaket! (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/nFUiYHvaC7uOCK6oNKQdhQs9eEo.jpg" group-title="Filmler | Geil | TR Dublaj",Saftirik Greg’in Günlüğü: Tam Bir Felaket! (2026)
-https://dood.yt/w/vt5IGMzIKL
 #EXTINF:-1 tvg-id="" tvg-name="Şeytan Marka Giyer 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg" group-title="Filmler | Geil | TR Dublaj",Şeytan Marka Giyer 2 (2026)
 https://dood.yt/w/7OBjwEn5yh
 #EXTINF:-1 tvg-id="" tvg-name="Backrooms (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/pR7HAA2STN78NN7egkrp9DsKI7c.jpg" group-title="Filmler | Geil | TR Dublaj",Backrooms (2026)
 https://dood.yt/w/Q95KkhmvWf
+#EXTINF:-1 tvg-id="" tvg-name="Can Dostumun Mükemmel Noel'i (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg" group-title="Filmler | Geil | TR Dublaj",Can Dostumun Mükemmel Noel'i (2026)
+https://dood.yt/w/uGhVxobCB3
 #EXTINF:-1 tvg-id="" tvg-name="Oak Caddesi'nin Sonu (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/fqrxqGU4UQqYLumLLx7W0ewGl77.jpg" group-title="Filmler | Geil | TR Dublaj",Oak Caddesi'nin Sonu (2026)
 https://dood.yt/w/Gdx1rc4hjf
 #EXTINF:-1 tvg-id="" tvg-name="Verity: Gerçeğin Diğer Kıyısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yKLBWj6KXJNgRQtzZ9aCgSxyYEC.jpg" group-title="Filmler | Geil | TR Dublaj",Verity: Gerçeğin Diğer Kıyısı (2026)
@@ -7694,34 +7476,40 @@ https://dood.yt/w/O0IU3zcYQs
 https://dood.yt/w/VEuwD88bVz
 #EXTINF:-1 tvg-id="" tvg-name="Sosyal Hesaplaşma (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg" group-title="Filmler | Geil | TR Dublaj",Sosyal Hesaplaşma (2026)
 https://dood.yt/w/Lmq0RmlHmu
-#EXTINF:-1 tvg-id="" tvg-name="Blue Film (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/7yqMtaRMPgntGcDtYySv7XfTsDB.jpg" group-title="Filmler | Geil | TR Dublaj",Blue Film (2026)
-https://dood.yt/w/nwlxeOyyYI
 #EXTINF:-1 tvg-id="" tvg-name="Çok Özel Bir Koruma (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg" group-title="Filmler | Geil | TR Dublaj",Çok Özel Bir Koruma (2026)
 https://dood.yt/w/n4zGfwSQuD
 #EXTINF:-1 tvg-id="" tvg-name="Buddy (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qgypiPLlCo2BEAqB2Nk4E3pAMG9.jpg" group-title="Filmler | Geil | TR Dublaj",Buddy (2026)
 https://dood.yt/w/z55aVNYdgJ
 #EXTINF:-1 tvg-id="" tvg-name="Primetime (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg" group-title="Filmler | Geil | TR Dublaj",Primetime (2026)
 https://dood.yt/w/HgyilhhkP2
+#EXTINF:-1 tvg-id="" tvg-name="Saftirik Greg’in Günlüğü: Tam Bir Felaket! (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/nFUiYHvaC7uOCK6oNKQdhQs9eEo.jpg" group-title="Filmler | Geil | TR Dublaj",Saftirik Greg’in Günlüğü: Tam Bir Felaket! (2026)
+https://dood.yt/w/vt5IGMzIKL
 #EXTINF:-1 tvg-id="" tvg-name="Hansel & Gretel's Halloween (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg" group-title="Filmler | Geil | TR Dublaj",Hansel & Gretel's Halloween (2026)
 https://mixdrop.ps/f/mkdxjnl3uxwwogz
+#EXTINF:-1 tvg-id="" tvg-name="Paris'in Ruhu (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/1ehMW3tG11vfyfjMmYR580Jd6fg.jpg" group-title="Filmler | Geil | TR Dublaj",Paris'in Ruhu (2026)
+https://dood.yt/w/U6cTWTCN61
+#EXTINF:-1 tvg-id="" tvg-name="A Story of Derry (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg" group-title="Filmler | Geil | TR Dublaj",A Story of Derry (2026)
+https://dood.yt/w/SzP1qDLbre
 #EXTINF:-1 tvg-id="" tvg-name="Firavun Faresi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/l80bthReoL08m8oU74R4ZMxgnGZ.jpg" group-title="Filmler | Geil | TR Dublaj",Firavun Faresi (2026)
 https://dood.yt/w/TZ5smNijrj
+#EXTINF:-1 tvg-id="" tvg-name="“Uğultulu Tepeler” (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tBtungYBSGJZylDnXU6xyqySrex.jpg" group-title="Filmler | Geil | TR Dublaj",“Uğultulu Tepeler” (2026)
+https://dood.yt/w/IYo0cadjAA
 #EXTINF:-1 tvg-id="" tvg-name="Diğer Anne (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/a0373Ae8HxzB7vVawkvJe9rn4vN.jpg" group-title="Filmler | Geil | TR Dublaj",Diğer Anne (2026)
 https://dood.yt/w/QJcZMNt95k
 #EXTINF:-1 tvg-id="" tvg-name="Supergirl (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qXrV3K4aCENHlp7zbrDnGqci7wj.jpg" group-title="Filmler | Geil | TR Dublaj",Supergirl (2026)
 https://dood.yt/w/0LQYBeIiCE
-#EXTINF:-1 tvg-id="" tvg-name="“Uğultulu Tepeler” (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tBtungYBSGJZylDnXU6xyqySrex.jpg" group-title="Filmler | Geil | TR Dublaj",“Uğultulu Tepeler” (2026)
-https://dood.yt/w/IYo0cadjAA
-#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/p7rhLltWk0wx6cNB0uPl95wPTUG.jpg" group-title="Filmler | Geil | TR Dublaj",Street Fighter (2026)
-https://dood.yt/w/FqR1083yOU
+#EXTINF:-1 tvg-id="" tvg-name="Man of War (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/vt0RqHlqfUzeiBEVQvp43yY2076.jpg" group-title="Filmler | Geil | TR Dublaj",Man of War (2026)
+https://dood.yt/w/vc3SvkDhMv
 #EXTINF:-1 tvg-id="" tvg-name="Sihirli Torba (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/3ts1m51RycnJSrDNK7kPYO7IGfy.jpg" group-title="Filmler | Geil | TR Dublaj",Sihirli Torba (2026)
 https://dood.yt/w/OuXcrSb2Ik
+#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/p7rhLltWk0wx6cNB0uPl95wPTUG.jpg" group-title="Filmler | Geil | TR Dublaj",Street Fighter (2026)
+https://dood.yt/w/FqR1083yOU
+#EXTINF:-1 tvg-id="" tvg-name="Bir Banka Nasıl Soyulur (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Banka Nasıl Soyulur (2026)
+https://dood.yt/w/KWYBC160SN
 #EXTINF:-1 tvg-id="" tvg-name="Greenland: Kıyamet (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/AnF3A3TRkFgYyXcC3KO6g6ssfnu.jpg" group-title="Filmler | Geil | TR Dublaj",Greenland: Kıyamet (2026)
 https://dood.yt/w/oBEsBmzPcJ
 #EXTINF:-1 tvg-id="" tvg-name="En Uzun Noel (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg" group-title="Filmler | Geil | TR Dublaj",En Uzun Noel (2026)
 https://dood.yt/w/DOdV1zvgQo
-#EXTINF:-1 tvg-id="" tvg-name="Bir Banka Nasıl Soyulur (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Banka Nasıl Soyulur (2026)
-https://dood.yt/w/KWYBC160SN
 #EXTINF:-1 tvg-id="" tvg-name="Korkunç Bir Film (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9mia27aPqVkvPtFbHZphG0tXpXY.jpg" group-title="Filmler | Geil | TR Dublaj",Korkunç Bir Film (2026)
 https://veev.to/e/7ugbif9489vd
 #EXTINF:-1 tvg-id="" tvg-name="Çılgın Feminist Sevgilim (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/hCfh4EaIrUJSUoK1zzh034naIUJ.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Feminist Sevgilim (2026)
@@ -7730,32 +7518,38 @@ https://voe.sx/fhhfcaxzbjah
 https://dood.yt/w/1d5VuI58jX
 #EXTINF:-1 tvg-id="" tvg-name="Karlar Düşerken Aşk (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/i4uiZVLYhlmfvreLOdmR37MBZNk.jpg" group-title="Filmler | Geil | TR Dublaj",Karlar Düşerken Aşk (2026)
 https://dood.yt/w/mxIpAgauWe
-#EXTINF:-1 tvg-id="" tvg-name="Klara ile Güneş (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg" group-title="Filmler | Geil | TR Dublaj",Klara ile Güneş (2026)
-https://dood.yt/w/7qezz6jBJe
 #EXTINF:-1 tvg-id="" tvg-name="Çığlık 7 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zCgNJJXXYmajAW5qPxRKO0vSsQ3.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık 7 (2026)
 https://dood.yt/w/TjbZPTEegP
+#EXTINF:-1 tvg-id="" tvg-name="Kıyamet Z: Yeni Dünya (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg" group-title="Filmler | Geil | TR Dublaj",Kıyamet Z: Yeni Dünya (2026)
+https://dood.yt/w/knfilcFlWh
+#EXTINF:-1 tvg-id="" tvg-name="Klara ile Güneş (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/sb3WR4suBh7AsY6TCI0kCyU1SsZ.jpg" group-title="Filmler | Geil | TR Dublaj",Klara ile Güneş (2026)
+https://dood.yt/w/7qezz6jBJe
 #EXTINF:-1 tvg-id="" tvg-name="The Gallerist (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg" group-title="Filmler | Geil | TR Dublaj",The Gallerist (2026)
 https://dood.yt/w/0dHRRc5kra
 #EXTINF:-1 tvg-id="" tvg-name="Amazonda Dehşet (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg" group-title="Filmler | Geil | TR Dublaj",Amazonda Dehşet (2026)
 https://dood.yt/w/ej4FsMQglt
+#EXTINF:-1 tvg-id="" tvg-name="The Fix (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg" group-title="Filmler | Geil | TR Dublaj",The Fix (2026)
+https://dood.yt/w/RcJaBtpYE7
 #EXTINF:-1 tvg-id="" tvg-name="Gül Budama (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/rsHEVjzxU8cxz1sm3vboj99daNv.jpg" group-title="Filmler | Geil | TR Dublaj",Gül Budama (2026)
 https://dood.yt/w/Ak9ZuVlvUC
-#EXTINF:-1 tvg-id="" tvg-name="Canavar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg" group-title="Filmler | Geil | TR Dublaj",Canavar (2026)
-https://mixdrop.ps/f/xwwgx46pheqd1m
+#EXTINF:-1 tvg-id="" tvg-name="Sex Drive (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5fPMOvgKCDmvJHL3zbeldOiTwDr.jpg" group-title="Filmler | Geil | TR Dublaj",Sex Drive (2026)
+https://mixdrop.ps/f/vknm46w1a1kqln
 #EXTINF:-1 tvg-id="" tvg-name="Demon Slayer: Sonsuzluk Kalesi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/eIM28fkVIhPKkjOjfS01UAZXPM8.jpg" group-title="Filmler | Geil | TR Dublaj",Demon Slayer: Sonsuzluk Kalesi (2025)
 https://dood.yt/w/5cDGqEMX0B
 #EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man - The Movie: Reze Arc (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/dUbacBfy6M0EBLPssQhJFhtHxIU.jpg" group-title="Filmler | Geil | TR Dublaj",Chainsaw Man - The Movie: Reze Arc (2025)
 https://dood.to/d/j75ek19lb287
 #EXTINF:-1 tvg-id="" tvg-name="Gölge Avı (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/o25Tk1FYQi2BLk0OEAvx2h69QvB.jpg" group-title="Filmler | Geil | TR Dublaj",Gölge Avı (2025)
 https://dood.yt/w/cHj1bTSAHu
-#EXTINF:-1 tvg-id="" tvg-name="K-Pop: İblis Avcıları (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg" group-title="Filmler | Geil | TR Dublaj",K-Pop: İblis Avcıları (2025)
-https://dood.yt/w/2KucECcnPm
 #EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/7boG6uqhMHNuAyYIiLCUgxFzZGJ.jpg" group-title="Filmler | Geil | TR Dublaj",Ejderhanı Nasıl Eğitirsin (2025)
 https://dood.yt/w/k0EzmhVMhw
+#EXTINF:-1 tvg-id="" tvg-name="K-Pop: İblis Avcıları (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg" group-title="Filmler | Geil | TR Dublaj",K-Pop: İblis Avcıları (2025)
+https://dood.yt/w/2KucECcnPm
 #EXTINF:-1 tvg-id="" tvg-name="F1 Filmi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/825brjnT8bJGLSaP6GEw5mIGjZp.jpg" group-title="Filmler | Geil | TR Dublaj",F1 Filmi (2025)
 https://dood.yt/w/6vypIF9HkO
 #EXTINF:-1 tvg-id="" tvg-name="Predator: Vahşi Topraklar (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/fBmLlHKvDuvO4316qzqaDxEuKsg.jpg" group-title="Filmler | Geil | TR Dublaj",Predator: Vahşi Topraklar (2025)
 https://dood.yt/w/c4GKKYisqZ
+#EXTINF:-1 tvg-id="" tvg-name="Uçurum (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/dHas0sO6FBQU4n5m2AjB8BE9mmZ.jpg" group-title="Filmler | Geil | TR Dublaj",Uçurum (2025)
+https://dood.yt/w/abHUVzXFTz
 #EXTINF:-1 tvg-id="" tvg-name="Zootropolis 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/xdvMX5L7bdonl2geaXL3laTCSr2.jpg" group-title="Filmler | Geil | TR Dublaj",Zootropolis 2 (2025)
 https://dood.yt/w/jv5DPcJq9w
 #EXTINF:-1 tvg-id="" tvg-name="Avatar: Ateş ve Kül (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/8kknNk7PbOcDUXynUZYZ7EHnKAA.jpg" group-title="Filmler | Geil | TR Dublaj",Avatar: Ateş ve Kül (2025)
@@ -7784,8 +7578,6 @@ https://dood.yt/w/DURZXGTDNI
 https://dood.yt/w/xASpUF4rmK
 #EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible  - Son Hesaplaşma (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/d2HIdVIzuIUgIBxL4N0C9XeNeSX.jpg" group-title="Filmler | Geil | TR Dublaj",Mission: Impossible  - Son Hesaplaşma (2025)
 https://dood.yt/w/OGBiT5W0F1
-#EXTINF:-1 tvg-id="" tvg-name="Lilo & Stiç (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/vELzNe965c2YMhNBOVvftXifLHK.jpg" group-title="Filmler | Geil | TR Dublaj",Lilo & Stiç (2025)
-https://dood.yt/w/aYFTXDEK5Z
 #EXTINF:-1 tvg-id="" tvg-name="Son Durak: Kan Bağı (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/1ZLfwCHm3AefZmBmQsIm2ElU5LP.jpg" group-title="Filmler | Geil | TR Dublaj",Son Durak: Kan Bağı (2025)
 https://dood.yt/w/pCzKMYOOwo
 #EXTINF:-1 tvg-id="" tvg-name="Kusursuz Arkadaş (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/6guIbrI70MtDVVI2sMjanwHtXds.jpg" group-title="Filmler | Geil | TR Dublaj",Kusursuz Arkadaş (2025)
@@ -7798,8 +7590,12 @@ https://dood.yt/w/3XIpxp0Cvl
 https://veev.to/e/ABihZ2igMFnNA7tfFpCwxixBDj1I1vgNkiaZZN
 #EXTINF:-1 tvg-id="" tvg-name="Ağır İşçi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/z5DCFQ1TiyiZF1OwAkNUSE3OHEr.jpg" group-title="Filmler | Geil | TR Dublaj",Ağır İşçi (2025)
 https://dood.yt/w/ws8l1br3sJ
+#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/9r5MhviULOsrmHb3IUwCt6I2Bf.jpg" group-title="Filmler | Geil | TR Dublaj",28 Yıl Sonra (2025)
+https://dood.yt/w/aBwiLGwxTs
 #EXTINF:-1 tvg-id="" tvg-name="Sihirbazlar Çetesi: Daha Bir Şey Görmediniz (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/aQdgrY0mvmyBH4JROceFjauWzUH.jpg" group-title="Filmler | Geil | TR Dublaj",Sihirbazlar Çetesi: Daha Bir Şey Görmediniz (2025)
 https://dood.yt/w/OZcVEp1pgW
+#EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Yeniden Doğuş (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/4P5TT9IXEfhBqzcgmDonrvMgbMv.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World: Yeniden Doğuş (2025)
+https://dood.yt/w/30yLc7QPVc
 #EXTINF:-1 tvg-id="" tvg-name="Bir Minecraft Filmi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/vltxj7fjoSp3z9PAxfzoJ3UjvOR.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Minecraft Filmi (2025)
 https://voe.sx/nhatxiajqvf3
 #EXTINF:-1 tvg-id="" tvg-name="Kaptan Amerika: Cesur Yeni Dünya (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/pDRk4CHForp28shN9V0DgB0BnW8.jpg" group-title="Filmler | Geil | TR Dublaj",Kaptan Amerika: Cesur Yeni Dünya (2025)
@@ -7818,22 +7614,24 @@ https://dood.yt/w/vb9fCuhJEc
 https://dood.yt/w/uz6TanvS37
 #EXTINF:-1 tvg-id="" tvg-name="Ters Yüz 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/xYqeUheNCep7ll9AotOcclGhP0X.jpg" group-title="Filmler | Geil | TR Dublaj",Ters Yüz 2 (2024)
 https://dood.yt/w/IYRdikq0nO
+#EXTINF:-1 tvg-id="" tvg-name="Furiosa: Bir Mad Max Destanı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/n1AkCpSi2KylD97xf1PUur3YJRk.jpg" group-title="Filmler | Geil | TR Dublaj",Furiosa: Bir Mad Max Destanı (2024)
+https://dood.yt/w/IOBxTKaVKf
 #EXTINF:-1 tvg-id="" tvg-name="Bad Boys: Ya Hep Ya Hiç (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/ktlDbB2nBdf4zhzmWgN7PGOWcik.jpg" group-title="Filmler | Geil | TR Dublaj",Bad Boys: Ya Hep Ya Hiç (2024)
 https://vidoza.net/w/mdvbsp9vh9y7.html
 #EXTINF:-1 tvg-id="" tvg-name="Arıcı: Ölüm Kovanı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/4WKkyMWaI1RdDjF2TSMp7ZMHn31.jpg" group-title="Filmler | Geil | TR Dublaj",Arıcı: Ölüm Kovanı (2024)
 https://dood.yt/w/d0oqMLymYQ
 #EXTINF:-1 tvg-id="" tvg-name="Mufasa: Aslan Kral (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/9kNoxoZqpriNLh9OSECyBZc3DZW.jpg" group-title="Filmler | Geil | TR Dublaj",Mufasa: Aslan Kral (2024)
 https://dood.yt/w/PjXVnTqXU6
+#EXTINF:-1 tvg-id="" tvg-name="Konsey (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/u5iu2SRjXRpcu6gDkCXS1itguyk.jpg" group-title="Filmler | Geil | TR Dublaj",Konsey (2024)
+https://dood.yt/w/BUsvRuL3d4
 #EXTINF:-1 tvg-id="" tvg-name="Alien: Romulus (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg" group-title="Filmler | Geil | TR Dublaj",Alien: Romulus (2024)
 https://dood.yt/w/x6oLrJTPGm
 #EXTINF:-1 tvg-id="" tvg-name="Cevher (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/rNrBHeqnDA8aHIz9eYkBskcKhq7.jpg" group-title="Filmler | Geil | TR Dublaj",Cevher (2024)
 https://dood.yt/w/nzsi6x2sXH
 #EXTINF:-1 tvg-id="" tvg-name="Anora (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/zdJP1EvyL6G58NIQJj0n5T2l7u7.jpg" group-title="Filmler | Geil | TR Dublaj",Anora (2024)
 https://dood.yt/w/EL3Bj7PbW2
-#EXTINF:-1 tvg-id="" tvg-name="Moana 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/3C9jcjZSwRVDk83VgBK7WU5qVQ8.jpg" group-title="Filmler | Geil | TR Dublaj",Moana 2 (2024)
-https://dood.yt/w/7QJa5lh1E8
-#EXTINF:-1 tvg-id="" tvg-name="Kung Fu Panda 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/ewHfahsUgKtvYJwmwVuNsKwkc39.jpg" group-title="Filmler | Geil | TR Dublaj",Kung Fu Panda 4 (2024)
-https://mixdrop.ps/f/el6qkg8vbq0vwd9
+#EXTINF:-1 tvg-id="" tvg-name="Godzilla ve Kong: Yeni İmparatorluk (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/6Hwzl9hP58DQcgju1MbqhADLo4Z.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla ve Kong: Yeni İmparatorluk (2024)
+https://dood.to/e/vcljohfm9fsv
 #EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/t61Yo3P7k0rBO4Oq9whSj0nX5Fc.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Hırsız 4 (2024)
 https://dood.yt/w/XbkQ1bMU60
 #EXTINF:-1 tvg-id="" tvg-name="Dublör (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/mfSDEiuMiZyzr1dCyHxbQVxoQMk.jpg" group-title="Filmler | Geil | TR Dublaj",Dublör (2024)
@@ -7842,24 +7640,36 @@ https://dood.yt/w/VlhDnJATwN
 https://dood.yt/w/6P3pZGfUFo
 #EXTINF:-1 tvg-id="" tvg-name="Bar Fedaisi (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/sIhQe2apdlALHuDr8m2IKWib6uP.jpg" group-title="Filmler | Geil | TR Dublaj",Bar Fedaisi (2024)
 https://dood.yt/w/jHvQk7mksx
+#EXTINF:-1 tvg-id="" tvg-name="Wicked (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/qaqQqYRjK3djrOZAeKQBdVFtQqh.jpg" group-title="Filmler | Geil | TR Dublaj",Wicked (2024)
+https://veev.to/e/2ElXNlQV7uKHj1BFPe4HHcwOtxzvP7Y2kQWfhgf
 #EXTINF:-1 tvg-id="" tvg-name="Rekabet (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/kfMGUZ7JEtLZEqlvIijbUmHRn5V.jpg" group-title="Filmler | Geil | TR Dublaj",Rekabet (2024)
 https://dood.yt/w/LPRP8H8rGy
+#EXTINF:-1 tvg-id="" tvg-name="Nosferatu (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/oHmwlW121vqSPvD27sRTRco1Vz6.jpg" group-title="Filmler | Geil | TR Dublaj",Nosferatu (2024)
+https://dood.to/d/4f7jziv4ew2k
 #EXTINF:-1 tvg-id="" tvg-name="Venom: Son Dans (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/zXuJod6c9NyPwHJiT3HxsZDquLZ.jpg" group-title="Filmler | Geil | TR Dublaj",Venom: Son Dans (2024)
 https://dood.yt/w/FBz3KllEcz
+#EXTINF:-1 tvg-id="" tvg-name="Joker: İkili Delilik (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/tXF2p2hthwXDXvCyXcwWuJKgaHD.jpg" group-title="Filmler | Geil | TR Dublaj",Joker: İkili Delilik (2024)
+https://dood.to/e/qrvxi8jcvw7c
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Örümcek-Evrenine Geçiş (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/2k49onFB4SnbMWgczIhf1JWl6Tr.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Örümcek-Evrenine Geçiş (2023)
 https://voe.sx/1rnmsulpxcn8
 #EXTINF:-1 tvg-id="" tvg-name="Oppenheimer (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/mmZi0tyPFfbcCqEsJIPxVldCPOL.jpg" group-title="Filmler | Geil | TR Dublaj",Oppenheimer (2023)
 https://dood.to/d/yj067zsuxag1
 #EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları 3 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/fbK6py6t9ikhWbsz3tIeXgiBCCn.jpg" group-title="Filmler | Geil | TR Dublaj",Galaksinin Koruyucuları 3 (2023)
 https://dood.yt/w/CpTUKVRZcB
+#EXTINF:-1 tvg-id="" tvg-name="Benim Hatam (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/gp31EwMH5D2bftOjscwkgTmoLAB.jpg" group-title="Filmler | Geil | TR Dublaj",Benim Hatam (2023)
+https://dood.to/e/2v74ll3g5mi5
 #EXTINF:-1 tvg-id="" tvg-name="John Wick: Bölüm 4 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/6jS780bEkQRPLEPWvZ0MGQ0EI4j.jpg" group-title="Filmler | Geil | TR Dublaj",John Wick: Bölüm 4 (2023)
 https://dood.yt/w/plVrUM66HG
-#EXTINF:-1 tvg-id="" tvg-name="Geride Kalanlar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/eUjdYgEo3m3Pq4jbHKUz2bGotWb.jpg" group-title="Filmler | Geil | TR Dublaj",Geride Kalanlar (2023)
-https://dood.yt/w/gGrAR4Ay2j
 #EXTINF:-1 tvg-id="" tvg-name="Godzilla Minus One (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/dHiXX2YPkkxQ8XvR49xuX0XoGar.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla Minus One (2023)
 https://dood.yt/w/aH3lQHXgYF
+#EXTINF:-1 tvg-id="" tvg-name="Zavallılar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/jzgOjZ71TcHqWHzUsWdTvvnisob.jpg" group-title="Filmler | Geil | TR Dublaj",Zavallılar (2023)
+https://dood.yt/w/7IgcxXmijL
+#EXTINF:-1 tvg-id="" tvg-name="Geride Kalanlar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/eUjdYgEo3m3Pq4jbHKUz2bGotWb.jpg" group-title="Filmler | Geil | TR Dublaj",Geride Kalanlar (2023)
+https://dood.yt/w/gGrAR4Ay2j
 #EXTINF:-1 tvg-id="" tvg-name="Süper Mario Kardeşler Filmi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/1AlZ25eQsA36dMzVmUuorTjwgAy.jpg" group-title="Filmler | Geil | TR Dublaj",Süper Mario Kardeşler Filmi (2023)
 https://dood.yt/w/Hl6S0IvA5R
+#EXTINF:-1 tvg-id="" tvg-name="Elemental: Doğanın Güçleri (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/8cv1usgB33fqyRjzbKnTGkCiNvi.jpg" group-title="Filmler | Geil | TR Dublaj",Elemental: Doğanın Güçleri (2023)
+https://dood.yt/w/Sb6K3UsD9l
 #EXTINF:-1 tvg-id="" tvg-name="Bir Düşüşün Anatomisi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/qhnwiOV3nMmbEOuwesr1xyezWOp.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Düşüşün Anatomisi (2023)
 https://dood.to/e/4mmwhngbkjfg
 #EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible - Ölümcül Hesaplaşma Birinci Bölüm (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/5YovinYscJsSoG84malVVftFaCH.jpg" group-title="Filmler | Geil | TR Dublaj",Mission: Impossible - Ölümcül Hesaplaşma Birinci Bölüm (2023)
@@ -7872,10 +7682,14 @@ https://dood.yt/w/94jByJpoCS
 https://dood.yt/w/9OYgeZ9ze2
 #EXTINF:-1 tvg-id="" tvg-name="Transformers: Canavarların Yükselişi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/dliDBovX7XM42YnK5bZXLu44Rrr.jpg" group-title="Filmler | Geil | TR Dublaj",Transformers: Canavarların Yükselişi (2023)
 https://dood.yt/w/UHYMEnjize
+#EXTINF:-1 tvg-id="" tvg-name="Wonka (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/lfYTDWhYeUTWMznPMgWD2DFCACL.jpg" group-title="Filmler | Geil | TR Dublaj",Wonka (2023)
+https://dood.yt/w/NE3vl6nyn7
 #EXTINF:-1 tvg-id="" tvg-name="Paw Patrol: Süper Film (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/rrYuQAkSafUet4Xn4ao2uxOJ2P4.jpg" group-title="Filmler | Geil | TR Dublaj",Paw Patrol: Süper Film (2023)
 https://dood.yt/w/jhWS00T5g7
 #EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 10 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/Am1mIWClibXSNcDudFRV9F9RdBm.jpg" group-title="Filmler | Geil | TR Dublaj",Hızlı ve Öfkeli 10 (2023)
 https://dood.yt/w/ikCT85CkSa
+#EXTINF:-1 tvg-id="" tvg-name="Barbie (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/iPtla6hJOerwsgw0zMxyEI6pR3Q.jpg" group-title="Filmler | Geil | TR Dublaj",Barbie (2023)
+https://mixdrop.ps/f/wlnm31djt0qm7pl
 #EXTINF:-1 tvg-id="" tvg-name="Çığlık 6 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/l16wpQSFzdmAiMc8kD8SumxqBvL.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık 6 (2023)
 https://dood.yt/w/rKh9MQZgei
 #EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Kuşların ve Yılanların Şarkısı (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/fpCw9qWv7EWkpLcNoSBxlIin8ZG.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları: Kuşların ve Yılanların Şarkısı (2023)
@@ -7940,22 +7754,32 @@ https://dood.yt/w/R0WjDvWQ2N
 https://dood.yt/w/RUCzpnLgc3
 #EXTINF:-1 tvg-id="" tvg-name="İntikam Vakti (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/vb2RG9QJDiT35K8AjoNwecDaImm.jpg" group-title="Filmler | Geil | TR Dublaj",İntikam Vakti (2021)
 https://dood.yt/w/boUEJP7oEe
+#EXTINF:-1 tvg-id="" tvg-name="Enkanto: Sihirli Dünya (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/8IqZyN9urUNlT4OeUkQULc2Hv95.jpg" group-title="Filmler | Geil | TR Dublaj",Enkanto: Sihirli Dünya (2021)
+https://dood.yt/w/1Becwci6GM
 #EXTINF:-1 tvg-id="" tvg-name="Shang-Chi ve On Halka Efsanesi (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/nuFRut0rHI7L2NqC3RyYu6Tj8Od.jpg" group-title="Filmler | Geil | TR Dublaj",Shang-Chi ve On Halka Efsanesi (2021)
 https://dood.yt/w/euDblXKcEs
 #EXTINF:-1 tvg-id="" tvg-name="The Suicide Squad: İntihar Timi (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/aNAPhYZejmkSkzXSdFdAifCOw0Z.jpg" group-title="Filmler | Geil | TR Dublaj",The Suicide Squad: İntihar Timi (2021)
 https://dood.yt/w/Qvr83RWkrB
+#EXTINF:-1 tvg-id="" tvg-name="Gerçek Kahraman (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/4zLpPo5aj7kBTP5nU0vj1juzz4u.jpg" group-title="Filmler | Geil | TR Dublaj",Gerçek Kahraman (2021)
+https://dood.yt/w/xHHHkAJZcf
 #EXTINF:-1 tvg-id="" tvg-name="Ölmek İçin Zaman Yok (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/rI3Qe9hGsPLqs3QlXTlEvz4GWrw.jpg" group-title="Filmler | Geil | TR Dublaj",Ölmek İçin Zaman Yok (2021)
 https://dood.yt/w/XOqTPOERdg
-#EXTINF:-1 tvg-id="" tvg-name="Don't Look Up (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/j42pUYxgO0zg414d3PG3ug6OcJG.jpg" group-title="Filmler | Geil | TR Dublaj",Don't Look Up (2021)
-https://dood.yt/w/TEyTD4RaTY
+#EXTINF:-1 tvg-id="" tvg-name="PAW Patrol Filmi (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/fRs2lEzWiXKaHyU2qj8QOX8rdxf.jpg" group-title="Filmler | Geil | TR Dublaj",PAW Patrol Filmi (2021)
+https://dood.yt/w/m2eNIxpsYJ
+#EXTINF:-1 tvg-id="" tvg-name="Black Widow (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/iMEOdAaAm0ITMfH7nubY6ZQJC76.jpg" group-title="Filmler | Geil | TR Dublaj",Black Widow (2021)
+https://dood.yt/w/nKmRmMXgic
+#EXTINF:-1 tvg-id="" tvg-name="Eternals (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg" group-title="Filmler | Geil | TR Dublaj",Eternals (2021)
+https://dood.yt/w/09iXz2mqmq
+#EXTINF:-1 tvg-id="" tvg-name="Venom: Zehirli Öfke 2 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/ia0Q1KKvSWwYbywWcm49uXIZCZ3.jpg" group-title="Filmler | Geil | TR Dublaj",Venom: Zehirli Öfke 2 (2021)
+https://dood.yt/w/zCzvi3vMCd
 #EXTINF:-1 tvg-id="" tvg-name="Matrix Resurrections (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg" group-title="Filmler | Geil | TR Dublaj",Matrix Resurrections (2021)
 https://dood.yt/w/WO0hKGbqiP
+#EXTINF:-1 tvg-id="" tvg-name="Soul (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/nEnPHSZlr0zOqW1LVyFrkvbyhpr.jpg" group-title="Filmler | Geil | TR Dublaj",Soul (2020)
+https://dood.yt/w/5CFTen6feW
 #EXTINF:-1 tvg-id="" tvg-name="Kirpi Sonic (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/eyF2vFCCOQrKoma8mU0W76MU6Mw.jpg" group-title="Filmler | Geil | TR Dublaj",Kirpi Sonic (2020)
 https://dood.yt/w/LbXh4I7ws3
 #EXTINF:-1 tvg-id="" tvg-name="Tenet (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/dj6ji5YuvYK4TqfrI7N3EwoRstA.jpg" group-title="Filmler | Geil | TR Dublaj",Tenet (2020)
 https://dood.yt/w/WWizjNCDGg
-#EXTINF:-1 tvg-id="" tvg-name="Bad Boys: Her Zaman Çılgın (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/zJ5y3Uv7H3IHQvnU77O4RI4u0ME.jpg" group-title="Filmler | Geil | TR Dublaj",Bad Boys: Her Zaman Çılgın (2020)
-https://dood.yt/w/pdUAdqP6op
 #EXTINF:-1 tvg-id="" tvg-name="Parazit (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/nx7TmJDMkgyBc09DVo5ze52Wt3F.jpg" group-title="Filmler | Geil | TR Dublaj",Parazit (2019)
 https://voe.sx/pceqpvklr9qc
 #EXTINF:-1 tvg-id="" tvg-name="Avengers: Endgame (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/zx1uMVXSJrzYCA8KTpmeEBqBx66.jpg" group-title="Filmler | Geil | TR Dublaj",Avengers: Endgame (2019)
@@ -7974,10 +7798,14 @@ https://voe.sx/lpi71dgdb82w
 https://mixdrop.ps/f/zpedwe04a67z33
 #EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin 3: Gizli Dünya (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/9NCUFk0EucrVY7alet8rjjCEkN5.jpg" group-title="Filmler | Geil | TR Dublaj",Ejderhanı Nasıl Eğitirsin 3: Gizli Dünya (2019)
 https://dood.yt/w/pxxtcmULaq
+#EXTINF:-1 tvg-id="" tvg-name="The Irishman (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg" group-title="Filmler | Geil | TR Dublaj",The Irishman (2019)
+https://dood.yt/w/fhVs7KV284
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi 4 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/zNjnFuKoltaqo1FYxkcVvEFHbME.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi 4 (2019)
 https://dood.yt/w/WMFokWGq9U
 #EXTINF:-1 tvg-id="" tvg-name="John Wick: Bölüm 3 - Parabellum (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/c1QmssgO9Kfx2fVFP0c1X7CGXX9.jpg" group-title="Filmler | Geil | TR Dublaj",John Wick: Bölüm 3 - Parabellum (2019)
 https://filemoon.to/d/bsnoin9o30sq
+#EXTINF:-1 tvg-id="" tvg-name="Bir Zamanlar… Hollywood'da (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/8irilDRdSFs93B5qyaPNbHiytt8.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Zamanlar… Hollywood'da (2019)
+https://dood.to/e/ak6xxwbvgm6n
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Evden Uzakta (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/4tRdNexuqCCVAlHdVyegWdDNZs2.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Evden Uzakta (2019)
 https://dood.yt/w/Z39XV0nh9i
 #EXTINF:-1 tvg-id="" tvg-name="Alita: Savaş Meleği (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/51ar1gM4mIfJNqaitFUThBrw75e.jpg" group-title="Filmler | Geil | TR Dublaj",Alita: Savaş Meleği (2019)
@@ -7992,30 +7820,34 @@ https://dood.yt/w/c8MurMcoNC
 https://dood.yt/w/wvGHVzKDKC
 #EXTINF:-1 tvg-id="" tvg-name="Jumanji: Yeni Seviye (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/uslyV3FkKdQHMxpdnvq1bL4YfYV.jpg" group-title="Filmler | Geil | TR Dublaj",Jumanji: Yeni Seviye (2019)
 https://dood.yt/w/THGVZntYAm
-#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli: Hobbs ve Shaw (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/16Fj974zSVcKXxJq9fWsH7R8khe.jpg" group-title="Filmler | Geil | TR Dublaj",Hızlı ve Öfkeli: Hobbs ve Shaw (2019)
-https://dood.yt/w/uSABMD5FgN
 #EXTINF:-1 tvg-id="" tvg-name="O: Bölüm 2 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/kMsi0Op9JJASx7ph0NvQvkM6lrE.jpg" group-title="Filmler | Geil | TR Dublaj",O: Bölüm 2 (2019)
 https://dood.yt/w/9l8yfegXTS
+#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli: Hobbs ve Shaw (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/16Fj974zSVcKXxJq9fWsH7R8khe.jpg" group-title="Filmler | Geil | TR Dublaj",Hızlı ve Öfkeli: Hobbs ve Shaw (2019)
+https://dood.yt/w/uSABMD5FgN
 #EXTINF:-1 tvg-id="" tvg-name="Kaptan Marvel (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/xJIXTrFHsK6PzlkbqOVMk9JfN7i.jpg" group-title="Filmler | Geil | TR Dublaj",Kaptan Marvel (2019)
 https://dood.yt/w/lUlcXJNjzG
 #EXTINF:-1 tvg-id="" tvg-name="Godzilla II: Canavarlar Kralı (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/nw6ESoFfYLLZjudNc3uR6OrJSZ0.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla II: Canavarlar Kralı (2019)
 https://dood.yt/w/bFRNcTIxv2
+#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Skywalker'ın Yükselişi (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/e1YcZy8HMEn4fNGf18losEWblCl.jpg" group-title="Filmler | Geil | TR Dublaj",Star Wars: Skywalker'ın Yükselişi (2019)
+https://dood.yt/w/xOyvXzthnF
 #EXTINF:-1 tvg-id="" tvg-name="X-Men: Dark Phoenix (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/5Ew3c5MTo3Tb903Cps0k1qAcbUD.jpg" group-title="Filmler | Geil | TR Dublaj",X-Men: Dark Phoenix (2019)
 https://dood.yt/w/YYkrjRpYqo
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam: Örümcek Evreninde (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/ii2MsmBmTL5kQuvBRCtKokUAF8v.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek Adam: Örümcek Evreninde (2018)
 https://dood.yt/w/miiTSFOHsh
+#EXTINF:-1 tvg-id="" tvg-name="Avengers: Sonsuzluk Savaşı (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/7FQTJyrvhUp9oYDhHgujWRlxUES.jpg" group-title="Filmler | Geil | TR Dublaj",Avengers: Sonsuzluk Savaşı (2018)
+https://dood.yt/w/oDMTS31eje
 #EXTINF:-1 tvg-id="" tvg-name="Yeşil Rehber (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/vEzS2VOhdpBIANoEYBHRvcaeBXD.jpg" group-title="Filmler | Geil | TR Dublaj",Yeşil Rehber (2018)
 https://mixdrop.ps/f/xwo8klp1s1jz8w
 #EXTINF:-1 tvg-id="" tvg-name="Başlat: Ready Player One (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/mzJTcyCXXVTaF6lgkfXMXQUaWZh.jpg" group-title="Filmler | Geil | TR Dublaj",Başlat: Ready Player One (2018)
 https://dood.yt/w/fwFZzlTByG
 #EXTINF:-1 tvg-id="" tvg-name="Deadpool 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/oTUIcMwOgAeA0Z7PIMKeNqutqmQ.jpg" group-title="Filmler | Geil | TR Dublaj",Deadpool 2 (2018)
 https://dood.yt/w/kuZiqd62u2
+#EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible - Yansımalar (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/xFYK4V2albAweOZ1LFBREJ5vslB.jpg" group-title="Filmler | Geil | TR Dublaj",Mission: Impossible - Yansımalar (2018)
+https://dood.yt/w/lq92PnK5Ze
 #EXTINF:-1 tvg-id="" tvg-name="Black Panther (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/i86opH1OBRjBvNmjbGhHjbJ0ybU.jpg" group-title="Filmler | Geil | TR Dublaj",Black Panther (2018)
 https://dood.yt/w/nOB6p7pEqa
 #EXTINF:-1 tvg-id="" tvg-name="Sessiz Bir Yer (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/apGuHOq9c4lhP2Kh9i20aKtJwpQ.jpg" group-title="Filmler | Geil | TR Dublaj",Sessiz Bir Yer (2018)
 https://dood.yt/w/ODtqGcvb1M
-#EXTINF:-1 tvg-id="" tvg-name="Ayin (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/tMIKsS1nbaJSVRfVqt4JN9A3eEI.jpg" group-title="Filmler | Geil | TR Dublaj",Ayin (2018)
-https://voe.sx/rnwmot5cif5b
 #EXTINF:-1 tvg-id="" tvg-name="Ant-Man ve Wasp (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/sgJ4YlHDZVTmOYAkSXOZiJjgPqp.jpg" group-title="Filmler | Geil | TR Dublaj",Ant-Man ve Wasp (2018)
 https://dood.yt/w/JgXj1j8yLK
 #EXTINF:-1 tvg-id="" tvg-name="Grinç (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/fQBYcV2h4szXwcSbhEsB4UpP6TI.jpg" group-title="Filmler | Geil | TR Dublaj",Grinç (2018)
@@ -8024,18 +7856,20 @@ https://dood.yt/w/tpopu6LGJw
 https://voe.sx/qvo5wn1ud4zy
 #EXTINF:-1 tvg-id="" tvg-name="Adalet 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/xNcm0kmMOmE5lxRiDaA6bmx4unH.jpg" group-title="Filmler | Geil | TR Dublaj",Adalet 2 (2018)
 https://dood.to/d/ki0qpak8uh13
-#EXTINF:-1 tvg-id="" tvg-name="Özgürlüğün Elli Tonu (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/bwDgBwC2Sxn8WNLjGYZbPaT8TzJ.jpg" group-title="Filmler | Geil | TR Dublaj",Özgürlüğün Elli Tonu (2018)
-https://dood.to/d/vg7jauustc1w
 #EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Yıkılmış Krallık (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/jyzpYINa5p2YTZ1M8aE5T3IUexR.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World: Yıkılmış Krallık (2018)
 https://dood.yt/w/BgPfU9wXEd
 #EXTINF:-1 tvg-id="" tvg-name="Coco (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/f9Ro5x36UTDdHFrhnHeXqlhBVRF.jpg" group-title="Filmler | Geil | TR Dublaj",Coco (2017)
 https://dood.yt/w/ByGhASosvI
 #EXTINF:-1 tvg-id="" tvg-name="Beni Adınla Çağır (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/udBxshZ2Zue9fZQXqfuuNCox1FP.jpg" group-title="Filmler | Geil | TR Dublaj",Beni Adınla Çağır (2017)
 https://dood.yt/w/DD7UnczBXS
+#EXTINF:-1 tvg-id="" tvg-name="Logan: Wolverine (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/3U06IOlGpzIX1b6RsqXqqjv9EpU.jpg" group-title="Filmler | Geil | TR Dublaj",Logan: Wolverine (2017)
+https://dood.yt/w/wE4SquM9b0
 #EXTINF:-1 tvg-id="" tvg-name="Kapan (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/2Uo7WiwHKb27i8Qskqy4arxaoLz.jpg" group-title="Filmler | Geil | TR Dublaj",Kapan (2017)
 https://dood.yt/w/B8M0Q5HgsJ
 #EXTINF:-1 tvg-id="" tvg-name="Blade Runner 2049: Bıçak Sırtı (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/yTk0pkcjIRTbbAfJ12ZVW0Cebk0.jpg" group-title="Filmler | Geil | TR Dublaj",Blade Runner 2049: Bıçak Sırtı (2017)
 https://dood.yt/w/fT2R3zfUSB
+#EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/gDQXXrL6aBqIQ38GivPVWgjZXv7.jpg" group-title="Filmler | Geil | TR Dublaj",Galaksinin Koruyucuları 2 (2017)
+https://dood.yt/w/zgTWbmgDWH
 #EXTINF:-1 tvg-id="" tvg-name="Thor: Ragnarok (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/vznEpyt2LNr3P14s7n70sR2iWgA.jpg" group-title="Filmler | Geil | TR Dublaj",Thor: Ragnarok (2017)
 https://dood.yt/w/InHuqWSPuA
 #EXTINF:-1 tvg-id="" tvg-name="Dunkirk (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/iwvcIamoONxy9yB2td7yjRcbTQ2.jpg" group-title="Filmler | Geil | TR Dublaj",Dunkirk (2017)
@@ -8050,10 +7884,14 @@ https://dood.to/d/ih6y0dxs1grw
 https://dood.to/d/69cbm4byarno
 #EXTINF:-1 tvg-id="" tvg-name="Wonder Woman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/cMZBmwjxAaLiE3mgNxv76Ryev9O.jpg" group-title="Filmler | Geil | TR Dublaj",Wonder Woman (2017)
 https://mixdrop.ps/f/ql0m870zsw778z
+#EXTINF:-1 tvg-id="" tvg-name="Güzel ve Çirkin (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/xoYqn1dS0DgxDsRqQ3Aqms72yGL.jpg" group-title="Filmler | Geil | TR Dublaj",Güzel ve Çirkin (2017)
+https://dood.yt/w/5TXqbQr4i2
 #EXTINF:-1 tvg-id="" tvg-name="Arabalar 3 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/e15yYkxZp27Lg433mQaydIKwDU7.jpg" group-title="Filmler | Geil | TR Dublaj",Arabalar 3 (2017)
 https://dood.yt/w/rNXEQJ0PC4
 #EXTINF:-1 tvg-id="" tvg-name="Star Wars: Son Jedi (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/xen8Co12JmW5Qi5gkjjtUhP5gw8.jpg" group-title="Filmler | Geil | TR Dublaj",Star Wars: Son Jedi (2017)
 https://dood.yt/w/syLQnX3oUy
+#EXTINF:-1 tvg-id="" tvg-name="Valerian ve Bin Gezegen İmparatorluğu (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/8Ma8RxiI7alyjKEPvHjZsCjGkKa.jpg" group-title="Filmler | Geil | TR Dublaj",Valerian ve Bin Gezegen İmparatorluğu (2017)
+https://dood.yt/w/4jp3YjVltk
 #EXTINF:-1 tvg-id="" tvg-name="Kong: Kafatası Adası (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/fnyjn9kGiaxgmHtGvTvXnCMxd6p.jpg" group-title="Filmler | Geil | TR Dublaj",Kong: Kafatası Adası (2017)
 https://dood.yt/w/jBD12In6IV
 #EXTINF:-1 tvg-id="" tvg-name="Yaratık: Covenant (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/nhSaEaAbh8JEZjmocpnTSSZL7or.jpg" group-title="Filmler | Geil | TR Dublaj",Yaratık: Covenant (2017)
@@ -8062,6 +7900,8 @@ https://voe.sx/h4mrk2mrxukv
 https://dood.yt/w/T8UhqAQjZk
 #EXTINF:-1 tvg-id="" tvg-name="Senin Adın (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/jkK6XdJqSCm7maDV8xgbE0JVNIP.jpg" group-title="Filmler | Geil | TR Dublaj",Senin Adın (2016)
 https://voe.sx/utw8rnhv4hai
+#EXTINF:-1 tvg-id="" tvg-name="Sesin Şekli (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/ndlHzeb0WwdorqDzikjuQg9Lxw1.jpg" group-title="Filmler | Geil | TR Dublaj",Sesin Şekli (2016)
+https://dood.to/d/k1i1fhr1ikh2
 #EXTINF:-1 tvg-id="" tvg-name="Savaş Vadisi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/2Sy0anrKQ13GKgX78EXnGGpYUtz.jpg" group-title="Filmler | Geil | TR Dublaj",Savaş Vadisi (2016)
 https://dood.yt/w/HhYMxAzlZo
 #EXTINF:-1 tvg-id="" tvg-name="Hizmetçi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/90UG9Nt9EsvxA2eTdiIEIYJYl8z.jpg" group-title="Filmler | Geil | TR Dublaj",Hizmetçi (2016)
@@ -8072,6 +7912,8 @@ https://dood.yt/w/7VjP1vl1QR
 https://dood.yt/w/jwxtTFGuu9
 #EXTINF:-1 tvg-id="" tvg-name="Zootropolis: Hayvanlar Şehri (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/cL6gPwwhcYIGdrpj6vzIaKlb5zQ.jpg" group-title="Filmler | Geil | TR Dublaj",Zootropolis: Hayvanlar Şehri (2016)
 https://dood.yt/w/m9V2GGbD4C
+#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/uDSm2WqdaNPEMrkRM4tOacg4a9G.jpg" group-title="Filmler | Geil | TR Dublaj",Zombi Ekspresi (2016)
+https://dood.to/e/bnvefbe89gil
 #EXTINF:-1 tvg-id="" tvg-name="Geliş (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/gZbIAIOwkjapfhBGOzPMCdjdih3.jpg" group-title="Filmler | Geil | TR Dublaj",Geliş (2016)
 https://dood.yt/w/xZ8LrL2RJV
 #EXTINF:-1 tvg-id="" tvg-name="Deadpool (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/99p0n6EhX6PebGIScQ0uRZ8aUv8.jpg" group-title="Filmler | Geil | TR Dublaj",Deadpool (2016)
@@ -8088,6 +7930,12 @@ https://dood.yt/w/Nrcf9Otbkr
 https://dood.yt/w/OeUNLzDtJ3
 #EXTINF:-1 tvg-id="" tvg-name="Ters Yüz (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/1EPfG2nVMhF5CDcAK0IeSsnBsVw.jpg" group-title="Filmler | Geil | TR Dublaj",Ters Yüz (2015)
 https://dood.yt/w/uhDToDf6sx
+#EXTINF:-1 tvg-id="" tvg-name="The Hateful Eight (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/7eIfWfqoptIV3R4OMW5JeEeEGzV.jpg" group-title="Filmler | Geil | TR Dublaj",The Hateful Eight (2015)
+https://dood.yt/w/zNic1TxgrP
+#EXTINF:-1 tvg-id="" tvg-name="Marslı (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/dET1KGozUz3FW7ZO60ybCV8MsTh.jpg" group-title="Filmler | Geil | TR Dublaj",Marslı (2015)
+https://dood.to/d/h3f9slfk6hd4
+#EXTINF:-1 tvg-id="" tvg-name="Mad Max: Fury Road (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/mnKUoJFdNbQVs4f7nEGW6p7CgsA.jpg" group-title="Filmler | Geil | TR Dublaj",Mad Max: Fury Road (2015)
+https://dood.yt/w/7myLYNxyvj
 #EXTINF:-1 tvg-id="" tvg-name="Kingsman: Gizli Servis (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/rpLm9lHd96ygcqxR6DicmnI5AvF.jpg" group-title="Filmler | Geil | TR Dublaj",Kingsman: Gizli Servis (2015)
 https://dood.yt/w/gKh622p3eu
 #EXTINF:-1 tvg-id="" tvg-name="Diriliş (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/vpNOjiOZ9dSmj8COISLCQhWENnL.jpg" group-title="Filmler | Geil | TR Dublaj",Diriliş (2015)
@@ -8100,12 +7948,14 @@ https://dood.yt/w/Xb9yhPZDuz
 https://dood.yt/w/3ELBrS7iaR
 #EXTINF:-1 tvg-id="" tvg-name="Ant-Man (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/vURbKrz7fD7vVWm3CtkKafxezqh.jpg" group-title="Filmler | Geil | TR Dublaj",Ant-Man (2015)
 https://dood.yt/w/0fcCA1aNlB
+#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Alaycı Kuş Bölüm 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/9OdipcYw8GQ3vBpWW1nRkdMXumk.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları: Alaycı Kuş Bölüm 2 (2015)
+https://dood.yt/w/N3Wvu0H907
 #EXTINF:-1 tvg-id="" tvg-name="Jurassic World (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/bkXjL03yWPmiuFqxWEp4zSYVZBY.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World (2015)
 https://voe.sx/e/ogw6hlc3xors
 #EXTINF:-1 tvg-id="" tvg-name="Peşimdeki Şeytan (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/hmmI02lQ37v56dWoeNMlv9r5Eiw.jpg" group-title="Filmler | Geil | TR Dublaj",Peşimdeki Şeytan (2015)
 https://dood.yt/w/PEzK8JiX24
-#EXTINF:-1 tvg-id="" tvg-name="Ayı Teddy 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/2WK30CWMcRI8rO0qIfbuQA3TTSS.jpg" group-title="Filmler | Geil | TR Dublaj",Ayı Teddy 2 (2015)
-https://dood.yt/w/eTXD5mm8DS
+#EXTINF:-1 tvg-id="" tvg-name="Spectre (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg" group-title="Filmler | Geil | TR Dublaj",Spectre (2015)
+https://dood.yt/w/J5qUYkVDv1
 #EXTINF:-1 tvg-id="" tvg-name="Terminatör: Genisys (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/rJQTBDYtR5EY8lF7uDLYZb13IQ0.jpg" group-title="Filmler | Geil | TR Dublaj",Terminatör: Genisys (2015)
 https://dood.yt/w/fjDS37TjOE
 #EXTINF:-1 tvg-id="" tvg-name="Grinin Elli Tonu (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/4bwczoC6xzbSw7WCW7HgzN0D8Mt.jpg" group-title="Filmler | Geil | TR Dublaj",Grinin Elli Tonu (2015)
@@ -8116,8 +7966,14 @@ https://dood.to/e/haazukaka21p
 https://dood.yt/w/1qBOV4qIiq
 #EXTINF:-1 tvg-id="" tvg-name="Whiplash (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/q3Ev5vIC3fklycV9kfpVIdbRe14.jpg" group-title="Filmler | Geil | TR Dublaj",Whiplash (2014)
 https://dood.yt/w/jBbG7XdV8N
+#EXTINF:-1 tvg-id="" tvg-name="Büyük Budapeşte Oteli (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/hYdclrAOjWtxTgE7PZy102hTYAf.jpg" group-title="Filmler | Geil | TR Dublaj",Büyük Budapeşte Oteli (2014)
+https://dood.yt/w/E36eR47lqF
+#EXTINF:-1 tvg-id="" tvg-name="Enigma (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg" group-title="Filmler | Geil | TR Dublaj",Enigma (2014)
+https://voe.sx/dwfboklgcgcq
 #EXTINF:-1 tvg-id="" tvg-name="Kayıp Kız (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ukTOTpF1KK2L4qURnFsGtWpjYO.jpg" group-title="Filmler | Geil | TR Dublaj",Kayıp Kız (2014)
 https://dood.yt/w/qpdUweuJpO
+#EXTINF:-1 tvg-id="" tvg-name="6 Süper Kahraman (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/arU3cIkDhOyhiiPsWVzSOVqYIbU.jpg" group-title="Filmler | Geil | TR Dublaj",6 Süper Kahraman (2014)
+https://dood.yt/w/EpscutqEXA
 #EXTINF:-1 tvg-id="" tvg-name="Gece Vurgunu (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/hhBCjR0T3usTPXy5OWSzZuzeZsL.jpg" group-title="Filmler | Geil | TR Dublaj",Gece Vurgunu (2014)
 https://voe.sx/99n9jj0hsklh
 #EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/xU92bgrpkTPuQ9A4C4vYSLVnOzj.jpg" group-title="Filmler | Geil | TR Dublaj",Ejderhanı Nasıl Eğitirsin 2 (2014)
@@ -8134,6 +7990,8 @@ https://dood.yt/w/pTU017piCk
 https://mixdrop.ps/f/dkdn0le3tpgm8q
 #EXTINF:-1 tvg-id="" tvg-name="Birdman veya (Cahilliğin Umulmayan Erdemi) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ueSmUbyr36raTlRKCLCT5WmvvwG.jpg" group-title="Filmler | Geil | TR Dublaj",Birdman veya (Cahilliğin Umulmayan Erdemi) (2014)
 https://voe.sx/bjkwnyja9i3x
+#EXTINF:-1 tvg-id="" tvg-name="Maymunlar Cehennemi: Şafak Vakti (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/rAdGkcRlunJkvxlInazxr62iSpn.jpg" group-title="Filmler | Geil | TR Dublaj",Maymunlar Cehennemi: Şafak Vakti (2014)
+https://dood.yt/w/0VG07Bzq3T
 #EXTINF:-1 tvg-id="" tvg-name="Hobbit: Beş Ordunun Savaşı (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ncIV890nmkYCGImfp0oQflBvU5d.jpg" group-title="Filmler | Geil | TR Dublaj",Hobbit: Beş Ordunun Savaşı (2014)
 https://dood.yt/w/VBeo95oEXL
 #EXTINF:-1 tvg-id="" tvg-name="Adalet (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/3PFAwjZEys8QYbENNMWjCIhWsF9.jpg" group-title="Filmler | Geil | TR Dublaj",Adalet (2014)
@@ -8158,8 +8016,8 @@ https://dood.yt/w/lRFbiSZic2
 https://dood.to/d/zw4qv1xd95q3
 #EXTINF:-1 tvg-id="" tvg-name="Tutsak (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/eAFaMmceNmX4OZbmmzWQY4n9yIw.jpg" group-title="Filmler | Geil | TR Dublaj",Tutsak (2013)
 https://dood.yt/w/wriTTju6CP
-#EXTINF:-1 tvg-id="" tvg-name="Prenses Kaguya Masalı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wmFzjCp0tDFexGOzraOSRnHHaB3.jpg" group-title="Filmler | Geil | TR Dublaj",Prenses Kaguya Masalı (2013)
-https://dood.to/e/v5rq0w9hdf3z
+#EXTINF:-1 tvg-id="" tvg-name="Para Avcısı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/ywn2c1sSfdNdJB5O9Hoy3ETfTY2.jpg" group-title="Filmler | Geil | TR Dublaj",Para Avcısı (2013)
+https://dood.to/d/ovw399hx4r3v
 #EXTINF:-1 tvg-id="" tvg-name="Aşk (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/tcSZA1HAsRAbDgndURXl04cgPDe.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk (2013)
 https://dood.yt/w/v2YSqxMeBJ
 #EXTINF:-1 tvg-id="" tvg-name="Hobbit: Smaug'un Çorak Toprakları (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/bFKZJBwBrm2AYlAQthA7a4Hd1jw.jpg" group-title="Filmler | Geil | TR Dublaj",Hobbit: Smaug'un Çorak Toprakları (2013)
@@ -8174,12 +8032,14 @@ https://dood.yt/w/3jsqaFBaJn
 https://dood.yt/w/pwjVPhWWEf
 #EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wbHL4gTuRdalVy6dJaY9SZ9O5ne.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Hırsız 2 (2013)
 https://dood.yt/w/jZNbodVXEl
-#EXTINF:-1 tvg-id="" tvg-name="Pasifik Savaşı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/hr0iQoEGLNt87TtES4dIPfJR5Hd.jpg" group-title="Filmler | Geil | TR Dublaj",Pasifik Savaşı (2013)
-https://dood.yt/w/8EeEQR5K5Y
 #EXTINF:-1 tvg-id="" tvg-name="Demir Adam 3 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/lJTxwTsWeqxEz1wjOMlAKf13dRD.jpg" group-title="Filmler | Geil | TR Dublaj",Demir Adam 3 (2013)
 https://dood.yt/w/mM5ICwNEEO
+#EXTINF:-1 tvg-id="" tvg-name="Dünya Savaşı Z (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/zfrtFsgX9xkgQuQBoBu92wP89VB.jpg" group-title="Filmler | Geil | TR Dublaj",Dünya Savaşı Z (2013)
+https://dood.yt/w/iTKrNuciNA
 #EXTINF:-1 tvg-id="" tvg-name="Çelik Adam (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/bhk5K2DRlc5zLtu0iwHqcJcm0ci.jpg" group-title="Filmler | Geil | TR Dublaj",Çelik Adam (2013)
 https://dood.yt/w/VhrGTdIV55
+#EXTINF:-1 tvg-id="" tvg-name="Thor: Karanlık Dünya (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wAyzsAo1v94uJ4kDUE8ucOT5FUk.jpg" group-title="Filmler | Geil | TR Dublaj",Thor: Karanlık Dünya (2013)
+https://dood.yt/w/IeDGGBMNxI
 #EXTINF:-1 tvg-id="" tvg-name="Zincirsiz (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/wjN6Cg2Ow7eP1HotskuDyVQQiKb.jpg" group-title="Filmler | Geil | TR Dublaj",Zincirsiz (2012)
 https://voe.sx/kfz85kp2aqum
 #EXTINF:-1 tvg-id="" tvg-name="Yenilmezler (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/1sCJVLAqKGgKIZpKGXURjpKBwgu.jpg" group-title="Filmler | Geil | TR Dublaj",Yenilmezler (2012)
@@ -8190,16 +8050,22 @@ https://dood.yt/w/UNMSo8tfcF
 https://dood.yt/w/j6yABXHdfj
 #EXTINF:-1 tvg-id="" tvg-name="Oyunbozan Ralph (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/jIHDW73xe2dSkekkdFSLvqp7mYD.jpg" group-title="Filmler | Geil | TR Dublaj",Oyunbozan Ralph (2012)
 https://dood.to/e/jlut437yqgc9
+#EXTINF:-1 tvg-id="" tvg-name="Skyfall (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/821e8TvvueE72hqO4JCy4HJdmHv.jpg" group-title="Filmler | Geil | TR Dublaj",Skyfall (2012)
+https://dood.yt/w/0BJrDB9v4Q
 #EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/tSYjmaqkmlhRm6CJuutxcetalto.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları (2012)
 https://voe.sx/s6nw5uybm7lj
+#EXTINF:-1 tvg-id="" tvg-name="Otel Transilvanya (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/krGO8wyXAOCcuxK5WMjy5xC6Hau.jpg" group-title="Filmler | Geil | TR Dublaj",Otel Transilvanya (2012)
+https://dood.to/e/pb4rpj5lgug6
 #EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Örümcek-Adam (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/7DtKzBQYXgmy7TIQ3STcsw9XK1k.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Örümcek-Adam (2012)
 https://dood.yt/w/zgfIUDUQs7
 #EXTINF:-1 tvg-id="" tvg-name="Buz Devri 4: Kıtalar Ayrılıyor (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/l2O2H18Ku2InlquBRQhOnUU0Nax.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri 4: Kıtalar Ayrılıyor (2012)
 https://dood.yt/w/ordDzuWVdi
+#EXTINF:-1 tvg-id="" tvg-name="Can Dostum (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/tiyHlhIS4Tm6HK8XdwRZX4cc4tS.jpg" group-title="Filmler | Geil | TR Dublaj",Can Dostum (2011)
+https://voe.sx/hp7xfeg7qqsv
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Ölüm Yadigârları: Bölüm 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/y33jCOdrFNpuNVq7F5ZFztfNNYe.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Ölüm Yadigârları: Bölüm 2 (2011)
 https://dood.yt/w/07bvLZELE2
-#EXTINF:-1 tvg-id="" tvg-name="Sürücü (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/2bLsLJTlzcBVt8oUZ4krtXOvNue.jpg" group-title="Filmler | Geil | TR Dublaj",Sürücü (2011)
-https://voe.sx/e/ftki8rt4yjnr
+#EXTINF:-1 tvg-id="" tvg-name="İlk Yenilmez: Kaptan Amerika (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/jN9CTWJjL1j1F0OokhnyiRGYFu4.jpg" group-title="Filmler | Geil | TR Dublaj",İlk Yenilmez: Kaptan Amerika (2011)
+https://dood.yt/w/qhNUsM4SBs
 #EXTINF:-1 tvg-id="" tvg-name="Zamana Karşı (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/o7GxBv3bJRGJFmCK0WYGfWikZPw.jpg" group-title="Filmler | Geil | TR Dublaj",Zamana Karşı (2011)
 https://dood.yt/w/JhCJYQpeDe
 #EXTINF:-1 tvg-id="" tvg-name="Rango (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/8kf4fFEclrleWKEq7uAhvfkhxfM.jpg" group-title="Filmler | Geil | TR Dublaj",Rango (2011)
@@ -8210,6 +8076,10 @@ https://dood.yt/w/r6GX65DmUx
 https://dood.yt/w/eTXHa7m0qs
 #EXTINF:-1 tvg-id="" tvg-name="Çizmeli Kedi (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/mekNKfSztkAVT8kEBNjeCDrR9vR.jpg" group-title="Filmler | Geil | TR Dublaj",Çizmeli Kedi (2011)
 https://dood.yt/w/FuJ209OISR
+#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Gizemli Denizlerde (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/9CqNYF0kEXulBFwKExSeojrPcxV.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Gizemli Denizlerde (2011)
+https://voe.sx/icouhnxil64z
+#EXTINF:-1 tvg-id="" tvg-name="Felekten Bir Gece Daha (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/hHMcMyIz3fdyTDPYMepQBjXl4Tj.jpg" group-title="Filmler | Geil | TR Dublaj",Felekten Bir Gece Daha (2011)
+https://dood.to/e/9zz038skdqhb
 #EXTINF:-1 tvg-id="" tvg-name="Arabalar 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/kvvQErZ8uBGXGKKsxQmAcuUIp8y.jpg" group-title="Filmler | Geil | TR Dublaj",Arabalar 2 (2011)
 https://dood.yt/w/UFQImqc1QR
 #EXTINF:-1 tvg-id="" tvg-name="Başlangıç (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/xn0Kcg4e6p0mLxVS3nAWhNmW2Ni.jpg" group-title="Filmler | Geil | TR Dublaj",Başlangıç (2010)
@@ -8226,6 +8096,8 @@ https://dood.yt/w/gWZFmRu27i
 https://voe.sx/zpx8upozra2v
 #EXTINF:-1 tvg-id="" tvg-name="Karmakarışık (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/64lvymVMSKcg2ZVB5WQyEzQkmrY.jpg" group-title="Filmler | Geil | TR Dublaj",Karmakarışık (2010)
 https://dood.yt/w/2q3kEoll5l
+#EXTINF:-1 tvg-id="" tvg-name="Sosyal Ağ (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/rgK99zH1HbfbWPHyGJBlumJCeXf.jpg" group-title="Filmler | Geil | TR Dublaj",Sosyal Ağ (2010)
+https://dood.yt/w/lNbLBhfiWS
 #EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qB1x5Rnx3HHbecoIkpr98BXV2dB.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Hırsız (2010)
 https://voe.sx/dyaykqxxkgku
 #EXTINF:-1 tvg-id="" tvg-name="Demir Adam 2 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/sMh5gOIwiYQic4H66ep88RnHovi.jpg" group-title="Filmler | Geil | TR Dublaj",Demir Adam 2 (2010)
@@ -8238,12 +8110,16 @@ https://dood.yt/w/pIjGK5nf1I
 https://dood.yt/w/LCbv07ifZi
 #EXTINF:-1 tvg-id="" tvg-name="Koralin ve Gizli Dünya (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg" group-title="Filmler | Geil | TR Dublaj",Koralin ve Gizli Dünya (2009)
 https://dood.yt/w/vBbhlzfKO7
+#EXTINF:-1 tvg-id="" tvg-name="Yukarı Bak (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/c9QLSX3qEW8FO7UgT2pyfC1LDzb.jpg" group-title="Filmler | Geil | TR Dublaj",Yukarı Bak (2009)
+https://dood.yt/w/FIVlAFtzbZ
+#EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Melez Prens (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/qNnc26VS15FdNf5QSoVOWaIZLaB.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Melez Prens (2009)
+https://dood.yt/w/dx7lAa7ow4
 #EXTINF:-1 tvg-id="" tvg-name="Avatar (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg" group-title="Filmler | Geil | TR Dublaj",Avatar (2009)
 https://dood.yt/w/XsnHOXwao8
+#EXTINF:-1 tvg-id="" tvg-name="Uzay Yolu Gelecek Başlıyor (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/lV5OpzAss1z06YNagOVap1I35mH.jpg" group-title="Filmler | Geil | TR Dublaj",Uzay Yolu Gelecek Başlıyor (2009)
+https://dood.yt/w/qV2ZoXAMk5
 #EXTINF:-1 tvg-id="" tvg-name="Felekten Bir Gece (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/5E3Ss66DcscchIbW7GCxFuqlKSZ.jpg" group-title="Filmler | Geil | TR Dublaj",Felekten Bir Gece (2009)
 https://dood.yt/w/WiNiVz6yVb
-#EXTINF:-1 tvg-id="" tvg-name="Prenses ve Kurbağa (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/pWblqeAA6ZyvyVDHHeYXEcdN9t5.jpg" group-title="Filmler | Geil | TR Dublaj",Prenses ve Kurbağa (2009)
-https://dood.to/e/u7dk597mp4q5
 #EXTINF:-1 tvg-id="" tvg-name="Yeni Yıl Şarkısı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/e6ECLzDTPjW55wChAP6yosq8C9j.jpg" group-title="Filmler | Geil | TR Dublaj",Yeni Yıl Şarkısı (2009)
 https://dood.yt/w/mHQbpuEboZ
 #EXTINF:-1 tvg-id="" tvg-name="Buz Devri 3: Dinozorların Şafağı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/4yuACTdTILadeZloQJMAAO1O29s.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri 3: Dinozorların Şafağı (2009)
@@ -8260,8 +8136,12 @@ https://dood.yt/w/oZNndPSbkF
 https://dood.yt/w/90BrbxDH9o
 #EXTINF:-1 tvg-id="" tvg-name="Alacakaranlık (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/daNvGuP0Vwl3RQl5xILSGwrTHv9.jpg" group-title="Filmler | Geil | TR Dublaj",Alacakaranlık (2008)
 https://dood.yt/w/hqTQwPLnS6
+#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Hulk (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Hulk (2008)
+https://dood.yt/w/ReYFaBVPCl
 #EXTINF:-1 tvg-id="" tvg-name="İhtiyarlara Yer Yok (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/20SlBJZS0Hfjt4WeT6GTCMu7lzq.jpg" group-title="Filmler | Geil | TR Dublaj",İhtiyarlara Yer Yok (2007)
 https://dood.yt/w/iwXkmH0D6j
+#EXTINF:-1 tvg-id="" tvg-name="Ratatuy (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/a7hjVvftDqdgqZidGyoDkpXWjtK.jpg" group-title="Filmler | Geil | TR Dublaj",Ratatuy (2007)
+https://dood.yt/w/KHUrYCCRJ9
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Zümrüdüanka Yoldaşlığı (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/s8htpahrRb2lEFa3fYL9yXFORYC.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Zümrüdüanka Yoldaşlığı (2007)
 https://dood.yt/w/e2yQnBgoXE
 #EXTINF:-1 tvg-id="" tvg-name="Zodiac (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/uNPKZ19gOUNcYD4i9jhRFQoJnSN.jpg" group-title="Filmler | Geil | TR Dublaj",Zodiac (2007)
@@ -8274,6 +8154,10 @@ https://dood.yt/w/EeX7MI5rQl
 https://dood.yt/w/gtGIWKwjYA
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam 3 (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/dxAWGyDADSazvz9pfPWPjryIVoE.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek Adam 3 (2007)
 https://dood.to/e/q8srtglsakeh
+#EXTINF:-1 tvg-id="" tvg-name="Şrek Üç (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/757zlPtYNARFlEkQ7xGhP8CYzmN.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek Üç (2007)
+https://dood.yt/w/d6DQGWMJlE
+#EXTINF:-1 tvg-id="" tvg-name="Alvin ve Sincaplar (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/AwBJTSrB3JrX7sPI3AxIduwgbjx.jpg" group-title="Filmler | Geil | TR Dublaj",Alvin ve Sincaplar (2007)
+https://dood.yt/w/ARD5OiKuLK
 #EXTINF:-1 tvg-id="" tvg-name="Prestij (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/wiSuje8hdVuwM0pvhtSFirCHmJF.jpg" group-title="Filmler | Geil | TR Dublaj",Prestij (2006)
 https://dood.yt/w/84feJds9tk
 #EXTINF:-1 tvg-id="" tvg-name="Köstebek (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/8dnfEnLpLJh7dRHnkN8AfIo4mpq.jpg" group-title="Filmler | Geil | TR Dublaj",Köstebek (2006)
@@ -8284,14 +8168,22 @@ https://voe.sx/cnyqvjh1kehs
 https://dood.yt/w/NgaX2D8woV
 #EXTINF:-1 tvg-id="" tvg-name="Şeytan Marka Giyer (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/3hOdkmU8Y2C1vO1cyBcBVUmrj04.jpg" group-title="Filmler | Geil | TR Dublaj",Şeytan Marka Giyer (2006)
 https://dood.yt/w/xjqTj8iapA
+#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Ölü Adam'ın Sandığı (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/kbHReT65bMcy0jyz7tMUi9NMuOd.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Ölü Adam'ın Sandığı (2006)
+https://dood.yt/w/5IswCj2jr7
 #EXTINF:-1 tvg-id="" tvg-name="Tatil (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/nE0DeVPiTyehQBmINpZQqXbxwpU.jpg" group-title="Filmler | Geil | TR Dublaj",Tatil (2006)
 https://dood.yt/w/weMCGyeexj
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/kQI7KgSdh0UuHEkk2XWx7udA9Wd.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk ve Gurur (2005)
+https://dood.yt/w/OXRM5Lq0C1
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Ateş Kadehi (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/5jhuepk2hnINBE2RtsEgffdXLXW.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Ateş Kadehi (2005)
 https://dood.yt/w/AxemTi2i5g
 #EXTINF:-1 tvg-id="" tvg-name="Batman Başlıyor (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/f1pQPzFmBXyFaScnrqeSm8lvCH9.jpg" group-title="Filmler | Geil | TR Dublaj",Batman Başlıyor (2005)
 https://dood.yt/w/wIXifOK2Fq
 #EXTINF:-1 tvg-id="" tvg-name="Ölü Gelin (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/qE3dAUInYF2OXvuGbcIkKUaTdlE.jpg" group-title="Filmler | Geil | TR Dublaj",Ölü Gelin (2005)
 https://dood.yt/w/nktgE8JZca
+#EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Bölüm III - Sith'in İntikamı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/xTkVxnku6YzjPoME5OvxnXeJTZr.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: Bölüm III - Sith'in İntikamı (2005)
+https://dood.yt/w/cmhKu4HtWj
+#EXTINF:-1 tvg-id="" tvg-name="Cadı ve Dolap (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/xLw3vdBIwVptsyoIqRfXva9SLxK.jpg" group-title="Filmler | Geil | TR Dublaj",Cadı ve Dolap (2005)
+https://dood.yt/w/itpXkUbfkn
 #EXTINF:-1 tvg-id="" tvg-name="Cennet'in Krallığı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/8eZs5SiPj5KDII4DTorXmBcrzE7.jpg" group-title="Filmler | Geil | TR Dublaj",Cennet'in Krallığı (2005)
 https://dood.yt/w/NZecwMpXzQ
 #EXTINF:-1 tvg-id="" tvg-name="Charlie'nin Çikolata Fabrikası (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/mGcjOcYAmu58j2bbFt9JYcEQsDj.jpg" group-title="Filmler | Geil | TR Dublaj",Charlie'nin Çikolata Fabrikası (2005)
@@ -8304,10 +8196,10 @@ https://dood.yt/w/y04naNqRBy
 https://dood.yt/w/h7JjQN9tRt
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Azkaban Tutsağı (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/hyxksRw6NmbPqGI2z7pebORvjx3.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Azkaban Tutsağı (2004)
 https://dood.yt/w/oICjIL9BNf
+#EXTINF:-1 tvg-id="" tvg-name="Not Defteri (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zOQxNgI8aTS5Wcv6qVu2fpVErZo.jpg" group-title="Filmler | Geil | TR Dublaj",Not Defteri (2004)
+https://dood.yt/w/BnpymjBzNV
 #EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/lYO0iRJIqRcqO7lWS5jYDc8mvLo.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Aile (2004)
 https://dood.yt/w/90Ziig5vZ7
-#EXTINF:-1 tvg-id="" tvg-name="Kung Fu Sokağı (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/2IkHvDqrvQcQLu0sMADVIXBKMQg.jpg" group-title="Filmler | Geil | TR Dublaj",Kung Fu Sokağı (2004)
-https://dood.to/e/xpcvtto9t1ab
 #EXTINF:-1 tvg-id="" tvg-name="Şrek 2 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/s1ET30p6cf02yNvFcEYHqxKVwoA.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek 2 (2004)
 https://dood.yt/w/COyZ8lbJat
 #EXTINF:-1 tvg-id="" tvg-name="Kötü Kızlar (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/cHVeqE5vTljcRrdQA8mWhqlqhwR.jpg" group-title="Filmler | Geil | TR Dublaj",Kötü Kızlar (2004)
@@ -8328,6 +8220,12 @@ https://dood.to/e/a7zf9hpfsfi2
 https://dood.to/e/1yip3exq8cgo
 #EXTINF:-1 tvg-id="" tvg-name="Kill Bill: Vol. 1 (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg" group-title="Filmler | Geil | TR Dublaj",Kill Bill: Vol. 1 (2003)
 https://voe.sx/fe49dspk3dgn
+#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Siyah İnci'nin Laneti (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/hGIDdwPMM8tusFMiobZiJ942O4c.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Siyah İnci'nin Laneti (2003)
+https://dood.yt/w/VS4TASTEZ9
+#EXTINF:-1 tvg-id="" tvg-name="Kayıp Balık Nemo (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/vz6BmebarfIsK1ZSzSXonZsuY3c.jpg" group-title="Filmler | Geil | TR Dublaj",Kayıp Balık Nemo (2003)
+https://dood.yt/w/EeEslpnQTW
+#EXTINF:-1 tvg-id="" tvg-name="Son Samuray (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/g0S29nH9G40rGognyqDawc3W1Ql.jpg" group-title="Filmler | Geil | TR Dublaj",Son Samuray (2003)
+https://dood.yt/w/3S3NlmxxRD
 #EXTINF:-1 tvg-id="" tvg-name="Aşk Her Yerde (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/l3oRz0V8cru08ieJOVwqRTk80XP.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk Her Yerde (2003)
 https://dood.yt/w/NgcG6jcuoG
 #EXTINF:-1 tvg-id="" tvg-name="Matrix Reloaded (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK.jpg" group-title="Filmler | Geil | TR Dublaj",Matrix Reloaded (2003)
@@ -8346,8 +8244,10 @@ https://dood.yt/w/L5hrP0WvF5
 https://dood.to/d/59vzuc12wya3
 #EXTINF:-1 tvg-id="" tvg-name="Define Gezegeni (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/sC7AyPJZ85p4zWS8msT1OK684rP.jpg" group-title="Filmler | Geil | TR Dublaj",Define Gezegeni (2002)
 https://dood.yt/w/F9hLPyQq7Q
-#EXTINF:-1 tvg-id="" tvg-name="Lilo ve Stiç (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/cFuLvQJPoZpuruAtN3rVnMmLIH8.jpg" group-title="Filmler | Geil | TR Dublaj",Lilo ve Stiç (2002)
-https://dood.to/e/nl0q54t4yrv5
+#EXTINF:-1 tvg-id="" tvg-name="Geçmişi Olmayan Adam (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/8eFSIS6P1gm1RrKbkDiUKzfOKsa.jpg" group-title="Filmler | Geil | TR Dublaj",Geçmişi Olmayan Adam (2002)
+https://dood.yt/w/TNxy8RbmQ6
+#EXTINF:-1 tvg-id="" tvg-name="Buz Devri (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/aa1EbBjzHHfUry3ymThTuP9BpQp.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri (2002)
+https://dood.yt/w/CJoKMqD3EP
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/5FyIHcUTLFNSk4D5rfsGRTkSwie.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek Adam (2002)
 https://dood.yt/w/HZCaN7RYe9
 #EXTINF:-1 tvg-id="" tvg-name="28 Gün Sonra (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/3BF0L0fQm3oLC2yWJIPyUBRG2Q5.jpg" group-title="Filmler | Geil | TR Dublaj",28 Gün Sonra (2002)
@@ -8362,8 +8262,8 @@ https://dood.yt/w/5o4b8LvrXz
 https://voe.sx/izux0ediqhel
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Felsefe Taşı (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/qMXwALKIOGaNUCoorMSwB3RSBq7.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Felsefe Taşı (2001)
 https://dood.yt/w/EP6COGRDUO
-#EXTINF:-1 tvg-id="" tvg-name="Akıl Oyunları (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/iQNRCyDdb5wxOmmkou7t5kKKZaU.jpg" group-title="Filmler | Geil | TR Dublaj",Akıl Oyunları (2001)
-https://dood.yt/w/snfCsJHiqq
+#EXTINF:-1 tvg-id="" tvg-name="Sevimli Canavarlar (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/y4YRiGgYxttCVUvs9vhxfGezHx4.jpg" group-title="Filmler | Geil | TR Dublaj",Sevimli Canavarlar (2001)
+https://dood.yt/w/qToOOTLWqA
 #EXTINF:-1 tvg-id="" tvg-name="Şrek (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/cVeJ2kQ9qZmpud57iSKsANyAsNp.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek (2001)
 https://dood.yt/w/Nqx4eRamht
 #EXTINF:-1 tvg-id="" tvg-name="Ocean's Eleven (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg" group-title="Filmler | Geil | TR Dublaj",Ocean's Eleven (2001)
@@ -8376,6 +8276,8 @@ https://dood.yt/w/VCfDF2QkS0
 https://dood.to/e/n67lcyp4fjfy
 #EXTINF:-1 tvg-id="" tvg-name="Şaşkın İmparator (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/o7yVxsfwQ8IhCAoaic5oMTT8uE4.jpg" group-title="Filmler | Geil | TR Dublaj",Şaşkın İmparator (2000)
 https://dood.yt/w/CYbcUXdOt8
+#EXTINF:-1 tvg-id="" tvg-name="Kaplan ve Ejderha (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/28FX5rCNo6p602DzgPOTNZjyMPh.jpg" group-title="Filmler | Geil | TR Dublaj",Kaplan ve Ejderha (2000)
+https://dood.yt/w/41OEeQc9Jg
 #EXTINF:-1 tvg-id="" tvg-name="Grinç (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/6i4h80hwv8rYiFgyDk4SJ5WReDU.jpg" group-title="Filmler | Geil | TR Dublaj",Grinç (2000)
 https://dood.yt/w/BlgfxwxUik
 #EXTINF:-1 tvg-id="" tvg-name="Zor Baba (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/ldi6cCZ2ZqNpiM1svMSjPzgSEq8.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Baba (2000)
@@ -8396,10 +8298,10 @@ https://dood.yt/w/0L3L0Yi3JB
 https://dood.yt/w/uYT35fj4sh
 #EXTINF:-1 tvg-id="" tvg-name="Mumya (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/7m9WF2avkvPrUpU7S8nUzx9zb8b.jpg" group-title="Filmler | Geil | TR Dublaj",Mumya (1999)
 https://dood.yt/w/R80iid3xpU
-#EXTINF:-1 tvg-id="" tvg-name="Amerikan Pastası (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/pNzarHZjSGo6NgotluiAG3U2nwy.jpg" group-title="Filmler | Geil | TR Dublaj",Amerikan Pastası (1999)
-https://dood.yt/w/UBhjWnIwiX
 #EXTINF:-1 tvg-id="" tvg-name="Er Ryan'ı Kurtarmak (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/b9QqS5Hz1CqT16ZxwxJqwzCfIgr.jpg" group-title="Filmler | Geil | TR Dublaj",Er Ryan'ı Kurtarmak (1998)
 https://dood.yt/w/V4gSjMnufn
+#EXTINF:-1 tvg-id="" tvg-name="Truman Show (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg" group-title="Filmler | Geil | TR Dublaj",Truman Show (1998)
+https://dood.yt/w/S8L7SEI9Yw
 #EXTINF:-1 tvg-id="" tvg-name="Mulan (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg" group-title="Filmler | Geil | TR Dublaj",Mulan (1998)
 https://dood.yt/w/dJbCukBb5i
 #EXTINF:-1 tvg-id="" tvg-name="Hayat Güzeldir (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/bPliFlnRsZmH9Mr7F2CDqRsh50H.jpg" group-title="Filmler | Geil | TR Dublaj",Hayat Güzeldir (1997)
@@ -8414,8 +8316,8 @@ https://dood.yt/w/31M2rH3HYG
 https://dood.yt/w/b4dyH8VPqa
 #EXTINF:-1 tvg-id="" tvg-name="Siyah Giyen Adamlar (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/8XvAQZqXOYubts11WbXtgdEnpJR.jpg" group-title="Filmler | Geil | TR Dublaj",Siyah Giyen Adamlar (1997)
 https://dood.yt/w/NAS3h7I9WU
-#EXTINF:-1 tvg-id="" tvg-name="Lolita (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/ipUnC11mOr7TCRUyVgGjYK1aUpu.jpg" group-title="Filmler | Geil | TR Dublaj",Lolita (1997)
-https://dood.yt/w/ruuKtK0XRN
+#EXTINF:-1 tvg-id="" tvg-name="Evde Tek Başına 3 (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/gL34FKe3ii7g9cNkNtWQVOT67vb.jpg" group-title="Filmler | Geil | TR Dublaj",Evde Tek Başına 3 (1997)
+https://dood.to/e/j2rnn6gdi7h6
 #EXTINF:-1 tvg-id="" tvg-name="Trainspotting (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/1jUC02qsqS2NxBMFarbIhcQtazV.jpg" group-title="Filmler | Geil | TR Dublaj",Trainspotting (1996)
 https://dood.yt/w/ZGdAYyZhL7
 #EXTINF:-1 tvg-id="" tvg-name="Çığlık (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/smtHlaYfM17BUUpAgDyfOCT4pPY.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık (1996)
@@ -8424,12 +8326,14 @@ https://dood.yt/w/61NbY4oqQX
 https://dood.yt/w/680CrfYtoZ
 #EXTINF:-1 tvg-id="" tvg-name="Yedi (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/3qpOnTbxPK2HeHObBHttcvQHLGI.jpg" group-title="Filmler | Geil | TR Dublaj",Yedi (1995)
 https://voe.sx/l4sgrmchec3f
-#EXTINF:-1 tvg-id="" tvg-name="Olağan Şüpheliler (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/6GZuBIZnBvbt3yi8hfq4RHVIb5P.jpg" group-title="Filmler | Geil | TR Dublaj",Olağan Şüpheliler (1995)
-https://dood.yt/w/RYuoCpUVCX
+#EXTINF:-1 tvg-id="" tvg-name="Büyük Hesaplaşma (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/avp9LgmtnCiOj9l07SYA7U0yNkG.jpg" group-title="Filmler | Geil | TR Dublaj",Büyük Hesaplaşma (1995)
+https://vidoza.net/kqdtzeh9irhr.html
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/4KAtscEx3Pt9YPpNuK3BO6irQn1.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi (1995)
 https://dood.yt/w/l59KHapOTD
-#EXTINF:-1 tvg-id="" tvg-name="Cesur Yürek (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/h98Ml18umVRDuS9nLoJoLK7qIm8.jpg" group-title="Filmler | Geil | TR Dublaj",Cesur Yürek (1995)
-https://dood.yt/w/HzoaV69GVT
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Yaşam (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/5o5ibUFRV9bdzC38t8Bzl5TGNWO.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk ve Yaşam (1995)
+https://mixdrop.ps/f/q19608g1fp3x48
+#EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm 3 (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/74uUII45VCjrar1v0DCcwJ4EFBi.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Ölüm 3 (1995)
+https://mixdrop.ps/f/8l7z61ezh66wndz
 #EXTINF:-1 tvg-id="" tvg-name="Esaretin Bedeli (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/bAEV6D3M4tRVGBZca69BMYtxxFv.jpg" group-title="Filmler | Geil | TR Dublaj",Esaretin Bedeli (1994)
 https://dood.yt/w/no50kC7Wx1
 #EXTINF:-1 tvg-id="" tvg-name="Ucuz Roman (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/AgY33Wtg4737MhYopJSFyKWhKsO.jpg" group-title="Filmler | Geil | TR Dublaj",Ucuz Roman (1994)
@@ -8440,14 +8344,22 @@ https://dood.yt/w/e1SAZ4Jl9P
 https://dood.yt/w/kPz5b3uWHT
 #EXTINF:-1 tvg-id="" tvg-name="Aslan Kral (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/fevIusz4PyAwrlU8CmIfATVJf3K.jpg" group-title="Filmler | Geil | TR Dublaj",Aslan Kral (1994)
 https://dood.yt/w/aDOgWpTjMh
+#EXTINF:-1 tvg-id="" tvg-name="Schindler'ın Listesi (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/2mOH8EqumIaepdP94e0cy4Xnyg7.jpg" group-title="Filmler | Geil | TR Dublaj",Schindler'ın Listesi (1993)
+https://dood.yt/w/CmK8b6xBu9
 #EXTINF:-1 tvg-id="" tvg-name="Noel Gecesi Kabusu (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/4RTTyUUaYXsADB0loE2dSWYdsMc.jpg" group-title="Filmler | Geil | TR Dublaj",Noel Gecesi Kabusu (1993)
 https://dood.yt/w/SpcgUC5x0X
 #EXTINF:-1 tvg-id="" tvg-name="Rezervuar Köpekleri (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/s20CFCa4rlkL2l3uDJyljkZwB90.jpg" group-title="Filmler | Geil | TR Dublaj",Rezervuar Köpekleri (1992)
 https://voe.sx/o2x5gv28ylft
 #EXTINF:-1 tvg-id="" tvg-name="Alaaddin (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg" group-title="Filmler | Geil | TR Dublaj",Alaaddin (1992)
 https://dood.to/e/bcp2lvdj2iby
+#EXTINF:-1 tvg-id="" tvg-name="The Muppet Christmas Carol (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg" group-title="Filmler | Geil | TR Dublaj",The Muppet Christmas Carol (1992)
+https://dood.yt/w/kmYBoL4BVu
 #EXTINF:-1 tvg-id="" tvg-name="Evde Tek Başına 2: New York'ta Kayıp (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/7YY9olih5CJEqNoTxLF3Fsjjbu4.jpg" group-title="Filmler | Geil | TR Dublaj",Evde Tek Başına 2: New York'ta Kayıp (1992)
 https://dood.yt/w/8slJXVmQdT
+#EXTINF:-1 tvg-id="" tvg-name="Terminatör 2: Mahşer Günü (1991)" tvg-logo="https://image.tmdb.org/t/p/w500/2e2oJJKdNrxg8k74ty3fB90xLfl.jpg" group-title="Filmler | Geil | TR Dublaj",Terminatör 2: Mahşer Günü (1991)
+https://dood.yt/w/MAZvL32hlZ
+#EXTINF:-1 tvg-id="" tvg-name="Güzel ve Çirkin (1991)" tvg-logo="https://image.tmdb.org/t/p/w500/erfm2nSEU958S5HljJoopZzsePM.jpg" group-title="Filmler | Geil | TR Dublaj",Güzel ve Çirkin (1991)
+https://vidoza.net/jke8zai5esjc.html
 #EXTINF:-1 tvg-id="" tvg-name="Sıkı Dostlar (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/oMPDt1rNLYEVRpigNLaiTnibVn8.jpg" group-title="Filmler | Geil | TR Dublaj",Sıkı Dostlar (1990)
 https://dood.yt/w/f5h03AwmlX
 #EXTINF:-1 tvg-id="" tvg-name="Makas Eller (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/kW3oZGqWJlcnvKRgqCa5eQVAhME.jpg" group-title="Filmler | Geil | TR Dublaj",Makas Eller (1990)
@@ -8458,12 +8370,16 @@ https://dood.yt/w/Occo5Fp0kg
 https://voe.sx/55zb2qa31rb6
 #EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/avMKy9MPtGAMo3NU6vLyj4HriD6.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Ölüm 2 (1990)
 https://dood.yt/w/JcsejjUGLD
+#EXTINF:-1 tvg-id="" tvg-name="Ölü Ozanlar Derneği (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/kz3DcDo6SOH1Yf18fQXQOj62lTu.jpg" group-title="Filmler | Geil | TR Dublaj",Ölü Ozanlar Derneği (1989)
+https://dood.to/e/rl1tf4ekibqg
 #EXTINF:-1 tvg-id="" tvg-name="Küçük Denizkızı (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/rvTKYudD0z9JdqCR4pEApK2Iel5.jpg" group-title="Filmler | Geil | TR Dublaj",Küçük Denizkızı (1989)
 https://dood.to/e/2j6edppk2m1e
 #EXTINF:-1 tvg-id="" tvg-name="Çılgın Aile Yılbaşı Tatilinde (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/7VrdLVo9fQWnCdEjTOl052TcWD8.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Aile Yılbaşı Tatilinde (1989)
 https://dood.yt/w/xYRUgzi6C6
 #EXTINF:-1 tvg-id="" tvg-name="Komşum Totoro (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/rdTqsyc7vuMVGDsnDRTv0Xk4rm9.jpg" group-title="Filmler | Geil | TR Dublaj",Komşum Totoro (1988)
 https://dood.to/e/f232mvb6aqw2
+#EXTINF:-1 tvg-id="" tvg-name="Akira (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/oVc2I0WBRaVCmnL3DO0LaPQuEqh.jpg" group-title="Filmler | Geil | TR Dublaj",Akira (1988)
+https://dood.yt/w/ZL4Z0aP8ei
 #EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/sORxMyv9odFNY97T9XMsS465293.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Ölüm (1988)
 https://dood.yt/w/C4OUTnPjhn
 #EXTINF:-1 tvg-id="" tvg-name="Av (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg" group-title="Filmler | Geil | TR Dublaj",Av (1987)
@@ -8472,6 +8388,10 @@ https://dood.yt/w/5bIc6eyNFx
 https://dood.yt/w/Gdvh617Y7G
 #EXTINF:-1 tvg-id="" tvg-name="Top Gun (1986)" tvg-logo="https://image.tmdb.org/t/p/w500/qxOQksxfJK8vUyDgK9vLg4rXt58.jpg" group-title="Filmler | Geil | TR Dublaj",Top Gun (1986)
 https://dood.yt/w/ugH4jmAk79
+#EXTINF:-1 tvg-id="" tvg-name="Geleceğe Dönüş (1985)" tvg-logo="https://image.tmdb.org/t/p/w500/s6pfkJuTFZe7BCfJ5vOCECNmQbW.jpg" group-title="Filmler | Geil | TR Dublaj",Geleceğe Dönüş (1985)
+https://dood.yt/w/TwR0Sa6qUs
+#EXTINF:-1 tvg-id="" tvg-name="Bir Zamanlar Amerika (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/vpbS5T9Y6y1ozK5p1ECwGAaZz9m.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Zamanlar Amerika (1984)
+https://dood.yt/w/faJFckaQM1
 #EXTINF:-1 tvg-id="" tvg-name="Terminatör (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/XgnjObKKM0QNfwDFI421NW65mv.jpg" group-title="Filmler | Geil | TR Dublaj",Terminatör (1984)
 https://dood.yt/w/wYEFtekV6k
 #EXTINF:-1 tvg-id="" tvg-name="Hayalet Avcıları (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/fTiiq21WmX9LDZFNzDSJZ6hWUYs.jpg" group-title="Filmler | Geil | TR Dublaj",Hayalet Avcıları (1984)
@@ -8482,6 +8402,8 @@ https://dood.yt/w/kPjFvSpg2w
 https://dood.yt/w/uCm7V3sqGz
 #EXTINF:-1 tvg-id="" tvg-name="Yaralı Yüz (1983)" tvg-logo="https://image.tmdb.org/t/p/w500/9F7xtVA6cKGdjkVu2s33C09oZAP.jpg" group-title="Filmler | Geil | TR Dublaj",Yaralı Yüz (1983)
 https://dood.yt/w/ayNRs5452B
+#EXTINF:-1 tvg-id="" tvg-name="Şey (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/9bpMNsWNouFdHAl25Bm8J3wy9jC.jpg" group-title="Filmler | Geil | TR Dublaj",Şey (1982)
+https://mixdrop.ps/f/dko883eja7mn6gr
 #EXTINF:-1 tvg-id="" tvg-name="Bıçak Sırtı (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/8VGASxEyFErWwEXDbyEKX9lKntZ.jpg" group-title="Filmler | Geil | TR Dublaj",Bıçak Sırtı (1982)
 https://dood.yt/w/CsX0WE5qnQ
 #EXTINF:-1 tvg-id="" tvg-name="E.T. (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/zC6tKwa9O3lTFtngCBHqGOkxWk.jpg" group-title="Filmler | Geil | TR Dublaj",E.T. (1982)
@@ -8498,6 +8420,8 @@ https://dood.yt/w/LkALnglbKQ
 https://vidoza.net/wdoxytsak027.html
 #EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Yeni Umut (1977)" tvg-logo="https://image.tmdb.org/t/p/w500/fT9pEpt2pd0m7ZC0shQo08E77xI.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: Yeni Umut (1977)
 https://dood.yt/w/NGozs9daht
+#EXTINF:-1 tvg-id="" tvg-name="Taksi Şoförü (1976)" tvg-logo="https://image.tmdb.org/t/p/w500/pnPFEAOr8Spf1eQC8Cy5nLZWxuz.jpg" group-title="Filmler | Geil | TR Dublaj",Taksi Şoförü (1976)
+https://dood.to/e/htwj1af0v9or
 #EXTINF:-1 tvg-id="" tvg-name="Rocky (1976)" tvg-logo="https://image.tmdb.org/t/p/w500/oWABvAo7vWGGaFk37yUd0SKhrch.jpg" group-title="Filmler | Geil | TR Dublaj",Rocky (1976)
 https://dood.yt/w/vUyEhf9maW
 #EXTINF:-1 tvg-id="" tvg-name="Guguk Kuşu (1975)" tvg-logo="https://image.tmdb.org/t/p/w500/ctsV8lVuuuQqAYvv4dJuN5GYwMU.jpg" group-title="Filmler | Geil | TR Dublaj",Guguk Kuşu (1975)
@@ -8508,18 +8432,18 @@ https://dood.yt/w/e3wGMazdD1
 https://vidsonic.net/e/zfpoxvt2wwv6
 #EXTINF:-1 tvg-id="" tvg-name="Baba (1972)" tvg-logo="https://image.tmdb.org/t/p/w500/vseIVRdN4xasYwStQIi6SI7DcEu.jpg" group-title="Filmler | Geil | TR Dublaj",Baba (1972)
 https://dood.to/d/paod5vrtx749
-#EXTINF:-1 tvg-id="" tvg-name="Otomatik Portakal (1971)" tvg-logo="https://image.tmdb.org/t/p/w500/kOcJpqibBezU00tG4FVEhML8PU8.jpg" group-title="Filmler | Geil | TR Dublaj",Otomatik Portakal (1971)
-https://dood.yt/w/WG2IyzIYld
 #EXTINF:-1 tvg-id="" tvg-name="2001: Uzay Yolu Macerası (1968)" tvg-logo="https://image.tmdb.org/t/p/w500/9dQnDc1tPrfLjqlBU4H5ai1ysHa.jpg" group-title="Filmler | Geil | TR Dublaj",2001: Uzay Yolu Macerası (1968)
 https://dood.yt/w/EBJ678xM9F
-#EXTINF:-1 tvg-id="" tvg-name="Neşeli Günler (1965)" tvg-logo="https://image.tmdb.org/t/p/w500/fAIkPvmlIsOAChA3lQIw6dg6Oz1.jpg" group-title="Filmler | Geil | TR Dublaj",Neşeli Günler (1965)
-https://dood.yt/w/7kX2U3YoVx
+#EXTINF:-1 tvg-id="" tvg-name="Kötü ve Çirkin (1966)" tvg-logo="https://image.tmdb.org/t/p/w500/c7xlVD3VVn5skrhvy03NbNx5FhR.jpg" group-title="Filmler | Geil | TR Dublaj",Kötü ve Çirkin (1966)
+https://voe.sx/ealak45zqxbf
 #EXTINF:-1 tvg-id="" tvg-name="Dr. No (1962)" tvg-logo="https://image.tmdb.org/t/p/w500/zy0wAZLxBcChRwQbSvJ2NNd3cmR.jpg" group-title="Filmler | Geil | TR Dublaj",Dr. No (1962)
 https://dood.to/e/qw6g74k356gx
 #EXTINF:-1 tvg-id="" tvg-name="Sapık (1960)" tvg-logo="https://image.tmdb.org/t/p/w500/uFEF28UQcxKAWKhOrK6RhS9S1Yj.jpg" group-title="Filmler | Geil | TR Dublaj",Sapık (1960)
 https://voe.sx/a94azgoodd3x
 #EXTINF:-1 tvg-id="" tvg-name="12 Öfkeli Adam (1957)" tvg-logo="https://image.tmdb.org/t/p/w500/jA3MHw8Nl4sevDqhgS8ZptwXN8b.jpg" group-title="Filmler | Geil | TR Dublaj",12 Öfkeli Adam (1957)
 https://dood.yt/w/ARPqKf1xlq
+#EXTINF:-1 tvg-id="" tvg-name="Yedi Samuray (1954)" tvg-logo="https://image.tmdb.org/t/p/w500/vEozs67O7RwjDhuCG9q6k3xtVYL.jpg" group-title="Filmler | Geil | TR Dublaj",Yedi Samuray (1954)
+https://voe.sx/zncbmsd60vu1
 #EXTINF:-1 tvg-id="" tvg-name="Şahane Hayat (1946)" tvg-logo="https://image.tmdb.org/t/p/w500/i5Sh0aNPx1Vxe6yXgwphKipBLrj.jpg" group-title="Filmler | Geil | TR Dublaj",Şahane Hayat (1946)
 https://mixdrop.ps/f/03zw9pqvbxxl4j
 #EXTINF:-1 tvg-id="" tvg-name="Oz Büyücüsü (1939)" tvg-logo="https://image.tmdb.org/t/p/w500/lo2JL1tAPGqHBAS53zyKuEq9wtQ.jpg" group-title="Filmler | Geil | TR Dublaj",Oz Büyücüsü (1939)
