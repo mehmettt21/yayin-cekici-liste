@@ -1268,10 +1268,61 @@ def ajans_yaz(tur_tipi):
         print("⚠ ajans.json yazılamadı:", e, flush=True)
 
 
+def arsiv_turu():
+    """v108 ARSİV-SÜPÜRME TURU (ARSIV=1): TÜM klasik-kaynakların arşivi
+    (sitemap+kategori+sayfalama, 60-sayfaya-kadar) tek-seferde süpürülür.
+    Yeni-kanallar listelere eklenip yayınlanır; ajans.json 'arsiv' turu yazar."""
+    print("🧨 ARSİV-SÜPÜRME TURU başladı", flush=True)
+    siteler = []
+    with open(os.path.join(ROOT, "bot_siteler.txt"), encoding="utf-8") as f:
+        siteler = [l.strip() for l in f
+                   if l.strip() and not l.strip().startswith("#")]
+    ozel = ("ntv.cx", "hdfilmcehennemi", "beyazelma", "digitaliptvx")
+    klasik = [s for s in siteler
+              if not any(o in s.lower() for o in ozel)][:8]
+    eski_tum = m3u_oku("tum.m3u")
+    urlset = {e["url"] for e in eski_tum}
+    eklenen = []
+    for s in klasik:
+        def _is(_s=s):
+            import arsiv_ajani
+            return arsiv_ajani.arsiv_tara(_s, log=_log_pref("arsiv:" + ana_kisa(_s)),
+                                          butce_sn=110)
+        ok, sure, r = guvenli_cek("arsiv:" + ana_kisa(s), _is, 130)
+        ents = r if (ok and isinstance(r, list)) else []
+        ents = [x for x in ents if x.get("url") not in urlset]
+        ajan_kaydet('📚', 'Arşiv-Ajanı', 'tüm-arşiv-süpürme', ana_kisa(s), sure,
+                    '+%s-yeni-yayın' % len(ents),
+                    'ok' if ents else ('uyari' if ok else 'hata'))
+        print("🧨 %s → +%s yeni" % (ana_kisa(s), len(ents)), flush=True)
+        if ents:
+            eklenen.extend(ents)
+            urlset.update(x["url"] for x in ents)
+    ajan_kaydet('🗺', 'Haritacı-Ajanı', 'sitemap/kategori/sayfalama-keşfi',
+                '%d-kaynak' % len(klasik), time.time() - TUR_BAS,
+                'tüm-arşivler-süpürüldü → +%s-yeni-yayın' % len(eklenen),
+                'ok' if eklenen else 'uyari')
+    if not eklenen:
+        print("ℹ Arşivlerde yeni-yayın-yok — listeler-güncel", flush=True)
+        ajans_yaz('arsiv')
+        return
+    tum_ent = eski_tum + eklenen
+    tr_ent = ba.turkiye_filtresi(tum_ent)
+    print("🇹🇷 ARSİV-SÜPÜRME: +%s kanal → TR=%s TÜM=%s"
+          % (len(eklenen), len(tr_ent), len(tum_ent)), flush=True)
+    ciktilari_yaz(tr_ent, tum_ent)
+    cikti_tazele(tr_ent)
+    ajans_yaz('arsiv')
+    print("✔ ARSİV-SÜPÜRME TURU bitti —", datetime.now(), flush=True)
+
+
 def main():
     silinen = os.environ.get("KAYNAK_SIL", "").strip()
     if silinen:
         temizle_tur(silinen)
+        return
+    if os.environ.get("ARSIV", "") == "1":
+        arsiv_turu()
         return
     url = sys.argv[1] if len(sys.argv) > 1 else ""
     if url:
