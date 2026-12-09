@@ -156,12 +156,12 @@ def filmleri_cek(log=print, t0=None, butce_sn=720):
     log("   ✔ film 1.katman: %d/%d kaynaklı" % (len(out), len(katalog)))
 
     # ── SÜPÜRGE: 1.katmanda kaynak-bulunamayanlar deneme=4 ile yeniden avlanır
-    _butce_dar = t0 is not None and (time.time() - t0) > butce_sn * 0.35
+    _butce_dar = t0 is not None and (time.time() - t0) > butce_sn * 0.30
     if len(out) < len(katalog) and not _butce_dar:
         basarisiz = [katalog[i] for i, r in enumerate(r_lis) if not r]
         log("   🧨 SÜPÜRGE: %d başarısız-film 2.katmanda (deneme=4)…" % len(basarisiz),
             flush=True)
-        if t0 is not None and (time.time() - t0) > butce_sn * 0.45:
+        if t0 is not None and (time.time() - t0) > butce_sn * 0.40:
             log("   🧨 SÜPÜRGE-kısaltıldı (bütçe) — kurtarılanlar-ekleniyor", flush=True)
             return out
         with ThreadPoolExecutor(max_workers=8) as ex:
@@ -269,7 +269,7 @@ def dizileri_cek(log=print, t0=None, butce_sn=720):
     # ── SÜPÜRGE: bölüm-2.katman (deneme=4) — bütçe-darsa-ATLA (yazım-GARANTİ)
     _dizi_gecen = time.time() - t0
     log("   ⏱ dizi-fazı: %.0f sn / %s sn bütçe" % (_dizi_gecen, butce_sn), flush=True)
-    if len(out) < len(bolumler) and _dizi_gecen <= butce_sn * 0.62:
+    if len(out) < len(bolumler) and _dizi_gecen <= butce_sn * 0.45:
         basarisiz = [bolumler[i] for i, r in enumerate(r_lis) if not r]
         log("   🧨 SÜPÜRGE: %d başarısız-bölüm 2.katmanda (deneme=4)…" % len(basarisiz),
             flush=True)
