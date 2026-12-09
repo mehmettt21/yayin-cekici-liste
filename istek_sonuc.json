@@ -2,17 +2,6 @@
  "istekler": [
   {
    "url": "https://digitaliptvx.com/izle",
-   "sonuc": "giriş/yayın-başarısız",
-   "neden": "cekim-hatasi: No module named 'requests'",
-   "zaman": "2026-12-07T14:14:56"
-  },
-  {
-   "url": "https://digitaliptvx.com/izle",
-   "sonuc": "+787 kanal (girişli)",
-   "zaman": "2026-12-07T14:16:49"
-  },
-  {
-   "url": "https://digitaliptvx.com/izle",
    "sonuc": "+768 kanal (girişli)",
    "zaman": "2026-12-07T14:19:10"
   },
@@ -65,7 +54,19 @@
    "sonuc": "0 kanal (deneme 1/3)",
    "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
    "zaman": "2026-12-09T19:30:29"
+  },
+  {
+   "url": "https://dizisol.com/",
+   "sonuc": "0 kanal (deneme 2/3)",
+   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
+   "zaman": "2026-12-09T19:32:01"
+  },
+  {
+   "url": "https://dizifilmizle.to/",
+   "sonuc": "0 kanal (deneme 1/3)",
+   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
+   "zaman": "2026-12-09T19:32:03"
   }
  ],
- "guncelleme": "2026-12-09T19:30:29"
+ "guncelleme": "2026-12-09T19:32:03"
 }
