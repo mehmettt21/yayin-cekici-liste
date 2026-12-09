@@ -589,7 +589,7 @@ def ciktilari_yaz(tr_ent, tum_ent):
     i = 0
     while i + 1 < len(vod):
         if vod[i].startswith("#EXTINF") and vod[i + 1].startswith("http"):
-            vod_cift.append((gy._satir_kategori(vod[i]), vod[i + 1]))
+            vod_cift.append((gy._satir_kategori(vod[i], vod[i + 1]), vod[i + 1]))
             i += 2
         else:
             i += 1
