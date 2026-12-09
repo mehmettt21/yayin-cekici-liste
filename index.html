@@ -189,6 +189,12 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 
 
 <div class="ara" style="max-width:860px"><input id="ara" placeholder="🔍 Kanal ara…"></div>
+<div style="max-width:860px;margin:10px auto 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+ <div id="istatSerit" style="display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:200px"></div>
+ <button class="btn kucuk" id="rastgeleBtn" style="flex:none">🎲 Rastgele-Kanal</button>
+ <button class="btn kucuk" id="micBtn" style="flex:none;display:none">🎤 Sesli-Ara</button>
+</div>
+<div class="cips" id="hizKat" style="max-width:860px;margin:8px auto 0"></div>
 <div class="cips" id="modcips" style="max-width:860px;margin:0 auto 6px">
  <button class="cip aktif" id="mTr">🇹🇷 Türkiye</button>
  <button class="cip" id="mHepsi">⭐ Hepsi</button>
@@ -1346,6 +1352,49 @@ $('yKapat').onclick=function(){
 };
 var ARA_T=0;
 $('ara').oninput=function(){if(ARA_T)clearTimeout(ARA_T);ARA_T=setTimeout(ciz,110)};
+/* v111 ana-ekran-yenilikleri: istatistik-seridi + kategori-hizli-butonlar + rastgele + sesli-arama */
+var HIZ_SEC='';
+function istatCiz(){
+ if(!KANALLAR.length)return;
+ var say={canli:0,film:0,dizi:0},kat={};
+ KANALLAR.forEach(function(k){var t=katOf(k);say[t]++;if(t==='canli'){var g=String(k.grup||'');if(g.indexOf('📡')===0)kat[g]=(kat[g]||0)+1}});
+ var nk=Object.keys(kat).length;
+ function kutu(e,s,b){return '<span style="background:var(--kart2);border:1px solid var(--cizgi);border-radius:12px;padding:5px 10px;font-size:.72rem;color:var(--yazi)">'+e+' <b style="color:var(--vurgu)">'+s+'</b> '+b+'</span>'}
+ var el=$('istatSerit');
+ if(el)el.innerHTML=kutu('📡',say.canli,'canlı')+kutu('🎬',say.film,'film')+kutu('📺',say.dizi,'bölüm')+kutu('🧭',nk,'kategori');
+ var hz=$('hizKat');
+ if(hz){var lst=Object.keys(kat).sort(function(a,b){return kat[b]-kat[a]});
+  var html='<button class="cip'+((HIZ_SEC===''&&!GRUP)?' aktif':'')+'" data-h="">📡 Tüm-Kategoriler</button>';
+  lst.forEach(function(g){html+='<button class="cip'+(GRUP===g?' aktif':'')+'" data-h="'+g.replace(/"/g,'')+'">'+g+' ('+kat[g]+')</button>'});
+  hz.innerHTML=html;
+  Array.prototype.forEach.call(hz.children,function(b2){b2.onclick=function(){var g=b2.getAttribute('data-h')||'';GRUP=g;KAT='';YIL='';KAYNAK='';HIZ_SEC=g;kategoriCiz();cipsCiz();cipsYil();cipsKaynak();ciz();window.scrollTo(0,0)}});
+ }
+}
+istatCiz();setInterval(istatCiz,4000);
+$('rastgeleBtn').onclick=function(){
+ var aday=[];KANALLAR.forEach(function(k,i){if(katOf(k)==='canli'&&k.url&&!k.embed)aday.push(i)});
+ if(!aday.length)return;
+ var i=aday[Math.floor(Math.random()*aday.length)];
+ try{window.scrollTo(0,0)}catch(e){}
+ ac(i);
+};
+(function(){
+ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ var b=$('micBtn');if(!SR||!b)return;
+ b.style.display='';
+ var din=false;
+ b.onclick=function(){
+  if(din)return;
+  var r;
+  try{r=new SR()}catch(e){return}
+  r.lang='tr-TR';r.interimResults=false;r.maxAlternatives=1;
+  r.onresult=function(e){var t=e.results[0][0].transcript||'';$('ara').value=t;try{ciz()}catch(e2){}};
+  r.onerror=function(){din=false;b.textContent='🎤 Sesli-Ara'};
+  r.onend=function(){din=false;b.textContent='🎤 Sesli-Ara'};
+  din=true;b.textContent='🔴 Dinliyor… (konuş)';
+  try{r.start()}catch(e){din=false;b.textContent='🎤 Sesli-Ara'}
+ };
+})();
 /* ---------- modlar ---------- */
 function istKur(){
  try{$('stTop').textContent=KANALLAR.length?KANALLAR.length.toLocaleString('tr-TR'):'—'}catch(e){}
@@ -1563,7 +1612,13 @@ var AJANLAR=[
  {ad:'Süpürge-Ajanı',emoji:'🧨',rol:'Başarısız-iyileştirme (deneme=4)'},
  {ad:'Sağlık-Ajanı',emoji:'🛡',rol:'VOD-veri-sağlığı-denetçisi'},
  {ad:'Haritacı-Ajanı',emoji:'🗺',rol:'Sitemap/kategori/sayfalama-keşfi'},
- {ad:'Arşiv-Ajanı',emoji:'📚',rol:'Tüm-arşiv-süpürme (60-sayfa)'}];
+ {ad:'Arşiv-Ajanı',emoji:'📚',rol:'Tüm-arşiv-süpürme (60-sayfa)'},
+ {ad:'Çıktı-Doktoru',emoji:'🧯',rol:'get.php+JSON-sağlık-denetimi'},
+ {ad:'Kopya-Avçısı',emoji:'🔗',rol:'Canlı-vs-VOD-kopya-taraması'},
+ {ad:'Kategorici',emoji:'🧭',rol:'Kategori-dağılım-uzmanı'},
+ {ad:'Bütçe-Denetmeni',emoji:'⏱',rol:'Kaynak-süre-bütçesi-denetçisi'},
+ {ad:'Raporcu',emoji:'📊',rol:'Tur-raporu-yazıcısı (vod_rapor)'},
+ {ad:'Değişim-İzleyicisi',emoji:'🔔',rol:'Liste-değişim-deltası (sayım.json)'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
