@@ -30,10 +30,14 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120"
 TMDB = "https://www.mhub.mx/tmdb"
 GEIL = "https://geil.to/vod"
 
-FILM_SAYFA = 3      # her sayfa ~100 film
-SERI_ADET = 16      # ilk N dizi
-SEZON_LIMIT = 3     # seri başına en fazla sezon kataloğu
+FILM_SAYFA = 6      # v107: 6 sayfa (~600 film-kataloğu)
+SERI_ADET = 40      # v107: 40 dizi (16→40)
+SEZON_LIMIT = 8     # v107: seri başına 8 sezon-kataloğu (3→8)
 BOLUM_LIMIT = 40    # seri başına en fazla bölüm kaydı
+MAX_BOLUM_TOPLAM = 1500  # v107: tur-bütçesi-güvenlik-capı
+VOD_STAT = {"film_katalog": 0, "film_ok": 0, "film_supurge": 0, "film_olu": 0,
+            "dizi_katalog": 0, "dizi_ok_meta": 0, "bolum_katalog": 0,
+            "bolum_ok": 0, "bolum_supurge": 0}
 DIL_ONCE = ["tr", "en", "de", "fr", "it", "es"]
 
 # ---- önbellek: saatlik turda 4 saatten taze değilse atla ----
@@ -84,8 +88,10 @@ def _diller_etiket(ss):
 
 
 def filmleri_cek(log=print):
-    """TMDB popüler film kataloğu + geil sunucuları → film kayıtları."""
-    ent, cursor, sayfa = [], None, 0
+    """TMDB popüler film kataloğu + geil sunucuları → film kayıtları.
+    v107: PARALEL-8-işçi + 2-KATMANLI-SÜPÜRGE (başarısızlar deneme=4 ile
+    yeniden-avlanır) + VOD_STAT-istatistikleri."""
+    katalog, cursor, sayfa = [], None, 0
     while sayfa < FILM_SAYFA:
         u = TMDB + "/catalog/video/movie.json?language=tr"
         if cursor:
@@ -98,21 +104,20 @@ def filmleri_cek(log=print):
         if not items:
             break
         log("   … film kataloğu sayfa %d: %d film" % (sayfa + 1, len(items)))
-        ent.extend(items)
+        katalog.extend(items)
         cursor = d.get("nextCursor")
         if not cursor:
             break
         sayfa += 1
+    VOD_STAT["film_katalog"] = len(katalog)
 
-    def isi(m):
+    def isi(m, deneme=2):
         try:
-            time.sleep(0.1)
-            ss = sunucu_sec(kaynak_cek(m.get("id")))
+            ss = sunucu_sec(kaynak_cek(m.get("id"), deneme=deneme))
             if not ss:
                 return None
             item = None
             try:
-                time.sleep(0.1)
                 item = istek("%s/item/video/%s.json?language=tr" % (TMDB, quote(str(m.get("id")))))
             except Exception:
                 item = m
@@ -142,78 +147,131 @@ def filmleri_cek(log=print):
         except Exception:
             return None
 
-    out = []
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        for i, r in enumerate(ex.map(isi, ent), 1):
-            if r:
-                out.append(r)
-            if i % 100 == 0:
-                log("   … %d/%d film işlendi → %d kaynaklı" % (i, len(ent), len(out)))
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        r_lis = list(ex.map(lambda m: isi(m, 2), katalog))
+    out = [r for r in r_lis if r]
+    VOD_STAT["film_ok"] = len(out)
+    VOD_STAT["film_olu"] = len(katalog) - len(out)
+    log("   ✔ film 1.katman: %d/%d kaynaklı" % (len(out), len(katalog)))
+
+    # ── SÜPÜRGE: 1.katmanda kaynak-bulunamayanlar deneme=4 ile yeniden avlanır
+    if len(out) < len(katalog):
+        basarisiz = [katalog[i] for i, r in enumerate(r_lis) if not r]
+        log("   🧨 SÜPÜRGE: %d başarısız-film 2.katmanda (deneme=4)…" % len(basarisiz),
+            flush=True)
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            kurt = [r for r in ex.map(lambda m: isi(m, 4), basarisiz) if r]
+        VOD_STAT["film_supurge"] = len(kurt)
+        out.extend(kurt)
+        log("   🧨 SÜPÜRGE-kazanımı: +%d film → toplam %d" % (len(kurt), len(out)),
+            flush=True)
     return out
 
 
 def dizileri_cek(log=print):
-    """TMDB dizi kataloğu → sezonlar → bölümler → geil sunucuları."""
+    """TMDB dizi kataloğu → sezonlar → bölümler → geil sunucuları.
+    v107: TAM-PARALEL (seri-meta-6, sezon-8, bölüm-8 işçi) + 2-KATMANLI-SÜPÜRGE
+    + VOD_STAT. Eski-sıralı-kod: 16-seri-için-dakikalar-sürüp-15-bölüm-bırakıyordu."""
     try:
         d = istek(TMDB + "/catalog/series/series.json?language=tr")
     except Exception:
+        VOD_STAT["dizi_katalog"] = 0
         return []
     seriler = (d.get("items") or [])[:SERI_ADET]
+    VOD_STAT["dizi_katalog"] = len(seriler)
     log("   … dizi kataloğu: %d seri alınacak" % len(seriler))
-    out = []
 
-    for si, s in enumerate(seriler, 1):
+    def seri_meta(s):
         sid = s.get("id")
         try:
-            time.sleep(0.1)
             it = istek("%s/item/series/%s.json?language=tr" % (TMDB, quote(str(sid))))
         except Exception:
-            continue
+            return None
         poster = poster_kucult((it.get("images") or {}).get("poster") or "")
         ad = it.get("name") or s.get("name") or "Dizi"
         yil = str(it.get("releaseDate") or s.get("releaseDate") or "")[:4]
         seasons = [c for c in (it.get("catalogs") or [])
                    if (c.get("type") == "video" and c.get("season"))][:SEZON_LIMIT]
-        bolum_adet = 0
+        return (sid, ad, yil, poster, seasons,
+                (it.get("ratings") or {}).get("imdb")
+                or (it.get("ratings") or {}).get("tmdb"),
+                (it.get("description") or "").strip())
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        metalar = [m for m in ex.map(seri_meta, seriler) if m]
+    VOD_STAT["dizi_ok_meta"] = len(metalar)
+    log("   ✔ %d/%d seri-meta hazır" % (len(metalar), len(seriler)), flush=True)
+
+    # tüm sezon-katalogları paralel (8 işçi)
+    sezon_gorev = []
+    for sid, ad, yil, poster, seasons, puan, ozet in metalar:
         for c in seasons:
-            cn = c.get("id")
+            sezon_gorev.append((c.get("id"), ad, yil, poster, puan, ozet))
+
+    def _sezon(g):
+        cid, ad, yil, poster, puan, ozet = g
+        try:
+            cd = istek("%s/catalog/video/%s.json?language=tr" % (TMDB, quote(str(cid))))
+        except Exception:
+            return []
+        outl = []
+        for ep in (cd.get("items") or [])[:BOLUM_LIMIT]:
             try:
-                time.sleep(0.1)
-                cd = istek("%s/catalog/video/%s.json?language=tr" % (TMDB, quote(str(cn))))
+                sez = int(ep.get("season") or 0)
+                boln = int(ep.get("episode") or 0)
             except Exception:
                 continue
-            eps = (cd.get("items") or [])[:BOLUM_LIMIT]
-            for ep in eps:
-                time.sleep(0.1)
-                eid = ep.get("id")
-                ss = sunucu_sec(kaynak_cek(eid))
-                if not ss:
-                    continue
-                sez = ep.get("season") or c.get("season") or ""
-                bol = ep.get("episode") or ""
-                dil = _diller_etiket(ss)
-                kal = next((x.get("quality") for x in ss if x.get("quality")), "") or ""
-                out.append({
-                    "ad": "%s S%02dB%02d" % (ad, int(sez or 0), int(bol or 0)),
-                    "grup": "📺 Diziler | %s (%s)" % (ad, yil or "----"),
-                    "tvg": "", "url": ss[0].get("url"),
-                    "poster": poster, "yil": yil, "kalite": kal,
-                    "kaynak": "geil.to",
-                    "puan": (it.get("ratings") or {}).get("imdb")
-                            or (it.get("ratings") or {}).get("tmdb"),
-                    "ozet": (it.get("description") or "").strip(),
-                    "diller": dil,
-                    "sunucular": [{"ad": x.get("name") or "Server",
-                                   "url": x.get("url"),
-                                   "kalite": x.get("quality") or "",
-                                   "diller": x.get("languages") or []} for x in ss],
-                })
-                bolum_adet += 1
-                if bolum_adet >= BOLUM_LIMIT:
-                    break
-            if bolum_adet >= BOLUM_LIMIT:
-                break
-        log("   ✔ %d/%d «%s» → %d bölüm kaynaklı" % (si, len(seriler), ad, bolum_adet))
+            outl.append((ep.get("id"), "%s S%02dB%02d" % (ad, sez, boln),
+                         "📺 Diziler | %s (%s)" % (ad, yil or "----"), poster, yil,
+                         puan, ozet, sez, boln))
+        return outl
+
+    bolumler = []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for parca in ex.map(_sezon, sezon_gorev):
+            bolumler.extend(parca)
+    if len(bolumler) > MAX_BOLUM_TOPLAM:
+        bolumler = bolumler[:MAX_BOLUM_TOPLAM]
+    VOD_STAT["bolum_katalog"] = len(bolumler)
+    log("   … %d sezon-kataloğu → %d bölüm-adayı" % (len(sezon_gorev), len(bolumler)),
+        flush=True)
+
+    def _bol(bb, deneme=2):
+        eid, ad, grup, poster, yil, puan, ozet, sez, boln = bb
+        try:
+            ss = sunucu_sec(kaynak_cek(eid, deneme=deneme))
+            if not ss:
+                return None
+            dil = _diller_etiket(ss)
+            kal = next((x.get("quality") for x in ss if x.get("quality")), "") or ""
+            return {
+                "ad": ad, "grup": grup, "tvg": "", "url": ss[0].get("url"),
+                "poster": poster, "yil": yil, "kalite": kal, "kaynak": "geil.to",
+                "puan": puan, "ozet": ozet, "diller": dil,
+                "sunucular": [{"ad": x.get("name") or "Server", "url": x.get("url"),
+                               "kalite": x.get("quality") or "",
+                               "diller": x.get("languages") or []} for x in ss],
+            }
+        except Exception:
+            return None
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        r_lis = list(ex.map(_bol, bolumler))
+    out = [r for r in r_lis if r]
+    VOD_STAT["bolum_ok"] = len(out)
+    log("   ✔ bölüm 1.katman: %d/%d kaynaklı" % (len(out), len(bolumler)), flush=True)
+
+    # ── SÜPÜRGE: bölüm-2.katman (deneme=4)
+    if len(out) < len(bolumler):
+        basarisiz = [bolumler[i] for i, r in enumerate(r_lis) if not r]
+        log("   🧨 SÜPÜRGE: %d başarısız-bölüm 2.katmanda (deneme=4)…" % len(basarisiz),
+            flush=True)
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            kurt = [r for r in ex.map(lambda bb: _bol(bb, 4), basarisiz) if r]
+        VOD_STAT["bolum_supurge"] = len(kurt)
+        out.extend(kurt)
+        log("   🧨 SÜPÜRGE-kazanımı: +%d bölüm → toplam %d" % (len(kurt), len(out)),
+            flush=True)
     return out
 
 
@@ -284,6 +342,15 @@ def cek(ROOT, log=print, zorla=False):
     log("✔ VOD: %d film, %d bölüm (%.0f sn) → %s" % (
         say.get("filmler", 0), say.get("diziler", 0), time.time() - t0,
         "filmler.json + diziler.json"))
+    try:
+        rapor = dict(VOD_STAT)
+        rapor["sure_sn"] = int(time.time() - t0)
+        rapor["zaman"] = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+        with open(os.path.join(ROOT, "vod_rapor.json"), "w", encoding="utf-8") as f:
+            json.dump(rapor, f, ensure_ascii=False, indent=1)
+        log("📋 vod_rapor.json:", rapor, flush=True)
+    except Exception as e:
+        log("⚠ vod_rapor yazılamadı:", e)
     return filmler, diziler
 
 
