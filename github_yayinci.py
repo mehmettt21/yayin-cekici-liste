@@ -156,7 +156,7 @@ def kategori_grubu(k):
     🎬 Filmler | HD Cehennemi | TR Dublaj · 🎬 Filmler | Arşiv | Aksiyon | TR Dublaj
     (IDEMPOTENT: zaten profesyonel başlık → aynen döner; çift-uygulama olmaz)"""
     g = (k.get("grup") or "").strip()
-    if g.startswith(("📡 Canlı Yayınlar", "📡 Spor", "📡 Belgesel", "📡 Haber",
+    if g.startswith(("📡 Spor", "📡 Belgesel", "📡 Haber",
                      "📡 Ulusal", "📡 Müzik", "📡 Çocuk", "📡 Sinema", "📡 Yerel",
                      "📡 Diğer", "Filmler", "Diziler")):
         return g
@@ -346,7 +346,7 @@ def _xtream_dosyalari(kimlik=None):
         i = 0
         while i + 1 < len(sat):
             if sat[i].startswith("#EXTINF") and sat[i + 1] and not sat[i + 1].startswith("#"):
-                vod_cift.append((_satir_kategori(sat[i]), sat[i + 1]))
+                vod_cift.append((_satir_kategori(sat[i], sat[i + 1]), sat[i + 1]))
                 i += 2
             else:
                 i += 1
