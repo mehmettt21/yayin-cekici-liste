@@ -311,6 +311,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <p class="bilgi" id="dosyaDurum" style="display:none"></p>
  <div class="dl" style="margin-top:10px">
   <button class="btn btn2" id="tazele">⚡ Şimdi Tazele (GitHub botu)</button>
+  <button class="btn" id="arsivBtn">🧨 TÜM-ARŞİVİ-SÜPÜR (14-ajan)</button>
   <span class="bilgi" id="runDurum" style="align-self:center"></span>
  </div>
  <p class="bilgi" id="kuyrukDurum" style="display:none"></p>
@@ -1863,14 +1864,14 @@ function botBekleBaslat(){
   }).catch(function(){});
  },12000);
 }
-function tetikle(url,msj,sil){
+function tetikle(url,msj,sil,arsivx){
  var ts=Date.now();
  if(ts-SON_TETIK<8000){toast('⏳ Bir tarama az önce tetiklendi — 8 sn bekle (üst-üstü tetikleme öncekini İPTAL eder)');return}
  SON_TETIK=ts;
  tokenIste(function(tk){
   fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/dispatches',{
    method:'POST',headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'},
-   body:JSON.stringify({ref:'main',inputs:{url:url||'',sil:sil||''}})
+   body:JSON.stringify({ref:'main',inputs:{url:url||'',sil:sil||'',arsiv:(typeof arsivx!=='undefined'&&arsivx)||''}})
   }).then(function(r){
    if(r.status===204){toast(msj);runDurum()}
    else if(r.status===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
@@ -2206,6 +2207,7 @@ function dosyaEkle(f){
  });
 }
 $('heroList').onclick=function(){try{$('kCopy').click()}catch(e){toast('📋 Playlist URL kutusundan kopyala')}};
+$('arsivBtn').onclick=function(){tetikle('','🧨 ARŞİV-SÜPÜRME-turu-başladı — ajanlar-TÜM-kaynakların-arşivini-süpürüyor (~10-15dk; bitince-kanallar-sıçrar)','','1')};
 $('tazele').onclick=function(){tetikle('','⚡ Tazeleme turu başladı — ~1-2 dk içinde listeler güncellenir')};
 function runDurum(){
  var tk=token();if(!tk)return;
