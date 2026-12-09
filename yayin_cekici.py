@@ -1650,6 +1650,19 @@ class Tarayici:
             if kutu:
                 self._neden_koy(kutu[-1])
             if site.lower().rstrip("/").endswith(".json"):
+                # v114: Nuvio-SKRAPER-paketi (id-siz manifest.json: scrapers/
+                # addons-anahtarlı) → addon-manifestler+scraper-kaynak-taraması.
+                # Önceki-davranış: erken-return bu-paketi HİÇ-açmıyordu.
+                try:
+                    if nuvio_manifest_mu(fetch_bytes(opener, site, self.timeout)):
+                        self.log("  🧩 Nuvio-scraper-paketi tespit edildi — açılıyor…")
+                        ent = try_nuvio_paket(site, self, opener, self.timeout,
+                                              self.log)
+                        if ent:
+                            return ent, "Nuvio paketi (addon+scraper-tarama)"
+                        self.log("  … Nuvio-paketi yayın-vermedi (scraper gizli-API)")
+                except Exception:
+                    pass
                 # manifest-URL: HTML-site-yöntemleri (crawl) JSON'u tarayamaz —
                 # bütçeyi-yakmadan dürüst-sonuç:
                 self.log("  ✗ Stremio addon'u yayın-vermedi — manifest-URL, "
