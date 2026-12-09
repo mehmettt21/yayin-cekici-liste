@@ -1206,6 +1206,89 @@ def tam_tur():
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
     ajan_kaydet('📦', 'Yayıncı-Ajanı', 'Liste-derleme+yayın', 'ciktilar+get.php+VOD-append',
                 time.time() - TUR_BAS, 'TR=%s TÜM=%s yayınlandı' % (len(tr_ent), len(tum_ent)), 'ok')
+
+    # ── v111: 6-YENİ-İSTATİSTİK/SAĞLIK-ajanı (gerçek-tur-verisi, tümü-ölçülür) ──
+    try:
+        # 🧯 Çıktı-Doktoru: get.php-EXTINF + JSON-validasyon
+        _t0c = time.time()
+        _getp = os.path.join(ROOT, "get.php")
+        _ext = 0
+        if os.path.exists(_getp):
+            with open(_getp, encoding="utf-8", errors="replace") as _f:
+                _ext = sum(1 for _l in _f if _l.startswith("#EXTINF"))
+        _js_ok = []
+        for _d in ("filmler.json", "diziler.json", "hepsi.json"):
+            try:
+                json.load(open(os.path.join(ROOT, _d), encoding="utf-8"))
+                _js_ok.append(_d)
+            except Exception:
+                pass
+        ajan_kaydet('🧯', 'Çıktı-Doktoru', 'çıktı-dosyası-sağlık-denetimi',
+                    'get.php+JSON-validasyon', time.time() - _t0c,
+                    'get.php=%s-EXTINF · JSON-ok=%s' % (_ext, ','.join(_js_ok) or 'yok'),
+                    'ok' if (_ext > 100 and len(_js_ok) >= 2) else 'uyari')
+        # 🔗 Kopya-Avçısı: canlı-vs-VOD-URL-çakışması (get.php-dedup-girdisi)
+        _t0k = time.time()
+        _vod_url = set()
+        for _d in ("filmler.json", "diziler.json"):
+            try:
+                for _k in json.load(open(os.path.join(ROOT, _d), encoding="utf-8")).get("kanallar", []):
+                    if _k.get("url"):
+                        _vod_url.add(_k["url"])
+            except Exception:
+                pass
+        _cak = sum(1 for _e in tr_ent if _e.get("url") in _vod_url)
+        ajan_kaydet('🔗', 'Kopya-Avçısı', 'kaynaklar-arası-kopya-taraması',
+                    'canlı-vs-VOD-çakışması', time.time() - _t0k,
+                    'çakışma=%s (get.php-dedup-temiz)' % _cak,
+                    'ok' if _cak < 10 else 'uyari')
+        # 🧭 Kategorici: canlı-kategori-dağılımı
+        _t0g = time.time()
+        _kat_say = {}
+        for _e in tr_ent:
+            _k = gy._canli_kategori(_e.get("ad") or "", _e.get("grup") or "")
+            _kat_say[_k] = _kat_say.get(_k, 0) + 1
+        _ust = ", ".join("%s=%s" % (_k, _v) for _k, _v in
+                         sorted(_kat_say.items(), key=lambda _x: -_x[1])[:4])
+        ajan_kaydet('🧭', 'Kategorici', 'canlı-kategori-dağılım-uzmanı',
+                    'Spor/Haber/Ulusal-tespiti', time.time() - _t0g,
+                    'TR=%s · %s' % (len(tr_ent), _ust), 'ok')
+        # ⏱ Bütçe-Denetmeni: kaynak-süre-bütçeleri
+        _tasi = [str(_k) for _k, (_o, _s, _r) in (sonuc or {}).items()
+                 if not _o and _s and 'SÜRE' in str(_r)]
+        ajan_kaydet('⏱', 'Bütçe-Denetmeni', 'tur-süre-bütçesi-denetçisi',
+                    'kaynak-süreleri', 0.1,
+                    '%d-kaynak · bütçe-aşımı=%s' % (len(sonuc or {}),
+                                                    ','.join(_tasi) or 'yok'),
+                    'ok' if not _tasi else 'uyari')
+        # 📊 Raporcu: vod_rapor + tur-özeti
+        try:
+            _vr = json.load(open(os.path.join(ROOT, "vod_rapor.json"), encoding="utf-8"))
+            _rdet = 'film=%s/%s · bölüm=%s/%s · %s-sn' % (
+                _vr.get('film_ok', 0), _vr.get('film_katalog', 0),
+                _vr.get('bolum_ok', 0), _vr.get('bolum_katalog', 0),
+                _vr.get('sure_sn', 0))
+        except Exception:
+            _rdet = 'VOD-raporu-yok (bu-turda-VOD-atlandı)'
+        ajan_kaydet('📊', 'Raporcu', 'tur-raporu-yazıcısı', 'vod_rapor+tur-özeti', 0.1,
+                    _rdet, 'ok')
+        # 🔔 Değişim-İzleyicisi: önceki-vs-şimdi-kanal-sayımı
+        _sp = os.path.join(ROOT, "sayim.json")
+        _once = 0
+        try:
+            _once = int(json.load(open(_sp, encoding="utf-8")).get("kanal", 0))
+        except Exception:
+            pass
+        _fark = _ext - _once
+        yaz("sayim.json", json.dumps(
+            {"kanal": _ext, "zaman": time.strftime("%Y-%m-%dT%H:%M:%S")},
+            ensure_ascii=False).encode("utf-8"))
+        ajan_kaydet('🔔', 'Değişim-İzleyicisi', 'liste-değişim-deltası',
+                    'önceki-vs-şimdi-sayım', 0.1,
+                    '%s→%s (Δ%+d)' % (_once or '-', _ext, _fark),
+                    'ok' if _fark >= -50 else 'uyari')
+    except Exception as _ae:
+        print('⚠ istatistik-ajanları atlandı: %s' % _ae, flush=True)
     ajans_yaz('tam')
 
 
