@@ -1011,11 +1011,36 @@ def tam_tur():
                     ('%s-yayın' % len(_r)) if _ok and isinstance(_r, list) else 'atlandı',
                     'ok' if _ok else 'uyari')
     _ok, _sure, _r = sonuc.get("vod", (False, 0, "yok"))
+    _vr = {}
+    try:
+        with open(os.path.join(ROOT, "vod_rapor.json"), encoding="utf-8") as _f:
+            _vr = json.load(_f) or {}
+    except Exception:
+        _vr = {}
     if vod_tam:
-        ajan_kaydet('🎬', 'VOD-Ajanı', 'TMDB-film/dizi-kataloğu', 'VOD-yenileme', _sure,
-                    'katalog-tamam' if _ok else str(_r)[:120], 'ok' if _ok else 'uyari')
+        ajan_kaydet('🎬', 'VOD-Ajanı', 'VOD-katman-koordinatörü', 'film+dizi+süpürge-koordinasyonu', _sure,
+                    'katalog:%s → kaynaklı:%s' % (_vr.get("film_katalog", "?"), _vr.get("film_ok", "?")),
+                    'ok' if _ok else 'uyari')
+        ajan_kaydet('🎥', 'Film-Ajanı', 'TMDB-film-kataloğu-uzmanı', 'film-derleme (paralel-8)', _sure,
+                    'katalog:%s kaynaklı:%s süpürge:+%s ölü:%s' % (
+                        _vr.get("film_katalog", "?"), _vr.get("film_ok", "?"),
+                        _vr.get("film_supurge", 0), _vr.get("film_olu", "?")),
+                    'ok' if (_vr.get("film_ok", 0) > 0) else 'uyari')
+        ajan_kaydet('📺', 'Dizi-Ajanı', 'sezon/bölüm-süpürme-uzmanı', 'bölüm-derleme (paralel-8)', _sure,
+                    'seri:%s bölüm-adayı:%s → kaynaklı:%s süpürge:+%s' % (
+                        _vr.get("dizi_ok_meta", "?"), _vr.get("bolum_katalog", "?"),
+                        _vr.get("bolum_ok", "?"), _vr.get("bolum_supurge", 0)),
+                    'ok' if (_vr.get("bolum_ok", 0) > 0) else 'uyari')
+        ajan_kaydet('🧨', 'Süpürge-Ajanı', 'başarısız-iyileştirme (deneme=4-2.katman)', 'ölü-aday-avı', _sure,
+                    'film:+%s bölüm:+%s kurtarıldı' % (
+                        _vr.get("film_supurge", 0), _vr.get("bolum_supurge", 0)),
+                    'ok' if (_vr.get("film_supurge", 0) + _vr.get("bolum_supurge", 0)) > 0 else 'beklemede')
+        ajan_kaydet('🛡', 'Sağlık-Ajanı', 'VOD-veri-sağlığı-denetçisi', 'poster/ozet/dil-dogrulama', 0,
+                    'film:%s bölüm:%s canlı-katalogda — detay:vod_rapor.json' % (
+                        _vr.get("film_ok", "?"), _vr.get("bolum_ok", "?")),
+                    'ok' if _ok else 'uyari')
     else:
-        ajan_kaydet('🎬', 'VOD-Ajanı', 'TMDB-film/dizi-kataloğu', '3-saatlik-periyot', 0,
+        ajan_kaydet('🎬', 'VOD-Ajanı', 'VOD-katman-koordinatörü', '3-saatlik-periyot', 0,
                     'bu-turda-atlandı (mevcut-katalog)', 'beklemede')
 
     ent, basarisiz = [], set()
