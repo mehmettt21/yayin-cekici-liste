@@ -124,6 +124,11 @@ def _pw_tara(site, log=print, butce_sn=170, max_sayfa=20):
                             viewport={"width": 1280, "height": 1600})
         pg = ctx.new_page()
         try:
+            import playwright_stealth as _ps
+            _ps.Stealth().apply_stealth_sync(pg)
+        except Exception:
+            pass  # stealth-yok → düz-pw
+        try:
             pg.goto(site, timeout=45000, wait_until="domcontentloaded")
         except Exception as e:
             log("  🧠 açılamadı: %s" % str(e)[:60])
@@ -132,8 +137,30 @@ def _pw_tara(site, log=print, butce_sn=170, max_sayfa=20):
             except Exception:
                 pass
             return []
-        time.sleep(8)  # challenge-çözümü + JS-yüklenmesi
-        ana = pg.content() or ""
+        # v115e: sabırlı-challenge-beklemesi (Turnstile-auto-çözüm ~30s'ye-dek;
+        # başlıkta-challenge-işareti-kalkarsa-geçti; 2.reload-pass)
+        for _pas in range(2):
+            for _i in range(3):
+                time.sleep(10)
+                ana = pg.content() or ""
+                if not any(k in ana[:6000].lower() for k in
+                           ("just a moment", "bir dakika", "challenge-platform",
+                            "turnstile")):
+                    break
+            if not any(k in ana[:6000].lower() for k in
+                       ("just a moment", "bir dakika", "challenge-platform",
+                        "turnstile")):
+                break
+            try:
+                pg.reload(timeout=30000, wait_until="domcontentloaded")
+            except Exception:
+                pass
+        else:
+            ana = pg.content() or ""
+        log("  🧠 sayfa: %d-byte %s" % (len(ana),
+            "(challenge-hâlâ)" if any(k in ana[:6000].lower() for k in
+            ("just a moment", "bir dakika", "challenge-platform", "turnstile"))
+            else "(gerçek-içerik)"))
         log("  🧠 [playwright] sayfa: %d-byte" % len(ana))
         ent += _html_ent(ana, site)
         from urllib.parse import urljoin, urlparse
