@@ -1247,7 +1247,10 @@ def tam_tur():
                                 0.1, '%s: merdiven-erişimi-var (%s) — normal-tarama-'
                                 'yeniden-dener' % (ana_kisa(_s), _kp), 'hazir')
                     continue
-                _waf_siteler.append(_s)
+                # JSON-addon/repo-URL'leri tarayıcıyla-süpürülmez (kendi-
+                # protokolleri-var: 114-protokol-zinciri) — yalnız-HTML-siteler
+                if not any(j in _s.lower() for j in ("manifest.json", "repo.json")):
+                    _waf_siteler.append(_s)
             if _waf_siteler and (waf_fetcher.pw_var_mi() or waf_fetcher.uc_var_mi()):
                 for _s in _waf_siteler[:3]:
                     def _ucis(_s=_s):
