@@ -1661,7 +1661,8 @@ var AJANLAR=[
  {ad:'Bütçe-Denetmeni',emoji:'⏱',rol:'Kaynak-süre-bütçesi-denetçisi'},
  {ad:'Raporcu',emoji:'📊',rol:'Tur-raporu-yazıcısı (vod_rapor)'},
  {ad:'Değişim-İzleyicisi',emoji:'🔔',rol:'Liste-değişim-deltası (sayım.json)'},
- {ad:'Addon-Ajanı',emoji:'🧩',rol:'Stremio/Nuvio/Cloudstream-JSON-uzmanı'}];
+ {ad:'Addon-Ajanı',emoji:'🧩',rol:'Stremio/Nuvio/Cloudstream-JSON-uzmanı'},
+ {ad:'Tarayıcı-Ajanı',emoji:'🧠',rol:'Gerçek-Chrome-WAF-geçiş-uzmanı'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
