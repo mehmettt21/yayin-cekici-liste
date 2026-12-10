@@ -44,7 +44,10 @@ jobs:
           python-version: '3.11'
 
       - name: Bagimliliklar
-        run: pip install --quiet requests cloudscraper curl_cffi undetected-chromedriver
+        run: pip install --quiet requests cloudscraper curl_cffi undetected-chromedriver playwright
+
+      - name: Playwright chromium kur (WAF-siteleri icin)
+        run: python -m playwright install --with-deps chromium || echo "pw-kur-eksik (uc-fallback)"
 
       - name: Chrome kur (Tarayici-Ajani icin — WAF-siteleri)
         run: |
