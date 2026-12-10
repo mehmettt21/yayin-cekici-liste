@@ -55,7 +55,7 @@ KAYNAK_BUTCESI = {
 KLASIK_BUTCESI = {
     "geil": 780,     # 1000 stream çözümü ~11 dk; aşarsa eski taşınır (drain kurtarır)
     "tvvoo": 360,
-    "92.5.19.59": 240,
+    "92.5.19.59": 420,  # v116b: 240-yetti-degil (SÜRE-aşımı=uyarı) → 420
     "dizilla": 150,  # WAF 403 — hızlı başarısız
     "freedomx": 240, # kök M3U direkt gelir
     "bigbull": 700,  # 558 stream çözümü tam sığar (bütçe-aşımı = kanal kaybı)
@@ -986,6 +986,24 @@ def tam_tur():
             return e
         isler.append(("klasik:" + (ad or s), _site_is, b))
 
+    # ── v116b OTOMATİK-ARŞİV: HER-eklenen-HTML-sitenin arşivi (sitemap+kategori
+    #    +sayfalama) HER-TAM-TURDA süpürülür — "yayınladığı-her-şey" kuralı ──
+    try:
+        _ars_html = [s for s in siteler
+                     if not any(o in s.lower() for o in
+                                ("ntv.cx", "hdfilmcehennemi", "beyazelma",
+                                 "digitaliptvx", "manifest.json", "repo.json"))][:8]
+        for _s in _ars_html:
+            def _ars_is(_s=_s):
+                import arsiv_ajani
+                return arsiv_ajani.arsiv_tara(_s,
+                        log=_log_pref("arsiv:auto:" + ana_kisa(_s)),
+                        butce_sn=80)
+            isler.append(("arsiv:auto:" + (klasik_esle(_s)[1] or ana_kisa(_s)),
+                          _ars_is, max(70, min(100, butce_ayir("arsiv", 300)))))
+    except Exception as _ae:
+        print("⚠ otomatik-arşiv-planı atlandı: %s" % _ae, flush=True)
+
     if ntv_siteler:
         def _ntv_is():
             import ntv_fetcher
@@ -1104,6 +1122,28 @@ def tam_tur():
             print("⚠ %s başarısız — eski kanallar taşınacak" % (ad or s),
                   flush=True)
 
+    # ── v116b otomatik-arşiv-katması: her-site-arşivi → listeye (dedupe) ──
+    _ars_top, _ars_yeni = 0, 0
+    for _k in sorted(sonuc):
+        if not _k.startswith("arsiv:auto:"):
+            continue
+        _o, _su, _r = sonuc[_k]
+        _lst = _r if (_o and isinstance(_r, list)) else []
+        _ars_top += len(_lst)
+        _urlset = {e["url"] for e in ent}
+        _yeni = [x for x in _lst if x.get("url") not in _urlset]
+        if _yeni:
+            ent = ent + _yeni
+            _ars_yeni += len(_yeni)
+        ajan_kaydet('📚', 'Arşiv-Ajanı', 'otomatik-site-arşivi-süpürme',
+                    _k.replace("arsiv:auto:", ""), _su,
+                    '%s-yayın (yeni=%s)' % (len(_lst), len(_yeni)),
+                    'ok' if _lst else 'hazir')
+    if _ars_top:
+        print("📚 OTOMATİK-ARŞİV: %d site → %d yayın (yeni=%s)" % (
+            sum(1 for _k in sonuc if _k.startswith("arsiv:auto:")),
+            _ars_top, _ars_yeni), flush=True)
+
     ok, sure, r = sonuc.get("ntv", (False, 0, "yok"))
     if ok and isinstance(r, list) and r:
         # ntv AYRI dosyada kalır (ntv.m3u/ntv.json) — ana listeler değişmez
@@ -1185,9 +1225,29 @@ def tam_tur():
     if basarisiz:
         try:
             import waf_fetcher
-            if waf_fetcher.pw_var_mi() or waf_fetcher.uc_var_mi():
-                for _s in [s for s in siteler
-                           if (klasik_esle(s)[1] or s) in basarisiz][:3]:
+            # v116b AKILLI-HEDEF: bütçe-aşımı-(yavaş-host)-sitelerinde-Chrome-
+            # DENENMEZ (uyarı-özgür); yalnız-GERÇEK-WAF-erişilemez-sitelerde.
+            _waf_siteler = []
+            for _s in [s for s in siteler
+                       if (klasik_esle(s)[1] or s) in basarisiz]:
+                _ana = klasik_esle(_s)[1] or _s
+                _o, _su, _r = sonuc.get("klasik:" + _ana, (False, 0, "yok"))
+                if "SÜRE" in str(_r):
+                    ajan_kaydet('🧠', 'Tarayıcı-Ajanı',
+                                'gerçek-Chrome-WAF-geçiş-uzmanı', 'hedef-elemesi',
+                                0.1, '%s: bütçe-aşımı — tarayıcı-gereksiz (yavaş-host)'
+                                % ana_kisa(_s), 'hazir')
+                    continue
+                _okp, _mp, _kp = waf_fetcher.get(_s, sn=15, log=None)
+                if _okp:
+                    ajan_kaydet('🧠', 'Tarayıcı-Ajanı',
+                                'gerçek-Chrome-WAF-geçiş-uzmanı', 'hedef-elemesi',
+                                0.1, '%s: merdiven-erişimi-var (%s) — normal-tarama-'
+                                'yeniden-dener' % (ana_kisa(_s), _kp), 'hazir')
+                    continue
+                _waf_siteler.append(_s)
+            if _waf_siteler and (waf_fetcher.pw_var_mi() or waf_fetcher.uc_var_mi()):
+                for _s in _waf_siteler[:3]:
                     def _ucis(_s=_s):
                         return waf_fetcher.browser_tara(_s,
                                 log=_log_pref("tarayici:" + ana_kisa(_s)),
