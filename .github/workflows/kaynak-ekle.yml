@@ -46,6 +46,12 @@ jobs:
       - name: Bagimliliklar
         run: pip install --quiet requests cloudscraper curl_cffi undetected-chromedriver
 
+      - name: Chrome kur (Tarayici-Ajani icin — WAF-siteleri)
+        run: |
+          wget -q -O /tmp/chrome.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb || true
+          if [ -f /tmp/chrome.deb ]; then sudo dpkg -i /tmp/chrome.deb || sudo apt-get -f install -y; fi
+          google-chrome --version || echo "chrome-yok (merdiven-devam)"
+
       - name: Tarama turu
         env:
           KAYNAK_SIL: ${{ github.event.inputs.sil }}
