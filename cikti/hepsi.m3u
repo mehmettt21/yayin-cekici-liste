@@ -134,8 +134,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1519237116.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL RAW" tvg-name="TRT BELGESEL RAW" tvg-logo="" group-title="📡 Belgesel",TRT BELGESEL RAW
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F836826697.m3u8
-#EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Belgesel",Viasat Explore
-https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Belgesel",TLC
 https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
 #EXTINF:-1 tvg-id="Insight TV" tvg-name="Insight TV" tvg-logo="" group-title="📡 Belgesel",Insight TV
@@ -143,13 +143,21 @@ https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Belgesel",Woman TV
 https://embedlp.becdn.net/womantv.m3u8
 #EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Belgesel",BBC Earth
-http://185.244.37.56:8008/sunshine/0Bug5Nc-1OOsSZyx881yuYvcrWG7w4l6wboQEI3SzMMO-zL3FcdrWmHLCzCW0GYm72FLi1Xrkb1a-H3__QSO38aKfpAOPX7qNL8_GbwGxeMejowbm6Kf5agxeS3Cv71aTJcSgBXiMuEC7p1biDtKocKsMCCCs-lIgkqhGnJmaKevCEnJLtVvm9_WwrIlnkKTjQuP_Vna8GHSWMxxlIUoBj3N4ImXmlForhBC0tQd27FuEGZQJ8PMnSAnUk9Tycff/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/JSoKSSJcDIxWGwQweAzIENfOJEIPL_cezbRI5b0GxKJEo6kwL5sQghPxovcHhtX2T4O9jUbaMhMwmQko_hyJgpC6g9KENN2B3rDGlN9FxawZiKds3qr-0OyCB2tvuPKlYqA67PEZmcGx0GSoagZ8pOBuT-mgcEsTHpIvwaCrGLkO5eEkyO8s2KgIkMy22wOgPPZj8vcC_lEYt6wbl4Ndp2kb1zxS7NkgVGEFHfuNHC1mNoXMjDOBHAiLTQR38Nau/hls/index.m3u8
+#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Belgesel",Discovery Channel
+http://109.205.187.150:8008/sunshine/kBsfpNMf2wVQxzRU_ak7NUSpfOYZPRciQxdt-DGrxl4jpBhKhcdL0FdYL-6yYB_Co_g_arStDpjpR2GV-1H7T7DkLuLw2ovaeul9NLXcqG6G5x0FVeoLRF9t8tmpkNvdLRKORyI-_eN96vwUiNRYO_9senWMWBAQhhb9aPkgrQUYzB1TikjQ30PXTleChm29AMdGkIygnSJl8XzGIZg0g83-3PWHhMarX6wGZBPd7NKNnE_Oqa-M2uvLdwbLZa3n/hls/index.m3u8
+#EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Belgesel",History Channel
+http://185.244.37.56:8008/sunshine/-SJn4wRHwANK0eJWF1Oh_j2jUstKg7di63JRiYxiIkwqzlQkaESB7ptD_g14cZWls2OfLiT1k9dvInYTyLwSqNC6SPZ_MggUwGMgVMOnT-LEwg1C1zhQx3zxPRlB4iZ5UzN8d7g1zlF5UPcSL0tPSjiyo6EFDRe-qCALJPIoxB3zon085xPAvhfOIWBkt19GVbjP1-pKaJXytdMeuIRAUkx7SUFLH0ZqZDLdjEbjLrkUMvWUCv448zGu_pBQEvvy/hls/index.m3u8
+#EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Belgesel",Viasat History
+http://185.244.37.56:8008/sunshine/bOb5T-xJlCrsELXMlmTLqFGaPZIvgP_uZPIDMQj1TMaCC5J4VzuGWgiKgpfcHA6TmBCtLWci6ndhUR2xN4IAx66_TDNkNTo2Z__1Hi5RKhA9SFQlAJTtLNnDD1w-W2FXUugD4YbgEnwDeKEsOU2n4pSKCcJ8m1aNXCn3BYarCJfxTxTmr2v7-_9CKTcPO7hV6XEvTnw0JDUgxirL0R5xhoH4Q98L0S_Rj7AQwKX0Yp9VZdDhDz3tK7mY2rseKKWK/hls/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Belgesel",Love Nature
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7F4iLZA2VUXdiDo34V6MpwHkoC9zNNnG9ordiMbK4ylpHBvtWvgkm-uCRdxQohFm1YRFhM6HQdYdIonAimJ0DtlF9A-5xAGMbFLqKTtQXwvlm8RfNyCya5K3jXueGnLoKrW4ryapoFT7GDvbaPGyDt1q_0enOMEJhb0iV200B9w8t37cI-F3KVPo1DQdSdPp5j7JX0XaNm4um3P2gOgPDNLm8nnvk9OcAtqlSpSxsIJuwjCM7F20mmoosd-qmSSi/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/_DnJflRBrOMmjDmxbbAGpzXg1v9BKHFEinG0LXaj7KEqVrQYv38neIHv9t64HJJAvTJGbi3eaNFOGxwVBswstC4tBZjl_L5FlUrmK8j0zv7gdmRXqfMTduM6PPVFgAAtWzBdZz20Esn4ntvIOqQs6VOBpK5-jiWJZ1eK8SyKygUh0rQ3aqSoQKOvHTpUJ8q3nJYJMr03fMVx_0VXae9JV4nkFlPL-xv3LXDa2v3DY_xZ-icpzKNUZTkGR9Dnk7KM/hls/index.m3u8
 #EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Belgesel",Yaban TV
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4lCW0ZjklM543me1Rh4b9tnQbWPVEqPIxS-jWn9RN0yRQ12YFV_Ldhy1BBQWihZiK5RQdfQj6KUn_zucbbejLx3GepnItu2epfayMjAUfdkS4-da0gwq_COwBDkKFrPlq4O0PZz7SpOV1K1svPhao-Ln4gnk9hATlHQNCSEjH-mb5sCN_A1h3K3AmzBZmJpEoX8GAb7BUxPkCgewxrIY2LqFYh4XXLM_CSzM1YsGfhOy2cYkDBznsGgzROjrG8uJ/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lJq2yeRa_FDDhaCvZVR477r53VidYyZvPB0OI0jDcntSdEaEl7kqO7QgmBoJiCwqd3i4x8OjZwvzE-aC3wxGK6YVavsLpNObKv4LaLb56NnyeXWBa6o84NVZzathe8E2REwWveT0e0X6q0_a2i8j6OG0Q-i_rxYSV_pJCtqgHj4QSHePHBt6oDuDWyfNGAKnbWU509GVopZOw6EqN25sS65VdGuKkPG2al5QVvw8r5IS0EmQw2qA5j4EIp5RVbS9/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Belgesel",beIN Gurme
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jQ29_omvctCD6MGDbaTd6FK0KNg_a-OE2szE5Mzr0p1Hxq99X7Jl2PkS4ip_MkkzXBlvKXpH2vbdrXVsczSPlhXQpk8YxBEvyBCATweL3U3LaQA03Z_CqQJECWiOHVfkGF16d62dJC0v9BfcsiFD5672Gw36k1_ZVvr223jahVYzRj9EkF_tSFQF-NdYy-FScDEYr4FM6N3f8E5jNtjLI-hgz0ySJG1L7zhf4j1biyBLTMxe5J7W3DIWrRoozTFV/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RPNi8tq6EBJVESn7OtIHF07dDDsKKj8GoUh5ytloLZ_Uc3EDwRJ82H3E2aa6ex1hQd-oXmgmv-Rguai9LLsrTHnBCioZn1PnRKyA4P8nLTzE2MYRtWrd_RpIRuQ2Y0OjCv0bGg6hONZnSilp8-viAy1Eo4LnSUhGlXsAIFEJZynT0K9a9UKdoYGSZCQdayCKTkGdpDQ6_wrSLVmmTZjRNtp2YUIel12pSJBrLt9VK61DXJFQ031RbUzdl7JI-zh_/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ppDfZql5bSrz6LtM_SNUAJHZzZJsVkQ8Hh7FMiUW3z2QseQAlpsv_-y7-2F33Hxo33R8XJl9tO6XEytZsRaZPacr7Dbp6tbPRN9lF4V5r04WUWb3Su7syFSwqtQetYEiLvvfVxSaPYyD2dF-PbyQVS2ZJvXrXXBUcFPNLGRWviVckd4lTHjDVTvJEpDTjv27HDvhPl4sH7RHqYOgXwm0BVSuHdkwrAmCv3X2AYYGmFUVkUhFjUwsjpaojworf5K8/hls/index.m3u8
 #EXTINF:-1 tvg-id="24" tvg-name="24" tvg-logo="" group-title="📡 Diğer",24
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1702937932000000000000
 #EXTINF:-1 tvg-id="24 KITCHEN" tvg-name="24 KITCHEN" tvg-logo="" group-title="📡 Diğer",24 KITCHEN
@@ -1078,14 +1086,14 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2322888064.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD" tvg-logo="" group-title="📡 Diğer",TJK TV FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3887658051.m3u8
+#EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Diğer",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web
 #EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Diğer",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="" group-title="📡 Diğer",TV5
-https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
-#EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" tvg-logo="" group-title="📡 Diğer",TV Den
-https://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-id="İlke TV" tvg-name="İlke TV" tvg-logo="" group-title="📡 Diğer",İlke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Diğer",Edessa TV
+https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Diğer",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="4U TV" tvg-name="4U TV" tvg-logo="" group-title="📡 Diğer",4U TV
@@ -1096,14 +1104,30 @@ http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Diğer",Altas TV
 http://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Diğer",Anadolu Net TV
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Diğer",Aras TV
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Benguturk TV" tvg-name="Benguturk TV" tvg-logo="" group-title="📡 Diğer",Benguturk TV
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Diğer",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-id="Cay TV (1080i)" tvg-name="Cay TV (1080i)" tvg-logo="" group-title="📡 Diğer",Cay TV (1080i)
 http://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" tvg-logo="" group-title="📡 Diğer",Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Diğer",Deniz Postasi TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 tvg-id="Elsharq TV" tvg-name="Elsharq TV" tvg-logo="" group-title="📡 Diğer",Elsharq TV
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ERTV" tvg-name="ERTV" tvg-logo="" group-title="📡 Diğer",ERTV
+https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 #EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Diğer",KRT
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+#EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Diğer",Spacetoon Turkey
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Diğer",PowerTurk TV
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="24 HABER HD+ SD" tvg-name="24 HABER HD+ SD" tvg-logo="" group-title="📡 Haber",24 HABER HD+ SD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3828793616000000000000
 #EXTINF:-1 tvg-id="4K TR: A HABER HD" tvg-name="4K TR: A HABER HD" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD
@@ -1344,18 +1368,36 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3382394739.m3u8
 #EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Haber",TRABZON HABER 61 TV HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Haber",NTV
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Haber",Habertürk TV
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Haber",A Haber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Haber",Haber Global
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Haber",Bloomberg HT
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
 #EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Haber",24 TV
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Haber",TVNET
+https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-id="Flash Haber" tvg-name="Flash Haber" tvg-logo="" group-title="📡 Haber",Flash Haber
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ekoturk" tvg-name="Ekoturk" tvg-logo="" group-title="📡 Haber",Ekoturk
+https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Haber",TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 #EXTINF:-1 tvg-id="Lider Haber TV" tvg-name="Lider Haber TV" tvg-logo="" group-title="📡 Haber",Lider Haber TV
 http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
 #EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Haber",A Para
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Haber",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="DHA" tvg-name="DHA" tvg-logo="" group-title="📡 Haber",DHA
@@ -1364,6 +1406,16 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" tvg-logo="" group-title="📡 Haber",Guneydogu TV
 http://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" tvg-logo="" group-title="📡 Haber",Life TV
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:-1 tvg-id="OlayTurk TV" tvg-name="OlayTurk TV" tvg-logo="" group-title="📡 Haber",OlayTurk TV
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Haber",TurkHaber TV
+http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal B" tvg-name="Kanal B" tvg-logo="" group-title="📡 Haber",Kanal B
+https://tv.kanalb.tr/hls/kanalb/index.m3u8
+#EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Haber",Tele 1
+http://185.244.37.56:8008/sunshine/EgTl5KdR0MS4GprN1ddWC8zMKBdBiIIRrDjS1vu7t21kPWwaCmfaE8d4zT0Rl2oPFa7bf3WHcAKlOFfskqqCKu8bYKrDLg2sXQBUfrpQj8nhDduvQGMB0-vCXmJbEsznonF6xdxF61kY3rNeGdOMQCfwiVpFgHrVn-QiajaAnH7Ggri1nfXE5BAlOW8af4wDDgjvyvokRz474l8iGPFnH5BKFVgrLStzKMDcIpfMomGKnLqd2PL8xe2T04o5AaZJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: DREAM T RK" tvg-name="4K TR: DREAM T RK" tvg-logo="" group-title="📡 Müzik",4K TR: DREAM T RK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4266683025000000000000
 #EXTINF:-1 tvg-id="4K TR: NUMBER1 TURK HD" tvg-name="4K TR: NUMBER1 TURK HD" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TURK HD
@@ -1424,18 +1476,28 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F433581315000000000000
 #EXTINF:-1 tvg-id="VINTAGE MUSIC" tvg-name="VINTAGE MUSIC" tvg-logo="" group-title="📡 Müzik",VINTAGE MUSIC
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3440401226000000000000
-#EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Müzik",Kral Pop TV
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
-#EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" tvg-logo="" group-title="📡 Müzik",Dream Turk
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Müzik",Number 1 TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Müzik",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Müzik",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Müzik",Number 1 Türk
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" tvg-logo="" group-title="📡 Müzik",Med Muzik
 http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Müzik",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="" group-title="📡 Müzik",Number 1 Damar
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Power Dance" tvg-name="Power Dance" tvg-logo="" group-title="📡 Müzik",Power Dance
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" tvg-logo="" group-title="📡 Müzik",PowerTurk Akustik
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" tvg-logo="" group-title="📡 Müzik",PowerTurk Slow
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Müzik",Trace Urban
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Müzik",MTV Live
+http://185.244.37.56:8008/sunshine/tRINJVvZTeghd9Tm2C9q_19gKEsLSJQlRitVhLcx0fRm-DqDxHwacIbxuQwCgG9bdpykjc1TMHpZxWxNL-v1NpXXK7Q35Hg1nnCmMOKlTlf5zFhCNcC89Kr-SptIuhUY05xwf7AZiDVzclpSHBulD0_vxFqrvMYuN0X4-wIL6adaI4WsqklfMsTZtEtInrex82sr1gGfGeyLT5I1Y_RoIjbZGy0vQfWAKXPfzZzpJQXtoG9-1D2IMbCVTzok-mL0/hls/index.m3u8
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION" tvg-name="BEIN MOVIES ACTION" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3041245607000000000000
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION 2" tvg-name="BEIN MOVIES ACTION 2" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2
@@ -1910,8 +1972,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F109703960.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 FHD" tvg-name="BEIN SPORTS 5 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 5 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3831757618.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD (25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 5 SD (25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3391353734.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5 (1080p 50fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 5 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1230448192.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 FHD" tvg-name="BEIN SPORTS MAX 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS MAX 1 FHD (1080p 25fps)
@@ -1954,8 +2014,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3718336295.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 FHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3346549722.m3u8
-#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 FHD (1080p 50fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2123273598.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 HD" tvg-name="S SPORT 1 HD (720p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 HD (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F919993168.m3u8
 #EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 HD (720p 25fps)
@@ -2078,6 +2136,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F907165095.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 2 HD" tvg-name="SPOR SMART 2 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 2 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2726496671.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 1 RAW" tvg-name="TRT SPOR 1 RAW (720p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR 1 RAW (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F601788690.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1 FHD" tvg-name="TRT SPOR 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR 1 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2952828245.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1 HD" tvg-name="TRT SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR 1 HD (1080p 25fps)
@@ -2086,6 +2146,8 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2781429267.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1" tvg-name="TRT SPOR 1 (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR 1 (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2114335424.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2081577417.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F93054202.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (720p 25fps)
@@ -2166,8 +2228,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3526620942.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 3
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2058700447.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 5
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 UHD" tvg-name="TABII SPOR 1 UHD" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 UHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3107708522.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 2 UHD" tvg-name="TABII SPOR 2 UHD" tvg-logo="" group-title="📡 Spor",TABII SPOR 2 UHD
@@ -2188,8 +2248,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2024568982.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1" tvg-name="EXXEN SPOR 1" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3333902867.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2 HD" tvg-name="EXXEN SPOR 2 HD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 2 HD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3377046146.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 4" tvg-name="EXXEN SPOR 4" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 4
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2162609211.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 5" tvg-name="EXXEN SPOR 5" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 5
@@ -2224,8 +2282,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771511397.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 1 HD" tvg-name="SPOR SMART 1 HD" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1313563350.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1" tvg-name="SPOR SMART 1" tvg-logo="" group-title="📡 Spor",SPOR SMART 1
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3278735965.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 1 HD" tvg-name="TRT SPOR 1 HD" tvg-logo="" group-title="📡 Spor",TRT SPOR 1 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F312904614.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 2 HD" tvg-name="TRT SPOR 2 HD" tvg-logo="" group-title="📡 Spor",TRT SPOR 2 HD
@@ -2240,34 +2296,50 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1240193403.m3u8
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Spor",HT SPOR
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1395842438.m3u8
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Spor",TRT Spor
+https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Spor",TRT Spor Yildiz
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Spor",A Spor
 https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
+#EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Spor",HT Spor
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Spor",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Spor",Ekol Sports
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
+#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Spor",TJK TV
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Spor",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="Türkmen Spor" tvg-name="Türkmen Spor" tvg-logo="" group-title="📡 Spor",Türkmen Spor
 http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 #EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Spor",Trace Sport Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Spor",S Sport 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qH3M6eciLTiaeEC4QMTMrYV0C9aWbvi6lNpE-OUF0zq7ByN4DZ86FzANZEVzKe8OHXb4l9WZZl5SiBRkUL8cOqP6OOHayYXWtghbLQjumvKIsdL0tm-Hn5H5ZIUzEBvN3DpgJxw0F1ETAKQPlvpRDk50f1CRKuERTdPmKBGmqvQH4CmM1KWu_Eqp_XvdsEqExP0B2XsfrfTvF2oYQGD8f3milTTS2DUF_UTfQqrrKVnqmbLr7SmTvdRuCSpDPWHM/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/J42rWmwrgW9F-SvSPt83mlfKu7EL-ECRt6091q0omEPe33FTMNDFmXHxMdmGrQvIaS4mznp9T4de4NIWCAR1YCZzBbPAYrJAGczmkiz9bev2gWWf-2qXqjd74RF0CquOq-9Qu-dNx0A-VulCpc-F7uMNJNGOjUWRvUGwP5BLyMnJzDeGqjb4IURz86UEAzSFcCCTevrwKKyV17SklqTv087Aq0M9NPlw-vDLC0t3bDQjxKo6bGjnGZVA-6dlaX5p/hls/index.m3u8
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Spor",S Sport 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ynjZZFulVBUsRTmtCzjSL0KiymUTdNZIpDkQwPli-u4wTkOgMNakITm8xCtdRBpixnjmSTGaE5L5mDIL16Y_ogLlSu_zNa4QbvIwOZwf6ysauy9tdoidl1ALcBKtT1uc0nNK35VcSrgRLbSTRCYJZ5_hCtkYNbHr1Q7kb34mndwnxzBLxmLgjBeg0Hx8TP96MB22BsFLLjsCBk-TuRS1N-vK8Er7sxguMknyxUdNNCovrC7N7HS94hpqUepXHwtH/hls/index.m3u8
-#EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Spor",İdman TV
-http://109.205.187.150:8008/sunshine/QQ0a-SSIWCuKkkPzi76V0tG0Zw1Rw9-BiSyrCy7DHaF0EcwK6Dfr9yRLV_CK8cdSSFUrTlZg7X75-sX_YNNmK5HRFyaSYdPUyV4M42wAqpPQJePBzL4ydWoL3m2XAy9FfgIh28qBUYvCKTwnDJj3LnvxMSLAWmX1bBipoOPqHwxMne_tCb2i8HF2NFBynfNGWPBYJseCfDdwGAAdlr7M3gk8J47Al3wllo9Mm5EiEI5eg0926_8N3VxCDENwzlUr/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gbLafy-4Oxt73T2u-1CpIgm0Tcx8HFVCxUULODdW8KwPiQx_kQ9j_OrVk9jeEkx-QKTOWCX1jY4tlpIGRSDSoeEIkIpFLZOuI8epnZq72Q319jHgPRc4YTRzFaeZ_OF_M8xoD1u45yJ9W2XpeRIc6cWgzUAPDOgzma4xXuJs6a22F3y1RTe5HvRbjKtm9550esubJoe1--0n7Vto11LDm7sbEucRyLPl9ad587KW-jdWKDmI7Lc9l4zu7rSgjb1R/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Spor",beIN Sports 1
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GyCp4wgB8bSeiy3onSXnN6BoFFdvosQEpaaPsB_LXRcXpPhNMCX2mpmzmur_GR1Qm04yN2V1Y1MARdQickjjE2VPHeMKjjgtBCf8HazTTSmb60LlWMF2BqmbTmUzyCqzxbGXdu2KWkOxyEeYL3M6vC3I7T7yfrkCMymD3VulkTTQmvv_6vbNisx3tJKrbklGWfU9iqLqPiI3JbDc_om1QWtPWo06E9q0IPGZBwO9jT96pU_xvp_hgn93YYbs-38H/hls/index.m3u8
 #EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Spor",beIN Sports 2
-http://109.205.187.150:8008/sunshine/tx1CxdekO5gSxbVe-9oOAnzMhIXw70p9tJOZs_L8dqmwWfEKOWTGA4Nxf2Rfx9b0emi7FxsXVyFspW65Oro6OqbzZqosCTGVHJlJs4r3-VvPwwPYcUGDcNQn1xuaA6PdUhSGLv0kbzl62G5xi7-wOuEGtopzj827SWhSZCDywrCC1XxOpXSEmE5an-r46N4bzTVQDOc7HxesP9L4MbZx46tC_afGHgvUjbMrlmgmcy45FKMiUWBFRbda4_xuA26W/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Spor",beIN Sports Max 2
-http://185.244.37.56:8008/sunshine/4L2uwxTMYMzu8Fd6mINe8G8ydk9v53U1jN9I8LifT2-2MWpj4whWXzXvNklXBoLVvEgVQjsk0v5IVoJQTNlSf1Rqil0aRhPTWFfvlcJW1yWaKCO0NYUAzD-ljR3pEINaxa-5pvaph1DF01eAC2mnzbjBaI9s9jQxtwKh2ri2CzVm9iCZFWaorVtuSs6MrnQp3YiH8iA0_U0-2Px16NfwCiV7AtOJeGtGYQjC1chvcAb4R-yP9E4TSAMBwS8CO_Nm/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/AowmGq1q0Qr9_Rwm7bGUFNbiWSlRNUSbIwK8S-Ox782WASJtp7_p65KDP3cQYra0kL3Tm8X-qIf2r1vMtlsiI1xjs-PPUlFTHd7MifeAEr8U0VGKoCud4dCTXknErv39mDXwMU4MBqrA0BYjqgiRv9gafLz9Q5oBBPAREKTj_ULmhmpdpBxZwBW-RAXRfZNU-paDLBpTeLOwZyOXhNP0DCyiZLPPFYCldJytDCY_-ZnegNzJrhvN0NC0LvCYe4Iz/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Spor",beIN Sports 4
+http://185.244.37.56:8008/sunshine/34HVHMYIpNw6HwUhtGv6SSJ7W9ZSGrG5NCe4AKA7BI6aAe18Yd4NoqYHHTgpNoU3sA2-lJcc7jTbMwU2vJ-5vwE8ijsrHZWP7drCXpuP8iNn57YoxcZdfWCwau_gW0lYHJr2tejsWk23dpRNgiidZBYFkYRBZDEw8O3-dhGsasCm7fOsmf8qh50hRmpoZz802MkUuV9f4JVCFNNTyD6-lbOdZQLHM0ZauxIMmbf5oJUb0X8zYPNkwPvJCMZev6oh/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Spor",beIN Sports 5
+http://109.205.187.150:8008/sunshine/6eHrvSeq6Nz8FKQ6Zv-lK8OeBC-kHyqrDuftDLv1ETPKprVQUjDP9bX8RU3fnpGjlLgQbjMQ81IEWPop8rM_t-Ya90Z6C33HcDkpSjaS6TFSA-LnnP_4RHGFybWTVxGsJN5pih1sENILr6zCGydZokaxBWle-zq_OjZyMKWzNdi7AmUdNcmJcW80DR0-D1Ug2IR0M24rvK8Clrn7qjtGZkHmN045O4eeWUPDVLJhI_d_Ql9dVOrFuoDaYkjS78zY/hls/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Spor",beIN Sports Max 1
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VTtdkhXbqg3yexjvaUV_GpIk023nLnQtES5Alz1cTtPP3X_HuhmDPDiB2rfDyWFhqGPzwEF5GN1iY_k7tbJO-3N0dtDtNO-tSiXP9sgSflIy5nD-zBogTnYA3G4KAQ5mSSetM1h9J8qU-fmDB2c_RXTip5cmDlO0kzGrzCFCiwg4Py4-80w0xVOVz0VFFKk0AAWeFj8b51ze0kRsqQTlcrnRcQIVelM2lWgAEQpCGfTIb232KoNjkNPaCTgpv94D/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Spor",Tivibu Spor 1
-http://109.205.187.150:8008/sunshine/evAZEskrcW4DyPF9KxK6e8gxCEjNclEFiABdxZcDkV-MTLwf3qVzF3mS1tW_ngpGH8eUUjFKcpGLS2CPRSPVqBcWhr9cRGL8SJ3rb4QQxWbSfMLf30zlKZa9VYc2jRsf_OpVgM89EZ4dIPcrdCW9hIqdnMlRHqW1mnnwPT2W5Kf1gs3TUAId7bfP6e1ASMdvsXFJkF7_cn0nbK0Wyas4ir6JScnsZeZMkT-lDVjZgEl_KHBjU8x-17qtHx2wzM8Q/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Spor",Tabii Spor 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WyX7dOfA3xkLbs02PPqLCIBUxSvqGNbDWPEDJtJAH-LAwZURL6EVnNCL02zdjUjAXEOmdqT7KOvWrH01AQ4gIvMn-cwERJuNZ1M3e4RFdsLm-MDFGzrt5pt0t8Rkxmhn6mSwr2LiB0GA3XvR2a6onH2zQcPCCxj4lbFq-Y3aY-T_BfOhbGGKgmUD6AP1g9lOpiysLhw5kzGkAIbFKBwUHO37tfAgTVRhrHWPYn-aKG18hqxa3QvSHQZe_xBSfFfM/hls/index.m3u8
-#EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Spor",Spor Smart 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/megSXID4mlMmF2hrPrH33CMoCn49VXgDxOKQWoviWxZrQdwP8mWDjB4z3GPaGPkj33sKJJ8Ip-p_e84FpJqWrf92GudILlYDTHlFzIMG19Bog6pPKCkur3WZQhDTMp5u_sBUMhY9k4_8LgQlFeuZKbr9kz0OMZ-7qNqtR2nx1a9g1W0PopwJ_MMKTjoMvx-LfmjgVvLEeZp37Nwv53wcmJSxnjPlhPSj3ViZrftKhgE-wY9fTr5lwrMM5X3aiSaC/hls/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Spor",Eurosport 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bcnsfePjl77GstpIdiu8PumnhYdfc5TnYWseUmiwvn2d4aF_XjQzT_wMER0g83GeA3curUA5K0sE4VQ_0GKR56enG_lr89PuqmBByn5JcFTeJUPNQ0HaZSMt_j5sWr_v4EZOnshmKNBQXwGXbhz47Q48V3mb7_Z_kGaVYudf94f8gzf7CKQ8gfrRaUn3uAp438pJOr1erVauEOLoVYhb78dIDUYrTMutLMiCpEzcow5_e_j_lIxyPr0g-NMcIwDu/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bvOSE0tvVEAtKXQMwTNeqNCi1qrIcchlm2cj21pVROe-bj_9p3THYc9IF2UCzXEDMwUfO9SUh7AuO-7saLujyyWVxm7UrNtl83ZPBsZRJzCfiKmSEhZC0aCmIOyrh6urVscbTECT-vrjXntSObxazAq9ypbFK6n7cCqHPif9-SnFyfEcnsrnD-vQHoWOHbNA8KxXy3dC4UsWts5rUbJknLTizY83QH3wsQslhj-xtdTEk87bgjYItneQgWim0XQL/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Spor",Tivibu Spor 2
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wUV-Xjtp6zHabnr3qXyl3lJ0kx-dRa7zMaROC3tAkKrVYVLmTwIReic2stq9Xqgrff3dzIX506jzn6RPCk41ZV12cBwABU5dFnqvb7X5EONTLSKS-4ENUoSyP9Nm-7V70wYpM6bOvGkMnAh9PSKtNsusg4e6hfk-SHFww8XT495FiZmB2lex6qn80gamNEqYNonQsX4yoFGUSDhvoyfKoGA2gRKy4QxqNl5FNfZPbmGhr_3JohXzrwwYo2N04aER/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Spor",Tivibu Spor 3
+http://185.244.37.56:8008/sunshine/aycMNlc2cUtt5C-DbVtFT5rauMErkQ1C-OZlpihZbjQ3MllxIGKwrHqYHXcHq6DDTxe3paSG_c3VLbrFEAXLzP3PtYlUNwHTyb-yLZjFI3d_31jEQfgR9Viw6Q2ivZBwuliQ7vqRWYxA1uJ5BJHuMG_7ZkEVnUHqffpONL244adbvJwes-APM4ziyU3TMYddsRYr3k9Gs0eBGw1gl0c1qmIRevAoN26uPXoLwuZPAi5QlILaB2jK7HRmyJEXANrT/hls/index.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Spor",Tabii Spor
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/n1ZFg4nisqHS6oL8lP3UXVzBKNcNVb2uJXiwmdXCPNB90OSXNbYdiioXp-bsu6AJzjjXsSd4DJGzRhb-vqwa0bUzajUlnRb6rbOuy2P7s8xqp8Q3MUgBR6KAp_9m6y1WOTnriRscYDBYIYHiQWNjBHmEbVIL5PCnZ37FF7KtVXsXQRYRLBHskcjhRCLBNdzYDF_CssUb46l1gMofOaAnM_Igu1MjF1KBuc0NvbvSkVyXvM_NnMDMes4U0XLnvxMV/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Spor",Eurosport 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/r_mGiDCXQ01J8NMcbAsYQpD6CCR4QXBMkQgz4QUQEF0nkOqZIqQ1Y7m1Z39QdOr3zScdfZT8qmm3d3S3du1bWPHMg19nkQ0AcI6Mjt4bJ_IOXtdwu3zxg3U92jRvQwk-ISzlBpFMehIaMcGppyx42FO3Y5-Gk5RwCHSoiNGQ98pknVdhU24ZpvzF4Koj7Rk0lkdwk5zZjS0eRs0ObWsWIce4mqI3lrcRrP1pN06Hc3SELhPlF_7nT36ooVyN3RRX/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/63sljUR8tL2r9cusGCkXr3fICF-jS11FcAV-DakIF05Gh4j033gNxTT-KujeW0ARyZTe3xu10FL2dS22gGwYrY069jg07MGqfQbd_MkHag7nhIhnlcoUhTo1E50defu3haxwcEIVx9e7oA_VCS5yapzF7JvuJQRGPgutT8PFf7bIVvSkYSyeBovTAYxLhsJuur-XYN6xV0LcxV_IK-3FaKc9D91wyhm9h53qSOpW6X6G_TdQTRC4tLuEsCfm9yiE/hls/index.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivekral.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 2
@@ -5036,16 +5108,30 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3472698776.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Ulusal",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Ulusal",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Ulusal",Show TV
+https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web&ce=3
+#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Ulusal",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
+#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Ulusal",TV8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Ulusal",TV8,5
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Ulusal",Teve2
 https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 #EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Ulusal",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Ulusal",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Ulusal",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Ulusal",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TV264" tvg-name="TV264" tvg-logo="" group-title="📡 Ulusal",TV264
-https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TV4" tvg-name="TV4" tvg-logo="" group-title="📡 Ulusal",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Ulusal",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="ADANA TV" tvg-name="ADANA TV" tvg-logo="" group-title="📡 Yerel",ADANA TV
@@ -5178,10 +5264,26 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F792228122000000000000
 #EXTINF:-1 tvg-id="TRT DIYANET COCUK" tvg-name="TRT DIYANET COCUK" tvg-logo="" group-title="📡 Çocuk",TRT DIYANET COCUK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1101849390000000000000
+#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Çocuk",Cartoon Network
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="minikaGO" tvg-name="minikaGO" tvg-logo="" group-title="📡 Çocuk",minikaGO
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Çocuk",minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Çocuk",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Çocuk",Disney Jr.
+http://109.205.187.150:8008/sunshine/xs4X1Jrn_0JwmKChHUMpLh3JuakFh-1cxieY8Gun5Kqw1GOJc96hCQaSYbejGV8jNDGcANBC5a01DyPYATl5mawTOp7qQIn6FZO_X0dTIR_d_X3U_wmPAvV-0SYBKgodJMlOWO2A-0F04ZPc4C0KlllaOnIsN5hmDi-vNXPiQlomGG3WS9G9_n2MM4wxraN_uJTmblPHkqnjUbE3sakFtJszhDu11CIXKLNSIavjQENw-Uo7zPCJ_5b7BsNoBXwy/hls/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Çocuk",Cartoonito
+http://109.205.187.150:8008/sunshine/EsPkQJPWkCyEsy8YmCAfAbsdkww1OldWUWJdi7uQBRizTd7fi0WikHLC68OCKKx51LG6miMwhYfD21cwb0M7kXlmPW2pSpVeJXx2ucGCkUHhHZfAtMYVNP1u3zrIs8Vt7bUykehFtQSxzFDifjUAG0RDabHEA1VWu8oPrNNDdTNH5kezfM5zQB5-OlmRHswehmDXE08fDuin1mDR8klGtg_wpN6UCHdKbDxa4QiH8H5x2yA-iFldV-S-9xnxRrOL/hls/index.m3u8
 #EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Çocuk",Da Vinci
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nuRUpz1lNpQd37ML3TEYDX7g9en87VHWGigmE6mFAapVvGqhT94_sbypjqAD3Eq9pxXwZrU0Xjjs9X8RSB_PVXgeO8bxpdd3v5cmRLytIAkRumvWieCpe1Nly8rgw1fBb8o1mobtprVyp6kruqQttaI0gJkbHh-0aKUygsnjtIkS6dDNh5sV660e7SVnldHS2fSFx4COpxm4BLDsL3X94tqYFI71o9sqSlPMl4kYAdrJ0vINLuN1Nrx_zQPNZwDN/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/38rtX_TPe5STu-E_LSVPOLM1-seGIDP5gPc1tyne61mEOrR-x8Sp9UlkJhZsNZvl6Tdtvumd7otbd_jDVLD7sY30BpEgXy3i1BEvPQnJDntCbq_U40KVwooabUF1Qu7HCjSS0wplFjoPiD7N5wrlZ0Ev_QI-Tt6dRWdvUhcAjb6Hh8ggLifxlT6qnnqo7ISJ5su2jJa_F524RzuR0LRKPXlS_tf5GoCS5IIWw8FymvnfOSAxmThRvg6T5iPQFseo/hls/index.m3u8
+#EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Çocuk",Çocuk Smart
+http://185.244.37.56:8008/sunshine/10O8gxghMceK72m-DElOcZ9kz4UmJ8MyWwbzkYV6e7piBOJEoKXY7MdUw95V-9n3iYccGpnYW_ws2rtq92OSYPbGxaUs8eYgL0conAiGQqwWn-iiW8u-meyEgj8A-F1gHHC9DOatH38snr5wKANJKxAYoQ-Qd-4Cj65WYTU_mPk3aFPvL9qEY_9ydHZVE8R9m70y0I3CfCsDG_MorhRaXtDZ9gMtDDgFK1o_uOeXPlruFfNGLklePXiHQ3QXmOHD/hls/index.m3u8
 # === 📺 DİZİLER ===
 #EXTINF:-1 tvg-id="" tvg-name="Yüzüklerin Efendisi: Güç Yüzükleri S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/7daMA65eFTxcTg58E0YoCMyAj63.jpg" group-title="Diziler | Geil | TR Dublaj",Yüzüklerin Efendisi: Güç Yüzükleri S01B01
 https://dood.yt/w/tEX6l5himx
