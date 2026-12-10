@@ -96,6 +96,100 @@ def uc_var_mi():
         return False
 
 
+def pw_var_mi():
+    try:
+        import playwright  # noqa
+        return True
+    except Exception:
+        return False
+
+
+def _pw_tara(site, log=print, butce_sn=170, max_sayfa=20):
+    """🧠 gerçek-Chromium (playwright) — kendi-tarayıcısını-indirir; patcher-
+    race-yok, paralel-güvenli. Challenge'i-real-Chrome-çözer."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as e:
+        log("  🧠 playwright-yok: %s" % str(e)[:50])
+        return []
+    ent, t0 = [], time.time()
+    with sync_playwright() as p:
+        try:
+            b = p.chromium.launch(headless=True,
+                                  args=["--no-sandbox", "--disable-dev-shm-usage"])
+        except Exception as e:
+            log("  🧠 chromium-launch-hatası: %s" % str(e)[:70])
+            return []
+        ctx = b.new_context(user_agent=UA, locale="tr-TR",
+                            viewport={"width": 1280, "height": 1600})
+        pg = ctx.new_page()
+        try:
+            pg.goto(site, timeout=45000, wait_until="domcontentloaded")
+        except Exception as e:
+            log("  🧠 açılamadı: %s" % str(e)[:60])
+            try:
+                b.close()
+            except Exception:
+                pass
+            return []
+        time.sleep(8)  # challenge-çözümü + JS-yüklenmesi
+        ana = pg.content() or ""
+        log("  🧠 [playwright] sayfa: %d-byte" % len(ana))
+        ent += _html_ent(ana, site)
+        from urllib.parse import urljoin, urlparse
+        h0 = urlparse(site).hostname or ""
+        linkler = []
+        for m in re.findall(r'href=["\']([^"\']+)["\']', ana):
+            u = urljoin(site, m.split("#")[0])
+            if (urlparse(u).hostname or "").endswith(h0.replace("www.", "")) \
+                    and re.search(r"(dizi|film|bolum|sezon|izle|episod)", u, re.I) \
+                    and u not in linkler:
+                linkler.append(u)
+        if not linkler:
+            for m in re.findall(r'href=["\']([^"\']+)["\']', ana):
+                u = urljoin(site, m.split("#")[0])
+                if (urlparse(u).hostname or "").endswith(h0.replace("www.", "")) \
+                        and u.rstrip("/") != site.rstrip("/"):
+                    linkler.append(u)
+            seen = set()
+            linkler = [u for u in linkler if not (u in seen or seen.add(u))][:40]
+        log("  🧠 katalog-link: %d" % len(linkler))
+        for u in linkler[:max_sayfa]:
+            if (time.time() - t0) > butce_sn:
+                break
+            try:
+                pg.goto(u, timeout=30000, wait_until="domcontentloaded")
+                time.sleep(2)
+                ent += _html_ent(pg.content() or "", u)
+            except Exception:
+                continue
+        try:
+            b.close()
+        except Exception:
+            pass
+    gor, tek = set(), []
+    for e in ent:
+        if e["url"] not in gor:
+            gor.add(e["url"])
+            tek.append(e)
+    log("  🧠 hasat: %d yayın (embed=%d)" % (
+        len(tek), sum(1 for e in tek if e.get("embed"))))
+    return tek
+
+
+def browser_tara(site, log=print, butce_sn=170, max_sayfa=20):
+    """🧠 BROWSER-SEÇİCİ: playwright-chromium → (yoksa) uc-Chrome."""
+    if pw_var_mi():
+        try:
+            _e = _pw_tara(site, log, butce_sn, max_sayfa)
+            if _e:
+                return _e
+            log("  🧠 playwright-0 — uc-fallback…")
+        except Exception as e:
+            log("  🧠 playwright-hatası: %s" % str(e)[:60])
+    return uc_tara(site, log, butce_sn, max_sayfa)
+
+
 def uc_tara(site, log=print, butce_sn=170, max_sayfa=20):
     """🧠 Tarayıcı-Ajanı: gerçek-Chrome (uc) ile CAPTCHA-challenge'i geç,
     katalog/bölüm-sayfalarından iframe-embed + direkt-media topla."""
