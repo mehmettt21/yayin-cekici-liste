@@ -1,7 +1,7 @@
 {
  "tur": "tam",
- "zaman": "2026-12-10T08:16:51Z",
- "sure_sn": 403,
+ "zaman": "2026-12-10T08:28:15Z",
+ "sure_sn": 448,
  "ajanlar": [
   {
    "emoji": "🔍",
@@ -11,8 +11,8 @@
    "durum": "calisiyor",
    "sure_sn": 0,
    "detay": "ajanlar-göreve-çağrılıyor",
-   "baslangic": "2026-12-10T08:10:08Z",
-   "bitis": "2026-12-10T08:10:08Z"
+   "baslangic": "2026-12-10T08:20:46Z",
+   "bitis": "2026-12-10T08:20:46Z"
   },
   {
    "emoji": "🔍",
@@ -22,8 +22,8 @@
    "durum": "ok",
    "sure_sn": 250,
    "detay": "beyaz:✓ hdf:✓ 92.5.19.59:✗ bigbullapp.com:✓ freedomx:✓ //ddizimom.biz/:✓ //digitaliptvx.com/izle:✓ //dizifilmizle.to/:✓ //dizisol.com/:✓ //raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json:✓ //www.dizibox.live/:✓ tvv",
-   "baslangic": "2026-12-10T08:10:08Z",
-   "bitis": "2026-12-10T08:14:18Z"
+   "baslangic": "2026-12-10T08:20:46Z",
+   "bitis": "2026-12-10T08:24:56Z"
   },
   {
    "emoji": "📡",
@@ -31,10 +31,10 @@
    "rol": "ntv.cx-SPA-uzmanı",
    "gorev": "ntv-turu",
    "durum": "ok",
-   "sure_sn": 20,
+   "sure_sn": 19,
    "detay": "1292-kanal",
-   "baslangic": "2026-12-10T08:13:58Z",
-   "bitis": "2026-12-10T08:14:18Z"
+   "baslangic": "2026-12-10T08:24:37Z",
+   "bitis": "2026-12-10T08:24:56Z"
   },
   {
    "emoji": "🎥",
@@ -42,10 +42,10 @@
    "rol": "hdfilmcehennemi-film-uzmanı",
    "gorev": "film-turu",
    "durum": "ok",
-   "sure_sn": 51,
+   "sure_sn": 42,
    "detay": "0-film",
-   "baslangic": "2026-12-10T08:13:27Z",
-   "bitis": "2026-12-10T08:14:18Z"
+   "baslangic": "2026-12-10T08:24:14Z",
+   "bitis": "2026-12-10T08:24:56Z"
   },
   {
    "emoji": "🦋",
@@ -53,10 +53,10 @@
    "rol": "beyazelma-uzmanı",
    "gorev": "beyazelma-turu",
    "durum": "ok",
-   "sure_sn": 71,
+   "sure_sn": 110,
    "detay": "39-yayın",
-   "baslangic": "2026-12-10T08:13:07Z",
-   "bitis": "2026-12-10T08:14:18Z"
+   "baslangic": "2026-12-10T08:23:06Z",
+   "bitis": "2026-12-10T08:24:56Z"
   },
   {
    "emoji": "🎬",
@@ -66,8 +66,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "bu-turda-atlandı (mevcut-katalog) — HAZIR",
-   "baslangic": "2026-12-10T08:14:18Z",
-   "bitis": "2026-12-10T08:14:18Z"
+   "baslangic": "2026-12-10T08:24:56Z",
+   "bitis": "2026-12-10T08:24:56Z"
   },
   {
    "emoji": "🧩",
@@ -76,9 +76,9 @@
    "gorev": "manifest→katalog→meta→stream-zinciri",
    "durum": "ok",
    "sure_sn": 0,
-   "detay": "5 addon-kaynağı → 2618-yayın (torrent-only-streamler-http-listeye-girmez)",
-   "baslangic": "2026-12-10T08:14:18Z",
-   "bitis": "2026-12-10T08:14:18Z"
+   "detay": "5 addon-kaynağı → 2477-yayın (torrent-only-streamler-http-listeye-girmez)",
+   "baslangic": "2026-12-10T08:24:56Z",
+   "bitis": "2026-12-10T08:24:56Z"
   },
   {
    "emoji": "📚",
@@ -88,8 +88,8 @@
    "durum": "uyari",
    "sure_sn": 150,
    "detay": "+0-yayın",
-   "baslangic": "2026-12-10T08:14:18Z",
-   "bitis": "2026-12-10T08:16:48Z"
+   "baslangic": "2026-12-10T08:24:57Z",
+   "bitis": "2026-12-10T08:27:27Z"
   },
   {
    "emoji": "🧠",
@@ -97,10 +97,10 @@
    "rol": "gerçek-Chrome-WAF-geçiş-uzmanı",
    "gorev": "challenge+bölüm-süpürme",
    "durum": "uyari",
-   "sure_sn": 1,
+   "sure_sn": 47,
    "detay": "92.5.19.59 → 0-yayın (embed-dahil)",
-   "baslangic": "2026-12-10T08:16:49Z",
-   "bitis": "2026-12-10T08:16:50Z"
+   "baslangic": "2026-12-10T08:27:27Z",
+   "bitis": "2026-12-10T08:28:14Z"
   },
   {
    "emoji": "📥",
@@ -109,9 +109,9 @@
    "gorev": "UI-ekle/sil-istekleri",
    "durum": "ok",
    "sure_sn": 0,
-   "detay": "4191-kuyruk-dosyası-işlendi",
-   "baslangic": "2026-12-10T08:16:50Z",
-   "bitis": "2026-12-10T08:16:50Z"
+   "detay": "4050-kuyruk-dosyası-işlendi",
+   "baslangic": "2026-12-10T08:28:14Z",
+   "bitis": "2026-12-10T08:28:14Z"
   },
   {
    "emoji": "📦",
@@ -119,10 +119,10 @@
    "rol": "Liste-derleme+yayın",
    "gorev": "ciktilar+get.php+VOD-append",
    "durum": "ok",
-   "sure_sn": 403,
-   "detay": "TR=2674 TÜM=3899 yayınlandı",
-   "baslangic": "2026-12-10T08:10:08Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "sure_sn": 448,
+   "detay": "TR=2627 TÜM=3852 yayınlandı",
+   "baslangic": "2026-12-10T08:20:47Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🧯",
@@ -131,9 +131,9 @@
    "gorev": "get.php+JSON-validasyon",
    "durum": "ok",
    "sure_sn": 0,
-   "detay": "get.php=4219-EXTINF · JSON-ok=filmler.json,diziler.json,hepsi.json",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "detay": "get.php=4172-EXTINF · JSON-ok=filmler.json,diziler.json,hepsi.json",
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🔗",
@@ -143,8 +143,8 @@
    "durum": "ok",
    "sure_sn": 0,
    "detay": "çakışma=0 (get.php-dedup-temiz)",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🧭",
@@ -153,9 +153,9 @@
    "gorev": "Spor/Haber/Ulusal-tespiti",
    "durum": "ok",
    "sure_sn": 0,
-   "detay": "TR=2674 · Spor=1601, Diğer=489, Ulusal=166, Haber=149",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "detay": "TR=2627 · Spor=1597, Diğer=483, Ulusal=158, Haber=138",
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "⏱",
@@ -165,8 +165,8 @@
    "durum": "uyari",
    "sure_sn": 0,
    "detay": "13-kaynak · bütçe-aşımı=klasik:92.5.19.59",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "📊",
@@ -176,8 +176,8 @@
    "durum": "ok",
    "sure_sn": 0,
    "detay": "film=558/600 · bölüm=987/1500 · 582-sn",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🔔",
@@ -186,9 +186,9 @@
    "gorev": "önceki-vs-şimdi-sayım",
    "durum": "ok",
    "sure_sn": 0,
-   "detay": "4187→4219 (Δ+32)",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "detay": "4219→4172 (Δ-47)",
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🧹",
@@ -198,8 +198,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "HAZIR — bir-sonraki-turda-görevde",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🎥",
@@ -209,8 +209,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "HAZIR — bir-sonraki-turda-görevde",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "📺",
@@ -220,8 +220,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "HAZIR — bir-sonraki-turda-görevde",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🧨",
@@ -231,8 +231,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "HAZIR — bir-sonraki-turda-görevde",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🛡",
@@ -242,8 +242,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "HAZIR — bir-sonraki-turda-görevde",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   },
   {
    "emoji": "🗺",
@@ -253,8 +253,8 @@
    "durum": "hazir",
    "sure_sn": 0,
    "detay": "HAZIR — bir-sonraki-turda-görevde",
-   "baslangic": "2026-12-10T08:16:51Z",
-   "bitis": "2026-12-10T08:16:51Z"
+   "baslangic": "2026-12-10T08:28:15Z",
+   "bitis": "2026-12-10T08:28:15Z"
   }
  ]
 }
