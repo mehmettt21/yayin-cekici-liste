@@ -1747,9 +1747,22 @@ class Tarayici:
         ent = crawl_site(o, opener, self.timeout, self.max_pages, self.workers, self.log)
         if ent:
             return ent, "Anonim otomatik tarama"
+        # v115: WAF-geçiş-fallback — tüm-yöntemler-0 → tarayıcı-merdiveni
+        try:
+            import waf_fetcher as _wf
+            _we = _wf.site_tara(site, self.log, butce_sn=70, max_sayfa=24)
+            if _we:
+                return _we, "WAF-geçiş (tarayıcı-merdiveni)"
+            if _wf.uc_var_mi():
+                _we = _wf.uc_tara(site, self.log, butce_sn=110, max_sayfa=16)
+                if _we:
+                    return _we, "WAF-geçiş (gerçek-Chrome)"
+        except Exception as _wex:
+            self.log("  🧱 WAF-merdiveni atlandı: %s" % type(_wex).__name__)
         if not self.son_neden:
             self._neden_koy("yayın bulunamadı — format tanınmadı, bağlantı ölü "
-                             "ya da sunucu bot-isteklerini engelliyor")
+                            "ya da sunucu bot-isteklerini engelliyor "
+                            "(WAF-merdiveni-de-denedi)")
         return [], ""
 
     def tara(self):
