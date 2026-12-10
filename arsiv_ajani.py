@@ -43,6 +43,14 @@ def _kotu(u):
 
 
 def istek(url, sn=SAYFA_SN, metin=True):
+    # v115: WAF-merdiveni ilk-deneme (TLS-taklidi + render; sitemap-ARŞİV-erişimi)
+    try:
+        import waf_fetcher
+        _ok, _m, _k = waf_fetcher.get(url, sn=max(SAYFA_SN, sn))
+        if _ok and _m:
+            return _m if metin else _m.encode("utf-8", "replace")
+    except Exception:
+        pass
     req = Request(url, headers={"User-Agent": UA,
                                 "Accept": "*/*",
                                 "Accept-Language": "tr,en;q=0.8"})
