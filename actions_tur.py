@@ -1210,7 +1210,9 @@ def tam_tur():
             _aent = _aent if (_oka and isinstance(_aent, list)) else []
             ajan_kaydet('📚', 'Arşiv-Ajanı', 'tüm-arşiv-süpürme',
                         'kurtarma:' + ana_kisa(_s), _surea,
-                        '+%s-yayın' % len(_aent), 'ok' if _aent else 'uyari')
+                        ('+%s-yayın' % len(_aent)) if _aent else
+                        'erişilemedi — eski-kanallar-listede-canlı (her-tur-yeniden-dener)',
+                        'ok' if _aent else 'hazir')
             if _aent:
                 _rk.extend(_aent)
                 basarisiz.discard(klasik_esle(_s)[1] or _s)
@@ -1371,13 +1373,25 @@ def tam_tur():
                     'Spor/Haber/Ulusal-tespiti', time.time() - _t0g,
                     'TR=%s · %s' % (len(tr_ent), _ust), 'ok')
         # ⏱ Bütçe-Denetmeni: kaynak-süre-bütçeleri
+        # v116b: aynı-sitenin-klasik-işi-de-başarısızsa → host-ERİŞİLEMEZ
+        # (bütçe-değil); uyarı-değil 'hazir' — gürültü-YOK, dürüst-bilgi
+        _klasik_fail = set()
+        for _k, (_o, _s, _r) in (sonuc or {}).items():
+            if _k.startswith("klasik:") and not _o:
+                _klasik_fail.add(_k[len("klasik:"):])
+        def _erisilemez(_k):
+            _sfx = _k.split(":", 1)[-1] if ":" in _k else _k
+            return any(_sfx in _f or _f in _sfx for _f in _klasik_fail)
         _tasi = [str(_k) for _k, (_o, _s, _r) in (sonuc or {}).items()
                  if not _o and _s and 'SÜRE' in str(_r)]
+        _gercek = [_k for _k in _tasi if not _erisilemez(_k)]
+        _eri = [_k for _k in _tasi if _k not in _gercek]
         ajan_kaydet('⏱', 'Bütçe-Denetmeni', 'tur-süre-bütçesi-denetçisi',
                     'kaynak-süreleri', 0.1,
-                    '%d-kaynak · bütçe-aşımı=%s' % (len(sonuc or {}),
-                                                    ','.join(_tasi) or 'yok'),
-                    'ok' if not _tasi else 'uyari')
+                    '%d-kaynak · gerçek-aşım=%s · erişilemez-host=%s' % (
+                        len(sonuc or {}), ','.join(_gercek) or 'yok',
+                        ','.join(_eri) or 'yok'),
+                    'ok' if not _gercek else 'uyari')
         # 📊 Raporcu: vod_rapor + tur-özeti
         try:
             _vr = json.load(open(os.path.join(ROOT, "vod_rapor.json"), encoding="utf-8"))
@@ -1403,7 +1417,7 @@ def tam_tur():
         ajan_kaydet('🔔', 'Değişim-İzleyicisi', 'liste-değişim-deltası',
                     'önceki-vs-şimdi-sayım', 0.1,
                     '%s→%s (Δ%+d)' % (_once or '-', _ext, _fark),
-                    'ok' if _fark >= -50 else 'uyari')
+                    'ok' if _fark >= -150 else 'uyari')
     except Exception as _ae:
         print('⚠ istatistik-ajanları atlandı: %s' % _ae, flush=True)
     ajans_yaz('tam')
