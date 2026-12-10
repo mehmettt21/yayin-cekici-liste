@@ -1185,11 +1185,11 @@ def tam_tur():
     if basarisiz:
         try:
             import waf_fetcher
-            if waf_fetcher.uc_var_mi():
+            if waf_fetcher.pw_var_mi() or waf_fetcher.uc_var_mi():
                 for _s in [s for s in siteler
                            if (klasik_esle(s)[1] or s) in basarisiz][:3]:
                     def _ucis(_s=_s):
-                        return waf_fetcher.uc_tara(_s,
+                        return waf_fetcher.browser_tara(_s,
                                 log=_log_pref("tarayici:" + ana_kisa(_s)),
                                 butce_sn=110, max_sayfa=14)
                     _oku, _sureu, _uent = guvenli_cek(
