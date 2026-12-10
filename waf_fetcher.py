@@ -1,0 +1,247 @@
+# -*- coding: utf-8 -*-
+"""v115 WAF-GEÇİŞ-İNFRASI — kullanıcı-kuralı: eklenen HER sitenin arşivine ve
+güncel-eklentilerine ulaş.
+Merdiven (sırayla, ilk-başarılı-kullanılır; kanal-loglanır):
+ 1. curl_cffi chrome124  — TLS-parmak-izi-taklidi (HTTP/2, cookie-session)
+ 2. cloudscraper         — eski-tip Cloudflare-JS-challenge
+ 3. r.jina.ai render     — headless-render-proxy (X-Return-Format: html)
+ 4. urllib-direkt        — klasik-davranış
+ 5. uc-Chrome (yalnız-Actions: runner'da-Chrome-var) — managed-challenge denemesi
+Çıktı şeması yayin_cekici.mk_entry-uyumlu: {extinf,url,name,group,tvg,embed?}
+"""
+import re
+import time
+import json as _json
+from urllib.request import Request, urlopen
+
+UA = ("Mozilla/5.0 (Linux; Android 13; SM-G991B) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124 Mobile Safari/537.36")
+
+_SESSIONS = {}
+
+
+def _curl_get(url, sn):
+    from curl_cffi import requests as creq
+    from urllib.parse import urlparse
+    h = urlparse(url).hostname or ""
+    s = _SESSIONS.get(h)
+    if s is None:
+        s = creq.Session(impersonate="chrome124")
+        _SESSIONS[h] = s
+    r = s.get(url, timeout=sn, headers={"Accept-Language": "tr,tr;q=0.9,en;q=0.7"})
+    return r.status_code, r.text
+
+
+def _scraper_get(url, sn):
+    import cloudscraper
+    from urllib.parse import urlparse
+    h = urlparse(url).hostname or ""
+    s = _SESSIONS.get("cs:" + h)
+    if s is None:
+        s = cloudscraper.create_scraper(
+            browser={"browser": "chrome", "platform": "android", "mobile": True})
+        _SESSIONS["cs:" + h] = s
+    r = s.get(url, timeout=sn)
+    return r.status_code, r.text
+
+
+def _jina_get(url, sn):
+    r = urlopen(Request("https://r.jina.ai/" + url,
+                        headers={"User-Agent": UA,
+                                 "X-Return-Format": "html"}), timeout=sn)
+    return r.status, r.read(3_000_000).decode("utf-8", "replace")
+
+
+def _urllib_get(url, sn):
+    r = urlopen(Request(url, headers={"User-Agent": UA,
+                                      "Accept": "*/*",
+                                      "Accept-Language": "tr,en;q=0.8"}),
+                timeout=sn)
+    return r.status, r.read(3_000_000).decode("utf-8", "replace")
+
+
+_KANALLAR = ()
+
+
+def get(url, sn=25, log=None):
+    """(ok, metin, kanal-adı) — merdiven-sırayla; 200-olmayanlar-denilir."""
+    global _KANALLAR
+    for ad, fn in (("curl_cffi", _curl_get), ("cloudscraper", _scraper_get),
+                   ("jina-render", _jina_get), ("urllib", _urllib_get)):
+        try:
+            st, metin = fn(url, sn)
+            if st == 200 and metin and len(metin) > 500:
+                if log:
+                    log("  🧱 [%s] %s" % (ad, url[:80]))
+                return True, metin, ad
+        except Exception as e:
+            if log:
+                log("  🧱 %s-hatası: %s" % (ad, str(e)[:60]))
+    return False, "", ""
+
+
+def uc_var_mi():
+    """undetected-chromedriver + Chrome sadece-Actions-runner'da."""
+    try:
+        import undetected_chromedriver  # noqa
+        import shutil
+        return bool(shutil.which("google-chrome") or shutil.which("chromium"))
+    except Exception:
+        return False
+
+
+def uc_tara(site, log=print, butce_sn=170, max_sayfa=20):
+    """🧠 Tarayıcı-Ajanı: gerçek-Chrome (uc) ile CAPTCHA-challenge'i geç,
+    katalog/bölüm-sayfalarından iframe-embed + direkt-media topla."""
+    try:
+        import undetected_chromedriver as uc
+    except Exception as e:
+        log("  🧠 uc-yok: %s" % str(e)[:50])
+        return []
+    ent, t0 = [], time.time()
+    opts = uc.ChromeOptions()
+    for a in ("--headless=new", "--no-sandbox", "--disable-dev-shm-usage",
+              "--disable-blink-features=AutomationControlled",
+              "--window-size=1280,1600"):
+        opts.add_argument(a)
+    drv = None
+    try:
+        drv = uc.Chrome(options=opts, version_main=131)
+    except Exception:
+        try:
+            drv = uc.Chrome(options=opts)
+        except Exception as e:
+            log("  🧠 Chrome-başlatılamadı: %s" % str(e)[:60])
+            return []
+
+    def _html():
+        return drv.page_source or ""
+
+    try:
+        drv.get(site)
+        time.sleep(8)
+        ana = _html()
+        if len(ana) < 1500:
+            time.sleep(6)
+            ana = _html()
+        log("  🧠 sayfa: %d-byte" % len(ana))
+        ent += _html_ent(ana, site)
+        from urllib.parse import urljoin, urlparse
+        h0 = urlparse(site).hostname or ""
+        linkler = []
+        for m in re.findall(r'href=["\']([^"\']+)["\']', ana):
+            u = urljoin(site, m.split("#")[0])
+            if (urlparse(u).hostname or "").endswith(h0.replace("www.", "")) \
+                    and re.search(r"(dizi|film|bolum|sezon|izle|episod)", u, re.I) \
+                    and u not in linkler:
+                linkler.append(u)
+        log("  🧠 katalog-link: %d" % len(linkler))
+        for u in linkler[:max_sayfa]:
+            if (time.time() - t0) > butce_sn:
+                break
+            try:
+                drv.get(u)
+                time.sleep(3)
+                ent += _html_ent(_html(), u)
+            except Exception:
+                continue
+    finally:
+        try:
+            drv.quit()
+        except Exception:
+            pass
+    gor, tek = set(), []
+    for e in ent:
+        if e["url"] not in gor:
+            gor.add(e["url"])
+            tek.append(e)
+    return tek
+
+
+def mk(name, group, url, embed=False):
+    name = re.sub(r"\s+", " ", (name or "").strip()).replace('"', "'") or "Yayın"
+    group = (group or "").strip().replace('"', "'") or "WAF-geçiş"
+    ext = '#EXTINF:-1 tvg-name="%s" group-title="%s",%s' % (name, group, name)
+    e = {"extinf": ext, "url": url, "name": name, "group": group, "tvg": name}
+    if embed:
+        e["embed"] = 1
+    return e
+
+
+def _html_ent(html, sayfa):
+    """iframe-embed + direkt-media çıkarıcı (embed=1 → site-player'da-oynar)."""
+    ent = []
+    from urllib.parse import urljoin
+    for src in re.findall(r'<iframe[^>]+src=["\']([^"\']+)["\']', html, re.I):
+        u = urljoin(sayfa, src.strip())
+        if u.startswith("http") and not re.search(
+                r"(googletagmanager|googleads|doubleclick|facebook|twitter|"
+                r"youtube\.com/embed\?|adservice)", u, re.I):
+            ent.append(mk(u.rsplit("/", 1)[-1][:40] or "Embed", "WAF-embed", u, embed=True))
+    for u in re.findall(r'["\']([^"\']*\.(?:m3u8|mp4)[^"\']*)["\']', html, re.I):
+        if u.startswith("http"):
+            ent.append(mk(u.rsplit("/", 1)[-1][:40], "WAF-direkt", u))
+    return ent
+
+
+def site_tara(site, log=print, butce_sn=110, max_sayfa=30):
+    """Merdiven-ile-ARŞİV+tarama: ana-sayfa → sitemap.xml → içerik-sayfaları
+    → iframe-embed (embed=1) + direkt-media. Merdiven-200-veremeyen-site → []."""
+    ent, t0 = [], time.time()
+    ok, ana, kanal = get(site, sn=25, log=log)
+    if not ok:
+        log("  🧱 merdiven-200-veremedi: %s" % site[:70])
+        return []
+    log("  🧱 geçiş-kanalı: %s" % kanal)
+    ent += _html_ent(ana, site)
+    from urllib.parse import urljoin, urlparse
+    h0 = (urlparse(site).hostname or "").replace("www.", "")
+    linkler = []
+    for m in re.findall(r'href=["\']([^"\']+)["\']', ana):
+        u = urljoin(site, m.split("#")[0])
+        if (urlparse(u).hostname or "").endswith(h0) \
+                and re.search(r"(dizi|film|bolum|sezon|izle|episod)", u, re.I) \
+                and u not in linkler:
+            linkler.append(u)
+    # sitemap → ARŞİV-erişimi (kullanıcı-kuralı: arşivine-ulaşsın)
+    for sm in ("/sitemap.xml", "/sitemap_index.xml", "/wp-sitemap.xml"):
+        u = site.rstrip("/") + sm
+        ok2, smx, _ = get(u, sn=20, log=None)
+        if ok2 and ("<loc>" in smx or "<urlset" in smx or "<sitemapindex" in smx):
+            urls = re.findall(r"<loc>\s*([^<]+)</loc>", smx)
+            log("  🗺 sitemap: %d-url (%s)" % (len(urls), sm))
+            if urls and urls[0].endswith(".xml"):
+                for _x in urls[:3]:
+                    ok3, smx2, _ = get(_x, sn=20, log=None)
+                    if ok3:
+                        urls += re.findall(r"<loc>\s*([^<]+)</loc>", smx2)
+            for u2 in urls:
+                u2 = u2.strip()
+                if h0 in u2 and re.search(r"(dizi|film|bolum|sezon|izle|episod)", u2, re.I):
+                    linkler.append(u2)
+            break
+    gor = set()
+    linkler = [u for u in linkler if not (u in gor or gor.add(u))]
+    log("  🧱 içerik-sayfa: %d → süpürülüyor…" % len(linkler))
+    for u in linkler[:max_sayfa]:
+        if (time.time() - t0) > butce_sn:
+            log("  ⏱ bütçe-dolu — %d sayfa" % max_sayfa)
+            break
+        ok2, h2, _ = get(u, sn=18, log=None)
+        if ok2:
+            ent += _html_ent(h2, u)
+    gor, tek = set(), []
+    for e in ent:
+        if e["url"] not in gor:
+            gor.add(e["url"])
+            tek.append(e)
+    log("  🧱 WAF-geçiş-hasat: %d yayın (embed=%d)" % (
+        len(tek), sum(1 for e in tek if e.get("embed"))))
+    return tek
+
+
+if __name__ == "__main__":
+    import sys
+    s = sys.argv[1] if len(sys.argv) > 1 else "https://ddizimom.biz/"
+    E = site_tara(s, log=print, butce_sn=60, max_sayfa=12)
+    print("SONUÇ:", len(E))
