@@ -1180,6 +1180,42 @@ def tam_tur():
             ent = ent + _rk
             print("🧨 ARSİV-KURTARMA: +%s kanal" % len(_rk), flush=True)
 
+    # ── v115 🧠 Tarayıcı-Ajanı: WAF-kapalı-siteler → gerçek-Chrome-denemesi
+    #    (yalnız-Actions-runner'da: Chrome+uc-var; CAPTCHA-aşılamazsa-dürüst-log)
+    if basarisiz:
+        try:
+            import waf_fetcher
+            if waf_fetcher.uc_var_mi():
+                for _s in [s for s in siteler
+                           if (klasik_esle(s)[1] or s) in basarisiz][:3]:
+                    def _ucis(_s=_s):
+                        return waf_fetcher.uc_tara(_s,
+                                log=_log_pref("tarayici:" + ana_kisa(_s)),
+                                butce_sn=110, max_sayfa=14)
+                    _oku, _sureu, _uent = guvenli_cek(
+                        "tarayici:" + ana_kisa(_s), _ucis, 130)
+                    _uent = _uent if (_oku and isinstance(_uent, list)) else []
+                    ajan_kaydet('🧠', 'Tarayıcı-Ajanı',
+                                'gerçek-Chrome-WAF-geçiş-uzmanı',
+                                'challenge+bölüm-süpürme', _sureu,
+                                '%s → %d-yayın (embed-dahil)' % (
+                                    ana_kisa(_s), len(_uent)),
+                                'ok' if _uent else 'uyari')
+                    if _uent:
+                        urlset = {e["url"] for e in ent}
+                        _uent = [x for x in _uent if x.get("url") not in urlset]
+                        ent = ent + _uent
+                        basarisiz.discard(klasik_esle(_s)[1] or _s)
+                        print("🧠 Tarayıcı-Ajanı: %s → +%s yayın" % (
+                            ana_kisa(_s), len(_uent)), flush=True)
+            else:
+                ajan_kaydet('🧠', 'Tarayıcı-Ajanı',
+                            'gerçek-Chrome-WAF-geçiş-uzmanı', 'kullanılabilirlik',
+                            0.1, 'Chrome/uc-bu-ortamda-yok — merdiven-yeterli',
+                            'hazir')
+        except Exception as _ue:
+            print('⚠ Tarayıcı-Ajanı atlandı: %s' % _ue, flush=True)
+
     # ── çekilemeyen kaynakların eski kanallarını taşı ───────────────────
     if basarisiz:
         tasinan = eski_tasimalar(basarisiz)
@@ -1408,6 +1444,7 @@ TUM_AJANLAR = [
     ("📊", "Raporcu", "Tur-raporu-yazıcısı (vod_rapor)"),
     ("🔔", "Değişim-İzleyicisi", "Liste-değişim-deltası (sayım.json)"),
     ("🧩", "Addon-Ajanı", "Stremio/Nuvio/Cloudstream-JSON-uzmanı"),
+    ("🧠", "Tarayıcı-Ajanı", "Gerçek-Chrome-WAF-geçiş-uzmanı"),
 ]
 
 
