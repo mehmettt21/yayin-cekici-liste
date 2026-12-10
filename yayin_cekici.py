@@ -1753,8 +1753,8 @@ class Tarayici:
             _we = _wf.site_tara(site, self.log, butce_sn=70, max_sayfa=24)
             if _we:
                 return _we, "WAF-geçiş (tarayıcı-merdiveni)"
-            if _wf.uc_var_mi():
-                _we = _wf.uc_tara(site, self.log, butce_sn=110, max_sayfa=16)
+            if _wf.pw_var_mi() or _wf.uc_var_mi():
+                _we = _wf.browser_tara(site, self.log, butce_sn=110, max_sayfa=16)
                 if _we:
                     return _we, "WAF-geçiş (gerçek-Chrome)"
         except Exception as _wex:
