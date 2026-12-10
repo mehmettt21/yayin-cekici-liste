@@ -70,10 +70,16 @@ def get(url, sn=25, log=None):
                    ("jina-render", _jina_get), ("urllib", _urllib_get)):
         try:
             st, metin = fn(url, sn)
-            if st == 200 and metin and len(metin) > 500:
+            _bas = (metin or "")[:2500].lower()
+            if st == 200 and metin and len(metin) > 500 \
+                    and "just a moment" not in _bas \
+                    and "captcha" not in _bas \
+                    and "challenge-platform" not in _bas:
                 if log:
                     log("  🧱 [%s] %s" % (ad, url[:80]))
                 return True, metin, ad
+            elif st == 200 and log:
+                log("  🧱 %s: CAPTCHA-sayfası-elendi (%s)" % (ad, url[:60]))
         except Exception as e:
             if log:
                 log("  🧱 %s-hatası: %s" % (ad, str(e)[:60]))
@@ -99,20 +105,32 @@ def uc_tara(site, log=print, butce_sn=170, max_sayfa=20):
         log("  🧠 uc-yok: %s" % str(e)[:50])
         return []
     ent, t0 = [], time.time()
-    opts = uc.ChromeOptions()
-    for a in ("--headless=new", "--no-sandbox", "--disable-dev-shm-usage",
-              "--disable-blink-features=AutomationControlled",
-              "--window-size=1280,1600"):
-        opts.add_argument(a)
+    import shutil
+    _exe = shutil.which("google-chrome") or shutil.which("chromium") \
+        or shutil.which("google-chrome-stable") or ""
     drv = None
-    try:
-        drv = uc.Chrome(options=opts, version_main=131)
-    except Exception:
+    _hatalar = []
+    # uc options-objesini-bozar → HER-denemede-TAZE-options (v115b-fix)
+    for _deneme in (0, 1):
         try:
-            drv = uc.Chrome(options=opts)
+            opts = uc.ChromeOptions()
+            for a in ("--headless=new", "--no-sandbox", "--disable-dev-shm-usage",
+                      "--disable-blink-features=AutomationControlled",
+                      "--window-size=1280,1600"):
+                opts.add_argument(a)
+            if _exe:
+                opts.binary_location = _exe
+            drv = (uc.Chrome(options=opts) if _deneme == 0
+                   else uc.Chrome(options=opts, use_subprocess=True,
+                                  version_main=None))
+            break
         except Exception as e:
-            log("  🧠 Chrome-başlatılamadı: %s" % str(e)[:60])
-            return []
+            _hatalar.append(str(e)[:70])
+            drv = None
+    if drv is None:
+        log("  🧠 Chrome-başlatılamadı: %s | %s" % (
+            "; ".join(_hatalar)[:110], _exe or "chrome-YOK"))
+        return []
 
     def _html():
         return drv.page_source or ""
@@ -222,6 +240,16 @@ def site_tara(site, log=print, butce_sn=110, max_sayfa=30):
             break
     gor = set()
     linkler = [u for u in linkler if not (u in gor or gor.add(u))]
+    if not linkler:
+        # v115b: anahtar-kelime-0 → genel-same-host-linkler (SPA/panel-siteleri)
+        for m in re.findall(r'href=["\']([^"\']+)["\']', ana):
+            u = urljoin(site, m.split("#")[0])
+            if (urlparse(u).hostname or "").endswith(h0) and u.rstrip("/") != site.rstrip("/"):
+                linkler.append(u)
+        gor = set()
+        linkler = [u for u in linkler if not (u in gor or gor.add(u))][:40]
+        if linkler and log:
+            log("  🧱 genel-link-fallback: %d" % len(linkler))
     log("  🧱 içerik-sayfa: %d → süpürülüyor…" % len(linkler))
     for u in linkler[:max_sayfa]:
         if (time.time() - t0) > butce_sn:
