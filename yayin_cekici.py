@@ -1760,9 +1760,9 @@ class Tarayici:
         except Exception as _wex:
             self.log("  🧱 WAF-merdiveni atlandı: %s" % type(_wex).__name__)
         if not self.son_neden:
-            self._neden_koy("yayın bulunamadı — format tanınmadı, bağlantı ölü "
-                            "ya da sunucu bot-isteklerini engelliyor "
-                            "(WAF-merdiveni-de-denedi)")
+            self._neden_koy("🛡 WAF-CAPTCHA: site-bot-isteklerini-kapattı "
+                            "(sizin-tarayıcınızda-açılır — bot-dünyadan-"
+                            "engelli; infra-her-tur-yeniden-dener)")
         return [], ""
 
     def tara(self):
