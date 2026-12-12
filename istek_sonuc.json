@@ -2,30 +2,6 @@
  "istekler": [
   {
    "url": "https://dizisol.com/",
-   "sonuc": "0 kanal (deneme 1/3)",
-   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
-   "zaman": "2026-12-09T19:30:29"
-  },
-  {
-   "url": "https://dizisol.com/",
-   "sonuc": "0 kanal (deneme 2/3)",
-   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
-   "zaman": "2026-12-09T19:32:01"
-  },
-  {
-   "url": "https://dizifilmizle.to/",
-   "sonuc": "0 kanal (deneme 1/3)",
-   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
-   "zaman": "2026-12-09T19:32:03"
-  },
-  {
-   "url": "https://dizisol.com/",
-   "sonuc": "0 kanal (deneme 3/3)",
-   "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor",
-   "zaman": "2026-12-09T20:26:21"
-  },
-  {
-   "url": "https://dizisol.com/",
    "sonuc": "3 denemede sonuç vermedi — KALICI RED",
    "neden": "yayın bulunamadı — format tanınmadı, bağlantı ölü ya da sunucu bot-isteklerini engelliyor · bu linki YENIDEN eklersen sıfır-denemeyle tarama yeniden başlar",
    "zaman": "2026-12-09T20:26:21"
@@ -71,7 +47,31 @@
    "sonuc": "0 kanal (deneme 1/3)",
    "neden": "manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü (addon-sunucusu bot-isteklerini engelliyor ya da link ölü)",
    "zaman": "2026-12-12T10:22:02"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json",
+   "sonuc": "0 kanal (deneme 3/3)",
+   "neden": "manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü (addon-sunucusu bot-isteklerini engelliyor ya da link ölü)",
+   "zaman": "2026-12-12T11:09:48"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json",
+   "sonuc": "3 denemede sonuç vermedi — KALICI RED",
+   "neden": "manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü (addon-sunucusu bot-isteklerini engelliyor ya da link ölü) · bu linki YENIDEN eklersen sıfır-denemeyle tarama yeniden başlar",
+   "zaman": "2026-12-12T11:09:48"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/manifest.json",
+   "sonuc": "0 kanal (deneme 2/3)",
+   "neden": "manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü (addon-sunucusu bot-isteklerini engelliyor ya da link ölü)",
+   "zaman": "2026-12-12T11:09:48"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json",
+   "sonuc": "0 kanal (deneme 2/3)",
+   "neden": "manifest.json çözülemedi — JSON yerine HTML/düz-metin döndü (addon-sunucusu bot-isteklerini engelliyor ya da link ölü)",
+   "zaman": "2026-12-12T11:09:48"
   }
  ],
- "guncelleme": "2026-12-12T10:22:02"
+ "guncelleme": "2026-12-12T11:09:48"
 }
