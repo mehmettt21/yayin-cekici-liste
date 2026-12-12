@@ -15,3 +15,5 @@ https://www.dizibox.live/
 https://dizisol.com/
 https://dizifilmizle.to/
 https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json
+https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json
+https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/manifest.json
