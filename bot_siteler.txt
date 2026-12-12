@@ -14,3 +14,4 @@ https://ddizimom.biz/
 https://www.dizibox.live/
 https://dizisol.com/
 https://dizifilmizle.to/
+https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json
