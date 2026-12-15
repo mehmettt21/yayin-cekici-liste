@@ -1863,7 +1863,7 @@ def ajans_yaz(tur_tipi):
     """v111c: 20-ajanın-TAMAMI her-turda-yazar — bu-turda-görevi-olmayanlar
     'hazir'-durumuyla (ASLA 'beklemede' değil, kullanıcı-kuralı)."""
     try:
-        _kayit = list(AJANS[-30:])
+        _kayit = list(AJANS[-60:])  # v119b: 42-ajan-hepsi-sigacak (30-erken-kayitlari-atyordu)
         _var = {x.get("ad") for x in _kayit}
         for _em, _ad, _rol in TUM_AJANLAR:
             if _ad not in _var:
