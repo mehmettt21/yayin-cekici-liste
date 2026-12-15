@@ -1116,6 +1116,8 @@ function oynat(u,meta,zorla){
  $('yHiz').style.display='inline-block';
  v.src=u;pipKur();
  v.onerror=function(){
+  var _sy=(typeof SECMELI!=='undefined'&&SECMELI&&SECMELI.embed_yedek&&!SECMELI._yedekdendi)?SECMELI:null;
+  if(_sy){_sy._yedekdendi=true;durumYaz('🎬 Direkt-yayın-yanıt-vermedi — yedek-embed-e-geçiliyor…');oynat(_sy.embed_yedek);return}
   durumYaz('⚠ Bu format tarayıcıda açılamadı.',[
    {etiket:'↻ HLS ile dene',fn:function(){oynat(u,meta,'hls')}},
    {etiket:'⏩ Alternatifleri dene',fn:function(){if(ALT_LISTE.length)otoDene(ALT_LISTE)}},
