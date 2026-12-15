@@ -307,20 +307,89 @@ def mk(name, group, url, embed=False):
     return e
 
 
+# v118 LEXER-V2: A'dan-Z'ye-format-desteği (eklenen-HER-siteden-direkt-yayın)
+MEDIA_RX = re.compile(
+    r'((?:https?:)?//[^\s"\'<>\\]{4,400}?\.(?:m3u8|mp4|mkv|avi|webm|flv|mpd)'
+    r'(?:\?[^\s"\'<>\\]{0,200})?)', re.I)
+RT_RX = re.compile(r'\b((?:rtmps?|rtsps?|udp|rtp)://[^\s"\'<>]{4,200})', re.I)
+JSFILE_RX = re.compile(
+    r'(?:file|source|src|url|hlsloadsource|playsource)\s*[=:]\s*["\']'
+    r'([^"\']{8,300}\.(?:m3u8|mp4|mkv|webm|mpd)[^"\']{0,140})["\']', re.I)
+_SRCADLARI = r"(googletagmanager|googleads|doubleclick|facebook|twitter|youtube\.com|adservice|googlesyndication)"
+
+
+def _uzun_tag(u, grp):
+    """URL'den-okunur-başlık + format-grubu ile mk_entry."""
+    return mk(u.rsplit("/", 1)[-1].split("?")[0][:44] or grp, grp, u)
+
+
 def _html_ent(html, sayfa):
-    """iframe-embed + direkt-media çıkarıcı (embed=1 → site-player'da-oynar)."""
+    """v118 lexer-v2: iframe-embed + TÜM-direkt-media-formatları
+    (m3u8/mp4/mkv/avi/webm/flv/mpd/rtmp/rtsp/udp) + JS-file/source-patterns
+    + <video>/<source>-tag'leri + base64/urlencoded-çözümlü-av + embed=1."""
     ent = []
-    from urllib.parse import urljoin
-    for src in re.findall(r'<iframe[^>]+src=["\']([^"\']+)["\']', html, re.I):
+    from urllib.parse import urljoin, unquote as _uq
+    import base64 as _b64
+
+    def _eski(u):
+        return u.startswith("//")
+
+    def _ekle(u, grp, embed=False):
+        if _eski(u):
+            u = "https:" + u
+        if not u.startswith(("http", "rtmp", "rtsp", "udp", "rtp")):
+            return
+        if re.search(_SRCADLARI, u, re.I):
+            return
+        ent.append(_uzun_tag(u, grp) if not embed else
+                   mk(u.rsplit("/", 1)[-1][:40] or "Embed", grp, u, embed=True))
+
+    # 1) iframe-embed (site-player'da-oynar)
+    for src in re.findall(r'<iframe[^>]+(?:data-)?src=["\']([^"\']+)["\']', html, re.I):
         u = urljoin(sayfa, src.strip())
-        if u.startswith("http") and not re.search(
-                r"(googletagmanager|googleads|doubleclick|facebook|twitter|"
-                r"youtube\.com/embed\?|adservice)", u, re.I):
+        if u.startswith("http") and not re.search(_SRCADLARI, u, re.I):
             ent.append(mk(u.rsplit("/", 1)[-1][:40] or "Embed", "WAF-embed", u, embed=True))
-    for u in re.findall(r'["\']([^"\']*\.(?:m3u8|mp4)[^"\']*)["\']', html, re.I):
-        if u.startswith("http"):
-            ent.append(mk(u.rsplit("/", 1)[-1][:40], "WAF-direkt", u))
-    return ent
+    # 2) <video>/<source>-tag'leri
+    for at in ("video", "source"):
+        for src in re.findall(r'<%s[^>]+(?:src|data-src)=["\']([^"\']+)["\']' % at, html, re.I):
+            _ekle(urljoin(sayfa, src.strip()), "WAF-Video")
+    # 3) düz-media-URL'leri (sayfa-çoğunda)
+    for u in MEDIA_RX.findall(html):
+        _u = u if u.startswith("http") else "https:" + u
+        _ekle(_u, "WAF-HLS" if ".m3u8" in _u.lower() else
+              ("WAF-DASH" if ".mpd" in _u.lower() else "WAF-Direkt"))
+    # 4) JS-config-patterns (jwplayer/hls.js/videojs file/source)
+    for u in JSFILE_RX.findall(html):
+        _ekle(urljoin(sayfa, u.strip()), "WAF-JS-Stream")
+    # 5) RTMP/RTSP/UDP
+    for u in RT_RX.findall(html):
+        _ekle(u, "WAF-RTMP" if u.lower().startswith("rtmp") else "WAF-RT/UDP")
+    # 6) URL-encoded-pass (çift-encode-stream-avı)
+    try:
+        _uq_html = _uq(html[:800000])
+        for u in MEDIA_RX.findall(_uq_html):
+            _ekle(u if u.startswith("http") else "https:" + u, "WAF-HLS"
+                  if ".m3u8" in u.lower() else "WAF-Direkt")
+    except Exception:
+        pass
+    # 7) base64-blob-pass (ilk-6-aday; çözümde-media-aranır)
+    try:
+        for _b in re.findall(r'["\']([A-Za-z0-9+/=]{32,6000})["\']', html)[:6]:
+            try:
+                _d = _b64.b64decode(_b + "=" * (-len(_b) % 4),
+                                    validate=False).decode("utf-8", "replace")
+                for u in MEDIA_RX.findall(_d):
+                    _ekle(u if u.startswith("http") else "https:" + u, "WAF-Base64")
+            except Exception:
+                continue
+    except Exception:
+        pass
+    gor, tek = set(), []
+    for e in ent:
+        if e["url"] not in gor:
+            gor.add(e["url"])
+            tek.append(e)
+    return tek
 
 
 def site_tara(site, log=print, butce_sn=110, max_sayfa=30):
