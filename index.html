@@ -342,7 +342,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <section class="sayfa" id="p-ayar">
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
- <p>80 premium tema (OLED/Terminal/Aurora/Norveç-seti dahil) · 36 yazı tipi · ŞEKİL (5-yuvarlaklık) & renk — cihazında saklanır:</p>
+ <p>100 premium tema (OLED/Terminal/Aurora/Norveç-seti dahil) · 48 yazı tipi · ŞEKİL (8-yuvarlaklık) · ŞABLON (10-yerleşim) — cihazında saklanır:</p>
  <div class="etik">Tema</div>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
  <div class="etik" style="margin-top:12px">◔ Şekil (kart-yuvarlaklığı)</div>
@@ -519,7 +519,27 @@ var TEMALAR=[
  {ad:'🫑 Kaktüs',bg:'#0e1310',kart:'#161e18',kart2:'#101613',cizgi:'#84cc1622',yazi:'#eaf2e7',ikinci:'#8ba18d',vurgu:'#84cc16',vurgu2:'#5ea30d',vyazi:'#14200a'},
  {ad:'🗼 Norveç',bg:'#111820',kart:'#1a2430',kart2:'#141c26',cizgi:'#88c0d022',yazi:'#eaf0f5',ikinci:'#8fa2b3',vurgu:'#88c0d0',vurgu2:'#5e81ac',vyazi:'#0b1e28'},
  {ad:'🍇 Üzüm',bg:'#130c1e',kart:'#1e1430',kart2:'#171022',cizgi:'#c084fc22',yazi:'#f2eafb',ikinci:'#9687ad',vurgu:'#c084fc',vurgu2:'#9333ea',vyazi:'#180a2e'},
- {ad:'🧱 Tuğla',bg:'#170e0c',kart:'#231411',kart2:'#1a0f0d',cizgi:'#f8717122',yazi:'#fbeae6',ikinci:'#a68c85',vurgu:'#f87171',vurgu2:'#dc2626',vyazi:'#230806'}];
+ {ad:'🧱 Tuğla',bg:'#170e0c',kart:'#231411',kart2:'#1a0f0d',cizgi:'#f8717122',yazi:'#fbeae6',ikinci:'#a68c85',vurgu:'#f87171',vurgu2:'#dc2626',vyazi:'#230806'},
+ {ad:'🍮 Karamel',bg:'#f7f0e4',kart:'#fffdf7',kart2:'#efe5d2',cizgi:'#1a1a1a14',yazi:'#2a2118',ikinci:'#8d7f6a',vurgu:'#c68a3b',vurgu2:'#9c6a24',vyazi:'#ffffff'},
+ {ad:'🫧 Menta',bg:'#eef8f5',kart:'#ffffff',kart2:'#dff2ec',cizgi:'#1a1a1a14',yazi:'#153229',ikinci:'#649487',vurgu:'#1fa88a',vurgu2:'#0e8168',vyazi:'#ffffff'},
+ {ad:'🪸 Atoll',bg:'#0b1418',kart:'#122026',kart2:'#0e1a1f',cizgi:'#5eead422',yazi:'#e6f4f0',ikinci:'#8ca9a2',vurgu:'#5eead4',vurgu2:'#2dd4bf',vyazi:'#04201a'},
+ {ad:'🌇 Alacakaranlık',bg:'#171223',kart:'#211a30',kart2:'#1a1428',cizgi:'#c4b5fd22',yazi:'#efe9fa',ikinci:'#9d8fbe',vurgu:'#c4b5fd',vurgu2:'#8b5cf6',vyazi:'#14082a'},
+ {ad:'🔥 Körfez',bg:'#160e0b',kart:'#221410',kart2:'#1b100d',cizgi:'#fb923c22',yazi:'#fdf0e4',ikinci:'#b39480',vurgu:'#fb923c',vurgu2:'#ea6a06',vyazi:'#200c02'},
+ {ad:'🐋 Balina',bg:'#0c1220',kart:'#141d31',kart2:'#0f1728',cizgi:'#93c5fd22',yazi:'#e8effb',ikinci:'#8fa3c4',vurgu:'#60a5fa',vurgu2:'#2563eb',vyazi:'#071226'},
+ {ad:'🌾 Buğday',bg:'#f6f2e8',kart:'#fffef9',kart2:'#ece5d4',cizgi:'#1a1a1a12',yazi:'#28241a',ikinci:'#8a8270',vurgu:'#a3852f',vurgu2:'#7d6420',vyazi:'#ffffff'},
+ {ad:'🌸 Pudra',bg:'#fbf1f4',kart:'#fffdfe',kart2:'#f3e1e8',cizgi:'#1a1a1a13',yazi:'#2f1f26',ikinci:'#95747f',vurgu:'#e07a95',vurgu2:'#c25274',vyazi:'#ffffff'},
+ {ad:'🐸 Kurbağa',bg:'#f0f7ec',kart:'#ffffff',kart2:'#e2efda',cizgi:'#1a1a1a12',yazi:'#1e2b18',ikinci:'#7b8a6f',vurgu:'#84cc16',vurgu2:'#5d9410',vyazi:'#12260a'},
+ {ad:'🪩 Disko',bg:'#0d0d12',kart:'#16161e',kart2:'#111118',cizgi:'#f0abfc22',yazi:'#f3ecf6',ikinci:'#9b91a6',vurgu:'#f0abfc',vurgu2:'#c026d3',vyazi:'#1c0a20'},
+ {ad:'💠 Safir Cam',bg:'#0a1420',kart:'#0f1f30',kart2:'#0b1826',cizgi:'#7dd3fc22',yazi:'#eaf5fc',ikinci:'#8ea8bd',vurgu:'#7dd3fc',vurgu2:'#0ea5e9',vyazi:'#03192b'},
+ {ad:'🥑 Avokado',bg:'#101708',kart:'#1a240e',kart2:'#141b0a',cizgi:'#a3e63522',yazi:'#eef7e2',ikinci:'#94a483',vurgu:'#a3e635',vurgu2:'#65a30d',vyazi:'#15210b'},
+ {ad:'🐄 Krem-Kakaolu',bg:'#f4efe7',kart:'#fffdf9',kart2:'#e9e0d2',cizgi:'#1a1a1a13',yazi:'#241d15',ikinci:'#877c6b',vurgu:'#8b5e34',vurgu2:'#6d4423',vyazi:'#ffffff'},
+ {ad:'⚡ Elektrik-Mavi',bg:'#05070f',kart:'#0b1226',kart2:'#080d1c',cizgi:'#38bdf822',yazi:'#eaf2ff',ikinci:'#7e8fae',vurgu:'#38bdf8',vurgu2:'#0284c7',vyazi:'#02131f'},
+ {ad:'🪻 Sümbül',bg:'#f2f0fb',kart:'#ffffff',kart2:'#e5e2f5',cizgi:'#1a1a1a13',yazi:'#221e38',ikinci:'#7b74a0',vurgu:'#6d5ce8',vurgu2:'#4c3ec0',vyazi:'#ffffff'},
+ {ad:'🏜 Kumsal',bg:'#141311',kart:'#1f1d18',kart2:'#181612',cizgi:'#fbbf2422',yazi:'#f8f1e2',ikinci:'#a39a85',vurgu:'#fbbf24',vurgu2:'#d29a06',vyazi:'#1d1402'},
+ {ad:'🩰 Balerin',bg:'#faf6fb',kart:'#fffdff',kart2:'#f1e5f4',cizgi:'#1a1a1a12',yazi:'#2a1f2e',ikinci:'#8d7c96',vurgu:'#c86dd7',vurgu2:'#a33eb8',vyazi:'#ffffff'},
+ {ad:'🧊 Buzul',bg:'#0e1417',kart:'#161f24',kart2:'#111821',cizgi:'#cbd5e122',yazi:'#eef4f7',ikinci:'#8ea2ad',vurgu:'#94c9e8',vurgu2:'#5e9fc7',vyazi:'#0a1d28'},
+ {ad:'🌶 Biber',bg:'#170c0c',kart:'#241212',kart2:'#1c0d0d',cizgi:'#ef444422',yazi:'#fdeaea',ikinci:'#b38a8a',vurgu:'#ef4444',vurgu2:'#b91c1c',vyazi:'#220404'},
+ {ad:'🪵 Meşe',bg:'#131009',kart:'#1d1810',kart2:'#161209',cizgi:'#d6b28422',yazi:'#f3ecdf',ikinci:'#a09277',vurgu:'#d6b284',vurgu2:'#a8834b',vyazi:'#1a1206'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
@@ -556,7 +576,19 @@ var FONTLAR=[
  {ad:'Noto Sans',g:"'Noto Sans','Noto Sans TR',Roboto,sans-serif",b:"'Noto Sans',sans-serif"},
  {ad:'Bahnschrift',g:"Bahnschrift,'DIN Alternate','Segoe UI',sans-serif",b:"Bahnschrift,sans-serif"},
  {ad:'Cantarell',g:"Cantarell,'Noto Sans',sans-serif",b:"Cantarell,sans-serif"},
- {ad:'Başlık+Gövde',g:"'Segoe UI Black','Arial Black',sans-serif",b:"'Segoe UI','Helvetica Neue',sans-serif"}];
+ {ad:'Başlık+Gövde',g:"'Segoe UI Black','Arial Black',sans-serif",b:"'Segoe UI','Helvetica Neue',sans-serif"},
+ {ad:'Avenir',g:"Avenir,'Nunito Sans','Segoe UI',sans-serif",b:"Avenir,'Segoe UI',sans-serif"},
+ {ad:'Gill Sans',g:"'Gill Sans','Gill Sans MT',Calibri,sans-serif",b:"'Gill Sans MT',serif"},
+ {ad:'Baskerville',g:"Baskerville,'Libre Baskerville','Times New Roman',serif",b:"Baskerville,serif"},
+ {ad:'Didot',g:"Didot,'Bodoni MT',serif",b:"Didot,serif"},
+ {ad:'Daktilo-2',g:"'American Typewriter','Courier Prime',monospace",b:"'American Typewriter',serif"},
+ {ad:'Bakır',g:"Copperplate,'Copperplate Gothic Light',sans-serif",b:"Copperplate,serif"},
+ {ad:'Kabin',g:"'Bitstream Charter',Charter,Georgia,serif",b:"Charter,serif"},
+ {ad:'Rounded',g:"'SF Pro Rounded',Nunito,'Varela Round','Segoe UI',sans-serif",b:"Nunito,sans-serif"},
+ {ad:'Sıkı Helvetica',g:"'Helvetica Neue',Helvetica,Arial,sans-serif",b:"'Helvetica Neue',sans-serif"},
+ {ad:'Impact Başlık',g:"Impact,'Haettenschweiler','Arial Narrow',sans-serif",b:"Impact,sans-serif"},
+ {ad:'Menzil',g:"'Segoe UI Semibold','Segoe UI',Roboto,sans-serif",b:"'Segoe UI',sans-serif"},
+ {ad:'Kitaplık',g:"'Crimson Text','Cormorant Garamond',Georgia,serif",b:"'Crimson Text',serif"}];
 var RENKLER=[
  {ad:'🎨 Tema',r:null},{ad:'Beyaz',r:'#ffffff'},{ad:'Krem',r:'#f6e7c8'},{ad:'Altın',r:'#e8c877'},
  {ad:'Yeşil',r:'#8fd6a0'},{ad:'Turkuaz',r:'#7fd8d8'},{ad:'Gök',r:'#9cc8ff'},{ad:'Lavanta',r:'#c9b8f0'},
@@ -639,7 +671,8 @@ function renkCiz(){
 /* v118 SEKIL: kart-yuvarlakligi presets (CSS-override, kalicilik) */
 var SEKILLAR=[
  {ad:'▫ Keskin',r:'6px'},{ad:'◻ Orta',r:'12px'},{ad:'◯ Yumuşak',r:'20px'},
- {ad:'⬭ Çok-Yumuşak',r:'28px'},{ad:'⬮ Kapsül',r:'36px'}];
+ {ad:'⬭ Çok-Yumuşak',r:'28px'},{ad:'⬮ Kapsül',r:'36px'},
+ {ad:'◂ Sivri',r:'3px'},{ad:'❖ Yumuşak-16',r:'16px'},{ad:'〇 Dolunay',r:'44px'}];
 function sekilUygula(i){
  var r=(SEKILLAR[i]||SEKILLAR[2]).r;
  var st=$('sekillCSS');
@@ -663,7 +696,10 @@ sekilUygula(_si);
 var SABLONLAR=[
  {ad:'⬓ Sıkı',w:'128px',g:'6px'},{ad:'▣ Kompakt',w:'150px',g:'9px'},
  {ad:'□ Normal',w:'175px',g:'12px'},{ad:'▤ Geniş',w:'210px',g:'14px'},
- {ad:'▥ Dev-Kart',w:'260px',g:'16px'}];
+ {ad:'▥ Dev-Kart',w:'260px',g:'16px'},
+ {ad:'◼ Mini',w:'96px',g:'5px'},{ad:'◫ Ilımlı',w:'160px',g:'10px'},
+ {ad:'◧ Büyüker',w:'190px',g:'13px'},{ad:'◨ Kocaman',w:'240px',g:'18px'},
+ {ad:'◙ Sinema',w:'300px',g:'20px'}];
 function sablonUygula(i){
  var s=(SABLONLAR[i]||SABLONLAR[2]);
  var st=$('sablonCSS');
