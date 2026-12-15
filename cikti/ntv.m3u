@@ -851,7 +851,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=SIC%20HD%20PT&code=&user=ntvst
 https://cdnlivetv.tv/api/v1/channels/player/?name=TVI%20HD%20PT&code=&user=ntvstream&plan=free
 #EXTINF:-1 tvg-id="" tvg-name="Sport TV+ PT" tvg-logo="" group-title="ntv.cx | NTVSTREAM | cdnlive",Sport TV+ PT
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%2B%20PT&code=&user=ntvstream&plan=free
-#EXTINF:-1 tvg-id="" tvg-name="C SPAN 1" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",C SPAN 1
+#EXTINF:-1 tvg-id="" tvg-name="MBC Action" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",MBC Action
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTm5KSjk2YVBTajgxN3FCejZad05jaQ~~
 #EXTINF:-1 tvg-id="" tvg-name="CBSNY USA" tvg-logo="" group-title="ntv.cx | NTVSTREAM | dlhd",CBSNY USA
 https://ntv.cx/embed?t=SjNPVU51clhRWTFGd1RVZ0hyeTRaOEVjMHNtS1YxSS9HMm1ZcTJxMVBwTmRpTGx1UDVkZzZ1L0xwdERGVjJvSg~~
