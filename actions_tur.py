@@ -42,13 +42,13 @@ except RuntimeError:
     pass  # zaten ayarlı
 
 # ── Süre bütçeleri (sn) ────────────────────────────────────────────────
-TAM_BUTCE = int(os.environ.get("TUR_BUTCE_SN", "900"))   # tüm tur: 15 dk cap
+TAM_BUTCE = int(os.environ.get("TUR_BUTCE_SN", "1800"))   # v119: VOD-direkt-çözüm-bütçesi (900→1800)
 TUR_BAS = time.time()
 KAYNAK_BUTCESI = {
     "ntv": 300,      # ntv.cx (önbellekli; iyi günde ~40 sn)
     "hdf": 180,      # hdfilmcehennemi (WAF: Actions'tan 451 — hızlı biter)
     "beyaz": 240,    # beyazelma78
-    "vod": 720,      # film/dizi + TMDB (sadece %3==0 saatlerde tam çalışır)
+    "vod": 1300,     # v119: 800-film+2400-bölüm DİREKT-mp4-çözüm-bütçesi (720→1300)
     "hizli": 600,    # hızlı turda tek kaynak
     "arsiv": 300,    # v108 arşiv-ajanı (tüm-arşiv-süpürme)
 }
