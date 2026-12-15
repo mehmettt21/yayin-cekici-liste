@@ -342,9 +342,13 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <section class="sayfa" id="p-ayar">
 <div class="kart">
  <h2>Görünüm — tema &amp; yazı &amp; relay</h2>
- <p>66 premium tema (OLED/Terminal/Aurora/Sakura-seti dahil) · 36 yazı tipi · kalınlık & renk — cihazında saklanır:</p>
+ <p>80 premium tema (OLED/Terminal/Aurora/Norveç-seti dahil) · 36 yazı tipi · ŞEKİL (5-yuvarlaklık) & renk — cihazında saklanır:</p>
  <div class="etik">Tema</div>
  <div class="cips" id="temacips" style="padding-bottom:4px"></div>
+ <div class="etik" style="margin-top:12px">◔ Şekil (kart-yuvarlaklığı)</div>
+ <div class="cips" id="sekilcips" style="padding-bottom:4px"></div>
+ <div class="etik" style="margin-top:12px">🗂 Şablon (ana-ekran-yerleşimi)</div>
+ <div class="cips" id="sabloncips" style="padding-bottom:4px"></div>
  <div class="etik">Yazı tipi</div>
  <div class="cips" id="fontcips" style="margin-top:8px"></div>
  <div class="etik">Yazı rengi</div>
@@ -501,7 +505,21 @@ var TEMALAR=[
  {ad:'🧊 Buz Mavisi',bg:'#f0f7fa',kart:'#ffffff',kart2:'#e2eff5',cizgi:'#1a1a1a12',yazi:'#152832',ikinci:'#6f8fa0',vurgu:'#0891b2',vurgu2:'#0e7490',vyazi:'#ffffff'},
  {ad:'🎭 Tiyatro',bg:'#0f0e14',kart:'#1c1a26',kart2:'#15131e',cizgi:'#eab30822',yazi:'#f1eff8',ikinci:'#9c99ad',vurgu:'#eab308',vurgu2:'#ca8a04',vyazi:'#221a02'},
  {ad:'🦊 Tilki Ateşi',bg:'#14121a',kart:'#1f1c28',kart2:'#181521',cizgi:'#ff713922',yazi:'#f4efe9',ikinci:'#a3948f',vurgu:'#ff7139',vurgu2:'#ff3e6c',vyazi:'#2b1005'},
- {ad:'🧸 Şeker Pastel',bg:'#faf3f7',kart:'#ffffff',kart2:'#f5e3ee',cizgi:'#1a1a1a12',yazi:'#331f2e',ikinci:'#96819a',vurgu:'#f472b6',vurgu2:'#a78bfa',vyazi:'#ffffff'}];
+ {ad:'🧸 Şeker Pastel',bg:'#faf3f7',kart:'#ffffff',kart2:'#f5e3ee',cizgi:'#1a1a1a12',yazi:'#331f2e',ikinci:'#96819a',vurgu:'#f472b6',vurgu2:'#a78bfa',vyazi:'#ffffff'},
+ {ad:'🫧 Cam Mor',bg:'#f3f0fb',kart:'#ffffff',kart2:'#e9e3f8',cizgi:'#1a1a1a12',yazi:'#241a3a',ikinci:'#7d7096',vurgu:'#7c5cff',vurgu2:'#5b3fd6',vyazi:'#ffffff'},
+ {ad:'🫧 Cam Deniz',bg:'#eff6f6',kart:'#ffffff',kart2:'#dfeff0',cizgi:'#1a1a1a12',yazi:'#0f2a2c',ikinci:'#5f8a8d',vurgu:'#0ea5a4',vurgu2:'#0b7f7e',vyazi:'#ffffff'},
+ {ad:'🏝 Mercan',bg:'#160d0b',kart:'#22100d',kart2:'#1a0c09',cizgi:'#ff7f6622',yazi:'#fbe7e0',ikinci:'#a8857d',vurgu:'#ff7f66',vurgu2:'#d65f48',vyazi:'#260b06'},
+ {ad:'🌿 Yosun',bg:'#0b120b',kart:'#121c11',kart2:'#0d160c',cizgi:'#a3e63522',yazi:'#eaf5e4',ikinci:'#8ba387',vurgu:'#a3e635',vurgu2:'#65a30d',vyazi:'#15200a'},
+ {ad:'🌊 Gece Yarısı',bg:'#050a14',kart:'#0b1526',kart2:'#08101d',cizgi:'#3b82f622',yazi:'#e5edfb',ikinci:'#7d94b8',vurgu:'#3b82f6',vurgu2:'#2563eb',vyazi:'#041226'},
+ {ad:'🌸 Vişne',bg:'#150a0f',kart:'#200f16',kart2:'#180b10',cizgi:'#e11d4824',yazi:'#fbe6ea',ikinci:'#a37f8b',vurgu:'#e11d48',vurgu2:'#be123c',vyazi:'#230510'},
+ {ad:'🧲 Grafit Sarı',bg:'#121417',kart:'#1b1e22',kart2:'#15171b',cizgi:'#facc1522',yazi:'#eff3f8',ikinci:'#8f979f',vurgu:'#facc15',vurgu2:'#eab308',vyazi:'#221c02'},
+ {ad:'🔋 Neon Turuncu',bg:'#0f0a08',kart:'#1a120d',kart2:'#130c08',cizgi:'#fb923c22',yazi:'#fdeee2',ikinci:'#a3897b',vurgu:'#fb923c',vurgu2:'#ea580c',vyazi:'#1f0e04'},
+ {ad:'🎿 Kış',bg:'#f0f4fb',kart:'#ffffff',kart2:'#e2e9f6',cizgi:'#1a1a1a12',yazi:'#17233c',ikinci:'#6d7d9c',vurgu:'#4f6ee8',vurgu2:'#3b55c9',vyazi:'#ffffff'},
+ {ad:'🍈 Kavun',bg:'#faf6e6',kart:'#ffffff',kart2:'#f2ecc9',cizgi:'#1a1a1a12',yazi:'#2e2c14',ikinci:'#8d8a5f',vurgu:'#a2c614',vurgu2:'#7d9c0d',vyazi:'#1d2305'},
+ {ad:'🫑 Kaktüs',bg:'#0e1310',kart:'#161e18',kart2:'#101613',cizgi:'#84cc1622',yazi:'#eaf2e7',ikinci:'#8ba18d',vurgu:'#84cc16',vurgu2:'#5ea30d',vyazi:'#14200a'},
+ {ad:'🗼 Norveç',bg:'#111820',kart:'#1a2430',kart2:'#141c26',cizgi:'#88c0d022',yazi:'#eaf0f5',ikinci:'#8fa2b3',vurgu:'#88c0d0',vurgu2:'#5e81ac',vyazi:'#0b1e28'},
+ {ad:'🍇 Üzüm',bg:'#130c1e',kart:'#1e1430',kart2:'#171022',cizgi:'#c084fc22',yazi:'#f2eafb',ikinci:'#9687ad',vurgu:'#c084fc',vurgu2:'#9333ea',vyazi:'#180a2e'},
+ {ad:'🧱 Tuğla',bg:'#170e0c',kart:'#231411',kart2:'#1a0f0d',cizgi:'#f8717122',yazi:'#fbeae6',ikinci:'#a68c85',vurgu:'#f87171',vurgu2:'#dc2626',vyazi:'#230806'}];
 var FONTLAR=[
  {ad:'Sistem',g:"system-ui,'Segoe UI',Roboto,sans-serif",b:"Georgia,'Times New Roman',serif"},
  {ad:'Serif',g:"Georgia,'Times New Roman',serif",b:"system-ui,'Segoe UI',Roboto,sans-serif"},
@@ -618,6 +636,53 @@ function renkCiz(){
 (function(){
  var ti=0;try{ti=parseInt(localStorage.getItem('tema')||'0',10)||0}catch(e){}
  temaUygula(ti);
+/* v118 SEKIL: kart-yuvarlakligi presets (CSS-override, kalicilik) */
+var SEKILLAR=[
+ {ad:'▫ Keskin',r:'6px'},{ad:'◻ Orta',r:'12px'},{ad:'◯ Yumuşak',r:'20px'},
+ {ad:'⬭ Çok-Yumuşak',r:'28px'},{ad:'⬮ Kapsül',r:'36px'}];
+function sekilUygula(i){
+ var r=(SEKILLAR[i]||SEKILLAR[2]).r;
+ var st=$('sekillCSS');
+ if(!st){st=document.createElement('style');st.id='sekillCSS';document.head.appendChild(st)}
+ st.textContent='.kart,.heroTile,.ajanTile,.hero,#saatKart,.kod,.btn,.cip{border-radius:'+r+' !important}';
+ try{localStorage.setItem('sekil',''+i)}catch(e){}
+ sekilCiz();
+}
+function sekilCiz(){
+ var d=$('sekilcips');if(!d)return;
+ var akt=parseInt((function(){try{return localStorage.getItem('sekil')}catch(e){return null}})()||'2',10)||0;
+ d.innerHTML='';
+ SEKILLAR.forEach(function(t,i){
+  var b=document.createElement('button');b.className='cip'+(i===akt?' aktif':'');
+  b.textContent=t.ad;b.onclick=function(){sekilUygula(i)};d.appendChild(b);
+ });
+}
+var _si=0;try{_si=parseInt(localStorage.getItem('sekil')||'2',10)||0}catch(e){}
+sekilUygula(_si);
+/* v118 SABLON: ana-ekran-yerlesim-sekilleri (izge-grid + kart-boyu, kalicilik) */
+var SABLONLAR=[
+ {ad:'⬓ Sıkı',w:'128px',g:'6px'},{ad:'▣ Kompakt',w:'150px',g:'9px'},
+ {ad:'□ Normal',w:'175px',g:'12px'},{ad:'▤ Geniş',w:'210px',g:'14px'},
+ {ad:'▥ Dev-Kart',w:'260px',g:'16px'}];
+function sablonUygula(i){
+ var s=(SABLONLAR[i]||SABLONLAR[2]);
+ var st=$('sablonCSS');
+ if(!st){st=document.createElement('style');st.id='sablonCSS';document.head.appendChild(st)}
+ st.textContent='.izge{grid-template-columns:repeat(auto-fill,minmax('+s.w+',1fr)) !important;gap:'+s.g+' !important}';
+ try{localStorage.setItem('sablon',''+i)}catch(e){}
+ sablonCiz();
+}
+function sablonCiz(){
+ var d=$('sabloncips');if(!d)return;
+ var akt=parseInt((function(){try{return localStorage.getItem('sablon')}catch(e){return null}})()||'2',10)||0;
+ d.innerHTML='';
+ SABLONLAR.forEach(function(t,i){
+  var b=document.createElement('button');b.className='cip'+(i===akt?' aktif':'');
+  b.textContent=t.ad;b.onclick=function(){sablonUygula(i)};d.appendChild(b);
+ });
+}
+var _bi=0;try{_bi=parseInt(localStorage.getItem('sablon')||'2',10)||0}catch(e){}
+sablonUygula(_bi);
  var fi=0;try{fi=parseInt(localStorage.getItem('yaziTipi')||'0',10)||0}catch(e){}
  fontUygula(fi);
  var ri=0;try{ri=parseInt(localStorage.getItem('yaziRenk')||'0',10)||0}catch(e){}
@@ -1662,7 +1727,27 @@ var AJANLAR=[
  {ad:'Raporcu',emoji:'📊',rol:'Tur-raporu-yazıcısı (vod_rapor)'},
  {ad:'Değişim-İzleyicisi',emoji:'🔔',rol:'Liste-değişim-deltası (sayım.json)'},
  {ad:'Addon-Ajanı',emoji:'🧩',rol:'Stremio/Nuvio/Cloudstream-JSON-uzmanı'},
- {ad:'Tarayıcı-Ajanı',emoji:'🧠',rol:'Gerçek-Chrome-WAF-geçiş-uzmanı'}];
+ {ad:'Tarayıcı-Ajanı',emoji:'🧠',rol:'Gerçek-Chrome-WAF-geçiş-uzmanı'},
+ {ad:'Format-Denetçisi',emoji:'🌐',rol:'A-Z-format-destek-denetimi'},
+ {ad:'Alfabe-Denetçisi',emoji:'🔤',rol:'A-Z-kanal-kapsaması'},
+ {ad:'Logo-Ajanı',emoji:'🧷',rol:'Görsel-kapama-denetimi'},
+ {ad:'Güvenlik-Ajanı',emoji:'🔐',rol:'Bağlantı-güvenlik-denetimi'},
+ {ad:'Çeşitlilik-Ajanı',emoji:'🧪',rol:'Kaynak-host-çeşitliliği'},
+ {ad:'M3U-Doktoru',emoji:'🧾',rol:'m3u-yapı-bütünlüğü'},
+ {ad:'Denge-Ajanı',emoji:'🧮',rol:'Liste↔m3u-denge'},
+ {ad:'Poster-Doktoru',emoji:'🖼',rol:'VOD-poster-kapaması'},
+ {ad:'Dil-Doktoru',emoji:'🧭',rol:'TR-dil-etiketi-kapaması'},
+ {ad:'Ad-Temizleyici',emoji:'🧹',rol:'Aynı-ad-farklı-url'},
+ {ad:'Kırık-İşaret',emoji:'🕳',rol:'Format-bozuk-url-avı'},
+ {ad:'Protokol-Ajanı',emoji:'🧦',rol:'https/http/rtmp-dağılımı'},
+ {ad:'Trend-Ajanı',emoji:'📈',rol:'24-turluk-sayım-trendi'},
+ {ad:'Buz-Bekçisi',emoji:'🧊',rol:'VOD-donukluk-takibi'},
+ {ad:'Araç-Kutusu',emoji:'🧰',rol:'Çıktı-araç-dosyaları'},
+ {ad:'Hız-Denetçisi',emoji:'🎯',rol:'get.php-ok-hızı'},
+ {ad:'Başlık-Doktoru',emoji:'🧵',rol:'Başlık-hijyeni'},
+ {ad:'Şüpheli-Avçısı',emoji:'🕵',rol:'Tokenli-url-tespiti'},
+ {ad:'Kuyruk-Bekçisi',emoji:'📫',rol:'Ekleme-kuyruk-kolonu'},
+ {ad:'Panel-Uyumu',emoji:'🧿',rol:'Panel-sayacı↔liste-tutarlılığı'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
@@ -1675,7 +1760,7 @@ function ajansCiz(){
  var g=$('ajansGrid');if(!g)return;
  var kayit={};((AJANS_SON&&AJANS_SON.ajanlar)||[]).forEach(function(a){kayit[a.ad]=a});
  var u=$('ajansUst');
- if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_SON?' · <b style="color:#6fd68f">20/20-ajan-hazır ✓</b>':'')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
+ if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_SON?' · <b style="color:#6fd68f">42/42-ajan-hazır ✓</b>':'')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
  g.innerHTML=AJANLAR.map(function(a){
   var k=kayit[a.ad],cal=window.BOT_CALISIYOR&&a.ad==='Keşif-Ajanı';
   var durum=cal?'calisiyor':(k?(k.durum||'hazir'):'hazir');
