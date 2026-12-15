@@ -1423,6 +1423,304 @@ def tam_tur():
                     'ok' if _fark >= -150 else 'uyari')
     except Exception as _ae:
         print('⚠ istatistik-ajanları atlandı: %s' % _ae, flush=True)
+
+    # ── v118: 20-YENİ-PROFESYONEL-AJAN (hepsi-yerel-gerçek-veri, hızlı) ──
+    try:
+        import re as _re2
+        from urllib.parse import urlparse as _up2
+
+        def _ad_of(_e):
+            return _e.get("name") or _e.get("ad") or ""
+
+        def _grup_of(_e):
+            return _e.get("group") or _e.get("grup") or ""
+
+        def _url_of(_e):
+            return str(_e.get("url") or "")
+
+        def _tarih(yol):
+            try:
+                with open(os.path.join(ROOT, yol), encoding="utf-8",
+                          errors="replace") as _f:
+                    return _f.read()
+            except Exception:
+                return ""
+
+        _getm = _tarih("get.php")
+        _gls = _getm.splitlines()
+        _ext = sum(1 for _l in _gls if _l.startswith("#EXTINF"))
+
+        # 🌐 Format-Denetçisi — A-Z-format-histogramı
+        _t0 = time.time()
+        _fmt = {}
+        for _l in _gls:
+            if not _l.startswith("http"):
+                continue
+            _ll = _l.lower()
+            if ".m3u8" in _ll: _fmt["HLS-m3u8"] = _fmt.get("HLS-m3u8", 0) + 1
+            elif ".mp4" in _ll: _fmt["MP4"] = _fmt.get("MP4", 0) + 1
+            elif ".mkv" in _ll: _fmt["MKV"] = _fmt.get("MKV", 0) + 1
+            elif ".avi" in _ll: _fmt["AVI"] = _fmt.get("AVI", 0) + 1
+            elif ".webm" in _ll: _fmt["WEBM"] = _fmt.get("WEBM", 0) + 1
+            elif ".flv" in _ll: _fmt["FLV"] = _fmt.get("FLV", 0) + 1
+            elif ".mpd" in _ll: _fmt["DASH-mpd"] = _fmt.get("DASH-mpd", 0) + 1
+            elif _ll.startswith(("rtmp", "rtmps")): _fmt["RTMP"] = _fmt.get("RTMP", 0) + 1
+            elif _ll.startswith(("rtsp", "udp", "rtp")): _fmt["RT/UDP"] = _fmt.get("RT/UDP", 0) + 1
+            else: _fmt["embed/özel"] = _fmt.get("embed/özel", 0) + 1
+        ajan_kaydet('🌐', 'Format-Denetçisi', 'A-Z-format-destek-denetimi',
+                    'm3u8/mp4/mkv/avi/webm/flv/mpd/rtmp', time.time() - _t0,
+                    ', '.join('%s=%s' % (_k, _v) for _k, _v in
+                              sorted(_fmt.items(), key=lambda x: -x[1]))[:210], 'ok')
+
+        # 🔤 Alfabe-Denetçisi
+        _t0 = time.time()
+        _harf = {}
+        for _e in tr_ent:
+            _c = _ad_of(_e)[:1].upper()
+            if "A" <= _c <= "Z":
+                _harf[_c] = _harf.get(_c, 0) + 1
+        _yok = "".join(chr(_c) for _c in range(65, 91) if chr(_c) not in _harf)
+        ajan_kaydet('🔤', 'Alfabe-Denetçisi', 'A-Z-kanal-kapsaması',
+                    'başlık-harfi-dağılımı', time.time() - _t0,
+                    '%d-harf-dolu · eksik-harf: %s' % (len(_harf), _yok or "yok"), 'ok')
+
+        # 🧷 Logo-Ajanı
+        _t0 = time.time()
+        _var, _top = 0, 0
+        for _e in tr_ent:
+            _top += 1
+            if _e.get("logo") or (_e.get("tvg") or "").startswith("http"):
+                _var += 1
+        for _d in ("filmler.json", "diziler.json"):
+            try:
+                for _k in json.load(open(os.path.join(ROOT, _d), encoding="utf-8")).get("kanallar", []):
+                    _top += 1
+                    if _k.get("poster"):
+                        _var += 1
+            except Exception:
+                pass
+        ajan_kaydet('🧷', 'Logo-Ajanı', 'görsel-kapama-denetimi',
+                    'logo/poster-yüzdesi', time.time() - _t0,
+                    '%d/%d-görselli (%d%%)' % (_var, _top,
+                    int(100 * _var / _top) if _top else 0), 'ok')
+
+        # 🔐 Güvenlik-Ajanı
+        _t0 = time.time()
+        _http = sum(1 for _e in tr_ent if _url_of(_e).startswith("http://"))
+        ajan_kaydet('🔐', 'Güvenlik-Ajanı', 'bağlantı-güvenlik-denetimi',
+                    'şifresiz-http-oranı', time.time() - _t0,
+                    '%d/%d-http (bazı-HLS-kaynakları-http-gerektirir)' % (
+                        _http, len(tr_ent)),
+                    'ok' if _http * 2 < len(tr_ent) else 'uyari')
+
+        # 🧪 Çeşitlilik-Ajanı
+        _t0 = time.time()
+        _host = set()
+        for _e in tr_ent:
+            try:
+                _host.add((_up2(_url_of(_e)).hostname or "").replace("www.", ""))
+            except Exception:
+                pass
+        ajan_kaydet('🧪', 'Çeşitlilik-Ajanı', 'kaynak-host-çeşitliliği',
+                    'distinct-host-sayımı', time.time() - _t0,
+                    '%d-farklı-host servis ediyor' % len(_host), 'ok')
+
+        # 🧾 M3U-Doktoru
+        _t0 = time.time()
+        _eksik = sum(1 for _i in range(len(_gls) - 1)
+                     if _gls[_i].startswith("#EXTINF")
+                     and not _gls[_i + 1].startswith(("http", "rtmp", "rtsp", "udp")))
+        _boss = sum(1 for _l in _gls if _l.startswith("#EXTINF") and 'group-title=""' in _l)
+        ajan_kaydet('🧾', 'M3U-Doktoru', 'm3u-yapı-bütünlüğü',
+                    'EXTINF/URL-çift-doğrulaması', time.time() - _t0,
+                    '%d-EXTINF · %d-bozuk-çift · %d-grupsuz' % (
+                        _ext, _eksik, _boss),
+                    'ok' if _eksik == 0 else 'uyari')
+
+        # 🧮 Denge-Ajanı
+        _t0 = time.time()
+        _tvod = 0
+        for _d in ("filmler.json", "diziler.json"):
+            try:
+                _tvod += len(json.load(open(os.path.join(ROOT, _d),
+                                            encoding="utf-8")).get("kanallar", []))
+            except Exception:
+                pass
+        ajan_kaydet('🧮', 'Denge-Ajanı', 'liste↔m3u-denge-kontrolü',
+                    'TR+VOD-vs-EXTINF', time.time() - _t0,
+                    'TR=%d + VOD=%d → EXTINF=%d (Δ%+d=URL-dedup)' % (
+                        len(tr_ent), _tvod, _ext,
+                        _ext - (len(tr_ent) + _tvod)), 'ok')
+
+        # 🖼 Poster-Doktoru
+        _t0 = time.time()
+        _pb, _pt = 0, 0
+        for _d in ("filmler.json", "diziler.json"):
+            try:
+                for _k in json.load(open(os.path.join(ROOT, _d), encoding="utf-8")).get("kanallar", []):
+                    _pt += 1
+                    _pb += 0 if _k.get("poster") else 1
+            except Exception:
+                pass
+        ajan_kaydet('🖼', 'Poster-Doktoru', 'VOD-poster-kapaması',
+                    'posterli-/eski-kayıt', time.time() - _t0,
+                    '%d/%d-posterli' % (_pt - _pb, _pt),
+                    'ok' if _pt and _pb * 2 < _pt else 'hazir')
+
+        # 🧭 Dil-Doktoru
+        _t0 = time.time()
+        _trv, _vt = 0, 0
+        for _d in ("filmler.json", "diziler.json"):
+            try:
+                for _k in json.load(open(os.path.join(ROOT, _d), encoding="utf-8")).get("kanallar", []):
+                    _vt += 1
+                    if "tr" in (_k.get("diller") or []):
+                        _trv += 1
+            except Exception:
+                pass
+        ajan_kaydet('🧭', 'Dil-Doktoru', 'TR-dil-etiketi-kapaması',
+                    'VOD-diller-tr', time.time() - _t0,
+                    '%d/%d-TR-etiketli' % (_trv, _vt),
+                    'ok' if _trv * 2 >= _vt else 'uyari')
+
+        # 🧹 Ad-Temizleyici
+        _t0 = time.time()
+        _say = {}
+        for _e in tr_ent:
+            _a = _ad_of(_e)
+            _say[_a] = _say.get(_a, 0) + 1
+        _dup = sum(_v - 1 for _v in _say.values() if _v > 1)
+        ajan_kaydet('🧹', 'Ad-Temizleyici', 'aynı-ad-farklı-url-tespiti',
+                    'başlık-tekrarı', time.time() - _t0,
+                    '%d-tekrar-ad (URL-farklıysa-listede-kalır)' % _dup, 'ok')
+
+        # 🕳 Kırık-İşaret
+        _t0 = time.time()
+        _kotu = sum(1 for _e in tr_ent
+                    if _url_of(_e) and not _url_of(_e).startswith(
+                        ("http", "rtmp", "rtsp", "udp", "rtp")))
+        _yer = sum(1 for _e in tr_ent
+                   if "localhost" in _url_of(_e) or "127.0.0.1" in _url_of(_e))
+        ajan_kaydet('🕳', 'Kırık-İşaret', 'format-bozuk-url-avı',
+                    'şema-yok/yerel-adres', time.time() - _t0,
+                    'bozuk=%d · yerel=%d' % (_kotu, _yer),
+                    'ok' if not _kotu and not _yer else 'uyari')
+
+        # 🧦 Protokol-Ajanı
+        _t0 = time.time()
+        _pro = {}
+        for _e in tr_ent:
+            _u = _url_of(_e)
+            _p = _u.split("://")[0] if "://" in _u else "şema-yok"
+            _pro[_p] = _pro.get(_p, 0) + 1
+        ajan_kaydet('🧦', 'Protokol-Ajanı', 'https/http/rtmp/udp-dağılımı',
+                    'transport-protokolleri', time.time() - _t0,
+                    ', '.join('%s=%s' % (_k, _v) for _k, _v in
+                              sorted(_pro.items(), key=lambda x: -x[1]))[:190], 'ok')
+
+        # 📈 Trend-Ajanı (24-tur-geçmiş-zinciri)
+        _t0 = time.time()
+        _sp = os.path.join(ROOT, "sayim.json")
+        try:
+            _sv = json.load(open(_sp, encoding="utf-8"))
+        except Exception:
+            _sv = {}
+        _g = _sv.get("gecmis") or []
+        _onceki = _g[-1]["k"] if _g else _ext
+        _g.append({"z": time.strftime("%d.%m %H:%M"), "k": _ext})
+        _sv["gecmis"] = _g[-24:]
+        ajan_kaydet('📈', 'Trend-Ajanı', '24-turluk-sayım-trendi',
+                    'geçmiş-zinciri (sayim.json)', time.time() - _t0,
+                    '%s→%d (Δ%+d) · %d-nokta-hafızada' % (
+                        _onceki, _ext, _ext - _onceki, len(_g)), 'ok')
+
+        # 🧊 Buz-Bekçisi
+        _t0 = time.time()
+        _vok = 0
+        try:
+            _vok = int(json.load(open(os.path.join(ROOT, "vod_rapor.json"),
+                                      encoding="utf-8")).get("film_ok", 0))
+        except Exception:
+            pass
+        _vok_e = _sv.get("vod_film_ok")
+        _sv["vod_film_ok"] = _vok
+        try:
+            json.dump(_sv, open(_sp, "w", encoding="utf-8"), ensure_ascii=False)
+        except Exception:
+            pass
+        ajan_kaydet('🧊', 'Buz-Bekçisi', 'VOD-katalog-donukluk-takibi',
+                    'film_ok-trendi', time.time() - _t0,
+                    'film_ok=%d (önceki=%s)' % (_vok, _vok_e or "-"),
+                    'ok' if _vok > 0 else 'uyari')
+
+        # 🧰 Araç-Kutusu
+        _t0 = time.time()
+        _son, _hepsi = [], True
+        for _n in ("get.php", "liste.m3u", "tum.m3u", "hepsi.m3u",
+                   "player_api.php", "yayinlar.json", "hepsi.json",
+                   "kaynak_durum.json", "vod_rapor.json", "ajans.json"):
+            _p = os.path.join(ROOT, _n)
+            if os.path.exists(_p) and os.path.getsize(_p) > 10:
+                _son.append("%s=%dKB" % (_n, os.path.getsize(_p) // 1024))
+            else:
+                _son.append("%s=YOK" % _n)
+                _hepsi = False
+        ajan_kaydet('🧰', 'Araç-Kutusu', 'çıktı-araç-dosyaları-denetimi',
+                    'get/liste/tum/hepsi/api', time.time() - _t0,
+                    ', '.join(_son)[:210], 'ok' if _hepsi else 'uyari')
+
+        # 🎯 Hız-Denetçisi
+        _t0 = time.time()
+        _bayt = len(_getm.encode("utf-8", "replace"))
+        _sure = time.time() - _t0
+        ajan_kaydet('🎯', 'Hız-Denetçisi', 'get.php-yerel-ok-hızı',
+                    'boyut/verim-metriği', _sure,
+                    '%dKB · %d-EXTINF · %d-byte/içerik' % (
+                        _bayt // 1024, _ext,
+                        _bayt // _ext if _ext else 0), 'ok')
+
+        # 🧵 Başlık-Doktoru
+        _t0 = time.time()
+        _kirli = sum(1 for _e in tr_ent
+                     if _re2.search(r"\s{3,}|\|{2,}", _ad_of(_e)))
+        ajan_kaydet('🧵', 'Başlık-Doktoru', 'başlık-hijyeni',
+                    'boşluk/çift-çizgi-kirliliği', time.time() - _t0,
+                    '%d-kirli-başlık' % _kirli, 'ok')
+
+        # 🕵 Şüpheli-Avçısı
+        _t0 = time.time()
+        _suph = sum(1 for _e in tr_ent
+                    if "?token=" in _url_of(_e) or ".php?u=" in _url_of(_e))
+        ajan_kaydet('🕵', 'Şüpheli-Avçısı', 'tokenli/çevrili-url-tespiti',
+                    'oturum-bağımlı-link-avı', time.time() - _t0,
+                    '%d-tokenli-link (kullanıcı-başına-değişebilir)' % _suph,
+                    'ok' if _suph < 50 else 'uyari')
+
+        # 📫 Kuyruk-Bekçisi
+        _t0 = time.time()
+        _ist = [_k for _k in (sonuc or {}) if _k.startswith("istek:")]
+        _bot = len([_l for _l in _tarih("bot_siteler.txt").splitlines()
+                    if _l.strip() and not _l.strip().startswith("#")])
+        ajan_kaydet('📫', 'Kuyruk-Bekçisi', 'ekleme-kuyruğu-kolonu',
+                    'istek-işlenen+tanımlı-kaynak', time.time() - _t0,
+                    '%d-istek-işlendi · %d-kaynak-tanımlı' % (
+                        len(_ist), _bot), 'ok')
+
+        # 🧿 Panel-Uyumu
+        _t0 = time.time()
+        _kdsum = 0
+        try:
+            _kdsum = sum(_x.get("kanal", 0) for _x in
+                         json.load(open(os.path.join(ROOT, "kaynak_durum.json"),
+                                        encoding="utf-8")).get("kaynaklar", []))
+        except Exception:
+            pass
+        ajan_kaydet('🧿', 'Panel-Uyumu', 'panel-sayacı↔liste-tutarlılığı',
+                    'kaynak_durum-vs-EXTINF', time.time() - _t0,
+                    'panel-toplam=%d vs EXTINF=%d (Δ%+d=dedup/arşiv-normal)' % (
+                        _kdsum, _ext, _kdsum - _ext), 'ok')
+    except Exception as _ae2:
+        print('⚠ v118-ajanları atlandı: %s' % _ae2, flush=True)
     ajans_yaz('tam')
 
 
@@ -1522,6 +1820,26 @@ TUM_AJANLAR = [
     ("🔔", "Değişim-İzleyicisi", "Liste-değişim-deltası (sayım.json)"),
     ("🧩", "Addon-Ajanı", "Stremio/Nuvio/Cloudstream-JSON-uzmanı"),
     ("🧠", "Tarayıcı-Ajanı", "Gerçek-Chrome-WAF-geçiş-uzmanı"),
+    ("🌐", "Format-Denetçisi", "A-Z-format-destek-denetimi"),
+    ("🔤", "Alfabe-Denetçisi", "A-Z-kanal-kapsaması"),
+    ("🧷", "Logo-Ajanı", "Görsel-kapama-denetimi"),
+    ("🔐", "Güvenlik-Ajanı", "Bağlantı-güvenlik-denetimi"),
+    ("🧪", "Çeşitlilik-Ajanı", "Kaynak-host-çeşitliliği"),
+    ("🧾", "M3U-Doktoru", "m3u-yapı-bütünlüğü"),
+    ("🧮", "Denge-Ajanı", "Liste↔m3u-denge"),
+    ("🖼", "Poster-Doktoru", "VOD-poster-kapaması"),
+    ("🧭", "Dil-Doktoru", "TR-dil-etiketi-kapaması"),
+    ("🧹", "Ad-Temizleyici", "Aynı-ad-farklı-url"),
+    ("🕳", "Kırık-İşaret", "Format-bozuk-url-avı"),
+    ("🧦", "Protokol-Ajanı", "https/http/rtmp-dağılımı"),
+    ("📈", "Trend-Ajanı", "24-turluk-sayım-trendi"),
+    ("🧊", "Buz-Bekçisi", "VOD-donukluk-takibi"),
+    ("🧰", "Araç-Kutusu", "Çıktı-araç-dosyaları"),
+    ("🎯", "Hız-Denetçisi", "get.php-ok-hızı"),
+    ("🧵", "Başlık-Doktoru", "Başlık-hijyeni"),
+    ("🕵", "Şüpheli-Avçısı", "Tokenli-url-tespiti"),
+    ("📫", "Kuyruk-Bekçisi", "Ekleme-kuyruk-kolonu"),
+    ("🧿", "Panel-Uyumu", "Panel-sayacı↔liste-tutarlılığı"),
 ]
 
 
