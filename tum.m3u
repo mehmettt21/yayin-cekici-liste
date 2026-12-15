@@ -8490,7 +8490,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3508477481000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8,5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="📡 Ulusal",5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F759245925000000000000
@@ -8784,7 +8784,7 @@ https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wCjUaIz6TqH-JZL_mO
 https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IUUgOxJ5cGT3qPuMkvQm_6as4RaWur-jOsQjfZmALnxw6HfFM5cOx84i4iXv5J_sZcO92xTSL7P3E7smHXwmhqBJU-my0HB3VtL7m7Dh-TJPkbmOBSPFrr2Rp-h4aDJjrFkQBJiCjS7dYPAp7WGzu4c5cs0vA6P8zdoWAmEdhIX_kVE9ikTjVXtUa4vm7ucP2Kcb4ZWHk-hmK-sC4cVvC-EgIrMhFXobY3uRi_43y7fUYAl-2HRT8ywBTvSMKQyNN4RGDibWGkZtlQnBzo_M-BkhVbviHLNBsIIVxLpsMDHlczoCMic3sOWMqdJ0AWyq/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8 HD (1)
 http://185.244.37.56:8008/sunshine/556uqYv5Rd_FYzhquE1qskJHL9k8Xo_4roXJd6xKgq4HGSYic7nS6JVtfxITc9YNhuIKhc77t0aIntve64o156UUtcSYi7QMsRnsRlx2kCO21usfQn8Yj6bTrKSosQWiPd0iqYuhmaEak5QogJdexd5q0a6fU6wwUxpQ2RtDhHFXGldt5Ii5oi4f1SWhumobOn4jgqYpIuUSHtRrtPhrZFwMha6BSd0KIp74iJO_vdWOj8ZO1CMU2SQbJcLaNWOF578tt41kITQdhh8bS3xJHKV_jCNwICpXSIMbg1YPrOSfuFWwdkr9ixeXOqa99gI_/hls/index.m3u8
-#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8,5 HD (1)
+#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="5 HD (1)" tvg-logo="" group-title="📡 Ulusal",5 HD (1)
 http://31.43.191.154:8008/sunshine/4-3LBfk-LLRBVGWAhc5gINiLFj3LDsGO7GiZ2HTjpbI2n7F7Ipc0pJJlBX1sx77Xy0LfG3ElP-egQZgMLxSFW-Z7OStNcQtNgEaje3HghQsUxY9Dm-ccz-oRLxCbJq_JeEe8-oPbH6Kw76Z8cAa1zquxA420ZVOyg4SwzJarqG65KjqckyQqlxLcH047ho0yEb0JvQK88L6t8flpjQjDFTO_FxwSLkvC4RErciNSS_NeNlXfvz1ml7bXSGmDiU6i64FI1rzt9vgulgsk8RKqphlTy2PFXVREXnPdHxXHIGpLpFFzky0B3_T5cmUzv0ww/hls/index.m3u8
 #EXTINF:-1 tvg-id="5STAR.uk" tvg-name="5 STAR (1)" tvg-logo="" group-title="📡 Ulusal",5 STAR (1)
 http://31.43.191.140:8008/sunshine/w2AhobcYNKHFP98FkV159LOtZ74oxLSGcda6wag2nkzhV3gvLUJ8vok3TCtzNC_9EyqOwyM6-71eyRjInYiEcQ4l3rjXNX8A8QhtJ5765NP3tKE_sQJ7js6unudAicRIOD9teaIDfJeDz42TzK1x6X5cYyKfrX0rB_8SHKW3U5XPoDzS59X2AfbaJdn7_V2KXa1AUj7nDBnW_xahxSO8G9MSCEW7ZsY6cJ6Rajp3e9IQ7oPZ9iB7p_0JYwM0xTUP4cTpuhB0SOvwZlxAo8-VP6nJkWt-8u4H85-7nEJoYK1-STJxMrzxfEv7TZLiYPl_/hls/index.m3u8
