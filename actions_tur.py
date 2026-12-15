@@ -1574,7 +1574,8 @@ def tam_tur():
             try:
                 for _k in json.load(open(os.path.join(ROOT, _d), encoding="utf-8")).get("kanallar", []):
                     _vt += 1
-                    if "tr" in (_k.get("diller") or []):
+                    if "tr" in (_k.get("diller") or []) or \
+                            "tr dublaj" in (_k.get("grup") or "").lower():
                         _trv += 1
             except Exception:
                 pass
