@@ -30,14 +30,15 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120"
 TMDB = "https://www.mhub.mx/tmdb"
 GEIL = "https://geil.to/vod"
 
-FILM_SAYFA = 6      # v107: 6 sayfa (~600 film-kataloğu)
-SERI_ADET = 40      # v107: 40 dizi (16→40)
-SEZON_LIMIT = 8     # v107: seri başına 8 sezon-kataloğu (3→8)
+FILM_SAYFA = 8      # v119: 8 sayfa (~800 film-kataloğu)
+SERI_ADET = 80      # v119: 80 dizi (40→80)
+SEZON_LIMIT = 8     # seri başına 8 sezon-kataloğu
 BOLUM_LIMIT = 40    # seri başına en fazla bölüm kaydı
-MAX_BOLUM_TOPLAM = 1500  # v107: tur-bütçesi-güvenlik-capı
+MAX_BOLUM_TOPLAM = 2400  # v119: tur-bütçesi-güvenlik-capı (1500→2400)
 VOD_STAT = {"film_katalog": 0, "film_ok": 0, "film_supurge": 0, "film_olu": 0,
+            "film_direkt": 0, "film_dusen": 0,
             "dizi_katalog": 0, "dizi_ok_meta": 0, "bolum_katalog": 0,
-            "bolum_ok": 0, "bolum_supurge": 0}
+            "bolum_ok": 0, "bolum_supurge": 0, "bolum_direkt": 0, "bolum_dusen": 0}
 DIL_ONCE = ["tr", "en", "de", "fr", "it", "es"]
 
 # ---- önbellek: saatlik turda 4 saatten taze değilse atla ----
@@ -74,6 +75,104 @@ def sunucu_sec(ss):
         q = {"1080p": 0, "HD": 1, "800p": 2, "720p": 3}.get(s.get("quality") or "", 4)
         return (d, q)
     return sorted(ss, key=puan)
+
+
+# ── v119 LİNK-ÇEKME-KÖK-ÇÖZÜMÜ ──────────────────────────────────────────
+# Kanıt (canlı-test): dood.yt/to/watch→301-playmogo; playmogo /e/
+# CLOUDFLARE-TURNSTILE (sitekey 0x4AAAAAACFq32tMjwLTJaKk) → server-tarafı
+# İMKANSIZ; voe.sx DDoS-Guard-403; veev.to 521; playmogo /w/ 404. Yani
+# dood-fleet linkleri NE oynatılabilir NE çözülebilir → sona-alınır/düşer.
+# mixdrop /e/ sayfası p,a,c,k,e,d-packed → MDCore.wurl → DİREKT-mp4
+# (kanıt: HTTP-206 video/mp4 — mxcontent.net/v2/....mp4?s=…&e=…).
+OLU_FLEET = ("dood", "playmogo", "voe.", "veev.")
+PK_RX = re.compile(
+    r"eval\(function\(p,a,c,k,e,d\)\{.*?\}\('(.*?)',(\d+),(\d+),'(.*?)'\.split\('\|'\)",
+    re.S)
+
+
+def istek_html(url, sn=15, referer=None):
+    h = {"User-Agent": UA}
+    if referer:
+        h["Referer"] = referer
+    req = Request(url, headers=h)
+    with urlopen(req, timeout=sn) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def _pack_ac(p, a, c, k):
+    """Klasik p,a,c,k,e,d JS-packer-çözücü."""
+    ALPH = "0123456789abcdefghijklmnopqrstuvwxyz"
+    def anahtar(i):
+        s = ""
+        while True:
+            s = ALPH[i % a] + s
+            i //= a
+            if i == 0:
+                break
+        return s
+    dd = {anahtar(i): (k[i] if i < len(k) else anahtar(i)) for i in range(c)}
+    return re.sub(r"\b\w+\b", lambda m: dd.get(m.group(0), m.group(0)), p)
+
+
+def mixdrop_direkt(url, sn=15):
+    """mixdrop /e|/f/<kod> → MDCore.wurl → https-direkt-mp4 (yoksa None)."""
+    m = re.search(r"/(?:e|f)/([A-Za-z0-9_-]+)", url or "")
+    if not m:
+        return None
+    kod = m.group(1)
+    for den in range(2):
+        try:
+            pg = istek_html("https://mixdrop.ps/e/%s" % kod, sn=sn)
+            mm = PK_RX.search(pg)
+            if not mm:
+                return None
+            coz = _pack_ac(mm.group(1), int(mm.group(2)), int(mm.group(3)),
+                           mm.group(4).split("|"))
+            wu = re.search(r'MDCore\.wurl="([^"]+)"', coz)
+            if not wu:
+                return None
+            w = wu.group(1)
+            if w.startswith("//"):
+                w = "https:" + w
+            if w.startswith("http") and ".mp4" in w:
+                return w
+            return None
+        except Exception:
+            time.sleep(0.6 + den)
+    return None
+
+
+def sunucu_coz_sec(ss):
+    """v119: ölü-fleet-SONA → mixdrop-direkt-çöz → (secilen, direkt|None, embed_yedek).
+    Yalnız-ölü-fleet-kalırsa (None, None, '') → çağrıcı kaydı-düşer."""
+    if not ss:
+        return None, None, ""
+    def guc(s):
+        u = (s.get("url") or "").lower()
+        if "mixdrop" in u:
+            return 0
+        if any(x in u for x in OLU_FLEET):
+            return 3
+        return 1
+    def dprior(s):
+        dill = (s.get("languages") or ["zz"])[0]
+        return DIL_ONCE.index(dill) if dill in DIL_ONCE else 50
+    sirali = sorted(ss, key=lambda s: (guc(s), dprior(s)))
+    for s in sirali:
+        if "mixdrop" in (s.get("url") or "").lower():
+            d = mixdrop_direkt(s.get("url"))
+            if d:
+                m = re.search(r"/(?:e|f)/([A-Za-z0-9_-]+)", s.get("url") or "")
+                emb = "https://mixdrop.ps/e/%s" % (m.group(1) if m else "")
+                return s, d, emb
+    sec = sirali[0]
+    if any(x in (sec.get("url") or "").lower() for x in OLU_FLEET):
+        return None, None, ""
+    emb = ""
+    if "mixdrop" in (sec.get("url") or "").lower():
+        m = re.search(r"/(?:e|f)/([A-Za-z0-9_-]+)", sec.get("url") or "")
+        emb = "https://mixdrop.ps/e/%s" % (m.group(1) if m else "")
+    return sec, None, emb
 
 
 def poster_kucult(u):
@@ -114,9 +213,13 @@ def filmleri_cek(log=print, t0=None, butce_sn=720):
 
     def isi(m, deneme=2):
         try:
-            ss = sunucu_sec(kaynak_cek(m.get("id"), deneme=deneme))
-            if not ss:
+            kay = kaynak_cek(m.get("id"), deneme=deneme)
+            sec, dUrl, emb = sunucu_coz_sec(kay)
+            if not sec:
+                VOD_STAT["film_dusen"] += 1
                 return None
+            if dUrl:
+                VOD_STAT["film_direkt"] += 1
             item = None
             try:
                 item = istek("%s/item/video/%s.json?language=tr" % (TMDB, quote(str(m.get("id")))))
@@ -128,12 +231,15 @@ def filmleri_cek(log=print, t0=None, butce_sn=720):
             if img:
                 poster = poster_kucult(img)
             yil = str(im.get("releaseDate") or m.get("releaseDate") or "")[:4]
-            kal = next((s.get("quality") for s in ss if s.get("quality")), "") or ""
-            dil = _diller_etiket(ss)
+            kal = sec.get("quality") or ""
+            dil = _diller_etiket(kay)
+            _sun = [s for s in kay
+                    if not any(x in (s.get("url") or "").lower() for x in OLU_FLEET)]
             return {
                 "ad": "%s (%s)" % (im.get("name") or m.get("name"), yil or "----"),
                 "grup": "🎬 Filmler | geil VOD",
-                "tvg": "", "url": ss[0].get("url"),
+                "tvg": "", "url": dUrl or sec.get("url"),
+                "embed_yedek": emb,
                 "poster": poster, "yil": yil, "kalite": kal,
                 "kaynak": "geil.to",
                 "puan": (im.get("ratings") or {}).get("imdb")
@@ -143,7 +249,7 @@ def filmleri_cek(log=print, t0=None, butce_sn=720):
                 "sunucular": [{"ad": s.get("name") or "Server",
                                "url": s.get("url"),
                                "kalite": s.get("quality") or "",
-                               "diller": s.get("languages") or []} for s in ss],
+                               "diller": s.get("languages") or []} for s in (_sun or [sec])],
             }
         except Exception:
             return None
@@ -244,18 +350,25 @@ def dizileri_cek(log=print, t0=None, butce_sn=720):
     def _bol(bb, deneme=2):
         eid, ad, grup, poster, yil, puan, ozet, sez, boln = bb
         try:
-            ss = sunucu_sec(kaynak_cek(eid, deneme=deneme))
-            if not ss:
+            kay = kaynak_cek(eid, deneme=deneme)
+            sec, dUrl, emb = sunucu_coz_sec(kay)
+            if not sec:
+                VOD_STAT["bolum_dusen"] += 1
                 return None
-            dil = _diller_etiket(ss)
-            kal = next((x.get("quality") for x in ss if x.get("quality")), "") or ""
+            if dUrl:
+                VOD_STAT["bolum_direkt"] += 1
+            dil = _diller_etiket(kay)
+            kal = sec.get("quality") or ""
+            _sun = [x for x in kay
+                    if not any(y in (x.get("url") or "").lower() for y in OLU_FLEET)]
             return {
-                "ad": ad, "grup": grup, "tvg": "", "url": ss[0].get("url"),
+                "ad": ad, "grup": grup, "tvg": "", "url": dUrl or sec.get("url"),
+                "embed_yedek": emb,
                 "poster": poster, "yil": yil, "kalite": kal, "kaynak": "geil.to",
                 "puan": puan, "ozet": ozet, "diller": dil,
                 "sunucular": [{"ad": x.get("name") or "Server", "url": x.get("url"),
                                "kalite": x.get("quality") or "",
-                               "diller": x.get("languages") or []} for x in ss],
+                               "diller": x.get("languages") or []} for x in (_sun or [sec])],
             }
         except Exception:
             return None
@@ -331,11 +444,21 @@ def yaz_cikti(ROOT, filmler, diziler):
 
 
 def taze_mi(ROOT):
-    """cikti/filmler.json TAZE_DK'dan yeni ise True (saatlik turda atla)."""
+    """cikti/filmler.json olusturma-zamanı TAZE_DK'dan yeni ise True.
+    v119-FIX: mtime yerine ZAMAN-DAMGASI — Actions-checkout mtime'ı hep-taze
+    olduğundan VOD günlerce atlanıyordu (link-çekme-sıkıntısının 2. kökü)."""
     try:
-        p = os.path.join(ROOT, "cikti", "filmler.json")
-        yas = (time.time() - os.path.getmtime(p)) / 60.0
-        return yas < TAZE_DK
+        d = json.load(open(os.path.join(ROOT, "cikti", "filmler.json"),
+                           encoding="utf-8"))
+        t = str(d.get("olusturma") or "")
+        if not t:
+            return False
+        from datetime import datetime, timezone
+        dt = datetime.fromisoformat(t)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        yas = (datetime.now(timezone.utc) - dt).total_seconds() / 60.0
+        return 0 <= yas < TAZE_DK
     except Exception:
         return False
 
