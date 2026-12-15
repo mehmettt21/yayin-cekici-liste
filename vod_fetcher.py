@@ -254,8 +254,17 @@ def filmleri_cek(log=print, t0=None, butce_sn=720):
         except Exception:
             return None
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        r_lis = list(ex.map(lambda m: isi(m, 2), katalog))
+    ex = ThreadPoolExecutor(max_workers=10)
+    r_lis = []
+    try:
+        for r in ex.map(lambda m: isi(m, 2), katalog):
+            r_lis.append(r)
+            if t0 is not None and (time.time() - t0) > butce_sn * 0.55:
+                log("   ⏱ bütçe-darı — film-çıktısı KISMEN yazılacak (%d/%d)"
+                    % (len(r_lis), len(katalog)), flush=True)
+                break
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
     out = [r for r in r_lis if r]
     VOD_STAT["film_ok"] = len(out)
     VOD_STAT["film_olu"] = len(katalog) - len(out)
@@ -373,8 +382,17 @@ def dizileri_cek(log=print, t0=None, butce_sn=720):
         except Exception:
             return None
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        r_lis = list(ex.map(_bol, bolumler))
+    ex = ThreadPoolExecutor(max_workers=14)
+    r_lis = []
+    try:
+        for r in ex.map(_bol, bolumler):
+            r_lis.append(r)
+            if t0 is not None and (time.time() - t0) > butce_sn * 0.62:
+                log("   ⏱ bütçe-darı — bölüm-çıktısı KISMEN yazılacak (%d/%d)"
+                    % (len(r_lis), len(bolumler)), flush=True)
+                break
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
     out = [r for r in r_lis if r]
     VOD_STAT["bolum_ok"] = len(out)
     log("   ✔ bölüm 1.katman: %d/%d kaynaklı" % (len(out), len(bolumler)), flush=True)
