@@ -1098,10 +1098,25 @@ def tam_tur():
                     'film:+%s bölüm:+%s kurtarıldı' % (
                         _vr.get("film_supurge", 0), _vr.get("bolum_supurge", 0)),
                     'ok' if (_vr.get("film_supurge", 0) + _vr.get("bolum_supurge", 0)) > 0 else 'hazir')
-        ajan_kaydet('🛡', 'Sağlık-Ajanı', 'VOD-veri-sağlığı-denetçisi', 'poster/ozet/dil-dogrulama', 0,
-                    'film:%s bölüm:%s canlı-katalogda — detay:vod_rapor.json' % (
-                        _vr.get("film_ok", "?"), _vr.get("bolum_ok", "?")),
-                    'ok' if _ok else 'uyari')
+        _vdf = _vde = 0
+        try:
+            for _vk in json.load(open(os.path.join(ROOT, "filmler.json"),
+                                      encoding="utf-8")).get("kanallar", []):
+                _u = (_vk.get("url") or "").lower()
+                if ".mp4" in _u or "/v2/" in _u:
+                    _vdf += 1
+            for _vk in json.load(open(os.path.join(ROOT, "diziler.json"),
+                                      encoding="utf-8")).get("kanallar", []):
+                _u = (_vk.get("url") or "").lower()
+                if ".mp4" in _u or "/v2/" in _u:
+                    _vde += 1
+        except Exception:
+            pass
+        ajan_kaydet('🛡', 'Sağlık-Ajanı', 'VOD-veri-sağlığı-denetçisi',
+                    'DİREKT-mp4-oranı (link-çekme-sağlığı)', 0,
+                    'DİREKT-mp4: film:%d+bölüm:%d=%d — ölü-dood-Turnstile-fleet-süpürüldü' % (
+                        _vdf, _vde, _vdf + _vde),
+                    'ok' if (_ok and (_vdf + _vde) > 0) else 'uyari')
     else:
         ajan_kaydet('🎬', 'VOD-Ajanı', 'VOD-katman-koordinatörü', '3-saatlik-periyot', 0,
                     'bu-turda-atlandı (mevcut-katalog) — HAZIR', 'hazir')
@@ -1810,7 +1825,7 @@ TUM_AJANLAR = [
     ("🎥", "Film-Ajanı", "TMDB-film-kataloğu (paralel-8)"),
     ("📺", "Dizi-Ajanı", "Sezon/bölüm-süpürme (paralel-8)"),
     ("🧨", "Süpürge-Ajanı", "Başarısız-iyileştirme (deneme=4)"),
-    ("🛡", "Sağlık-Ajanı", "VOD-veri-sağlığı-denetçisi"),
+    ("🛡", "Sağlık-Ajanı", "VOD-sağlık-direkt-mp4-denetçisi"),
     ("🗺", "Haritacı-Ajanı", "Sitemap/kategori/sayfalama-keşfi"),
     ("📚", "Arşiv-Ajanı", "Tüm-arşiv-süpürme (60-sayfa)"),
     ("🧯", "Çıktı-Doktoru", "get.php+JSON-sağlık-denetimi"),
