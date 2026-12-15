@@ -84,7 +84,7 @@ def sunucu_sec(ss):
 # dood-fleet linkleri NE oynatılabilir NE çözülebilir → sona-alınır/düşer.
 # mixdrop /e/ sayfası p,a,c,k,e,d-packed → MDCore.wurl → DİREKT-mp4
 # (kanıt: HTTP-206 video/mp4 — mxcontent.net/v2/....mp4?s=…&e=…).
-OLU_FLEET = ("dood", "playmogo", "voe.", "veev.")
+OLU_FLEET = ("dood", "playmogo", "voe.", "veev.", "vidoza")  # v119b: vidoza /w/-404-ölü
 PK_RX = re.compile(
     r"eval\(function\(p,a,c,k,e,d\)\{.*?\}\('(.*?)',(\d+),(\d+),'(.*?)'\.split\('\|'\)",
     re.S)
@@ -168,6 +168,12 @@ def sunucu_coz_sec(ss):
     sec = sirali[0]
     if any(x in (sec.get("url") or "").lower() for x in OLU_FLEET):
         return None, None, ""
+    # v119b: filemoon /d|/w → /e (embed-player-sayfası, X-Frame-Options-YOK
+    # — kanıt: /e/-200-spa-video-embed-mode; /d/-download-sayfası-oynatmaz)
+    _mfm = re.search(r"(filemoon\.[a-z.]+)/[dw]/([A-Za-z0-9]+)", sec.get("url") or "")
+    if _mfm:
+        sec = dict(sec)
+        sec["url"] = "https://%s/e/%s" % (_mfm.group(1), _mfm.group(2))
     emb = ""
     if "mixdrop" in (sec.get("url") or "").lower():
         m = re.search(r"/(?:e|f)/([A-Za-z0-9_-]+)", sec.get("url") or "")
@@ -493,9 +499,9 @@ def cek(ROOT, log=print, zorla=False):
             pass
     t0 = time.time()
     log("🎬 Film kataloğu çekiliyor…")
-    filmler = filmleri_cek(log, t0=t0, butce_sn=720)
+    filmler = filmleri_cek(log, t0=t0, butce_sn=1300)
     log("📺 Dizi kataloğu çekiliyor…")
-    diziler = dizileri_cek(log, t0=t0, butce_sn=720)
+    diziler = dizileri_cek(log, t0=t0, butce_sn=1300)
     say = yaz_cikti(ROOT, filmler, diziler)
     try:
         yz = yaz_cikti(ROOT, filmler, diziler)
