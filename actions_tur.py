@@ -993,7 +993,8 @@ def tam_tur():
         _ars_html = [s for s in siteler
                      if not any(o in s.lower() for o in
                                 ("ntv.cx", "hdfilmcehennemi", "beyazelma",
-                                 "digitaliptvx", "manifest.json", "repo.json"))][:14]
+                                 "digitaliptvx", "manifest.json", "repo.json",
+                                 ".apk"))][:14]
         for _s in _ars_html:
             def _ars_is(_s=_s):
                 import arsiv_ajani
@@ -1831,6 +1832,48 @@ def tam_tur():
         ajan_kaydet('📊', 'Kalite-Denetcisi', 'kalite-dosyaları-sağlığı',
                     '4-araç-dosyası', time.time() - _t0,
                     ' · '.join(_kden) or 'yok', 'ok')
+
+        # ═══ v119l: APK-URL-AJANI — .apk-paketlerinden-yayın-hasat-takibi ═══
+        _t0 = time.time()
+        _apkler = []
+        try:
+            _apkler = [_l.strip() for _l in
+                       open(os.path.join(ROOT, "bot_siteler.txt"),
+                            encoding="utf-8").read().splitlines()
+                       if _l.strip().lower().split("?")[0].rstrip("/")
+                       .endswith(".apk")]
+        except Exception:
+            _apkler = []
+        _apk_dur = []
+        for _u in _apkler:
+            _ad = _u.split("?")[0].rstrip("/").rsplit("/", 1)[-1]
+            _ad = re.sub(r"\.apk$", "", _ad, flags=re.I) or "APK"
+            _n = sum(1 for _e in tr_ent
+                     if (_e.get("group") or "").startswith("APK | ")
+                     and _ad.lower() in (_e.get("group") or "").lower())
+            _apk_dur.append({"url": _u, "ad": _ad, "yayin": _n,
+                             "durum": "ok" if _n > 0 else "bos"})
+        try:
+            yaz("apk_rapor.json", json.dumps({
+                "apkler": _apk_dur, "toplam_yayin": sum(
+                    x["yayin"] for x in _apk_dur), "zaman": _utcnow()},
+                ensure_ascii=False).encode("utf-8"))
+        except Exception:
+            pass
+        _apk_ok = sum(1 for x in _apk_dur if x["yayin"] > 0)
+        _apk_y = sum(x["yayin"] for x in _apk_dur)
+        if _apkler:
+            ajan_kaydet('📦', 'APK-URL-Ajanı',
+                        '.apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)',
+                        '%d-APK-URL-takip' % len(_apkler), time.time() - _t0,
+                        '%d/%d-paket-hasat · %d-yayın (apk_rapor.json) — dex/AXML/.so/gizli-şifre-katmanları' % (
+                            _apk_ok, len(_apkler), _apk_y),
+                        'ok' if _apk_ok else 'uyari')
+        else:
+            ajan_kaydet('📦', 'APK-URL-Ajanı',
+                        '.apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)',
+                        'APK-URL-bekleniyor', 0,
+                        'Hazır — .apk-linki-ekle → paket-indirilir → assets/dex/gizli-katman-hasadı otomatik', 'ok')
 
         # ── ölü-tespit örneklem-probe (bütçeli: 16-url · 3.5-sn · 8-işçi) ──
         _t0 = time.time()
