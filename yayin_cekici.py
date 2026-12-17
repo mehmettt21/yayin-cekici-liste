@@ -788,8 +788,19 @@ def try_apk(site, opener, timeout, log, limit=5000):
     import zipfile as _zipfile
     st, hd, body = fetch(opener, site, timeout=max(timeout, 30))
     if not body or len(body) < 800:
+        # v119n: WAF/CORS-aşma — proxy-hop zinciriyle tekrar dene (en-ayrıntı)
+        for _ph in PROXY_HOP:
+            try:
+                _st, _hd, _b2 = fetch(opener, _ph(site), timeout=max(timeout, 30))
+                if _b2 and len(_b2) > 800:
+                    body = _b2
+                    log("  🪜 APK-proxy-hop: %s" % _ph(site).split("/")[2][:44])
+                    break
+            except Exception:
+                continue
+    if not body or len(body) < 800:
         return []
-    if len(body) > 80 * 1024 * 1024:
+    if len(body) > 150 * 1024 * 1024:
         log("  ⚠ APK çok büyük (%.0f MB) — atlandı" % (len(body) / 1048576))
         return []
     try:
@@ -813,21 +824,21 @@ def try_apk(site, opener, timeout, log, limit=5000):
         if boy <= 0:
             continue
         if nl.endswith(".dex"):
-            if len(dexler) < 4 and boy < 20971520:
+            if len(dexler) < 8 and boy < 25165824:
                 dexler.append(n)
         elif nl == "androidmanifest.xml" or (nl.endswith(".xml") and nl.startswith("res/")):
-            if len(axmller) < 40:
+            if len(axmller) < 80:
                 axmller.append(n)
         elif nl.endswith(".so"):
-            if len(soler) < 4 and boy < 8388608:
+            if len(soler) < 8 and boy < 8388608:
                 soler.append(n)
-        elif ("assets/" in nl or "res/raw" in nl) and boy < 3145728:
-            if len(metinler) < 40:
+        elif ("assets/" in nl or "res/raw" in nl or nl == "resources.arsc") and boy < 8388608:
+            if len(metinler) < 120:
                 metinler.append(n)
-        elif boy < 262144:
-            if len(diger) < 30:
+        elif boy < 524288:
+            if len(diger) < 80:
                 diger.append(n)
-        if len(dexler) + len(axmller) + len(soler) + len(metinler) + len(diger) >= 118:
+        if len(dexler) + len(axmller) + len(soler) + len(metinler) + len(diger) >= 330:
             break
     log("  🔎 derin-çıkarma: %d dex · %d xml · %d .so · %d asset · %d diğer"
         % (len(dexler), len(axmller), len(soler), len(metinler), len(diger)))
