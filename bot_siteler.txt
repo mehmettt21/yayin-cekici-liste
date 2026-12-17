@@ -2,7 +2,6 @@
 https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://ntv.cx
 https://freedomx.alwaysdata.net/izle
-http://92.5.19.59:1907
 https://katalog.bigbullapp.com/manifest.json
 https://repo.bigbullapp.com/repo.json
 https://beyazelma78.com/
@@ -15,6 +14,7 @@ https://www.dizibox.live/
 https://dizisol.com/
 https://dizifilmizle.to/
 https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json
+https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json
 https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/manifest.json
 https://geil.to/#/
 # v119h: engelli-manifest-icerikleri KAYNAKLARIN KENDI direkt-playlist'lerinden asilir
