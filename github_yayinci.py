@@ -398,7 +398,7 @@ BILINEN_HOST = [("ntv.cx", "ntv.cx"),
                 ("vidoza", "geil.to"), ("vidsonic", "geil.to"),
                 ("voe", "geil.to"),
                 ("mxcontent", "geil.to"), ("streamtape", "geil.to")]
-BILINEN_GRUP = [("wiospor", "WioSpor"), ("geil", "geil.to"), ("tvvoo", "tvvoo"),
+BILINEN_GRUP = [("apk", "apk"), ("wiospor", "WioSpor"), ("geil", "geil.to"), ("tvvoo", "tvvoo"),
                 ("ntv.cx", "ntv.cx"), ("beyazelma", "beyazelma78.com"),
                 ("bigbull", "bigbullapp.com"),
                 ("elfhosted", "tvvoo"), ("hdfilmcehennemi", "hdfilmcehennemi.nl")]
