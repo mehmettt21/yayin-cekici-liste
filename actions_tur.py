@@ -31,7 +31,8 @@ import sys
 import threading
 import time
 from datetime import datetime
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote as _urlquote
+from urllib.request import Request as _Req, urlopen as _uopen
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
@@ -1167,6 +1168,52 @@ def tam_tur():
             sum(1 for _k in sonuc if _k.startswith("arsiv:auto:")),
             _ars_top, _ars_yeni), flush=True)
 
+    # ── v119i AV-EKİBİ: 0-yayın-kaynaklara KESİN-AV (max-2/tur rotasyon) ──
+    try:
+        _av_t0 = time.time()
+        _av_hedef = []
+        for s in siteler:
+            _ana, _ad = klasik_esle(s)
+            _ok, _su, _r = sonuc.get("klasik:" + (_ad or s), (False, 0, None))
+            if not (_ok and isinstance(_r, list) and _r):
+                _av_hedef.append(s)
+        if _av_hedef:
+            _yuv = int(time.time() // 1800)
+            _secili = []
+            for _i in range(min(2, len(_av_hedef))):
+                _cand = _av_hedef[(_yuv * 2 + _i) % len(_av_hedef)]
+                if _cand not in _secili:
+                    _secili.append(_cand)
+            print("🥷 AV-EKİBİ hedefleri: %s" % _secili, flush=True)
+            from concurrent.futures import ThreadPoolExecutor as _TPE
+            with _TPE(max_workers=2) as _ex:
+                _av_res = list(_ex.map(
+                    lambda u: kesin_av(u, log=_log_pref("av:" + ana_kisa(u))),
+                    _secili))
+            _av_kazanc = 0
+            for _u, _lst in zip(_secili, _av_res):
+                if _lst:
+                    _urlset = {e.get("url") for e in ent}
+                    _yeni = [x for x in _lst if x.get("url") not in _urlset]
+                    for x in _yeni:
+                        x.setdefault("kaynak", _u)
+                    ent = ent + _yeni
+                    _av_kazanc += len(_yeni)
+                    print("🥷 %s → +%d yayın (kesin-av)" % (
+                        ana_kisa(_u), len(_yeni)), flush=True)
+            ajan_kaydet('🥷', 'Av-Ekibi', '0-yayın-kaynak-kesin-aşma',
+                        'mirror/wayback/embed-kademeleri', time.time() - _av_t0,
+                        'hedef:%s → kazanç:%s-yayın' % (
+                            ",".join(ana_kisa(u) for u in _secili) or "yok",
+                            _av_kazanc),
+                        'ok' if _av_kazanc else 'hazir')
+        else:
+            ajan_kaydet('🥷', 'Av-Ekibi', '0-yayın-kaynak-kesin-aşma',
+                        'mirror/wayback/embed-kademeleri', 0,
+                        '0-hedef — tüm-kaynaklar-zaten-yayın-verdi', 'ok')
+    except Exception as _ave:
+        print('⚠ av-ekibi atlandı:', _ave, flush=True)
+
     ok, sure, r = sonuc.get("ntv", (False, 0, "yok"))
     if ok and isinstance(r, list) and r:
         # ntv AYRI dosyada kalır (ntv.m3u/ntv.json) — ana listeler değişmez
@@ -1863,6 +1910,70 @@ def ana_kisa(url):
     return (urlparse(url).hostname or url).replace("www.", "")
 
 
+def kesin_av(url, log=print, butce_sn=100):
+    """v119i KESİN-AV — çekilemeyen kaynak için kademeli aşma-GARANTİSİ:
+    1) mirror-TLD-variantlar (net/org/com/live/pw/to/xyz) — canlı-mirror bulunursa tara
+    2) Wayback-Machine son-snapshot → taransın
+    3) embed-kabul arşiv (embed=1 kayıtlar — web-player iframe oynatır)
+    Returns: entry-list (boş-olabilir)"""
+    t0 = time.time()
+    try:
+        import arsiv_ajani
+        p = urlparse(url)
+        host = (p.hostname or "").replace("www.", "")
+        parca = host.split(".")
+        mirr = []
+        if len(parca) >= 2:
+            govde = ".".join(parca[:-1])
+            for t in ("net", "org", "com", "live", "pw", "to", "xyz", "cc"):
+                if t != parca[-1]:
+                    mirr.append("%s://%s%s" % (p.scheme or "https",
+                                               govde + "." + t, p.path or ""))
+        for m in mirr[:5]:
+            if time.time() - t0 > butce_sn * 0.4:
+                break
+            try:
+                rq = _Req(m, headers={"User-Agent": "Mozilla/5.0 Chrome/120"})
+                with _uopen(rq, timeout=10) as rr:
+                    if rr.status == 200 and len(rr.read(4096)) > 500:
+                        log("🥷 mirror-canlı: %s" % m)
+                        tar = yc.Tarayici([m], cikti_klasor="/tmp/cikti",
+                                          log_fn=log, max_sn=50)
+                        e, _r = tar.tara()
+                        if e:
+                            return e
+            except Exception:
+                continue
+        try:
+            wb = ("https://archive.org/wayback/available?url="
+                  + _urlquote(url, safe=""))
+            rq = _Req(wb, headers={"User-Agent": "Mozilla/5.0"})
+            with _uopen(rq, timeout=12) as rr:
+                d3 = json.loads(rr.read().decode("utf-8", "replace"))
+            snap = ((d3.get("archived_snapshots") or {}).get("closest")
+                    or {}).get("url")
+            if snap:
+                log("🏛 wayback-snapshot: %s" % snap[:90])
+                tar = yc.Tarayici([snap], cikti_klasor="/tmp/cikti",
+                                  log_fn=log, max_sn=50)
+                e, _r = tar.tara()
+                if e:
+                    return e
+        except Exception:
+            pass
+        try:
+            e = arsiv_ajani.arsiv_tara(url, log=log, butce_sn=45)
+            emb = [x for x in (e or []) if x.get("embed")]
+            if emb:
+                log("🥷 embed-kabul: %d-embed-kayıt" % len(emb))
+                return emb
+        except Exception:
+            pass
+    except Exception:
+        pass
+    return []
+
+
 def temizle_tur(url):
     """SİLME turu (~1 dk): silinen kaynağın TÜM kanallarını listelerden çıkarır
     ve çıktıları yeniden yazar — kullanıcı siler silmez listelerden düşer."""
@@ -1975,6 +2086,7 @@ TUM_AJANLAR = [
     ("🕵", "Şüpheli-Avçısı", "Tokenli-url-tespiti"),
     ("📫", "Kuyruk-Bekçisi", "Ekleme-kuyruk-kolonu"),
     ("🧿", "Panel-Uyumu", "Panel-sayacı↔liste-tutarlılığı"),
+    ("🥷", "Av-Ekibi", "0-yayın-kaynak-kesin-aşma (mirror/wayback/embed)"),
     ("🔓", "HTTP-Modu-Ajanı", "http-yayın-açma-sigortası"),
 ]
 
