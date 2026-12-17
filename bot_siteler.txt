@@ -3,7 +3,7 @@ https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json
 https://ntv.cx
 https://freedomx.alwaysdata.net/izle
 http://92.5.19.59:1907
-https://repo.bigbullapp.com/repo.json
+https://katalog.bigbullapp.com/manifest.json
 https://beyazelma78.com/
 https://www.hdfilmcehennemi.nl
 https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json
