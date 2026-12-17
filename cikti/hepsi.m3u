@@ -120,60 +120,28 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1788503935.m3u8
 #EXTINF:-1 tvg-id="INVESTIGATION DISCOVERY" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="" group-title="📡 Belgesel",INVESTIGATION DISCOVERY
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1372455233.m3u8
-#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Belgesel",Viasat Explore
-https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Belgesel",TLC
-https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
-#EXTINF:-1 tvg-id="Insight TV" tvg-name="Insight TV" tvg-logo="" group-title="📡 Belgesel",Insight TV
-https://insighttv-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Belgesel",Woman TV
-https://embedlp.becdn.net/womantv.m3u8
-#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Belgesel",BBC Earth
-http://109.205.187.150:8008/sunshine/2GRBVE8tpwRU9_5ryoXQHBH169cn4rOSkyc5r8mnAb694Z8j0fWvZ9CoHfUqpDEOgpy5WlCdJ43Rn2peGIsWKLnzt8t4totsYNvEfKTUMdfcUBZHDXLmJEQOVYWVRynF0H2BmOdfzDx83Fg0Z6eT56e6s8RbsLtqwdWC_EOxI9S0sDY-Kg_WXl5pgo1gbjPo19wu3b0mL4BHoOG1LHLtD9RJfpQoOP3AoIJ_M3qIkVmNvEkmnQXyHBX-QNIHoEU4/hls/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Belgesel",Discovery Channel
-http://109.205.187.150:8008/sunshine/3jqY3vgoARn3FdGHqbe8dXrIc0pWCILXW8ykMvfauLYkcmnrNelPIqYNRMnQ9kEkYVffaouC32H4032I64Q77Ggl1OlulzVxq_HgKw5wuHIVLaLD4ko7yxRavZ1gc_x1kscuDVxRXxgyjE_Td39T_3Bjl1H9-CIwnPLN9dZzzD-fvuYnmm44XoGd-TpLUcMWxgqlHHdWFGZNDzNTIkMKkj5n_1ps1rEmeVqyEIg3AyLXOCUg1ifydEq91xXUB96b/hls/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Belgesel",Discovery Science
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8ncou_HAtD6o4MRSXvSvq2oNAA-fyGfbaqisFhP_mMlvNCydYxXPkW0bxY-2hkoE2dFp9QCJxQgcH2i7QCqPVcdCECrlJvH8N4HA6KR2AaXLBlaIyzqjX8QKGQQGGmurQlhLAct4Ti04X2sT9QRgoAxJ0mTD1LZgjjOVLHHnwy3UwrGGHG2pEqOWmfs7pqYccXXx0ZcU6KGai1YpHK09zdtariQxR1-TxSow89dNoHWD8_iSuy2xMgpCcoUIExqi/hls/index.m3u8
-#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Belgesel",Animal Planet
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hhEnc10DyyDYOQOu3YwIvFLTi5Jwtov-lWAnUmuo5V00ucTrym0qcQK1J_KpkWQazA4vdG8oXpt1iD-muv6Sh-z-OkjzsP5inXvw0Zg_qtl3W-T500Xm_bDgJM3XFSXoZZMMd95lJLKNRea9rlLpQYHV0wcGYF56DI6Wz2NPklPYu-b9G8vWxD1SdlbfZBP5b4719AsljcIgK2w4of4pljC_cwiwvo8Nra3WiNbNVYirS1aLSKlmrTUUgNK6wr3b/hls/index.m3u8
-#EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Belgesel",History Channel
-http://109.205.187.150:8008/sunshine/gJmOHM9WD876CcuAx9AxfK8VKJVz8ll86eCdEzjBvyCQcayVNGRk0lk5v7A6Q9vaIg6bTCzQGybMm8JySVILEMVYko9jV4eDoltXq5JGOjhJ7ZUywEuSqHM8hC2xW42seIzyrcHV09Nq3rgBOimi2bkqrp99gU1RGTtkBT4g711XVWYYCjK6csOeDurqw1PK4kLM1cO2HoTx6GhLzjz7BaCOG9bQEGqURm2C1OJCvEGjRPpFkN72g8s7A8wu3zqo/hls/index.m3u8
-#EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Belgesel",Viasat History
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eaxQUJSDrf2Z_YnVlnNW7YoOschGlsgnMv2mp6CXQ0udbSf8XELDME8wTX4YpprjUQO9HnO2kshK3egs-1VvA8GsycTkQQYUP9fljnhFiX9DR1o-x3SRi83pbap-ws7QTbFdNZrtrXgl-yM_x73r1awAsBcWBCWznMtNNAhfPUUFtf0FomW66A5PICOwOqrjWh0xXZglKcfFTt6tfYMpeNm30pq9CGWIoOcnSQbsPJn9HMGln2C0hkEjAiuZBhqW/hls/index.m3u8
-#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Belgesel",Love Nature
-http://109.205.187.150:8008/sunshine/iNWgSVhj7zrP7tJsLR_l6jF6g6FDW3UCf2hvI9OFO3kLe2lI79GWIrQ5X4QbniTrf9oDE6MytZiVlamnx9TJpCEQVlFZrQJtAihpif79uXtRQOP6hIU82B0SEcjrvYuy5EQYwu0D1LIPMbHVb2ZW73kf_qjrjbxr1eX_nU5cThPaIvCKKzuua8Vgpx1kNT1L3um0tCGw0FLuqZOhun3-KhMrmT6KbeBbtNzWZbq7rW11JlCMh_3MDCDdR-ceumZl/hls/index.m3u8
-#EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Belgesel",Yaban TV
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fDkxxQdVqRtK9Z9C9r4vnJeSAis4t8Wsr5hS6XT33G596mh1_6oYmQOcsCUR5b6gAE0iTJsewJz32WNhJZ8jzNHII8GXJvoEcgR2FReatgSapqIVrySJ2vGcL0CnSh6p6FszJi6OD9LSwKserbK76eWpi5agkqqyzeQBZBqVBVKwSmzJyviSCiqA9lvyNIP3d8732psGKiGjQmq-eJHnKqGsr2_fvaC8sLl4EA8XpsCDDKl_UWNO-qdkv7_m6EUx/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Belgesel",beIN İz
-http://109.205.187.150:8008/sunshine/owgL8-wB7asARe1Ewrz8YrWQvysmPc-n7MatCaYGahLt53E-dh6hewj3wUm4y49EtAqOZi7LfoFo8WYzTwMnRZX-uGyUf9QruNvj1DZL5o_Wr1NQmqcQ1esKCSpQuOzo518M-roMRlMbhPGM__hY-d_6lwFXa7HdTpNy6635PeisBqf73Xs-92X1Ap743CyKxAnr59O65rS2kyUZKPtMzhtCg3P6kyUrhbz7XaIKUlKzCeIge-PgGDPdRBWBes5Z/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Belgesel",beIN Gurme
-http://109.205.187.150:8008/sunshine/guEQcR_9KWbxYBqWJgQp0cb4-Zn803bsC7rDctJUHRAMlwQF0DcyABmIxollR6u2A-3OjAyyIAmksZehetK7zvOinbni4oov6sVsELoRHfAeW3d_jo7xv7RB9vM5NiVtWieEMYf0CxF9SF2hZ7_gxzWkZgsgBCg8ZAVa8gWKLqsrGssOnvnDEO4PNrS8fWm_o-z4aKBsXXGw1IqWvvxunx02VGnfB-vuMZpCBW4U0k5kIx8b1ouP-14WPi71hG_L/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6wlGorZIlLXWNbXdt8FpuZkzQ1Zii5gKurnQx-UTsCumSFYFZlFY1VPcnLqN6f2ZGG--iXIV4iCkka7Haggy762G04waWlsebh5bI-aJjMe1B3F4Vo7IAD_RjC8rk2YFfQZYBF31knk7W7CMhgLn_u5B5ssiIMuqN2J6Ns4dnxVqA7bpy2xryfl2dMTfhqbAE0mzvPE8ujXV3ZMlp6TEkfZFOIpw4LPkd-faKUo7z-usmHsuKLVHUeDVqIAtVOEK/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDiscoveryChannel.tr" tvg-name="4K TR: DISCOVERY CHANNEL HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: DISCOVERY CHANNEL HD (1)
-http://109.205.187.150:8008/sunshine/pguGd0FVDa8ozKP1pQPgU8zJvOA_kHyMRbac9VLsEyD7rYGP6q0o9F5Cvl4vhxJy-HePyRtOAzLcfh161aEy3GlDMuRB1vFtBuj5I_ofRpviUXwA0D_tONEkc_ZSZWLQheP9x7yTukSdKXgJaQCDtAEiGOz0y28UuSWBQmLTLO9jIED6T8V_s3mwx-gEt9gw8pCXDeML6Bsj7xb5FgaOXSbUioWjhNy7PARjZBHMXnBfI5-KIUZ19Ly1KrxuxMdxSpRncFgqLo5VCPyXJJuKiiDbCf6N9d5LfhLOYinviBjTfPPMBjTPcb2bVluHu9QD/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/VFbVv-hWK-tCaVeixvjchK_2MOhY2kYW538cfEicGykqHxcItf30jh6ZD_0ul89yfysJmnEuiuFFaywXLtMvEwZirnPY5l2f2OWneIouEeX5AByO7pMKMEOsd38Qzb3gNBrG8urrboqtq9YIjcABM4Ixa6N_ZuD2ib34RFsUu1_RK84qqXlFNFWJ1k3aeqUt22C6bDXwV8zloInax8XQmrZ0jJ5A_KeoyogYOy0Q0MC1imIRt1tlt7NnqFZbIhXRsQPK9WNzCrxO1PHzGL0YX0mT4WdTuBDkdk1OsrQuzg0JWae3oukgB2tTaayHALzQ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNationalGeographic.tr" tvg-name="4K TR: NATIONAL GEOGRAPHIC HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: NATIONAL GEOGRAPHIC HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xObgyYJc6OH_xQifqWeU5rJbciT6Jzk7nwsoTYklOKwdv9eg6LhAtxhJCW5UYuq9B3mbSf-Dbj5TOSUnxFIfReb4kkNEnu3SnY49Qlx__NJVfnkndjyceECMRNvIYlfTNIjWmcC6vXc4AsJhfx42q5ZfRZ19lubtOfZ2_pCGCF-vak1TwuN9TLoUBc_-O5UBl1Xf3jBvSvq0q3MsQYFFxyOYIqNRIt0hmyCjFM-pJfJTtgDrlcPtIDO9mpdGPR12N2RZ0qOMnZu13Fn9UYkQAzNBj5C3ZIVc_6F03wEHTv76yqoI0m6GhyFloxWK3d0e/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TDgScfzAyCYvLFZ8WWNF5sUT8xJhDEc-UbuFEZUdsOSWH7LE9X6DSpxXsQlP29kjUrY2z_BfQHDboyZasfCpPFgFxF92RwbMZujTEz_UomJqLaAVXoPmv6Xlaq58r9-yRuNEWFxzz8EEXC0YA4GTC7UKLdFqm-P2WvKnBlfls3m7z2EnYv8bfHXvsOCN_FMN8sDplg7TIXkFhKSDkhmCB3oZliDsYhKBWfz1un84Vf1VqrKHAGTjH6Tq2dUrHj7OhxCXOHx6YdZHDm7gHzX-fBSQOHdfDC9j5ZTOIBurSjFfCpmbnvVs9mmIMBt5mjKp/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNationalGeographicWild.tr" tvg-name="4K TR: NATIONAL GEOGRAPHIC WILD HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: NATIONAL GEOGRAPHIC WILD HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ezaVFKDMzXgGPCfnDqJmswlQt8DStDEZ7tYYjbluzoBv19bwLvXPQPIlgT8Hlh_bKpr3gY3_LOF_mCXR_iplunIcP5juuaIcXaHOwxyUGo7aoAKfrMXf8-gtTw3As2Lg6PhkK4vNuK1KdZkjvUJgUQDdjN4kIK_SmqU3zlJwvqtZr0DS9x5WCecNCpyOK5wxmWn2ZvWDmhRjOkvJL3-ir7nQDmgdbvMseiBUW7Ah9eUjus_FKp0Y-BaXyebZOiNP26qEEzaE52FUKeIDRo0vAefn7LJOzzc_VlweIk-3O3wkJIRA5Usnd8pu6lYJejuw/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vhznJoYmz_HXILGkPl_E1dIYwDIKtV1Ze5C2JUxazN_rqsrE3NWzm6APBX98Y7Sv1fCxr0B-YzPYLcO9vO3u1uT8un5MRpEaqYl65A8P3L8APALND8ak8Lk5b2m840Kqt-2HHf8DfFbVmfsdPd1Q7b5llCx65W_M4iR51Ng4cQEwkBEasN5ABA6Yt6L3sAkqu-__EFJbufcNGv5RHIX3W7WJHSDfdbXMRnCtHoQEcmZNJAe4Nz4ZzISddr51s2aOUdODV4iTM7ypapSeMn_KXXz2VDWML78h1oAgWvsWP5B3Mhm1c_HZoe0xhtRYihML/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtBelgesel.tr" tvg-name="4K TR: TRT BELGESEL HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: TRT BELGESEL HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QIgMPmIKoD_HHtvUFLZXq_o__FtC5djz9OqTEaOnCQ-XXNHe7ojI0eNgLezwfTpaDlscct3x68eI5bZfZEApvdh5GIjLKAUBgwQEAkCdbKnnV5gBysogDOqnOimRKWHn7Pa5tlWzmPpf8KeqbBjYBeeUpTH53Asr6gdL5uv-HWmnnLZ2i4t4bEt1pgQ_cUQwy06ADatVOYjGiBsaKF8vZHE-_8fVR5tVRTcrqScD7XPdTQO58eOr9bfgGu8x_FKiPAiHmi1_9O3dNbbCi0jQz-ptohpxXlVPpmPmt9fU92SR_riobNnvmGfMDsCK_R7m/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/g-kC8d3JLen48Zh5JJwXcLl0qBrqJ19sdhrRSNrRspkrBb5KQinNLZCJa2xdUGgNT3BByeLcbS_XBZ3oOdEHFypBOAD0s5V1Q7cvgRuGuLlZ9nc6rSi45COvbcaccb95NZkqjPhuwWjrHkvaOEAU-pEr4vkJHSrZCONMvI_MaRtC2FmE0yVQwhPW_Fk-oYC-BAiq-j4cXfjxdk4pSyq73XAfjXJ2OeXNaa393AtC4N26fVZ9MUDh-WVX6J28lt4GfTxQwVqI0CDTsiMp-lVefDFPIgO-lgSYJjWEpc9fiD06mwfwu6EVEXQZSUO10v9m/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrViasatExplore.tr" tvg-name="4K TR: VIASAT EXPLORE (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: VIASAT EXPLORE (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HBQf7N4NOYRC7kO_NW4C5SKNoIiOXOA6KjwEKqvxgH0szmanr_1DMcGbRXSDsFwAe-32eQ1fO3-RUGpkkx4lbzT-7LBvHqh-APV2mMKQrmJqPe5jZtTi1fuliZIY9gCno6YTQDwIKj0CGrfcr9NyIXcrRp4qqLaniY5pwbUQU_0tHedgrG2oSLL1JJ9HsPgZn4cXFZ74lUdiTJwGUSny4Sh3peQbK1jOyR7fsX4aKf4XDZR2HRJbCSVIwNsGdotqqG7jdlnd1dv6VOfyjcJGiSnnDPOTLzcpfy8hxQTjSMXsbAF5MYgllN4h1I8Q-we-/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RylEfpk1gB_sbU3f7D7xRuy0UksbpSknVcMLwgpAcPrOf7Wrtjm9H6UqZCToFiNtEEWCnvtJ7xsbON17BNwEg1RreWyDLd18MxekUN9U1Mt6s9lKlgW7OAjFWHLh0qLvtVZ0pPZjdT12KEf6aj-_Ga4fsAwAcMRWd6hA9rGDqGp5VdsbfqWkc3V8bix-SN3W2_XCeACszqNs_6tLAzZFx8rSQt_9NrMWWYUcovclOvORBFCcb4aPx7tKsJ74_ueD9tTd81-Xz-M4p0bf-Kxfo0zBaH3caiYLS6plMO0E9k6cWY4iP0ZwMlKFqrJBocR1/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrViasatHistory.tr" tvg-name="4K TR: VIASAT HISTORY HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: VIASAT HISTORY HD (1)
-http://109.205.187.150:8008/sunshine/0MIgkafCHXz3fmfKuglJzlxt4WUcZElWmqoZ6SWi-CTWN7n4fiAKStJp_NvtcCa-2T6iC9Z9yAg_BisErB5hR_NyGcR-QdMciEO7tv7U5FOeS7zbqdJUPJ_8spCgZOMsHHvZWpFmACv2M_gUtz9HQ5lWfJuGUOqNlCL5zZnwdhf3KnHpFCEwFw-lMgRNjRurStKI_IotLLUwq6XXKheFemI3Irm0Pscfkz88DvSCEfpWLfwgIbTr-ieiJocs6TT5FLqwnT-YyBzarmWv28Ux3Xjum6iJK8OE69X505hCNVxgGF9YShKi8XIt8wSTXBGc/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/u9E4sX8rJ2l_VF5AoH2j-11O0sIWjRF4GxF59EHqVA8dvJfL2zps2Fz_jvpeAjvYT61PXp1Y_Kno6iFMHCaZX_S4ThyvcKLwKr5adkqdE55DnB7id9PmW3gcVd6xwgc_nETOvFn9EpVR86B-702ro8RkkOP00a4NB6_JO_qsblCO_P9D6EUWp7jhR-k46Zr63837v8ZoLGaZVnSPO3TO1JjFb88PHCLd8gF7R6uXuRY0Umn4Mv13BpxYEtd_DPfAZFymsiJX2z36QDNmzSAk0q74WIYwlv6G5E3j_wOEo0bwe2KIwGTt32GoD8AW6nUs/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.tr" tvg-name="ANIMAL PLANET (7)" tvg-logo="" group-title="📡 Belgesel",ANIMAL PLANET (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xmfZX3b12IuaqotB-KxxgC0FnkierGlCJdeUvcNFzLDTHLOaP0QGEziNNoIrYvWVxSMGGfNjdIXXkG5y_f1J1eHU8ZQFsik2t3SnuISAibqaDWG45DlFEzzEpi-rWSIqQRiX3Fh1J74VSpzyQVWc_lQ0gKTJiPcxfHL_RX50NTuFtoLGssVLDVJbzc_uSVj20daumsK8Ft_W-lWR0ZSeUO_WZ1NeBpwN-e5cUILh5JeDT89KSv_x7HiEkwwU2AHF_3EhfHuDZN1T0er8rR2litkRj_1Nf2bsje9p8qJw1KdlnSUH9Aw8fMVWHO-s1ud4/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ywDs_HUCgI_WGjDQDvl1_Pl-SiBseRAUbTTeC3AIfMjesjur27sm8lvVEgO-doAMBo5Y8aNk1U4o_FVLzuQ-QUovhmV1r3aPKBPX0K4XUTWPojp4Mq_V30AMiw_DZn7QkGZmqZk6uyZTfco-1rPOf5HLaxI5z0P-wM3-RWk2jHv-Om5G6DhH23OZRBO8m2EQiVPmvBkPnMMDoo7HvA6rY25ueyWrUX7j1QdAA-190GB1d4S7RwjO47zEMg7wH92p1lDaoQR9H-KdMBIveJiOKRrYM83Wp5F2lI6ow-0uZ-T1slA8nVbBNheXi2S110cQ/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.tr" tvg-name="ANIMAL PLANET HD (1)" tvg-logo="" group-title="📡 Belgesel",ANIMAL PLANET HD (1)
-http://109.205.187.150:8008/sunshine/_t1w6C7MP-X7Xrilp4LA_p9X6byDsa20J_NfVUevcomC5hkqBnSDId-g0H27Df5MxYqgCBczkamB8Qv-i7XNVPcW9XSIIX2JehgOPAFmgr_qsr0HhHokpeu8RUcYRuGiBcJ0dwZ5xLGQa5pO-CPo8WarTd3XSO7W7DhOYoJ1dGzwWruxLGrczRWXjJYTQDfThK9otNnFpaN10rJbo4-gVvTxmZ8WDC95zxDAvuGW_JlOmy4LOjVIS4n9oQxji8hwfa39dQKm5SOsSBUH1wpbnI-oi9d8rZhJO95pctTZ3yMOFKdGKq9itK247m5c_otY/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/IhIM2t8mS5xpuNz4LbSYJzD4R-wUQQWedhh5ed2Ru4Jv6Q9kE4VSiCZB3HjerwieyHRcQzCVwlHlYo9eR_Ih6d-nyvvIX86Ig8ENkjjDaMh52nRoHlxhWsZxSQqz_shOmZH-TbiQsyIR2GhVZtIfWqgF8JGTEL9ib-VbkhhgQ8k4QCi5h-cYNACzGtUspdAN4niYKfKEqgBkM3e-wEcqcU8UPehLWZ-j_XdyglehmRheJyzEKehDXiJeyQ7BeCWxHLbB_9mdW43yHkZDELyVVVU-jZnMNxStLvkNAl2KyrypFUDN41ducGdxz3d2r9mA/hls/index.m3u8
 #EXTINF:-1 tvg-id="BbcEarth.tr" tvg-name="BBC EARTH (6)" tvg-logo="" group-title="📡 Belgesel",BBC EARTH (6)
-http://109.205.187.150:8008/sunshine/b0rZtGNzYSSUh7yLzXSdXAPOOf3up9ppw4Msoc-RbcXvVcucGHcN22gZjUUV2mhOxSSpHWAGtjT-rV6ZG4q38dp8lMq95mGV7Sehzt1ID91b3D1-TiNRrlGp0MjrnvSSz0jK0t_JhnJSRV4SMe7h7GgN5-RBo_15QVIhVyonq7PeAPdJ9MNt-Vwrbx0PmiAar-W9ODMzonJYb_dkScSjgHY9R-G9rstWkdHlslg8sHiyPLD9KaZWH81w0AvjosmSyZvnLKpZb6rsu_YtPsCdAJmU6t0s4a5k9RJa7YQqmdQQVNrNJ8QD81yTV8f4qlYE/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/pqb98udFmwvy4V0_jZco3Tgwq7NyfNZPhdags6h0vfo3a2WQjsV-qFbuu9oRMcHe3wfHwsIZnPBJFN-2TnWvheGQ2XR31xUZ5eKiBRvKbUBE0BMJXpbyIBF-1PfruDSbCZ_HTSwrtf4X_LnaohQ8faa2oKtJRoNw59uhXi7wjwLtxr1MGlGQCXK42Kfob2WIXyFW1A22OeR50XDnM-5B3OsYkQDgKDXrUtSfRMo4wesrAcY4DTLnhtUU1tBRT3DyFaW29uNYeBhazda_bx-oMJvb8OVcb2meZK8ggQL4LViPFhDZi-9w6XZUxyoq0xDX/hls/index.m3u8
 #EXTINF:-1 tvg-id="BbcEarth.tr" tvg-name="BBC EARTH HD (1)" tvg-logo="" group-title="📡 Belgesel",BBC EARTH HD (1)
-http://109.205.187.150:8008/sunshine/fuXjPL21fyaY4aFb-C1lOh1OU-smwrqLmwIC6MaMRwy9qyGDJjXnLlRjk2vrI8HrdU1O9XA4FGNy_i2gcOQPRJFg7J8WAJfc7gn_1ovG1oXcN_860cdiF1bf9PkP2kKVk0nr9SdsmYVUPydznFlGq7t1JgkwR4XfbeVmDONLUzevtyTxOqbEYDR0pcDvjPm245gALjdMNHI7yKMecvcxWU74szatVm7JfYE-rnhzJ0vmvm6-8QUNJRInh6KV5WumeYzumgVXc-8T7aAAuzd13-00LBt4JDsrninD4Mo03OqTA5NtR0hktQcaHdnTQ2KA/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/xg-giZlNTR8-VKjoMwlsMUBf2X_N7wah3eYkT-fn7MMXPisrMeSvl5-LjpE05PY3QkAgnFUudgZn3nqtEcXflhmCAa11UiGJfnJE1XBmUrpvIBiZG33AB7GXtMSJhXaY4Iz619ftW7WzytdoiBxbfICo_rdfbsqYZBvpTMM9-hachwQ4INNUp5KG9TPYjfcSFAKULTR8fkoIz8I9AZKhvI2tGBo_wnasFGqlTco_0Xl2Ny-WLv0QvJOK4JpZbQ94Nbg1gsxkGl5NLydvGCZfNw_U-SC92xTqDVmjGcMOJ77OEX1GgtLumUpFEMFxFLh0/hls/index.m3u8
 #EXTINF:-1 tvg-id="BbcEarthPremiere.tr" tvg-name="BBC EARTH PREMIERE (7)" tvg-logo="" group-title="📡 Belgesel",BBC EARTH PREMIERE (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/j4fejvUt-hW5e3Pj01Bh7MYSe2N_SK0DjTx9k3oTxNqZfpQL8L3zGFxj-4TfvDwbb5lJEk8QHNBucv9015b-qHlY0pIw0TUPzROvvFUW9ZgvMKwdt3lkrIcsqodQ_gBWErQWj4HXh1TqZyUJj1R2bfKgs8Tvr0K8ktQHsSvsDsgl14mgYDdBGrnyZpBEpPpCRW6T6ZcdL52UB8EML41Dm806hZFYq0OKzKUYot0rovfnJcsF9uXU1Hd-KGL3yOhFgNQ2skmQmdBJtBS2QngSjQfUeRoOTR4CCYb1N-CfDm10g0McTR6CXdLYEo_tgmO-/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/37RpKtHS-WMFo1vbgObXbGU4GcnfPA3G4C7ouUgkfgb-ZRfCsiXql06QX_KWtgouCfj0xuE-cD454OvrMKEJctXBNW1V7cEow6EcQloZsz4-5Yd17cfsnCBtZhMmV7oaqCY38TRXaY0qdeqkRmLXTfJqXP0xUqNA4C4aFhmfh9rEvxJeQ1Bq-XlpkL-oi1A9Rvnfz-0wFXS04i5SWjdGFaLbL40MKvml2Htedv2laUVwxbpS8ZnCWDH37DApFzcYPDrndS3tfSEvBSp74Fu0cXVYa1oi5A-77l-aCrM-SKFcLqAlhviS-ENdjjYYTVjg/hls/index.m3u8
 #EXTINF:-1 tvg-id="24 KITCHEN" tvg-name="24 KITCHEN" tvg-logo="" group-title="📡 Diğer",24 KITCHEN
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3295699287000000000000
 #EXTINF:-1 tvg-id="24 RAW" tvg-name="24 RAW" tvg-logo="" group-title="📡 Diğer",24 RAW
@@ -1068,210 +1036,164 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3856957052.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD" tvg-logo="" group-title="📡 Diğer",TJK TV FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3887658051.m3u8
-#EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Diğer",Kanal 7
-https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web
-#EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Diğer",CNBC-e
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="" group-title="📡 Diğer",TV5
-https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
-#EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" tvg-logo="" group-title="📡 Diğer",TV Den
-https://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:-1 tvg-id="İlke TV" tvg-name="İlke TV" tvg-logo="" group-title="📡 Diğer",İlke TV
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Diğer",Edessa TV
-https://canli.edessatv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Diğer",Sercem TV
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" tvg-logo="" group-title="📡 Diğer",YOL TV
-https://live.yoltv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="4U TV" tvg-name="4U TV" tvg-logo="" group-title="📡 Diğer",4U TV
-https://hls.4utv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TYT Türk" tvg-name="TYT Türk" tvg-logo="" group-title="📡 Diğer",TYT Türk
-https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
-#EXTINF:-1 tvg-id="Kanal Avrupa" tvg-name="Kanal Avrupa" tvg-logo="" group-title="📡 Diğer",Kanal Avrupa
-http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
-#EXTINF:-1 tvg-id="Aksu TV" tvg-name="Aksu TV" tvg-logo="" group-title="📡 Diğer",Aksu TV
-https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Diğer",Altas TV
-https://edge2.taksimbilisim.com/altastv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Diğer",Anadolu Net TV
-https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-#EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Diğer",Aras TV
-http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Benguturk TV" tvg-name="Benguturk TV" tvg-logo="" group-title="📡 Diğer",Benguturk TV
-https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-#EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Diğer",Bi Kanal
-https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
-#EXTINF:-1 tvg-id="Cay TV (1080i)" tvg-name="Cay TV (1080i)" tvg-logo="" group-title="📡 Diğer",Cay TV (1080i)
-https://edge2.taksimbilisim.com/caytv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" tvg-logo="" group-title="📡 Diğer",Cine 1
-https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Diğer",Deniz Postasi TV
-https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Diğer",KRT
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
-#EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Diğer",Spacetoon Turkey
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Diğer",PowerTurk TV
-https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="24 (7)" tvg-logo="" group-title="📡 Diğer",24 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ub3kTQbsqQXi_5nPVVdOLT3ytbQWTeNTYTeVh5spL8hM-wfYu7KHgWL6qmvEPDs1l-SHHsoI4OGIONTDX3Sb8lSHQN8e8JVR_gQ6BRKzD6KIWQcFPDIBLoAB7kRuF2EecHiWahkgNm_R_BqdpwS9qdM0fU1kztxee07ZhZwKsmj0u3IKXSptj_PxLZCvnTZqLcakNIt3JaQoKjwl2ylUOtX4p3bGwa5-JEd8DZIvRsVg48qL58GB3-mnMUexye4BGl-ZHtum5Md3qbbUUGpy9wvESxWcXfI1X9XNFZzGNaC46i2Bst7an9bVmDA9EBwI/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OZ99FmL9GqAD1ck8lpykkmlMDbB3FtabXbHmLOeUetIQU1KnwU3mAKLC4BNKV5ahPTFsbkdl49rE-M0YhDJXH89E-LkxYQaGaKIf7NE3n6nr5I-GN-Iy52RpFhtJ4_tf-N8tV93XEc7ZfzoI4B1BFHkh8xtKDWIZBXPBM3s-HUjNrlTLo6vReFmlfN1NyQVUB3eMXPVtUn3b2WpmptdOSI5ISCL4l75yjeGZhbf0OwquLTsyehsKwzmCbbyOowkHru5kibgp-AYBfXPTtYxvsv3JnAnX1N1wqXfNYRDr7KLQTPz7DnV0Tf7Ybkt0cXaW/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN (7)" tvg-logo="" group-title="📡 Diğer",24 KITCHEN (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AOYgPTO4SWiwRE7f3AZ8ycoUUwsr-tK2ufRu-IV-ePCDd5vZKob6jdBPHzPP6V5Pfmb_B6dVP4VTFftiVsuP-D7aZfrdbJq_lc-6wHRAzc62tiXgCsTQp6aqbpqQfhHj3IF5yqKmdCvtmNdtuEm0WAfguCnfArKLvS4tHPGfI1IFb9R7a4NvEYj1X6fpiTtWGOMy0H_UX4lCu7yR1wOYYiYVY5h3qdR1-i5ps6JnmJrUsP93d8fc5WAp7WQK2NVXiz6MTDE45CpFNqUe_zpyA9WD5vsggzaWlBx0EBMv189GmuGwWVtCAt40zUbnGUjB/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QlUpqVxIafEVIu0MgQVBJZ493AJfQaY7g5Lv0kXcaRmf4taD8GI_QsolfUJD6jlj69tiVL7iTHuPS3ygZ8vV5kmx4v4zOZANcUIj63q8KP6_8YzGI_L7jJxmhQUS5704muvJLaVqstReAclPsm8AtYe0HYs6Se9uBgZZ4IcZQ39mJ8Z7MV3OIBBTpJ_UpjRYfcRN8ARt5N4OxL0Q-94YCnYws3ZU-GhY-MWYrs1Eh2vJK_bxZB9kSwHWn3CaGh2ZqTcQ5wFgwY98epAQaS66tYeXwP8hS7f0IZC3WKktioxS99NjtKnZAldagplQOrkR/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN HD (1)" tvg-logo="" group-title="📡 Diğer",24 KITCHEN HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OvQv8FQWV_hr5Ru0PFSSFejDHzGpkW1CiSoWp6FYPK1El-ORMA3Y1t6tmfuvu43CWXW3d7jZNpq8sCbXnPZoj-MwUA3-oira50MlC1oRnMk0fJPXwLFBR1GC51Z9LA91e_zoLR8bOkyC_EUL6N4Ue71TXUF9GS5HpCQaLfWZ1lJUPuGcBWct1ygH-E6akZf6MWIQFQlqqqnNwdJWTwpE7i4A4VgNJx-zFJCUaV5-Q8wwmdccLLulDqbaFDyUPkJpjRe9u_w842kuXTYZrZXjGyvNeOQFJa_5lTPHO1lST4pSmqzFW9UOvGmsXQpVvFAk/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lr4o-jjHysY77wibHDdnfwa_vC-0nHWsP97ApekCbEtFGmQHPZNkb9cVoMyHXM0KHmktLulzN1iQEytJ44_-rAMjp2FeFLPyEZQqwCi6EkYu8mi8hRB0m1mz24sPmaIszacKvJKmtXFB6BjHCLAeKE8YMT0fUxpDdbH8JaPe6njzNMcaU-mzMMWSQM2KhIfJzTib3z_4hv_IG7OXARVpk8nX8Nb-oOGXnhNKxWm3i9N22okVaSpHzaeXuDcZiuCGdsobjz5kQ4Gyn-QlOXNegzZ3Ma75qfiEez13E0XpvqciOKNGmZWc-VsH-CzapQhq/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Raw.tr" tvg-name="24 RAW (1)" tvg-logo="" group-title="📡 Diğer",24 RAW (1)
-http://109.205.187.150:8008/sunshine/Rv-CV6JBl8lwh_gaG9f8D4hGQlvJ_Rt44WFf-VCDSpn_YhItLIa-neSw6HEKoMl57u_-mffMjKii8piEgSmit9kl2xyUqHZ49QGf8yE2VxKsVf-tZh4SprvHwh_K3WI2wNKgqHjMXOQTzc6dJKCKqVrgZYXPETDtfbg943PhocivQtXm17uQeAQThyoDZPZS16tSdL_qLSx4PjWCfRNJTWa1_kYFJYg-IV8hRnmOrXMMr_E8Z4lTSOR5pmisiDixnDKHlUci7WEltMK8760e9XSDvbwvSkgyHmMwc-eTRc2ADvInzd9bkCBALeSTkUn0/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/8mmJXNrsu4o9bdTACDzwfBGhjqp51qpqt019L02Q_jUyx02JjSolBBoLmh9Tj06afGo172JfwdgXsbt14jHQdT8frpq-TKmJcjmxcgJghHz6jma1vPIIBDGu8FZxAjsm2i-VTLotO30q-8cPcCNU663wxsA-SvBv83MwTPJXRik-xXuGkwa5vWQJfEdLotE9g8ITx1U4V_jnlCQXTa4PhCWktDK1Nm7KYv31BDa4elzQZfYb8kqc3QpOFBxwQ9ImoEr8yMu1dK6WiZ_s8hIAqTqfyZykRcZKVPakFG2xA-8Hpu4zb78Pq6iHt79k7Z6C/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tr24.tr" tvg-name="4K TR: 24 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: 24 HD (1)
-http://109.205.187.150:8008/sunshine/xWefjmGE-zkLF0YINRDWP0NmqCufrgAFud8NSyO438nAoaAtMdkKvH9wB3E72C-1lyvgT8VwmKWbX4UJu7-viviV3WMAl0mNbkSmHc5Z5Eq36wxIE7L9Mpsot4k4UakUySUqRlp3JHAxZtu172jRkgYlH0STTIcNTFWa8m-rGmg1pHNPG4NSIxUsGtHF1B5wK0wt83Vkaq8Dv6ln3xyifpYlmAHevTE_ef6i2FlSwp-GQMeJReDk5cfHWKzq0xyuj4Na1ig7p8JxUmmmFax-YCSJE8AGxlF5JgV0uIbpuolIWm5rrb6IKcZfX-GLNBJT/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/JzzDCPvuZ0iSq0QGqOqj0R1NWC4PahMoYxbt_kSduv4wQK7PQiroqs4IoOSjB14_FZ1RK4iu2RDWkTwPCRCTv-amzy3VbftfZOliWBpscXHL6cRgbcxycGqe3Qn_6X0ZpERlEqsrWqpQaW8w5QKjUeW2VqqbArEsiahxtoP9Wapqqcw5oEffLsUg3V9bBZrx4bDExSmI4sVeAFFEEAq2ka2trTdjRO_OKqpO4PR0LtL65NQbUijXhGd8qoN_Zm3IPKaJ3cI6faS5FR5E6_VVa3kVFbxOWXBkhy9lwMUT5AWImiLFcBaNStkzPRG_fGKv/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrAkTTv.tr" tvg-name="4K TR: AK T TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: AK T TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OXKgbSar3GwyL4StHTW_7NQahogyimLgxaa9oZmUeahjbXSI7KdRce2I-57Cep15JjKfskMvQe5jVSvRl2gMye4_MnXdxBR5uEs31QPpA48vrQMsA09-lWGBJ0y_LzWS1Lwow-jQJvPYDRDsB7reyh4WwdBlxjaAWloBKZJYC8e1WafMsPPGsl73kuSjVtANBTQUmT8nwFNLtxsEX-jHct_HVlrWZbICsDAFxq5Zlg8ZL6UValGESoPQgjLKFr3ZO7g-7jXXTzJ3F4_yQUJXowQyDjDaK46qrp9T80nUKlwV3ISrW4HNsprEpMT7Rcf7/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1Ixoz7v6VD5iW2uy71xRqqMYxO0tTdZPFONx-m7J9NMwrQU8SjQvq25hCCwFVT8hVd9rVzg4-z5ZyajFbTKiGg_1jP0X1QttzSK9XuffFFwzGMxa3-ac14qB4PbMUwl6yJL85kduCdA7IA3NIx4xny11MaiKxHDeVcReR6FLFxrNUuP3tEDCViHsaVE0UfoBlcYpMEmQDFZ3kjGiXVIkseNxXo4cN_ZAvfr9ZBHAVmyUIsH626QmNmZUihTqZv3rEPDBE6QxFmbjRtRJqhuumetL3NgEg8TEKvOouEUZA-KaUCGWwwM9bvGjNKBMAMfs/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBengTRk.tr" tvg-name="4K TR: BENG T RK (1)" tvg-logo="" group-title="📡 Diğer",4K TR: BENG T RK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NkFxeNMxWCxiZgesUljMiDxDqmqdJ8l9STajwvzVQWvoFZvmAEr2xzcLWfceObNFCIbDYO7unWECUpnCqZCNKWTpXlcZF7Rh0fiI12211dU5oMIFwVbF0lJGLe6YEXZL2OEBu8C_4BJlhuqQgDY3meWZ5N3xbQVNho7B3EHokhZCQ5kWDPkJwd8jtJxRuPEY25oa7TNVbkGMR6VS24H3vI3eSE2AsQ9qQNANtdn9OkKQnnH3RqBTOyHYsIMg7Awx5oMaQqxPq8r4xjRl6jpnUykHvKbPe0ykSXGamSRXEHU_N852KwvfAB4eZ9OSXmhH/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TI4rf5G03IfvPtOz1Dah7oQmUSvbh3JkPpqoAsYY3fXMNjs6GTelWSzNpEe8Oqdsp1nXjDsjWPM-HoXBvBmAIx0qD85spNAGVGUf-eMiTvGKbgkWRKNaMyxB9mIhuMURViLRKFj0Nb81AuQCzX87DMCfA1YnI6HXG33uaSftwijaZjEkgt6j-15njY-ZaNMSoTw0bHyxwuNwYRrrWHJQBrPP0-BlepACjcrizPabzK3Q6erdeimw6byXEAuGA0lhKPte2gO9z1ggwq0L1--dVnbzVCf9g_Bj6zlIBgQ3ru4kTpGCoFw5GNHFowtDNNGx/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDaVinci.tr" tvg-name="4K TR: DA VINCI (1)" tvg-logo="" group-title="📡 Diğer",4K TR: DA VINCI (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ryGSfob-uRmYPQkSdur0gXCbzBmZ4V1VunAGCytGaHy7FGcDiJQ_U7gpmPGR7aUuLxm8pZ8PKyXHGeIcelf2lO6yPoCaS2yGL5A3K3Ub5XO_us9cQhM0pHrQyllw5xfo3iKtsZzBzFHo_rNhKZq5gmk0fvVElt4i3oxYOJ0CzAxs7lFtDVLmls-QNuSgae9Bbb5_XMDDeDQt3U-3EC_gIaW-boI29l_0rKrFZveo-wWhuJsckR7w9DNU9y6aB5ogaVpH0Z-JEC6WQnbBznxglis2kH0FcXLcnLVkMTjipk-w1dxQkXQ7ItKtCI8Ja3D-/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/c-I8KhiLNnzo_zvdEtYedbWqzIw9HOJrEkNmR7eOFAJDwPSTPYkZw464EIkEff9defd76un0vQq87kPmNNmCihhJNIrkd_gOvxnJrBSwjEAYrj7apesiklGhHVp9At22IB-epPXqO_pSt7OrP7nTql6T1hK5YxYl0XBIVMShMizwDdAXGT0NpaKUu0ADRxog0VBB9lmqhxZ6SrZUmpA3TWxEhPQuaPjNQ_JZuuzWKWMEGFVCJ3YbzXWjjzKERDFg7rQjlYeNsT23kFAN58bCBbiy9dok2lK9ZrGk2FaMg4vWVYPjFe_qC-r8zqR7xuhM/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEpicDrama.tr" tvg-name="4K TR: EPIC DRAMA (1)" tvg-logo="" group-title="📡 Diğer",4K TR: EPIC DRAMA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/imTlFoDvC5gpUCcbJqAuEjTKPj0f9igJ_i4VtmVNJVfcIvB9E-1NGiWzSsRncvWvJ5B9NlwgJiBgu5t-8lnfXC_RtI7iR07b821TVlTdXDY-BjjhcskBE9hVp-JvmRv4lA9NvZbpbdPfngS40ucbophQp1oa81KCeRLv7YWkIgvPWj6H1r6POXQFLkp1fn8nVRJVf9pYa8JHq5Q3Hi6jrPziG-Qtc6GSME9odFPIsPNrp8PJNa_t9gaTebxCB8QdIveHGJ5O3_iNMgESE8Dr2Pfzbt4C_aBQeipkdaqRUYwIn6DXHLJ8bBiNGHlgVPJm/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jDZlvaPDQ216isHsVLrO7fHfWtXER9WiMe5UQwHLLaroBIH_1MWoSrZQEzfwZ_uSSaAq14Z2-ZTBwS2HnACTqPvYMGbxVOrY4fW7I11R53UvXww75cJYP-1-wmKMdkQqmrWM1w_fgis-lMm_jhwUUhmHEgWYS-W2QPjeth8jKgjgFdRapWReYMJj4OhFmv_9UJn6AbpZFvR09Fef-ZF9jXt-YINLGgzDglWchqDZoJ1p14yNKGbi7NqzPFP8qfU4ewQbJMzIEtiFDFfDQNDcHXLDExGvjJVub32ryI9XEth0X9E1EtRz8ugoZN3HMQk3/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFbTv.tr" tvg-name="4K TR: FB TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: FB TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/G827aHC87ZLv7eYLwwjJCt2UklgkkrL-WgZsmfs4M0H2wtbpr55RtZwKvGyq4J3pAAmA8R-g5w0nRx6LqFTWnv05aa_vX25r-wLVFt745pl0gfsfY25oT9EGX3yIpQhyx9VKgEkGYNS_bmsrv8lK6ACmXol4bt-nQi-JBanffum_Cm5uKy8JBJJHjY8Hk5T0_oIzZbMsvSJdWmMo9AKBUQltKVSAv7-w2PU_rlgGxHnYX7pqkyTcIkQpUL3yjTFlVVymODCDUbdQTX2GzpzEZ8879H0IzLnNDfBh6Vi87cP9VgI19WQ5AkcQEwqS6_uk/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PScQF7oHMK-bKqeYpzquw55gMlh4QoE5bc_7o7y4norOirrpPAgRfkFcFWpUs6fjZgK8zVE0vvT1C4XS0-fyM8QjXWHLk4AN5B94iOAhddcr1lfcweEl49iIjl39Z7z2_rdVzAUfIoP0I58WlszBHPYgvQ8B6JMsfB_BjGqLXBLYKnCUEmZmyAN1xAMfHHTYbP8WdL947gK0W_7lvtgGUG8r4Ku3GA2Pudjlmv_Wr4EzxK5KJ3cIW4KmFmlX9t6jeKtY0ytDihtxYflZb9KiSGgdT2yj2IHt7MX_WTvGwkC1-1K85mSKKWWviDgPmijj/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFx.tr" tvg-name="4K TR: FX HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: FX HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tedLKwVSrRXkOSEkcJzVahuGPWUxsnvDPJMqhaOfv7Y8uAHD79u9xYnaEYPR6iHy0AjECHN8j6dAO_tDwpwL32FYgHDPfzkUKOiRFBc7ZzBY8M3LVK451yZnTrIMIneM1t9ASi2ah1aIGPoRmXf_iuhdma2IRXxpadLQN6mxYnA2qkDEuxFyekdr-w4lWHEik0AdbkQd_Zbje7aYUiWTieqX77_tnkNU2xKJxqFi9oq_lC0EsZ7yU_xW6e9Tn164hhejO2-M--2lyIxCTDRDJXmM77_NLY0nMm8Q9LV2AZRzt3ZtNVsAqGXsVF-f3uLl/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mcCX7IKOICr5eoj8oQcE1ZJsOG-tLdy-cnhH87FAoC-qHD-mUCFpZLps4-VBqhgrE6bhI0hn4Yr-KtGpqk9D0pAuFZ24MwpSzALttwavs6-31hMKLqj9KxGDhaHVrdJ3SGdF1bHX9n7VKhfZrDHs1ArlR83nWAcsR-Xy8ImkQzs39ii295IsaErRBkvkLhB9KbPdw8bBraIskwqB6h-Vcp1IySnprl78wkGtawjUKJkOVb-p1NCk-pJ8jWMGSvbvfRPF2l90ZzScfkLuc0PZymaDhvSQaG1cuTZZwLPbzNisUi8nH4HVjge-tz1wdAFm/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKanal7.tr" tvg-name="4K TR: KANAL 7 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: KANAL 7 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/k7owpoDoc0BHsGghXaL3ANZs-anX5I_T57r-hslVPBKagDzfqkq8wR3yGg9ScpDxOGTotpI7mg2mBfADEhNn5ePSuYowOWXhDfsq272juHCLlQiwNuu65dBSX8SCz0xGyL4v1LkvWbTe4YkNXIJ3YtOL_ppheSUJc68sXaLkiZHrN6Kg6XWCSqsCtj6fxEywwNmXxt8wHJnaeo5ll4pAWENwkj5ul3wFJA52Gi60hQOosYwrR_oEuv7uYAXd6WNu6iIb_jqpHaPmGF54hmVvFdBFstqU6tSLWjGjZtRGymyKY_wDu_ASqQOfbI3ycQJN/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0ov__MtoKuf1GG0qgeBxk4BVEPIUyiyzJCzxkqBAfh7MoZzqH0nYEoCPDE0uXT9s6hcv1WJK7QbXMclMpW7_Bjuo9DcTqn2InRv-U6m2NERyyss-V_ZEEARe-hNkwD61qsqhq1OWCRGj3h_kxY1srUnZgP1GUktZ6RWzNQL2vnx-ydhyVdjdpmSUQ410zaF-MdYPMHwLuoHEXnfUNEQ60BA8AbnJMtUiuh-VPlG6IpeBIjwwsbPZXYVWNRRafv0ZCkksxx6Q2dxAbR6-_dfBk034-z0wJPinPlAqtD6W-KkqO7ig-IUMgx8GW-XYbwlb/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKozaTv.tr" tvg-name="4K TR: KOZA TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: KOZA TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7nPbh4ujdax4klCC_qBhjgMpcnKKfGpSDliltH1yGu7hggl4NBYH5ePBvS_gqW56GuGtW7P3BArLxC6I9OkAG-CG49S8Nv3FzHrh5R31oyMBKMzd_qoEIWFdod4CVN0vd02rZ54m3VT6IMefPPgygG__qi9grNKtHy8XhqHrwL1c-NTMz7DUTiwkcO54I_pbOVnSs7B91zyVlUXo5xGXI2rrgzR-lG6kRPsKnE7hpW5X1cy3nTW_9IqYxVM3W53jY5s6wA2ra8OaU3YYguZsbkKl3fWS5XUvqprix6GcnT4rlhOzEzgdi1fVRwKxSTD2/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1jFxvxj5YdOYg-062CzIVWeoB2FGBJokSToCuFe-87hoT-Z3DTrymeCoS8C2s55kHRP4pIzhmwteIP5oZ2vq6VRJVf3a0_HyJ1NaPnrl5YRJApJ_Q0YJBcOGBU1RnjjJ6vJAglaF6Sipi-17lfvjGdN1XPd_NQYIULwnqWBPX4pF4DsKCsw4rwfKs_UTT5PX0h1UCJ3yjGs723WkQrzm9nQk1N9rQwSvQTaTsUGpO6tILgpDNZM7Fs5Njiu4piIOsFhL9hPaq7TmpBAvUymfyPi2Ye9vSesevqMfUxMfjLRuKJuDr987U7WI1hqHs9Cj/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKrtTv.tr" tvg-name="4K TR: KRT TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: KRT TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_4XkfTWKLFNjyrTOHzXKS60-bjImo-sWfj8nz17bHoeD6IIURf2BhKopRUaG3Yg3OzWlD1wATB0bHF-F30Hq1gBYdV6KamJEwkCaxXuEJ3fUCcaZ9DcgS5_Q1-wyYWLkVqeAePMpXQ4wcXRIZyd4eOhp15dKaga-V7FbJkq0n0qrVQv_G7XONB3GtviN0v24K7FA_BE0KLT8O-8lNsRmChj3M8L7o-2QilshnXXkgtdtjcaD0aYZnjdooRX5q8vtXk0cu8ja5PnYEZzWorOVTiE4-xWa4kZ4xJoOi0YcUsv31j9zefHd6171fzmfPpl1/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bg8z3c7lUjUn2ZhezpUTxoIiJio8WxmOk5jVsB3uFO0uTmoW_qiQBMqVXtOLbhQ13T5R8-DvYJT4-SqGMbcpYwSZpAvb8ogVgRi9bA_Hg2ACL2bNtUlMlGYR2d_7kz3zvUPwo9iZwdG8dnEjZ2jmpmj9-vVRA4Gk8E6LRFMRNjWn_sOxz1KGkNS7rN0Hsv0YklsW365W32w2oWgqX6t6TF0lWAFzEUvsFjyeeDvPC5va8_ZN9XRg6aJReOpj3nNL6AN8JIjtAG-xq3BSAOdeAI2Wzcp9i7kzYsgE6ab1fWYYwVtvG5ZqoLvcx7MvtLAC/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrLkeTv.tr" tvg-name="4K TR: LKE TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: LKE TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8E93-b5BrNjL3spCiLETlOGhwVyghFtRIPWWDNCrzErCcg3jzJwex26EnjJAebWTuHuj1t2K4UM96IrfyU0a4DMRYgPt1C_D-dGt-tTo-LCp2w0k7VZ4fuhYGuKgmLzyXpaqkuF52coYLoklcv5b2YTcVlEgOyQf79KuD1B4XRbj8yXVFhoOhtZCLXSimZL_ZPdTndLtSe_RkWU8sHrVM5jcXv8WMn_3yubFpRLf2kCctURRHe52T5ivGONkVhgDzliKVNIOLVnxD0i-fBWqvOup7D_TnyoUaPqtyiKBZSZdfpSVKDfLJzkzKRdkos26/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vqj8adjvoRJd1lwgXIxWB4KDTIN3o-YyTruo_HyloLjllxdND6jXdimtESZiA-E_vnDPCHTXHmLZnLhk50TfIi2rI9e5LKLb6iMikvmFj4VRBpLf11xvGRG4CIGlY-5vGuirfJLupQ5FVJr4NAujlJ3I9q-ivLMhBbD7e4xaRVKNFRyf_wsh6kKQsrCuPkQFDSaJiL0c-prAuhEWV4eivEaxhND0Ssa1KhDZuKnXCXvZb98hB1fjhoWpvnxcZsvXmnz2UCBjNv0nrDO1pF51nHY_UEMp1JSQ6smfDOTEs6_CbDUIc4SqM6cEmhtv4Oz_/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrLoveNature.tr" tvg-name="4K TR: LOVE NATURE HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: LOVE NATURE HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/19uK_-Gws5OJEXzBsfBu80IDMRXk617BnDvbulGeERwlNpuF5yHdC2HInGZi_7MuOcDhm30s65gyJLBPGXfatsLb7i8iXiEzRhB5vkf-gJjXnOOckwjE-D4QKlpSwKShm2xgXRuEA0lecdU5hc-CThAp8xu6S_qtIVqO0PWGl1o0n-OexnUOyVx-K6Sn8p2yVGtQK-gDbRC_5qKahGIrZt1RliO-nKRWCgY-3F1PX-WUWQ7g2I3wkXZepbCNAhLOKYwH31cswJ_WVkk04R8REO8Modky1KyaMdMSP_Zmed0i361Sq-X87qM7vFbMAB2m/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kJomxxmVlWuvxC6Uef2PKkwPsHCoHRuM9LFIcAyQYZtcj1_orXSrGIq6u6e9i34gHDYVeou5kf3XlFRZVe0uhLL84WLYdZMV1xkGBO0DOdNds9b8r5hYx3HlULHos2IhJ1dfMxrk4qaNO3oKuF7uclqY3lhLLnW-fA6XMa0aSA94vAK6Ip5ofs0vdNS5or1UCusrf9-PTvO1fYcERjSnFaabRJ2ycsbwPwNZ3VDZRCllD8NrRnNOgak1_cE2vC1kcVQzjpTIfU7jA1ReLJ-k7PH3RXYMoF8COoeL0N5ck941u0QjXZhCTau2S1ZA5AJP/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMNKaGo.tr" tvg-name="4K TR: M N KA GO (1)" tvg-logo="" group-title="📡 Diğer",4K TR: M N KA GO (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/e1_hrXqlaPLbMRsTrJ9hgzzNbRhQNaXtcaDNg3N6vEf2jtgbo2xZMP4QW3ZSbNJEbcSKt2tGKihC6D1j4LGZxCbyKaW9UICU58WFW_ij6EpZ808qOMa02tk9TSNQkRCaF2xhUuwHZMSo1h4SP1fpn2IuAXSQ2AXSqdTlI2r99clEzRgqH-lFDMtnI-7VJ3LaTe1kbHj74zCqzdYkUBmVWffvvOdJjlZcAxtN-4C-H5j8cgS8O68ma6yy1IUXFOycZHae0JjfeJX4sCTHl-t9g1lMADiAeCLlhX1z4ASkKmMgbPyFBaldk91_xaQZuJQd/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ntYs0-0xs6T8yHtDgYLbiJZ4OZkHwJ-1QfadE7B9K44knOxvhTHdwHDjYQGti_0df8yoiuf8_rHAlNn4ZGhAf5kWV5eKH6f1YjLzF6ybhXQfoM7djTNecz7k6ULGvjYl1nLsYUWGcNwuFtNtpZvGLrYO9ISX0KUhzJzBi-u7xj3lXFUvV2BLf3fdlfm6Vr1xIdIh2Y8Sqtbu4zK99LijKqqK7DDWp-BXhfs0FgaT9Baj3T1ZfmZEj5x8ASKoaMtPoieltK1Bwk1IzmwDEm_YkJl5XuUWF3RQvehnErXKWi3HBbzMIu-tj6b9XrY6j1oo/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMNKaOcuk.tr" tvg-name="4K TR: M N KA OCUK (1)" tvg-logo="" group-title="📡 Diğer",4K TR: M N KA OCUK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/r3oJYuHU0VyyLndGMBSyItzCNy0sF8sU_tNSqvOQkKaHjtj_DyUwZPDWv6VimI4eQEr2CbXe2gZwuOM7VysyD9X_TNnUGOwQEKZhMDfQN4acCrz0orypV-edKqRHq7GQm7apQKip7mbYYH-v1u4TO19SaHTY8QGBP_hftuodfntxmBima_vQGFoDCSTO2zT0kcIA4qQv2dqLY1cPLukM21qDzqfc8kJyUq03v8sPYiVfq7zeP_9vGVUEy1VWRT1y0iQbrM6GjFbBcpYa-gpgsIWBwTxb8M5BIwYb4VWdd9UV6C9q12-YMGNpvBdanyOd/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_0oxb11B-jvRPvGQQQk663fP3JoiR0Spl2drzvPBVWReLQGYpZUefdIaaA9mX0Mqu3bAqmWJHoK3Hqb1sVWQVwMK1-VaSyRMcd2T2U1r8otgYH1dfbFbrF1YUH6lEKPzl-lVbb08NtX3v5tz8ptPEcO8PL4PxFP-hrhTT8tEJ64y8aZKbgRgVIk5U1HGnDt479pldyvizkfzjd-Jy0H4xI0sfjI-2gSLzmitQmw3YhzvbUaosbAnbaTen77lDQljT5FbD5i470wzm6UVXz4v-7NF7iZOUV-gzFlqL1OtlbljODEKenj-Woir7jYlJMWF/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMeltemTv.tr" tvg-name="4K TR: MELTEM TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: MELTEM TV (1)
-http://109.205.187.150:8008/sunshine/W2T6GKaI5ETqEYNiyGrJeS1J6zpq_-pgebtTbWWF21LI02moghVvCTvt7rLw9Mfl7VFLh7rFMdZc9yZkXRQiFjaFF_nXq5vQqQcFhTzQ41aymyo8gTiKVr1B1T05TrrKLvjjiKyzgQgQ1N3DiYw90Sw-RGZ1ROQInVjLqoYly1OR1WUdvL579LtHVjV63SkzNfHte-nhVsmLCFmVMxdAI14PmcI88QQNoyjUYTRVzhUf5HyDAXRgGPAVTNobZ1bbCyLQ5bcQQ5AfSLpqJO0jxc4e8vNM_6TmqAnelh2U7Jg6nQ--H0raS5HoU0KOlfK3/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/XqtUlYtNN71jSOc3OvJxRrMXo3m3zSc9C-bFsCDb92GLUxjq6pl3rdv5Qln8Obwfei6TSfO6vyorsIMsw594iZpPYqGdfaq4-c1vI4WXJ5ZloFpIhB7s7kq41Vhmqo1mkFiqZY6qlqu45t7eOfiFn5iEyrBUJOyO17292yFVGMBnvmcI4My5MOVVycz9BW1DA_gVNQMsjJBjhRyTf681fSQl62dPByGl-5AEH2McT9ctbhI_Xxjyvf2D_5KODicxJ2W4F1mwNCqrZVH-nEsIZWbIpoKbMFKdQvhOnoRdbG-7akBB2qSpXxej3NNglE3P/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNr1Damar.tr" tvg-name="4K TR: NR1 DAMAR HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: NR1 DAMAR HD (1)
-http://109.205.187.150:8008/sunshine/IIOzeG4laGVIrxxIC1GbAFpganenzJVniuGd9QZWB8BtechP1-GT-tvGj7OVUf8Du470kCLAt50Rp_igZtVm5EikVkecjBtTpBWEEN8cL7sUchnui9YjTcfvqiux-F08Rj_tNM4xBVgWK1063dhtTRKK2tWLwNeKJBKiNRYG2QtODQtfKkECl2Wg8RaYHvWvsoI6eqotXnVLveGRJ4C5MDSt9DRfVsXaiqV-cvQyuBuQjEzTFIqbM9oXC9LbkKa1ZSl84Ixplep_44VtoTxD1-DHNgW80TD26nT79n1ExZ-pCr-Vi5OOjwivbB-_wYfh/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/r7NY8y_ic8UVY4y5oiWSVmgpTzjRygkNEbmFiVcNlQNdNCwUK_ffXDqfZNVEvKMqb0WcrpvIfH3UTdV-O3I1cUsb6VIEDNjS7r1ZPgeHum3LJd6AF6EpNVc9pJCWRL3uefpuw1M8haJ0bUtJWFjLbW1txGi0Yc22nUKiE6QpN0QpgUgmk7IsWJbRsz11Td-ThMefCDgWgMY1HHrlzmS2fuqLibeAbTJw1x2taRkZCJt8ImONmfwv6eJIpK0ZDbMm7ernJDuirgCNCNgF1tNnZDQSGUJJVVN8wjFPuTR_mfsx6RUswrmZs9-SCo2p6aK-/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNema1002.tr" tvg-name="4K TR: S NEMA 1002 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA 1002 HD (1)
-http://109.205.187.150:8008/sunshine/gEYzIm5DSyG3TEWQBJhw5gbOgoM6YdA62AHqKpPXZcNr76rM7H7OdZinEALj06UIXDwijBS6m-BepXcI-nCE5w2-KybZ7KjbRb0Q79TeuMYnjFBOHe1hQ2d-VfGBbAM1VgiK5zJgApRVR6ai8Pzqt40gZc-pUFxlF7i1VtbauoHpGAI7Odja3aKtkeV1pvAsmn1XdmLTl9LzzexncVlYghhWTBY-ZNL1t5SJ8HB3Ygw1RH1jpYIZPH6Xl7vPgxr3bf2v-9PSj7rRX2L1WGK6zVQTz_jIk-mJLtR4d2jNICYe_LBWycd-ihU4pnXzeIg6/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/8Inopv1czUbGmAFkikEmPws6znR7q98ZX6nxWqr9Qcou6WngN70v8vfPdGg_i8yncUjoAKVH6B5tvCLIJLbdcCdgCrru39LKpvZIqxrZcpEbkdhO7UyM9xTPEnQN0-0VomRUAIJfq008NXHMv2sNFV04OeELAIjIaCt1v4oNz4iwzF3OYHJDScWdffubED8jQn9C7bUegoppdiWn-82z2DELOZFLtFIRGSN-fc_JFM6aESKwpdFih_jTsb88WnTX_8y-QcH41tykdUXtE2hUwUwQKf1YAaz4antmkAq3G_qJndycBKTJwqpMB1ehRXWe/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaALe2.tr" tvg-name="4K TR: S NEMA A LE 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA A LE 2 HD (1)
-http://109.205.187.150:8008/sunshine/zmy1oLb3qvKwe7pCZcSxNdh487tGFpQwF_AdvdtKMMhLBGvaOS0nidiRTFbk5dD48G5CKPDyE1Z5qN9ce84cLG7EKYODg94T-aSAzWeMDgpJWOpAuK6s0WPPAClqVRNCX7L8REyIt9yL3JjIycaP2gkwbLRVF5SSsCSdTiz_zTf3UviTS63vwz8Z-bWcxZo8j195i3AQcvtnzq-o650Sq_6p6eyQoTsiyHeDzoZZ7tPo3F-fq0CVQJt8Swa8hOKgtUa3Eor7WpVQzjmQfPPCpOURxvvI2eJwax3kiO2rXOI0pM-E6hVtBdjD69VUHHSe/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/fT1ZoreT3vwzoKYyJ7Y20hAr6KV3LFYXPKj20vRsT8cva2DxiAWif8r3TLvL7u0ufADbhS80GrYZNFax_jGtuWiu-XKEydjf2ponm-U4ttX7tItvZUZ7vSY04BvJE67m2vu0I1i5dIzUdeJLPKXTMcJyYueHp-hy-l1kh4mC4aMdSqBwS3IwoXThI2O256TbDjbRbGCGUtgWzNK5HsthJPWeOBMnP30hY0bKgRRyjYH-BNOSkxQgv3owy3pqO4Hep3c6OEY5sQbqZ1k2DSOzQ9mJw0ea3BQTH_8Vnc2m1Pe71tDgzg9uEsj6BVuxYQv3/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaALe.tr" tvg-name="4K TR: S NEMA A LE HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA A LE HD (1)
-http://109.205.187.150:8008/sunshine/69mw7BdwKc8atMAjE84fqbD9eyNpWIXWTf3XiSifa3vgyYIS4_LOIH29udxdXb0texR4CdzrGtPSEO5Mf9Yz_C4Go_0cYnz4uOYnJefKXIe6OTl2h-dHUdeCyBIpJ2y3a4x1BWTrN-qIQWrvi2PVsk7jcvKuCBRh8_DAWaYZE3YP0FOXCr8ywJv2O4hsyOxDEOKag4uVFIMRZrvfcl5T5dN1b2_4o-w3h3f1D6ri_DS_QKalBqZvtWw3ViKresX5YSO9QJ25NMvDebWWGpgga_RJ6LmdNjGK5pjrwJFxMRd_ZYSeRse9OTtu5bl5taH_/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/AG-iRxrzMcgIn6GVczJaf77nlLUhRSqjSJZ2vQAm72nhwUlpGtD7rtpkJwic00rQ72933j4OxIfwSB60K-Lp2Q6KSaJLgLmgVb4bn1_Jw-WpirfHuQbLPuT-kV_-0C6xvLr0nk7I23qd2pCGU-VXlSXfvsxcI0_JNz8hZrqnf0caXGk0CDddf12ySwiuq7kZ4Aef0oi-_eEzAabor_bGV33eUD7NAIyjiOe3Fw6DIHJuj0LsB5ZO79oMPbMeK_v_t1kb-jeBAbqbgL5vtQMNMM2VmQf7CQHwjYTlbVgzIjwbQ5vXfZBrYryoXYekuO5E/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaAksYon2.tr" tvg-name="4K TR: S NEMA AKS YON 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA AKS YON 2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rj2H0XamFubszem2QQ8P8ZJlQr-Glqw7GYH5xe3a3oNVZi20U79E7cknvC6Ei3mk6-xd3E7DYeXYUXeu0Ok4vER3hY79Zr27pU7M1PL7W6WvQY8tHB0fGPLHzZ3QgVQKJF_FS8fbwnpQLnfNCCXvMre4En3vM6WKpJ4jhJlg1ZW4lRUXYPvtG-sU8LXzyPv_O0Z-TsQafN-6OwmLSvIuj-BdabEnfxFFMsUZquKTBsw4gfh_rMotXqTuIZgpGCvcSy__KljlJJyqWB-BtbrHcYfYLbNNwdUlb8f3MyUnf0QxXbdsCJ4ZtI6V31WP8wUS/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Mn-emi6AQs87RYJapJKOlHfiVtmaWPOak6dvgQLCWISXg-Rf2hA9pd9k0iZpXyyOdPWF3Tplxm9FGWarW2moRLndCD5GryB1wtxGg6AvOsCxlnt-k7wq3qnfFBgEFLd4fuosuM228BA4V5ObuAlm_N3Wxo4QIStff_dxpnu2cBtrc_lcbQu01R94DpePWSgIjFOAbfxhQaUOt5ghHpR_eDrlYswiYVAZoY3ogeeB6BRG-7rchlOPGoZfXpiqI_tee39AaNXcEzXqFpmokGiqv5ti6EFBXnkFrjFd9xqPqWH-yWtX3td0M8Hzau8E2JUi/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaKomed.tr" tvg-name="4K TR: S NEMA KOMED HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA KOMED HD (1)
-http://109.205.187.150:8008/sunshine/Lk5S4O-F6gcbIeHsgtK-XqXExK-3yB_yqunhuQlEEn1U43REhkq5RlKTZe7OL0J6AwqDNkKta1IW0fw3nplGm7EbpyqVDWt5KaLFaIRQiLNtc_b-dc5_G5Be7afmCwiCb7ItbZ4rvgUl164FFgxIv-BpYbybNzLM2NEj9Y3WCD4yUtbL4Qb8KNoIjoiz6qmtgvr8cIq9r7AA6BCTsi0x_QVknmfVjy36wlRhUIG8mMmBigt-kfqR_8iRkqxrmkK9z6oi_F3HxnReVqrJEnfUXwznCyoQLV30Vpi1ewLQyO60D-1Q9GsZK3gvfZfWgerw/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/3n5Xi4KaCWqc2-BWiUj0fEcwXptQNdHiVC16ccNZ8DUy27mp_C3zb2W9YbDmmGmlKoNL9NeZkKCm4ADaViuCe75Nj8MzczWmBTBDF-84asqLjdW7opmWcQWGMGDn8LEZFjJzwchuYvjxvMKAQsIL4Vat9JlIWJdfqWWgyyJwxPhqteFVlXKsbkn8taTs6GprbujJRat1Y1I_mv4AZTn4KjIl9nDuudjyPsNjqk0ULHPdZtJuQqIpsmJSIr_1IuxoJksxgf4-n48YY7fXSe2EaHZJJyDDcvUJV0wi0zVjbvt2CO-QWahdg0ia8SLXI0r6/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv1001.tr" tvg-name="4K TR: S NEMA TV 1001 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV 1001 HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/aFluHU8wGZgaBrabC2SI8FCJFIKIgw1hIo5wAZsJu1dllu068rAzqHp3O7JNR46HCTZkXdkxcJ3PjRRKk9YgnQHBlSCrZOyxsP7h-Xpy2cO-sB4NbbCDogBv89Qh-spVHMSbw1r_zezr7kuu5IqT4VvfTGBJphyiTdOScwcS-24nZombOIausJEFYWrTv_t0MrjWkduX-PPOZodLfbov_FDsHR9-ZKhDoqw3FxEM4tLRImvjEvORAwo2iHJQtTz2FPzIJc51oOKjzbfmlhFDuQCOI2nX1GLImlHn0xGw8jIInE9xBPrSUP2xgKirib-b/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ixi9Si9ZbBTCSTKKhvoq_TGSfpcEbZcax9k91hLnj1zGvKfRleJjeamslncyBzEYlgO0tgG6xZGSY8P6S1GsdCZeE-CodM9QmsELR0jahjgnUu1IzW3MIfrpQLz5F6npnEEbVec_wp4pOjk5PzwFaiBb8kBRKO9vqUpyvx9vc3jKD9JHDqHkr6hZ-zQoqYNZRtm6vaXo2eqoyGG7HfEW06Ox_6ydQqXAXAexmHd4DiGjFKCf0vxQpu5YeAdWEbIMNhpfOxH14RDxIosROm1b12CTcgml4ha1SRYZyrBxZL7JVbBX6Z37is2joX_qIzfY/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv2.tr" tvg-name="4K TR: S NEMA TV 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV 2 HD (1)
-http://109.205.187.150:8008/sunshine/erG9LKcvDyAVco9kbR-8oRGGB8EVusW7zyqmIa3NhxqT6A61WQShADlRZK-lIRJU_IhV2NB-NiTzh3ky2vLq5Axs_TzSfFfx2zipXodeTOWe6eXxjXRLtsCJKA5rA51aQjstvMIY99YkI-E7ph4jfRxjGMg6zty1z_6l4D-fCA-LaCV-aKsHoiA1s-QgFlxFnpHeGMfrlJAM0ziLvzXtOyTpmLbZr7Q4wH9IluBYrbaH7ToKe8mf2vYfpfKOOBpOznrttA-a5bb9c_ywVI4QZoj6Slxs4Ddrmwv96Or30Ag7F3a14BEW7PIiU1QwTOlR/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ITFfEgXBnaoUOQeH4I4Ip3EVB-dhUiJiMvN7ZsgTeJaseqMG0A_Jy7KR1e78MiVW6V9jfYb1aBBzMd6mvAwieqE7pdHAUcYtivhstE4HETl7NFSF-Vvqz5-4P_ykiwG2FkPrBRUubN0a3Nc21v9QOVWq8I-LHTziCxgT8IPRUr-3qmPZNTTjUtLsOVGwa7OFVgllu4kWYVCIpS24ZCXHnTtduh-SeNf_yC-11_lF3BivrQ9ihQBCnIcjxWMm9Sfj_THNFY-xISpCxyufJduf9-omWJmtVEXyF8GWLsB8b04z0BLwL7WrJv8HsR-V5Lrc/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTvAksYon.tr" tvg-name="4K TR: S NEMA TV AKS YON HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV AKS YON HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XQpx_l3xnsL1DWe2fGmz4fAMNXfBziKODLZWRGp3KJwyMCeM_Q2ReHlNDn01V8Ke0wuZ18MUPp1l0kXCxQjEY-R8hD5-klFrm16_ZAPRrEfI1DQyUkx48AMFg2EpgXdBY3NLD4R3Vhy3Gm9pSK8lM-fBbwbrYvYMizU_7Zjq3T2kGyVYyjy7hrHJutlqX0NXYihBtgZSql1aTSU4rFu8n9a5F8O7zMZ8ZlGhGzz_16K0E7iJyNew9o0tnX_fJSqrjacv0nCS3rW4HSVAExajy_MvZHinGh-Ok9iDEDhb4j_9aMoMaC66qu1VAx2kWYiJ/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LeKiF_tjOkuEQxgK6dW-tDFvkgZy02-qANaShdf7iTGbpuY4JxDP9C6kQdr9gGeP4O04hMGa5BR9fN3kiIqtHQwVwWNJFwQfzBb3IC5j175IG5FkqdsEOkVL11UnV3JNTNXayZkweE2xXSTxLr3Upq2IRMP5fQ3vSdeIG3_WlzdM5nHeIiaL6mYVC1f36mbpgm1MMUYVRdGgnmh0xEfRiO5uCZVJ9gH7xZYsw2QK8EksK7jELenXgJa5DV4dm-e4dS5eAtMtBVPzmzEHrLHDmiGS8T-P1JWhJjDJbIHEfB0_TjpbrGH-X0w-L4pQimtq/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv.tr" tvg-name="4K TR: S NEMA TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3pazBqSp4h_PoXJ5Q-W77KdGZ2nW5ph_McmGc7N8NYdfz5k33P1SMGM8AnSOwSDZBZxohjBopXmtWe3YX7dMx2c7lLGLwJCDy2Q4Vd3zJFMVIL6pWQaWQee1tdKkiiv8mTbffW2H1l3v5jNiM1SWArQerUpLKNs5S7hHwuKOrCdakAkmyYe6B21bFnSkmqN2au3gtolkxI2t1WAUSAcGlyiNK6YeA_cq-PesBPrsWPHevC7Nxo__yKmJzURs9s7_hxXlhoaNNPgXWiwR6CvLbjMI4ZdyZWJGeREfb84MqizPGuHiONSDy4vMO-YMsjL0/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CpjkC-_bLk5UWbxtc7pz2eBvaY6upZ3XBcyzDpaKTIgRYjifDQeaOktwUNxgOmRpTFSpZ-BN0hciQIv-SQQxhfrdenDPe0whx9ikUTJ5sL3qCCq9yxKp7LeQQPzXvMi4aHX1N1QahZj4aU-2yhOnMNItav3Bw9o-hMnCX2SGZostsMNGe6PG77ZviFQOFo7sf7dvqoE8Oa-2sHJLJHcKPY6gJWcIeKpbHh4Pjbnh0E9m13qFvtHj2NHHXQMRu97g7azGXfJ0Ijalqb-XPCED6PBeY3ysWzdMRFbwfa1uw3TZ1ZsyMssU4WSRke4y3EBZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaYerl2.tr" tvg-name="4K TR: S NEMA YERL 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA YERL 2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/g4vgRsipD5NaZN8zVxG_DDTh-c03izqsiQvj2h5eZWmUvqYabh9xPQ7IA2ApSqIgPVEBxy581-xupuTqozsazH_nAkEya6Qg8gRN_DzThkFJZzediZt711yOdfok0flr2b2LN3p12xLUObmBP7st33LIPrViu74dnZFA1v_DbyN3hT3_F9OIr1zOpZhDHyKYDCm3V9KmTKDw9ejQOEzADCK_eOzleukTQ7IVnttc-is2rnCGFSoyd52lG_gyyOeCW8SUjq2B_9-kuWjsvI1Tsma5auHtBWUlhM1cVWBnj8Cw83rCw03aUkP5RPGLJkmi/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4OULKBG17qyqJD2XNgiW9CTsSPa0MrQayHI6rX9Dw0z2lHwEo9BA5UCI-yWcD-yMrj6TihYXvJkmY11baB7Gc4rTqEXH-uILLGWZcPPfkEpFIlKLgMvBDykW_X0irn5FEp_QOZEF8D0lK62MievGGSr5IhZME27wHz5ew1fwQf0jtW8qyS5FvDVuj1S8S6kqWQWk4fUIvwc1brkMIRyyASsph89fx64DkoZf-R0_M_rX5fzwohwt62P9t3DOCUOG2dF8LVucoQ3FnbTTnrwBvDN38ClXQ_X1TpfqjGCeBOFKoHG_vp_Wi43cm1wwd3vE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaYerl.tr" tvg-name="4K TR: S NEMA YERL HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA YERL HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/aPCgChxExS3QEAxX6YEgO0l4vWw8QhjR3E1ZRWrteRLbZ2aRJv8M9XIc-WtTHgmuX5SnCnH7D_-bLRQ0Bg7Mig0Q4422sTNLMiV00seYS3mSqppS-Q5Q3FXoIpZ4UzuO5JCxNYHGbomrQfrj3qiscBf8lKhJTe6Zh673l_Fe8zU6qGQdaNlc-XmpGZBxIn2I2qiUcXwEbT_Dnkyn-gcRZB8qjyuHoZDP42K74pSutRX_Jh8ucxZsA9Psvhq47tH4e1cB6YCCOMu5ZH6Cs4gPVWTQb9UPQxijDeMXRoEqVKJKaKmQtaUiyWNRpNcI2L9b/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QzaYRWfaJk0rRElnRYAif4_C2vJrH8sLGPndAHz29zXZelL3DYVX7yllsoDNYaPY9u965mJ2mhdS4VIPifCyVaLMyV-FwHoNnkEIcecKolRTZQk6WHb6Fy_4O6zljBrcPnlcAoWkBeDJMuq-z-Hn5F5FWh8PI-y9ZVeQc2ZPvFN9fDyZGp8i4iNnXP3Q6w2Dk8yJIq05k2MmGmMsBFAWzmNnOJ7XQ9WCOWxmhN0xGDOU6OqxD8-corGVtNkJL--HFYxwApJXXJRi7a8vnPaG9sCr7DKl4HVr9hAjPjUij69hOR1liDiXnV8wTwhnLvAH/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSozcuTv.tr" tvg-name="4K TR: SOZCU TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: SOZCU TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PQB1cXQMjgkDRwhODsBnusi4RXhxXobvFeM-vpHcvr7qSfAHPTDdwzig3tK-OHCYq5AFomsj7U5ixuP0lI-jB6o7glrO9MV3nMvr9NU5b28eTx8MwAmSkWJAldIkQL9PGWRjO88KDX_sHKLFePRfwCGrvvW67Gq7nFDPWldv5hsDPFrc0PM-DXxzpYIC1bF3Rj36-mp6FeXOea2_eNgHZ8oSeHS8Igd1D5YNBE34zuyj7LTkap5E60V_ftN2Szh7WkOtupCsca5d87WoerJGaJCIPAXSSvsM3hZYUzYfByirHU8pTjMpxlH2DdlrS2FP/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/f-bPEAbX2mrzHFsG1VIxCMHA9MQuIzAL7oyKIfhaMJvXOpVUWUYsfVcGgViFQMUfAlTLpSnXkEnxOrCj25gEmOs8TzlAnsFoCt1bfaxUW1jDzWOxE7wE_8U070X3IF2urNLoKNTbugcm9RMrPlF55UnuLUKqAOxcJN1OLufS4ybmwgjozvucnDnXTU1tQtDgPc0NcMwPMbpxViWm4RE_w9v6akLQ0XDA55aoSb44Ieq7eCowcXk2gKaaZ96ENV-w8QvcthWNoZLeYfS0PZEAiXgzIJlvaEoMzTHAzw_53rQ64hrZ3_dN1MRvSIo_qrDM/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTjkTv.tr" tvg-name="4K TR: TJK TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TJK TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/C4Gk7ndIZEOBUuv7nYci9DDvBQjQ7ctX9R3Vtv--PZhRWR7pIfAnrDb6viqYsN-2rpJhm1kWOKGhbD0_B7qagHI5YCv3p1cQaRdJcpK-121MNT4LAbw0VLJoXiKb0FliGT61X03c4205_P9mYnazELP7Xbd775XQiWSMiMQVKa0dJ_IM1NQ-CTlpU3W3Tf3axIvlXzo0-AWW_uL29dqpZLQbgEvBz10yHwznZgDLdWf9--Zzt3NBwpylDRKo974kx0mPAIF24UvXvktAF2GRovvGKE6lzDEJHzoCTSwIklZKSK9S9ntwgYWFR3EaD0v4/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pUB_FXyeiY3WF4SZQuEnkefEbnFQvD0JDd1ZgoQIXB4eRrGdzQvHSJzH5iaOOcR36VGEZOCYUjitbpulqZ-9aoLr1-ABBfUyNtKxq7-yK-8ah4yBZWvqOU8JvOO5sfY82xTcVms3_Qj83zTG6dVZgeLDKjCXzDF7tgJXvRr8xudZVaNGRMtcRnX6Rvci339rpXsgE0uAlRjyI5HPZQBVBarDP3at3r_8MBdZiX-TeGtDPmYF5gL_wAqIFbwrGN0sYXIEBbWAL_scYsqvBSIIPpkn_ocz2C0G0TYMkgpr9aVONEu0KPr_-Dh1rKNPaZGJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv100.tr" tvg-name="4K TR: TV 100 (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TV 100 (1)
-http://109.205.187.150:8008/sunshine/av4MLjq72MYheElJTqjSsAi06btRhMDV86MU3uKoBc775ipRCh6VP6uQmbq7p_R7EDWSNBtNw_HbkYxGqyIlExo2kMRtwvY5WC1MFiMpxmNcePYr5Da-KOWR58V5HaDxwPqTZXn0NhFb6E_QdjaKEBe-XHpXN0ggwGKJpGq0iHBPoOia-sA4fSypG9kt2mWG08FxO6wtj0HJRBM_zCDY6PSZ9DQkmN84Qss5So1fT7ftrsQprQaqhM1bEmJ3mjueamhFUdO5e0Rx3NZb4ve7GTALwtr-R3-YQVMTSR5-WRj3HoUJ285Kl2mZ0G7g-cFD/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/Y7vWrwovsCHSd1IbctZKw1PG5dRv9ivWzDMNeeR81cGDS2AmzSOP4atzVtAsKTRrbaQ9gA1uMXrgH5pNpCRQCAde2gMX_DNuzc6GrKFgK5H27zplUEVJQ5vG0rEcVVh5Exd0VpuAo6oTq3m3dhls3lseKBSeW0DGp6CmOs_Tnsybjm0aHzWwOc31bK06tSqDfzJaEpX9_YaI-Z5XID_0zAMBDkxICXnv_8BRrQoHtakMVagSwrOVL4TTOLmZ6HxgjNKRbUkFA9BJLUu4XHd3b-yqI4TRSr0SDz9cNtmtR8cyHTZb-pznl8ClZC2V-YO-/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv4.tr" tvg-name="4K TR: TV 4 (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TV 4 (1)
-http://109.205.187.150:8008/sunshine/pctKiriQbOagwPZhXuSi9DHwXkOfkmsrUA_oxGT5TRYOLQNR-iRmM-ild3Om4bYu_GuuPB3OK2WkJ4d47Y0DTFg2erBRNUwViZ063KS-QdZr5d3g_nVDwHhQLKJ51AIF9ni2P3uwpxHWoIcrt8q8Sz68sO7-gI2yJ8U4QAQujN_lHGxMQ-sfpUWta-m_ZFbRQs0Th1btu-3qwhZmy_BhHN9oYddPxL8JjgntvV5w88FPp_wbsCm5m0AFoL4NJUaG0QvjewdtfqZ9qysEad_d9gqlU5tmDM_UGnCYNYVov098Xy5FKpHy9kYO8otHR5eO/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/VCc5_J2Evj_DjHfMwz-bx6FMm_XKzxawdnnQSD1XJev04A539J9J7Lewz2K9M0-bVtl76Y2dYUnCFceAE_EJHVjuRkn227qPpnhZm-HRhOXKZk5QNHZESfRY0MHEwxcRP2OiO_d_3CaKlBH8RXQU2cZj9goObaaro9BaaJkW9AKrcxmam4cMJgOEDCH5MdbJbN2D9oatmlzf9WJz5D-5jEa6qQnFkKggL5tkw9NfgEDmssjqTj7tuPJsGk4PQlteaRoVhx30CXMloAwNese-GdPr5owKyttbua9akhqsFWFJBo385hvcXH3mXz1M5qd4/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTvnet.tr" tvg-name="4K TR: TVNET HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TVNET HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/r4i-X-IRGAeddAaH3VuPOBv3DlhjwAONh3sZmrBHChVuF9VJBYo1RO81R6QKvTn8VtXtmHcgQNx9RtypcCC4YDcp3G82o0KbApWxy-vpe3uhnApuDlOqXwZydhZUHsiUfI4zxlwmjOZiEYuzTc4yroDEI8jXwLjJk72CxAnMdtBFX1nt-cwUKW4RnXFmg-jiHwjSmLv-GzPkvYbi36kQ36kKs5WSIGbkBmGKdRai51k-WO_vOuJXU0SIEvptSWEg9Z6UjgJY4Ne3sX-Z62c-puzkgk_LrBIwhst69eskTob78MajMolkdpzP311thput/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NF9rs6AR8UrpuJUIg_a70dK62p2m0kOkwOzcT3hggxR5UwVf2cqY9d5keTU1XQlP3a-TSWFOioV77zDwkX1JQeczTD-8UcJKsdejmuu9Gmq7vJbN-VzZZDJpceqz3nFhQzg1SVBifZYMQvBhWgAhit0RpDQcS97ar9fK9bMQLSudoh6M6DMiuLv03ckAyzJR1eXQH4ed2sGIZYnjlW_w_SeNcuewI_Wzvkv4-0CBbL-i-Y-77vQwxl2D_w6TsvdNcmKRu6syafae4P0LpJpoBKpgItnKFWnQKT5RuF-1S88zNm6SX7TRq2BNvzK6PxSq/hls/index.m3u8
 #EXTINF:-1 tvg-id="90Lar.tr" tvg-name="90 LAR (1)" tvg-logo="" group-title="📡 Diğer",90 LAR (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AN8wGA6PweIFV6NNK8aS7u4Lc7N4VXmJJrg2Pl30Rr0Ywq3Vl_s66uye6eXH2tC_nMtN3giH3qdjr4DISsarQLA5AhuAPSGyplj8NqiJiI4aYaT8IZGyObgcBjN9IM8fDbO-mZH3_x73xUFmlPW6_4NXtb_jjGzC_ypmPQA90plDlUwZ2AQZFuQMmMqO5OV_an--Jw8QY8CYHQughyxzObDphn3vDjZfj6PIElZKboQvgNVypXDcKTvn4Eevm3fHn70wh8o6jL4_KWeQa2yvUFll4x0nTkKU7Y-X_T57v8eg-VoyNtudMf7MXq2sIO8o/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pNtBzCxQBPC3t8Chl3pe4Cm9KhlWXvM9DKzIenhjOxIVVMPRRCUCH-X_qhOkSjSVH3jBjj7bfs5Get8I9za7AiF6iXziAa-pOsHO_3KL-u3MFbJ9wUuvax2uKK3_m8naallk2V_SyCzguqF4EFIch0kSAZ6_hxPiYS0mePn9inqJ8uhRpbJgj8ygW8d-Ho0A6uG9z1thb8V5nJkZusOmIc1h_8EBXmv5VB6RJne7LwlKiGjwLjJUSi2uFWcOrNAxk4p_5Z3OwkfR-w24fQl1uhSnlJawBIujC4GtBoOlA486SjTpNrmQoOFFz__hwuX6/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA (6)" tvg-logo="" group-title="📡 Diğer",A PARA (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BVRlZVkmORCNHeWpEupCwEIeRZZw5bTwkKIc-VaRyw_OF4aLSCb3k1aA22UN4E2d2t--sOnp8peZ82-ekUbMOdNfGAAUQKOO8riiKpbjEBR0iCnjv8RIgkV6Gye7HBOfoSuM6IiYYyXPMIot_Q1r6mdBfRyt-3N-6KNvP4CjkHHgHY538xIZ75AdcAtqvKKoQSi62k64EFo0di3oXF1zD8pFnt6Q62WI8Xk9oEi3I4TXay2gb2Mgch48Xaf0Qslyny4walFvj3t_mh6m4_rGNIeDg2D8Wdvlqyakxa9ZGim-4PjuxBKfq0UBRjyS3p53/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BXoYxuHfCCJb-3_b0ZcFVOUOn4iUmQG2Gm78ZdP_y7XuB0orvCbTSMjegK4_1o7JuRnixVLTKzSzwOYtUtm5sOGgVjemhMP_SOA1BRsNW0NFvVZLnc7u-px525oaGT4W3-x-uZ7C76cRMMlf-rBBuDNFQzvAXtp8dJVBWdcmTX1PPadMIK8mdLiAa_npVzvRg4kDAlRni7GA8kYuulDEgnDOYMGd8wnTb9LuSgLeIcmybzO2nVoW2_IkZN2f6Lacdwkk6aQDwvrJpV4CXbvoBzPGZenMuht0QkId3rABsXMorWmDcJf2K5sg4rQt5ttv/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA (7)" tvg-logo="" group-title="📡 Diğer",A PARA (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hrel0xc1JG6ZOiPJ9zO-JeBUq0tFsr-G8OQAxqtZ_Cts-FOYVg-46aCU-pMrSqpsxPYj-_QE5RRIupHWG33kOzvjyUWRgiaUsjS3xLQpNnASkXHN_4-UoOvJ0H-6LLcpd9i3qayok_tvo0Ordp52wiPuPr8uWrwKd3GFKzypcIyBkvEo-gD0ac0a7kgcyM9ptPFHDmhkDoRzu456PMgLOHIohiyEiYFAZcGlv7PBA1KNrT1o0LldAi-NIHascsCLWocmrqm1UvV0AxAxCulrPZPeIkTCEVMgEdwC1f4-0pvhhKcOY49ICU_3VzfE9h7P/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nnOi0WMnhfdykNOpI5Tkt9X9OTlTe51Ehmtav64tf1etPRBgvWLwPheog2uZ4i6utYjnMtOUICbpzuKDVn4bGED6SJH6PiXq6UoUXA64qyHL9bL7FEg1jClY0f1eUn3gwVtcewASpJYXlm6WbSZqOvRfFdDyEppc0-8V_ibRT3L1MEY2X1X-y8P0OIwvbYQkC2LVH_nbOsqeqsWHXCCwWDlZIlwLY_4g2b16BX14OqCEF2CViatKhFT055UOzu4Y_vSpbm2ELrP12z2m5KZ47ypPhnwWabNm0nIy11TQH1q6oYhN5403D4VJRNolsIZ-/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA RAW (1)" tvg-logo="" group-title="📡 Diğer",A PARA RAW (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TFIak3MdDFvM6F5lwPnoYU-dlggyJgjbDWXKYxndP0MZ58vIzA9wSRb6y_VWBQFaxq3Q4D30DLCxMnWkIqTAw_6rB7aeQfFea0aVim1CZL7Y18YyGSD8qaVhozHwgMF2tS0yxHO1TFQ9-Fm6dyY_g147c-9fmnGRf1nAO8t1r6AJnKJasHv6LGMn3W4k2oobZwQB7cn_qYk1SOwTcz4rHzEQsQTMxlKLQsB92IbTS4DLRHOO9cDPONlE3nQh9_cUrCj9WuaUFCj6JmbJ1Jn6VcrRpp5ug2wEnF35DJwVZUIRpWYSNq14t_sftosArNTR/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UtUtXm71y365dRhgf22LLCoruGWjH3zEehAVbQ6BThM9a2b7_o_XsxQT8lnrt3yKBcQgQAUotVANwaI9wEfW6TLQgyxWyYyYEThAT5EtgudHmGBoWd7NWkawRGMMf83Oi79-jQVYRqAREY-QG_jd-GoCSDG1g0Tn-NAaPonXURkw2yOxOSDS7OwGAz7xpnwDnuNH9JeiiDkykgEJqRv7vzF-NNKFH_M6pfOCZIXG4TAwz_jAnHN0VwG5K1HaVUpHCe4UEGWRflGtoi1TJ27e8L0HOB4rpmzXFXZH3Gi2eTiMhPdfwcDGmY_9Npt5EZyT/hls/index.m3u8
 #EXTINF:-1 tvg-id="AdaTv.tr" tvg-name="ADA TV (1)" tvg-logo="" group-title="📡 Diğer",ADA TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PBMl_Dn81L_vJ5brK2OJvRol6ANAH71jeQRF74FCZN_C9MHDdjAOJG5TgwQdD7aAf_UQJXEDnbDf9tCJtw2CUvH3aOfFy4lgZvhOwHG-36asVU1WSbkSHKgH7JxnxuItIc4RgRX8cSf3ESolOfeehCjHEqmShs02jBYI7MCRnWsZQ3FVPqvULqwcsulI6JKHoHsI528hKTH7fDSYfYECINuEeUz6RFT3G22yWroVsJmmamu9cz-TB64km50DjB9YgWRsXiIG947SahHNKc61oiN_auolqOkywQ8HmspJmTlDXBgsI39hXIGsHLHGU2IN/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/evP7UvsMpbCZnsm3XniuXqqn6MJt4Bw4NQUaaEFHV7s3ahpwTjEM3RIemHTaF5U42ThBiGSxAyvO1IypIzBoNhEhEIG45zjSBGr2TFLTmvzvcjK7UGGKzGyGjZx7Pg2PWDNx__OhG2tjiLXio02jkvhSxQPSrE8yFTJNCvPV4AEq3ITRxN_K85v3qfuzqI8g1gjZUZTf2Vn8_9ydJ5F5IK6LZZNCgh4UJmqfbrE-EUmggWg3-5KOSpfFyMgU9Wln4ZMDMxDaIvQ4WWvleA2ofwQPWqGlqRzfbx1Uhj3IeDlCZTegru5xzFYizCo-jGMl/hls/index.m3u8
 #EXTINF:-1 tvg-id="AdiyamanMercanTv.tr" tvg-name="ADIYAMAN MERCAN TV (1)" tvg-logo="" group-title="📡 Diğer",ADIYAMAN MERCAN TV (1)
-http://109.205.187.150:8008/sunshine/8mn_UaHut2ziISo3TMvWZGSqavaElGfwj9H-X5Sc58V7NeMqTkuvsT9kCeEzV4Lj9W0dLU_E483rRCG-0GMBm-W6hTsDs34u2rEvf_m3r1Wa-9klzzlOTUdXbay5fvSprOZWRDEJ_FqmSexjbnYUlB4CPlX61_v_0xKoZ4hvew0P4nBLQr0B36ovndLCJC6zE5cSqtz_8oE17q1W9nxKHeHQcZ1m7digmeLcjg1bSkFiuWBFBy4vLIzd3eFINrF5-gUOty-K08D3BNKJeQ0jAN8xq62QqNoe6KN5mFuQ43O0mRte32dndWBmvYtq5Xwe/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/rTYcfakvCbbEr9lXtT7IqeyIugVkCiLWRaFD9NSkY9AzyjF6zsSkYRMz-2WRHaxwKb0Y82AGxO7jL2BflgPAlmIwTGBo9WgPs6jp5o1Z79kYcfzeC3w1wt49IcFTAmy0-gAM8eBXtQjUmU9wA0SO2RKyM_Pdyxf87mL_AXnXGaxL7FsKaeChHAoEWlw6j5hzW_TMwsB43GaZ0T22V6zwppEVric4Oj3bfFTMhfYhfEsad_0bRD-h_Ck4IDHhCj4EbZxDiyFPI39C8YUpBX92jtqKqezaeA1qZODp8dQl36BgoQmyKRFGr0j1ag5u9pHq/hls/index.m3u8
 #EXTINF:-1 tvg-id="AfyonTurk.tr" tvg-name="AFYON TURK (7)" tvg-logo="" group-title="📡 Diğer",AFYON TURK (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q2pz99hWOa88DWF8-cQn-d_cBjJWAxYZChyVO7iuNDfV_W_UTWOQo4uAaJ1Ow2HkglviDtto26hnruoO_j51HxXhAgjT-TRh5UUNM_Z1muD0N2kKt28Y_UdqQrcQB3BgoWUsccGFABGaL95YnNle3A5MDnOSu7YUUfxW9EqIcYtB6l-bJh6vhG4jwu5gVTawn4bZzHQcsJBEQy_ACjsTq4kVvisYdEGmDbHmTVUNFLsw3fsPZkAvB3lRColMz9CfCgqdYnCC-vIGVp11FMNLMUqRMoVDe1o6GGgMdLyai7om0980ea7MSVQe1BLRVVSA/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jgM5SAQQ1gvetWEMWqdnlYFtDylWRFNjAg6NbmaGqxb1r11EXgSAx4O05yBFR95Q4w3F1z5EBuvqcqm7O-gDc_JhuljuPGk1-6T3seZr5jTeV_bXWe1IdNEpx0LJY_jw2LhukEQ7ZnsDNctO1KfaEjjUGWJe55-xHIajh27KuGtVQ25d4JavxzpBk5LCwUevf9ntsn-O6p7eSQEntT8buCAy_VJxjOuuL6HQUuvwiqIj22EVh4N3vaXG2fnnCalf-ls6XNqjE-YQOsczPAlR4zVg9DnIUE9fSOWM_rCaHcT7UHY1KDbDCU1ekCfYemrJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="AhmetKaya.tr" tvg-name="AHMET KAYA (1)" tvg-logo="" group-title="📡 Diğer",AHMET KAYA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yAfXNlA0dPi71IL8xD6xkz03chHSSXDiLqLY41ySGbugK7MsowSw0eSaubKIm3TW-KWa3imU3zKOarcFubwmzc0WKXAQRWFmdAyiHP7BwTEYXWfh-u7SSccVzCfYN93bi1D1wiKzwbUyduLNrC0ezC0lMkUZtiA_dXiciFSiGK-PhPpist_eSNkUYR7G4plLy1VsEJ44uJzOB2V1vMUDAJKAMYaImIUDvkCYxCfJHTvT1gmvKY-rEXRhoBnkkemtgXDneIVD3Zc5vTGQhNiHNazI7FRuEtT_w7Pc--xnbUQtUpFH5xFrPgDvcZPZ0_UK/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fs6Zqvaot2zsB67sb_f06sktUapP_FKE34t-fjRePB4fUlQ8YW4hrs3FhiudoxsmnInddVzzCsJ1a-Og3fslw9ulfG9wxSL2UpAhs9cVV_pN0BY-C1hU1jUvNsGPHPjFfjBVt0hAhGtE8M20S8N_BB9R3JJ332pSJODudHtZbqj2eNAW-pExdcF6HwhLU2bQtVngxVzwpcQ0-NEv1vkNoy6_zngE1lu7ywAwLWIm5nVu5QfxOR2FsFbvK7LvyxUyNrS88wVEsZA0BwB3MduZaVAZFHqcNiJpAr5ubkN_sFis7Z6g3e23pbompMUbRsKn/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkilliTavsanMomo.tr" tvg-name="AKILLI TAVSAN MOMO (7)" tvg-logo="" group-title="📡 Diğer",AKILLI TAVSAN MOMO (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0ZKIW-GhkP4rKGGy5WKzQou9YuCLMn5VKEm6STNKUi6UTt_HsU0O-Mz4pkgzN16iSeFshp2H5M0BUOWEjVh7xtyNm2GTOB6Ur41t1Lxqw2h9NPHG4pjK6QjOYlwkONcqOOwdHVsAii9-wkbKknDhxCoZwhXFbAP3UCcTPHubql5po-IpnejVG98ndb-sEgnQJbH70nZecbTP_t1DzfOLqt8AI7_JWAxwD4CtTc8g9ZEdmJmtX4HgmMQbmoto-h_qUp1FP4Pt6UGQMEo3XBPhvnAJaqxWHyDaJLr0YRQjn4_AHyTjqmuMAV_3mUao-EKl/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/orRu0lul1UF5iJ8idn6xjj8ucE6d4cEvZCjY7s0fk3SZkbnqZObf7kT7ijBiCgROrn5y2leaUcVdNpY4MGUSM7IG7IRO9NCJG3DSwXt_1C4-0McqK00QJnKBfIQT-9pYe_h12_L6cHOoNu6D_Twlzk-GtpMgIynJgqbuvDh8bB9W8mxXbPqiqiEoBe9iHKAIKg1EBQwfn00BL1KKABF45pFvYqw8EimrrOJam1ZPr8BUe8JL0O6S8lY6g8sG_nSKplS76oq0S4s_0jmP7EyV8FobjdGKY0w652LyPwCHd2X1mPhf2m5U4ppBycDr7V6N/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (1)" tvg-logo="" group-title="📡 Diğer",AKIT TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6rX8cibLdzyokdQedb_zSYiVIS0iUYU36OuvWkOZWHOLyvfgPO4auzDzdMuvn6qQfox5dGgSiCdofuHqrItSDingu-0NDen8v5B_oGXkZg9Wp3VXNyWLIbfn4XgUYtUPY-bCWLITqYNvDaBldOEvSkYdlDFhU8zo-J9HEZTTvcl0GYJqrdc6Y6X-v9-_3Bc7Aighlz2rnO09Qe7TJHI-co-urvVJ9XlTXw7Dv0XZPmoxNYLqI32icaG9_ym2cU6HLgXn9t_SMasGmLiDdtWki96l9lsShHtUNPmgzSiPJPmbFUrNLXEvPxI45MGApGzP/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4gMKnjtriT73LXgZH0_R5mGMm90gbMohmFEIj2v9uZEleCcZDMlmdYFEFXgb6tL8xly2ug7Yrxhe8SHns-W6bXo8f4TvbssPYIkqC-j6TPfxwamzvIVNHMZwk3KWb1EeD9naSSx9agmr2CAHq7OMdUqPBeuFGvjgwOZbu_ogtCiZqWpQ29jvVHmZd2R-zeIqwa-2AcACJe75POqIXVfNnVIEHrcIPAyfNuza6UuMNMOjKx8bJa_2ZdAesHvnW-TPMVoYYQfavMRc0nbMCuxlYyus188TZRgWN9s-m9I44TvJ_j9stINzdCEoAJ9YOyXo/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (6)" tvg-logo="" group-title="📡 Diğer",AKIT TV (6)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zbO4LHxmOwyJEy5MxONx-BlzJL1bVDqUKEpQqKOxhmn1VImZYDVq2uAeUUdhSjFlh9ZgWdO7qiVE3P9Qpd8UbSn201_S8GVF1WWt1VnlT-QzGJIWxX24NWw-uiCI2KslWNS_NowFoC0ZjtrKvZ_pqpiz8F2o94YUT980kAD_Izg7MS40kWZmF1z-zY3x0trzSEy0Zf0_et23Df88kBXwOgsQ1XULVjyc2vWv59Q30SbIx36FxZlIE0f34poWUrjd-IjBwXdlelPeT5erJ0fHIO6S1F6hmia0tY-DbNRhrET8HBJSRGvOm1y5spDAe3P9/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ah-RaqBfLRa2nORXYAKQ6xOOaGbNXnzoY9l-jdgttqr8Nx1eqZ0nttjT0zRvpzlquUJbYbD3LL6Gys63NR9Dhy_eE9o7VUtBAsmT5kV-5GHI52lO5FnoRgGI7FekL0hR9vcl5v92uNco5seTuX84_CSihlcj2uJXk1Nt7kdXZ4EII65q8j0U-62-cA2ygx4zPmDNcs9KODPeLPX4tieOsPufVXXIWdTr6_hVx1ICncIZt-IajrVYuh1YAMgaXMcMxi8tEailvukB_0R15W_6XXK_hxnOrawqfNrYW6Fd3rkrZm33n-vVHwgonOof2PbR/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (7)" tvg-logo="" group-title="📡 Diğer",AKIT TV (7)
-http://109.205.187.150:8008/sunshine/iVxBsxlMSjoGogZgCV3gOM1gGPecaUE7hAzc-QrFHBAZDeonMQ8pV5-ubT8NkRYhzt1UIZTE30euuwAey7_YpRrxhtEYjD-GWtEe5n38h4Nmc0wwTf1a05tZbishjTEmj0fVTO6kK0yaTMkoZRmnNa7O4NDDAXE6oJi6_ozgSaMYVLcdkHjoX_zAf79Xnhmn3t9TEM9-dX8tBjnLzXW--OC_U_Gz5t72bDii7rgs6Hd8ErBVFSt5BIDA8YXP2Ub7jGiUQlY8bVV8COxna1RWAM6hDcwcbJnSWYas8ZSUIhMY_of7dWHRib602QS8eBgr/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/DGQOcR7gSxaKlo2qBQy5vi8C5Wp8BcGMlFfIRvfZ59dQrUnCHc1-xN0k8lwcLpAaJ46AlSnMaVk0wOkd2xSxHSMLpeNx_ck-JnJezoayhibAUnAGyxjOqOM--Hmauyj1OhHFqSEcgrZtSsea_8iILCrbYr0joaehtL2czX1hCASobYe1xNmeVjidmL4-ATMiCtoCkfgCbd_Dn8m_iNS_UpHIOVjmYp1KGNnwx7v-IHNlOTYGKd4sVzmmL9haVJ1_0iwoXF5mlLwt0HaG0rJEfNChUwxTh13qdtoPRJ-HkiNhYD7asb3WOCWqiP9cSMyw/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkliliTv.tr" tvg-name="AKLILI TV (7)" tvg-logo="" group-title="📡 Diğer",AKLILI TV (7)
-http://109.205.187.150:8008/sunshine/1CDt7WFDbnpCBtw6kTvKjX4bDKJvxEVw9d-Dzst6Ogdpd6wWiG0pFdbuYD2OfQExQy9ALoyn66w_CiHRIqpUgCnjGyiOIYLLMJNHK7waV6VpOYsQdrJ2Ju3u52jk3GAcQq49WsQ1icE3xS57JWEuubg9xuwfQOQoQyr8j5mMUsaxyicrG1eebiwm53kQhrxaFQ_ShbJH5vg6S7BYlgW7ufpMETU-n9ZwQkbQngA7s5XBqfn_mvKNte4DQHfBvXXB_DUnLmluTmAEhkwPFj6AVjMFIjO-ted6_HiLHkeWksRi0DWGBK0FMWSwv0VGfCJ6/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/16IZZAXeVLmmnJpPMj5AaobRinx816Ri8GXa5zuqas3002GwbZsuJxpCL4Eh66gW8MoNJD8HUT_y0G4C3fKcBxB65DNqDwHjJGWhEl4ffDCXQApRwoOCs2smCiTa41j3TTJnpPHeO8Ux4tYTt_JaGZcEzbs7cabLbo3M7yMkCnTJeJbMzl_rmtbyO0A06NnhTYbF3iBsgfG8FEYP9DeO8Pl5hmm92iBSppWhaj--i1zegJN1k1xqkIjVDMXa73sTC_uoenAoKKmbzcU1MlkUVIYCUceRJtsPaI1nciwSKxKMcAncUk7QXPYnIBZH9Kca/hls/index.m3u8
 #EXTINF:-1 tvg-id="AksuTV.tr" tvg-name="AKSU TV (6)" tvg-logo="" group-title="📡 Diğer",AKSU TV (6)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/P8FqUp4Vv3XEkV19NbvgByp9vKqaUFsTcWsBFLhcLCQZ8uRQmD6vZYBB5_zKVW_ZNGZJk8_bO9zwP3OWkVrT8IlEfyY6mdWFNVcM0BWsNWzLhyNNQEyWOncQ7al2EX7FgiwQ9x5os4cq8nh2VODN54T6u6HyTklL69SIQYP79uBsgwX7zi_Gy8PlK7T9RRPy4Od8GGUGh9bjEUiAwJAzX8L6RvjiNoyyvNyzH_xReVLaCmb9sPgYgo4IMn0rgju1c9toYouLVYH55xSydFovihQvZA0Tb0Npc1UgjQRfmBzGeoQOX4sQ073CIyVftEL-/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/l_C_N_iOLN8E6sQRiqcA8rBCx9wbgzux7xugz7WjirD6wRqAcB1XFt8RyDxfrmEQQ9XQObER_WHxoeyhJpyh0XGTmCleJjkhXD2EIm8lvNQESDDwiGbQ2-mLCnjw94NUtoMhwBOcFKPuRuCluUdO0kfEYXcALHX4OqIBfp9L4_phmkcuZqw163RfEHOB9qkvILWQtZX6ySwTLjbvPt3fG3pw74UuhmkoIlmN7fu_XM080ML1nXrDLcT6asXvkYnI-k3mBL2HpykOKIiZ9c8DT8Hp47YNziJopmdjrhegtVR0Xy0IHMOjwF0-aXAE-V9e/hls/index.m3u8
 #EXTINF:-1 tvg-id="AksuTvKMaras.tr" tvg-name="AKSU TV K MARAS (7)" tvg-logo="" group-title="📡 Diğer",AKSU TV K MARAS (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xgwYscHczL8eOLvvYIo-AEt2cPPYlfV3AlH8300dfN7qAGzf0PxhTxj79RqyhtFlK0cjrdTwh2IbnCy3FAgo-iVYYeSVOuXqOX5f74z1Fofad7yKUZ_c2CWCjs9Zkk3Y7dGA1iscwLMctrpC1Vqw1ddn-RvvzyM6uAFa94PhD1kduPRRDUiVkSxFrtq4a1jsg38yE8rgA5hijqVuMRsg2XLeR_TNoK-6eb_lq-PWvEuiUAtRpxetpVshdAM7M6NkqEXdqWgAH3jUhCl0OL9s-u-WLSuQ1pYxfn9Gnk73o7H-KVWRKNQCdWR0t0iLmNmZ/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/aYHy-3BK_Qs7WjgNI_GVlwYe9CYAOhKQ__upq3tvkNwOdz08bNQoOz-glNYKeaMu6U6w63ljbFRe7ic1Gz7RGwJyOw-D1Csuk_pUV6akWJupGW9vEve32HTNMWRK8pvdpI2VnX_GQpF1BBA3LD-YYmaeUlLUSUx8tKaUngGaauQuI34SHm9kAht-CnUhbtCcPGxKunoB4hgPnIPhvDXv-f1hi9_Lxz639ev2Neldy1ZSWSAGdhArK5_CT9OGyzkkuBBqB0IIdXC8l-J7Yzz4u5R-R1V6FMTpJMcoen94jIoyY6D9MLdPDKCy6gA0yADz/hls/index.m3u8
 #EXTINF:-1 tvg-id="Akustik.tr" tvg-name="AKUSTIK (1)" tvg-logo="" group-title="📡 Diğer",AKUSTIK (1)
-http://109.205.187.150:8008/sunshine/1g_Ms5yFqVjsu1i4saxpQF3YovnF7fWiOxeoQmOSmQVjSjnj6fXfa40858jeu5aucO-SE53SQbHpcewP8PNyDhphHf8n-16Sz7VhrFhsVNKaEd9J7SZGdfjM2j2xmf7Ak5RFOoG2MnnnkiqTKdyCZdboc8isYhLr0Z9bReAEz3LFJocag8TJwumfTcaCBDj76UxgqWVWIdGJpPgfH6_L6FAPHL0ZQaRrxLvg_TaNdKh4OnHtjql68iOZqL07IHsx9ZvkjT67o8H2pBFZQTqG8jn1ookuxwSfZ8PIhwRZqFi4xVwOAd3SXl4rc91PRl1h/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/UUCKoSgWNzYYEzgU1Zn7kaffV1OJ4gRN31UcWWOHq6EfZ4CqxZ8D3uAA8NJNO7iXQZji11ovfHQD-wgaJ82d24_vjvWE4I0oad-ydi7DppC1wrWFz3XByX3P_hct7ZtNI1SU7EMHF1KqoOwt7iDsVxq06hyC1___4ojXXgjkBxvKP7sJhsei1sX7n7O5dM-fzgOHDsB9jLwncmLl7W6X_NGpgnBC8GZgACBPi46vSsP2GhkrJnyyfaxsRn6134TsdarwLoaaChdN3Jj-wIucbvNBIOnfwYWKSwr_CccgUWZv0KZM1IH4d2CtxRj5Bddh/hls/index.m3u8
 #EXTINF:-1 tvg-id="AlanyaPostaTV.tr" tvg-name="ALANYA POSTA TV (6)" tvg-logo="" group-title="📡 Diğer",ALANYA POSTA TV (6)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yYJvIjagb7cSrijCyPunEPzR28xz9ByJIPjS6c1_56OTS3o4x2BdbHvQDriQunZA8-htG9eiqb9eAo3BwUAVJXHrYMD4skvqdQkPTiR5G9NfXUdAJGkl8j8wVGrnmCKVsm_fjUKEc5_gBTgTvYWA5RFLxzoTwSn2CBBiwgC5iNU0CGbc45w_KOoIdkks70O6R-XMvJBvm89CUjAR9dxaOP5Q2-4CQg4K7tMoakeobrNGXSEAF-9SeXilISVk6FBYQAvR6LnCQe3Mp2Wteqh5wNrjbE5RJeu2GCJ1T46EHxoZv-O3FShZTdO9r1HXG0tK/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Z2EoYdw2-wsFfiY777oqBojP42vZ6xWRQ6M5Wv-nA5YpqeFJAP-OYWckJ6GNwwnCl9Mc6lnUsUkLNDHo2U9LoUD0GUzIopl1RLgQiH867eM12uoYpMvopmMikgpMACcSVmm4Qb_x3VpsSQ-Mt4krnthonaugdjSN5ggO9goLlcDaugYkkLwRLEMVaZE6H7d_oE48h5yOnyoCE-WZge5r6gl_gxo32nQsJtIeqSw0gqLi3CjjE76fOcqt10dTg1p1iKOLMfCPABNMphPUoVmCaP8loG55_yRV7Mbl8w9J8TAw1SrDHM9VKSgOMlejge57/hls/index.m3u8
 #EXTINF:-1 tvg-id="AltasTvOrdu.tr" tvg-name="ALTAS TV ORDU (7)" tvg-logo="" group-title="📡 Diğer",ALTAS TV ORDU (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iJHetWcUI8oAaHcd5IEO2PgsrHsVsxFbnAUOudvKoK1-Kc2Hm8ibRsgJubbz5witm-bq5ypmhdPMsNjOHlJ2Q593ne8aVp2x5SEAlWIha3SMDP656aFfKASpcPJU7642lP1LHP7HGBaw1tN5JplmdJmriwupSiaapKyB_GgQbmnjp7W3ZH7V-LNtwdZabKoUA6lwV-kKWJGq3ESE1bbJin7r46BBtjeCzWfP2OtKpGRo_8WkcifGwZWBXX6wHZtdHCMocXIMOGHwMNpv-BUoa-43Nf0YaWhks0Wz1OcJwBS9grDXvrK-By_quQ9GnCyR/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oaqMn-w0xMJSP6Km6KB1K-tqxOfwXUzNOPUeAONvg-0bz8oJnjBBhgyks5cSxGivrcS_6RGsNMA0Xx7sfNihcEuot2t3tjts5AylpWYVneRcYCsjKbqDeU75TjIQ9m7eIMJw_97in_EGkk2IHeCBOWzRYnFe0yugZR0NgFdrYHq8YU411YdDX4by8exBnhItjcTq9uv1ySxOcy1FBH5JFny8Sz1_vHnqp6FcsgLCFyQgG1NlpsSwI-ZTJJtDS9rDkFv7V167Sd8xBHBk1ZQGmeB7RilBbVtTZtcaRPFKSHQKsOfNl5oWDjevek-TRDzH/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnadoluDernek.tr" tvg-name="ANADOLU DERNEK (7)" tvg-logo="" group-title="📡 Diğer",ANADOLU DERNEK (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/i-6agjb1gaX0X-k5bj9JMASM6eEX61l7J_G4mShefqsFT6klePa7tJjMPfWDMoWgz0PU0gQBs0pSbi8iDJ4SiuuBHZrnBXVjETsueB3YL9gJzrDhx15DDaOj7ou3dbt6A4DOw-n6uqOOqyBLGHoG8TkJGqVBrFSNQ9pXZzBpt9F0oSwmhxq8P4avUOnY83o5E6RQ9hMNtI6eOH0BrsUkPRqTRX3EnDDMN-HnNxHtmtW_2TAMyn9k-ff_he_3kk1esINsjCht8z4FEZWL6_9-RABMSIvfOEmU_S74t5Bv7olgGEqocCnvM74NcCN8Kdoq/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/my3-VCmDCbHdX_FZ3u67YO01oHoQL2LFFYWk9iLixUGE3EPdcIMXSuJSiENBv8JrneDCwe7GXHpkiyp6ekZiNy_-kU_z11-8gMbkmi4B5Ram80gfH_PICA7S8FW4BLb_7qutD2d0c9bGdhG2QFcrXiWDuPeO4ZsRUjoP1mQziyhq1mP9ekzr5XcfHY380v5OJtwIGxrPPoXK3UrDsR90kwkVKl-_gNVyLv1TZAkz2bUt13v4QWdc6Hp2JvGBOb1n0f-DWA4v7JfUOQHWC92EbdFtbKn2RnocV2z-zwwPBBj-RZ4Upo4jGeVB4UbPgQ-3/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnadoluDernekTV.tr" tvg-name="ANADOLU DERNEK TV (1)" tvg-logo="" group-title="📡 Diğer",ANADOLU DERNEK TV (1)
-http://109.205.187.150:8008/sunshine/w2btYX7ZSR7zb91vppdO8NMBHsfII427K9v2eyxEnW8wY0Oc81AfmphaBmv7bgljCC9I_gJlGv7iBzKfrvEpqHWIlgVpMJzjovlx-A69gaZIQi1PqqtdgBwVpOXEnlPaynKO-OnI5odjyCuvJCmrbQqQFpCl3e5jhO0hpSMMePRFpFEbRofGCqx-ueo4o-EFhuBRDjD1Dr9OREbOXyAoZ9OghIPCxOJ2ynETm3jnpf7dAqOPDI95DctQ6NH8DSPXSYTglxZbBWGRB9h7F8iSmZw5-55zEpBeMjp4PhLOWvFChJpJSXWhxT7SNYxBT6U9/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ECJHpeLdpoEQ0rs_AqHghwyey_OlYojeNsponVxFTJzIdhCk_hw1MoYV0WvImmF5thCByyQF9yZI6ZIICsdDe57vFyXIfgp07zDl4UUwQSPIrax-YgQykOdMBnmGBZhBV-JSJQarq1LZxtJirrITg8DRh0OMwo9K8w322PdkuDgmllaRGB0FMIRkwO01JfUqIOwbiYODuyNFgdXGsZZW5TLnsljKg8Y9VtBPDeTzq5vtf3g4bvfdM-ohxzVaVVC1PUCLv3RTrPA2rinKNVapeXdvDPs1pF2J0Y0jR--6grD80xVqSvQMKzlJBYDmSnpI/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnadoluDernekTV.tr" tvg-name="ANADOLU DERNEK TV (6)" tvg-logo="" group-title="📡 Diğer",ANADOLU DERNEK TV (6)
-http://109.205.187.150:8008/sunshine/tc1zucbylUxmufKg2jKaD9FikA7V3rDD_zrjdnfw4A82mPT1EIgSCa2-AlZsBn6G2Yj9JP45Cf1gUQCBD6zZvJ3mQRqn2iSCdxV45vorEGxTvnSrnLsLUnea4AzySx9mqOTYsuefaFz3SVMjxMHuCgCPeAqrQFlqPEzkK9ZEpvbTXP6qQ9dRujIbF4v25BlCCWHD_XWDEKMJ35WGAEnzSzUU6gGrbHGDMV3EMjrqWQgGJGDGnHe4_rf0oIku_INkHyL_ytjeAhvVyEzz_hnpXlvBrtU3P644nN46I95mBpwNWKxAh_NliL-9FcCLqrBI/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/wQ46Oki7n7YKfe_39IvyVEAADkza_EohZ2whJdOyciV390mjAIW-XyMc597VgX5tL6zdPEIU8dOxCCF6qUgvr4zagMDZkTDG4K4mp1adbIGBOBSOYE9-3EWIaJs2X_FCh4xLXaKu0JXtuUO-Haf4KbJroy47CvdCMfUy3gFXDJ78RfLH0SdOqLlnC0Kedc9_qj4YZiovu2vfBnx1rioPW5icfEd91ntHDP3J8o6PlQEvhPi1MVBDmD8iGUaUDRqYgQGeSnds4t7wfCRZw6HiJCvOz9ltK3_MVEZjNXdW7Rk4FQy0NWh_1Tj65CweJ2-d/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnakkaleTonTv.tr" tvg-name="ANAKKALE TON TV (1)" tvg-logo="" group-title="📡 Diğer",ANAKKALE TON TV (1)
-http://109.205.187.150:8008/sunshine/C4jw9jAPF3laImg_MkUOcx1vFvjFGaRGMMkZ-PgTMQ8aGUafqTfTY1M2ycI4_S2EVZoEX0WkWJq9kQiqMzTudo9KyXil-YpZlwqyt2betqFe91rBZqVcNemjY71-AfozpU6mhiCZPSZ48oJoXarA1B3Cx0CSAdXkQLDYmb8CzR_gpuOurPTT-3eez0lYonELR2_maLpeiqmthRpyuDeCxCpXDoITLEP6FjV_dds8HZe174q0wxc_aa_ItE8jR9sOiFy4KFuB4mUQw_FrEqdcArIjI0zEv5rcFIv_OYWzElsk84oDAgQLtStft2F4uUUS/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/mI8-kReWAdDp-IKIDZN-YRS8dSdrD-P3iLVgNBbuO46Aa4eOrvRi6YsKFJZ0bo9ZTl-oO8ama8t8dZSUH6-SVT27oDQUyBH1AedFLyfjf9ln0EtmFxDEuGtWu0-Sy_gpipX1SmRbkR1HywU9IVAo7KbtvwreyA4pUfwIKBBuT4cMb7MnYSelKCnrrswDbqZIvw3HmJKWvwZhGNB8kTWJpzoRJzdjDzx_wNuo7FQQvyl0LKZy5z4s9XOs_fdrAbbN2K7cpoHHgLgDt2FgsZmXL7qCcqVh-c2bR0Knr5EB7l3mLkOPiQ1JXU9FjceGKL3p/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animation1.tr" tvg-name="ANIMATION 1 HD (1)" tvg-logo="" group-title="📡 Diğer",ANIMATION 1 HD (1)
-http://109.205.187.150:8008/sunshine/1ZUcL0Y6sq-jrJ2pDPQY5eVzC_6PEAtKEVFUUZffUno2hopxCLd3p-XSaPj0kt_hi_YNfeTKNxXeuFrjgttyfhLVydoC0WBy7NJ5m1BHdOexmcR9aoVLHP4cRSN4sCXBeSJSZNBp2XUo6uQogZ6T-y0ivN0MDSzHcphfnsnAAdCrJpzQZiZ-95g6RdmxaHhVDNJclr75V_ZWqz2UYtpr3RamiQRVoiX94TJvZXzQMzHbHsYDahYZkty5FMTw259Cy8ECNOsv5oeYYgl_3k0vC0ehsZFbluMLtL-McYHq2lMq2MqQ979UEFlV_HXTE4_2/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/QX92cctSlbAQ8eladZJotL4Xrc82Q3-JPd66y5lj1bh7lJrd0H2HqihcYiwWxRJ70miEXFqb0lkTw6VJcjueGsPeEeqm20InAgAdTdoqJGJqd9SDrFQhU-GsTDMT_SUbAAt8OdiA2t1KG6GfLvtlUhQtpZq5ong3Z6JWS4nVqvZIYmOSnMQjat8lwihhwcRFczLlLwzMKCecArPIEi0b1pGtp7DDKh37FY1Oyjc4uTQ56xH2EWNjw9b1MWJB5prHnRP_Nir6mIESXnK970aY7e4bHXXpZd6Td1ta2qYHATcuF7zYB7wrlsZMixPq7CvL/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animaux.tr" tvg-name="ANIMAUX (1)" tvg-logo="" group-title="📡 Diğer",ANIMAUX (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3C2sz-9ICj0zEaxCde1YopZ5n1b_7HG04FwR2FfBTOBn7K4SpqTTzwo_Lflg-_ApMUYy3i20Px8SFKbCrSczzlxBsweKT_TunqcAxEsdBtGLSy7nTgrACtn1LoITsVp1R-qVt68SjPD7KCXjMquKmaT9U2mdmfG-fGdyo9xlPBXgixuPLZNuhxECepz3Lu1PXpB04kAMRQvwzlydG10STQL_rNqde2iwBNnoWM9WxMAR7J0MyKHjlyskf5mAn9X4z402oIW7ktrxPBNzWHQa15YEsT5CfNXCwiyrfwHNr4Z3GzXB9GkHe9Z13EjhsOdK/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HCIj4TdzxaudD6_goFWf5-CZemhezb7B0g7cOKByptGY7OhDYOpPiAgurLKatQYYVQeKwWxU4hZUvtVpys1pkYTppcL_HVjv362QwK2KtuVDLjTyIqkdLUk_Bg3UzRa4UwZrYxvbsHmFh9K0CHyj3mpKd_4GdtAll9w1r1L7bID0rt0itpb1CBszn7ykWA8kvl3jfJxzCs64tgQhUF28KBDRI6FhkbPDvZ4dnbYJgAb482RpQqL17W_R-6H0OZWgBzIUE16smPqfdQW4dUAtrzammjwkfpRCAPaN2TAeX9k69FwXD82Pu_PO6TXeB2wC/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnkaraTRkiyemTv.tr" tvg-name="ANKARA T RKIYEM TV (1)" tvg-logo="" group-title="📡 Diğer",ANKARA T RKIYEM TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/65DQhI5PQ_2VhOBDBrxW6vPufcfUWgrQnQz7XzhVSuqSLH5psOj_gyKUo2Se9N-nMehwAnjSiTw4DXsYpGdpsybt2nILU1foAZOxhYRrwSujV1LEBLBPcl2O3CLfFrNdTJcX3bOsw9g_Vuo93tS22FOdYoro_uZkxieDihZnIhNfq2Du33kKAnW_ndoH-5QIVuIjMwxwi15IVwFLMAPXAdDWaUTQkkTrR7wM84PdAjJDCp65ncch2-N4cWg98fsczLiGLE9SVBQzVFcMFGE4KNJ9XmgNoCQbB5J9ksrXd7mAVxGketVTOLLc3V5lvINX/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/SbYImwjnOZGu7VcR3dS86wW2eGkr9m3qNCfNOpZtyhpx13VXxnwRNITq4h0xgQFIh29dZba0kAD0moY3EB6uRjk2Z_yVPQW6w2-aW-5qAxbJir0tlrk-2XL-lRlTYOj2AG8uGpM6m7fg4dSAkO2KGHpI_R97oq5Pg1yDdWSB1WAr8wEikXJlGPZ_zZ3nAxs8eRSmVeDUOSY_Xc50qbPNwicXCFXEsNZFCkxjM3MN2Oux3N5DAJZCi3w-usCW8lE9U8bzDrBjlxOxPRNRQwRX-8_dEDGEgpHQRLW1RzFm6suwp51loXOf015hrvNUJoLW/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnliurfaKanalUrfa.tr" tvg-name="ANLIURFA KANAL URFA (1)" tvg-logo="" group-title="📡 Diğer",ANLIURFA KANAL URFA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mOr_osDQ19zBbDut2L1xhELBWiHFossvmAFyzDkjY6FndrE9jcRoPYsqFAMxM6HnvQ6UELnx12XRvn0pW_zLDFEX4AacvgkZPbWAghqk5rAcAFusqDEXb79GKnrJgy3xty7pPm8wu7Zfpby0ux23DZhGzxPH1f6MBCIUyhV-p-NSdvYNVxyoiODmlq_IFcJTt4F5FxOqvguunYZgpNhbpFgGchB5VBnZ08NYuTtu1bT6Ihkt2_4o3GjQjcx3qlrHaT7QUL1SvB8tVCt_ycpanyZackK9sTMDwC1SL3jS5t1lZNCbfpQccLORE6XcD7zt/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PcUjlGpMHlMjmEdgSbIsidfe0k2BU6DfxCOFEbO521V5prn6f7x0rzsG1aJQ5OgSDRVC6Dup4Ch4ylWkCtp0r0f_dM_KOOTyDrWjk_ZgpHxXgp8XqPxagjjBw5J9aFm0-8qQ7USirdAkxDBn_e0nlDbIF6Qpqn8J--T85FF3Qh4boh3BQotQp40yqGorisDjn8B7tWTNPX0pzJwWcX8dDhuATjF9DlZ_GNbgTJX7GwQlivHQKxQPTogI0HtCLF1aYScXnvj2_TeZBqvbOJeFSNY0hKBsImaBynnFIZeVrdPtlgLaaAwWWxkRVtkAxwF3/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="APARA HD (1)" tvg-logo="" group-title="📡 Diğer",APARA HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pyrNob0EetVEd2-8mEqfZBTFXuzUZEh0sxRfGfgr0k7PTe5lecmd3wpq1RZL9Tx1o94iDotDOPJgZI0Wt7f7EwzDot5EZrjRCJm9MQOe46QAazhA7ufqLH_aGzhhlJt5AyLN8o4XUUUFclXM12mAkthMsxzwsQc3VRYVLn2mlEbYbULk5EGqufNYA8zMo12Ib48KEpfoerA78iDbz7T66fIXhtcR_VTryaLRH7ytbFl4kV_67x95O2eMdchCf1qFLu09cyX1HpROe8-h4iNCWnrPD1BvEW7_bxDyx6YvSjIAYNcswQEpOAloFHlC4Bpk/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/suEynABLAzCdR-2WakuQoMF8VuHmO3lwqyuWYfGDwcy7aagC8HNZGKjlEW0FSqtdy4yw49ec0xf6yQouY22gZ2EkTjfnVyDO6sE72qiM5SNje2qq7O4viylntnQ6T9a68lRcL216rr9cz509EYkS16I3oBexPWU7Mv_fe1AWTmDKxBcIVrgeN6-xgHcD3_Pql5DgqwaxvvfzgsPrGh0Y_lG6AdDkuPz0KW-42Fbhx6h9yyPDVIiX0PNAMDY6kMa5_KdK4VuiLoNE5SH3d4W9Cq-u6Ce09qI4nmGpXsZ3uNOB6aW0v0Px0hLkE-8YiGAQ/hls/index.m3u8
 #EXTINF:-1 tvg-id="Arkadag.tr" tvg-name="ARKADAG (6)" tvg-logo="" group-title="📡 Diğer",ARKADAG (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0sCz0IR2C3Z8dgl479pDbpUUEU3LncufS4CFE3NKHy9ilMnTDjIknmrul9kHV-IQUibBVGLeau8F9wynt7zGRGjRR7kEibJxm79-Rhj-LqTTh9tYNV___3HdrB-qxJjHzDngQswo5BQbOZgt5dft6mcUc153LVyGFVeb52Ycy8MpcrVevb0s4wy3pOwCbnK12ZZtIU7k_fb24qrYrMJOlF9ajgKh65PoiGH5lkgKtenadEBqxsxvvv4uTLgic3k8fXAiSGLBuY4Bzgg9wxK_lWCAYXGspxoH8bkWY09AFHwHk6UUVfEP_sCdMwWbH6Ne/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3DD1DeWFT8GLTud4OMJZEyiue2yRvxOaaqndGUkKOYMB2FequgiKEfDnTGbWl7pJr2xKRiwstaaLte_yibBLkeBSd0KqMk99Bg3mN7j83Mj6JmvboWcHHjMHwDx6BvouyxqGxZ3npET-b4pa9XVWW_R-8UNOS9asb2AOnroBXOceyngs4Y8vzOdAUfqVgP7KjVH16EAZ6hOoiK83mSoCHRhyQDC1nIti9l4KW6ASi7SS2VEIKyFYepADgVkNSl_ydduAOmnZT87-QnKlZhlECOfSu8W_Bu38tf_88VQxeJpLWXQnAVRUQT9nrc6HRFgI/hls/index.m3u8
 #EXTINF:-1 tvg-id="ArtiTv.tr" tvg-name="ARTI TV (7)" tvg-logo="" group-title="📡 Diğer",ARTI TV (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/r42UHS4SwzRcJWEWnpjl1YVkm8LgmwO0FPmDYXXBLiYKdPcR2ckNhOzocbrwZiLvIdKe9EqdYIm8hWFICXU9BCZVoDpNLgLaim4bYUM5AM_YEPKnr5tvmL4i3ffJ8d2We-2gPFU2TGwPlUAfm9HxAqmXfpsRdHVmqOWRl2OQedhu1BrnkCaKMiVz9xPKh4GTZBoeYUVestfLrdLaByAYs6gGUG5jopFEkTccPz9wPSWJvFm2hO8BCUBdkktqSeFFKxwKD0sB2r8to45P0Ox2vrxhasW7dv5MmA7eDAzicHeAKoMs8C_xqOEdG8REVaR7/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KcquYgAwq5duZGbg8PHaQ-knSnRbWMbGAZyk37f6GyjOs562UibBZjT_GV1KwhXG1Gayoc7ybZjN6RFAUaQNlAR4KRMMS8Om9LTdCkgSAKogMu2xPuV0m4cQgv9cGdRLJyI-W557h-zKaHs3nNipnVoFMOfV_eSmnUBYGIKDjHypYVOWZRRZJXTkd-Ub1X8UU46SiLbylPlijKcqzv2gp3-UXgdGITtc54DYBf-85nfG7y8UVDd151Qe2EeZ6w2-VIBPgqwsHR7cjKJ0CH9KkYnUwzRmeXKX2p1nZ7G8-XUQc6nGjXzyZp2EWaZROpq-/hls/index.m3u8
 #EXTINF:-1 tvg-id="Automoto.tr" tvg-name="AUTOMOTO (FR) (7)" tvg-logo="" group-title="📡 Diğer",AUTOMOTO (FR) (7)
-http://109.205.187.150:8008/sunshine/tw6E1plJmIq8z4UIs5Uoc16i0dMESnluuW02RmeFtJfM_iaUDhNjROjE1viigxeUl5pZqvf-O8RFwRPkidjPufjdGuM1f_LBASjgB7Ze9sdrnUOz8n9lCtTq7Z5ZCOrf9rTevd7n6oOtj8pgT-6Tpx04JoPwVgWlZ3W_h-_kCi_LBsSv1S_d9vp9UbV9hr5EP76Ob7fuG0ZbhGll60zXBeFwGTWqZS698SLJOVJ3TjT4I4RA01Sk-7Db9J5S1a2hcvcTIw_8FN3vDiXRjyq4UgfUO_Lor68u8YBE142vMvWVZNqy8OfgeQH31tZVMUCI/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/vpOCqIjEJdqMk3Wxjzh2UncaXn_jfBMKFasrD5YJqwRtTa71VH664Xm3hpCcj401OoCjsZuuMejLv7kbjheZP9KpCDJQ_OkysiOIgzSAXvau1JgQHwmI0x5YLaC0sW14dcdrAZrFf_A5ruXvsE_4cmJzRu1PT1VIY9M2jQpj9Z1y5paHryhYAhfDdVk-Ym1sGkxLKaKPM37EBFyY4ypXvcPaVzwTb6ag-puyxpF-Zc3jbfZYMo6cO8NJzY3SToaVYhtq6vaFNGOj9beo5O5mJJG-fFEID59xJFOQWfMLabYwnHBEmwUuF5xYZmQZLY44/hls/index.m3u8
 #EXTINF:-1 tvg-id="BarbieAnimation2.tr" tvg-name="BARBIE ANIMATION 2 HD (1)" tvg-logo="" group-title="📡 Diğer",BARBIE ANIMATION 2 HD (1)
-http://109.205.187.150:8008/sunshine/SksfmPjPtvQJO2vqz10tzOGFciJaLaDStAo-uX8x-g6beOl2A2xUGOdiSy6jkVz5u4zOJIQsiZqI-e7nD31twpB5djHEVtD2harbwjiM0LF-d8FUtv6rnJZK2vv27JNMVQRrf2ReBEntizw8uQrln0eiWRIXxavDjhfPH8B6tZnQMHPcpzrpXuQRSRso-1q9gFjxf-3xzWw8PfQrZtRkR9TPvkv20gi_Ja-Kvsfrxc5EtahEZkvQTQ_SMfmG9cbyjYeTq_k2fIUnDiUDm8WoY1kBw47sMrViV8odBTttfOWW2kq1JcAtpEVeYBFrDKAB/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/aV8f4ZfAGkSoI6xc32Xg99NQa-amZn40oZY8_Ywf_yPKOPdHNzzCIRphLNsMKQKnetb_LbVWNN1HghnK5c3nksGztYq9zS8kW_PrvY8gBhQzBeuu9V6oKm3J4IuI22uzYa6XUp1suMFpTF9ZFD8pF3t5RsLJpQJ1eeenAnIxDZ5hhq7kbPNpKtNKhSyM7mWDsp8bmPdMc6p0Nq8vnBk0gZ2jA523AMYJKbrBa29tYJuCr7Ernxz2jhAIh5V8upF9msvZ_Iixt8bGYn7FxT68Oa9OM7-GnAYy0Jf135wb6OmIjBY_s7bjoUXg_MF6nd56/hls/index.m3u8
 #EXTINF:-1 tvg-id="BarisManco.tr" tvg-name="BARIS MANCO (1)" tvg-logo="" group-title="📡 Diğer",BARIS MANCO (1)
-http://109.205.187.150:8008/sunshine/bIwEPWvGhtiQnfZeLXcyJYOboETsY-hLHbwHZ77DMiBuG_pZi4_gP0aZkZ5ZjrpmH6vAMIF9XKfzj1OzWP9B1l0aLbZ5ZECzBTrDWMkKJQGgOBbYFncpDK4iT8sXylaq_XDt-SP_qCyXPwH4asH1Khx1mbvtzzVAerylpAvVZQEOXSkG5HQtigdvv2UFBVmKoMfUI480WnwZTjcYc4CgS-cUooP7wMAhodLNSkOElxc2UvPg75vD6GIug4HRZAQ6PVK8wTBjprUGQJ77lvOouxC8CY9LjEWhYAKmgUJTO2CFMub2Q4qXdtBiHKb5GVWI/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/85N1DQSi5FSAsNpUXuj7TpDbHeUyfpD_jaClzQWnGk7zm47SUbaa6OzgwjWtZlml2LvRhBYHu5BNub8-4KGO4NNou2j7BSbLobVPFoROP6-exHrw6Iv3Lzh4umX1Khm6y3GQK7vmJfX-0HxACGiYd0KB98PY44v8jefRTjgqVHSPt8vI9ax6wFDNuF8CwPfyF47N7TOfdviCU5LlzzlofnwL9EEv10_11kD-OBPu0wqeqLjLHSi93O9yQvcvUOi4mKzmSwAg5n97-onU7laxdVzMiwaClg3fkSEFcMz3oavg7mYF7FaoDcE_439_fPrv/hls/index.m3u8
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 1 FEED (720P) (1)" tvg-logo="" group-title="📡 Diğer",BEIN 1 FEED (720P) (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/139OqI5KVN-iMHLdvTAO9LHWecxc1rj7lo0aqaVbNhrJyOewxJki0cZBfUT4_cP3wPLCZ46RHc2nV0r1eKSACdJ59vZcmjqn6ysZt1NLU3akg6chjLOHQDB8doRS-9tP8m90KE7n2gB2NrvTdE63O23Jwo0TA0SJj1N3mBQ0bm_bcbcs9BhD4nNVB6UHBP1AMFhWqZzDYvfIgwlBRkQRAbUnLn4v-9frMT4AxOkIIPsjr70p4S9E9rp-EGh2MJhtxpKjK0uuB0wvCgNAouZWncSeACxinTWZe3KeSZLVjXC7w5mfut3M5_6hNcY2sjNf/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/InH83ppaWWN_HyLswk3wocqjWsfxk2QMAGp8HjdKILk8HcPl0CBY5dx__X60PVpG-4uid4BeMIvs-yQXifKyEOE0YRSyjD_8uFcBQZn0-x1nB5Xo3GmovCKW8uZPAFej47GkvtB3r6nwyZMJm4fdu_30ru0KMHa-TglFkkDuyJUjwFSE0iD1uqJvbpN0wTfep9RMQeMH6OwgT8DDSSWvyxoMZsutS4wAVrBaC8-Pk5x0Y0oORToeON3eGDDrCyZ6pQKwZv2Glgba_0Sq1Yyudaqskp9iZ_qhnPC2JDgBVOFZXiZLf7YtD-JRVCHu2JGG/hls/index.m3u8
 #EXTINF:-1 tvg-id="Bein1.tr" tvg-name="BEIN 1 SD (360P) (1)" tvg-logo="" group-title="📡 Diğer",BEIN 1 SD (360P) (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dCduHvLAFUAyQPkQtWcdupAkbN8FhWIL4hhSQlaB0kpA1z5TMOD7qsYswXL47-cI4R3czH-XRgmwgIW7kOMpzhtYC8Cb-3B3SyM-8foOb8nIPLdzLMRLgHfxUf25jOREfJsntHdb62rhGvPj6-nVMCQIAoi0xITs7hmqO5s7aMplOwZS-ImSyepOmy4sMOvIuOmcZlSsoTKfhDD0fWN5DMyD7DCK6YzOrnrP7BlZRSD4ZkERnAKC6gh9Z9DCvJHgcuBQd1EH2NE4GtF-bapBkayyA5CnMxUGBgG0C9vOGsfGSQMzoX9_nSyp57zQluv2/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/b_Jsva0J9QBs6c12aHHQLXZiAnkMf31-X_v09D2RnW18NJN6Od8myuuqmJbsfy1WETqQVNAFriiRvgWHVODwwgwx-ajJwHM9JUpzEubc5Z8muXYMBuzKzvvi_bN0ibnmxeYzpF-xSPdHmLlRvp8SUNj73q-SqtKSvG1FzTI3qU_dGFcfChIVQVUqEP05N7aU9uujAQkn93YUX8hX0O3w-3dEAY4UrH8_xmcfoeFFL9jIqywx4f7cVu0Sidn0TbQ-LbTWnWIp2uYZYSwreX4NbJhLiitYG2atiAQa9dNmaKrOmumjqwUZaFTXAV7-55My/hls/index.m3u8
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 1 SD (480P) (1)" tvg-logo="" group-title="📡 Diğer",BEIN 1 SD (480P) (1)
-http://109.205.187.150:8008/sunshine/Wai3mHDDCK2T6CVxR_wE1hs_AVuxoTTq73m0bXxeCbBRuUzJ5arXFNH1U0n5YGqOVjEMTqC2LueD-ubZ24ZAvQ6lBRo-IJbf4dZ2yzkw7tFtgaM9iIYq3DmtARz_S9sLL4xWeiWVab0LeLv1wQgTJ2Lj7z3GwueHiMtVcSlV8OZ4c9VopOmz8k2SrjxK0IJx0tmSEZl7M-_ztolrQOf0k8BQzjHJgyOOKjoTcWy2KW--N6urxqU5T3ZLFK4e3fTmgGCbidXZ71eCqZOCuG4hq1JYfN1IMJ46ZgIIeKomiSQcd_D-wDvByt1-mBchBr5j/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/vY_REkn76pfNKhxLqOjPIWADvOlaMAvHtnX7dHShRI86kNUJQkYISHL0Rj4whV5GAnO-a99lAOMr79GfWSHElUJrVxHOPA99U4RU1Vm0AsxfgQVXBtxTSCC8B8zrJyu4opxi-F-6A0V6iZ46LptlWR_yO5UfIRzrj0OXWXaTsFz8TE50V1voTq5AkTRW1CFFeIr5_0QFS7KqwlDPgcVuPJVWkph-RqwK5mKFG_yg21GQAPbLukgPTP96DHI7X1oqxSVBYMNLTCwGC4H24qY5cKOer_4eaGuEZeneVCeAl1HK-7V1jyHcAJ89KyPevuII/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice1.tr" tvg-name="BEIN BOX OFFICE 1 (7)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 1 (7)
-http://109.205.187.150:8008/sunshine/Qb6BCYLMi7XsH3F39tXvdVL17hE4JD8VK3lU0SCH8YPjdwuS8B1mMKtbHq973bBAHOJCnsvHh6IfDpGsJmEpmEMC-cy6QC8N2LmoBwKA3Lc_eRv6ftRbCAnC2efrKlI__Lx-H59_Vp5OjcboxZn2q4_yceNG7ZKMTSRbt-xyZCHq098RMbRSic7f9crcThNwzg6UTVvk_DMaPYcWwkQPDJmid2gD1P5LpVqCXIouIkCpa6mgP81Z_J4SPluvuKdR8KQoZYir8RtqWGjoL1yVI8feTIgGTl4r1QTcCFLjbEC11i4BaM7V4wUagUJ2zHI0/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/w9KRuzbbn-tnlhW1bwTTCr2tqh7KgN96lssK4ccf4M6l2GvbUlPl92tXkxy9ve7mJLMg3pDdsUOUfOgBbbDwwsxEqTW13fUy6LZZQV1VMrZ4FULkzpFj90IdQ34L0JJUxFw6iCqGvTrps8vae-qtnhDbbWzXNA-w9yZomNQQ8nEEE8VH-TeqtvulW5OTTvXQKO0JyXgaBe_KpQZKzgTwTBM-4MEBRniTt4bIIoVTN4bORPNakzNGWxOynS4vNE164Oo9BYW8B1nwxDmKWGTizrj8JFexjMHqbGvIwR_1ovR2HTFJVvDHZj07skwvjnUc/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice2.tr" tvg-name="BEIN BOX OFFICE 2 (7)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 2 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zOJ0tM1NKb8E9uNtaNdrgQJbptXYvYW_23aaOproF4KJdCX_Gz5dkxMBdOrH2ctUpJUfRQnoFK8MMZenIOmsaGQP6_UI0YD_kENbg67dGbypVnUODfzK4GXTTsvfCZC-i-ipTtK32uEP7-dqpdTNEvwH91QUIlg4LCbR1P0TmtxnAS1e0wJ5H9ukjMLAlcTrda1C4EpZeaakRduD7GAEWqpk5rpC7h_zV1O6w2flzJTg4-mHs2iGRK-b-kbhW5MUVMsBDGgWmfkxs753EJ0lVFU1D5cEe4Vz9T7zDPxKAlxslM8qtWV_93QRPLF_CisH/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CgHFOdPzLFLo5ZUwkvYsy_54hoUXd5G4Vh3aaeZoz9ddbBMS4dGwZQoeYt4wkdfnrPU0ILbbmnk4onG2lSIqUIf2DXjVpy8V_V3vq57O3pvz4NoC2bxpcaoTbb2-kee3i0ux7t7e47Iu11Wvy-jGBQotTM-pEdn-yK480RvP23nTR8Vi4B1Gw1rKmZQ0ZIWCASB1LqoIZWsK42p5_hn3Ms5xbzADrV9D2LiaKmQXBTvGRSGGFq4fnXhPZWbVubapgcNV4fuWr2XZp4VPtijcgwIFDgJOY9ymvyqZt2tHdnEKNp3zB7w6GIzQ8KDv6ka4/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice3.tr" tvg-name="BEIN BOX OFFICE 3 (6)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 3 (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7CXNokbQt8aEOQKmyYofpB9vgkwX7ckq7IaeytEVbTFcrIuq_yDU_9aq28h0qHmw96Co_x3S-S_yH0XoTuOZTGnf72Q7pvWV9ktffrhf5pBQ6SCwww5EQ69IVurBtBPb4wuJuPo1ZAC0VJSU3uD9v96aqvzs8Kw5hvmBp8Pm-k-Y6S8BYSLhZUF-1e2V8vsDtsKvJjVIubFHCPdYsobUQwL7pMy_2-wFZ_zvjdkUFKs6NAnrBLvPqPIMPOeqIq_9bflZaeDBPNYjQalqU0wjmmyMNsCeBEwEnhBweXXGipLUDJTv-re92L270O6dcFwD/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oLml-hbUvJYJTzX6cfsbxAZBZfKBhHHoSKcs07kkAEqOud-2_ONROtqI_CnYdEfGeHkAkWcTDG-r4TVFD81UN9TNZxvk0Kac3n9lMDfSXqAqtldqqgUw_OC_oJa3CZsxg8859Xyu9m0drTrApHVeUX8cbarjuFjXbw8Lw6Mgpm1t1Kh2QoWIwPw8jYHuvOBIBda5Ir47DLnXY021XhzgoduckQ7559lbV_yrKsTGiHNbfnGIDfiNnFcWzZtCBTM3UGmjsgDPDOm4xCOk6IbwFYWlyAIhxI8cOY6sXC8zVHG9PoUmIoESwJAArwydtCfl/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice3.tr" tvg-name="BEIN BOX OFFICE 3 (7)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 3 (7)
-http://109.205.187.150:8008/sunshine/7XCS6Iotk_BcWZVekmNxagWnTylhIxrudUR_ckQsaDDx5fZKK5cw7BstoDm3IVf2nFxjpksomy7kckPMLpgTWnvymJIlnZox-M5fsA-tvQsIa8t623pMkStpjLtZH5VD4-HAhM31F1VXlNdPf7J1gUVRFSJG2eaZbMciyV4fXtXARL-hBZuz-P8O23bjE8WRa8RmaKkP38PDlKvoKJ-4M1xCBlEipeInDbfqLfxl3qSZCA2MUEbTjOZkVuJs-2mCrMA4tTgK2Llgh6t5sMgG-rwpE7Lr8Vz6eRvp3yTP6Te7xvEU9SYWK2T7RXYX4A49/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/nI0w77VCiRGAdCK0D1uoO33yCDgt2ekzMSM5fExzojgARmSaER0g767ZpQIN06rg1t_gvb2yUxwiNaQb16qXva60jNRp1NohDBs_Sg_10l1eUX1jID-bGO9MPeTM0R-Bq1Kf1br3uVXI1fi-KKBIszkDYiEasGWwPFraw6zcX9nS_vRtfKfsV5hDXgO9bjCIBVUVz6wU-q-H7cL3X4R28JPST6emS88c8-JHDUkJH_4i0WSX86U0dR-AwrvBo0JWd7QqnbIvXNIzmiLG7KaBm4AU5QprjK9vewoLI33oR5ybpG95poofWeuacnIIJpXs/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINGurme.tr" tvg-name="BEIN GURME (7)" tvg-logo="" group-title="📡 Diğer",BEIN GURME (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LmJ3xq1rmLON8Nxsp5bYer0x4H1QdpD1wuVkD4GIxKujBf_pQwfB5OMpVnev0bl5r-e4i68LAmVrQKvHDI8MTZBo6yEZXdPSgR_CA_ipX1TZP1muA5Jaw2rhcZNPwQyd2XOng7JnNtAdkV4lPDNLWtWD4QuKcSQtI1Ta0IXTpqlTmJQB39QKDxrFjxvMSxk7D7LyIoEIQzKD4dyvClnCChi5keWJ5yrqyY06fOr9iWtTpNJQ_hw72megmPbCYDPkv_d_sa76XRSbDvOAOwrL_P_T6xtmWNTQYO_v6QF67e-q0wAwVEIrE0FWTttFy7RT/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/aZHEZEThV5UtLlLwsZ0Gn7EOUd8eXtszYRym9AoHaDkYGscNO5RaD5OBe_ZqEIB3xIFVLd7lF6kueDCcuckYL3PBLxgl0NcMQY3rip3OGMucqtu4Nk1XHhfHLqpi3SfvjAPQztqdQn1xEtdyuT4uZz7et6XNGKi39hLanOAnBMCfd0v5XmfmMbwnvgZjKgkwhfD026Us_TbR_anpGBkX5VYu_9O5uD5IVO6xf0JHTpiG-2gdiqFII4v1iWkL1C9IZvRqgoZIQLLaJMmauJLWfwS9qNfVluVfoad2f3qskFFXU2HrEAUsRVJQCI3zTpzn/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINGurme.tr" tvg-name="BEIN GURME HD (1)" tvg-logo="" group-title="📡 Diğer",BEIN GURME HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dWhXtTUU6gNjA84OdHxMVoe_fBXOW3Jp1GjLgXV4ESAx3gmRnJcM8Q-PWs34wH9J26Zs4Vvv-pn5uPK4CE5jybRYnkDPK6iNnYzyqIlPgvAXIRlRCadSOa9TCENIJCj2Kim5UGte5lvreMoZWwFAIBemnzUNnmQkofBJOq0b_EeKJl3fql5CQelQWoJ7-YB5loqQlcQZupXuZuwB0pFcvYXXPLlF_WqnLOdLgiFh6J67O5PKFA3K64A3G3QPcNJwfYa6557Ml1X9HByOpEXg4hvViDTicPdWXZz_HNXnv6fe7ZYOQW4jEgDQ_TP4_cce/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RbcQI_Nz9UeJcPSM51Qq6sdci3GSoLYa2I3qb3WMEofz_CAKnLSMPPxLUHn6pYzwQ_37zo6RE-yULt-RMqvSkCn9w089eanSkALupub1JQmE08CS4RoNwB4RSX2Xy94PnVrIv3v8gj-nPIhcPy9Q1ty_iYL9mnpFizgZg2kOuePUkt_T6kRTwvYC6HVL1ep-o29ijM9kuDR2CsQU1AvTC9o4gjMq7mbia1kLdioBAZZ9WuktRsPxKT5jhz9-L_CUk1ey9OLvwLsXpOSzh-s_UqMdSAmAKwOCPoycjBfEkYv4G6PxfG-O9jjqztpWzaVY/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINIZ.tr" tvg-name="BEIN IZ (6)" tvg-logo="" group-title="📡 Diğer",BEIN IZ (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/FVljKAhn92qHCBD7bIkBWkUKQjQxI9csy3jCVPKRaZFg07ot8wI8RrhfBFyikDpg7JVHZfimzJMcQYtkuPB-jisi8C-xkNz80TTWjliD9N0rZ0UeDk2Mfr36r7KRbx3cDjIQog8STM9VZ3rOY3qEc7fE6P8os_w-hPqL9Y9MqBM8zPl4a-MQQh2lLXucvJbs8AoLVLt1A14WV80pgErMM_pnOwEnU6PGiASFTjozLqWEEAxFtbfU0Pzrz_akFGcEgT31Fb7PTmsfZ7Hou0C3cUxh_MHSeun5MWCtTHk0LVyf5_k5Cu94x_Gxn7FLS138/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iOLEJ1UWxhv6Nu2pDb9zODaOp0X-DbecXpfa9I8yDWFn5en5-Tj9wEiwm8JyXmpWm7HXePfZtsgKl65zmqqs9b8kFNpw3OJVdLoDgXKyPpKeJmXbN2WldySgawgdOmHx4hF157j5CLQSx7rcVIoJco1XvQ3khH3EInlTQJfKxX9SXB64u4T2MEDyuPv2tZLdZ-mFuBih2G9p6kjO_lBskiQjwC3ZToyUhXUHKaRaYduvzikmuNAwGDdmYTMrsR4UDr21xPSrVK5YCz4ET4EjmIe-SbzAz7tJ1QWopkOWy6H59pPt4F-ABoDqzey9Fy1t/hls/index.m3u8
 #EXTINF:-1 tvg-id="BeinIzTv.tr" tvg-name="BEIN IZ TV (7)" tvg-logo="" group-title="📡 Diğer",BEIN IZ TV (7)
-http://109.205.187.150:8008/sunshine/RGZkqeR3KQKIl1ObrSS7jAtr6ixdMuc4fD_USXzkL02ce_9KkpkeeIb1N6yfVfV0K-1Fhf9eAG-KIRbZIg4B-lC927lYRAuJGZqEKax3BCdKib9WulaewbbEqs0Arh6PK98it5I3ZYHPRlFrZmZAjye-XadXDwqqQ8USlL6dqdjRLVKHbuN7Pm7skfdzuJitfia4JUazFNYo-ERE9MPXs1KZdXStgxFpYSwhicTCVuUjg9brS9RHB6eJYYTgf8QYeRynFhQFzLmQ3sDdlqA21C7QLtKaPm-w1Lf1LtlfCsW8V27HFDXIo_w6AazWkLAP/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/FgHV-uv-DvQW3mwEBGCpVXOqCaIgkbH8_-2RRWNHiLRQuF9hXVJAlOwSduPt9McSn3BYlaI63jX1ItKBG6kzVYGHPqWS2JhxFak_dZVq-qybINz8h4545L1hB9qgQHNPvyrz2oKhJBN-HpJO7U-bPvskaWmLYWoYQE3und0656TZLk_ZtZ2OaYLEXUVuZvt6Pjc965FNofrjbWvOXvimmDUs2g2zNc-GO0NdGFAUWJGAf2vJ3JGvdKHefsdWQnSz-fwOh_SRsb6CbDjUEP659oea0h9fht-bS6amNuQwFaHzYxYYY5lrtNYs1O30Tkcc/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: A HABER HD" tvg-name="4K TR: A HABER HD" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1064954896000000000000
 #EXTINF:-1 tvg-id="4K TR: BLOOMBERG HT HD" tvg-name="4K TR: BLOOMBERG HT HD" tvg-logo="" group-title="📡 Haber",4K TR: BLOOMBERG HT HD
@@ -1498,94 +1420,36 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F223866535.m3u8
 #EXTINF:-1 tvg-id="HALK TV HD" tvg-name="HALK TV HD" tvg-logo="" group-title="📡 Haber",HALK TV HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771999100.m3u8
-#EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Haber",TRT Haber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Haber",NTV
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:-1 tvg-id="CNN Turk" tvg-name="CNN Turk" tvg-logo="" group-title="📡 Haber",CNN Turk
-http://85.117.61.84/cnnturk/index.m3u8
-#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Haber",Habertürk TV
-https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Haber",A Haber
-https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
-#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Haber",Haber Global
-https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Haber",Halk TV
-https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Haber",Bloomberg HT
-https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
-#EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Haber",24 TV
-https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Haber",TVNET
-https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
-#EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Haber",TGRT Haber
-https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-id="Flash Haber" tvg-name="Flash Haber" tvg-logo="" group-title="📡 Haber",Flash Haber
-https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Ekoturk" tvg-name="Ekoturk" tvg-logo="" group-title="📡 Haber",Ekoturk
-https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" tvg-logo="" group-title="📡 Haber",TRT World
-https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Haber",TBMM TV
-https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-id="Lider Haber TV" tvg-name="Lider Haber TV" tvg-logo="" group-title="📡 Haber",Lider Haber TV
-http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
-#EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
-#EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Haber",A Para
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
-#EXTINF:-1 tvg-id="Almahriah TV" tvg-name="Almahriah TV" tvg-logo="" group-title="📡 Haber",Almahriah TV
-https://starmenajo.com/hls/almahriah/index.m3u8
-#EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Haber",AS TV
-https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 tvg-id="DHA" tvg-name="DHA" tvg-logo="" group-title="📡 Haber",DHA
-https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:-1 tvg-id="Finans Turk TV" tvg-name="Finans Turk TV" tvg-logo="" group-title="📡 Haber",Finans Turk TV
-https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" tvg-logo="" group-title="📡 Haber",Guneydogu TV
-https://edge2.taksimbilisim.com/gtv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" tvg-logo="" group-title="📡 Haber",Haber61 TV
-https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-#EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" tvg-logo="" group-title="📡 Haber",Life TV
-https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-id="Mekameleen TV" tvg-name="Mekameleen TV" tvg-logo="" group-title="📡 Haber",Mekameleen TV
-https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OlayTurk TV" tvg-name="OlayTurk TV" tvg-logo="" group-title="📡 Haber",OlayTurk TV
-https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Haber",TurkHaber TV
-https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Haber",Tele 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ITJsymDpILdWHHbd1bG62_a7AsX4Vw_20ix8TdBWrMeXY_aHdXWvTr0wN4pyMVXK-_aLQtl86a2Rf7q9R6SZaZ84d2nHgY0Cl8qTbz1fSsLO3tWdDYj6MPxKxs8_NWp0M9I1JD2OjXYkE1PGNPJ9BZZwWcfyw30XZHg5gmoEKkXegNdKZxPStVfkCysh6DjycA6iskb9-457cjocWWoFh5CbPAkSDGOGNfUpDEtE0B1V7aI66b2HGZoigxcems9C/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrAHaber.tr" tvg-name="4K TR: A HABER HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UjOXjr2F5N2jL0zGGqNyWIY5GnaxDTB7jApQusWPz0lYBQH04NzeqUkabJxHCbCy9b9BW6ZrqYo89Yypg8COAPMuDSbAUrBt3Tdo_a2qtk7QQ0pJHOSQ90YAaDEngd_hdFC9yssGAAuXNeBXGAdpWRZ-Tj25HaX04sl8zYtLbjRBrjNf5JQQfY1hzf5E2ZA4ulvuIIXZxF4SrLT9tHNJIcztUjZnp-lZ83mScwc5Z7Il3PYKo2oP4fAppmCR58kARc4JmiVQEAkU5_MvkzHW5KXvx2Yu7KPH70YLrMeK9FVKmtHddm3Bh10K8Q8CK3zd/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/n5bVXI3AULHZsc_f9UKrlA05ggt5H0wxt4iyjiXATweJm6QQJmGhZ8MECiCBcNT6GdPW9NOT3BaVGnZxF5GKm01QoSu1drxHSmSBkpyMG7Ozn9jjIHjtf3iG0S2NaUcSwqYRjRAhOEcxFAXmazKfEJeJejU78yO3_YIh04j7vgfiUH_kyMRoDYznWmvRc2iDoGQNkA4bPqHMleuc9bJeo9m-vElkhVjj2DUkzJLh2rpNMFDkQ70MSUgnBgVSFV8whDkaDooEUmHBTDGqdMUG7NvQl0v1TQ33-lZmGoM6DiNZ82hPnd1pB7TsR3joXubn/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBloombergHt.tr" tvg-name="4K TR: BLOOMBERG HT HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: BLOOMBERG HT HD (1)
-http://109.205.187.150:8008/sunshine/4a7Eh5lCowYsbIteU5N0eom5vLOWJHRYLjGz3T_8zUjvnxnGXvo0nEi-Jv4SQ3zg3ng_xRoc1TCASlneC2ahz2YSEW9eDPlgChhry4Ekx8bhOgwLQ4vClKEvWEVtec6pp-Bhh-UU1T1ftZobs_VcgnqC-z9DcmNDFpEZbyYZ-yWiY-LOVUUdsRMAMIyuM1592CFS8JxklkO-dzsJ8OQ9y3d_2pgdnjx8mKu3m69wvc8SnNfFGPDUJ04dr527zop_h9npBumHgGlrtP43d8_CKmg93ylc_NBf4u6xK1GH0-gNW601G1n2j42Dup9zzT0M/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/2okrVgFoIrzRNcGQBH4mcIyjafMeDeF96lEwftSeypePT1U_KK39A2uP0fS2hoxai-w7ETzQasPswHynBBhgLMM9iif5tHInc7wns6KINjMugiODX18YOiO9Old8GGXQGcaz7jCnxMWYZMe24mT6IP0MLZ6rUZEIBhzePu4yyruRWkvTQlJ1X36NPRlF18rIiaR8vROV6S-EsJeWlYW-DF0SFwvgc0LtgvTIKNGCYu-dfqQmG4TLI_NFLe5EAFfYIVh1D0t111GKztDA4WCYxXmN7uecnp46yiakTcZtq5Xo7rJfRaOnwF-zPUff-1GU/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrCnnTRk.tr" tvg-name="4K TR: CNN T RK HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: CNN T RK HD (1)
-http://109.205.187.150:8008/sunshine/p6at-W1pH03wVhoA2Isbn_SmqD2iWBi4Pj5pksGOKW1Iia2lAhLL3KlQZr2xsxFBEZTucr8BBhRUV19B4UCjg9SPmuhB8Scdxta1-E7Hye0EPp3l5XA8lD_kd35Hz8237XWNGVa6sM5ser2OUokI-fUCcvtPA4W-u7i-YFo1mn2m1Id1kfFSRNI0MEXfCKFvi4yO6xKweHVGa0LuaKoZUpZmif6B5iv2ZflhTTJsciHl1KjvlT9gEYyR-wVhAYUzrvofs7aRuqaH2aOPrlm5irWlQ9dszIXO96Zslqj7kiCmUIXArdxxmDPwkRT3TUXB/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/FM8_LP2GHsEr1XVxIlXt3T6CgDB8vlQ5H54TH2YA9NV1TEvH4oSTpmlL9aA5WnZmgiiO63tzSKyjn6MUIs-yGojD4dEPLdgUXu-t4XP_yLml086wkhoxx3tt4kYyY0PAFeRLKTyhFRYDRcw38VN1aj88l2wcImuq5bBrnGabueAlH0TwmXm10z-VejT5gGJFSXorYJN3RMurPvaklwyGhQOQ80ulYrV6I0ezjvdSVkrUPl9_r466czNJdEOH34UDv8ZV0jRvcTXQMXSGRiBAN-P8hSWmsxcklIWXfykIioOi_9_9gkn7K6qUIid_1wf2/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrHaberGlobal.tr" tvg-name="4K TR: HABER GLOBAL HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: HABER GLOBAL HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rax9x2NFz1FTur2MV8sCLTgHvoTu_qij-u0gY3DyTFyYLVXjcOeVJUAJmLuOeSIvyLhuUpT6Xh5JtulNN7dyMFVmknh2bYJTf5Hy5CvtaCesQWa9BWiYA8gzZUTMzsfOgB9m4JulB1JGNw9vlM17VrewwCHrZ9CkKC9D5nQyDll7rNMYANhq-hN6ot-DS9xfv4WcU4qJd8yyqNcWNxUR_IvoXQ8mJL_6_joawncd-Trr5sXFIyq5Nrj87-kCvtTyeywsc2pP6mHnATSb_qz1-9OC2ddLnLt6Cb7zdPE-Ta-DspwS3C7LDRCezP7mT7xN/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XKd1uF2g5enMSvnVluQFx-SHvImBMUcI5FwJXUo0kfIXijQlTocvChfK8kmJ8L3w2DVrCMdzlTef8Vs7zPfyDSqeAMOy9XcceYEF9Lza0o1YHmfMoVdTHTVCGpUWWd3UcMB4Go-c8ZtPXPCi2WVimXzdbbY0BPMkYXk47D_KwDIEQFW4UHcNLB8ocVPDUpLfZ7hjyiOJ0Um-ykrH5__5SZ08lb3ELB67UIHhlWHECAKAzhuxVxBT1fwEbYHXgz5B1ZvkklViIpbXXdf4Xi4o85h9yhgOHKUKjXUi5btku1P6B9jfarkYo0ZuAPSjtCoZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrHabertRk.tr" tvg-name="4K TR: HABERT RK HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: HABERT RK HD (1)
-http://109.205.187.150:8008/sunshine/rz6_oJ9aGxMlRAgZfdooxodx3w5kg1F3vvLLvJi5Vbum628mYedbGvkp3ZS8bo-KCeqY-3y9Ctcy5Xn_FbPtRw8Ix8bLCidKzccPnp7ByIpf980_8-3ok8q1wvBOUC39eUJrdd--iT0IY-DrYaldSyoPJ-5-qHs0ansz_sY6utljk1udgEs_aHBB33MoKeAZQQiR70GT8H1UqPwq3QI4BQqA9SzlD6L4zoDvQLOdOqoI4wCjyAvnf7Sg6fNsYAAt58BfcDCeWonURiqvHYx69rrkNudMyiJzPjP9F--K7tfa54juCO-USxL8QYkqEv_o/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/p0NcCuATiSvOtPKLt3kA1fnqREzvP6UPE3d5gCGt-belEesa3cV0NcxM7lfCOSLTDv8vDHh3D5rMfJByUrjedSM6HI_SFTS_uPrEU5NP92jjgmZ69MzjWid2JGf8gKTXmQyFaN6mkg-m06iTDMAteX83laJpr1ZgUYPKIfnLT7bhQ5EWq7hb8yAICKiPCIIcbGr280owt0FEqLdRaJhR26Vg_b_RBA0ZY2gN0hiKA2dWNjNLg7EbFKKfYdi_P8VOonp9_qXsdBXb3sm8ujMwkxLhifUq8nUFX9qO7sh2_J1Zt7ban5qF6Ksux2LzWKZe/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNtv.tr" tvg-name="4K TR: NTV HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: NTV HD (1)
-http://109.205.187.150:8008/sunshine/zXkjf4vzcQ8m-S7nmz65kbjrhxswnZLuSgyXMgDac3xsdkmVLBy1NpqgLe5XUAooStbMRrw-Q9McF0DTdMi8bg8qP5jhZcl8Z2KFtrrUOiGLSS53JcG7A_-hc1QGfMEkPgoLcCzDmfNlEosfPyKC3chigyDkLSGOUKYOVZxkUTnr5YLvA83ZPH1EAPfirjIppD0BDa9LOYS9T9yvlw5dJ0l8PFJ-jqkE_LPlp0FB7yPdOdnK0Gw_o17gjRFAtyMusX1C0nw5nbVu_Chd5GKU0YR-pszF-9uGULz7bZT-Co1TaSiWf2TZ3hSX5yKBQL7_/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/qrmJsbDeemMI79RlI1x7H5hCDoixwIZgUV1LN0QMFr4qWuoPJK4FkpSJ8EPKP8M3v87FaCoi6MPxgKpJo1nRLUQV1nFLMRtJKFc8jT378aLho6kKQxP3nanMRGhxW6gowBuR_Ml2-DzjEvEbKBHARTj9_WzipbNgMAq2XbSohpvGpLnnO_2H3B0jZQdcGzeyrboznntqcYopcX4TjU3v841t_dXrggrUAgzkEGYZg73CYH3zluOEKp-K5zAans79H_MuaORH1S8eI2S15TtPqR7gltMYJGBNLdohM0QhIRMGnwFO40ztakv2TopQQ6vu/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTgrtHaber.tr" tvg-name="4K TR: TGRT HABER HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: TGRT HABER HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/L3UUTrP__Wo0nUaz9tNpwL0J89FlQdCn-U3DxfnwYFF5zaKgowiTZIJiyuOo5St3kXvYNqxRUgrgqNUaAtZquxTP1xY8m8w0ZNU4d5hN66oBWlPaeZyg14egLdPMm6Je24FSdIiXh_u0IXjJvE8UZo5Swo9MX5A6piQRJFzhU3OR5Xmq2XzEOfH-YaZ1cUO5LwW9tvJflKLEsx-ibINoVe8zvu3k-tun8j22WlqhflUglkDt95m0FxU7kqg5WyJgKqsQ1uZa0XmJO9meH7Vo3eYa2lP5WSmLiN_45FRx_PN709YyaibnWQZ7u3YaIO-i/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xvGbL5-y6YFyIMDPhj8ui0wzZsb06x-ZX92CgDCfMOZnseq6p2b3Tgsi0cG7yCEnt8j1RO8qWQrnkJqqxtfs77BMxFIlfSIypQg3N-BsBqRbKPqA_fcNUyqWwas7D5ASkKTDnHqB7t0EEgiYzBU5MTyAWa28OO1J588GYqXruzCky96Y0Xle_a5QCqpPcA7a-kKFe2CiW85kTCIKcGO5VffWUysap6e8U28aVvjJG1Mbl1ZwG_rlHMJIQimEeNEKvpidW_WRb-D0xBCBC-Ud7dFARNG2Ol9w-FaQiUHSJuPBdjdrT5hhkFdh77pCOI8W/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtHaber.tr" tvg-name="4K TR: TRT HABER HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: TRT HABER HD (1)
-http://109.205.187.150:8008/sunshine/uRH3gkBZgDPP7-AzY_LubEPMlQbMTA7YyjvNVGv3OjPA1HYWqxp8NAYKDe4PDfxWDgawIwlqYotFM2vwN4ScOGrkdlF162H1I-1xIwPYcxNj88tUGLtu1SyFuNpqgfrDHUp9Ixg5F5fqCO_73DP4Pfb-GwbyXeXMcQIj-ByRwyg7bsvxXliLYSpXY4-vYFmKZsYgjwUE1aIfDnwcmgg3GDtnFxfprfVqJI2pjzRpGJuIQNtl7MdJoWQuKzMi25elckjVSBAR4OnRBUHX6Y57YuK2y621-j4M6BL7z6sUZcFMQDI9sXxbKpp_hbWin4uZ/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/9YOxSA_1Pcc8fzIad7Vbm0U7yqG5uvIxrN9D1Q6petj1W07QUKBlovggiWxp496x_wS5mUX8hVTqunmQRAjHxuKkMvwGUppZlNW6B5IPS5PIPpQW6cqdOEuHQfmXicXkDnQ5ErG4CfnX1PYtdDU2e06bq5QX-1Pc6Z_I-5avl1IKzBbx1IIL-8_m7GelbqX2WX15PlV8Ero4TQh4TJ12UsM4FfLjV4XIVYOm3GQNeC7lX1R3jKEW9w_S409-jWviaOQOV42OGVutmGpLC44XTF9H4miw0NAULvsu10jEI2cfkZv7JoPEv9SRpm-nE3-y/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER (7)" tvg-logo="" group-title="📡 Haber",A HABER (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rP7FsY4xw0hLrw2uB_wpTcT-ki0l7B5JVB9ZQtjrJOVmsUss2WVIeOlyjrbeSpV2CTkUdppy6inDo8iA_sZw1GS1q4PyqKLn_W6JXzaG5yqZ34gvspoYp8Dybianz3zP88GtSCsg-dAi3H0Y1DNADOQ7PYQOWV__bDi958QecRu4xQpy6xcKBE4gEbo4EHkE8IVL0XefoxWu9ukteyM2kFDTMPCkiG0IMwKfdth3YMVXUU2eE6eIBJGDd5mosIDf3kLqI0TWQjOGRKpbOtNOPZNPHPDkhd-M0ud6L1_q-JywRIapVFSFkX_1sOTVHivo/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KRjj1HY4H0f8KKfPJz629i4sfx5HKMyMcz2RB5KlYx-CIuUywCPNVy-Ria5WmuJpXcRPv6N2pKvEyPJJxRW-KKKc0gS05HsdpMSY_VxBrNR_z0uYV4zViyNGr2CrgcbhiopsXNo_1Atp1pfx8FGBOcnywNPRFKSPrn-tdIcD0yVRggKnBEErFxIK9CZRFiAPO3TPdWvzF3gPdRoBoWufvRLzJWGfT-ws76Z2CaQ1E5T0zmmuZuTQnS0rqQaCaIKXuh9XKTsLWjBqpSGTY2tr9uObKA7o_eFbGjHWsBtnkLN-PncJrAQTWAxi176CEBB6/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER HD (1)" tvg-logo="" group-title="📡 Haber",A HABER HD (1)
-http://109.205.187.150:8008/sunshine/cP7Apz7kxwkATEiW-SfTSqtrXvrqOYY9Pz1I7ik6iwBGR1Tj77ngeQzh4xAKeQoIkmQyR6aV6ihKvN3hRS1iQG0GtvjTPOtc7xW2ZaREBf6M6D4yc7iusacfpEGxTIyI0qw98PcRBu4vB071bu1uvFKuITuCWXzrlSnuKXJeqkcP3Jg8DRUXmlwJm6JDY8x3ALIodbeG4RQ6SEVphCVJKggwwZ8wPs4Opqb0CK4koQnhMVM9jU0iEQTq0T8N-t0T_xZAusQnkiVQSmIamtBdbAVVs1iGeAL-u9nFK1DsZzAtBxVpSbU3pPEU1tO6BhXj/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/u9xQFaQ7EzYIX_GBEdS1ODvTcELD8j1b8uFRxgf0MBwJRJTYpV_dTYeXVRaDomg8e6KSU_iXn6hvN_kfr7rKX4J18ZJH6NmX2BsTKZVmAS2gkiKn8S_cBpRkB_dDkMHrlYmtQqQs6xOc9XLZmoIB-Po1puTnuXLenyLhjRM2IX1LESZQHr-veZaa2jYM9IeJcjQ3xbP7SA7xERvGqm23IALbZ18AC71GfAbDuNiIYKeh6Q_xide1YSbzBB7OqsjGgkjnLi7IIhgtxCfIozerzkPXClv11749NOtYW-bKdPZ1GrubTUOurKs7Z8JIKnCr/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER HEVC (1)" tvg-logo="" group-title="📡 Haber",A HABER HEVC (1)
-http://109.205.187.150:8008/sunshine/xCRZXPcLbKlyplbtKKH67MXYCwlb6NcKxfyEjAWmGyG2XDB4jGZkmRWe8jduxBQJNIZZRLr4InlGlUuxY2azVEmLCK8pNmh7lNrQTX4VHX8YVPe_653o3HayL9jartyL1wM_8SG0bAvwjoWeHdM57X3ZPl3hRN0EfxoeT7zKebFIaR-rvJyXhy7ptX5SmoByBYhfpLqXKBZobOSslwCZkE15XNcCR6BOgyDtcozGWPZpxhPqEPfgTWc9WjUx0hsKlkochDVV0tnA3SWdzGf27MOt9fi_mqkpEgw4x4XcY7TJqPudpgXmtcbJoK8easRY/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/vjEa8vDi2FSfuNj-qt5c265zRJlIdb-tEGx3r2uZOSH5DhYUYHmpJ9wk4fKEXN2MkV_mMdcBcvSFPvLLJcAgPP2I_xQ1qAhrkRumLFy5NVihpyuq209FaSBs6CsnqsjmMA5_fEhrSMa6Lbtm15mQ3uZEcDv4-Es5Nr0wZclwOWHqld_E0AMrjP05qNxwwO75ZyuA5lkiGgD8hEVvRw3o5A8-3C6w6It-P_WoB87T6eway8NcYc4PQ5XTkzktFLNtNS7UTJ6LRI6yQz2qsGjuPhJI0t0UNDZEdNGSvew0id1zTGNfqp1XjNAAEuh6jBTJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER RAW (1)" tvg-logo="" group-title="📡 Haber",A HABER RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tEwXwrpMYU5eG3swhLIhUIfkaUGFNFYaFHSOLSEBSb3Hlb4Xig3fE2E3aPd-k7X_alRy3XyVRYqg3qBMxQjne1bLYxQ7VhHn732ZWPdTqy4xiZSzOGXrnezQ4qqTxmT4GdMkdWwzz50pUp9WPMuBsAiSF9BNJ3DotVHs_gG4p6b2T7Nf8vqJKfWl0JVORHb-_Vn1lbU0PB5f7NY8TPfWPWZGBkIKQfl9uxQa83GWk4SYkyHKrRRM3NxA2LFWjQ5-mQ-g9ows5mbs48oOsF7XVJJMQFxn6Up1SQSnZTso-d7L_dPeYI1tYmdvz4uZ75il/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/o8LjO8HjJ_8STgioBO9oLl7fYBYmDsd2C_0is1WV1SEQln7Lr78EsZdwzxt6RhlWEGu-1omXfa-tx_V3HW-3RzT-jvfvb32UcX7y2GCflDDj0bQvW-BtOGM1-n9qe5JugK_aFnZAqAWQ6qMTj0iWxT3os-aTJfCeuHSL8Gi3K45pFfawMatOZQzR8O00cXtCZ69TJpH4ofSdvC-exNq4QgtAfLU9_0U95pVm4dkBSTiDfX6wwB2gGOyn8HEqApqAm2yCZ3bHGg8bvIibBshjwgkqi5M2wVMmFP1LQKCbPH1MUJViBXTkD0BeTPdtcyLI/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS (7)" tvg-logo="" group-title="📡 Haber",A NEWS (7)
-http://109.205.187.150:8008/sunshine/p124H_k7FdeJG7L84orXUK3689XdvENNwCPGofd_Mgybqa4iFcc96q--6aHMziQd2xQKg4KBd6_be2n5LbLp6kiT60I3lUXlh8LJBOuvqR0hwtQfh6-nsQXlXHuRe26E0ZMhvU8eW7voAi-kijtxmW0qQ1QdvzAgwlUxo22CPpxPPho3ntHVOdueTamLKoFnks_LpOyEpXbL0fx3K7P__pD1aFxhaexkA1t5qHRUKwS-ZO3WTNnktEuwqHRrCrKNFmdFKHDUZbJ81yKm4KslLtEF9g1jIbtjw3ATUeKcj04r0fjN8Caf0eforWEwXwbM/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/p1JjeXIgleNJ4XRjVZDKhuXI75vhiT7mEJQZDCx_HKpRO6mLGBa36M3B---CSQveFSY9M5Z4L9zF52_D5mSQxyg1T3V-shc_F7MBqvaJDbNhU6-TWACpDzIc_GnK7IlozFXEhC1mZFxnRaAI6GYqj20bQP2dlZj1jXU87AUwxOX6g3UeRdSAfLJAZdebC6R4-KaXCNTHqOhedN3cbyQovOnA8G4i8LHL7aXEBXeNyIPO1uPg-0hOkh01W7Pa__TBKUkTnGhVde5r16Pz1xO0UmhMU--VlBLIcv0CGZx16OZwZX3gLz_fPC7lnNXyWXZh/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS HD (1)" tvg-logo="" group-title="📡 Haber",A NEWS HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Eg7bblnpGqv4N88IvgAlm9o66lBQk01T7jAx8HvG4-byvvAojF2q3r1730P18YOEho-y4mewQ6iI0TkF93MywqXNfgdHmqkiw8XFYljEi9jk5jDC_0nIqsTgORIE5xhu_OqC-7sQzsSBcZIOMyhNJxHjH-ENXQCKJgdieFtu4zip9UYE9FL7nQR95alZVB4dnWvktATE23lqBAUW9lzT82eK6yqzufDauKxl1HjmejEr_MRo8ZUUF0CzpKsN-HQgwC_DfX5pQyqNX3A4gTvFKUfb79xHZ0l5lySMajuUVvOD663V8r4mEU9hG34bVAQX/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/EDImt72oZU5_CRmXFY_ipxVIAw_X59-ut5-FLb6omhDjQa5LxNg7NAfiEVK67PVBjuZkUxwFr6M-SKNRqyVAilcF4f6vw9uXvtg-XT-mrL6V7lVGyn27qUCj2Fl00Uj2ulCL0X2EGOrZoZHdXbq98KkVmkfkhST4-nZ_64DtYVmmY6Yhh7Qb-6oowPCYXgH0kLKUiIC6Ma_ye5FUaaQDOpHw0JbqMuZ1PbZRWJF2u4MAUjOVBZo98r0cuZQv0hdeTX0RgbhrJGY4FAsfVprVI1yiBG3r9u4XvrfUV0s6OqZ_kvSuSO-YQ6NOCSmJKGqR/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS RAW (1)" tvg-logo="" group-title="📡 Haber",A NEWS RAW (1)
-http://109.205.187.150:8008/sunshine/X4_qpN22FnXHlSx8FpKv0uE_8j239HnSnhwQN4VeffmKGDe0x4TWFUEjkUC7VgJBuzZVSeMNo-Wiz0IwVNMrxMF-NOdBsUqX_bL_wBmBWHZLgCefor5PPK9_D-x4Pw9xdeeQLW2SjnL7MSg_RTvz892TAR5czcww-0FZIx3r_SNkQLb6xa5-nZ6GM5yksNPti-RWeEuoJ8hJtvpZEov_4CLLWjLgZaraHPM6jjKSbaRLcoon67IQidd8eQRB1-tdNa9CU_1R7-zYnJkJteu17qYWoO8kYIYfG4IYXhFroVprHfalS5F86s-P_tWxVTwv/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/DuQcWXvC74-2aG-jVmP9sUqLm5c4SFAp2YjkZ5gGQVHvPBCUBiGIU_bgXIhMaGLl8BaB2EjUxYRTW_AmrRDeERTOEKCrF6GXUzyNDj3vRpBaLPgLnHRf_vVPDEQPnQKAmwZoOLcGpww9te-E2FLj3nb_ix5Pi3amuj_WqcKvTZWukO5M3-8TBw4N7Ivc2CspA00k2QUFJ1nZSoi0CtVC1fqfpahEB2RTgLHGYHkaRV_7TxVTHhU3aNixEGDkn8L29Q7-bR0WO7wlttc4kwaepvBTVQKUnuVbG4JFKk_XhoVyw0gD9sy7E1tzWiVhMoWA/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: DREAM T RK" tvg-name="4K TR: DREAM T RK" tvg-logo="" group-title="📡 Müzik",4K TR: DREAM T RK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4266683025000000000000
 #EXTINF:-1 tvg-id="4K TR: NUMBER1 TURK HD" tvg-name="4K TR: NUMBER1 TURK HD" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TURK HD
@@ -1634,46 +1498,12 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F433581315000000000000
 #EXTINF:-1 tvg-id="VINTAGE MUSIC" tvg-name="VINTAGE MUSIC" tvg-logo="" group-title="📡 Müzik",VINTAGE MUSIC
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3440401226000000000000
-#EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Müzik",Kral Pop TV
-https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web&ce=3
-#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Müzik",Power TV
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Müzik",TRT Müzik
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" tvg-logo="" group-title="📡 Müzik",Dream Turk
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Müzik",Number 1 TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Müzik",Number 1 Türk
-https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8
-#EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" tvg-logo="" group-title="📡 Müzik",Med Muzik
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Müzik",Number 1 Ask
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="" group-title="📡 Müzik",Number 1 Damar
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Müzik",Number 1 Dance
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Power Dance" tvg-name="Power Dance" tvg-logo="" group-title="📡 Müzik",Power Dance
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Power Love" tvg-name="Power Love" tvg-logo="" group-title="📡 Müzik",Power Love
-https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" tvg-logo="" group-title="📡 Müzik",PowerTurk Akustik
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" tvg-logo="" group-title="📡 Müzik",PowerTurk Slow
-https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" tvg-logo="" group-title="📡 Müzik",PowerTurk Taptaze
-https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Müzik",Trace Urban
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Müzik",MTV Live
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_CiiR-ksaGjSqRc8b0-CdhB7F66nRYDnnVuZqlgik8QXCOrhTWAu37zb_ANUdsI0BzDKYNB-e7DxvOOFZl9P2wTpZZXcmBdg1kgxRA-JPwCeRpW13Emhzoj5XWmGutr1XGwLweFde3xcy9Fs3ZXIE3mwwj0BuisvoO7gXALGPvbSn3asH_vih7dQt9LFQx7M96RNHZ93D7Fz0OOt9v-nRrsRrqv2Y6yL-cCzOAbfFJDsgoH3hrAfwkS78W3sWR9S/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDreamTRk.tr" tvg-name="4K TR: DREAM T RK (1)" tvg-logo="" group-title="📡 Müzik",4K TR: DREAM T RK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Cl7D3xRGsvjKkyBkVmyivZmoLH_9UowEGSps9M1w9X5YmQfRUTRyMjBzxoVSRiVjjl7HsuwIe26ryb777ao8J1VBYHtJxc1V_idRkZxZ9j8pawf_5tD8STUumOuf-e5GjwyHNAjHGrKlCGGLnvO1NhRZIEEq2d-p6MHjQ3voyZiJjDu8xnpYWOWE523kdTUR_KD_hUMpbaICWYWMilm0XbdtYUSGktn7UT8vXt4tmQZH8ijB3UK_ovJn97AAWziCI_s9eePoFp2i1blkB41I0GyFWQf28VZP_4euWxIDLMPYAL9fUb0i_w89FuRw7fkJ/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/d3hcqqAWvpipr2yruN-uH-e2W9AKqB6hImvs4OQkfsJlGk9bK7_0uiyB46rzRzTAVPS82QqGE36BEq08SfqPrV6dcfqzeNIJYm8pW9RkEumb8IpIKVmvAWhAYHjGj9DtWAECYcrE62s_4A_9JordRRX11jSjAPr5-Fa-Av8r8nj13QKJhiUkdPD4RXUhDIJXId5HRyz6ESth8gNMsQ-r9UEX4d83GRLqqEJ_1ErXh5FQM_lwS5MTnneYB_fPM890KaGLlLBW0cNow-Lon1gGn2BbB-TvM-bFo_lbHOmDyOol06Wy2RJLgvvgycNT5tir/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Turk.tr" tvg-name="4K TR: NUMBER1 TURK HD (1)" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TURK HD (1)
-http://109.205.187.150:8008/sunshine/PGsrrg3WK6BZOfPsldKfbWfXueS9zqOUrwFZXLxPUFPe2uefIOowp0KJBOk5jUhLEnVKh7CzgYicDNjhFUcGbIAPKP5bESJzlw3w0ndZViGZN29Vkwih0zwjRzOHgem1Q8e2-qKWR8y5OReWYrEITrQrBFNtkjAIkqjsyKEnNpGKDWJ1okyAUD8bIu1oaPbWkIAd_wZy3R4JYa1_2Q_dQd-TESNw1KIxyYrFjMfoR6taGsdv8WKY9ESQBkyWXucp9Iz5jtTe4J6uz-LGQAq0EK2KkxNkNPL9Z9hyoIxcABphkhcVPAZwRu9tio3O5tiY/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/cnf6vtyyr4e_7qboO0sCm7tLBLPCctEaZAc_5LQjV5BzYCxbe1qW8CGg09JIdovwT7F8d8ewlWKLjaDsJFbElPF8U8ZPsTvmTte3hSd2_DSOEXcpLi8ZZwd-u-WvrzrL8wXqfyhOshFVfXlk3MVvpRQN5H5FKmui2bHRO_UpNhmmIeTg_WiYBv7-9pcT5x1MfCz1mad6SxWd-EH13zVXLNRICOYS5hex3XDuOlyiAw-zCBkCdJpD9t2r-K1JFn8jvUBXEjjZ_OdP3ZaWpE-Q_SUzqVjZe8Pi6tjKkT3wjAD0wzuo-lWWkEyxGaMvUx74/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Tv.tr" tvg-name="4K TR: NUMBER1 TV HD (1)" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OWB8zHroLlmuHmHH_xf_w6MBmwgWbm-8FyZNy4YJuEFdJFoCZCGCx1uEsbxvP-i1Qt4L1IHAb0ZoxP0jTwutifN6zdL_mr74l4xuTy7MX0XUO9VRJY8qvCDUnOrfgCCIyfrDh9kUmeKJpi0O51uLUddqYd8BXkYFXmlova3yxG_r9YKywOvu2HhjtioaJNLXty8vy2ENz0yWJy83G9r7fuaEpBr5Bxe2zx3xJSlDPTGR91KFYSiv4rnXfsIH0I9rJpw3pkcb7HYOzexh8g-9uygdsNc5v74zAeDhMtecz1c2dnsC66Im6KL1Z_g3manq/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/93XyinlQeV4minGIrFlUH66BXHz7EVmUY5JqNy934muTKmTIvdCMTG9qgUL3ruS33GoNaXOKfmzZ3pIgpfo7DXmjArW19AvYPr9Yt-zSASgITG-6_lmqDhDp1DwC4p-D7CtokP9R_8jBzoGHh8AUuhp6xns2hSQXbWDUN826yTVnTPx7AZPfg3zoFjWoEV0I86tK4D2qJstdxHVEjV7gevytkEEBmPdatPf3_GDwT-XVF94gMeBaFZem4HrMX05fSpGNCH9GxXEVujOlTHcRGEoD39cyVb9-Feb3u3QRmfMShM2DWzVDTnzbqv9qoesw/hls/index.m3u8
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION" tvg-name="BEIN MOVIES ACTION" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1873478131000000000000
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION 2" tvg-name="BEIN MOVIES ACTION 2" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2
@@ -1711,23 +1541,23 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 #EXTINF:-1 tvg-id="MOVIESMART TURK" tvg-name="MOVIESMART TURK" tvg-logo="" group-title="📡 Sinema",MOVIESMART TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3719397522000000000000
 #EXTINF:-1 tvg-id="beINMoviesAction.tr" tvg-name="BEIN MOVIES ACTION (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XE17d6oIGuA4CUth_HpGY5_S1-8TSVUwxY8wXbamC-Odmt474Q7H4kO4Z-qK4A68_915XHLPXvJNT7Op7PXjcPWmVFlEbpPm20LvpWbqVPsU7GNs9Rca9JZzS3rLoCRxX4QUhC6dK2QCa0CKAWClIJc78aamIlALt3RwNajsfBgJRxKIlXNheSZjJ9fnDfMMGFEJRGAT7VEt3rJl26serjKO6NuQIrRScyogN4Oe8CBvfjbibvwjLCyHzmOWRJDvkSBiSzLWrjnBe0Xn1jlsLboCcPTaJbaFq6yqkQjGBOKtSK9d485oIp_QB4ya1YyI/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3leD_MfxW3ZfNRQgY5UcjDL2XZBCw7G4gwydSEfZOEGn6wjybScLBBJTbIXQr1gGxcv-DYuGZ-y1ERnNeCAetn2bwnN2doRe9jVJDy9ezVRpoxsfeeH_ci-evoQBooo75xuy6Uy4hhPz4c_sHtKMctUm2psynu2bsVEy20kKmcXYGASbJuiKWg5gkmZ54BPLU0HsLeoMD9TBUb4S5jLMR-Jy97uWWJTo7TkJeLyHecsLe7HHsoaH-2lofaMeokumC_fizHEQvtMosCYVBbTia0vkr7727mPcVWpN660B6VRCMFVhnz1137DRtrWU85ZW/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesAction2.tr" tvg-name="BEIN MOVIES ACTION 2 (6)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2 (6)
-http://109.205.187.150:8008/sunshine/vN9BhNA1FcrS3hsg5GQltNaeZTLQsel1I0W2EUUuBH03ZkiwP3oVgH52Rl-hPp0oAgyqih_SniL3YmvV4rloX8viEncY1Da4tXF_xZr3Cy08EiQ3EYXUphlPdNiuvNO9Rj2K1Rzhwe6BbDxf-XvihwuBNgdRWauGGvwBw-7gpE9t6DFMIOovAcsU32Wd-eQVk3gyt1ZdPeW8DIuEw7rHLtwufTeSMXgLdW4sakezRyLfmHUrFivZHkXVaR-8Oe8SNW_wOLiHU8b2jnuVXQ8OUiEiaIlZ7ihx-RqwWFdOhhVnn3HPR6T76n-6NUDg7NGp/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/k12B7PT50-D4VVnZbnNjXWZF4fmrvyhTtxSSgisd2neG8OWFY9eUtkbBVwe8BMHBc4BIOxZsD4nq1QQszHV1YT_mDpPEvJnPeYWioA_gBQ1TagrKmkNBjjQmT0ZcXkgLhRRv39wY7EVo2F9zl39nO4EB-GeZSNKItZpfcdw7Edoume449jYMdGqFueVAVxe9yj7wDKXsxpAekrExK3TKdrG6zdzsk67z9WKBnjoOnsBHeHDqRo9MZY8c0-zUcHBTo2IyEWrEYRO4kR4mMryyEU5G_PgJgl6h6YM2roLtV4RIW38ztQef6CwIyzUzVo-C/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesAction2.tr" tvg-name="BEIN MOVIES ACTION 2 (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5a_qjtkn8RF2M9q9gVp72tZr1e3N2UMRATzB779FSteQhiISEnSfY-k9T-0J9hx_Lu2JASoZKC77t9hq4rMNosJp3ElU_36auD_vCq7g9xhIg8-g_ha0ZewWBm19HwMtcQeq1Gj5HY61I9vz2JG0bgF096fQLOVn9fIHRq2vPhEKqdND2bt8uy2TBC5o5g6URCk52bzsDC3Qo4mp1q4Xxsf5kSYvzAuX1_IKv18sWoyXvW1jfdbqmZjB4KUpNj_0EfdXzfssRBn8riFglubqL4TtBQc2C98XKYWZOLNaUfzwxSqgVQLcD3pEEFGcH9Xx/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/FqBLljo1T8SOqYOr4w1hCW5Iw2kfCDNdh5NLYIIOIfK1nUvEkf_wllMX0HqfRD_racMqrBETVKxBeH9t6W--xxCna-YGYQj58JKDHzAarguYTdAqFerp2h1jgH6TMW2rivZbZJagVkWv2d_YsN2mbUf5bOZGy-vWsOAv4vK4lb50F1V49DF9DzENe0q4wWI7h6ujkFYGGvS9fOQEG4EkRtCDdED1eP82NmPHeyrecaqoB7ILSjaisLhE3A0E4wuwJqT5ION70l6yzN1d8vjnbJ45zQxik2lqfTiTlu0urNEEg4kWJkh7Rv_nxMRLyxJ6/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesFamily.tr" tvg-name="BEIN MOVIES FAMILY (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES FAMILY (7)
-http://109.205.187.150:8008/sunshine/wa42hb3Vz_c3kwqmQnjI5B8oasAkeWiCxMzgm8X45h6Tiqj74Kcql1Ztug1n9QYp946wktI5aWGvK3XuIJZffAR8Wz2_hXfGtMBVRi1UwaOSsf7c5DnYNF8QWtQHhz7rS4yThn9XQom0aS0ExQhwCSYu3vR-aK6ssnc26JSKlRiyhCjY2HMuaAlSeh3i5wh0ySa4lAyCeQW716SmO5FjoCL8jVzJCyzdDqSc5jba7MfXf72hBxM_QqKG64Vhwn-w5LUYHxhbgJm8AIbEmBGYvj6faCVIh5fJQ9Eop7PTJJ2EWzAbVqWV0-lCkq0so9K_/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/DoI8zRfdyZE49UyyU-52Nc-q0fhNqJ4O28NYSrgElla9XZ7XiD2KxeFMDEQsaIsZrbIKP8sxJKQ4QeKGcg3ybUMQbbNdp4z5gOqHEksLBe8GfaknnuOWcq1tBRjwxnsmPBz_At4mgDidHv7SBCg0NqTSWnFon-Ol5kn_a2mqNyIfh7-i5l-3hgT5wW402_gtPa1hxKtV_FZW-PcnxoYZ_Y9utIfy7Casg0cj59d-fPTU3Ap_7I3GM2cGRNRNX04irs_mXxBBbyBXR-fL_q9qAGEa4xzWZFBRsMwByzBwA53xTbARm8xjAxdEL-bfceWz/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesPremiere.tr" tvg-name="BEIN MOVIES PREMIERE (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES PREMIERE (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RqMJahzrYWdorZW3nGJoeJL3UAWUdnrqcwKPXdpW0jVTwz8j2pbnADoFXYB7Tgr07f3Xn0-0K37WNiN048zpWQWop_SmAu_CDn-htstw74PEfYlT6cGkbw2rXepCRTFgjQv6Tt6QbuVIHfTry6NowO-rOTrJW48UbK3cbbpA798DkiwUkWWHc-hg-QoSTkxU1cWshZc1Rq6Fo3psOzPb2xlyEFn3XMwvnnzNRg6Wn_DQJh0Ps4No0OBGNyo52TkqEmC01fxehPKzfpKHrK8doZGPt-iRk-fC5KumqJwzF-bbR25ulhgbQlAN90dqZk4z/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/49SPBA4n0mO8QOjdxIqCP3fLXWpR_HZz7ZdF5AZf9A6GnhtJCSYyYw5dWoh3sL1BhkV7HT-6T8njicFos0aIiLoEuGn6s5sNWl32-DazC9x-yJ8pptlidGsPy7Vzd4qLP-gQifYC16S-PA79S_AmAjA-etDtUyBc3x4G7EOw4u9m2c7YrJruSCwBtMV4HQL1bHY-G-3dPU39H5d57qRHzSLCIUVERWqVdFl6qeQ92Xt6RV7urN5y14NuLCgjqLjrbieBWv5Or5487bTex1o67ZchRayP5fNXz1JU2dnl8_DHrhBNOXpnO_oaTGBjdWGy/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesPremiere2.tr" tvg-name="BEIN MOVIES PREMIERE 2 (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES PREMIERE 2 (7)
-http://109.205.187.150:8008/sunshine/yr5zA8QXJytONIDea6ibT5lP5tPxhW54gzGD3X7fHShPGWhp_ZLKvLLnmksoM4dt9ruFEQS-xyVeLqrZksC6AUJfdj4yMYd9qm0c90oAx34KUJH1sV4ST5DHrlkf8MFBzEdWS_OJmEbGWOU3zo-QIHylZRI2WD0_GE2zKVgaehoQ4mDEmpcqT9FRyTLnJNRFmnHmgKEUbq0UdJCfboZbXBOJP4pyjNq8vOFSTuvCLU-lpkeTM50UMT-vJaIad579skKpJ-MNnvEPuU3-AylwsNJT37NXcpixO3pc6d3ly5OOJ6d42H7Y_Jfv9TXX6oW6/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/qLsl9uqQLfEvXcSR8qKhZS93K4rC1GG6JO6FfZlM8pNW0Z5kUJ5_jyyHODw7msDKIrSpABxtJH-aqsJctRnorkbkikvMJbrwNYhLhX5tDMmFsiZVEt_qodYnjblKX36ySAEysQ2C8dwra_mfeptcscmdrM4LGQws0IdZg3nt3ICglX2NBVkN7vnaoeeqJJFFBQzejZ1W5JuHYhTjoiRIwTdmYxvrFmpGfljqdLnseXOq0DpndHG4VboZJxcaKTDoWbJy1WxZkJFpoJdwbGwTZ6aceQffh6-R64UcIX7JGTxQDWfDLywzBhqIVsMQeNrv/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesStars.tr" tvg-name="BEIN MOVIES STARS (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES STARS (7)
-http://109.205.187.150:8008/sunshine/staw8XGujQmrJs1g3MTMTErhOiG9UB161Qu100EUvCCNCC_Eh3TB3zx_u8iKRQayBrsTTrnYxmxtysD9vkg7GkUVHGqYi_M8C8H9RKeitjrmr42vkfQ_gGB4bFdXoZL-FKmrXLnJ_7H4tYNFBABxMRuzXhm56l3-FnutV8_EAxEEh3dIxRT3O0HSdFFGyhVNelWUJgVrL9NUr2OUqjCQyNyJPyN_636Wad6FMwCsO8r7OsEzpdUn2tNa95AnWn31GGU7gOUDyfLGK3YjII0P1CWGC811xyB9PkjKLS32uXWCkbkkgyWlHBY14SLyZmoq/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/gVPQQS-7CFKiA1RqAbhR1qnusG6czheN36xDsXh0-VDwxwy_PpkUs-ajkf7gn7JiwoeyQc81UdQ1iPKltd37qQ8Cy2Npmk2U4ayZgG39JLmvl0FX9wNRLkaLR251xwibJmGrOjCyKmQfNKj9ZlKws_oaJZdFu0JFBRw1cJ52uE4dtKpC35FeQm-gq9-bPeLgExwICe4taL7L2YbBQ1hFMynR9Ij5EWdCpbxzweWjpzl9LXhsxqU6MKfjiwQC6-pIaAsdI8lIdpxOs0xf-yOcrnqkx8yotqnl-Aal7heZf4sUX47cYfXxRzBURI-36Gfo/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesTurk.tr" tvg-name="BEIN MOVIES TURK (6)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES TURK (6)
-http://109.205.187.150:8008/sunshine/aFBMKu6CDqdvcXC5FhiXJl5UlH9Ybr6qi2qQ9HxTo-QJzCHI-zbiwits_KNnZOzTZUVR9chAK2h0vCki4Xo7kvxKkHYHdjnblMH3C8eOdgVgqzpeDKhwM3TXRSvNswrg62_kn_8GbPaLkJdDmv2e4VY7y2dYibgzcC5XJLejUYv1pEn6HMV8RtFsXQn8TyA0y0PsdAxCFyVR3SAiQWBXyChmKmw-yDr5hl_4w61aeKgVGGZjFtLmBS9mOZZs6XeKLcucLrfvST0UwNoNaHT1h41o--8kwMptjsDFtBPdcuuKhDiQ_O7Yk40LrCrNOa7W/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/KaZOnsHyYp6ylI_ivj-584vxSfO6RgvP480KmeyljHXGaLI1gsDrSenKa8dfbHon0P2J_JRIn4zbqjTXcmh5bfUvo0Ub5QP1qd3Gi5puuwkifyeLSFuNG_Hq1qQRppU0HsxEjURLzZpPJNsYo6r7qJOd44ZwY8_jSqgicI__1merlHT_jBZ_7ZbIKaTq1oWLs9VF4gFg-mkEur5iBrWS8lS4KSTvhJ4SFg9ZNsLiW2MFl2TyeKOfSZIk2CP7_dXhW06brIBBeTUEo9RzccoWkdQHrLm1TrgwgZnL_w_j5GFcHumn2_qzd-JU-_4JJ5ic/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINMoviesTurk.tr" tvg-name="BEIN MOVIES TURK (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES TURK (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/irifrjYt6M64EruLVY2fn1vhrjP2etRYvp_wfQ9JXjqZ4e9K28iaM-YLtixXHVI5vNLXNeg5ULa28IX-BcbwBureuWPt86Mc_MSzMe6PHicpITV3KaMOJzZz-nKNhzeKE_FReDfxU-jjp6vkALPvHUh3fCjAlCDsga8dSbVW5gwE2JN2x-XTX87HUnElpM6IUj0wRN6x8I39qKu9phDAuZaiL8WnMQBWj4uYouYTLZiR94eWaPsjofgMPENjjksMqLbuh3d0EzVLv4wcRzWzNy7cHf3uajqVvSCrWzIEVGJhkdWRIkEQY-yqWI9pjWs5/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/o-wk_HkvTBNk-3HrQup6pLvhkSdr7MUI3rg1u36tz2W6CMs5GBYDoQMvPzuLB6MreCIGZQI3cHcgAfrY5wCET6ZDt-QZ05PElzknhjfDv6Rpa6Jeh7w4hgDvIeqScpDfqG9lgKC2CW0OPhYEmEwXCpTP2gz0Ou89LUlvtm_9TplJ6oUnUokIcRPJwH8459irRvHJAz7-9QFQ9jeVzE9TcsCiGzMiKwloDg8abUyQRo-DmcduCkIJqFjWtvbLVV-QAxx1QZmbZAUMscGeputmv4SwMRF7u28rQAlZsF9uYhsH3ckY80hcmkSzZprPr0IR/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 1 HD" tvg-name="4K TR: EUROSPORT 1 HD" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 1 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2078862937000000000000
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 2 HD" tvg-name="4K TR: EUROSPORT 2 HD" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 2 HD
@@ -2302,58 +2132,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2114335424.m3u8
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Spor",HT SPOR
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1395842438.m3u8
-#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Spor",TRT Spor
-https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Spor",TRT Spor Yildiz
-https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Spor",A Spor
-https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
-#EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Spor",HT Spor
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Spor",FB TV
-http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Spor",Ekol Sports
-https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
-#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Spor",TJK TV
-https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Spor",Tivibu Spor
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-#EXTINF:-1 tvg-id="Türkmen Spor" tvg-name="Türkmen Spor" tvg-logo="" group-title="📡 Spor",Türkmen Spor
-http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
-#EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Spor",Trace Sport Stars
-https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Spor",S Sport 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5YLJnayZQzM8HEfI955MDJ9L73X10ZPNH5OJkuScLEF-e9sMl2ESu04NkgBePk7H3Dv6UIc0l0EnFsJsHwJFEteqp2UH5nbypYmTP03ZbN4kyHcAtke71ZF1TMpqeoU8QT_4NB-f0u72splgmLkZsw5f2OQiK5v25CFhcWjLuDDdOP0lYlw-MRXHxlImxe-CzIvHflHxlYrEs1nm1IGBY41L4noZxVkR_a13GVyIlTXRH4hQZk9tx1S9wq3Glzzi/hls/index.m3u8
-#EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Spor",İdman TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/A-nspAEsWtfdDHMMjElYD6iBuYO-7UJ4GgQr3s-qtqmrZN3KdmBhHOQz3XH67qbazlFGNL7-aJCnPi7s9M8ismWOv0P2_MeXdJ3g4NWf7jczsBEhK6zFEDDHoV0AC66RmlRMpXTMa42Ev3jaiFpTLFPpqSAH8MpajTpnnFMzOEXPeFUx1RyZ6Hq3PYx8r6ZbTnBy9XDrw4J96eM6QaEIbtgvms5vAtU1Et6LhtwuUNq7xApF6BaQIRyj03_8vKcl/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Spor",beIN Sports 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TI6pU8cPaaE_Uxk03UI3PoD0gnYlFK6RduNMzQQ-nDkpD5eHUbJMYIARBWmfOU5FAmNFMHi0FZnEISvQLXRFNpo8bG-0tfoPvHCGXAoT3supxxuXiQ_1NhU5uuysMIBSTWTyBJdHgSrus5SUiamyYyFA6i4dGS3Pl95GjOzlMAH5mO7h_NYIkJfAWdndW3i_zCKP9L8N1VmRpYLyHNYaSkgspOgqzGABMU-N-u7Bcs4-q3Zjn5T22wA8L0dQf-nd/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Spor",beIN Sports 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3qSab9bE-D6B3jHnnqVbWSpH-Ua9qotqzgX8mE45Shf2XIGt9gVlA0XfuKOpmYe77jfwYiPHT84Gj3Rq6Wedh_ZpogE9Sw-7DyGIscKfTk0v0waiPzlMPGMrVgnoJpXDHNKCf7AC_QEjw5-Snxd9SSz4PofYuAskVTScClw-Yci0Mg2YuKwruRDCGvOGIXnfM3HwgGrPEskF0U4geHV54_6Rp8TBHjkvLO4olIRrdVuWLST3UfqlC5O17_FH-JW_/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Spor",beIN Sports 3
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GYaPLx0hncPjdZ0fqNEiC17DGiZOMtg71w_s-FuSF4TTXKc9HG7NkpsINBDSm1VKQ4EIP-DvqR56qLzsPtyZill5YSp8UwQxtXOCE5UHe0CbhV3pVJZ0o_ZGCy7Va_GxGwbpUwV96VEvJdyD4OlgXp0-X4wiP5T_Y9aLsoZ-YkhF4kkUbUwV_qydsElQiCCWKop6EknXs68ncYpe8r-WXI7oXVcTmHmZbOomN82wS01Sq1cJfAFeKs5peY_OQoUr/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Spor",beIN Sports 5
-http://109.205.187.150:8008/sunshine/1HZCD6oCYjw5Q0Oi-dKX_9Nj1ezcOBk79bjWvWItUxDbjzFV6Q2ImODe1CkONA8I_n5vJsdg1fCrVpB-e9R0oBFRoD4eaPshvAgvwdEpIAUCZWTtpDn6o4olwPRLeynqNLmcfSj-XRT1qGJOcGRs3io5saLsyg2BJ_QpWU0_QnRqvVknpp4j5M9Jj2L_dD4-qxUu20qZj7zugJ29Tzt_wJLn1LccdiOlHNHhwzbfS_JZS8_lQvHNWADeyV7IoMQK/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Spor",beIN Sports Max 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GF9Yk54esOV7MGAbJMs7Dr_l77wYPB0kPTOlTRqTQSJJoLIQvW8EMvsTP4A1KhGDyqbpKdMhyzSjX9woGao-U2wX3liA0OF9tIaFRsXrjRwnFgDPkN8D9LVX1nU9MIlhesw8o3zMr_vDexuyDmOrk25pyg2FuR4Gxj3CFVln-bjc4vS277UOxh3zM_ii5CneSm2Amcnd3LQ-vUrnrDzYt2sV51xdEpctfvC4KJ3rKLE_b9BtQaifGe9Pj14VyZgk/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Spor",beIN Sports Max 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iTKkGM4u-VojLOEoCJqolyqmzwERkFyQBcWlHWOR8tJxwZ14k3nhnYK-1-DQ55DVuAI77VhRmf5kUb2rLRW1USOhtjOgSLm0iO2mK4ISVMqqjaEMclhIb3AOFG8mCQx5ozWTRmzeOsurVUBIB2v1AfotZNopNT0dY6TGiq6CBaqTosil0BTFqFKs8RSn6Ilr5Bs9SQwUYL4wcJNp2ITDYP9D3LnhU8LqIEkHJ6hGSnbBKO40SSWqRClUv-oqBccs/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Spor",Tivibu Spor 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vDWc4RL_IhIXLy9y1PcgmRip4f8b3CUlBEEvEy8GqXwypXLnqUdDowSxsQXUGUUWlIOlGqO45pHogmA9bmJ78jdn_arcUzU5kuStDndQOeEPm4AurPVP_Uz0HpV7QrF4dNttoKjVm4pTVGckkVqmY7fsD-VMqX76s9P9vbba73Jg2EBM12aToXFwwyraL0adw0LhFfpaYsEw4NY5YrHz-yUMv-aMfs6EKk5tXGiXaHOIfiI8I5YWqatYfLyrjvrO/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Spor",Tivibu Spor 3
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pBX37wtN3_XPelyd5ROOm8Yb5iBJPmF_OR-DWqkZFfZfgsURXmFw1aXTTcGl1xvU-TITl-Pq0n9T7cuhAM0K395Xpi-XeMt9AghrxBBqloj0fTebgMr7xwH53pzpjlBHW-wstYPKf6gZRSuW4r0YwdZg8q7zaDP9_oDoB2FtxO1jZH9BYRMbgP3ZHAVHXCP122LlXTMvult2VirZKpccvxZsavnxpussnocQmXZSxhI1IFSQHl1tzdXLnQZRa_w2/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Spor",Tabii Spor
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VF3hAImSRDbiFjH3_hdAwWgSPn-oLGfqg-2YFn5QaI7ajGJCAvPjlx3JB5jGvARf9p9aPNe9CtJ1x6fVYWmLVKn_sJlAHYAYST9JQOkvABeMLY9fNaZgJXupcMBdeWp6i51B3wlxFZJJ5A7Xp5KqWTAoQbGsHlZfEkGI2-LYWGhPhZqrRblhR7ky4B6drcS8gnzjeTzB5jfP5yVpTYUYmrFy0xw_Qf5DjEMtNeRG0SPodpDUIJITRmzyIwYAAONe/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Spor",Tabii Spor 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pDJY0IZ-4WK2M07ueQJgPZ_zqi9fq_DVI0IVl0dHu_Tkg61zClvorjK6KRM8oHnz6LlWiVC4gvRMLvvWthuuy4uDn9Gd0c2NnYsWOr4wlkHH33mwHhbkngjz_CS5vCXTzRtlhRdmZHVls-vRfDJqle57HMQLhT7TKDUYbCrs2Lg6-uuVbRNjNdwZExzIzXzoNOyE_ToRwRAKrAcZpGXQ40eUXYO4MdWst5JZ0H7YUpNgRm2OGjxlajmF7ntqs1oL/hls/index.m3u8
-#EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Spor",Spor Smart 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RPXUmNEmwhwz5q8Ak4QnQcSIbVdxxCvSVWaAvwWBzWEEu-X2RsVKA-oMLIN4n1yyWFe0vm9klOgBYIq7POiUK4NC135juJTmetlHsJx_ai9N9YRPvMy4A6FDDHlYSyM9Vgk0t2vjTB63TVH0FQVGlhziokRnoydW9KT3Qzy2wtBJVBR2L-IbfHHXLbvdNS6Pv0LNNxsQH156BHteMWPNYHHQ4O42DoP86ybBiUrShyHXNSAaElgAEzeeCpNBQ5hJ/hls/index.m3u8
-#EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Spor",Spor Smart 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/e7UzxuW1O0rJcck60ZspddOyCsTkTXbgGzxUiftYX47TwNcGmJsZ34muqG6kIMEzNg3-fSZk3IEKHlGrPz9it9IifpyLJ0LTsn5NtjXqkKwcF9tjlsUfH-XjALo4xYWGlj8sMBtlNDciIzkqFh2fAWesA_oMjjZQkiK_ZoLFuvy9RV_KFUiUGJN0xC8cltrtKyODNmEvRZUq6pyg7Nnuy4nutDArAQNAGeWjBMUgju6mioLU8xbRuk9qzCh3-Uej/hls/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Spor",Eurosport 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sAKSGS38nSvd6zZF_jEAPyNm-mN8_Qtr6IOmCJVFvEfdkTG-23XYJLfUZsypF1wBADy6Dw9EpGZ3eiSjZVsdSToqjJ8hWQFi7g7RKb-5uD0e1q9nDF3cVOJ9KMUyXnoTuiNwHehmZbAI0CwnGv_rgS9yNbYcuRSKkYOqGVzouZqXd4jfaTKCBZQvxSkPqkObhlRwAxpnSij4KSMFCxglw57r54xddtFSCezjt6JMrapuHJlWKF469aeW0pP8kA0r/hls/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Spor",Eurosport 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/602zkDYRbfDG3BB5mMQDOoaIavxQMfIkWAsAx8HsJCRAHhoJQXqblfWOGSUfbNFuuRTY0RX2kXfjyrlI5gGIqVQE7O7o0_L6lZ_JqomvtFcNkvK1MEiuT7tjrQ4bY2c1DXK1F20jXQ1rwDWzls12AfKzjfVPFR-Xg1yAxtfiXSp3LYOG4Ibd7CqY4Wqtu-78sZ85ZHwPmhbxhhGg8-WvHjbY-hWSIjg8ruQLULuEgDECiPJzaDNrqQr789yzrt0o/hls/index.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivekral.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 2
@@ -4747,37 +4525,37 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extensi
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Spor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
 #EXTINF:-1 tvg-id="TrASpor.tr" tvg-name="4K TR: A SPOR HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: A SPOR HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zlmN8W-7tl6FD8sL_kJjyPCPWbbncAoxJuo5QwKg9b33P3rk-iCoh9ZLf8Cqg9o6JoZluz5ESb24LeL-cvx_YCE6mqoO2YI_R6DOX023Av-aRNtDgtNU0B1VxVysn7xO_RvpneRDziiGk46Cyi9Hd0g0fbUP2LkHou3ofAL47-WsQ88uztG7lVN_w03B6D_esmFXL57u5wHywy4Kq2xTzUHR_U0EJisDIXTFX8JLTy979bPRGvRfPKVbupd7ClvyTFx74IsE0ppDrdocDBxBWN5WRLQczlLuaDK8kfkFXTSSYfaXrrwZKa64QvSZRt8X/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YxO5LK43oeA3VtaP8rviwhwmDN8AoPgPrz_wtRWCVTghSvciFslJ-3oC3x74MOHPPeYe_40Ozk8mtxQaTaykqrKzLLNDE9vyuAglcSaCuBk0JRlOW8rCVjb2LoeHXVLlxARKXRX3841VMTpcm6t50waWzRzFTAAk_Sz5K46RnqZOhHR6h-OJrrvI7rnxsr7npYCcNgTIvTVzeNVKqFygPjMVPHp16-3WjqnVcz1TXpSN_1voSTfB1ZH-TxlVIDWkboistDUZOmaovv_2yW0iq5FGkFqt2zN-gLBio7RmbIWpX34Myy1jc6t7flhvQSIf/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEurosport1.tr" tvg-name="4K TR: EUROSPORT 1 HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 1 HD (1)
-http://109.205.187.150:8008/sunshine/bSiE9TP-h2fZzB9M4eZxYfs_EevnqUKLIQsihkcWbLTuCHQVZW8rfpe1hFHDeHtVk7ljyr5F79teGudCS9Ildt9vsA3XeG1m0CL8ZpSmqAVb5dlBhhTpzS797Hy0yUN43__4fcdL8XUEX7-TFgiox1knkwudWlyMRUS527tyq15q-AiFcQ3H_WKRAfsv0d0pkA08bOBwXP4rnTQ_9jc_Y4Dt7jfHbdBqvBskgiH33_4Be4R_9XOxanWXpJcg5PkiRIpHq21FTkRFe2BTe5N2_BecWB8K5lxTCLVHM6AmiH69o6_oKld6Sc3avcXLZ4dt/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/betmT99IIyknw9-YLT85rIHnqwDOEIvaYdw_4adY9fFfZRrDaA3UWiwhrKVeRvwjDvXDDZV-sRtmRCxS-dagsTJ3QhQ9qpQucIdHJVeUr_jZRBVJeMN1MDYeljHksKtMWbg_My9PYAdhzcXqlMAWRj3fRt4o44e5uwWQsYN2b6ojknUOHyZHpADnUbU2Yvxl8IOtvjYfeo7_ZQWYeQ9Ba1KG3yej_2cnXFF6eJRqIQYq6y0enUhruQv5msQ38Uv-AtcWC-9dXhFAN8n0l8Jv0sJmBPO2wWwyHRUNltCUb9a6iYkB9KzeTbooaArE9FI7/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEurosport2.tr" tvg-name="4K TR: EUROSPORT 2 HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 2 HD (1)
-http://109.205.187.150:8008/sunshine/yE-KaHau-5_CWpVsgyTL6KDi-EzXGI80QR_tv7mJ4XSsCs0610kLaBlx0mUzU4T3HUO2IURerpV5Q-oD5JdjaZ5PsHKa64zn_bb2iGJiXuzHaONFwuo7Hv3WX7ULlgkP35vlIDTXKFIfURMzBFYk1jasK_ceusSS7JyOd_tiSiZMV-gM5XQqVRYz1L_dqcYlW7kUfSRZJH-E3uPFxi0zr_VRYfu1-p42urOS8sYJXJf-VYHG9jBf7kwPOJr2rjBz3pMkQwqz2z3FL-Zns7GjNnWKKJ8eS-NtCjA7-crrzCmNHTCjC6dJaeVAcJxnasfo/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/14DnPTovpG7_sVtECDsWy6_8hPV9zdXhjzO-48voqc7hcfiMXXCSZ3dKFVlp361O0nqwfuC1qfGO0UO3tWxtPUrQy871_oH9vW5Jg1SAcf9RqZDW1EezN0lShJg7qpnAkOpoB0BUFD1rgEElNvWgAES1VK2BR9IWEpfGG_HU0bbvtgnuzyMFjhiC3qUdIYQoss0d47sIs96d6uR9b1AnPC-ud8GSZhiNejnHSNh5EpqfrlnY_4EFUYPma8NEuy3FlSr4XJ3Dxc8yywcABVXK3z2-gWoH_0lh75hDicoFDDUQhdAdr-F-OOFBPldGIi6Z/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNbaTv.tr" tvg-name="4K TR: NBA TV HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: NBA TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qUtg0fDHxt6ptnDoe1Tagm4RHT9EwrApX4Oqm0FleT-wBKeqCQEqvyISH3UyWwlq542bxF40UNlZn85da9HyaKvUBc-Gsz3e7kIMjP2NWP5SzBlhor-wwKU5Cc9XVIn1-G53GXmeh2IoSyV89c6AYVcNyiOIArAYJXiWdPtVJEhNsfJlmy7Jh-QfEfGRmbrKNwLfvTR_-ZuXjE5ent1WPWU8kCsbvhfgC6HRzaNct59b828WWKPw5BF82EV-kSr5gU8WK71DJPT9Llk-fom9fX-eA5RleFdSRzfOXjUcASiL8_JoHl2NyUJozQYxi0-8/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0dNElh_cAUCQwWkzBd1tsGLLSasItV0zrBLCevByDvLNu01N6_9R4gLjQTXKBmgxbOrvBSXDF72DEB4YPRjFkGVlaA4sjhs2aI24JWWpSjp6VoGsIli_KhTwzfo_fa_WvPlXKOTVDJFmq4QQ2QvlSk-B8v7lEfCPiObRkvx5rIRhUNL4aCf5RaQg14GxKSlgB1nykSYtWviwupfvM8sEWYusasb41ucAfu9Kjpz5AW9C_TVgzQ2Q6UFYwGO-5gPjM4OgfukuqKhtDg0CI0P4ttmIH66kNuAPWMZGRcTHNqKFt8_o-uQ0XpXowx4KwYn3/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSSport.tr" tvg-name="4K TR: S SPORT (1)" tvg-logo="" group-title="📡 Spor",4K TR: S SPORT (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sAT9yLyi-ZMXlKYOGiKF22xP20nkJgggLVqro7URF78EM7IrbcIoysjXu5vJ5J2IZCpSNr5_TvR5jV1QsjJ307t_x-pjC-52NCAAa4zwwyPptz9BPixLp7S1PXgN-d-PHXt1rugF2aR7WFix56hEpyR-m_Frd4jzk3BI3DaFcaiuoxhAJuGRiVeg-LIfmac1yGM4Mb5JJ-fyUwXosLAelhJlTdJ4-JhZ2cBBzRjaZCQCIwXtHxFxaugZCyufrASKrVOlwjGJVDXTmhvNF8w9JQmr1FmNtjtu5zj29REN4-vXKDSQgCW01NjJcyRsJJ68/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vPL61p7PbPA--5-ZcDuwgHvUwRWa79yIXI8werZ4EywJTEj629JtAZOlW4nHOGiLkbZz1mWq1iPGHJyNsTchq5ym5IiLu3ipRebEy0GfzK0rPBSD8ItdXpt7dEXX0h2fN4rF_B6mi6_pplGNPwxTjslkvHSLZg3C7tjIGDBoZQD2ZGhnCXkHSLa9Pb9Z4ckD4vSqS4jpURanSNe6gcytt5rCrTCpdFTX-on5Ar4I-x3dRM0zYiUuuCq3zowzecLsU4JJa2xwOZYhkV0xqc3TVqMszb4MHX3xREiVk6UvEp_rSM3y74sy6YBKFecvSrWb/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSSport2.tr" tvg-name="4K TR: S SPORT 2 (1)" tvg-logo="" group-title="📡 Spor",4K TR: S SPORT 2 (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/z4jtxRGj3JZmFPHq12iXoEIDyS2HK4gxpJ_kcyTUy5JdCjtwfRe_eUFZbajFueOl9QjhWXN7SZ9OVSWEuOPgw2wje0-riGPzq6Jv3rDzLr0fSrixly-C__7bk7SogetJx4le77nF7eoI36TmmkOiAkGXocF07anx2RwIqng-NrELaTmUPJzt_4z4HyLG4dU3KwRjpksn4NTfc4M5pd4MO0RKZXQN9odEu9_crETVgOky5DEq98sS-F7YqG0dgV5KHuQH9CWk-lTUxvci9pqxX7Z3P2_pZ8MThROo_ifEVhRE_dBD7mgDKBfvmbaXALjg/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tg8xoGNzu6NUBFuBq-uUZN-vfTO9fvBjloDi61DTSHEO3ji8n9RNnkqSqorw1E5jAHN9dFZGdJCTQcO_JyeflPmqOBxbUlQ3x_gCs8NwRn-sBiGmnKXDNA5lhxGStJmX8wivyYJVmzLSavLFoIspNKhP9dZ21CDLMFX7SDDOU20uQ7SBpm7bhBuerr62Mz9-9l-MaWJU5Y0hgefPbUY_cXbMseB-Th494XAuKwBiY4kjM0dPAk1R-3mQLIaNmyT32bACeW21_aOy62jbkGofgIxSYVJhXEfjtIOI11AYhJGg_H4pFtnZuetomRGCVry5/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSporSmart.tr" tvg-name="4K TR: SPOR SMART (1)" tvg-logo="" group-title="📡 Spor",4K TR: SPOR SMART (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/732wMGLHb7ghL95CvV0UeUpBjA0ZMhvySKBiOlsR_W-cm4jTq2qjDIzn_qlk2BZ-WwaNdGz7gC6fbX3TCtlDriKY_0BLjWOQp1loqMe8apqBPifQXPMjzJDggn8_AlldNbj3F4JIUxbcScXxNg2gRjUZF6shKv2VNC5ISFMILB4QSukRwD7cdGo69tRDn7EeGCljToD0UjEkhe1qlAjNzAD68JKub0isZnTtj7yq1hwSYNpQQhmBw3qdOJuOGRxWZWVud9SotpA1c3IfIGgisEvPvzs1od_8goB0KIsb00KsNJqRL9u_J23VMiESwDd4/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9v9KRBZZklxuzalRdJo8xoW-x1qUOcwyyP1MfU2QT0rPlH3LynCsjK9Iqx8zokVG-PbQ__ruOjA5SWJq65IOgRgW6gRKAhGw9_EGAt5ZEvIk9P7l5rLnlqPkfrj71lZg-61fczuvFmAtczwDUKgMY3HDkl-Eb57-J9XsGpx5ci46FAfgPCVjfrY4uOA2cjHKw-jxmaEqP9exa-OnmDiSJIDk3CkiOHBF6kkU_-_9NitkIqxh7mILDZK8i2ruynvxpLOiwSdgqiuj7nf8orHAWO8G3xJEu4ntgSEHhv5OYFwVY6hX_D3ytOswKEDQGmwZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSportsTv.tr" tvg-name="4K TR: SPORTS TV HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: SPORTS TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KN3JplMCHKiLBDAvq3LPZoc4xpRug9X5YumEw4_4oo4lth-nh0axs_Mi3li7TuaamaLZBuzDn5rHiYWYnzUC_ssJ1RcBlS8sooEAgQhyoO7o3R1dHu1UigcdxCEbJiff4EFXcA7fogBrfOJQmJtZe3X20CTX_j26_a2qQ-FNFeJfm7uKZtfzgzlwqEIagxggTZKQFE24kimPqdUBQcq7hpqEaZNEB_TCY7rArwketrIDOjg--IdkPsOJB2bKTgd5vQsE0YpSFb3Dn99y88Co9ilC49217YSYWAUSwHp-qRFNdQCHCHsNTUYqfnszuZzg/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7I0w5ZnwLkC3Ug5g1kB2l8whtWrq13NqQky3fLwq0Qyi84p98auoGudKp2_fwG3hWSxO9_GCJJUm5KIOCnmtqwihgQ6DvGKcqGneLUWhGKmF-UYkw7tSMooHzqJDvPckrOCXLVRSqiJPU63Kfe7bBDTfoo5xz6af_lwqgeankXKe_gmCjVQppxyHKq9Aed6Qvs7NTfrBDCPQEkDr1rv8K4tQ9z7WZDYCWJKSpNQwgWHEiDGInCGk72ANIRIzesiwJgPGuCnvwjRuyiE_v6orJRBYqlCxrk4UQzmNsVgx-tfylahP6Z9f3E8wywmPC-OX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtSpor.tr" tvg-name="4K TR: TRT SPOR HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: TRT SPOR HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7QIbfK0XzusFErhdb1t6ON-MLipI9Xb2C3OOMxr3qG-h-MUVpfw1xZC6mWqUN6prHd0e4xp2-1NUgWZxdS4I0tCWGnTGZ9Ir6dQexw3zFVOJuyNh_eJ9iXjXA_1UcKFlr_K_mVxzu3yX-4scx8Td3Uc3vKaiq35PvH3GcvdhYaIZJhSasHhJDm1CqYOxMDFeJnvjtVFPwt3odAAoeQVD4aOzebuCYC3CcfjUJu-vvRfGEfvXOxR6WXtKB_MJqThdNP6icCETPo-idMCSYwBZQe1AbsUH4vPBBwkddVwyG2Zyg8R6G4v3lgrOaOp3zBl9/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/t127lgFiWreCkWWOVrTHFLPnQJF7Kl4GpW5VIVmdypCtmX4_n_Pfi4d1n_DFb1AQNrVq3eSTFOY-V8zC5f_dYccvKV0f9pfzgwux44HgcQgx5MrmUx9c5-FEyevOcjd7kTcEWoLCsO13aH8S_zAwAcE7_ZfyVB81HUz6meemxwb5aZR_DZZruCTE56IdFnss5_tW1f7i2G6oA3KEjQPhjKnqgI4hq3ZI5qb9k3CxQJeY7AR6hUtReLkefYpa_icGWuDLo_f83Ha044maSsUkCOCn9W1-WCdRu2iUCg2UK8Hhe2YYDjCl7UrWwwLYaS1W/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtSporYildiz.tr" tvg-name="4K TR: TRT SPOR YILDIZ (1)" tvg-logo="" group-title="📡 Spor",4K TR: TRT SPOR YILDIZ (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cIpxBHnhTgQrblJe5b7B-j31RQvEeRLQrlQZZBn9_HpgxwkRNuG7LqJVgkAHS5Eh5zCr3ynOhF20ltGZWFMtUEasYsKybn7QeTP0TNvyjj76pT6L6ol40NN4jVmj5rswtYDJCOqTnCfO-UIq9Xu3oKfXA3_GUJridOvEFg_lYWpJB0BxXzrSvu3EUbPdtrieic9ACQ7kue-7PEidBpU6h0Y0akE70LM6SBjjjLtEzOrAwSWldYYS-0knh2Nvt5c5XbkdaW07YwL3RNZ0rUjvF5fE_mwtxttyaa9wIxFT3LtVl4COpns6jWhHje0hFB7b/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wYrERdmxN9Q-bp1DWb1OKQzYlG5LDOeU8OI7P8uGjHqukp-uJUQ5yOJNtB1U6civnPPqi2rmVvoG00i5amhgZt4nsN5ddcYUzHTZoPRKOGuV0bFUy0xO-kAqhf8sjyhdjGzYP0lPr0xE_kqTc7_Z1uioU8EhI6nm9cHqBq2wheyj1IabpKIeLyO08t0iPqaszkMC8Anj1UrH_MtmEvGGr2AzUMBJfaJldhWzqA7xbzvcIV449Fm4Uz022cLZzAAeEhusW7QFq80L4WdJN60H4pzCYpk9LhQCv76Fa0HYJXZJ1gJzEwT-LZrqvgPgWMYB/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR (6)" tvg-logo="" group-title="📡 Spor",A SPOR (6)
-http://109.205.187.150:8008/sunshine/8yCAi32Y05Gur8hhqU0-ish7fjb0c-W_AiObNImhqPeLVIf27vn28iT2H0iSVS0sZbh7Iq0zv9w9ZJCFaPz_4AcuK1wjI2iLExjj_sN7rDDXmr6U3J9HyJAnx6ILQD4CGN5qQrqdHtidHNyy9MZpsnNuC1Piij0SpcwPsGdYQM8eKSSau_LwINUyqF0_81sp01E95buxCBMoRR8hDrXFVAcaYsrkuXKU0saImRdHcD_MSvB09UXgeHK6QQgatfnIVBPv4YIECNariTXVzvV3jTLJbAyUQmG_4B6f6-0ynx_UGaZ_o9wPtJU9lEmCwKPj/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/3HiMxE0N8ufOA8-CrB7ulcHSQgFdHCGIOHJvou9Di3XECL8me_R-_i0dffcG6sJB-Ned0wfmsVK32duvYZv-8M41u3pVJbUhws4Z5jtu0W2P6oYc0GcCbNEyaq34PBPTDOJR5q7e2V-q-238r86wHTmAG85RXsxzISgOEZKwD_7diyh0QEuvZJX32d4k_oI-5aTx7KxuvDeysZ_rfLtr9YAO66hdTDsBG3noGgYKhgyb4NoF6MVI7ATR6o6LGW02AL_YnFOYzRnCrgybbVsnGGNI6F1yqHnPlIE6odZLDB_yp6wde6PCkQE16k3w8kMz/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR (7)" tvg-logo="" group-title="📡 Spor",A SPOR (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6xmM75W224szUwtjuuSQnaClqCclvYVR8eRIIurJ73QWJLfCyxmpMnNjL_LS5u4icbEwS84hyL1J_r-lU5Xnlnr_KpohzxOC_nntu1pGHBXAWLfqC7uFZQ8W2wz76OiDrfQTBEGS0QMJn8EzRmWS-3xhX87r9yER9h7O8GCVX-axPwTS74_S4tnZaXObfADbL-7_B77s0DtnsYCG6bFV1LyQFcVKqZK0Qv8QJuUxGyYqeKz9eXxxl0y5x-R-mY1yjRlDf1bpQLUA1q9NfUqy_BSsspCeIdoL_By9b-6q7tefYgZJBz7DBLrliAsQ__OG/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wV823lSR6N701IWS0eu1Ww9ShPOxQ2Qo5geaGoBWFf00sp1bn8mDU2nNabdw249XUsJPKJtzcThXI7Onz_9NQwXsv_UpNWoPd5uMWBBJeKkA99tE6uIFkzvA8ufevr6zRt_ut15nuDKTW3cg2P0eWJqkTnY4_3O6FbZEbGxmi_NB4CaW6fPgRfcjD2ZmPZrkwxQO8YLvi_7SuALUghfGk16nzNTCSI2D5oRECSWDU7tZzC-UL5HIKJO9ZKckkxPlotulaTVgNgynbOGanDf1gn9t6lw5ERQb7WDsuzL7tV05f5b3_R58oyc4xJ4bLBS6/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR FHD (1)" tvg-logo="" group-title="📡 Spor",A SPOR FHD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IXBipeHG4xGX4_ZIHYbzy2bTNxzbmR5EZ_Z09x7uVdSL3yYlcNhXUWOIPGfXuS7xfn_jI8A80zXR2OpvSgtHJ0sPXJyHhDMBq-KnnBe8jMHTmT1ry1KogX0J_kH130gVtz0pFtmcaW-3uIalzeM4_3fyXWVpMaupRqFzlZOzRSmAl1CzZgX4gKFhObSOgXi55UceJFdgfX4RIbl916nOmuKNx04_o76bBNDhk32jaQz-EfVf3o5ZMcybt6B6ekpgPD0PfdWrtbzG4LS-lYUOKlK3ioz4dz20-w5pBGcJTO4b2JMmd9Ef_fZ2FB_JiS1j/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/My4YSlkhscC5OsfeBuHd6ZRVMtGRMHUysFVjTy7e_5uEr0y-i3VUE2YHRL_SyTVacsQBKM9OhHMX5OXLylUlB6pLk-f1lMcP-jU9v9l_C4HwpLfL1oxpinhW9htwhTDd2zWbsw-rR60p7ue4YfXSxiomBZhcmAV5Hd_RC-sUYd4BspDu0lShU4tD4-2PtZ28p-rM61YMoK4u1LlVqO_oa8--rrlP6jpZW84CSqbuvjocrmaLG6Yp8kKIY1-U96lKqEw6MAEtagWzs9hnmcZ2xXGNRAEZXRgagV1d8iyfkQ0Hmq4h-ivhojhZ8K4dTqDR/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR HD (1)" tvg-logo="" group-title="📡 Spor",A SPOR HD (1)
-http://109.205.187.150:8008/sunshine/0kaPb8BgpqNtq_rrt1SnDSYtS-PHkO8SQAEdM7j-Ez_YOqeBFCHMeMuU7pnkgT5hNuKvGhSmIt3JmQYZKyqk0rRJg8opbdn8JQhySfHl7QPeoROGN5tiljoDcbLgEaDVQSh_07O3nxDukMIPptjUwRZQul3Y8bWA4paIrbCg8jaqLdlZcGlw6Ta5rVk4jNFq5LCnJkF7t0pJD2TeD5u5sBMJnGrJ0JJuzQFuI6f4k6RoVJXmd3Qb_wRiX0ZOlHesH9aUZpTtFY4aCWAJo99FneCd-RLUV27k1wigHLNobmpPnJ1aWOaYovvTS2e5iaq1/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/PT0NnAIN97XMehDFZlYcHbC7OVdUve_Q82FMlDBR4OM8KNu0qerK_Usim_pd6B7Yd9LhGexm6I3Hm7TzBBiUQhRXjJjYu-7F16bHQHpuIO8-oXOvQebAkMS8qfR4YcPEQcJtIRyMIDtOT-mrtawA2jvL9C4Mr1dqhZ6TW-1V7KTFf7qd6skyI1Vh0Qwh0BomUT9EcjcSlAQiuNLpUIacoGyBuD5mAFLqyfLk1rOy9uS_8-Nyr-FOXn_qVkjEpYnoUEwIzgbj5n617CIubh05UCyGDUMe9mNE-tyJCcX-wSR3FARy_-DCVos3pnCji50q/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR HEVC (1)" tvg-logo="" group-title="📡 Spor",A SPOR HEVC (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6vLAr8roLV3lVtCL5Kc8cg4Aa6H6PvPQLcPJ9oMRsDIl2jXI56IOAaiPi984W8QyKBZnfUXgcs91SIxTRj_N1UkQ0feb467trRiQhJbzB5faJDIJDKrddb2bp9zERRZd0z3WHmVWf2KgU9AUTTByiy2N702Mn2Rcd9aC0HPvFh__DcDt6sWpEaxGS14G1-a4iwaw5k9m1DAxC9X7F52YsrrtDZjW0pJaGCDhSIwqPww0HG875w6-3OCG2dkYvhF0-bOHaAPsggWorpgQ6tYCch9OoLmlTWvmXmv83V0Cx6hKkBN-G6JEor30JSzw3pBF/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kyuP3Vs9pLop7EhJ_gS32GbjiYLkCDhbBkp9If_6unNuFh4Gmbo7pHVDCJVyBRrTQBCaTb9On2vLNHtJslkqfqtq5Nv5WREITSsHkwzYj3KrmnBq1sDC3rxKBDe8L7FSH1Nz97Bk87WHHLSI6SHVvaMLuDE_-bmgJ4wNswFETgBHmYXz3ar7kxLFua8AeIqsLerUjlhtMYGL5T-SE0nFD4cVGvXj_J-rygQj5VgSmBI1w4u5PCjNB1gxcFTKDjETc_yFW2IN4iDJh_KRBTPD6JdAkFePt3rS-uh7eo7d8ermHyrOyaaFF8cEGviFyS2Z/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR RAW (1)" tvg-logo="" group-title="📡 Spor",A SPOR RAW (1)
-http://109.205.187.150:8008/sunshine/Sw6-yo8QWUqVNyKoK4ES9s-QqJAsGrAEKRSXvud-Vyzd95xg2FgANtOxjHQbZgPEhNewySzIBlwHko_08E9Y6Cue2lizsxW9uE1IHLJ2IxHDhxE_0lyvBuVS0-fju4eak2D_vwPplVe9r6Ps8XeQV5z90UVwb0mVG0FzE4iUG_OgqKB4SGMj9NunRRCGSqXvI9EwmOGW6UeOBT2YjgczkK7dpyfXGjiBGlb8uR1Os4xHnADmjaDYUt3bFeD8VFz6Vad5z044b0oN56hAgzj-Ov2J1RA_JQpEOCgvE-GMcI-XrsSbt9SatjZXkr0t3RP6/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/3kdC6xXpAqX7HAJYTpwjDSBWc7buvxqhqEJgnpgP1AhgrOjac57p8d6qw4tg_zpIg3-xQccXoGIsEXNvJgfgEBpBvSnPrLymg7fq1FhSK7EOnS797ASHL5rrafrdwdMXZA1W3ah0KXntyO-tOTNNN0squSJa41PCAyKawa9U5-dAWWbS0UtgKPmIioxrqQBFvOoHXof8SBCNqszzrVjulCg8AXSomR-sjhJC9mv3S8BVs4Dg2-SGdUFM2yMVRZT6VaKN2q3DN1d1OnJ9yep_pYJ4fuLDDzdQEkuM_Dur_4hFaUeC38tEqK6IsJO-D9J1/hls/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mardin 1969 Vs Bandirmaspor" tvg-logo="" group-title="📡 Spor",Mardin 1969 Vs Bandirmaspor
 https://beyazelma78.com/api/embed?u=bgOD7AZRVZFZwDJYM0AdvWD4PK5Q0CzglVdzY6REFIWbdRnKLfgH1MkpuWV3QI6yCjDnyQxEWsF_YSJ0AEZGeSQUX7gERcx3ju0pxQpfipew-fHBiaK6eK8
 #EXTINF:-1 tvg-id="" tvg-name="Uni Craiova Vs Kopenhag" tvg-logo="" group-title="📡 Spor",Uni Craiova Vs Kopenhag
@@ -5134,118 +4912,78 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1908265816.m3u8
 #EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8.5 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3472698776.m3u8
-#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Ulusal",TRT 1
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Ulusal",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
-#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Ulusal",Kanal D
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Ulusal",Show TV
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
-#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Ulusal",Star TV
-https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
-#EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="" group-title="📡 Ulusal",NOW
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Ulusal",TV8
-https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Ulusal",TV8,5
-https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
-#EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Ulusal",Beyaz TV
-https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
-#EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Ulusal",Teve2
-https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
-#EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Ulusal",360
-https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" tvg-logo="" group-title="📡 Ulusal",TRT 2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Ulusal",TRT Türk
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Ulusal",TRT Avaz
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Ulusal",TRT Kurdî
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Arabi" tvg-name="TRT Arabi" tvg-logo="" group-title="📡 Ulusal",TRT Arabi
-https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TV4" tvg-name="TV4" tvg-logo="" group-title="📡 Ulusal",TV4
-https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="TV264" tvg-name="TV264" tvg-logo="" group-title="📡 Ulusal",TV264
-https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Ulusal",ATV Alanya
-https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 (7)" tvg-logo="" group-title="📡 Ulusal",360 (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/h4GYDQVfNzQNgpSuqXbpL-ZvshOscwniiWErojwzJAd5m0Ff0l-87NVATz_rR8b2PEtPySBsZTh4rtRjCtZJD-2ZfORn4MkghwaVxCXay7n2TOgrIs-eqWDZ-NEy2ODurFF2m4jN4tArdxkHB_V7F4AaFwE7be3PZ42EJefs2vafldMw79CNCL3qaq0rJic6vHFFuFDPvAhx9u5dGd0RESor-yOC-MvuaE9VB7EfPj9TocBVLT-DkWx0MGHykanOr7RzlHxdegGHlOKIaEQpe7bhA7vvz7qRO5T2Z_umjpdYvM55E4ulnul1ufsVl7Rk/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q3qzds2IGFku8iN1IL97ycZp2q_oo7nD4fP18KvIOJBocd_lmS9ZS6B_RTqr-RL7_BcwY7bw_uQnRHs5KXCirCzpHZpr7IoJNEQU4zRqi_ke-E133XiChtGydsxY2jKvIKqPmgqE83EvZ-dA6DHpsh096dTt4jMZ2IsHLr9XTKNnRPWN3eNGFVwO-6hET7MuBf2jwSpV-18Sc6bBTcqa4_9RgF43qQZ9uHnyY3knJhI_1sNBh5Qyl5pVnGmJHLgJwnUpO04U8ByvzYZmf0aorty7fkig16yuJCDSqvNZSkToeNrLKl81qXyxoSg5uD0S/hls/index.m3u8
 #EXTINF:-1 tvg-id="360Plus.tr" tvg-name="360 PLUS (7)" tvg-logo="" group-title="📡 Ulusal",360 PLUS (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LQXL-Awdwl3IMJsg2UBZQJJBLYSYxmoWi6tA1X-KTJP1U7XxuVLQFfgkG60w3WHIkZpjq4vmeRns13x5IYhdJp7q7pGyl1ZMcdPyYTVWWj966faZkAY8e_py8Pm_tYokn-Fjkrt2teUYhK4sfUc2B3kLpebOrD-y_ROEJRR70p_NwKZ2MPymEkf73Z8i3eWaV78iwbgiYUufR7tVgkT4BQaxTpoI0OzcS5j_ZkXgbwhbQMvw8CAmPGAXQ7xm9FlpU-fShCwi4GnYnewBF1BP46aTsL-fkQ5HjxB5vlOw2NlBOe_szvujZ1EbjhwOnkCQ/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/h1eLNcvgN0Q5JvzcajOEs1ImDQIpSrKkRUAjdOoe29ipitT51v-IpEPFmnBtme9lrDFuiTaH5lGe0qIxQMqg57vhCJNuA6aSdE0IyL7PqFumFEvaKHCwr2BUkie6AxHl_jakyJucrDcpU4JBuzSXHmjuAOkn5T5qm_G17JdyQS47kjJ_v9utpYE4mkLdLkUES80KhWRM1L7ToPBwm-DR8oC7Ugw7I1VE1Lvloe8elgZlivBanrbKCc9kZFJ-bwnHUpWu3yWrbNGHZC7XFNf44_UsUr8f_RwWkhrHFJ1xDkp1OzN6aCWE59Yz37fNQlBN/hls/index.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 RAW (1)" tvg-logo="" group-title="📡 Ulusal",360 RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ZkTWhhXDnEyswrE1mRGM8dIidPVelZhZCE7gG-r2YO3axdQPX7ldLG6QwC0FDp0C5jrN6DPvloHKebRyKWebnQO2lSF1E90KHJ9CQUHrOTUtnunB4L_JiEdrzN4QDNBXYHDIC4mccRqQOVMX1bC7EargWHzWClPQXMzts51TWrYmfuVmf2hvwaTHHWHUvvj0SyhOkKtfrmCRuwybiqtFcHMZs1yVV9hX4D6sXsOjRCKOaE-vRCdh_p-xhqN5QDnvrVqDAdbFVF_3Qw7zUcu4XS_MXymWZ_rFl9wYLUPmHCNSBj8FXnzzA6H_-kI37eIF/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7f8n-jLnqbGgVCrioAhTxj1P9p9ptF7-FFP2B2-6K06g4_pcHs5y1blu8npUVo549BcqQX5eulVn0qepaJDoU70jlqCS682NrwtK4tyElKxqoZ6WV6VoZj16SuB5psq7tR91oqOkH7OlEWosHVWIMN0dgSB6wKG1agTjEypnsIKWTyWYdBU_TVbkvgB57IXnZzrXB6tlI8DBDdc1SPwucBm9oOc__9XxFqA4ArkkymTumxiAQKo_8UtMCrjW1dWy6_3L_lDeTtG2foSjOjuUuMeO5_ITtN9ZE_61-f15ANT6KDjv-gogaBREvIZn0hHk/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tr360.tr" tvg-name="4K TR: 360 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: 360 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uuhIVMMH8wnLYBSQZsWwSRR1KObtgkIW4TwRg8SZ47pJ_9Un4x8zTdNf56jtJb2BXlFyXnhyEe6T-Y9gk_H0NpabmrjKqxwxwwoDR76I1U6D4BZ_Gtu3Xs2tr3WxpGPwl1ifdPAa-INIQ9Evjnpb2gSU1DOR7wpEZDziNQSMtTdNRIlqC3pNxy8E42JE5V8O-nOdHSJKsBj1FkCuaPxL82KqMBiJseC5X1n5uXquJOSvy9VbSoQOGRtwVvccGP59sNLEkcXQx7l4KVjsFblmM6zRXpCY7d3bsqUQDim2Zn7eBVGMbPGaEg-rUUJQ3Ym5/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6TUT47Lm4vVlbpF1uRgo47K-TS7HPv5u6JetwCB-Wm2cI2WAMs2RYGIjOp2X8CB_9CRNO93i7pGlUXmyvh4CajPr3n_MYyoyRVo6ALXBHQeqfCXez4JNAurq6lCMyAXvF3vKxyOfVqJvI6bXvOHSJgdAL0sFrb01yt8GKDimlGlpl6mnW7DuH9ygS3-tQntNn75giPeZp-7Jwd1DFDfbihEnyrTrIXHazWcILiKCABXBuxgAG3Kb1N0Iu8b8XTThE0nz3d1iEo5puHqJBnhuh9QKuiSDHCaxW4uNb4m4NEcegqhNCJEW-nhTzJu_fjXa/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrA2.tr" tvg-name="4K TR: A2 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: A2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/w1IJ-g_z9LX8tzGfpiOhR77zIRvGqfjO0vwXDNmuKWog0CB2qga7Vyoz-ou9oxGcBiJwVsMmu250OROqjhi7AOvd6q7ZHSWjtBgHalNKCgTB6OJGKhK55s097JWbqZxLSuE6UFBDuIfdtVwuQvuQDIXqeXN_UEC66hi96G-GF9ZhKS8pi1jXvlbNYt9bJscqXPaETY7jEMaSDN32tOCfjZCADp6l2xqAgeYvvDmrm9Sr1KYadY3ssVduOdzD0TN90-wPTgQB6vH6fhVvLUZ4gveZo1sedeHh31e1oeY9g5vzqJkdUKLQnVG3vxGbt0qj/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ATsGYRKd7fwM_Mjm6uYIla448BY9YLlazYpJJik9_tF6YlW-ZrPjTaCfmUufs7JVYFYAoKh5D9e39ftDX8iaqL5D2nqgFkB0wE4p4-kqA9AltvPkufHZUUQdqIFSgIygGuBxiFpxbmpwghM94j9abzGKRoQcNg0PDWYe-2clUcLsI-t0zrE0wT6ohY8bD4uNweAyqgQFEs9FHtxBn0dy9GnsUfS-8QNcI403MIboYKppEMMmQxgdQOEEHe68zgRoGXPgaLJkfvViC8pQka-VPqFsA7n-8Cc7kg0erp7XlBAtp9bgO_uEIRqFo5GmEu7I/hls/index.m3u8
 #EXTINF:-1 tvg-id="atv.tr" tvg-name="4K TR: ATV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: ATV HD (1)
-http://109.205.187.150:8008/sunshine/fUOR8NEjq-_YGlHTEJj6fyrL6cRl9W3WAq9lXvis0_feaS3FDRabY3kSvCN9IfxMt9hjOfiv66xp64SXxA4sNIcQaOFTlbrZn7xSn-8cMRaO_xvFB_p980x6hvqQhdetzKLn6GLcOb2UoaPVNcVqLBPqEvE0GGR4rcctWg6uIarV5xjR8GLgyV626NBFkIid6P5tJA5kBJBZaHTq8lZAAJ_Y4xdnXWEepN7X9g3FUC5bbmfDPr7dkEhexdABnUj7syKrnv8oAeQbB8Xvlcz0nrV_-JLHU4yPpukWAm6tTH-RZ1B1MjAS5PW_HedeVcvY/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/vKV5bXH33DvCO4fUwTQRxumhf29CR8Lbsd4xm4segz0d68R-Q0Yz84vP6aqV4GC4dHWNazrjguFM-q2HFsz0vUcD-UF_zjMzqa5UhPwHpCF0Ho6V23tIIddcK3baEVgyRM6hjrYCgqnATeIyAVCY_SSMsutb2sPfFJE1uJOTrW15xnXy0duHUNjjia9W9z7KADCyDVGhBXF3OrSqX863ilZW9tQTnFzTCfJCZEcT2Ogzl52KoJBK6EAMe2toZ0gv4VydOj6LzgnN0zBPIYHfW4y_L-HxSq73K9AbyMPqfPtds_jrXtJAw_2AOPzoDUON/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBeyazTv.tr" tvg-name="4K TR: BEYAZ TV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: BEYAZ TV HD (1)
-http://109.205.187.150:8008/sunshine/QOGvEY3bxdN05_BOrUMu977NJpRzVemjTUoPyVJzO7QOOl-OCuNd0s0wYTFEOjUC8ilbNbzHpESeWWGnxTdiSk-LVIWAUIix9ALLYuBNr_0PzKfeRayKOcu5BMmdfYAf2RhZyQEGA_HcoOY4g8J7AJEIdiVcBS9RoZno8hECPNgtbED1VrC_-sb536-6uasyiNfKrlY92iB-g6vv-LoVztCpGwSy6VcyqbPCLPrMMSJ7oAGJa9SC9koeSdi8enYxhYIeXYFNpvrQt5-jp7SgkXVzHn02wWgtP4Woj17Vg3HMjW1xKT4sBhaLDOHPfKEN/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/gvtnbI_SZeoZo4qKe6kk66NZkmF3oxep0gQbZuWGY5dcN095YY87DUDtFknICWN4DUbggu2BmpB2biMNKhn2OpETjKSDcKDRf5X0keLSTA78a0antwIobUlTjaekt917cNC8_kPwBJ-sMTlhgauxH1T0MjJI9oRkTINUCQGUr1JlnTk7KyCUiHNDhVcFyFXhjrIs878aC8RL02-4GAIswufhhPjIHyCLEK24oejdCFDUdbzqnuQj7zo8M4-JTlul4vuxbrxU9epMRYSy_yhKe5H-3zqbr9jawox0bBOiDg0Lp-utKiUynFxpUWJrFfbS/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFlashTv.tr" tvg-name="4K TR: FLASH TV (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: FLASH TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/k3T3-M4Pt_Vhc53oMxscSY9TLHux1KB02hHuGbu1DEHsiNonG7dIViUCYwyqP2YmfQFp1f3FDz68gXX3dTCizbGaMznX_kCHTkwioknUURh8iGrmFKaMDzpa9cpz2pxXT5_aqBgqHPoxQ0VIw4rMYJcPW0kNt2lMahbBcN6TacjJALlUI2uay8sDsFdECOIMzjvDpnMSWI1gN2V058EGbOjexMjykXmAUUDN63Zx0zqFRGOmfrE_OKymiIVEv_ZyyTwEsges5MpXoG_lVsdjk7bvMEbkN5tI_z5nMs_K8egLzKcxMemND6ZKbdUHcG_t/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JyMaxs8Rhoxttn6VbekaJbvd_6Bs9q8TxIH04IZVSWaUiorkim_b8Q7nDLRD3ZrqDNe7QOk9YAFIwouzN1ZWG_ql5pQ_xS8s3bjPjiAKm0gDK970R7sLoJngASgsAydjS65U4j0xjcdi9Ah_1RSYNFzbrHxDasYX6_w_nT0gVGrChh8GEY6nBXbvQYdBnYYBlkCnBao-MSlkGAbXBA-V6qKhWve2sGJvfOSdDkLM0ODyoB0FiEhC-TKpcbDm_5ewTz5jRbJ672222XQ2nMVsf7kyiJI6Ta0Gf0IUin4RpUBPDGd2L_DKMDhuSWBmANIh/hls/index.m3u8
 #EXTINF:-1 tvg-id="kanald.tr" tvg-name="4K TR: KANAL D HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: KANAL D HD (1)
-http://109.205.187.150:8008/sunshine/WZDEK8gC3Z6drSbZtLc931h2P_eDmwdgr_0joMYdkjs0rZHvdqB3ArF-rvWgntZQAyPPiQcTMvwa-hTMs3STT4BwM8I-1DugPUCtSK7l7cHcQZumVtovwpN-CNj19_AO2MMM0_0kMQEP1OAMaEkb_hccvkdR-_01dz_1IkH-3Rhozm7Iu-b4I-FtMqwJMJitQNj_aoKPRIZCgRYTYgc6Uugk9qdfVmXq1lI58YIADTsKpCt1GJE9BkWDn868_QAUSX9w6J3k54uaygKTA6XmIj0FyuKt9gHPiD9f_vdwws1sh0begy6aqRqXV7arBlOK/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/-_rzyxa9DV1jKPFCnWY4QJj-2yvh_DMMP55-HwwRCfvGoH1vbSqQKDPLqVVs21nHfRWXGL_0qx2fxYmPeKDRUYx69L7hbjgS10DQigY06JBophsDuHOHhNyJg9jESTCUNLNZw3YamRo6d39Ojvw0l2XPoJWwWyBg8gCXanxdVeptF6VfQ0kWI79Sn_Y2i6qytxGLHpPnmn-Gr52k51QhjglcEPFAAN0wqpQoeSUTSPyC4_X4_ShTePpeRSviRjUXs-qbSPsYQJ09I-Tzz93fc-mmHjrCzasg5zc5fQytF8EHV6T4to7M4rfRjAWK8Gag/hls/index.m3u8
 #EXTINF:-1 tvg-id="now.tr" tvg-name="4K TR: NOW HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: NOW HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Xp7kCmHqTb0jIxCG_UEqpUnF-HCbfNVo_6n2ZzoRYWgwlpyJ6puS06QKU8r1oA5kjBrMq9BGryJfrnLCoQ5N7PHiMs72IUtWXtbUFtp7CZFFsh9vjSwxloc-s12B1W98GncLUZZdHeMLdIlFLWy3NoK1xqZHBjiMsBgUCYt4zZUPjIFm4yF0kDO0bOxTxO0r1oEjQCp3ImksQvL96yf8jqouaWPWN4uuG7a_EaVl4fwQ3W7DwW8OtQdCr-PiBGkPj6VNXwNpDIiOD1PbocuK7HJbfNBjvGfEtmqaLBVPVwAEjVRMgW8pJEl-ZYDXM0gz/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oNu9n0PJcx5t3LN0kxkl-SZSBBaKwzillQUpAysBpGof4YClt7A08yg59Mm1QSBSYVyH2Xm53XO2cxOh0U18S5DTqq7Jq3zyVbkmkbP6nW4qdrTM6hb3r0v1BucY2ISJ9mxSvq1T-iS1nxVHLv_sOM01VovDZgWS_aF49hR7PiQoG2PeXnxvpHPMU_4KnQU3hN9H7F-SqyfxtNjqxKrTtV3mgfzLcIYc0wSc-shDhJX2SQlm9355cbHJpSSQeXDIp7f2j_TRL7tG8It9ngmaSHmBFmmSpoxdJpComoW-aa6wCH_0lQ5FsUsncsBnixgu/hls/index.m3u8
 #EXTINF:-1 tvg-id="showtv.tr" tvg-name="4K TR: SHOW TV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: SHOW TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/DRc3MaSfSuHPnU-SZNWPQIeIL5bpzO0kY1fcvIfDKiza7fjsHUNW_AzVbpwcKofponsjWKR3nGAx3JqMY3tNQH0l2uJAyPopuc7pFQCaIGz4VfMIFI8kO90XcDhxacKvYM0YaYrtQ3ttm93Auz1VKk2l3ZYagGMhAKQemyykVT3UTRr7iMqybGTv9kGKLcauE3Ymu6cErFNzbZeoKWOEBLI55TqO7g0QKmJiMxfLQ6y8MoAAIlm9tuYDZqgCwat5ApAre-JEQBc_YQqfGP30VHfBEhpf0J49cGr6ARlaZeOcVNtgfrX8NNJV2P4crk-i/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/17tE7D7X2T4JdZZ9EgtJlrfWrZ8OtdRNSsC6F_-HEoXF0nB1SP9dfImR0SyA-ZoAACCcPRFNo1K4Nv_DjA8ajquYAKqcESsXWopyDLDmp1KhaJJXcPrH6TYlDbO9nPQuusyWGqo0mb5n1tcLbXahI22KQD4K96cOLWjW8zTogYyTsXhtToM9yhFRVqcwClBLHZOfI2DsFiB9h1ImZvcMQdUDOXOhnDGKk6FWtzE3LSl8v4cGfX-ZdJR_M6HUEgtZ2O_Xg6Ci30LrlD7R1B-2Z9dVGcwZTRoZBbajULCA73DpRt53G4ggVk-sjdIrKtDM/hls/index.m3u8
 #EXTINF:-1 tvg-id="startv.tr" tvg-name="4K TR: STAR TV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: STAR TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/EAfLQLrupZ204u9XcBqh00rL6wW4qai3ZbeWQYtb_EWDDs8Rtj0gpmfZFhOBAIntnTIWzY3eWlassXVwaIlWsnTeyvwTvbKYe1hC0wCpCKaKblojQ8202MRT8Xjg3qOnckG-VBupjco_T4ip69UcjUcHf70NYJXOwed1EuRnjjGtfEMQDIDmkBlXb7eC5ijhFrpbRdfMk-ZLWzvtVNJHMBpGoGOa3qjJR1nlnM65GAP7b1Zg5JokRP6ZycPzTzFR-0I65Dtx8hbLOeLN4hjfwoWs6V5SQPY2fEi0UQ3a6a3hE6U6nAgIBGggEhkW13Bv/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LMuaBULWTfyQw2O8UmRcW1-Q7UCuQ8W4ga6PgOPBubgZo4UdrEp0AmFsG3G8Meq1dVQyBCjx0n08mEz0TH7xMS8k5dCKhWYMC9olOG9hhQH3GdNOLlBbT9EMvPEuRpXT-xIwNAi_FPo7grTVIcXAjpmeZkKo9QbgH7V9KyLG-Y6l4-qIcc23R1YK7Ke3mnRBp5VC2vpa_W3Bsd06W-xyNXWZen-sKr2PeoJ_vu9sla3M0OdA-5bQE_2J0Jm8PemgjM88oSJ3phe6aKWx2u2rvSHIsLeslKiQsOpIiutfjI8jeti162jT1tEE4JQlcJJi/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTeve2.tr" tvg-name="4K TR: TEVE2 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TEVE2 HD (1)
-http://109.205.187.150:8008/sunshine/_-UcSh-kMZnopCJX9tecl3brYwDhEP9BdM3niq-V7Ga7cbVM6vjP9rAgRoDEx-mCs3wNgzVKqAaml6PfAGqrAgoYthQiwQR8Q5VKlmoCwmcrWUchN_K9oAV8NCFprN2Id14JPecjtr-58fNUsQmvRTAgy7zrQf2c2Uyprh0hsezvavOsOyuwPHQPQm4-TbHvSoYUKK8rztohoRhrYDIIXeoV0QqT-yxyKCPtUcpzlusUrI6iJFrjPFMM4tYf64uXVjIdEA6gY7IJYfLEIEK6eCkhhMsSRBcJRu1nROHHnl21GpfB-yf6nigsvaD5az0C/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/gMySVtmuT8yf17zdXDMzwGlyudUpvWhgS88G8K3OC-ijKGTqHzqv9Z1gyXipt_oNJl1yAo1KU0tLjd6F8LFm5QIdn36HJgMBxwSDwkQyCgzpUzHMRph2FEL2Sh10WpJBnEbFvV4Jp0SgQ36LJMUbxPEY5BL0UwOSr-T3HqOcqCNHf8yQ4hMY3PqWwEMBXgvdrgHTeLC3LyAeQzhmtssR5AhalcOGWNUA1EOg10SCnMts7HMo6lP_8M6qTrhhnFcLLhWsT4oV4BSJv5Tm7MKi3JotDSaq62Ek3rAXHQ1leNLVxXc12DYNW9H_sRiyOugB/hls/index.m3u8
 #EXTINF:-1 tvg-id="trt1.tr" tvg-name="4K TR: TRT 1 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT 1 HD (1)
-http://109.205.187.150:8008/sunshine/SLNIp-AZu01Eoqki8aZzMRNxxoUXWEUrn_gCe9uXfDzZTK-nYHjKXaYi0TBa7gwqoKcrc3bdN2Riuxf1a6tC-EeKgm0YEn8ZjFfK9KETKM00F52cLjbWqJrSXqHmUwtXPhgCTF484-NzTG-vNL0RYwzSebUO1uBVilXghCPI4nOTiRAfUMjch4J26IN9UUTKs0OHObtX5taKptNoFBBNqP-Exhl-fuW6zwK8NGsKYTVILiry4RAiL5j9_KV1aQbALXdGUeC_c889oqELFn4cBN-P6ZmbZhosycc_vu2P6zekp4R3_3Yb93dRcMwEqAH0/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/3TWPglW8WRggOWKiQpilAx4exXPx8VUhfjMQf91nKQ1HjLAknfwFOYKB5Qd2_G_3i4e3BXSuZPYKNbBdtZGixrc7-gP8YugNPXwaWzOISRA9dQbS9CIANwOyPG-h1mqdE0_on2x2jbqbfeeVxRPOdeTkFMcaPPnUdiQbHXu3hyj3PEY8LoqRSpVa2VYXNHElrkwyASdslBI4ZkI5I2hrJowbVT1cWQWATUz9YpGJD15VmwuvpVmdDkm-RVvQLqxq83g7dGsqR9-gmxJRNqYgIQ-vu9prlQDTvN4A0ODpUOMVUrNDbau7kxwKuZQ05yun/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrt2.tr" tvg-name="4K TR: TRT 2 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT 2 HD (1)
-http://109.205.187.150:8008/sunshine/-VpwBZrcVg0H-ddRpFQ_HTKjHh4jkBCNuJir2MHHBJaGb9LZYshi2-DiNbPCS-NSUzlNg1DlGs2ZHlF_0lBmaV3fPKokFOdX95UED8cE5ulkEki3bphDizRDzqCwhOMBiNDcysrWJD8-ZkV1O77htxk8sDVrbKpcg-T2JsK8604UdJZ4JeFs6pJS_KbYqxZKok7iscVZ9wyeaVryi9VYqev9L2-89CRCpsMlNGtYPAhnhDxs2lpuMpOnwbAXANfwWWEif9ykRY_CPf9ZfJjrl_MQlhToHo_M6bOVf9r9Eysn8t9P5yjESWQna24QSpBX/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/TQIOS_kCR91sCyrP-7Fsann4yrXvojmqlMHTm15ew_TTY07HdQdvoXyRVCI6PDtUXSFEypwBiT4fHA9pLm__DajYnOvFwci6dd8msXQBGTarlilgfT0WdNQYqR3SZzZnvg6TPAbV0DLZ_DsKRduk_39etY0nYhuy6vdYv4CZGesng1Q0DWCtdoLLDKCeqJTL8JKTQIa6JmJckk382uj8TpKONSYja-qR6h-MZcYb9YiZv3DWScKSgrypJNE8J-219BIsUkNHhgy0R4MYQheqEhqpB_l_LFnyL8eJ83f6zQL5e6qNN6xfQretSrKVrLrJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtAvaz.tr" tvg-name="4K TR: TRT AVAZ (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT AVAZ (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WzCIcX1NWGzpqvqpdSN24DJVNEGBQpRo0biTLPLiZa7mhZQEAM7Im9YdH2dniA9AnmNwMLnybhG31J-TMFkJxLWOstqiw1-a3IJnL-NflQXzuQPoOZ0JMWi2Mq7UtvbiM8SkiGBGQfIDrjWOunT15BtQ3Qk9SF0eer_tzxcTtLmgHTagp5z48L6u8sn4WiYS5IY3Ligfk7GqSrMn0sL1llAUovBB6RJdtGrasBjwrB-6mDa-7XIiCm_yhbb-YBWbLYCswfdmVF_D7-7uZbe3sM2cMFCtN04yd-zJrJO0hgvQ1TrwXjHfVRnNLcBBSxRj/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1502ZPIzoiasQKSI50mQc_-nqSB6_uFNC0YLh1jZ21REaFarNacqXqrxoSLFWRaQvreRBJ543A4E0SEXqR7s_A6YMqEHqdZjewdlUvCQQfH-aWTDZnoKg5Jy2K4eYkBTCUH32d03TAsPJE4brI1EhD4znT222wWNuxibVEjQvSxQ-wHZ-8I4iVIM0qPgOYKo-ZA3LshrFyhkZy1Mi8BuBE4ee5rNNqMKsd5hzuP8wzG-HwZwC_l_PhGo2L40VgaLi-HS-lQYA217u2boo5lQK0-jqctfGCJs1-BF2V8Nl2Pmm0MNWAH63teZIXdFLAe1/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtKurd.tr" tvg-name="4K TR: TRT KURD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT KURD (1)
-http://109.205.187.150:8008/sunshine/Ushy4AY99lt0_GCXX_y4kvEw7N7KjsixxZyOZmvwbFKoTiUNUwMpjOzz9aGf80k1c2ZW6t4_Lcbpc8tu2rvGtV-Tn6Sn7zAX4_HTz5rW65BrAJXMD4xQB92M2T9odeL_SwsDNpUoxZ8gcLoyVKM4DDmAE_h4c2LWak30c_6JUMxfrBYPj7QvHpUpJbaI5hOcLd7TAWfc2YsCs0JJuQo1AbnK3bv5focZ5MpKRAJ-N5orXfbJzra3GgXl0C0lXOemHKEu9ztAjPvig6DCiEI5Gu_fj9lr5w-qMlg_ekEuaSLFWw9DJfR7gHivdKNE5XEd/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/OedcuudHq7Adxax_SJEnYQ05XGxgN2iYg5NAItTzeXKCLDy5jjnmipaQz2Yg6KOy7i61H3ErEcmrgcIVdCFCAqXb15UXF1uc7JL1me71m_GOdm1xo6BIt0PttDIkhkZcG1g_IvCcsCCxBBcMxxo2O42ECHjn2Z4n2_rj480GwtPD8UQpK_lwtTzJSs-gtUSR-FykabhVGID4Twpi7PIOaSzSOBFc38JeLKX8FqDtpfHHeQbOxhcIeFTAdwOQSwkVlRJh9KegP9GnQy8mYnYMhfctyBfgIpk_gpaGGChW_r_mNthnYlI4nOfjU4WS_wHZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtMZK.tr" tvg-name="4K TR: TRT M Z K (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT M Z K (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UeSTE1emENYw3hFkyqQumNASqv3M6bsk4WPJowHMprV4Hd6TwYwkccjtHdQriF0n9-w9imyf9_a0UY9ZPOBqI8bA6UfqMR9bwN0jBWFuLaMnn0zNA9CBgIPZZqt1ZSY8WuIFwppWZ8lAEHn-t5UkvMuxL5eh7Jy-qBhOKkohn_M9fMhqShtapmUNEbHQqvKttne_rNaIuEPCRI6jHVkMZRVgPycOsfUym-Fkregf9w6Pg9m0CVQ4rnzET-u5naOVDYUn0WJz_jffVCkaF0Nh9B5Z7dZtB1vlOgp0CzqaltuL-fxguxHsiK063Ckzv8l5/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/whJUgHnL-wYnNFJok8RPYvo-M1LgrHHdtF1nNazl_9G29c2qSbLfQgWJ0fpli111W92ccfYjsN8uWCxCVWGLZE5XEGiEBx7URn8Gw8QEn8uxvawipI_KJAnoTW5CMyLu5Gx0ZlXeADYLPUOsq6qSVaGbuGTqz59fWjevt34J69B4P266zxP79rrWAGZ_28VSiSoZo9EvsdgwEpMzOxx4izWsglg05JGReckUAbAQSzBy7-mZxdwKOPoxucM9zeKhaynZ--8jNEwEzEZbjuPS0p7jTCrFrP_t4eHAXGspuqkQrnZoD6r8b-jN7NNXj17B/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtOcuk.tr" tvg-name="4K TR: TRT OCUK HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT OCUK HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RhDmy64fT78MgP5RTOPsTDMWA5xGi-aUYgdpb6IT6XZFalARIPCw3GvjsjjzmfJGPXV4bxBzoIJgb1xVKel1rtKoeA5bTtadfbrR4-f_mkAMmuD5gQSBEQX1tJzFBhTPR9eOFgSCnMkxf9CiLOjHneQQNEfr2VP0jnfMpza5regVqvaWmCd03IGebbhMdkWPrU7-66tdQbCgk4M8PC5M2uTFfqKqJf5thHdPE3lWjETHAKKuFibYruF3XMeIbkF1YLxG22uut276W3JO3F6AGDRJkmF5VXAJehLXEC8_UajHqJ3yk_DQ8J2Djx4ELWym/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/SZP9FHptcKN1Dane7-fqu7upiUFXQsp-78iN9qIQAY5U4vJ0RHfw3FD-l9MgJT3phQcIDbTwVNvCoxf9R-5lPsWFIiEIEppN9DKMTAuHTejD51cMU8k2ltEiAF4Lty0okqDPXnh16J7KI5rBYRVOIQY5F7SOefQEQAks8ws6Co-hwoDWw2sUIiipnc1CZJGW3-VA3apiHgbQeUeCZtFoTEZjKrQ4VVqE239eNfxxG1qIos1BbmKZDvZCyk-cRZ3gdDhSiY2JoFgz7U5ExjIBiZEtdiUX9XDpxXlhsMGfeb32UXPC5UO8Ku5DeswSLpI0/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtTRk.tr" tvg-name="4K TR: TRT T RK (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT T RK (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/j4KJcLkWimQxombsBq1BruSlAdGHWmzTw_WYr2L5-v3A_4l79nc8dtqV-F0UJeDM9-kIfJqLjhgPEKQ5P4xKdgXp4iVVtpClSfjvs_9KYAxuu10GKPaHe82wp_6ubk4Oh2Ul3zHw4esXXGpqT9ZehhiLOHdBN0_C38nWEjuFI1V1J9hzWXgEIzTrMzNkce5wRRcbGqq0taX-Vkr7xagWZ8iOi0PJgFD3vPqe4ZVenb28vAYUodgMAvsnKTPor5Lr52cSeW4rCwuJCYGDu-X_O9C95P00VccpZbrWNAVBFsKVEOIiEI1hd3j28n-aA5ZA/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IMbNYnome9V24P0zHML0L4yoA5AnP8a4MXAhcuobn7O_Ka8L4IQTg0GfF9m6bcEoK1KR67HR1MzHn1hfEptOstDR5HQ6cXuVZNKEnEIHAFRfUNmU22vtK02b5IHFx74beyA70mriyeVIHIHLw1A3wjDJ-l0s8w2PzBEQl70Gpn6MGrk55F_Qxd4fb0wCsMCjQpN4mb3bRHmBQ4IR2zzDKsnwwaytGevF4aLTyNvViM_nY8YVD-y8zbF8DTYYdkaabs0iqGXDaAEHCZIuxnQC1ph_fX05ncuL0DkXvvcUNo4AjEA-ZOHh-pUxuLl2LDMq/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8 HD (1)
-http://109.205.187.150:8008/sunshine/IPBIHKHuA45ZCB2wKuYbNmNATPX_FjIFRGB-0EQUgo9SbZntlm6xRwGeXgMmim-_E7T8NjMyGjX2-zdDKXlfFV5lzY6sTl1FjRWx5ja0PFVk0pZjLmHy-QuFzR8mIzJsEpyiK5P6lw1HdCzdqLgAtROs8mDEItJ38w6Q3o6sig63bMM_280lraDDz047i_RvqrzloeaTmmb-iKHHHuwRvR9R1T6x6NXnmE25RbzqFzW5BEXif3xkhm8rbT_-iy9F7WPpVId_fgmHETWfR90Z0JN3T4FV9fbx18h2gvLfWf08rWsiOBTtGeQHkMq7XPpH/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/wJLyHIAhBhGo-GwEo435zZJlQEcfLU9bjSDSMBtugeZvoO4bXq_G6R25jiQdwEa9FPxnnEyhGaG8Hyl6pemD-gQ9h4cVKdvVRI8EmcQzK3BATKjdCS4nEneolkKktgj0G2_VDWPeSgJzVIIwapGiJolr_nAl_fmKfLN4cKsfP1FXuvk8dF6AZ6GdZeIJffnlD36jQuXnmicAUTJMcHowlyljsIOC-fuHckIjpHrPqVjQOAOjETD_DkK0efavMD-wit6lq6XVZsj0FPsZjhfnv1f778jcjgFIZe5F702mBCtnzLu4ZZXPcrW1jd8NzwNY/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8,5 HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nzhJqR1i3r6m1N350GhW0tkACpDCGMeLJb6sH2f1p47BXEgHKZDImEisGfCIk1_NKIjcGLLtptOBE5UIe-vDl57s-aLYW31exNBRrWCFYJzLIdPSayBbaLiNEt4zPurCmcBIXQe3U-SMbXxwfL_YXIso33jbV_AQMRyYBSpBLsMts8Z7WLHpOyU1RUsuUXcvVsKGt0ohnkwDmMgLrxWhZZ80doxVqM_qfOe7OEUc-fHG2Bbuhrq1sqCZoec6h1wu_nh8iKZrI1tTL0eSxvzBkDdCulf76dn9kQwyw0e8pSkInJOfidmo88n5Ziyf7opn/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LHxO1nvSTrmjHGsEOcVjF7HdMfTtxi2vT1jOYOZruDP5SCzve-zYRgGwPnRAxNzZKy9kNHB92Kn0Js4Qpez09ggKUGAbDYkSTWDg8crH926Bq9pMx12MrxmbHVO7c7JLa-2K3zJ-4N9pxlm3lHPhtcRtI1F1THTtu7UNYYE7hcJZ8_k1zp9_e3HnhN15BX3zEvuv8xFdQPUy9wBhxWyK-2zB8OCToi8u9Zd_rjg8qVDJDnj-LGYAXtgbYdhXxJw2vSfC-GQTYyFYu8o1Gk_cicNUidqWCZq0N5l40M6tEBITDlNVht5sRyr5lX8COHfS/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2.tr" tvg-name="A2 (7)" tvg-logo="" group-title="📡 Ulusal",A2 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3WsB3qHk3OxPUFvaDyqpqDkiXamk1HBNy8oJTpc9U3pF2eKvbZAS2yyf_V9bDs_czvpo2xVCzqJS_FZzJPTdJkSTnUjrIusRB_rijYepo4KfwbimZLUjm5ynmEM8ivmfLeoq896P3DXI1ItXmcQr0LdjIqBbW_YxIN9deiet4RkN5S_9g58RUhBxGz1AMtj2-jiqgk8b37abvOrJOuiG8qpyKVa2WDAJxMRYFqEbvnRdkiqVIUfY0NX9pHpdrOtJR2GITb69Uv28pDAJgW2RTAs_vXiQW3pY-imHnRVMt9UuMB15h45imNL4pH29wDFM/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sfIGMbPYjOnxCzGUG65KP_Xr1wqdqOLWSpVGCL9g7IrO9wvCPafsXpgSMZpOXKUULdy3TOmgP6wHPr83GuaZj2rFt8EpnBmgh1YjTUK33ySH-x4_t2FhTzcZMJyo-200_h0oLI4zUEEvbsknv0X_ZXH8etUR0BlRS8p3J8guceiq8O6P_9HquDDchrPwC8I-6Bmkdlfh2g-xf2IUcg8NM4CYGdQ4GlCbQQsGEPLIK0Nr64c8uEmEG8zvt2xLoWF_RRvs0eR4d-tcaN0PMAVjwFZJoXjLK9RWylB2Due07ezXGzIy0Xv5K3loELR6_0kM/hls/index.m3u8
 #EXTINF:-1 tvg-id="a2tv.tr" tvg-name="A2 HD (1)" tvg-logo="" group-title="📡 Ulusal",A2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sUrYP5qdVD0Ohsuc97H3hsLnmAlMbTtkwO3WwT3l4CTy9O1XVvaPRfvZwND8KyZt7FBuarz6q44RTSjZq6CMneJdaM4UgUn9_B5mwWjnMe8A2SSzucHEr1DJDK4pwgPDft7MFIME_IFVzZc4kxY3cFElcC2pfhL7xCtWzJ6usLi11yJlR2upJx1xHEq15YGn0bM8i3D1vf54xnfmu1qPRf4CrLILvneUNic9WL2sdoTk2v7n_T-wInEaXj-A2qF6IYhpcDaZdc70eKjpJGq_Ey8lXZNhTJMxXGGdvBK6fZegNs_akn4fj0hYE7pox4K1/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TskQgZF9s526TIy-mFvKEebPpZpCVkfbDfUAzE96JEG8592Q0aEDjQdFGK2zFqr2aCNFTcAmOKVRFvfV7Mhn5Ney9IvEN_t6pTuc4Vi2C5w8av3uX3gRpRyjbZZGmMBH4NDpzCGKodk8GQTP9xqch0w3C45TDZKNPwFwWs28Hf4QKnkKf-bO92JhFXqFbzYFAavZ5ZGWqFfYpkdpMzV6VQAsW2wlA7k3lYYh4_yIYheMv8U6EmNYkqBrNLc99Ytbsm2LVgl_oOzEqgkQPDeCjae9cYxiCivXdnWtAaXsZGmv4mHK3s-g0lqcXvaxAh6n/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2Hevc.tr" tvg-name="A2 HEVC (1)" tvg-logo="" group-title="📡 Ulusal",A2 HEVC (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2DBC2a6g5IxeJ1btQCcXUPgMew9j_k_9800DRbNcQEqxW5nkT66R-j81o8csKVEI1x2VfstjwAKbkgYQXxU73Cp4xs6Nm8tXwJIPNFkz2j1OomLCBs4mpDxAPbl80QfROrbRK9zNLGgvulHKOl8g80nheYANxurC64z9i84Zfov--XvtdZSRiRIuDqAuoYw0lOzFNHuZqaiGtbaAsGB8HEMsjjGsnT6TSOI8Ox2irhkS5y4k6Cq92Aadr9vTLxuRdzGgbSTp8M_L5HOv7wjAhalFsGi8MgWRqIoD61x2NhULb41ZWTBnQuJAvT8-gQRc/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/D34132xPtBa91gYhm6Q1lVlWMSVmPCHbN3nnHaF8gGWK1UPJ8NlZ_72-qklfi83ab3fRxQ8jRPmYb9TcWh7zYl3NccZtFe5zvESNLAuW3H84Lbl9x6k5oNm-s0rDGATj4ANlvVNS8d4oKzpSvCYu-wqdzTnubItSDTz-4yMkLuY-2jn31m7SJFUCrj1QazER0ZxHkFJW6rvvII0AWjeiviEslNMWxb3tHnOTXA4sy09ufmRTaHx2ElksuHBgUXnL_fLOnoQGjOjEBjL_oEmZ-5ZJFIgzQhTxhzZ7pJP9Ixp8_Nhh_mx_IbGiR5a6tj1y/hls/index.m3u8
 #EXTINF:-1 tvg-id="a2tv.tr" tvg-name="A2 RAW (1)" tvg-logo="" group-title="📡 Ulusal",A2 RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ORv1PjVOaOXMQQlci5zsFhJO2YIKHRoI4hu3LX7MlUXzAw0QUhCz-dhnePzmPBIOlLlEVNTHe_GF-s3XIBGPktY0DgUpWFyfixiOMRwfpTa-_Hafbtc_BMF7fRCU4tZV8UE5dTzv7tGhFaaA5rB8hRVKhlP4BzWxuEHVs3YPKWF8tojywnxnnK8TKVc5uzS93ZBPxQneiQBHPXn26PRAA0MmDKavMat1_EzfT3gMpNcVh96-TJHwq5T1qy5Wp28Q-cH4Uz4mUfjXp3i0TptwbHqR4OZMPLQgToAbk3IO7aBu9usdzfjyXR27We8s2xke/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/90hLv48jFY8xr6HDFfK-5uDBOKVmzTkeGtOySp1a8esJ3p5x2IdIYkIiAmgFVuTbWbNZig9FXa-sHNA6Z22xG7PsbsMAERfkcLGFfJiQq3jMVJsCDgk2fAr5fwfaHZhMzSE4bvZJyO0pWaITtE4Ohkqc72vWYFNzt1XuolMFPOPflgM7DGFs2Ja-CjPtAXusKSv5tfe2Rn3R6TvRrCxmLc1l4Js7POllR0gZaDmQnbsy_7KI-Acc4GRQ4Z4S4FLxgdPpqAXyG_rCr-OCATgPz8J-sqhxW5XTrE8U8JOhckvExZILtCLOhmrEuW9xPMbc/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2 TV SD (1)" tvg-logo="" group-title="📡 Ulusal",A2 TV SD (1)
-http://109.205.187.150:8008/sunshine/Fux16EsCxg09_XtA6hROziIIeRby-NreJ8WAACQrgv87fivtdtAX2VbZ7w4LvemKpZRP4-sZQrFUWEeGTxz5FTNtvUWZ97Wsm7mGrCmeJ1OY3gW6Py0csX-drogL4u_fymj97addeWYyDrbXXLzVTR-e-JsPU-DMneJZGxySN-BKgaAeRrZpjwgtcuey-E5dbUHNYPPIlzERqcreKxTOHC7DVKvoYpDJY64qPWiKmU0O7RxNnROcIkVgbUNsxv2a_3eFq1prXON6xzfTczu8Fegx8vTdVC4NGc6PAG46SpnAOcqEZC_0ToHmk_URIiJi/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/nfIjrxE-Z5aLHsEFfokp9ys7-vDZUrthBGjPkaOfdxY6TuqxAOwJ9FrgXIfYk5oriQtdjxK17YzvP8t0Pn931tO3MJZKNekdChaMYwphb2sxPuwvMhNe1zTrwxT9PLXW4W3P5WLJsos6-LLc3K88V-bpdiq8pQ0p7BWcSvXQ3QGgJ-PAhACSd3atkFD1Y1xWRrsKxeQ9VhhZTzwefdQmM_6DixAYaGSyFiXu-we4rPEzVL7Q43GQyOBr8oYWZKx5EgHz0UXkidUeqlItgiiqiHBSuIKVoRNY-bMUHAusvGbeaqaHHcZDJUj9U6xtW770/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV (6)" tvg-logo="" group-title="📡 Ulusal",ATV (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0Hw2kDs91sk7DiDbj6joX9eLFxe0-qWbpkJxA6gVj_8jCQpsp-4wd5jXHrv6wyoyfR-4QwRoyBM4x-83vGlbBKO5jGq_sfbXsyIc62-qj8MR25BfRUdMA-ILIcb_y8ttWfhQ9xq3W--WhTawOMUWDB3JOhmP4pNsbaishPGRI8swP4hcZ4bO21cTkF2bjH_DMeLyVOaF4lZGQqs3KoIUbxmX5T_Y3QxwsiYQjRsi2xOcYN8qaF6dP5YQ27qYzmniMyd7kzBT_8vqBqT185fQ45kO5E9PwWUeCJqX-wvXHWhmwDIw6xjLij0vvhLOkWq6/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Y6uUE_TtM97GJOeXoiRc8qfwvImltQzecCQOE2jdti-4EdGHEMJsa0FgT-vJSRnY5FLv1L1_D9mNwdVTXrWYGlr_tRRrUoxHsLpXvlXftx_2yYHE8JOwhhBoX_i7FEzX3Y5vI8kgKzRRz6W9jtkFrVBEucP1GVXmyq90pWvb2YoQphPmf5RqIDye3_IXIiSvALXrOoizlawfg-nEOtptuOLB3d1pjV9BeAkVLpuR2ZRJJBMT4jRn5wE_LV5ZXsxSlHTfN1JQgtalRvZ_lY7C0MNhQkgEwM0ffP26FI1qEYGBWBR1yHpzguiSTsURgReI/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV (7)" tvg-logo="" group-title="📡 Ulusal",ATV (7)
-http://109.205.187.150:8008/sunshine/nFNnQjud7pISe4uZHmaW34wxSq_3asXaFE8G-O9xPBinGd6LJzw00RCa6N3ljWu-UObWYHZmO2FE9rrjakF7r247goqTeZ2Q8DGr29Gj-U9B3lEQe8SVBaodiLKU7VEMS_zt7ttIklKwbCAsHYqVhLQ8jW9PjZAp5VpnuEbJ8kYtfXmZK1tvVL5sPhAxOt3pcKL0XX0u4WgUUK4YhUxkCxLCGzeIkhD_j382oTKlazb5kx7wHtSWhFU2s-pkXQi1ZRuX43iAcPvLN3DYMAWdBnhHczTfJmetMoVeIh_OtrWqFmJP5vcIX2-cJBLc5ffA/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/lw40QNgDq1LubcXlwPWqvH1hPWYpUEgAb5l5T1qmoz0WUtqLiyuBTt9kAKR2DBtsOPt6PaL8-DzrcZJLhJTUxE_-lbjFJsJaBGSXY_RhhQ-Q3cLxtFPo8PVUwoM7bGe3HbUpNqv5221CclMsmy5LNVQkZ3bxJJYTrziRQj-hjambHY6Ao4kbPBXFx-s7LFpBbc90zZ4VrAb0kX5FB-PzbRjX1DyqkVV6QryswT2Z0Xkd8AoVkaxx2SYvPKPiW7qwhB45w1rif6Bu8Wl4wc9kwmS8glkPmmr4qgaGuqIYjmFlAwjzsMiRz-mzyBW1LMsY/hls/index.m3u8
 #EXTINF:-1 tvg-id="atv.tr" tvg-name="ATV EUROPA (1)" tvg-logo="" group-title="📡 Ulusal",ATV EUROPA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lO5V4xIoGyajFqfY3jUxmHialPpSwJixLeg8hzqJGeZp0rqP21khmlNb8AsFX0gS7b5wjiOwy5qd-bzkRFxIlwy2fpuDlUFy5ZjRHxO4rhC9lOB-pxynHMuVrryE-WZT6YMSx_s2LGLXML_n3alc7bce1RJ2PPMvty8bf3SbaF0WeSUfuq1LovZwAlQruslqoE5fDlmb1ZUgWNZ_UMCTzq9ThYS-OnoMFXgq58hnLwa_PzJgIqn0oO6RFJLu7i6PfjU8VvKISBhfM7DpuhM18HMvcZVZztgwzKKKupbK9hQesLwH9v6_xg5_AVMkmO0c/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/d9cr3WaioxyyieehBR-y0aq-EpRIVs818AXzacAP60adPQixsEMQrOWYEZ_JAsSEWnZwHIqiobUAE6UcsWQ8s94uzGv6cpnsPKHJJXeYo2RNFNDWXkaPoWDE6UpWCtjECDmqA09h0fZevIHY8ajKMLvqXz_VrfcCgvWdwHbCmpKFYIsml2JH02gBQFC73aVBrXQ3pN6po7TCMSbChoaKTgTJ1S48mu9r_9VNH682MMkNSNPBW6tUp9KQFUz38VuTa3uV5Q-p8cTNjrc66LTb5HyJ4fNxv0Gff1m6pGNRjFlzc4bBzVyLBQ-k_RDBmMEy/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV FHD (1)" tvg-logo="" group-title="📡 Ulusal",ATV FHD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6NtO2yEOvGfFTfR29ji-1Ne5sXCnwrPRoUDUvkumBqXUgtmB-lrr6HKeOG29tg6p_D6Gcn8KRqov3rr4xqIHtI8ypus2I6x1d976hZL2hYp-79wHiVDjqGq8eRc_UlnLni3w-PiaUurKtvI38W2CP5XZ5srNyfsvs7gwuAeObWB3L3G6XvXCaVu-prkhCeDpJsLDt5BPNYFuKN5X4mtZj9ibpiBQYSpameZdZxRJhjHTnQlNAVwMLdRDMk5PJFKMlfl1wv445UrIDJ04py35oyPQHwc7RaXmpz-3aPiYY9RDNp0ULLJZYPFDqKJWcjn-/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bdSVHxoxx9vLft1cN6WnRezPzS_g2zNYzQDXVJL6NiPD9avK6jw7rXu-aMN_9FtrlVXwgfr5O8-brAezZHFJ_iNJ3VEaBK4p8OsWLSYm_nk8KmgsFCTcNMJTxMweKa8DzaSW5VBnUMbsruc8pO2RZ6f5yWSnV9_gxOlFWP0Y9h0qfSmghzbTL2QF5o56b0Ck7ZoRgN1fi8poran24mgsqXY1VlgvezBPD8Q8Emi6G0hSU6rZHwB7ABK7Phn2l_pIL4XHLfahIaLCI_eqgJyPP-zA6C-xSrv1APJYfS84HFADeEUz0b1Oeq9iTlSIfhaZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD (1)" tvg-logo="" group-title="📡 Ulusal",ATV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gnUZ8SIyQ7CEE0ZSRJ3mmlbD_001zHkM2zJRy-q8b28rjvtaMQzCG4nQ3VbzlDmfhtrpUVyUhU-5Gd21LB5iydJp4GExQNsYwJS7MF1SwgoHxc8Bv06IpYOu9hfwav6QoM29Kwh1mCqdaU7bI6ngCPnL4bLiZPM4I9HjVzZnRJ4rckbxcGeO9FLzk3NuWBnMWkPKCOGOhSH5eJC4TUDMv7KXLmKnTRJyAlXU0PDzVOgYrB7_i7zzuvHE26GzJ5NdBm5FuX4J5FVPm9Ofbp1hxML9_TF388GX5N9IUSeYCmK1g_BR1mkIpMta7xkxX8Ae/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IS9ltiURl8-Z5mdKUZGGhuKan1DcwIA9bXEwmTnQJTSESm-obtWY_JMD3f1_qrYlv4Vjm6KS9_iHs5m_xpTGHfWMYkrqbvdSW2URBrH7plhQlKt87ovzJSECnJo8obZGXur1vak7Ykdp-4q4MOXVWz1lMxDXcJ_ABef5VWnMiCOLpiQS4Ktp3NQ9Z8O0tTXGWDnQNbuy6CXBjboWoygIrRMiVaZTKUr1J8muaHfl5amDeWsrkjzfznncwFVW3O7HYg60Cw-Ltaqrm7aPtAkMPwowXHZP2WpeNMv0aSP0ksFhHYnXPKSUnlw7bn56Gnjn/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD (H265) (1)" tvg-logo="" group-title="📡 Ulusal",ATV HD (H265) (1)
-http://109.205.187.150:8008/sunshine/FiltOhnNoLb1bXrNK43JnqZ3pAuWgYewKJvwVKLUJ9E0wXGaxnZ_CRSof5PYJtbzMvI4clKUIkd5BaK0EcMSSYLxpUZlG-hmhtknMNOcsohXvetqA8C-55aLJWhkit90E1rs9D7MNA3hHkx70Ad43ety79u4wfUXGV7E5Bn2QpBlKsTaa0GaeW2W9S4SOgNXu7TGiJBK2W8emlx63ImgBcp_JDJgm1omKl-D8Gopvm8CGKaWFsPcWHKtdoc_M_bu1LT1DBT9FWl5NYf0RVP2LfMtti_6FboO_3TogileZiQiIATp4dFKjZ2Th82tezMZ/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/OaZBBJ3Anm0rzN0m4BSZc1SuPrPVP-neRINJABgB5jMlbkjsGxeQjwpy4oDa601B5KKNTQIBs2bDsTPLWOSd_oMjzNWKYHzZqPFhX9EA9OiU_wPIW6i1MOrYQkq33cZLwl7CwaiFw9LF3lhUgiTyp16pviPpkj_08AGjcNjMpvZ8AK38VH_IH1WHBzeudfErule-3lQLuzeWA9NUEV8rZ7P_nNUBHX4RLvoWe3bYMk3jGJadBcxL8YjDItIVSNHh3tdElvboV8UxS8WzNVYo9Q9KQenSTPWZs9vqbxbIa1DywB95adtBHFSO4EkIDmSn/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HEVC (1)" tvg-logo="" group-title="📡 Ulusal",ATV HEVC (1)
-http://109.205.187.150:8008/sunshine/5mJQ388Go49Kc4ZyeO9nT-Osks2eW1LjRYD-GHmp1LkGYSNxLSCwwEwZTCGbQXAvlYfNZDgxu3ih5hdhJPWzB4vgm05IpwGaFUX70xCsWkjq3BtiH6zT-3xD-Jg9TuTxM1qSDqB0g_NliT2u0B9UUssVlV9Ikt1651QhQ4WVr8HmLm8X7ywP9hdV5FoctIDk2w44AR93Zwd2PH793EjJkf2fBvYJLsk8SxP9CooWtVZ910OjhNrMKQDrZqNYoakap90TQu2GYzk7mwFbERtCExRoUwLCNK60utQpIUfpVjvieuSz3EeOGrsi_xzGHdDn/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/6HHKnbVzf0IYxswb0qXHccFM91kSZdLqWr4LAJ2K66iC_IjXNLNPfmAPLnvM0m7tpmK-8q4Qnx6bEKDsJAyLe7UuTWirIa62cWVPDwOdlivrabYrNXmxSPHUf9F5JjxgP9fGejNAqO065HCSrObnau1MXe6VeG2CPo0VH_TpBR6-oJXLIgq3ByNHftdevpdcGVOtZSCN-Qnql3XjOciTKNwWsZR2aIsEawnPhFHn_YbIexgL9KuG_SxC8rBVQxhqOFl9ZCjv-c0SzIAoUwBjg_WtreBch5JjmBa18qspaPDIWFKm0ez-UJqsgt3I9orX/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV RAW (1)" tvg-logo="" group-title="📡 Ulusal",ATV RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jSkYhThfwfhJixQIWIHoeTYQSDjFE0-fXSpNB_pJ7MVgb2vFHCK_UTSYDj70mnndgiSYGlfdGjkQY7xyWbKJ5FmMmMqonMsCdExuccQjkStJjt2GjoWb78hEEiIfepuATno5CR2w23Z4C_JjKjTF4YLvyTdcW3SZxx3k1i7FsNTQ-iHqt5Sf5M00geqEKaEdogBquhbOROB3zISgatiEsawt_OMD7ABCb2d2TvRQRedkfTkvY236kWA1vz85MSEM66oLudRb-H3Xlh1cLBONQBO3nbCg6qJsh_KFvRFtjtpqY3YjApXRgtNEu7Ni-BoS/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ALD65wXqa9jmU13OZT62maGe_TKtOZimOwbIY7J8zApf-NZB-lPC1DsKLKyGdTlT-r_iLaIyAXk--ORA-n6pWCjFJDi0zUzekG4biy4iRw7jCkDKVJbHlqDpyP51HhyDCGsRLqCnes1MfyF4_26fdkWLcCX3awgUpF75ETvX7nzYe4QVU1mTXyUpeuhUexdsz0BXBYQ7QMeWfYh9QNAJhlMLybomDXchepi227gUpsIR_2yzVFON1qvv1ArO9Lwby5qsa9Rp8vBkDA1_nmXtKSrB5Y0-0m-_LIg19Aq-6HMnYU-qFWfpBDmzEAO2zdjx/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV SD (1)" tvg-logo="" group-title="📡 Ulusal",ATV SD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0miHyiwS1oFss2Fh-gsIiJntUTfjaep_Cx2jfmtRrNKzyiYeFCm6qpAfFh6xDbP2PWuj-oESEj7cyXiYqijBO2vBSRnt3Gh5e_Bxo8KkjTQ0xeumA2xzUQslVzb-RjBesahdd8V85iku1Nx8Jc7-EZh7-bxIyq8Elgi0989iSnr25tEjj9x0j-tdE0OQAZAtCV5703xNbgaKZNm2w3Rlrgg9ER960Qclr8SYa-tmF-2CG2VqBdfRDzP39gRYyDCbiZBQvXs7aqSsS_LSgE7fpQjtiGwQY3mUU5K2Wfd8059j8r44CjjQxk7vvMICxSEC/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NWJMN6AzYrKOOaBBdtRPC1zP0m15RlDqhVhVF9Ge5e6a3iI8EV48hx7DLkD9eJ7bqFj2VFJ1apoaPfpCy1p1_tupsbvLV6k91bHWP1Ffw5f6e6Gy_T5sahTnkFfmQJLe7cHGw2vYHbEGZxxl21Q4rhRMYERx-FzLxwvJNFwh7V_qjp_BMQpUP7izfp4J8aVhc6zOfZ_0hX5rhQ-IwKqaJvpp4ReNdXcqYhx7g11YR6IWQraHGk1b_YY-W4KNuLfhNwVAP7bFONWveOsGaWDYEW_kjItectz80xFWS4diRe5rQNXCmxe2cfbqsDv_vgLD/hls/index.m3u8
 #EXTINF:-1 tvg-id="AKSARAY KANAL 68" tvg-name="AKSARAY KANAL 68" tvg-logo="" group-title="📡 Yerel",AKSARAY KANAL 68
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F955806672000000000000
 #EXTINF:-1 tvg-id="ANTALYA KANAL V" tvg-name="ANTALYA KANAL V" tvg-logo="" group-title="📡 Yerel",ANTALYA KANAL V
@@ -5301,13 +5039,13 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 #EXTINF:-1 tvg-id="YENI KOCAELI TV" tvg-name="YENI KOCAELI TV" tvg-logo="" group-title="📡 Yerel",YENI KOCAELI TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F758663570000000000000
 #EXTINF:-1 tvg-id="AdanaTv.tr" tvg-name="ADANA TV (1)" tvg-logo="" group-title="📡 Yerel",ADANA TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3yUVkOebAh9NBkw8qhnmEjEA6cbOl-HBPOq5YGFLKFZdicOYFtOHKGgRqdGOcIZl6qtJlZDdZqmMPMtEaZ6B8xjIOuGtVUFCc2i6SsxTS0-6wiGbIq9DlmBG9buotzw--42TNWWHbcASAM63lLRMTIFv5KUcrDMSkHt8AQmMEowowry7s-aknTodPW-IbjUjIA0IXepzHEcx7LEAt2wdXnmk8BP00Fx84EBp-rBn9E_3hSL-1BzD5q2rQO9RTx8StwBcdiwXAYk_THaeJWWn5GGyd1TJflvtbx-9Dhqpv1of-zv1il3bfiG01l-iG6Q-/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sqBGpiV23XfnHI7hY9LOgJKEyRs85nCftt31dpvIEbkjMPGHC79LY0k189Hp7lT5jQSGKQml0TtfPjk7gUTN56O9FORB2ubAulhXG3PDNsrBq4ZNRVfC-eqhjMY_uwgaywNrV7mSXo0G1TLzn8NqbTGzr6vmSgvEfYBLTeGXqOBX8EtSEcIWjWykOt8Y8FTC3NvcL1OD0pQoLgMGXPAK6gpbguBEm1Eqsg1l0l9VRXmAd9ZH9HOfpdRKj_QpwfM7sy3ZdPUO5tp2agb0_aRns8um4mqSgOuHsn2N7MgRYRbvesvWrzM02U7CHJhQ4rLG/hls/index.m3u8
 #EXTINF:-1 tvg-id="AksarayKanal68.tr" tvg-name="AKSARAY KANAL 68 (1)" tvg-logo="" group-title="📡 Yerel",AKSARAY KANAL 68 (1)
-http://109.205.187.150:8008/sunshine/V2Yav_9zN2UhQXNPQDQN40r7Zf8mkdbr6qBuv4skSdiJZCHrvknC6OinBEa6XVSmDyTQpQ8B52E977GHqWrEFXiMzSn-bW1qa6Zj_GTBYvy8UywU0ViOHpMA_kIhERqRECftz5EOKAg0xkxG8T8z_15OpPcuNgZGWGgSyZnhVuWFeqyFgau5ouTMR1RVQgM0OS4nDQGsDE5W351Ca8QHg3Gk7SSCFCCYkhcZji4lrSbi-7NJUFWozHLOuzXl8mbBtw_jUdfpWH2x62Z_KYvJXladvq2upmyUM01DznJ_pjF3yjlXsACr8Z9Qigi0gnBB/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ty6MPkAjsTeGhf3j_C44I5zwN8QNIRAbOIZG5aPJ_NDrwyerVTzyVIYxWYoueJ7r2rlpUZOQvDHjWfl_cc9ZN5suIKXS6-2T1Z_I_FfsGyUS83NPuQUmBSSzt8TOGxbqzf6bBifreLnSjyqpgK60w3I7xkWv01s8AHcUIhNZuAmE0oLt2GcsuDgT0_mHSs0Q7zsfbBhbrBrET0Lg0690SRoHvhrESxyxMbdcVmqD-BE3RzOOyO94KpxQsn7did-ohg5BmmIXgd1VDKjJ5U4KXksFidqlLhoHuiSEQy5UecAdrPgcCPVxPEPnAWM9u68N/hls/index.m3u8
 #EXTINF:-1 tvg-id="AntalyaKanalV.tr" tvg-name="ANTALYA KANAL V (1)" tvg-logo="" group-title="📡 Yerel",ANTALYA KANAL V (1)
-http://109.205.187.150:8008/sunshine/F0p38dJs7GXd7M4FGD6wn8581mowfP7Z2rxoouM-UjenjPgcaovQNUYZOJpDNQGFM0kUwaYWCaFd3otQEX0k3DKhizQ2k_aQCRlybq-hC1JM7jAJxOvqiCDuhv-ASFYw0cw7A7HuI-0Cuk4dj0CbQmxM_1WZwwU8LVHJaGtaj9lxszIuRNcmRS-NOFG7Y1shoKasvbJhmkBqgITSjjHC1erFgIGU28PyBh1ImSPv5jNWYprmTdqPN11uDFXTrBAe-V6rcAi1gLc1N8QokKDDIJIv-AjGLILDIluNRekRk6rW6iZULDJAothZTihA6W24/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/aRIaQB18VELaKM_7jvt9jkOzqjT_vK4JyeCsc0lLa1N8xt_J0_dx4j8f9UQnnUY9U3abDc8RBhqeRJSZK-weWMg5sJEusfajc1Ar3s5Rsuu2VqEtZrzMvaoifOeCdTt_Ct3gjKICUOCxvE9lfhMc9Urra4dyR6Z794HKRVTznxMQeAKF_Ujdy7nMOXdhkNuFxlKxAf2rmPwrRFCoq39YcZoV7oH-HqBpxQpJF9J2h1N1IiVGGbkh3ix5MMKMIpS9fAGJ_Vig9964wS_Rt646FynAcoV7hSF8KsVbVxUbIpt9O_htU3psPqqaGZxsydq0/hls/index.m3u8
 #EXTINF:-1 tvg-id="AsTvBursa.tr" tvg-name="AS TV BURSA (7)" tvg-logo="" group-title="📡 Yerel",AS TV BURSA (7)
-http://109.205.187.150:8008/sunshine/EyWGFFBfahS_5emljU48OWeb8Sax5UqNNwnhBABg6f7MS0fAWFeHN9S9rNgyi9j6EhUQGM4Qnu0dVU51VpIoSGJHDSzAN1ZctL54mv7YHyX3CN4o7CFy6bap80P19ZzrZJJkrTSnEn35tFBoUyUdOFX3FeTukxEGERA3pXyFOcPNttk2FCPQdEMgYWOqwIuXC8PhyvOk2yjoH9_9NtymfbBD3X2Yf66HOHqVt9H3R_n59N2oxDKIe7S6piF44Xw9XXqliXkt75okhP1T5kpbjMxn5Uta70z00g8HtT0pcKkTMQaKWJvMiYSkqmsy1oV1/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/gMDgLHoO5IyHx20CNNqSRfuX2ZiNVhXL0-O4ORdMXg_YVUygSF4N_LXtshG00JfJGWiZkFwjM5IX35dwVVMMOGMQqeKiI5KEZdGsjs7u4pVJhSLJ0igZJ1sc_yIABV3KYiU0ItK7xHXDRMRqlXr2YXUPOIMfpcbBw_7oo_pYgUpywwma89QVm1QBOZ_ckQJcme1_9pRaOmmgc3EIcubwSCu8QhbChcfeWmSDfMzAirt5X99UAicZ6_rny1cH_Gf9fzeCJfphdHj69dZl_5oaPvO1ih2dgSDIDE4p99xyHB6adft4JSKncxdBWGxwGTzO/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: BABYTV" tvg-name="4K TR: BABYTV" tvg-logo="" group-title="📡 Çocuk",4K TR: BABYTV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1758313456000000000000
 #EXTINF:-1 tvg-id="4K TR: BOOMERANG" tvg-name="4K TR: BOOMERANG" tvg-logo="" group-title="📡 Çocuk",4K TR: BOOMERANG
@@ -5370,42 +5108,18 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3979837190000000000000
 #EXTINF:-1 tvg-id="TRT DIYANET COCUK" tvg-name="TRT DIYANET COCUK" tvg-logo="" group-title="📡 Çocuk",TRT DIYANET COCUK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1101849390000000000000
-#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Çocuk",Cartoon Network
-http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="minikaGO" tvg-name="minikaGO" tvg-logo="" group-title="📡 Çocuk",minikaGO
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Çocuk",minika Çocuk
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Çocuk",BabyTV Turkiye
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/h-cFMN5hkNI_3eB1qJizfBNG6-uadGuZdON1j_a8V8QDhDrh4ohc6CK78H1Xb6ugGAC_o8NV5CtsdeS6TTNouF6scEvaFv14fIczQRlxLjedpYSqEzk5oAbmnm0jqKZ8z0dzegPnLMjJD41eWtIs28xqY-S-Di_TxiKQl7wZEokauRvA6A1mB10vFHDP5L7-uUM76fVnLdITMnUhSaMWLoLcxgdxXV8Fqf4QdtjnAyFoEVJ6WLXPheBtgsXW0umt/hls/index.m3u8
-#EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Diyanet Çocuk
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Çocuk",Zarok TV
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Çocuk",Disney Jr.
-http://109.205.187.150:8008/sunshine/R8G44m2hXpUsDOEaE2q7PeYMF_njbiy0-fHRVruBS93KP44t6IYIv1-5K1DrorVLRREXE8Jk7QzBXeFUfxrly_QFkumeII3fVUtFeW3PjmKHg_YIwqS25gSzVqp352iO98SmqO3yHR0cIxocPjEIl7ye7cPSNFI1i8cqbZwsEkaCeAJ2uR4mvs80gE-Z3xAo60UrX6DW-BD8jAvD-K1voYHMyANO5iCeewgyMmBQOG5RFB5IP7nrKE0xj1_PBRbJ/hls/index.m3u8
-#EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Çocuk",Cartoonito
-http://109.205.187.150:8008/sunshine/h1n6mcVlVKigRDAKXIzqWgjxq5k2LZi-FPY6DK0sP_tSXvYd6nege9wzafNUVINyQn7R8lqnPCYIzG9u6nu5Z_zb1BeoNa2ts8mPlc6sedGewQN8EtANfKcAf4q3FN0wdcI5cUPfgtiHdNDeXqowt9FzuO64xGE-Xi8qrANfd5aMbS8qHvHvSBFb6cd4BoFrX8cMkdGSF9X3uE4q82DtKNEUBYEKuCx7gGifB8iqq5Z_09Yy24mA39LQzAGKujNT/hls/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Çocuk",Nickelodeon
-http://109.205.187.150:8008/sunshine/rqbO9A6CV4e2ZymK31hQ4w8z4Wsk4-Fa4MxLWLQUNz-kEGUliYl96TGoHQ5PBnqqRbcx4AZPLQBiajkUFAbyvD0eRcw4iXOSQO7BCjpu6Q1Z43Wuu7Gzzdou6uIJ9lOHPv8-7LvBVuOYkTIC_CAEaWqTbOK-DaVxMHMTh9QTtgq9aNoMn_PNC88US51MPYQN99rtcD8_xYVTzYg9N3u3x7MZlnJuFCTK8ln84lcclO89NGN_-DMyx890kWDWyWEJ/hls/index.m3u8
-#EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Çocuk",Da Vinci
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eV-nnKT2xPHe1sSUY9xG6c9w9-fPJ45SFDvvCMDwqXBoDtd7xnJFpI-0JJFx9PPgC-CWioRIMhGj7PwzIrh2Sj8E-Rekg7GJOPA5zz6BrrGMWWzXodeofCjZreo-B0gJG8KT7Momk0mGZgo3opICuSqPTokHJymu8NMi0MTpfR0_LwCDLV9x8kM5fNnFzD1U-eJvlcJMHIa_3GmV03UCxzgUtVrCf_MZyeV1ETi29qmt8Zt5QqseixQqdAaZkdVg/hls/index.m3u8
-#EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Çocuk",Çocuk Smart
-http://109.205.187.150:8008/sunshine/cf6CMirbIB9rvd64tSztOwR3EN3fqvXIULZEmbybVK4aXgKueG8_v9ffZ8P7hYqg4ql809B5OUWhRbYg_hQwCzsHUl3VA8YKTeEZvxpPJ8hMscMbsIqfmpPnzDgmOjO7XZxgSUzjr22UyDQXalUWURM5PiUjvvY7eodYdYcm8YtoskgHSuU4YpGeQiKzO6s2z2KtDTlIgZ92J9rIs7dtHzA_GM0J0PIFL43OLgICZGEQNyp80IvTj_-Qco1L0Pck/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBoomerang.tr" tvg-name="4K TR: BOOMERANG (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: BOOMERANG (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kEG8ciBqBrCfVZJOgZjFkmIE3Ed8_OrI1pHT0UcuLXRJzjSW13K7Ga3SGlA-i6nUs213th-zj-wy1oTUpjOa6WUVwsrcoCc0Ce71mPffWRmCFvF4zBxgJ3smlDSlmGALJjtW806n3mA-jAgSJ0MVFLEpD_6HMMXopHJiTHbiigKl7qaZxS-T6vtmNlUMNNwH8mSd6WQ46vimZluVzweXlVmrBvrKHM4Sy6Cqnre8l5DGH0-uDcWcXiTGIRT1rNcLDhoup-48xYyQo3AAM9V6k4qcBgeJCt7Xs0Cjuu8fj0DYqtfWBQ6Ue_sZk9XcvigB/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Bm4W6dy53YwjANxczPYH4tuEsIz6eR8NSeIayMx5mavyuq-gHIIuVnop_bDZIFNFZ8DBNtUZbCE2pia7uHSVoMPu0BLk4FUl38CSgGho7gV_bmjYxJ7UoGVlEZukJnyGwqGC6M1_fbSbsuhnyxPnRcBCDhvkRcYy9Jz1JEzttPDa4ImYX_D3GJb8gbnTtUNxpvuQms9peXbLP_vTrihPoAKOOvr_8k2v5VAQfg8J_DRqekOoU5Q9MFjlw5FUeu-amScyPOGsTjUO1u0sIan32GojrgI6o_TehKKBZyglbd2q6dXs84Nwn3I08oBDthfX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrCartoonNetwork.tr" tvg-name="4K TR: CARTOON NETWORK (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: CARTOON NETWORK (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/p50bXLTTl22N5pewalgw3Cowp3Y8X02AodENr3m-M80K1hejKqOygt2-qxf0RyPrB1tSSBavFcNT5GBfQCT3OB0BofsPz3Ib0RqyT1eL40Gvm7vw8gihoRbG87Erhze4YClRBccfdX605wis1aNf8UYijBRO3EkcTQGLxhqZXBWSr0hjx1dyuHaUkUuVcgRPPBkGU4GUBqeDiA3Vh7Npzcb8b32-iWAbWJB83n6jrj4k7fICRySnqpWl9j2g_cTMjTGD5QubwOiyQNsSZuVMAYL9CFbqovH5ruFz_ZrUR1qMIOWb4txbWPgxjdpSf8R3/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cuvnGkPg6vhrh8l98zvPOdVG0rG7GyRh-yeZeVVy9NYz9lMTjxmfHDdDxN_6sfZHQfZWx_GaSwEG3T3XwPkktA3nQb8xaPe3aaeYJ-4P3yUeJj5FPLpwPbwhrotK4ptNwlGGL-k2fhHqmVgweAfLfdQad6EDx8netc9yHew9SjC8iVrBY3l65VOZSJILRZovHEVhynI8AxuhMXI8pZB0DrlQOormhyeOL36sDWznG_GVM9RgNzKcWSmOX--JOD4ad2eHpOqiRs5HVR2Ky_X79rpJa1T4p0TzD5ynqUMMJlpMpUnxScnyTXOa7oDdmviB/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDisneyJunior.tr" tvg-name="4K TR: DISNEY JUNIOR (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: DISNEY JUNIOR (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/cFXfaTDGxb1CS5JdRyrlS7OrJW4d0z71H2Lvdb_v9XazWwVWKKM1JOwD5HT-m4iogYNYwSwd54FGposQZwLz5-6LzBqh4z1vZmGnxkViSq5dHyOrs2Q0Zii2Xy2gRc0Qybsltz6b89OMkz2RVlbhrKdj6tzKIVZG3UMOy34W_KkgEQYLv8ARGcc6xyWUoCKm3I7Uk94o2jNkpJ0zTqGazg8cPQtIizoLcpIeGWhCqzxP1K20FLnLBmPpjyC8AQ-4iL2wPK1hwSTBjY-ivxUpqcJh1lLnp7G1HH2u1cUcQ-1rPttn6ccm5ZHsaCMST-Uh/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ekKq5iQiGf72zRC8WiilFP7msWHpMT0h7MzOjxNXfmRbAeI32GDzzr779op1DKLEOf8VFCHot5wFkXWNSW8GXwS6acZuQJrlwSUxPopliWBonLgCJAZpAkTfv1xI1uVcpzRfWlmmEKmh1crqjmt6AdOkHf1FStqKITQTtFrwrlKZ2yJlXkSqvx_1NBgU8HyaJtPuCjPAEFY2F-_Wh5sIKg2ISXutdXWA5EYF-YVA7gjWSxV8iOQ3hOGd4Cxqe1XVaXB4D-QGF0g92cZa1FOdZxoEKrtY0-S7DL2QnxNKz7RWe436xFarDGoC3Nwo-VPe/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNicktoons.tr" tvg-name="4K TR: NICKTOONS (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: NICKTOONS (1)
-http://109.205.187.150:8008/sunshine/BGmcx-L-EJKa1HmXm7ppNVssNtzXkjH_e1a8-DAfoGz0tij8TbkSCrsj9UCt7vmZYJvfljcTd2k7nGhwoFflmnm4w1HM_ddKsi6v8xPvnYkWib_SbxM0nOtHyipmp14lf0xyRrD5WNN9L-ttdnGViCvrD6INife44QxHrv1EC7bT1i3Ha2ZTfyQxzGAS7aQanPlrcApINHvJGehI1EIT5vqTRTpYl9XxA-5GQFgyrP-SLs2ANrXceaRSAkqZ7KQGrGVAOJJZciQp6HAiaLgzr8TPs2LwqHQcLClHHPRGmQYVb105_SkYjz5TolnbqtbN/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/OwJC0sNn_uL1DegZmXab1xWJqSBUNpDkK9WWuu2jMjH3Hmk6xN9RWiFFGXCTxmfaD8ZUP_ne6Gl1JTmCcNkkX5C8d5yGWmfBSbvvD1KF58fInKU8rR0uzLmYF1A-xyX6CJoCfc7VP-dgg1CIMWgAS41zt3LfoAZMOeCL4ujpJT6Fk87bjEq4AhyWkuttg-13V-T4DSez3WncLSPYCb1j2DKpvMquh9qBYhUz1b-srALlqRFP4K5O0c7LIS6ToHPcW0GEmYIza0vXeLaqQAjpj2nvFUTW-3k-vvE57vKjlsGHGqSjCZxml7dAmjik9-Wp/hls/index.m3u8
 #EXTINF:-1 tvg-id="BabyTv.tr" tvg-name="BABY TV (7)" tvg-logo="" group-title="📡 Çocuk",BABY TV (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KdIgt-Z5ezEzeo24psFoB4DLMACy2jwsjGnEyEuDv9laG6jjn1w5HsZmEZdSI-ffJRlEiOsDdASBRZ3QPDL-zwMKL7fCSdPFuYUgtaaftHXkF7nvHTmMWScp45fezurezxGWegtAIF82ULUFkI6L9YfYsSMrFC7n6Y8eq7uA029UFf-eHsXXMGsjpPv42oW33u-W-tfd2Z4UXBHHxAwwKTGf9yAifXP796jwP92m4GMFcjGRWGjzCSe5sZAc2TezUtM8cw-C8OqSa2Nw0tVeSmsuXUWkLVtm1jDHKqFrJbn-9ap-Gfwe00Thvpf4vZJ3/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bC64FXzUxK58SOn4FNUyqODybygcyIKsVM3V_W4CtZuiDl9zR2U90NDoc7BBDTtuKZehiuoPPTjRYu-YlD6edD1sECCte3FqkmDnZO5R5t_VoEX82Z9BvuWurFAPh07c9cyVhdRadjPKVVnwzBwTwwJNkSn_WrT08JQznB9D64ZLxhZ234DjR-Pd6qhz8qXlFAlYoqZtuwWcNEEl0vxVyD1b8w8uLvJUH5FN0B6Mku6AwEbag3L3DuKjlaprQsiE1MM4SdwqknO3Y_37ArGpinjn3cuqqoXbfFRy7DyZHxpycoJBRx5UpCRfqw5A4yHb/hls/index.m3u8
 #EXTINF:-1 tvg-id="BabyTv.tr" tvg-name="BABY TV HD (1)" tvg-logo="" group-title="📡 Çocuk",BABY TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8xd6PbCfHx2jHx2fn4T_CHcugVlBzdPU51bNAGzDIz0m9D98o_7vKm6Di3x-ONal-aVwtqwQk3mZzUSV9drUF5yUGT59geWiOghVBBxn8xdsCR6u8YVA6AeCzOxJoU53QjaGKSrmarKFxkrBN-qlAvHqrv_rLRsXLRDBIvC6H8yBb6k1IKGzsQs4trPpY6LXDLkya_6m_37fzH-VLlF-kaAo1Qge_97A0KaoIyQSvN1Eae1HOcXZnrH9jrgyTVhgeuQwRcznlcfiTXNQ-TtZNe3Dfc0iZNEgSsPNYBkkusKWcsAXsintfXgx94-FSrJy/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JPCwrEDISTj3T3YhTq53cw62EIu5UWWE4YQ7g-SfiBCKxEayJf_uOrHS7sn-0ssPbJF07CJk00NnUQMaI3hAzR5Hcls5cyiK2YKSRKM17DzbKtNehqWNXM3gODEukJYYGcyP61aFXuo5Usaz8P2usweAYfB95-HYntpAd5D0jK0wo7wDXusowdrhljpyrH-O1VhmrKTMbBinCC1kaSRmyBPDxXZEdOdw4oa-JG7JxMRk3nRJuGHo7k8ieaPmUEH_em1JldG6axgnJDQbmbwvG3Rcl_EauoKPalWN7EjPdLBK9AQITx6rQXkPBo6fnm4o/hls/index.m3u8
 # === 📺 DİZİLER ===
 #EXTINF:-1 tvg-id="" tvg-name="NCIS S01B01" tvg-logo="https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg" group-title="Diziler | Geil | TR Dublaj",NCIS S01B01
 https://filemoon.to/e/izwo5ye4uidw
@@ -5782,34 +5496,120 @@ https://filemoon.to/e/f2lk31mso0zx
 # === 🎬 FİLMLER ===
 #EXTINF:-1 tvg-id="" tvg-name="Yerime Geç (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qOGVmgnIO71nIffkGmGtGmhHLdN.jpg" group-title="Filmler | Geil | TR Dublaj",Yerime Geç (2026)
 https://vidsonic.net/e/48pxmaba0epv
+#EXTINF:-1 tvg-id="" tvg-name="Scorpion (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg" group-title="Filmler | Geil | TR Dublaj",Scorpion (2026)
+https://sdve6xsfox.mxcontent.net/v2/pjj9zv3lu66vlx.mp4?s=MjYQqw-V63kc51RjkypXdA&e=1797509593&_t=1797488748
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Yepyeni Bir Gün (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9r8kzuHQ4m9vvoyJO3fVH5nj8yC.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Yepyeni Bir Gün (2026)
+https://gfve4dog1.mxcontent.net/v2/l7640ldzbqd3ok9.mp4?s=EpXEtjTmOyVUpqPLTUrkLw&e=1797509534&_t=1797490404
+#EXTINF:-1 tvg-id="" tvg-name="Hayalet Asker (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9dVOCuzVIUkRYf3jFSEujbA9Z1I.jpg" group-title="Filmler | Geil | TR Dublaj",Hayalet Asker (2026)
+https://n1sxu2vld.mxcontent.net/v2/033v7v07fk96el.mp4?s=e89MkffNSKLwrreafK3EJg&e=1797509539&_t=1797494864
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi 5 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4LHyUPK4obqICeCt4rjhpQDOhJt.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi 5 (2026)
 https://vidsonic.net/e/4rhnapginhe8
 #EXTINF:-1 tvg-id="" tvg-name="The Punisher: One Last Kill (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tcsayTPpnJhcuyZCmoZB5r1GC38.jpg" group-title="Filmler | Geil | TR Dublaj",The Punisher: One Last Kill (2026)
 https://vidsonic.net/e/el2ukqbg3sbn
 #EXTINF:-1 tvg-id="" tvg-name="Hoplayanlar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/eYjLQ3ULyr3nWj218Cu7YYU0Z8x.jpg" group-title="Filmler | Geil | TR Dublaj",Hoplayanlar (2026)
 https://vidsonic.net/e/n1x0lwanuh4y
+#EXTINF:-1 tvg-id="" tvg-name="Sınırsız (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/pZaaOG9H5qJT8PpgRzbkAQQJo1h.jpg" group-title="Filmler | Geil | TR Dublaj",Sınırsız (2026)
+https://gfve4dog1.mxcontent.net/v2/8l4ewn7qu6me81m.mp4?s=FHp7Z7TsbVgf7rTK2bPUDw&e=1797509581&_t=1797494314
+#EXTINF:-1 tvg-id="" tvg-name="Odyssey (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/edC4JzDHJUoQddhbHlBNSU3RHPR.jpg" group-title="Filmler | Geil | TR Dublaj",Odyssey (2026)
+https://81bfqpx79.mxcontent.net/v2/q11vo4q4a3m09z.mp4?s=fPQHE-as1QT0Dsp1uUyhNw&e=1797509534&_t=1797495195
+#EXTINF:-1 tvg-id="" tvg-name="Şampiyon Keçi: Tüm Zamanların En İyisi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/nFzNpaniq5qQxWio18oJZQXeaZb.jpg" group-title="Filmler | Geil | TR Dublaj",Şampiyon Keçi: Tüm Zamanların En İyisi (2026)
+https://a-delivery34.mxcontent.net/v2/7krgqp98srn6z9.mp4?s=ZHM9TUy35UmSJErVz1R_GA&e=1797509629&_t=1797489049
+#EXTINF:-1 tvg-id="" tvg-name="Unutulmuş Ada (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/uYYe3C57nsqw3bA84tSR58g4EFx.jpg" group-title="Filmler | Geil | TR Dublaj",Unutulmuş Ada (2026)
+https://q2dgt5pce.mxcontent.net/v2/dkkelkqlaz8mvd.mp4?s=Ne6Ki-qt94Rp5viW0uOhTQ&e=1797509594&_t=1797493530
+#EXTINF:-1 tvg-id="" tvg-name="Kalbin Kırılacak (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iGpMm603GUKH2SiXB2S5m4sZ17t.jpg" group-title="Filmler | Geil | TR Dublaj",Kalbin Kırılacak (2026)
+https://gfve4dog1.mxcontent.net/v2/z1pn4rkkidolx6.mp4?s=p_vQuUbQmapr2myt_rqvnA&e=1797509596&_t=1797497931
 #EXTINF:-1 tvg-id="" tvg-name="Bir Koyun Polisiyesi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yqr2EzcCGIkh367I7uD1oO9ePmO.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Koyun Polisiyesi (2026)
 https://vidsonic.net/e/qpobaap9rcuc
 #EXTINF:-1 tvg-id="" tvg-name="Lee Cronin'den Mumya (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/eCg1FNCwiUIkzyuiTtMMfjmx4Za.jpg" group-title="Filmler | Geil | TR Dublaj",Lee Cronin'den Mumya (2026)
 https://vidsonic.net/e/vfx3fp981kwk
+#EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/1Xkpx33q2wZ9DEfdJbz1l1id00A.jpg" group-title="Filmler | Geil | TR Dublaj",Clayface (2026)
+https://usx2f826m.mxcontent.net/v2/owwp3rjlhvxl9k.mp4?s=jQ5xAUsn8xHipB8ht1AeaQ&e=1797509534&_t=1797488503
+#EXTINF:-1 tvg-id="" tvg-name="Godzilla Minus Zero (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/itc9L5YQ8bECwMDRvgVcaZ6SbiK.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla Minus Zero (2026)
+https://592lvpizh.mxcontent.net/v2/wllkd33wb9xpq7.mp4?s=2z-GvIdJKj5QES9LRjlz1g&e=1797509542&_t=1797494802
+#EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi: Aramızdalar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg" group-title="Filmler | Geil | TR Dublaj",Ruhlar Bölgesi: Aramızdalar (2026)
+https://usx2f826m.mxcontent.net/v2/03v7eqljuk7nrmg.mp4?s=FddAPXCxRwgGKcU3v1J8pg&e=1797509582&_t=1797494271
+#EXTINF:-1 tvg-id="" tvg-name="Ebenezer: Bir Noel Şarkısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/vUEIcdHPXJ0JTkKqaxpoHKmx4mI.jpg" group-title="Filmler | Geil | TR Dublaj",Ebenezer: Bir Noel Şarkısı (2026)
+https://gfve4dog1.mxcontent.net/v2/r66w760rfl7kl6.mp4?s=NfSV46qlWSNpt_Ml7EZTrg&e=1797509547&_t=1797494890
+#EXTINF:-1 tvg-id="" tvg-name="Gardiyan 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg" group-title="Filmler | Geil | TR Dublaj",Gardiyan 2 (2026)
+https://yn7gqv6kvu.mxcontent.net/v2/9wwv6l7vi3q1q3.mp4?s=NTj81ud8jJzZGAjhzCk9Qw&e=1797509614&_t=1797491531
+#EXTINF:-1 tvg-id="" tvg-name="Saklambaç 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg" group-title="Filmler | Geil | TR Dublaj",Saklambaç 2 (2026)
+https://mixdrop.ps/f/el6e83ldax171l
+#EXTINF:-1 tvg-id="" tvg-name="Digger (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tPvspXZzprJhYu6jGXvX1myfmlj.jpg" group-title="Filmler | Geil | TR Dublaj",Digger (2026)
+https://81bfqpx79.mxcontent.net/v2/9wnm981dt3zqzng.mp4?s=Etur4si3D5_gLGAK6IngNg&e=1797509548&_t=1797491853
+#EXTINF:-1 tvg-id="" tvg-name="Matchbox the Movie (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg" group-title="Filmler | Geil | TR Dublaj",Matchbox the Movie (2026)
+https://q2dgt5pce.mxcontent.net/v2/ow7v8dpounxovg.mp4?s=GxSRVlmLJVpVgfRGfzY5Ww&e=1797509662&_t=1797497873
+#EXTINF:-1 tvg-id="" tvg-name="Savaş Kupası (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg" group-title="Filmler | Geil | TR Dublaj",Savaş Kupası (2026)
+https://n1sxu2vld.mxcontent.net/v2/9wwqvmrohz3d4g.mp4?s=j_j_roGqsp-p7h7j180RgQ&e=1797509583&_t=1797493092
+#EXTINF:-1 tvg-id="" tvg-name="Olası Aşklar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg" group-title="Filmler | Geil | TR Dublaj",Olası Aşklar (2026)
+https://a-delivery32.mxcontent.net/v2/k00wpvx6c93jgd.mp4?s=PG-BYexObWOC6forwndGTg&e=1797509591&_t=1797492707
+#EXTINF:-1 tvg-id="" tvg-name="Fall 2: Ölümcül Tırmanış (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zP0U2J7eyrbRhgmDWa0xcWTqvqR.jpg" group-title="Filmler | Geil | TR Dublaj",Fall 2: Ölümcül Tırmanış (2026)
+https://a-delivery42.mxcontent.net/v2/03vk6pdes8rxkp.mp4?s=Ib3ch7SZJRNafOLZknJDPQ&e=1797509557&_t=1797493494
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Yaşam (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iJliiWkqzr8sFJ7FHyJI5SeZXcr.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk ve Yaşam (2026)
+https://a-delivery50.mxcontent.net/v2/1nn68rdph1z9xx.mp4?s=d9pwQKAD-5xs8Nan0Fi4Gw&e=1797509596&_t=1797494675
+#EXTINF:-1 tvg-id="" tvg-name="Hope (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/bwJE5UPzgiANYmux3t1dccYU0yc.jpg" group-title="Filmler | Geil | TR Dublaj",Hope (2026)
+https://n1sxu2vld.mxcontent.net/v2/q117j7pebjpndr.mp4?s=l1oRYfZ7z_93AZGYDT2LZQ&e=1797509543&_t=1797489049
+#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra: Kemik Tapınağı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/bNdARJFYbQZ4Md4wr7EEIRr91Nd.jpg" group-title="Filmler | Geil | TR Dublaj",28 Yıl Sonra: Kemik Tapınağı (2026)
+https://a-delivery42.mxcontent.net/v2/q19g0v07toq8el.mp4?s=hrVadiowIl4s7hmFd8jhGg&e=1797509644&_t=1797493622
+#EXTINF:-1 tvg-id="" tvg-name="The Rip (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg" group-title="Filmler | Geil | TR Dublaj",The Rip (2026)
+https://streamtape.com/v/XP4vwA6m3dfDMvW
 #EXTINF:-1 tvg-id="" tvg-name="Yıkım Ekibi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qDg6i7uqiq6K3PNHlVQz0MmZSX.jpg" group-title="Filmler | Geil | TR Dublaj",Yıkım Ekibi (2026)
 https://luluvdo.com/d/tndaqptn5wkq
 #EXTINF:-1 tvg-id="" tvg-name="Kâinatın Hâkimleri (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg" group-title="Filmler | Geil | TR Dublaj",Kâinatın Hâkimleri (2026)
 https://vidsonic.net/e/kbbrevmqz3h3
+#EXTINF:-1 tvg-id="" tvg-name="Hansel & Gretel's Halloween (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg" group-title="Filmler | Geil | TR Dublaj",Hansel & Gretel's Halloween (2026)
+https://o230m5y6z.mxcontent.net/v2/mkdxjnl3uxwwogz.mp4?s=ReIyT6upl68Ke2zfUXtgjQ&e=1797509546&_t=1797488680
 #EXTINF:-1 tvg-id="" tvg-name="Suç 101 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/d9EoZcvt7hABQUEb4ZzYI3Ao5ge.jpg" group-title="Filmler | Geil | TR Dublaj",Suç 101 (2026)
 https://vidsonic.net/e/k8r68zemfk2r
 #EXTINF:-1 tvg-id="" tvg-name="Şeytan Marka Giyer 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg" group-title="Filmler | Geil | TR Dublaj",Şeytan Marka Giyer 2 (2026)
 https://vidsonic.net/e/dculhjnofxa5
 #EXTINF:-1 tvg-id="" tvg-name="Yardım Çağrısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/pDjhwXA33a2leM1ZD8KyXQIZSnu.jpg" group-title="Filmler | Geil | TR Dublaj",Yardım Çağrısı (2026)
 https://vidsonic.net/e/s6i8demluye7
+#EXTINF:-1 tvg-id="" tvg-name="Verity: Gerçeğin Diğer Kıyısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yKLBWj6KXJNgRQtzZ9aCgSxyYEC.jpg" group-title="Filmler | Geil | TR Dublaj",Verity: Gerçeğin Diğer Kıyısı (2026)
+https://a-delivery48.mxcontent.net/v2/03v0k8w3hwkk8e.mp4?s=hKa0rYT-ynLN4Op2-uLTsw&e=1797509555&_t=1797491593
+#EXTINF:-1 tvg-id="" tvg-name="Can Dostumun Mükemmel Noel'i (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg" group-title="Filmler | Geil | TR Dublaj",Can Dostumun Mükemmel Noel'i (2026)
+https://a-delivery30.mxcontent.net/v2/7kkp1kxzc0zx40.mp4?s=5HAzy62IjAM3H82W3l4lHA&e=1797509569&_t=1797492530
+#EXTINF:-1 tvg-id="" tvg-name="Detective Conan: Fallen Angel of the Highway (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/l2kfiNoRi6ofM5pSjr1rCloOfpx.jpg" group-title="Filmler | Geil | TR Dublaj",Detective Conan: Fallen Angel of the Highway (2026)
+https://a-delivery37.mxcontent.net/v2/q1v0j06ntxkkmn.mp4?s=uBngEA5UJ-U8qsWaVsxqxQ&e=1797509640&_t=1797489813
+#EXTINF:-1 tvg-id="" tvg-name="Sapık (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg" group-title="Filmler | Geil | TR Dublaj",Sapık (2026)
+https://w9iuf7sh.mxcontent.net/v2/q11l0l3os4jr6j.mp4?s=BmyYggiIQgowCzhlgkJ5wQ&e=1797509553&_t=1797497512
+#EXTINF:-1 tvg-id="" tvg-name="Sosyal Hesaplaşma (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg" group-title="Filmler | Geil | TR Dublaj",Sosyal Hesaplaşma (2026)
+https://a-delivery44.mxcontent.net/v2/gjn9r8j4bwd8xnn.mp4?s=MSA3KHHcbd7557u53tubwg&e=1797509589&_t=1797494460
+#EXTINF:-1 tvg-id="" tvg-name="Doraemon: Yeni Nobita Ve Şeytanların Denizaltı Kalesi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/wPzyoIvJBOXFnuGWgu09gnlO26K.jpg" group-title="Filmler | Geil | TR Dublaj",Doraemon: Yeni Nobita Ve Şeytanların Denizaltı Kalesi (2026)
+https://sdve6xsfox.mxcontent.net/v2/36nwn4nvtmvr4me.mp4?s=PASPHW0k6hkUVWy4tSveLg&e=1797509615&_t=1797496917
+#EXTINF:-1 tvg-id="" tvg-name="Buddy (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qgypiPLlCo2BEAqB2Nk4E3pAMG9.jpg" group-title="Filmler | Geil | TR Dublaj",Buddy (2026)
+https://o230m5y6z.mxcontent.net/v2/4ddoeoxrs1nzzq.mp4?s=Jc_PZdhrm-30sjQe4COZyA&e=1797509594&_t=1797495249
+#EXTINF:-1 tvg-id="" tvg-name="Primetime (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg" group-title="Filmler | Geil | TR Dublaj",Primetime (2026)
+https://q2dgt5pce.mxcontent.net/v2/vkngwpp7clpg1n.mp4?s=12cbf8AFN2PkJn_qgAiTrg&e=1797509568&_t=1797495999
+#EXTINF:-1 tvg-id="" tvg-name="A Story of Derry (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg" group-title="Filmler | Geil | TR Dublaj",A Story of Derry (2026)
+https://a-delivery44.mxcontent.net/v2/l779p3w0fkmm0r.mp4?s=wKYawpV1Wb89Ay3QYaA7og&e=1797509657&_t=1797493273
 #EXTINF:-1 tvg-id="" tvg-name="“Uğultulu Tepeler” (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tBtungYBSGJZylDnXU6xyqySrex.jpg" group-title="Filmler | Geil | TR Dublaj",“Uğultulu Tepeler” (2026)
 https://vidsonic.net/e/2i1ih3pcbays
+#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/p7rhLltWk0wx6cNB0uPl95wPTUG.jpg" group-title="Filmler | Geil | TR Dublaj",Street Fighter (2026)
+https://30xplewoo.mxcontent.net/v2/1nn1nexnfk8pkqq.mp4?s=f6LIZkiYhXmvWlpFitmkog&e=1797509540&_t=1797491103
+#EXTINF:-1 tvg-id="" tvg-name="Your Mother Your Mother Your Mother (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg" group-title="Filmler | Geil | TR Dublaj",Your Mother Your Mother Your Mother (2026)
+https://a-delivery32.mxcontent.net/v2/ow7lvx6vu38d71.mp4?s=Mol--4IMPIFgApjxK44sSA&e=1797509579&_t=1797495438
 #EXTINF:-1 tvg-id="" tvg-name="Çığlık 7 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zCgNJJXXYmajAW5qPxRKO0vSsQ3.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık 7 (2026)
 https://vidsonic.net/e/zk6prsurtm25
 #EXTINF:-1 tvg-id="" tvg-name="Gelin! (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/ik0PoQSvjBxI2ND3y8mDDG3OYwj.jpg" group-title="Filmler | Geil | TR Dublaj",Gelin! (2026)
 https://vidsonic.net/e/3c516wn2q84e
+#EXTINF:-1 tvg-id="" tvg-name="Amazonda Dehşet (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg" group-title="Filmler | Geil | TR Dublaj",Amazonda Dehşet (2026)
+https://sdve6xsfox.mxcontent.net/v2/ow760qgqt10gre.mp4?s=xuYVHHugTfpMi95ybS_cOw&e=1797509610&_t=1797496556
+#EXTINF:-1 tvg-id="" tvg-name="Kung Fu Soccer (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/jc1SybJxwSqZMATFghslCk011Wp.jpg" group-title="Filmler | Geil | TR Dublaj",Kung Fu Soccer (2026)
+https://o230m5y6z.mxcontent.net/v2/gjn91nmghxonxq.mp4?s=HtubGaWLOoZqRHmQZG3edQ&e=1797509622&_t=1797490234
+#EXTINF:-1 tvg-id="" tvg-name="Halat (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/jaUEZi2kKNDfgeVQttsIRveH9y0.jpg" group-title="Filmler | Geil | TR Dublaj",Halat (2026)
+https://a-delivery42.mxcontent.net/v2/elzepv78fq8rox.mp4?s=RAC6GVU-xkrGMhD-BumiHA&e=1797509611&_t=1797492428
+#EXTINF:-1 tvg-id="" tvg-name="Saldırı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/y2TQRUaG5APH7mtDdxVXQ9QMkcW.jpg" group-title="Filmler | Geil | TR Dublaj",Saldırı (2026)
+https://dpqgxlksc6.mxcontent.net/v2/1nvw1mp4skpgd0.mp4?s=Utz6knQmfLQHakVmoNgQ8g&e=1797509649&_t=1797494872
+#EXTINF:-1 tvg-id="" tvg-name="Canavar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg" group-title="Filmler | Geil | TR Dublaj",Canavar (2026)
+https://sdve6xsfox.mxcontent.net/v2/xwwgx46pheqd1m.mp4?s=U8P--oK6DEqNmyOQQKeXIg&e=1797509645&_t=1797495052
+#EXTINF:-1 tvg-id="" tvg-name="Sex Drive (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5fPMOvgKCDmvJHL3zbeldOiTwDr.jpg" group-title="Filmler | Geil | TR Dublaj",Sex Drive (2026)
+https://w9iuf7sh.mxcontent.net/v2/vknm46w1a1kqln.mp4?s=i-qQh_FOvARPVSegSSjwkA&e=1797509556&_t=1797496732
 #EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man - The Movie: Reze Arc (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/dUbacBfy6M0EBLPssQhJFhtHxIU.jpg" group-title="Filmler | Geil | TR Dublaj",Chainsaw Man - The Movie: Reze Arc (2025)
 https://filemoon.to/e/4rugx8wnnzbp
+#EXTINF:-1 tvg-id="" tvg-name="Gölge Avı (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/o25Tk1FYQi2BLk0OEAvx2h69QvB.jpg" group-title="Filmler | Geil | TR Dublaj",Gölge Avı (2025)
+https://streamtape.com/v/3x1MrZ760RCdY48
+#EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/7boG6uqhMHNuAyYIiLCUgxFzZGJ.jpg" group-title="Filmler | Geil | TR Dublaj",Ejderhanı Nasıl Eğitirsin (2025)
+https://dpqgxlksc6.mxcontent.net/v2/k01lnr71f33dgnw.mp4?s=G-mnVZCUNlRcoW-xPvN5vw&e=1797509566&_t=1797493633
 #EXTINF:-1 tvg-id="" tvg-name="Uçurum (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/dHas0sO6FBQU4n5m2AjB8BE9mmZ.jpg" group-title="Filmler | Geil | TR Dublaj",Uçurum (2025)
 https://vidsonic.net/e/73cnmjnmpc2a
 #EXTINF:-1 tvg-id="" tvg-name="Zootropolis 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/xdvMX5L7bdonl2geaXL3laTCSr2.jpg" group-title="Filmler | Geil | TR Dublaj",Zootropolis 2 (2025)
@@ -5822,6 +5622,8 @@ https://filemoon.to/e/plnvdjupcal8
 https://vidsonic.net/e/57wbjzhj02lm
 #EXTINF:-1 tvg-id="" tvg-name="Thunderbolts* (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/rjubchd3QdoDOZ6zrghHjNB1Rqh.jpg" group-title="Filmler | Geil | TR Dublaj",Thunderbolts* (2025)
 https://filemoon.to/e/5hep6vvjo2oj
+#EXTINF:-1 tvg-id="" tvg-name="Silahlar (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/xhOBuRRfQFH0IQyLPJeMOCa4hlY.jpg" group-title="Filmler | Geil | TR Dublaj",Silahlar (2025)
+https://a-delivery31.mxcontent.net/v2/k0nxlpnecrozl4.mp4?s=iZYKyjcvYAQU2WN9IEfzLA&e=1797509587&_t=1797496926
 #EXTINF:-1 tvg-id="" tvg-name="Hizmetçi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/50piNowdOEXQbwJyx1d9S5vdohi.jpg" group-title="Filmler | Geil | TR Dublaj",Hizmetçi (2025)
 https://luluvdo.com/d/6nsgu3foilwh
 #EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible  - Son Hesaplaşma (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/d2HIdVIzuIUgIBxL4N0C9XeNeSX.jpg" group-title="Filmler | Geil | TR Dublaj",Mission: Impossible  - Son Hesaplaşma (2025)
@@ -5830,118 +5632,286 @@ https://luluvdo.com/d/5i2p5pv0kgmz
 https://mixdrop.ps/f/vkk1oz8rbm0lp6
 #EXTINF:-1 tvg-id="" tvg-name="Kusursuz Arkadaş (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/6guIbrI70MtDVVI2sMjanwHtXds.jpg" group-title="Filmler | Geil | TR Dublaj",Kusursuz Arkadaş (2025)
 https://vidsonic.net/e/vnyltnjt8sd7
+#EXTINF:-1 tvg-id="" tvg-name="Çıkış 8 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/lBV7EBuCKPdLxABnHV9qVATi8Tc.jpg" group-title="Filmler | Geil | TR Dublaj",Çıkış 8 (2025)
+https://a-delivery38.mxcontent.net/v2/q1lxz6k9b7qwrq.mp4?s=RT-ESs8t5X3SbRcvLecgtQ&e=1797509652&_t=1797488367
 #EXTINF:-1 tvg-id="" tvg-name="Ölüme Koşan Adam (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/4z3SJbZJPBLEBcTdUadJqKSiEcw.jpg" group-title="Filmler | Geil | TR Dublaj",Ölüme Koşan Adam (2025)
 https://mixdrop.ps/f/vkq8enwqfqg1ovq
 #EXTINF:-1 tvg-id="" tvg-name="Ağır İşçi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/z5DCFQ1TiyiZF1OwAkNUSE3OHEr.jpg" group-title="Filmler | Geil | TR Dublaj",Ağır İşçi (2025)
 https://filemoon.to/e/r6xbhxbunjsz
+#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/9r5MhviULOsrmHb3IUwCt6I2Bf.jpg" group-title="Filmler | Geil | TR Dublaj",28 Yıl Sonra (2025)
+https://a-delivery43.mxcontent.net/v2/z1dz9d01tzw67k.mp4?s=w15iv5woTj6XQ9ETVtjEwQ&e=1797509666&_t=1797492314
 #EXTINF:-1 tvg-id="" tvg-name="Freddy'nin Pizza Dükkanında Beş Gece 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/AovrwjfMJSis5Xm3M0ydhhJ8yPz.jpg" group-title="Filmler | Geil | TR Dublaj",Freddy'nin Pizza Dükkanında Beş Gece 2 (2025)
 https://vidsonic.net/e/105c3oja60xg
 #EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Yeniden Doğuş (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/4P5TT9IXEfhBqzcgmDonrvMgbMv.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World: Yeniden Doğuş (2025)
 https://filemoon.to/e/fku3763j5di0
 #EXTINF:-1 tvg-id="" tvg-name="Kaptan Amerika: Cesur Yeni Dünya (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/pDRk4CHForp28shN9V0DgB0BnW8.jpg" group-title="Filmler | Geil | TR Dublaj",Kaptan Amerika: Cesur Yeni Dünya (2025)
 https://vidsonic.net/e/rm17micaxysw
+#EXTINF:-1 tvg-id="" tvg-name="Pamuk Prenses (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/13iAm4aXBvnXBBSxUjtU2USzL6S.jpg" group-title="Filmler | Geil | TR Dublaj",Pamuk Prenses (2025)
+https://h5y4th9xb2.mxcontent.net/v2/q199qmwja0kzm.mp4?s=OTbhjtsQyFNZG-3DWc7AiA&e=1797509547&_t=1797493886
 #EXTINF:-1 tvg-id="" tvg-name="Vahşi Robot (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/wIPEakWqEBfpqtw7dXaVUQ5Qz8E.jpg" group-title="Filmler | Geil | TR Dublaj",Vahşi Robot (2024)
 https://filemoon.to/e/v9hikqta24bm
 #EXTINF:-1 tvg-id="" tvg-name="Dune: Çöl Gezegeni – Bölüm İki (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/tihf8Trht9zP3scmUQfvGlAY9FU.jpg" group-title="Filmler | Geil | TR Dublaj",Dune: Çöl Gezegeni – Bölüm İki (2024)
 https://supervideo.cc/e/7bcy4gn9w4g6
+#EXTINF:-1 tvg-id="" tvg-name="Flow: Bir Kedinin Yolculuğu (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/yyJuEsfrksJTZnf5Ah2WU7l8k30.jpg" group-title="Filmler | Geil | TR Dublaj",Flow: Bir Kedinin Yolculuğu (2024)
+https://a-delivery32.mxcontent.net/v2/vk7g3mvvbqq89zj.mp4?s=fwJczHWJm7xO3K7uCmyPrQ&e=1797509630&_t=1797493122
+#EXTINF:-1 tvg-id="" tvg-name="Transformers: Başlangıç (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/5tlRopdbFf8rFjPmDY56WmnkmR3.jpg" group-title="Filmler | Geil | TR Dublaj",Transformers: Başlangıç (2024)
+https://ok2cl0c87o.mxcontent.net/v2/l7n83788t0z17q.mp4?s=pbw4dgZX9n2x5u3ePx1NWg&e=1797509620&_t=1797495212
 #EXTINF:-1 tvg-id="" tvg-name="Deadpool ve Wolverine (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/dLXMNyATO9GBfeVxEoa0rh4iHMU.jpg" group-title="Filmler | Geil | TR Dublaj",Deadpool ve Wolverine (2024)
 https://filemoon.to/videos
 #EXTINF:-1 tvg-id="" tvg-name="Ters Yüz 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/xYqeUheNCep7ll9AotOcclGhP0X.jpg" group-title="Filmler | Geil | TR Dublaj",Ters Yüz 2 (2024)
 https://supervideo.cc/e/n0djb6hyos57
 #EXTINF:-1 tvg-id="" tvg-name="Furiosa: Bir Mad Max Destanı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/n1AkCpSi2KylD97xf1PUur3YJRk.jpg" group-title="Filmler | Geil | TR Dublaj",Furiosa: Bir Mad Max Destanı (2024)
 https://supervideo.cc/e/ph7qvdb8j64y
+#EXTINF:-1 tvg-id="" tvg-name="Arıcı: Ölüm Kovanı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/4WKkyMWaI1RdDjF2TSMp7ZMHn31.jpg" group-title="Filmler | Geil | TR Dublaj",Arıcı: Ölüm Kovanı (2024)
+https://mixdrop.ps/f/q176l487t3rmje
+#EXTINF:-1 tvg-id="" tvg-name="Konsey (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/u5iu2SRjXRpcu6gDkCXS1itguyk.jpg" group-title="Filmler | Geil | TR Dublaj",Konsey (2024)
+https://a-delivery47.mxcontent.net/v2/el8qevv3hndmjx.mp4?s=aCkK3QshnBhshYG2D-JZrQ&e=1797509651&_t=1797488566
+#EXTINF:-1 tvg-id="" tvg-name="Alien: Romulus (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg" group-title="Filmler | Geil | TR Dublaj",Alien: Romulus (2024)
+https://a-delivery36.mxcontent.net/v2/elnxpzw6aznjqq.mp4?s=cuybkVyt46d4ZuyDEXONow&e=1797509588&_t=1797489707
 #EXTINF:-1 tvg-id="" tvg-name="Cevher (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/rNrBHeqnDA8aHIz9eYkBskcKhq7.jpg" group-title="Filmler | Geil | TR Dublaj",Cevher (2024)
 https://filemoon.to/e/ssdl8ks99jtb
 #EXTINF:-1 tvg-id="" tvg-name="Godzilla ve Kong: Yeni İmparatorluk (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/6Hwzl9hP58DQcgju1MbqhADLo4Z.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla ve Kong: Yeni İmparatorluk (2024)
 https://supervideo.cc/eeskk63ydmf6
 #EXTINF:-1 tvg-id="" tvg-name="Moana 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/3C9jcjZSwRVDk83VgBK7WU5qVQ8.jpg" group-title="Filmler | Geil | TR Dublaj",Moana 2 (2024)
 https://filemoon.to/e/hwhptmbbhihb
+#EXTINF:-1 tvg-id="" tvg-name="Kung Fu Panda 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/ewHfahsUgKtvYJwmwVuNsKwkc39.jpg" group-title="Filmler | Geil | TR Dublaj",Kung Fu Panda 4 (2024)
+https://a-delivery47.mxcontent.net/v2/el6qkg8vbq0vwd9.mp4?s=7wl64_iqT3O_eEiIH2c_fQ&e=1797509653&_t=1797495304
+#EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/t61Yo3P7k0rBO4Oq9whSj0nX5Fc.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Hırsız 4 (2024)
+https://sdve6xsfox.mxcontent.net/v2/xwlov9w9slov3g6.mp4?s=aal17EFlJyX44pYyg_vm1A&e=1797509599&_t=1797488715
+#EXTINF:-1 tvg-id="" tvg-name="Dublör (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/mfSDEiuMiZyzr1dCyHxbQVxoQMk.jpg" group-title="Filmler | Geil | TR Dublaj",Dublör (2024)
+https://a-delivery34.mxcontent.net/v2/4dvp81jwi7oep.mp4?s=N1ZeP77J5owSn7jPqqMeUA&e=1797509628&_t=1797489018
+#EXTINF:-1 tvg-id="" tvg-name="Rekabet (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/kfMGUZ7JEtLZEqlvIijbUmHRn5V.jpg" group-title="Filmler | Geil | TR Dublaj",Rekabet (2024)
+https://a-delivery35.mxcontent.net/v2/pkredngrhxr8dr.mp4?s=6XwqRiOvMSgh1zaQpcxbpA&e=1797509639&_t=1797495153
+#EXTINF:-1 tvg-id="" tvg-name="Kod Adı: Kırmızı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/ymEu97tJ8h2sUAhaw8CU3MGTi9v.jpg" group-title="Filmler | Geil | TR Dublaj",Kod Adı: Kırmızı (2024)
+https://a-delivery35.mxcontent.net/v2/r6k03dogtv8vmoq.mp4?s=rvMTHLEI3HT70Sm6cxyS9Q&e=1797509563&_t=1797496264
+#EXTINF:-1 tvg-id="" tvg-name="Wicked (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/qaqQqYRjK3djrOZAeKQBdVFtQqh.jpg" group-title="Filmler | Geil | TR Dublaj",Wicked (2024)
+https://a-delivery31.mxcontent.net/v2/7kwor36jbl7k6o.mp4?s=dcNKUc7XSdvK4iGWVQrCkw&e=1797509596&_t=1797491810
+#EXTINF:-1 tvg-id="" tvg-name="İç Savaş (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/6MhvqGiiylncH61BfiX4GwwKDaN.jpg" group-title="Filmler | Geil | TR Dublaj",İç Savaş (2024)
+https://a-delivery48.mxcontent.net/v2/8lrdeed3ingez0.mp4?s=fp6N6UVOaSR__EeGwV_oww&e=1797509662&_t=1797491474
+#EXTINF:-1 tvg-id="" tvg-name="Venom: Son Dans (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/zXuJod6c9NyPwHJiT3HxsZDquLZ.jpg" group-title="Filmler | Geil | TR Dublaj",Venom: Son Dans (2024)
+https://sdve6xsfox.mxcontent.net/v2/9wqm1e74i9l0n7.mp4?s=Fu_j8lNdo0qid9DDHHJlig&e=1797509612&_t=1797492291
 #EXTINF:-1 tvg-id="" tvg-name="Gladyatör II (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/dARTCpnHY0R0B28j5q5ynq7erua.jpg" group-title="Filmler | Geil | TR Dublaj",Gladyatör II (2024)
 https://filemoon.to/e/wc4yed4drg3a
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Örümcek-Evrenine Geçiş (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/2k49onFB4SnbMWgczIhf1JWl6Tr.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Örümcek-Evrenine Geçiş (2023)
+https://streamtape.com/v/z63Ky6pP4qhYDWL
 #EXTINF:-1 tvg-id="" tvg-name="Oppenheimer (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/mmZi0tyPFfbcCqEsJIPxVldCPOL.jpg" group-title="Filmler | Geil | TR Dublaj",Oppenheimer (2023)
 https://filemoon.to/e/r9gkadafx5u8
 #EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları 3 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/fbK6py6t9ikhWbsz3tIeXgiBCCn.jpg" group-title="Filmler | Geil | TR Dublaj",Galaksinin Koruyucuları 3 (2023)
 https://supervideo.cc/e/dexejhdzgfif
+#EXTINF:-1 tvg-id="" tvg-name="Mükemmel Günler (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/kl20QZje7hmD5nUVMgXAI67G32Y.jpg" group-title="Filmler | Geil | TR Dublaj",Mükemmel Günler (2023)
+https://h5y4th9xb2.mxcontent.net/v2/1n91qnl7fppwd9.mp4?s=7XyFnWLmYbOPA0Bir51gGA&e=1797509631&_t=1797493295
 #EXTINF:-1 tvg-id="" tvg-name="Benim Hatam (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/gp31EwMH5D2bftOjscwkgTmoLAB.jpg" group-title="Filmler | Geil | TR Dublaj",Benim Hatam (2023)
 https://supervideo.cc/e/inaicf6k92q3
 #EXTINF:-1 tvg-id="" tvg-name="John Wick: Bölüm 4 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/6jS780bEkQRPLEPWvZ0MGQ0EI4j.jpg" group-title="Filmler | Geil | TR Dublaj",John Wick: Bölüm 4 (2023)
 https://supervideo.cc/e/42a1gn9lztv8
 #EXTINF:-1 tvg-id="" tvg-name="Başka Bir Hayatta (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/ndE4NbhoNGFcnICbkhvpExdFp8W.jpg" group-title="Filmler | Geil | TR Dublaj",Başka Bir Hayatta (2023)
 https://supervideo.cc/e/z9im6gxeqxn8
+#EXTINF:-1 tvg-id="" tvg-name="Geride Kalanlar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/eUjdYgEo3m3Pq4jbHKUz2bGotWb.jpg" group-title="Filmler | Geil | TR Dublaj",Geride Kalanlar (2023)
+https://2dncph4n5u.mxcontent.net/v2/4nw14dvwbq337em.mp4?s=Lau9waSu9QFRPFtmDjX4VQ&e=1797509592&_t=1797496887
+#EXTINF:-1 tvg-id="" tvg-name="Godzilla Minus One (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/dHiXX2YPkkxQ8XvR49xuX0XoGar.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla Minus One (2023)
+https://592lvpizh.mxcontent.net/v2/dqnz6l0nczpg40.mp4?s=Y-Hb_b_5qhZdUatvsR_yhw&e=1797509577&_t=1797489588
 #EXTINF:-1 tvg-id="" tvg-name="Zavallılar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/jzgOjZ71TcHqWHzUsWdTvvnisob.jpg" group-title="Filmler | Geil | TR Dublaj",Zavallılar (2023)
 https://supervideo.cc/e/gksb2i5ficit
+#EXTINF:-1 tvg-id="" tvg-name="Süper Mario Kardeşler Filmi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/1AlZ25eQsA36dMzVmUuorTjwgAy.jpg" group-title="Filmler | Geil | TR Dublaj",Süper Mario Kardeşler Filmi (2023)
+https://2dncph4n5u.mxcontent.net/v2/4d9wg7npcpk4od.mp4?s=Q5AtERocdVXDnst7rMJaFQ&e=1797509570&_t=1797492467
+#EXTINF:-1 tvg-id="" tvg-name="Elemental: Doğanın Güçleri (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/8cv1usgB33fqyRjzbKnTGkCiNvi.jpg" group-title="Filmler | Geil | TR Dublaj",Elemental: Doğanın Güçleri (2023)
+https://mixdrop.ps/f/1n918kd1igvw03
+#EXTINF:-1 tvg-id="" tvg-name="Bir Düşüşün Anatomisi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/qhnwiOV3nMmbEOuwesr1xyezWOp.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Düşüşün Anatomisi (2023)
+https://a-delivery32.mxcontent.net/v2/36n1ezp0fg17xm.mp4?s=UskcX5vueQI61NLVHHEjgQ&e=1797509617&_t=1797491506
 #EXTINF:-1 tvg-id="" tvg-name="Dolunay Katilleri (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/ijShmTt5ITgeI7xvxc64g8jN15c.jpg" group-title="Filmler | Geil | TR Dublaj",Dolunay Katilleri (2023)
 https://supervideo.cc/e/7whdzr45nqnu
+#EXTINF:-1 tvg-id="" tvg-name="Çocuk ve Balıkçıl (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/h5tSkhc8aDnW3g5Yj8wkNAthehc.jpg" group-title="Filmler | Geil | TR Dublaj",Çocuk ve Balıkçıl (2023)
+https://h5y4th9xb2.mxcontent.net/v2/q17g8l6jbdemgr.mp4?s=H19ebPCF_bMrEKJovWqBNw&e=1797509624&_t=1797494959
 #EXTINF:-1 tvg-id="" tvg-name="Zindanlar ve Ejderhalar: Hırsızlar Arasında Onur (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/Aa4I4p7JGZfpLqwzdr1SwKODkGG.jpg" group-title="Filmler | Geil | TR Dublaj",Zindanlar ve Ejderhalar: Hırsızlar Arasında Onur (2023)
 https://supervideo.cc/e/mnoo0qp9irgv
+#EXTINF:-1 tvg-id="" tvg-name="Freddy'nin Pizza Dükkanında Beş Gece (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/z9GinPUm7cxu1Fud4fxDmIhoCpj.jpg" group-title="Filmler | Geil | TR Dublaj",Freddy'nin Pizza Dükkanında Beş Gece (2023)
+https://a-delivery46.mxcontent.net/v2/9wogq7j6f1vlo7.mp4?s=UWDzSGVLrQlPsEV9DAS8Yg&e=1797509659&_t=1797488519
+#EXTINF:-1 tvg-id="" tvg-name="Transformers: Canavarların Yükselişi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/dliDBovX7XM42YnK5bZXLu44Rrr.jpg" group-title="Filmler | Geil | TR Dublaj",Transformers: Canavarların Yükselişi (2023)
+https://a-delivery36.mxcontent.net/v2/wlwq491ktw6rmo.mp4?s=Fqge5DROVWKS2cNwVYvkXA&e=1797509655&_t=1797494675
 #EXTINF:-1 tvg-id="" tvg-name="Wonka (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/lfYTDWhYeUTWMznPMgWD2DFCACL.jpg" group-title="Filmler | Geil | TR Dublaj",Wonka (2023)
 https://supervideo.cc/e/ghajnh3ma8wh
+#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 10 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/Am1mIWClibXSNcDudFRV9F9RdBm.jpg" group-title="Filmler | Geil | TR Dublaj",Hızlı ve Öfkeli 10 (2023)
+https://streamtape.com/v/r97e2QMzZrFMYR
 #EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Kuşların ve Yılanların Şarkısı (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/fpCw9qWv7EWkpLcNoSBxlIin8ZG.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları: Kuşların ve Yılanların Şarkısı (2023)
 https://supervideo.cc/zl0b1kdgvjpt
+#EXTINF:-1 tvg-id="" tvg-name="Çığlık 6 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/l16wpQSFzdmAiMc8kD8SumxqBvL.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık 6 (2023)
+https://a-delivery43.mxcontent.net/v2/q19xg9wvi0l7qk.mp4?s=UgNbNxXz0bK9c4ony36QxQ&e=1797509634&_t=1797492489
+#EXTINF:-1 tvg-id="" tvg-name="Barbie (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/iPtla6hJOerwsgw0zMxyEI6pR3Q.jpg" group-title="Filmler | Geil | TR Dublaj",Barbie (2023)
+https://a-delivery30.mxcontent.net/v2/wlnm31djt0qm7pl.mp4?s=4lzYsIDipVr5Dxsm8DeT6Q&e=1797509557&_t=1797494748
 #EXTINF:-1 tvg-id="" tvg-name="Senden Başka (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/5qpzXjfU1WUBi773tU4lunCdCSz.jpg" group-title="Filmler | Geil | TR Dublaj",Senden Başka (2023)
 https://supervideo.cc/e/u7q0shup4ez0
 #EXTINF:-1 tvg-id="" tvg-name="The Flash (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/xSPhbjuwSUsUbUBMK1eCztRlYIZ.jpg" group-title="Filmler | Geil | TR Dublaj",The Flash (2023)
 https://supervideo.cc/e/xt39hu5elmsq
+#EXTINF:-1 tvg-id="" tvg-name="Indiana Jones ve Kader Kadranı (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/uPcFKXTJoPKs9W1jtKYNnCBEesl.jpg" group-title="Filmler | Geil | TR Dublaj",Indiana Jones ve Kader Kadranı (2023)
+https://a-delivery48.mxcontent.net/v2/67q9okm4sggjl4.mp4?s=eDDQOPu3ZD3QwoX-Ii0Ypg&e=1797509612&_t=1797490075
 #EXTINF:-1 tvg-id="" tvg-name="Aquaman ve Kayıp Krallık (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/lnY7pZrAreZ3cAXEfDGbJM9ijIA.jpg" group-title="Filmler | Geil | TR Dublaj",Aquaman ve Kayıp Krallık (2023)
 https://supervideo.cc/e/bzlitkogx4b4
 #EXTINF:-1 tvg-id="" tvg-name="Ant-Man ve Wasp: Quantumania (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/x5WocyP7wJOrt12uO67brOiX0kI.jpg" group-title="Filmler | Geil | TR Dublaj",Ant-Man ve Wasp: Quantumania (2023)
 https://supervideo.cc/e/lftup1mbly1w
+#EXTINF:-1 tvg-id="" tvg-name="The Marvels (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/laGm5l1tF2xhjbZipoZUc4yyl7d.jpg" group-title="Filmler | Geil | TR Dublaj",The Marvels (2023)
+https://a-delivery34.mxcontent.net/v2/nlvgdopncj93qg.mp4?s=qCOjap9gCwoDwf2mP4VOYw&e=1797509599&_t=1797491445
+#EXTINF:-1 tvg-id="" tvg-name="Çizmeli Kedi: Son Dilek (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/8HrGy5aPcOwqpykEFyDGegT4gsR.jpg" group-title="Filmler | Geil | TR Dublaj",Çizmeli Kedi: Son Dilek (2022)
+https://a-delivery32.mxcontent.net/v2/dqpwe1r3s7rd4q.mp4?s=qL-BAJfj6uBUYaSpS5rE5g&e=1797509594&_t=1797493591
+#EXTINF:-1 tvg-id="" tvg-name="Top Gun: Maverick (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg" group-title="Filmler | Geil | TR Dublaj",Top Gun: Maverick (2022)
+https://a-delivery34.mxcontent.net/v2/7kqgq49ph0wdkr.mp4?s=ZBljiJDqyfkEA-Iqqqj-_Q&e=1797509555&_t=1797491562
+#EXTINF:-1 tvg-id="" tvg-name="RRR (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/1dGapGFlyGepGfBbpKTfEImdiWN.jpg" group-title="Filmler | Geil | TR Dublaj",RRR (2022)
+https://a-delivery49.mxcontent.net/v2/zpw69qv4hm0nq3.mp4?s=G4SCEMQQ0Epu67rn7RzYIQ&e=1797509645&_t=1797488378
+#EXTINF:-1 tvg-id="" tvg-name="Her Şey Her Yerde Aynı Anda (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/vt5Fd1wouNEL7HN3TQ0PMls4auE.jpg" group-title="Filmler | Geil | TR Dublaj",Her Şey Her Yerde Aynı Anda (2022)
+https://a-delivery37.mxcontent.net/v2/k0146mn6bvvkp8.mp4?s=tqreMa3Ifdv5yArQnv1CYw&e=1797509559&_t=1797489180
 #EXTINF:-1 tvg-id="" tvg-name="The Batman (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/3B19RaHTSpyNEcjWtsAPqgJsQ0h.jpg" group-title="Filmler | Geil | TR Dublaj",The Batman (2022)
 https://supervideo.cc/e/ad13cup12xb3
 #EXTINF:-1 tvg-id="" tvg-name="Avatar: Suyun Yolu (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/iQwKMufugDioM94P6Qt7S6lKYY.jpg" group-title="Filmler | Geil | TR Dublaj",Avatar: Suyun Yolu (2022)
 https://filemoon.to/e/zif3d4l9x144
+#EXTINF:-1 tvg-id="" tvg-name="Suikast Treni (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/aNk1X15NaqY6Mcw15kkgxD1C53V.jpg" group-title="Filmler | Geil | TR Dublaj",Suikast Treni (2022)
+https://dpqgxlksc6.mxcontent.net/v2/zpvkg1g1tlozxw.mp4?s=wZjXQfLwWligDcNofdYhog&e=1797509602&_t=1797488674
+#EXTINF:-1 tvg-id="" tvg-name="Kirpi Sonic 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/eBvwkphipS0A58usMNpBASPY5sT.jpg" group-title="Filmler | Geil | TR Dublaj",Kirpi Sonic 2 (2022)
+https://sdve6xsfox.mxcontent.net/v2/8ljzeexma6ekon.mp4?s=9wQLOk4fnxnNCaR6kmJdlA&e=1797509620&_t=1797496922
+#EXTINF:-1 tvg-id="" tvg-name="Babil (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/aVuMUqlDn8dV404OSNQkoXKbiTe.jpg" group-title="Filmler | Geil | TR Dublaj",Babil (2022)
+https://dpqgxlksc6.mxcontent.net/v2/l7n97znzb4p3ww.mp4?s=sQH6GZtlMj5Y4STUqdsTig&e=1797509630&_t=1797495894
+#EXTINF:-1 tvg-id="" tvg-name="Kırmızı (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/pYL76LYdVKIxwumg5O23be3uEIv.jpg" group-title="Filmler | Geil | TR Dublaj",Kırmızı (2022)
+https://mixdrop.ps/f/dk34391msvmvdz
 #EXTINF:-1 tvg-id="" tvg-name="Minyonlar 2: Gru'nun Yükselişi (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/5UVxCCwEyCjeK1dBSRvNrng1NI3.jpg" group-title="Filmler | Geil | TR Dublaj",Minyonlar 2: Gru'nun Yükselişi (2022)
 https://supervideo.cc/e/v53ngfadt6hp
+#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange Çoklu Evren Çılgınlığında (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/3kNtKwps884KDg92N9HapnBi7T8.jpg" group-title="Filmler | Geil | TR Dublaj",Doktor Strange Çoklu Evren Çılgınlığında (2022)
+https://sotlpy6yh.mxcontent.net/v2/dkempkg8u7xgzj6.mp4?s=ZaDTwMa9Np50I-WBudYtzw&e=1797509550&_t=1797490983
+#EXTINF:-1 tvg-id="" tvg-name="Vahşi Gece (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/7ouQ7JOxzBnvXbRuG1Ae6cGu3cs.jpg" group-title="Filmler | Geil | TR Dublaj",Vahşi Gece (2022)
+https://gfve4dog1.mxcontent.net/v2/l791pdmvuomn1n.mp4?s=0Yce4IYY0M18mhZw_s0nbQ&e=1797509578&_t=1797490295
+#EXTINF:-1 tvg-id="" tvg-name="Menü (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg" group-title="Filmler | Geil | TR Dublaj",Menü (2022)
+https://h5y4th9xb2.mxcontent.net/v2/wl934k1rax48m6.mp4?s=Fgc7lbUpwQ9e4OmOVzJEWA&e=1797509633&_t=1797488864
+#EXTINF:-1 tvg-id="" tvg-name="Bıçaklar Çekildi: Gizemli Bir Serüven (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/5nVRMEnjQ4yDOdDdRZehqqBac9p.jpg" group-title="Filmler | Geil | TR Dublaj",Bıçaklar Çekildi: Gizemli Bir Serüven (2022)
+https://a-delivery46.mxcontent.net/v2/zpvm3771ago396n.mp4?s=ONelqtEET_MQj2RNCcNGfQ&e=1797509654&_t=1797490907
 #EXTINF:-1 tvg-id="" tvg-name="Black Panther: Yaşasın Wakanda (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/jfM2WEiOGc3S6Ay6XdstFMw3y6q.jpg" group-title="Filmler | Geil | TR Dublaj",Black Panther: Yaşasın Wakanda (2022)
 https://mixdrop.ps/f/https:/mixdrop.ag/f/q1dzm39dsqd0rl
+#EXTINF:-1 tvg-id="" tvg-name="Barbarian (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg" group-title="Filmler | Geil | TR Dublaj",Barbarian (2022)
+https://a-delivery43.mxcontent.net/v2/4dpxk4q9fqrnldp.mp4?s=3Ok0plIeODJUSNDj9izwTQ&e=1797509628&_t=1797489782
+#EXTINF:-1 tvg-id="" tvg-name="Uncharted (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/KQHC5rCzFkvqhu9bYiSJYFcz3j.jpg" group-title="Filmler | Geil | TR Dublaj",Uncharted (2022)
+https://30xplewoo.mxcontent.net/v2/r69m3x8kbj7j7p.mp4?s=fiiAdzboOisAeozqFv20Fg&e=1797509649&_t=1797493980
 #EXTINF:-1 tvg-id="" tvg-name="Black Adam (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/fxNHljkTmUBHnUtcWsU6fJ8pnsJ.jpg" group-title="Filmler | Geil | TR Dublaj",Black Adam (2022)
 https://supervideo.cc/e/egjictfft0ji
+#EXTINF:-1 tvg-id="" tvg-name="X (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/vWjXZ1o864XjEMolycNRDfxiTMz.jpg" group-title="Filmler | Geil | TR Dublaj",X (2022)
+https://a-delivery42.mxcontent.net/v2/n0klqk1ganlnng.mp4?s=wNcXGiGvmLb9fmbEiyIaYQ&e=1797509552&_t=1797496975
 #EXTINF:-1 tvg-id="" tvg-name="Çığlık (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/g81ja9FsXrye5ZvUaJSxrXpmpOy.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık (2022)
 https://supervideo.cc/e/o2yt4zqosc7r
 #EXTINF:-1 tvg-id="" tvg-name="Fantastik Canavarlar: Dumbledore'un Sırları (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/8fJPrw13w1LtY61APt4NmbOWwEv.jpg" group-title="Filmler | Geil | TR Dublaj",Fantastik Canavarlar: Dumbledore'un Sırları (2022)
 https://supervideo.cc/e/guky7f6mo0dg
+#EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Hâkimiyet (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/x6tTeF2cSwinSXBLqRwy7Byiqy1.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World: Hâkimiyet (2022)
+https://a-delivery48.mxcontent.net/v2/nlnr1mw1aedogl.mp4?s=iVUpkZFkuallmHiRN3LPEg&e=1797509617&_t=1797488976
 #EXTINF:-1 tvg-id="" tvg-name="Thor: Aşk ve Gök Gürültüsü (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/8bTL6JQEhwX1JEredQSDF3S1BCS.jpg" group-title="Filmler | Geil | TR Dublaj",Thor: Aşk ve Gök Gürültüsü (2022)
 https://supervideo.cc/e/34utcyni4l65
+#EXTINF:-1 tvg-id="" tvg-name="365 Gün: Bugün (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/kkVbZoe9mpEgT7LSKjpG9n78v0V.jpg" group-title="Filmler | Geil | TR Dublaj",365 Gün: Bugün (2022)
+https://a-delivery44.mxcontent.net/v2/l6kmo0n7h47o0e.mp4?s=wvpD6EFW3n_frZPvKvbjSQ&e=1797509600&_t=1797488919
 #EXTINF:-1 tvg-id="" tvg-name="Zack Snyder'ın Adalet Birliği (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/eghritQqJBZN3V4MxcE2iT5UQTP.jpg" group-title="Filmler | Geil | TR Dublaj",Zack Snyder'ın Adalet Birliği (2021)
 https://mixdrop.ps/f/z1p6p86migedqz
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Eve Dönüş Yok (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/owp86mH42Un19egdeeZPImufBxN.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Eve Dönüş Yok (2021)
 https://filemoon.to/e/tj90j8lodtwu
+#EXTINF:-1 tvg-id="" tvg-name="Önemsiz Biri (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/vTPu8T8f1XSFdXFFkJ2lsQYzCRQ.jpg" group-title="Filmler | Geil | TR Dublaj",Önemsiz Biri (2021)
+https://a-delivery37.mxcontent.net/v2/4nxm9zomsnjv1m.mp4?s=jQPms-YpFRmUQnrMsgzolw&e=1797509615&_t=1797488838
 #EXTINF:-1 tvg-id="" tvg-name="Şarkını Söyle 2 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/3obDanBm1njwavkV8Jn0Kx77m3h.jpg" group-title="Filmler | Geil | TR Dublaj",Şarkını Söyle 2 (2021)
 https://supervideo.cc/e/qrvnv22dwylm
 #EXTINF:-1 tvg-id="" tvg-name="Dune: Çöl Gezegeni (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/roeYIqWHyVHcjWDk6SOaepNEk0y.jpg" group-title="Filmler | Geil | TR Dublaj",Dune: Çöl Gezegeni (2021)
 https://supervideo.cc/e/vhfelf3tuj3w
+#EXTINF:-1 tvg-id="" tvg-name="Raya ve Son Ejderha (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/k3ISNO0IWe1Hv8l77pojyIGOw95.jpg" group-title="Filmler | Geil | TR Dublaj",Raya ve Son Ejderha (2021)
+https://dpqgxlksc6.mxcontent.net/v2/vk9zmmqrbpze9z.mp4?s=eGPjKfSY6AII8wFEXKFz7g&e=1797509660&_t=1797488886
+#EXTINF:-1 tvg-id="" tvg-name="Enkanto: Sihirli Dünya (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/8IqZyN9urUNlT4OeUkQULc2Hv95.jpg" group-title="Filmler | Geil | TR Dublaj",Enkanto: Sihirli Dünya (2021)
+https://sdve6xsfox.mxcontent.net/v2/vkqww38ltz9lp9.mp4?s=gpY73AHuiGtI2q5i8HTtSQ&e=1797509612&_t=1797489962
 #EXTINF:-1 tvg-id="" tvg-name="Godzilla vs. Kong (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/pgqgaUx1cJb5oZQQ5v0tNARCeBp.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla vs. Kong (2021)
 https://supervideo.cc/e/bej88mkz1dg2
 #EXTINF:-1 tvg-id="" tvg-name="Shang-Chi ve On Halka Efsanesi (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/nuFRut0rHI7L2NqC3RyYu6Tj8Od.jpg" group-title="Filmler | Geil | TR Dublaj",Shang-Chi ve On Halka Efsanesi (2021)
 https://supervideo.cc/e/1zohkp2jyr1e
 #EXTINF:-1 tvg-id="" tvg-name="The Suicide Squad: İntihar Timi (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/aNAPhYZejmkSkzXSdFdAifCOw0Z.jpg" group-title="Filmler | Geil | TR Dublaj",The Suicide Squad: İntihar Timi (2021)
 https://supervideo.cc/e/aei57aaousgm
+#EXTINF:-1 tvg-id="" tvg-name="Gerçek Kahraman (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/4zLpPo5aj7kBTP5nU0vj1juzz4u.jpg" group-title="Filmler | Geil | TR Dublaj",Gerçek Kahraman (2021)
+https://a-delivery31.mxcontent.net/v2/7k3klpoxhv8g76.mp4?s=1ijAhjywgFVEwv9oG4RC9g&e=1797509586&_t=1797491319
+#EXTINF:-1 tvg-id="" tvg-name="Ölmek İçin Zaman Yok (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/rI3Qe9hGsPLqs3QlXTlEvz4GWrw.jpg" group-title="Filmler | Geil | TR Dublaj",Ölmek İçin Zaman Yok (2021)
+https://a-delivery36.mxcontent.net/v2/owpmg8m4br3p3z.mp4?s=yQCjQiatHlavJEQZqrU3Rw&e=1797509602&_t=1797497397
+#EXTINF:-1 tvg-id="" tvg-name="Black Widow (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/iMEOdAaAm0ITMfH7nubY6ZQJC76.jpg" group-title="Filmler | Geil | TR Dublaj",Black Widow (2021)
+https://1y04jx1s6.mxcontent.net/v2/84m3pwjru6pl94q.mp4?s=ydfbnxQ5UATLZk9Sk6kIYw&e=1797509570&_t=1797497558
+#EXTINF:-1 tvg-id="" tvg-name="Don't Look Up (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/j42pUYxgO0zg414d3PG3ug6OcJG.jpg" group-title="Filmler | Geil | TR Dublaj",Don't Look Up (2021)
+https://nwb9pvzgc3.mxcontent.net/v2/k0lxp931fdw04x.mp4?s=QZVj83Emwgk2PsOte0pJvw&e=1797509647&_t=1797491660
+#EXTINF:-1 tvg-id="" tvg-name="Eternals (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg" group-title="Filmler | Geil | TR Dublaj",Eternals (2021)
+https://a-delivery46.mxcontent.net/v2/7rop6ok3hqm1d.mp4?s=JkYDQLnmxETDreT7Tj3z8Q&e=1797509593&_t=1797491764
+#EXTINF:-1 tvg-id="" tvg-name="Venom: Zehirli Öfke 2 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/ia0Q1KKvSWwYbywWcm49uXIZCZ3.jpg" group-title="Filmler | Geil | TR Dublaj",Venom: Zehirli Öfke 2 (2021)
+https://a-delivery34.mxcontent.net/v2/qlznpgmjcvgn69.mp4?s=2MEc7ybnTEh8S0XMdAUOUA&e=1797509654&_t=1797491312
 #EXTINF:-1 tvg-id="" tvg-name="Matrix Resurrections (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg" group-title="Filmler | Geil | TR Dublaj",Matrix Resurrections (2021)
 https://vidsonic.net/e/cd4dkl34uz9u
+#EXTINF:-1 tvg-id="" tvg-name="Soul (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/nEnPHSZlr0zOqW1LVyFrkvbyhpr.jpg" group-title="Filmler | Geil | TR Dublaj",Soul (2020)
+https://sdve6xsfox.mxcontent.net/v2/7kjpw996bvmrzk.mp4?s=WxBcOu40aU7_2fhkIjIceQ&e=1797509586&_t=1797495317
+#EXTINF:-1 tvg-id="" tvg-name="The Gentlemen (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/z217Zf9SjLZEWRolMzRd7IgpYbu.jpg" group-title="Filmler | Geil | TR Dublaj",The Gentlemen (2020)
+https://a-delivery37.mxcontent.net/v2/xomp8gnobllzv18.mp4?s=09Q-lsnarKqLySURMSmtww&e=1797509640&_t=1797492741
 #EXTINF:-1 tvg-id="" tvg-name="Kirpi Sonic (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/eyF2vFCCOQrKoma8mU0W76MU6Mw.jpg" group-title="Filmler | Geil | TR Dublaj",Kirpi Sonic (2020)
 https://supervideo.cc/e/sry4lxauz9zh
+#EXTINF:-1 tvg-id="" tvg-name="Troller Dünya Turu (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/l49xspKiCmXAw2ukDq8wWrit1Wf.jpg" group-title="Filmler | Geil | TR Dublaj",Troller Dünya Turu (2020)
+https://a-delivery44.mxcontent.net/v2/z1z3w104al4d17.mp4?s=ivMWHjMndqVZZk5Jz_od6g&e=1797509664&_t=1797495797
+#EXTINF:-1 tvg-id="" tvg-name="Tenet (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/dj6ji5YuvYK4TqfrI7N3EwoRstA.jpg" group-title="Filmler | Geil | TR Dublaj",Tenet (2020)
+https://592lvpizh.mxcontent.net/v2/mdpnoz83arr61m.mp4?s=9U9HKao9LyMG5vCbE1Eicw&e=1797509590&_t=1797492887
+#EXTINF:-1 tvg-id="" tvg-name="Av (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/fO37XMWyoiD76DWqrJBXG5wjWtm.jpg" group-title="Filmler | Geil | TR Dublaj",Av (2020)
+https://a-delivery47.mxcontent.net/v2/z1ge166rtqv3p.mp4?s=6yd7SJ2Zf-bM0pViK3hRNg&e=1797509661&_t=1797494392
 #EXTINF:-1 tvg-id="" tvg-name="Parazit (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/nx7TmJDMkgyBc09DVo5ze52Wt3F.jpg" group-title="Filmler | Geil | TR Dublaj",Parazit (2019)
 https://supervideo.cc/e/1wpfkaqkvlrr
 #EXTINF:-1 tvg-id="" tvg-name="Avengers: Endgame (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/zx1uMVXSJrzYCA8KTpmeEBqBx66.jpg" group-title="Filmler | Geil | TR Dublaj",Avengers: Endgame (2019)
 https://vidsonic.net/e/0tq19ncqu8kl
+#EXTINF:-1 tvg-id="" tvg-name="Klaus - Sihirli Plan (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/bMTauRqrwvwHFLWI2b2DJ4GLH8Q.jpg" group-title="Filmler | Geil | TR Dublaj",Klaus - Sihirli Plan (2019)
+https://a-delivery38.mxcontent.net/v2/4d9mmoelbnm36r.mp4?s=954wnXjqrbiqpiPdKH_Ncg&e=1797509582&_t=1797493741
+#EXTINF:-1 tvg-id="" tvg-name="Joker (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/3DeEAwO42j4VmRdI4KSSN1VloM.jpg" group-title="Filmler | Geil | TR Dublaj",Joker (2019)
+https://a-delivery36.mxcontent.net/v2/dk36vxw1s7mppxn.mp4?s=JOcQRnzkV_45a4nJOPCEPA&e=1797509558&_t=1797490646
+#EXTINF:-1 tvg-id="" tvg-name="Asfaltın Kralları (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/7yXOh2PqutxhruHzVuoR35D1r4m.jpg" group-title="Filmler | Geil | TR Dublaj",Asfaltın Kralları (2019)
+https://sdve6xsfox.mxcontent.net/v2/xwgrm180bl8qex7.mp4?s=jOmfPqcUA4prOfUfUDSazg&e=1797509639&_t=1797489691
+#EXTINF:-1 tvg-id="" tvg-name="1917 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/cTzIxbvk3zcvN2X4PLaEdnRkPvh.jpg" group-title="Filmler | Geil | TR Dublaj",1917 (2019)
+https://a-delivery38.mxcontent.net/v2/8lqlxlmjs64doe9.mp4?s=tGDCW9Rh9uWCpW98gGrukA&e=1797509588&_t=1797491002
+#EXTINF:-1 tvg-id="" tvg-name="Küçük Kadınlar (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/wsbWKfQKUOAzFNpsQTE9BOQJTUl.jpg" group-title="Filmler | Geil | TR Dublaj",Küçük Kadınlar (2019)
+https://a-delivery30.mxcontent.net/v2/8ljgwg83uqdpwo.mp4?s=YuH8_wS5egjYXOBNmPwK1g&e=1797509591&_t=1797493200
+#EXTINF:-1 tvg-id="" tvg-name="Bıçaklar Çekildi (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/tZ6ABcJr1GeGff7fyEsReWXnXN.jpg" group-title="Filmler | Geil | TR Dublaj",Bıçaklar Çekildi (2019)
+https://dpqgxlksc6.mxcontent.net/v2/zpedwe04a67z33.mp4?s=cYCWmSVAW2Qq0fU4fHVZAA&e=1797509581&_t=1797488749
+#EXTINF:-1 tvg-id="" tvg-name="The Irishman (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg" group-title="Filmler | Geil | TR Dublaj",The Irishman (2019)
+https://a-delivery37.mxcontent.net/v2/364r4ne7fmvlq9j.mp4?s=x5Js3iQKJI-P14LEIMm7Bw&e=1797509656&_t=1797494443
 #EXTINF:-1 tvg-id="" tvg-name="Deniz Feneri (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/gdIuLyZhdWmmdUi9vG1qrJtO5Jf.jpg" group-title="Filmler | Geil | TR Dublaj",Deniz Feneri (2019)
 https://supervideo.cc/e/g37fdor61hkg
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi 4 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/zNjnFuKoltaqo1FYxkcVvEFHbME.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi 4 (2019)
 https://supervideo.cc/e/pljpthrqunbl
 #EXTINF:-1 tvg-id="" tvg-name="John Wick: Bölüm 3 - Parabellum (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/c1QmssgO9Kfx2fVFP0c1X7CGXX9.jpg" group-title="Filmler | Geil | TR Dublaj",John Wick: Bölüm 3 - Parabellum (2019)
 https://filemoon.to/e/bsnoin9o30sq
+#EXTINF:-1 tvg-id="" tvg-name="Bir Zamanlar… Hollywood'da (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/8irilDRdSFs93B5qyaPNbHiytt8.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Zamanlar… Hollywood'da (2019)
+https://dpqgxlksc6.mxcontent.net/v2/jdj1oj7eurv88r.mp4?s=Rpt6AbFeK9XR_fkP_o6-9g&e=1797509580&_t=1797491665
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Evden Uzakta (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/4tRdNexuqCCVAlHdVyegWdDNZs2.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Evden Uzakta (2019)
 https://supervideo.cc/e/621uyocmvouw
 #EXTINF:-1 tvg-id="" tvg-name="Karlar Ülkesi II (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/9tg47I7WTte0GfFDCDlaQZXfaSj.jpg" group-title="Filmler | Geil | TR Dublaj",Karlar Ülkesi II (2019)
 https://vidsonic.net/e/ea9cw88q3he1
+#EXTINF:-1 tvg-id="" tvg-name="Ritüel (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/4hUSc9oKcudbYOyt8EVP65LnaQV.jpg" group-title="Filmler | Geil | TR Dublaj",Ritüel (2019)
+https://yn7gqv6kvu.mxcontent.net/v2/q1d7z7mmilg0zv.mp4?s=ari1OiptQ720uCm4gu4ylw&e=1797509602&_t=1797488504
 #EXTINF:-1 tvg-id="" tvg-name="Aslan Kral (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/504WVhBDkrerv2u58gaHtCjKxc9.jpg" group-title="Filmler | Geil | TR Dublaj",Aslan Kral (2019)
 https://supervideo.cc/e/ebz0njsjbhq0
+#EXTINF:-1 tvg-id="" tvg-name="Aladdin (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg" group-title="Filmler | Geil | TR Dublaj",Aladdin (2019)
+https://a-delivery46.mxcontent.net/v2/gjglrr6ebww0qzk.mp4?s=ORhQ_PaKthIG1JjuD3jIBg&e=1797509650&_t=1797494814
+#EXTINF:-1 tvg-id="" tvg-name="Jumanji: Yeni Seviye (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/uslyV3FkKdQHMxpdnvq1bL4YfYV.jpg" group-title="Filmler | Geil | TR Dublaj",Jumanji: Yeni Seviye (2019)
+https://a-delivery46.mxcontent.net/v2/xw9dn6z9clde0xo.mp4?s=5jBRWhbwRUZT0hjXC1GEyQ&e=1797509606&_t=1797490824
 #EXTINF:-1 tvg-id="" tvg-name="Kaptan Marvel (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/xJIXTrFHsK6PzlkbqOVMk9JfN7i.jpg" group-title="Filmler | Geil | TR Dublaj",Kaptan Marvel (2019)
 https://supervideo.cc/e/d6l0t36yvwal
+#EXTINF:-1 tvg-id="" tvg-name="Godzilla II: Canavarlar Kralı (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/nw6ESoFfYLLZjudNc3uR6OrJSZ0.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla II: Canavarlar Kralı (2019)
+https://a-delivery30.mxcontent.net/v2/vk9nk8w7f8olo7.mp4?s=h0zUJ8Zz6TjNfHl86xlgJQ&e=1797509604&_t=1797491060
+#EXTINF:-1 tvg-id="" tvg-name="Korku Hikayeleri (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/hVQ0m50v4RZ4nQsvrmyNRiCi7CI.jpg" group-title="Filmler | Geil | TR Dublaj",Korku Hikayeleri (2019)
+https://a-delivery47.mxcontent.net/v2/gnvxn4nmcw4730x.mp4?s=iLHR27mJFNh1njo680MTEA&e=1797509656&_t=1797495707
+#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Skywalker'ın Yükselişi (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/e1YcZy8HMEn4fNGf18losEWblCl.jpg" group-title="Filmler | Geil | TR Dublaj",Star Wars: Skywalker'ın Yükselişi (2019)
+https://mixdrop.ps/f/l7qoljlpaqq67l4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: Dark Phoenix (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/5Ew3c5MTo3Tb903Cps0k1qAcbUD.jpg" group-title="Filmler | Geil | TR Dublaj",X-Men: Dark Phoenix (2019)
+https://a-delivery36.mxcontent.net/v2/wln701pxaz0lrz.mp4?s=Kn2IgL5eIDsBbhNe7LuiDA&e=1797509661&_t=1797491481
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam: Örümcek Evreninde (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/ii2MsmBmTL5kQuvBRCtKokUAF8v.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek Adam: Örümcek Evreninde (2018)
 https://supervideo.cc/e/wrzhbmtjcga3
+#EXTINF:-1 tvg-id="" tvg-name="Yeşil Rehber (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/vEzS2VOhdpBIANoEYBHRvcaeBXD.jpg" group-title="Filmler | Geil | TR Dublaj",Yeşil Rehber (2018)
+https://a-delivery31.mxcontent.net/v2/xwo8klp1s1jz8w.mp4?s=2VwksDT-hiGgxoTNYGawcg&e=1797509592&_t=1797490632
+#EXTINF:-1 tvg-id="" tvg-name="Başlat: Ready Player One (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/mzJTcyCXXVTaF6lgkfXMXQUaWZh.jpg" group-title="Filmler | Geil | TR Dublaj",Başlat: Ready Player One (2018)
+https://yn7gqv6kvu.mxcontent.net/v2/know1l7jc3m99pl.mp4?s=c-HJw3AlLb-Y0AgPSntczg&e=1797509591&_t=1797493540
+#EXTINF:-1 tvg-id="" tvg-name="Deadpool 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/oTUIcMwOgAeA0Z7PIMKeNqutqmQ.jpg" group-title="Filmler | Geil | TR Dublaj",Deadpool 2 (2018)
+https://a-delivery36.mxcontent.net/v2/vkpv0vzpcl9ozq.mp4?s=8MBjGUM8zVZEsztMqb3tPw&e=1797509586&_t=1797490829
+#EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible - Yansımalar (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/xFYK4V2albAweOZ1LFBREJ5vslB.jpg" group-title="Filmler | Geil | TR Dublaj",Mission: Impossible - Yansımalar (2018)
+https://h5y4th9xb2.mxcontent.net/v2/4dmr6jjvslx80g.mp4?s=cR4HJYPYYx0c01jwC9Yfmg&e=1797509615&_t=1797489561
+#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/9Hxx811Z56FtBX2HW7FTQZzFxl2.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Aile 2 (2018)
+https://a-delivery30.mxcontent.net/v2/1vkmw784soe1x7.mp4?s=uQWL8ykRJm1y7am3hGVCRA&e=1797509643&_t=1797495997
 #EXTINF:-1 tvg-id="" tvg-name="Sessiz Bir Yer (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/apGuHOq9c4lhP2Kh9i20aKtJwpQ.jpg" group-title="Filmler | Geil | TR Dublaj",Sessiz Bir Yer (2018)
 https://supervideo.cc/e/c2n2t9rv0gst
+#EXTINF:-1 tvg-id="" tvg-name="Black Panther (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/i86opH1OBRjBvNmjbGhHjbJ0ybU.jpg" group-title="Filmler | Geil | TR Dublaj",Black Panther (2018)
+https://a-delivery31.mxcontent.net/v2/nlx6wrqzfl1emrj.mp4?s=x07xUHtGk1XC5iG6tJlXvA&e=1797509561&_t=1797495595
+#EXTINF:-1 tvg-id="" tvg-name="Ayin (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/tMIKsS1nbaJSVRfVqt4JN9A3eEI.jpg" group-title="Filmler | Geil | TR Dublaj",Ayin (2018)
+https://a-delivery34.mxcontent.net/v2/pjmd4rpeu34qvj.mp4?s=4ryN7-Luf1cn2GNEIpohEA&e=1797509618&_t=1797494385
 #EXTINF:-1 tvg-id="" tvg-name="The Christmas Chronicles (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg" group-title="Filmler | Geil | TR Dublaj",The Christmas Chronicles (2018)
 https://supervideo.cc/e/rt3pp8tbslnq
 #EXTINF:-1 tvg-id="" tvg-name="Creed II: Efsane Yükseliyor (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/5uUIHcWPiuMcreyDrZ9xAb567aj.jpg" group-title="Filmler | Geil | TR Dublaj",Creed II: Efsane Yükseliyor (2018)
@@ -5954,52 +5924,156 @@ https://filemoon.to/e/ba4g5t842akm
 https://supervideo.cc/e/g97tii2atgwg
 #EXTINF:-1 tvg-id="" tvg-name="Özgürlüğün Elli Tonu (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/bwDgBwC2Sxn8WNLjGYZbPaT8TzJ.jpg" group-title="Filmler | Geil | TR Dublaj",Özgürlüğün Elli Tonu (2018)
 https://supervideo.cc/e/feinbhjmy85r
+#EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Yıkılmış Krallık (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/jyzpYINa5p2YTZ1M8aE5T3IUexR.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World: Yıkılmış Krallık (2018)
+https://nwb9pvzgc3.mxcontent.net/v2/r60edm0lhwe37.mp4?s=H_VfYaV0CyrkAUr48KKcUg&e=1797509658&_t=1797494828
+#EXTINF:-1 tvg-id="" tvg-name="Yok Oluş (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/pHPN5FEsSlfUxH4mX0ILtiEPOVE.jpg" group-title="Filmler | Geil | TR Dublaj",Yok Oluş (2018)
+https://92xseh0ry.mxcontent.net/v2/67dqn3gxfz7wxv.mp4?s=n-MoeIUPBKz7heKZ7Bi6Nw&e=1797509637&_t=1797492982
+#EXTINF:-1 tvg-id="" tvg-name="Meg: Derinlerdeki Dehşet (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/u9htyz3ua5ELz0dsBMt4PWcSDAp.jpg" group-title="Filmler | Geil | TR Dublaj",Meg: Derinlerdeki Dehşet (2018)
+https://a-delivery32.mxcontent.net/v2/pj9891kvudl8or.mp4?s=MshPLnH50TkjmvS22WknIw&e=1797509657&_t=1797489362
+#EXTINF:-1 tvg-id="" tvg-name="Coco (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/f9Ro5x36UTDdHFrhnHeXqlhBVRF.jpg" group-title="Filmler | Geil | TR Dublaj",Coco (2017)
+https://a-delivery47.mxcontent.net/v2/z1xpqod3i8zlm0.mp4?s=FFNJeqT0rwFfEIL1pqlHOA&e=1797509560&_t=1797494162
+#EXTINF:-1 tvg-id="" tvg-name="Beni Adınla Çağır (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/udBxshZ2Zue9fZQXqfuuNCox1FP.jpg" group-title="Filmler | Geil | TR Dublaj",Beni Adınla Çağır (2017)
+https://nwb9pvzgc3.mxcontent.net/v2/gjg14xqramppmk.mp4?s=JoJ3GNGfDWVYKXyi6C6RCg&e=1797509605&_t=1797493444
+#EXTINF:-1 tvg-id="" tvg-name="Görünmeyen Misafir (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/pppmnzEYHLKsvAxToHOR0J69xnp.jpg" group-title="Filmler | Geil | TR Dublaj",Görünmeyen Misafir (2017)
+https://a-delivery32.mxcontent.net/v2/4rwgidol.mp4?s=D5aOalIpL_NwjMKqVC7ksQ&e=1797509631&_t=1797497153
+#EXTINF:-1 tvg-id="" tvg-name="Deha (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/3ycOzpclrnYkFgKutcNsuFZYm4I.jpg" group-title="Filmler | Geil | TR Dublaj",Deha (2017)
+https://2dncph4n5u.mxcontent.net/v2/jdjm9qwwc6gnnl.mp4?s=Dx12JnUGYuSCvJPakIp2Rg&e=1797509627&_t=1797491970
+#EXTINF:-1 tvg-id="" tvg-name="Muhteşem Showman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/g6OqSghMeHSETHG9lphKaPCsQEs.jpg" group-title="Filmler | Geil | TR Dublaj",Muhteşem Showman (2017)
+https://mixdrop.ps/f/67r6k8qzbg3n1w
+#EXTINF:-1 tvg-id="" tvg-name="Logan: Wolverine (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/3U06IOlGpzIX1b6RsqXqqjv9EpU.jpg" group-title="Filmler | Geil | TR Dublaj",Logan: Wolverine (2017)
+https://a-delivery36.mxcontent.net/v2/4dp84o9mtq3mkwe.mp4?s=I37SVrqmQa4kojmKNweVJQ&e=1797509580&_t=1797490957
 #EXTINF:-1 tvg-id="" tvg-name="Kapan (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/2Uo7WiwHKb27i8Qskqy4arxaoLz.jpg" group-title="Filmler | Geil | TR Dublaj",Kapan (2017)
 https://supervideo.cc/e/69hnz2ku0ot8
 #EXTINF:-1 tvg-id="" tvg-name="Blade Runner 2049: Bıçak Sırtı (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/yTk0pkcjIRTbbAfJ12ZVW0Cebk0.jpg" group-title="Filmler | Geil | TR Dublaj",Blade Runner 2049: Bıçak Sırtı (2017)
 https://vidsonic.net/e/09c8l7jzku9f
+#EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/gDQXXrL6aBqIQ38GivPVWgjZXv7.jpg" group-title="Filmler | Geil | TR Dublaj",Galaksinin Koruyucuları 2 (2017)
+https://a-delivery36.mxcontent.net/v2/4dvrq4q0aqq3j7w.mp4?s=IgLDfDwrXfufs3y7GpRuYg&e=1797509573&_t=1797490819
 #EXTINF:-1 tvg-id="" tvg-name="Thor: Ragnarok (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/vznEpyt2LNr3P14s7n70sR2iWgA.jpg" group-title="Filmler | Geil | TR Dublaj",Thor: Ragnarok (2017)
 https://vidsonic.net/e/wmgfxp0pjs78
 #EXTINF:-1 tvg-id="" tvg-name="Dunkirk (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/iwvcIamoONxy9yB2td7yjRcbTQ2.jpg" group-title="Filmler | Geil | TR Dublaj",Dunkirk (2017)
 https://supervideo.cc/e/r40xa25o1iuj
+#EXTINF:-1 tvg-id="" tvg-name="Tam Gaz (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/8JQrW26Ft0jbGlKrpcGTR1mfT3f.jpg" group-title="Filmler | Geil | TR Dublaj",Tam Gaz (2017)
+https://a-delivery32.mxcontent.net/v2/xoxzloqqhkq7nq.mp4?s=sX74kZ_n61vhgnjCOj5wMQ&e=1797509619&_t=1797493647
 #EXTINF:-1 tvg-id="" tvg-name="John Wick: Chapter 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/1jUrsSAFwYTmsrKHAz9bgpdEVv.jpg" group-title="Filmler | Geil | TR Dublaj",John Wick: Chapter 2 (2017)
 https://supervideo.cc/e/uw7njzbwzl11
+#EXTINF:-1 tvg-id="" tvg-name="Parçalanmış (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/27oonhoCgaf0qKWIkNF3EkqsWON.jpg" group-title="Filmler | Geil | TR Dublaj",Parçalanmış (2017)
+https://a-delivery35.mxcontent.net/v2/mk93xd6qb9zodx.mp4?s=IL3xg4R-IbmOQQPvCux8CA&e=1797509632&_t=1797496405
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Eve Dönüş (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/7KQ8dSUHk1yDpiBfOQ4hqMLAqrX.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek-Adam: Eve Dönüş (2017)
+https://streamtape.com/e/1baGkpOA1Yceo4g
 #EXTINF:-1 tvg-id="" tvg-name="O (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/vZrnpVlvdoFWyY0fxCdKmtNT99T.jpg" group-title="Filmler | Geil | TR Dublaj",O (2017)
 https://mixdrop.ps/f/vkn7wnq9a9ro6g
+#EXTINF:-1 tvg-id="" tvg-name="Maymunlar Cehennemi: Savaş (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/CX5H9KDaukasw8We246N0c40yi.jpg" group-title="Filmler | Geil | TR Dublaj",Maymunlar Cehennemi: Savaş (2017)
+https://mixdrop.ps/f/owx37mlrhl6xqnv
+#EXTINF:-1 tvg-id="" tvg-name="Suyun Sesi (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/o0cnudVI3BL9UUbk4zHMYyaIs8V.jpg" group-title="Filmler | Geil | TR Dublaj",Suyun Sesi (2017)
+https://a-delivery44.mxcontent.net/v2/4dp8nv94bl8q8e.mp4?s=XQrrIO614dBDIjgj_bJ6Bg&e=1797509653&_t=1797492233
+#EXTINF:-1 tvg-id="" tvg-name="Wonder Woman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/cMZBmwjxAaLiE3mgNxv76Ryev9O.jpg" group-title="Filmler | Geil | TR Dublaj",Wonder Woman (2017)
+https://a-delivery50.mxcontent.net/v2/ql0m870zsw778z.mp4?s=FEmcWQf8a138bYWJb3sDbA&e=1797509639&_t=1797493778
+#EXTINF:-1 tvg-id="" tvg-name="Güzel ve Çirkin (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/xoYqn1dS0DgxDsRqQ3Aqms72yGL.jpg" group-title="Filmler | Geil | TR Dublaj",Güzel ve Çirkin (2017)
+https://a-delivery31.mxcontent.net/v2/vklxmdd7sx43jz.mp4?s=9vhkM1SZF-zRUjNzGMS9Ng&e=1797509606&_t=1797496786
 #EXTINF:-1 tvg-id="" tvg-name="Arabalar 3 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/e15yYkxZp27Lg433mQaydIKwDU7.jpg" group-title="Filmler | Geil | TR Dublaj",Arabalar 3 (2017)
 https://supervideo.cc/e/tc9l31j7x99c
+#EXTINF:-1 tvg-id="" tvg-name="Jumanji: Vahşi Orman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/hDmrv2Ac65QNHxFu8ZcePwlDgc0.jpg" group-title="Filmler | Geil | TR Dublaj",Jumanji: Vahşi Orman (2017)
+https://o230m5y6z.mxcontent.net/v2/z1gempe6h1l39v.mp4?s=ihlYdLlJsaHFxNml1tI72Q&e=1797509609&_t=1797496647
+#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Son Jedi (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/xen8Co12JmW5Qi5gkjjtUhP5gw8.jpg" group-title="Filmler | Geil | TR Dublaj",Star Wars: Son Jedi (2017)
+https://a-delivery46.mxcontent.net/v2/xwjz94l7bwro7w.mp4?s=8Sg1G-UNAb2r7KIdK7kPTw&e=1797509567&_t=1797496546
 #EXTINF:-1 tvg-id="" tvg-name="Kong: Kafatası Adası (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/fnyjn9kGiaxgmHtGvTvXnCMxd6p.jpg" group-title="Filmler | Geil | TR Dublaj",Kong: Kafatası Adası (2017)
 https://supervideo.cc/e/51tbfi95wicm
+#EXTINF:-1 tvg-id="" tvg-name="Yaratık: Covenant (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/nhSaEaAbh8JEZjmocpnTSSZL7or.jpg" group-title="Filmler | Geil | TR Dublaj",Yaratık: Covenant (2017)
+https://a-delivery35.mxcontent.net/v2/gjg14e1oaq8gwv.mp4?s=yuD6zrUGo8Jzy-Qya0yxLQ&e=1797509628&_t=1797489235
+#EXTINF:-1 tvg-id="" tvg-name="Yeni Nesil Ajan: Xander Cage'in Dönüşü (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/pma8DToD47ZabVgdM3YT4r3BnZp.jpg" group-title="Filmler | Geil | TR Dublaj",Yeni Nesil Ajan: Xander Cage'in Dönüşü (2017)
+https://h5y4th9xb2.mxcontent.net/v2/67rowxxnilezkg1.mp4?s=ZYs57PBhuKtaNUjjXbOzyA&e=1797509654&_t=1797492472
+#EXTINF:-1 tvg-id="" tvg-name="Justice League: Adalet Birliği (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/k1EapjttxBZ69m2FydocO10OGfb.jpg" group-title="Filmler | Geil | TR Dublaj",Justice League: Adalet Birliği (2017)
+https://a-delivery46.mxcontent.net/v2/vnje1xjwhqqn414.mp4?s=W0Ld7goGcrE-E6eoWkTkDg&e=1797509612&_t=1797488323
 #EXTINF:-1 tvg-id="" tvg-name="Senin Adın (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/jkK6XdJqSCm7maDV8xgbE0JVNIP.jpg" group-title="Filmler | Geil | TR Dublaj",Senin Adın (2016)
 https://supervideo.cc/e/lq3ok9z2i6fq
+#EXTINF:-1 tvg-id="" tvg-name="Sesin Şekli (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/ndlHzeb0WwdorqDzikjuQg9Lxw1.jpg" group-title="Filmler | Geil | TR Dublaj",Sesin Şekli (2016)
+https://a-delivery48.mxcontent.net/v2/8l401m09u6p6epz.mp4?s=Ri-nt4ENVEGS0-RMSbAbJQ&e=1797509605&_t=1797492695
+#EXTINF:-1 tvg-id="" tvg-name="Savaş Vadisi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/2Sy0anrKQ13GKgX78EXnGGpYUtz.jpg" group-title="Filmler | Geil | TR Dublaj",Savaş Vadisi (2016)
+https://a-delivery33.mxcontent.net/v2/wlw6zvk0sm8pxj.mp4?s=5JLGdeM6YSPvvwxiuDdNIw&e=1797509620&_t=1797494437
+#EXTINF:-1 tvg-id="" tvg-name="Hizmetçi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/90UG9Nt9EsvxA2eTdiIEIYJYl8z.jpg" group-title="Filmler | Geil | TR Dublaj",Hizmetçi (2016)
+https://2dncph4n5u.mxcontent.net/v2/03v9zr3vsll7q0.mp4?s=VcCXzC5mE0SMlVRQ5gpnYA&e=1797509577&_t=1797488304
+#EXTINF:-1 tvg-id="" tvg-name="Gizli Sayılar (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/mcBOzZXgdsEd4ADWFvBQq3TzIYK.jpg" group-title="Filmler | Geil | TR Dublaj",Gizli Sayılar (2016)
+https://yn7gqv6kvu.mxcontent.net/v2/k0l3qzd0i8n87j.mp4?s=-lGSI-a7cn8MewqYEz7UA&e=1797509668&_t=1797497088
 #EXTINF:-1 tvg-id="" tvg-name="Zootropolis: Hayvanlar Şehri (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/cL6gPwwhcYIGdrpj6vzIaKlb5zQ.jpg" group-title="Filmler | Geil | TR Dublaj",Zootropolis: Hayvanlar Şehri (2016)
 https://vidsonic.net/e/zoe03pjphwyf
+#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/uDSm2WqdaNPEMrkRM4tOacg4a9G.jpg" group-title="Filmler | Geil | TR Dublaj",Zombi Ekspresi (2016)
+https://81bfqpx79.mxcontent.net/v2/4drj7n17hq3erwm.mp4?s=TF23R_FnFiFQwB_ZW26dsQ&e=1797509588&_t=1797490827
+#EXTINF:-1 tvg-id="" tvg-name="Geliş (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/gZbIAIOwkjapfhBGOzPMCdjdih3.jpg" group-title="Filmler | Geil | TR Dublaj",Geliş (2016)
+https://streamtape.com/e/3JKwZGvOZWUd16J
 #EXTINF:-1 tvg-id="" tvg-name="Deadpool (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/99p0n6EhX6PebGIScQ0uRZ8aUv8.jpg" group-title="Filmler | Geil | TR Dublaj",Deadpool (2016)
 https://vidsonic.net/e/az5gt6g5nwa5
+#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/nifqM5VkblSttwwqGXoDXmXwrHA.jpg" group-title="Filmler | Geil | TR Dublaj",Doktor Strange (2016)
+https://a-delivery50.mxcontent.net/v2/pj6w0d89b8xdw6.mp4?s=z0LXSKAw_4iuMIpAOZI1aQ&e=1797509578&_t=1797497627
+#EXTINF:-1 tvg-id="" tvg-name="Nerede Bulunurlar? (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/v8tiQIgNItsuJuZdw44kqWGl3GT.jpg" group-title="Filmler | Geil | TR Dublaj",Nerede Bulunurlar? (2016)
+https://a-delivery37.mxcontent.net/v2/nlnkq37wuedo8p.mp4?s=0EpFlVciXTzJZ6N-AwdkzA&e=1797509623&_t=1797497218
 #EXTINF:-1 tvg-id="" tvg-name="Şarkını Söyle (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/c5sJ6tHCWO3KeRl9Ht48WtKev8U.jpg" group-title="Filmler | Geil | TR Dublaj",Şarkını Söyle (2016)
 https://supervideo.cc/e/g1b938a68o4x
+#EXTINF:-1 tvg-id="" tvg-name="Cadı (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/2ejJscMrehkhqpjdCw07lA6Vr02.jpg" group-title="Filmler | Geil | TR Dublaj",Cadı (2016)
+https://a-delivery46.mxcontent.net/v2/7kjq1p4lf1g7nm.mp4?s=3kKMonD9SKlEbJx2-9knfA&e=1797509625&_t=1797493451
 #EXTINF:-1 tvg-id="" tvg-name="X-Men: Apocalypse (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/81YsQLXwnPG1rpjGUJhCl0acXx3.jpg" group-title="Filmler | Geil | TR Dublaj",X-Men: Apocalypse (2016)
 https://supervideo.cc/e/70t1zvhz5ylh
+#EXTINF:-1 tvg-id="" tvg-name="Batman v Superman: Adaletin Şafağı (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/hePGzjKsUfusCrqN2dKbnZVH3Q2.jpg" group-title="Filmler | Geil | TR Dublaj",Batman v Superman: Adaletin Şafağı (2016)
+https://a-delivery30.mxcontent.net/v2/67rgw98zi4ggx4.mp4?s=b9aLQnbt3U7d0PAeTQ9aXw&e=1797509586&_t=1797497926
+#EXTINF:-1 tvg-id="" tvg-name="Ters Yüz (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/1EPfG2nVMhF5CDcAK0IeSsnBsVw.jpg" group-title="Filmler | Geil | TR Dublaj",Ters Yüz (2015)
+https://a-delivery30.mxcontent.net/v2/1n9qwnxoc0171e.mp4?s=0WuRcrjoz8GGw79jkyRfXA&e=1797509562&_t=1797497370
+#EXTINF:-1 tvg-id="" tvg-name="The Hateful Eight (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/7eIfWfqoptIV3R4OMW5JeEeEGzV.jpg" group-title="Filmler | Geil | TR Dublaj",The Hateful Eight (2015)
+https://yn7gqv6kvu.mxcontent.net/v2/j9gnw4o0h93jjn.mp4?s=-Io2v2puXBpF9axDf6gfIg&e=1797509613&_t=1797496327
+#EXTINF:-1 tvg-id="" tvg-name="Marslı (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/dET1KGozUz3FW7ZO60ybCV8MsTh.jpg" group-title="Filmler | Geil | TR Dublaj",Marslı (2015)
+https://a-delivery43.mxcontent.net/v2/wlnmx07qtg1dle.mp4?s=LyMt35uRctwQxqvyX6Jkbw&e=1797509576&_t=1797491860
 #EXTINF:-1 tvg-id="" tvg-name="Mad Max: Fury Road (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/mnKUoJFdNbQVs4f7nEGW6p7CgsA.jpg" group-title="Filmler | Geil | TR Dublaj",Mad Max: Fury Road (2015)
 https://supervideo.cc/e/eeul5xlcc1qg
+#EXTINF:-1 tvg-id="" tvg-name="Kingsman: Gizli Servis (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/rpLm9lHd96ygcqxR6DicmnI5AvF.jpg" group-title="Filmler | Geil | TR Dublaj",Kingsman: Gizli Servis (2015)
+https://a-delivery33.mxcontent.net/v2/363pk1x4bl966j.mp4?s=Evus0WTX9gys7ngFft0-xA&e=1797509617&_t=1797494462
+#EXTINF:-1 tvg-id="" tvg-name="Diriliş (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/vpNOjiOZ9dSmj8COISLCQhWENnL.jpg" group-title="Filmler | Geil | TR Dublaj",Diriliş (2015)
+https://a-delivery35.mxcontent.net/v2/03969mdgfkom1vp.mp4?s=PjsBy5QMaSyxi8Xs_DEEDA&e=1797509604&_t=1797488056
+#EXTINF:-1 tvg-id="" tvg-name="Sicario (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg" group-title="Filmler | Geil | TR Dublaj",Sicario (2015)
+https://sdve6xsfox.mxcontent.net/v2/o7reqd36aorj1j.mp4?s=WnsN3ky3lA8MIZWj2JhxYQ&e=1797509608&_t=1797495140
 #EXTINF:-1 tvg-id="" tvg-name="Yenilmezler: Ultron Çağı (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/y3t1t4FlQpDdtpoVsXC6IzeMjUH.jpg" group-title="Filmler | Geil | TR Dublaj",Yenilmezler: Ultron Çağı (2015)
 https://vidsonic.net/e/h8tze0zgmjpo
+#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Güç Uyanıyor (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/omceYLcr6oDmZ7eNOpj9YIY5WZ1.jpg" group-title="Filmler | Geil | TR Dublaj",Star Wars: Güç Uyanıyor (2015)
+https://sdve6xsfox.mxcontent.net/v2/owz3j134hmmepo.mp4?s=G48r2pMXfXei0ZN_eREnBg&e=1797509608&_t=1797495862
+#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 7 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/fvxAFADmcbYSMJ6GYqkHqcELczd.jpg" group-title="Filmler | Geil | TR Dublaj",Hızlı ve Öfkeli 7 (2015)
+https://a-delivery47.mxcontent.net/v2/8l7m1elmfoe6x3.mp4?s=r726i7b7OCDoDmrBichylA&e=1797509655&_t=1797491913
+#EXTINF:-1 tvg-id="" tvg-name="Ant-Man (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/vURbKrz7fD7vVWm3CtkKafxezqh.jpg" group-title="Filmler | Geil | TR Dublaj",Ant-Man (2015)
+https://a-delivery44.mxcontent.net/v2/z1jzxorqtmkwde.mp4?s=IgWxgzoZXP-Skn1-2OocQg&e=1797509582&_t=1797489707
+#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Alaycı Kuş Bölüm 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/9OdipcYw8GQ3vBpWW1nRkdMXumk.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları: Alaycı Kuş Bölüm 2 (2015)
+https://592lvpizh.mxcontent.net/v2/l7exx1lpuqd9wrm.mp4?s=A64wExZ3qpb2OxcPTl4Rfw&e=1797509574&_t=1797491583
+#EXTINF:-1 tvg-id="" tvg-name="Sindirella (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/ijDT8hWUpeF8FWfqNySnOYbGUmx.jpg" group-title="Filmler | Geil | TR Dublaj",Sindirella (2015)
+https://yn7gqv6kvu.mxcontent.net/v2/offnx6m.mp4?s=eXIFrU_U9J_827sUnvJjTw&e=1797509615&_t=1797492432
+#EXTINF:-1 tvg-id="" tvg-name="Jurassic World (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/bkXjL03yWPmiuFqxWEp4zSYVZBY.jpg" group-title="Filmler | Geil | TR Dublaj",Jurassic World (2015)
+https://a-delivery33.mxcontent.net/v2/pkg6wkn3ukompg.mp4?s=5omlnRAMautBqTE1hnAJ0g&e=1797509625&_t=1797490554
 #EXTINF:-1 tvg-id="" tvg-name="Peşimdeki Şeytan (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/hmmI02lQ37v56dWoeNMlv9r5Eiw.jpg" group-title="Filmler | Geil | TR Dublaj",Peşimdeki Şeytan (2015)
 https://supervideo.cc/e/ebo28z69pmo7
+#EXTINF:-1 tvg-id="" tvg-name="Spectre (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg" group-title="Filmler | Geil | TR Dublaj",Spectre (2015)
+https://o230m5y6z.mxcontent.net/v2/k0m697xks314op9.mp4?s=TAM9h2MsfuVw0BpTNjSECw&e=1797509638&_t=1797495966
+#EXTINF:-1 tvg-id="" tvg-name="Ayı Teddy 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/2WK30CWMcRI8rO0qIfbuQA3TTSS.jpg" group-title="Filmler | Geil | TR Dublaj",Ayı Teddy 2 (2015)
+https://dpqgxlksc6.mxcontent.net/v2/3njnvxq4bmz80vx.mp4?s=niy8tcVrqhvjm3t8Elyutg&e=1797509664&_t=1797492026
 #EXTINF:-1 tvg-id="" tvg-name="Terminatör: Genisys (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/rJQTBDYtR5EY8lF7uDLYZb13IQ0.jpg" group-title="Filmler | Geil | TR Dublaj",Terminatör: Genisys (2015)
 https://supervideo.cc/e/f3fdyoakh4l7
+#EXTINF:-1 tvg-id="" tvg-name="Grinin Elli Tonu (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/4bwczoC6xzbSw7WCW7HgzN0D8Mt.jpg" group-title="Filmler | Geil | TR Dublaj",Grinin Elli Tonu (2015)
+https://2dncph4n5u.mxcontent.net/v2/q19lkkd3aeogwq.mp4?s=wd6tH9r6bzfy163wM7HqHA&e=1797509589&_t=1797488749
 #EXTINF:-1 tvg-id="" tvg-name="Pixels (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/lSHBxaOerWcyAIQuW2grBCrnjhu.jpg" group-title="Filmler | Geil | TR Dublaj",Pixels (2015)
 https://supervideo.cc/e/6lgvj8tk6ceu
+#EXTINF:-1 tvg-id="" tvg-name="Yıldızlararası (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/xbiycuc84TrieEWwkkuH2hoEa9S.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldızlararası (2014)
+https://592lvpizh.mxcontent.net/v2/pj4p4r1qc0wr7k.mp4?s=AMQV3QrnBW7ly4UJucSpqw&e=1797509539&_t=1797492660
 #EXTINF:-1 tvg-id="" tvg-name="Whiplash (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/q3Ev5vIC3fklycV9kfpVIdbRe14.jpg" group-title="Filmler | Geil | TR Dublaj",Whiplash (2014)
 https://supervideo.cc/e/r5lilh9vhpng
 #EXTINF:-1 tvg-id="" tvg-name="Büyük Budapeşte Oteli (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/hYdclrAOjWtxTgE7PZy102hTYAf.jpg" group-title="Filmler | Geil | TR Dublaj",Büyük Budapeşte Oteli (2014)
 https://supervideo.cc/e/wenm2z4eenxn
+#EXTINF:-1 tvg-id="" tvg-name="Enigma (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg" group-title="Filmler | Geil | TR Dublaj",Enigma (2014)
+https://streamtape.com/e/7BLkXovvRzuA6vw
+#EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/g9NAhhkM3nSstFRVHWgnnDdavv5.jpg" group-title="Filmler | Geil | TR Dublaj",Galaksinin Koruyucuları (2014)
+https://h5y4th9xb2.mxcontent.net/v2/k0e37z1gt31o8vr.mp4?s=zmA_kuL32H6k6_78oMmAyw&e=1797509609&_t=1797493147
 #EXTINF:-1 tvg-id="" tvg-name="Kayıp Kız (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ukTOTpF1KK2L4qURnFsGtWpjYO.jpg" group-title="Filmler | Geil | TR Dublaj",Kayıp Kız (2014)
 https://supervideo.cc/e/uprdlvcez4jr
 #EXTINF:-1 tvg-id="" tvg-name="6 Süper Kahraman (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/arU3cIkDhOyhiiPsWVzSOVqYIbU.jpg" group-title="Filmler | Geil | TR Dublaj",6 Süper Kahraman (2014)
 https://supervideo.cc/e/wzu1oshz47ek
 #EXTINF:-1 tvg-id="" tvg-name="Gece Vurgunu (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/hhBCjR0T3usTPXy5OWSzZuzeZsL.jpg" group-title="Filmler | Geil | TR Dublaj",Gece Vurgunu (2014)
 https://supervideo.cc/e/pctszxi3wszx
+#EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/xU92bgrpkTPuQ9A4C4vYSLVnOzj.jpg" group-title="Filmler | Geil | TR Dublaj",Ejderhanı Nasıl Eğitirsin 2 (2014)
+https://a-delivery34.mxcontent.net/v2/pkxx1eegtqd3rr.mp4?s=_QmDzsL2ve_b1jSulFSaxg&e=1797509598&_t=1797489635
+#EXTINF:-1 tvg-id="" tvg-name="Kaptan Amerika: Kış Askeri (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/dgqEHkpBLa1JhN1QtdIyrqFmDWE.jpg" group-title="Filmler | Geil | TR Dublaj",Kaptan Amerika: Kış Askeri (2014)
+https://a-delivery33.mxcontent.net/v2/9wx3616kteevon.mp4?s=gxHsPaoRSD1TlZccDYv7uw&e=1797509601&_t=1797488516
 #EXTINF:-1 tvg-id="" tvg-name="Yarının Sınırında (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/iDazppeUB9ju9RySOJMKUq7HlLK.jpg" group-title="Filmler | Geil | TR Dublaj",Yarının Sınırında (2014)
 https://vidsonic.net/e/8dkq2p7ocevk
 #EXTINF:-1 tvg-id="" tvg-name="Fury (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ewShBTdF0fVPPK1XaItrE0sZHby.jpg" group-title="Filmler | Geil | TR Dublaj",Fury (2014)
@@ -6008,14 +6082,38 @@ https://supervideo.cc/e/xww0hwl2jk6b
 https://supervideo.cc/e/s97zcfo3lg4t
 #EXTINF:-1 tvg-id="" tvg-name="John Wick (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/6SVzIUmISk8SiWA6OFcDvuK7jhI.jpg" group-title="Filmler | Geil | TR Dublaj",John Wick (2014)
 https://filemoon.to/e/lu5gztsu7430
+#EXTINF:-1 tvg-id="" tvg-name="Lego Filmi (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/hKTQx7jgblQsEhVGrvzJNxPBeTL.jpg" group-title="Filmler | Geil | TR Dublaj",Lego Filmi (2014)
+https://yn7gqv6kvu.mxcontent.net/v2/dkdn0le3tpgm8q.mp4?s=bcLUenFfneo2SMtbU5dvVw&e=1797509644&_t=1797489400
+#EXTINF:-1 tvg-id="" tvg-name="Birdman veya (Cahilliğin Umulmayan Erdemi) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ueSmUbyr36raTlRKCLCT5WmvvwG.jpg" group-title="Filmler | Geil | TR Dublaj",Birdman veya (Cahilliğin Umulmayan Erdemi) (2014)
+https://a-delivery43.mxcontent.net/v2/j9lrkxxouvzzdq.mp4?s=eCYtFsGqTR31EfIo8ff_uw&e=1797509668&_t=1797488725
+#EXTINF:-1 tvg-id="" tvg-name="Maymunlar Cehennemi: Şafak Vakti (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/rAdGkcRlunJkvxlInazxr62iSpn.jpg" group-title="Filmler | Geil | TR Dublaj",Maymunlar Cehennemi: Şafak Vakti (2014)
+https://a-delivery35.mxcontent.net/v2/9wk6zdxpue44zl.mp4?s=_OqrBQzKWB98rFLxaORVVQ&e=1797509633&_t=1797490104
 #EXTINF:-1 tvg-id="" tvg-name="Hobbit: Beş Ordunun Savaşı (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ncIV890nmkYCGImfp0oQflBvU5d.jpg" group-title="Filmler | Geil | TR Dublaj",Hobbit: Beş Ordunun Savaşı (2014)
 https://supervideo.cc/e/52k13j7ktnrd
+#EXTINF:-1 tvg-id="" tvg-name="Adalet (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/3PFAwjZEys8QYbENNMWjCIhWsF9.jpg" group-title="Filmler | Geil | TR Dublaj",Adalet (2014)
+https://a-delivery50.mxcontent.net/v2/36n68030fmr477.mp4?s=lC6LnrvEHcy4zUhJ68g41w&e=1797509590&_t=1797496915
+#EXTINF:-1 tvg-id="" tvg-name="Labirent: Ölümcül Kaçış (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/guxVSOrqCkETy5fsLZGnedWSOr2.jpg" group-title="Filmler | Geil | TR Dublaj",Labirent: Ölümcül Kaçış (2014)
+https://yn7gqv6kvu.mxcontent.net/v2/iw4qa8237.mp4?s=--IpYRGpKTANa7xzqGFQUw&e=1797509558&_t=1797497019
+#EXTINF:-1 tvg-id="" tvg-name="Malefiz (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/7uyP5XIKFoESDx13736ioQ8ROWe.jpg" group-title="Filmler | Geil | TR Dublaj",Malefiz (2014)
+https://a-delivery42.mxcontent.net/v2/67le1zr3ujo3ll.mp4?s=3RihOFZyABhf_zD2khwpwA&e=1797509648&_t=1797493644
+#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Alaycı Kuş Bölüm 1 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/7aTwGE1JyUIuXIoxVJYf5pVzX2A.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları: Alaycı Kuş Bölüm 1 (2014)
+https://1y04jx1s6.mxcontent.net/v2/q1p443mwt86jo1.mp4?s=wKdsMOyU9FOmiYcsonE2Fg&e=1797509552&_t=1797490985
+#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Örümcek-Adam 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/82bZ816lXLqAVPp0wsvE5S2SuGu.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Örümcek-Adam 2 (2014)
+https://a-delivery31.mxcontent.net/v2/7kj887k1a03rdr.mp4?s=_MV13flewgSpvWS_xr2Pzg&e=1797509583&_t=1797492440
+#EXTINF:-1 tvg-id="" tvg-name="Madagaskar Penguenleri (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/uEXW4qIspz8KQ9LBBpRhBYKumgm.jpg" group-title="Filmler | Geil | TR Dublaj",Madagaskar Penguenleri (2014)
+https://nwb9pvzgc3.mxcontent.net/v2/dkeeq1v3c9gvkr.mp4?s=HOvG86aft1Qm1eHwt91slQ&e=1797509640&_t=1797490699
 #EXTINF:-1 tvg-id="" tvg-name="Godzilla (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/tuq2SS4zXfF256MeQXnMs2p6qp.jpg" group-title="Filmler | Geil | TR Dublaj",Godzilla (2014)
 https://supervideo.cc/e/r0uk79av1wgl
+#EXTINF:-1 tvg-id="" tvg-name="Müzede Bir Gece: Lahitteki Sır (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/7y1qzrTpVh72oEA1CHOrpe5J8is.jpg" group-title="Filmler | Geil | TR Dublaj",Müzede Bir Gece: Lahitteki Sır (2014)
+https://2dncph4n5u.mxcontent.net/v2/owz66pzra9oojm.mp4?s=Cf-J4UbjKs7grIeeVDYRIw&e=1797509636&_t=1797490431
 #EXTINF:-1 tvg-id="" tvg-name="Transformers: Kayıp Çağ (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/i7gEovGbRYoq1dMuVUDBZRIjdz2.jpg" group-title="Filmler | Geil | TR Dublaj",Transformers: Kayıp Çağ (2014)
 https://supervideo.cc/e/hp8fmj0afyrq
+#EXTINF:-1 tvg-id="" tvg-name="Tutsak (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/eAFaMmceNmX4OZbmmzWQY4n9yIw.jpg" group-title="Filmler | Geil | TR Dublaj",Tutsak (2013)
+https://sotlpy6yh.mxcontent.net/v2/x887lr6xs9.mp4?s=uyrYzOoVDBOuUZxsaXk97A&e=1797509593&_t=1797492785
 #EXTINF:-1 tvg-id="" tvg-name="Para Avcısı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/ywn2c1sSfdNdJB5O9Hoy3ETfTY2.jpg" group-title="Filmler | Geil | TR Dublaj",Para Avcısı (2013)
 https://supervideo.cc/e/q6qz9m9ac51i
+#EXTINF:-1 tvg-id="" tvg-name="12 Yıllık Esaret (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/nDULvi2x4IO82lFlXMpnJxU27pS.jpg" group-title="Filmler | Geil | TR Dublaj",12 Yıllık Esaret (2013)
+https://a-delivery48.mxcontent.net/v2/vkznxn01ix3gml.mp4?s=9m1mS2aFs9syKq3BwrAuvQ&e=1797509665&_t=1797489875
 #EXTINF:-1 tvg-id="" tvg-name="Zamanda Aşk (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/l6rn8sMGG71tPnQr6Tq9GshLUi.jpg" group-title="Filmler | Geil | TR Dublaj",Zamanda Aşk (2013)
 https://supervideo.cc/e/x8bc55ml3w7k
 #EXTINF:-1 tvg-id="" tvg-name="Aşk (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/tcSZA1HAsRAbDgndURXl04cgPDe.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk (2013)
@@ -6024,114 +6122,264 @@ https://supervideo.cc/e/k65a1yjme15e
 https://supervideo.cc/e/tya9r5ap3thb
 #EXTINF:-1 tvg-id="" tvg-name="Korku Seansı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/jYDRJq5hvD3L4nlOqVQKFHvclF6.jpg" group-title="Filmler | Geil | TR Dublaj",Korku Seansı (2013)
 https://supervideo.cc/e/a7zos9mjbme1
+#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Ateşi Yakalamak (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/5BJDcOEX4WgSTWlxBb4K2t4lf41.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları: Ateşi Yakalamak (2013)
+https://streamtape.com/v/2q7DKY2kdRhjYZ
+#EXTINF:-1 tvg-id="" tvg-name="Sihirbazlar Çetesi (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/oNbhs8OQQ5I9aoYD4eBusazBKSc.jpg" group-title="Filmler | Geil | TR Dublaj",Sihirbazlar Çetesi (2013)
+https://a-delivery31.mxcontent.net/v2/z1jn08xmtjl464.mp4?s=D4i3NukRC9GuxqOMHLDFOQ&e=1797509646&_t=1797491886
 #EXTINF:-1 tvg-id="" tvg-name="Karlar Ülkesi (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/7U6FUO2Utiog1jJjIyJ8OPfJr2J.jpg" group-title="Filmler | Geil | TR Dublaj",Karlar Ülkesi (2013)
 https://supervideo.cc/e/ksqurf1l4cs7
+#EXTINF:-1 tvg-id="" tvg-name="Walter Mitty'nin Gizli Yaşamı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/5UQEe4wQvvQwGQ8hIQW2JWlHztK.jpg" group-title="Filmler | Geil | TR Dublaj",Walter Mitty'nin Gizli Yaşamı (2013)
+https://streamtape.com/e/yGm6l8eX2eC1YwB
+#EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wbHL4gTuRdalVy6dJaY9SZ9O5ne.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Hırsız 2 (2013)
+https://a-delivery36.mxcontent.net/v2/dk3x0okwt9zk4k.mp4?s=6RdkAYBjoXusU2peUkYGgg&e=1797509627&_t=1797489378
+#EXTINF:-1 tvg-id="" tvg-name="Pasifik Savaşı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/hr0iQoEGLNt87TtES4dIPfJR5Hd.jpg" group-title="Filmler | Geil | TR Dublaj",Pasifik Savaşı (2013)
+https://a-delivery42.mxcontent.net/v2/l791dj4nulgp7p.mp4?s=J6L_CmLzBdKqmJn8W4VikA&e=1797509634&_t=1797491474
+#EXTINF:-1 tvg-id="" tvg-name="Dünya Savaşı Z (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/zfrtFsgX9xkgQuQBoBu92wP89VB.jpg" group-title="Filmler | Geil | TR Dublaj",Dünya Savaşı Z (2013)
+https://o230m5y6z.mxcontent.net/v2/pkgjpwzzud4wr7.mp4?s=-xjwF20SJlpaUGWKsyXuzQ&e=1797509564&_t=1797496150
 #EXTINF:-1 tvg-id="" tvg-name="Çelik Adam (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/bhk5K2DRlc5zLtu0iwHqcJcm0ci.jpg" group-title="Filmler | Geil | TR Dublaj",Çelik Adam (2013)
 https://supervideo.cc/e/amwgtgdm1xep
+#EXTINF:-1 tvg-id="" tvg-name="Thor: Karanlık Dünya (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wAyzsAo1v94uJ4kDUE8ucOT5FUk.jpg" group-title="Filmler | Geil | TR Dublaj",Thor: Karanlık Dünya (2013)
+https://a-delivery36.mxcontent.net/v2/8lj6wnlzu4vjnk.mp4?s=qusZR1TengU3ETXcavdXxQ&e=1797509595&_t=1797496685
+#EXTINF:-1 tvg-id="" tvg-name="Zincirsiz (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/wjN6Cg2Ow7eP1HotskuDyVQQiKb.jpg" group-title="Filmler | Geil | TR Dublaj",Zincirsiz (2012)
+https://gfve4dog1.mxcontent.net/v2/gj0jm83ru7nedl.mp4?s=XPdKfk-tWVakIYuPVpfGgw&e=1797509580&_t=1797491238
 #EXTINF:-1 tvg-id="" tvg-name="Yenilmezler (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/1sCJVLAqKGgKIZpKGXURjpKBwgu.jpg" group-title="Filmler | Geil | TR Dublaj",Yenilmezler (2012)
 https://supervideo.cc/e/a78cdsab1boz
 #EXTINF:-1 tvg-id="" tvg-name="Kara Şövalye Yükseliyor (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/jtB2vPm7Drpw0AToSxKIcxjRcgC.jpg" group-title="Filmler | Geil | TR Dublaj",Kara Şövalye Yükseliyor (2012)
 https://supervideo.cc/e/f8s3s72e5osg
 #EXTINF:-1 tvg-id="" tvg-name="Hobbit: Beklenmedik Yolculuk (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/3ViE9ZRzaPXbIY7XLtlFdJMCFSm.jpg" group-title="Filmler | Geil | TR Dublaj",Hobbit: Beklenmedik Yolculuk (2012)
 https://mixdrop.ps/f/r69qoooviwwo40
+#EXTINF:-1 tvg-id="" tvg-name="Efsane Beşli (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/r0myWdEv3LJjOQoBPoeth7E3ZD5.jpg" group-title="Filmler | Geil | TR Dublaj",Efsane Beşli (2012)
+https://h5y4th9xb2.mxcontent.net/v2/o711xneqfpnj3o.mp4?s=s-aJaW7XYuGwhTrlCTgEvw&e=1797509644&_t=1797488970
+#EXTINF:-1 tvg-id="" tvg-name="Oyunbozan Ralph (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/jIHDW73xe2dSkekkdFSLvqp7mYD.jpg" group-title="Filmler | Geil | TR Dublaj",Oyunbozan Ralph (2012)
+https://yn7gqv6kvu.mxcontent.net/v2/el01xjprinznv7.mp4?s=Td3w6HhOLi-yCEBNRN4G1A&e=1797509625&_t=1797495958
+#EXTINF:-1 tvg-id="" tvg-name="Skyfall (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/821e8TvvueE72hqO4JCy4HJdmHv.jpg" group-title="Filmler | Geil | TR Dublaj",Skyfall (2012)
+https://yn7gqv6kvu.mxcontent.net/v2/q1dlj31ps9w4x8.mp4?s=GoRbF662a9YzLwasBqZEZA&e=1797509603&_t=1797496706
 #EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/tSYjmaqkmlhRm6CJuutxcetalto.jpg" group-title="Filmler | Geil | TR Dublaj",Açlık Oyunları (2012)
 https://supervideo.cc/e/6qrnr3o6mp0j
+#EXTINF:-1 tvg-id="" tvg-name="Cesur (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/3atixgdhtMtELyyaIOUlm4k2gMM.jpg" group-title="Filmler | Geil | TR Dublaj",Cesur (2012)
+https://ok2cl0c87o.mxcontent.net/v2/67978vm7a0q9md.mp4?s=Hk0C7FnkaZ_RRIw8Kpls-A&e=1797509639&_t=1797489176
 #EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Örümcek-Adam (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/7DtKzBQYXgmy7TIQ3STcsw9XK1k.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Örümcek-Adam (2012)
 https://supervideo.cc/e/lfby1x3gmsj8
+#EXTINF:-1 tvg-id="" tvg-name="Loraks (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/tePFnZFw5JvjwjQjaKkqDPNMLPU.jpg" group-title="Filmler | Geil | TR Dublaj",Loraks (2012)
+https://sdve6xsfox.mxcontent.net/v2/rwmk6em4uv4dgnd.mp4?s=8po3Ap1yeV-Nxg70-bkN2g&e=1797509636&_t=1797491899
+#EXTINF:-1 tvg-id="" tvg-name="Buz Devri 4: Kıtalar Ayrılıyor (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/l2O2H18Ku2InlquBRQhOnUU0Nax.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri 4: Kıtalar Ayrılıyor (2012)
+https://a-delivery43.mxcontent.net/v2/dkdq7319u84g4g.mp4?s=oTl-EbNzstCimldZVXvYjg&e=1797509641&_t=1797489062
+#EXTINF:-1 tvg-id="" tvg-name="Can Dostum (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/tiyHlhIS4Tm6HK8XdwRZX4cc4tS.jpg" group-title="Filmler | Geil | TR Dublaj",Can Dostum (2011)
+https://a-delivery33.mxcontent.net/v2/1v0473q9ukk70d0.mp4?s=NUIN1-lFP5zypB6qyN0iNw&e=1797509601&_t=1797491114
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Ölüm Yadigârları: Bölüm 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/y33jCOdrFNpuNVq7F5ZFztfNNYe.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Ölüm Yadigârları: Bölüm 2 (2011)
 https://supervideo.cc/e/dgqgnuwt828y
+#EXTINF:-1 tvg-id="" tvg-name="Sürücü (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/2bLsLJTlzcBVt8oUZ4krtXOvNue.jpg" group-title="Filmler | Geil | TR Dublaj",Sürücü (2011)
+https://a-delivery50.mxcontent.net/v2/039pdxpnuk9dd6q.mp4?s=yZPQjfUaQiwXmyZ0WHESXQ&e=1797509622&_t=1797489413
+#EXTINF:-1 tvg-id="" tvg-name="Yaşam Şifresi (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/bRrB2Sg1Bo3afE6TCTQQTFoToRQ.jpg" group-title="Filmler | Geil | TR Dublaj",Yaşam Şifresi (2011)
+https://a-delivery35.mxcontent.net/v2/q1vd1zmnuxg33pv.mp4?s=amfZJ5lXDTTIeYGGyoLVFQ&e=1797509587&_t=1797496233
+#EXTINF:-1 tvg-id="" tvg-name="Çelik Yumruklar (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/zicjRCEM7xqFgPLqO0fU7IgaAp.jpg" group-title="Filmler | Geil | TR Dublaj",Çelik Yumruklar (2011)
+https://a-delivery35.mxcontent.net/v2/l79vl63lcq1zdgx.mp4?s=prvBUSHv89ShHKFWZTjmrQ&e=1797509649&_t=1797496825
+#EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible - Ghost Protocol (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/maAPMNIvXKabYo9ytxtjLRH5yN7.jpg" group-title="Filmler | Geil | TR Dublaj",Mission: Impossible - Ghost Protocol (2011)
+https://a-delivery46.mxcontent.net/v2/gjkrkxxdhwwm181.mp4?s=Jm1kzY9k71_WgXAgj6AGwg&e=1797509664&_t=1797494233
+#EXTINF:-1 tvg-id="" tvg-name="İlk Yenilmez: Kaptan Amerika (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/jN9CTWJjL1j1F0OokhnyiRGYFu4.jpg" group-title="Filmler | Geil | TR Dublaj",İlk Yenilmez: Kaptan Amerika (2011)
+https://a-delivery37.mxcontent.net/v2/9wp1lnvmf06prx.mp4?s=sQF-wVrJPOPqFVzfDkUZ-g&e=1797509595&_t=1797492201
+#EXTINF:-1 tvg-id="" tvg-name="Zamana Karşı (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/o7GxBv3bJRGJFmCK0WYGfWikZPw.jpg" group-title="Filmler | Geil | TR Dublaj",Zamana Karşı (2011)
+https://usx2f826m.mxcontent.net/v2/0vn1n9qebd3zv.mp4?s=4MMuDDBurEm9Vze1QkLRoA&e=1797509663&_t=1797495525
 #EXTINF:-1 tvg-id="" tvg-name="Rango (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/8kf4fFEclrleWKEq7uAhvfkhxfM.jpg" group-title="Filmler | Geil | TR Dublaj",Rango (2011)
 https://supervideo.cc/e/9hfrj26cfto2
+#EXTINF:-1 tvg-id="" tvg-name="Hediye Operasyonu (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/iVoqBJRaWEoMNoyD2LiQlj5dzRE.jpg" group-title="Filmler | Geil | TR Dublaj",Hediye Operasyonu (2011)
+https://ok2cl0c87o.mxcontent.net/v2/dkr06pkwa34x64.mp4?s=-yD8sdeDCpIOyjd72nF5dw&e=1797509627&_t=1797490801
+#EXTINF:-1 tvg-id="" tvg-name="Thor (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/gwxKoaCOEso9Rk2bAxZTZmpup4S.jpg" group-title="Filmler | Geil | TR Dublaj",Thor (2011)
+https://ok2cl0c87o.mxcontent.net/v2/xwonozl0czxgdn.mp4?s=_EjxCgHIXAllQogXRv-mlA&e=1797509573&_t=1797493720
+#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Gizemli Denizlerde (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/9CqNYF0kEXulBFwKExSeojrPcxV.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Gizemli Denizlerde (2011)
+https://sdve6xsfox.mxcontent.net/v2/owxgxnzliqdzep.mp4?s=QhbFEB7LFvHA4XXYi-gl1Q&e=1797509613&_t=1797490335
+#EXTINF:-1 tvg-id="" tvg-name="Arabalar 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/kvvQErZ8uBGXGKKsxQmAcuUIp8y.jpg" group-title="Filmler | Geil | TR Dublaj",Arabalar 2 (2011)
+https://a-delivery48.mxcontent.net/v2/k0mvvgm9h36qe3.mp4?s=fmTIth3i3ECdar0mQMkrSA&e=1797509604&_t=1797491517
 #EXTINF:-1 tvg-id="" tvg-name="Başlangıç (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/xn0Kcg4e6p0mLxVS3nAWhNmW2Ni.jpg" group-title="Filmler | Geil | TR Dublaj",Başlangıç (2010)
 https://vidsonic.net/e/8zwnbxa44ivc
+#EXTINF:-1 tvg-id="" tvg-name="Zindan Adası (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/epp8lnSQEWe9cYQACEhBDZTY18L.jpg" group-title="Filmler | Geil | TR Dublaj",Zindan Adası (2010)
+https://q2dgt5pce.mxcontent.net/v2/z1j4jqq7ckx8kz.mp4?s=a9gc0pPfJlD80HqiFma40g&e=1797509572&_t=1797494325
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi 3 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qBNNAO9EVqx1vRdCbBtr5TDonA4.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi 3 (2010)
 https://supervideo.cc/e/4glcpqb2v5tl
+#EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Ölüm Yadigârları: Bölüm 1 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qYIA1d3mktpLsfaIpkLzLr3OH62.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Ölüm Yadigârları: Bölüm 1 (2010)
+https://a-delivery33.mxcontent.net/v2/k08nj64ot3mqz93.mp4?s=ZolDMO2BOcC5NObDKoCkhQ&e=1797509567&_t=1797491664
+#EXTINF:-1 tvg-id="" tvg-name="Siyah Kuğu (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/nJLkcR8tptrWZefPYRRkfWwKBoa.jpg" group-title="Filmler | Geil | TR Dublaj",Siyah Kuğu (2010)
+https://q2dgt5pce.mxcontent.net/v2/l78glz4ebdxd78.mp4?s=iqTEAKSweILtQaZzFh4ffA&e=1797509609&_t=1797497929
 #EXTINF:-1 tvg-id="" tvg-name="Karmakarışık (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/64lvymVMSKcg2ZVB5WQyEzQkmrY.jpg" group-title="Filmler | Geil | TR Dublaj",Karmakarışık (2010)
 https://supervideo.cc/e/sofjci2o1sma
+#EXTINF:-1 tvg-id="" tvg-name="Sosyal Ağ (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/rgK99zH1HbfbWPHyGJBlumJCeXf.jpg" group-title="Filmler | Geil | TR Dublaj",Sosyal Ağ (2010)
+https://streamtape.com/e/eKxBQBb6XWhYbX0
+#EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qB1x5Rnx3HHbecoIkpr98BXV2dB.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Hırsız (2010)
+https://a-delivery34.mxcontent.net/v2/67p0qm34cqqewz.mp4?s=vorx-mBvpQ1H8QOLbpjGvA&e=1797509581&_t=1797497577
+#EXTINF:-1 tvg-id="" tvg-name="Megazeka (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/sh4tir8JMaj8bSLc5cYiqKuP3Iq.jpg" group-title="Filmler | Geil | TR Dublaj",Megazeka (2010)
+https://h5y4th9xb2.mxcontent.net/v2/67rwgvq8twqg1p.mp4?s=zP6L6b-7QlZQapnCJjFBgw&e=1797509667&_t=1797490759
 #EXTINF:-1 tvg-id="" tvg-name="Alis Harikalar Diyarında (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/olocTSyCBuyIi4ZWhsqZBjr5A3s.jpg" group-title="Filmler | Geil | TR Dublaj",Alis Harikalar Diyarında (2010)
 https://supervideo.cc/e/m0ubuvrhbakn
 #EXTINF:-1 tvg-id="" tvg-name="Büyükler (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/oRvtaYd6yxEVql4iKp7H0tJilg9.jpg" group-title="Filmler | Geil | TR Dublaj",Büyükler (2010)
 https://supervideo.cc/e/n905ioutijm2
+#EXTINF:-1 tvg-id="" tvg-name="Şrek: Sonsuza Dek Mutlu (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/r51o1rUyPvR2bQFy09uItJrlNmd.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek: Sonsuza Dek Mutlu (2010)
+https://a-delivery33.mxcontent.net/v2/owxgowjrum7wrj.mp4?s=47v854mQ9xb6-tewjixENg&e=1797509658&_t=1797495644
 #EXTINF:-1 tvg-id="" tvg-name="Ateşli Oda (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/aNEcJxDwcz7TXUctCGYuPSiWorB.jpg" group-title="Filmler | Geil | TR Dublaj",Ateşli Oda (2010)
 https://supervideo.cc/e/bv48gkfrjwyn
 #EXTINF:-1 tvg-id="" tvg-name="Bir Sırp Filmi (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qT312t40YmlOSsOXOoOLDCvRbPx.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Sırp Filmi (2010)
 https://supervideo.cc/e/uya6dn9qc4cp
 #EXTINF:-1 tvg-id="" tvg-name="Soysuzlar Çetesi (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/w3M2SpS71EBl3oXmUGHet2rCm71.jpg" group-title="Filmler | Geil | TR Dublaj",Soysuzlar Çetesi (2009)
 https://supervideo.cc/e/jcecevxwxbdl
+#EXTINF:-1 tvg-id="" tvg-name="Yukarı Bak (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/c9QLSX3qEW8FO7UgT2pyfC1LDzb.jpg" group-title="Filmler | Geil | TR Dublaj",Yukarı Bak (2009)
+https://a-delivery50.mxcontent.net/v2/pj93rmwxtgj3x8.mp4?s=3yLhja7OudlXpQiWM8N-Dw&e=1797509568&_t=1797493351
 #EXTINF:-1 tvg-id="" tvg-name="Koralin ve Gizli Dünya (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg" group-title="Filmler | Geil | TR Dublaj",Koralin ve Gizli Dünya (2009)
 https://supervideo.cc/e/wxyylytifdpx
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Melez Prens (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/qNnc26VS15FdNf5QSoVOWaIZLaB.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Melez Prens (2009)
 https://filemoon.to/e/xpoq7c6h3i51
 #EXTINF:-1 tvg-id="" tvg-name="Avatar (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg" group-title="Filmler | Geil | TR Dublaj",Avatar (2009)
 https://supervideo.cc/e/1yz5d3t5g4yw
+#EXTINF:-1 tvg-id="" tvg-name="Uzay Yolu Gelecek Başlıyor (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/lV5OpzAss1z06YNagOVap1I35mH.jpg" group-title="Filmler | Geil | TR Dublaj",Uzay Yolu Gelecek Başlıyor (2009)
+https://a-delivery37.mxcontent.net/v2/l79760l0an8pl3.mp4?s=cSRyQdsPvdXkh5S6JIKwaQ&e=1797509663&_t=1797490487
 #EXTINF:-1 tvg-id="" tvg-name="Felekten Bir Gece (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/5E3Ss66DcscchIbW7GCxFuqlKSZ.jpg" group-title="Filmler | Geil | TR Dublaj",Felekten Bir Gece (2009)
 https://supervideo.cc/fgt8bz5ag6v8
 #EXTINF:-1 tvg-id="" tvg-name="Prenses ve Kurbağa (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/pWblqeAA6ZyvyVDHHeYXEcdN9t5.jpg" group-title="Filmler | Geil | TR Dublaj",Prenses ve Kurbağa (2009)
 https://supervideo.cc/e/euhgr4wrqosy
 #EXTINF:-1 tvg-id="" tvg-name="Yeni Yıl Şarkısı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/e6ECLzDTPjW55wChAP6yosq8C9j.jpg" group-title="Filmler | Geil | TR Dublaj",Yeni Yıl Şarkısı (2009)
 https://supervideo.cc/e/jwrudwha1qua
+#EXTINF:-1 tvg-id="" tvg-name="Buz Devri 3: Dinozorların Şafağı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/4yuACTdTILadeZloQJMAAO1O29s.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri 3: Dinozorların Şafağı (2009)
+https://a-delivery35.mxcontent.net/v2/7kjr6z0ghz898q.mp4?s=BqfCIA_jB3YoQfVIHc2doQ&e=1797509617&_t=1797490258
 #EXTINF:-1 tvg-id="" tvg-name="Köfte Yağmuru (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/tbkgvMSzBG8YUllBGNBQvCshsUB.jpg" group-title="Filmler | Geil | TR Dublaj",Köfte Yağmuru (2009)
 https://supervideo.cc/e/lq6ftvpfckfk
+#EXTINF:-1 tvg-id="" tvg-name="Canavarlar Yaratıklara Karşı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/cvDzqJHBV4oM5WE6Vbdc7SwtB71.jpg" group-title="Filmler | Geil | TR Dublaj",Canavarlar Yaratıklara Karşı (2009)
+https://a-delivery32.mxcontent.net/v2/q1v3p90kfwz14r.mp4?s=oIMqUORZ96XxVWYqYtwGfQ&e=1797509637&_t=1797495376
+#EXTINF:-1 tvg-id="" tvg-name="2012 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/7pbUJFMeP2M1OkL1O6krIL1blVp.jpg" group-title="Filmler | Geil | TR Dublaj",2012 (2009)
+https://dpqgxlksc6.mxcontent.net/v2/nlmdzrg4iloevjv.mp4?s=HCdPXllf2-wHvWeEhkQKuw&e=1797509650&_t=1797491194
 #EXTINF:-1 tvg-id="" tvg-name="Kara Şövalye (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/7IPCEr7ifdH5CtU97QG7XgAAtOp.jpg" group-title="Filmler | Geil | TR Dublaj",Kara Şövalye (2008)
 https://supervideo.cc/e/koagdhiv7t81
+#EXTINF:-1 tvg-id="" tvg-name="VOL·İ (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/rVhrlk7GiRRCypNhykRElob9pEW.jpg" group-title="Filmler | Geil | TR Dublaj",VOL·İ (2008)
+https://a-delivery48.mxcontent.net/v2/364rx89xtmv367k.mp4?s=b-eL68veIIoowffI752RhQ&e=1797509563&_t=1797491237
+#EXTINF:-1 tvg-id="" tvg-name="Küçük Deniz Kızı Ponyo (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/iNWKvzajBoQmKli4Z9Vsu5Ov42d.jpg" group-title="Filmler | Geil | TR Dublaj",Küçük Deniz Kızı Ponyo (2008)
+https://2dncph4n5u.mxcontent.net/v2/pk17pe3zhm8x8w.mp4?s=7ipuL-CL0j9QY3_LzMq0aA&e=1797509662&_t=1797494136
 #EXTINF:-1 tvg-id="" tvg-name="Benjamin Button'ın Tuhaf Hikayesi (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/4ldX72srVvQi0jidvVMbF2pVqWy.jpg" group-title="Filmler | Geil | TR Dublaj",Benjamin Button'ın Tuhaf Hikayesi (2008)
 https://supervideo.cc/e/to3b979fhpah
+#EXTINF:-1 tvg-id="" tvg-name="96 Saat (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/amo3OtwQQl0N3uZ1b5xtLG7nMQj.jpg" group-title="Filmler | Geil | TR Dublaj",96 Saat (2008)
+https://2dncph4n5u.mxcontent.net/v2/03zogvpqhkx69gn.mp4?s=NyolKszIq3B1OsH4CTtymg&e=1797509656&_t=1797490385
 #EXTINF:-1 tvg-id="" tvg-name="Kung Fu Panda (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/ni4z0DOBm6padSbnqbps4hVYehK.jpg" group-title="Filmler | Geil | TR Dublaj",Kung Fu Panda (2008)
 https://supervideo.cc/e/iktbkj6dhtg7
 #EXTINF:-1 tvg-id="" tvg-name="Alacakaranlık (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/daNvGuP0Vwl3RQl5xILSGwrTHv9.jpg" group-title="Filmler | Geil | TR Dublaj",Alacakaranlık (2008)
 https://filemoon.to/e/cjwkjjqt0l84
+#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Hulk (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Hulk (2008)
+https://a-delivery35.mxcontent.net/v2/7rznejmgf8kepr.mp4?s=klvessls-BLyiW5juoU7Rg&e=1797509585&_t=1797490291
 #EXTINF:-1 tvg-id="" tvg-name="İhtiyarlara Yer Yok (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/20SlBJZS0Hfjt4WeT6GTCMu7lzq.jpg" group-title="Filmler | Geil | TR Dublaj",İhtiyarlara Yer Yok (2007)
 https://supervideo.cc/e/jsi7v9rdqjmg
+#EXTINF:-1 tvg-id="" tvg-name="Ratatuy (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/a7hjVvftDqdgqZidGyoDkpXWjtK.jpg" group-title="Filmler | Geil | TR Dublaj",Ratatuy (2007)
+https://a-delivery31.mxcontent.net/v2/dkrk8w8dinjknr.mp4?s=Yp7ngcmSFbQukGiDbXpldA&e=1797509577&_t=1797493421
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Zümrüdüanka Yoldaşlığı (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/s8htpahrRb2lEFa3fYL9yXFORYC.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Zümrüdüanka Yoldaşlığı (2007)
 https://supervideo.cc/e/0zxfv0y2ruys
 #EXTINF:-1 tvg-id="" tvg-name="Zodiac (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/uNPKZ19gOUNcYD4i9jhRFQoJnSN.jpg" group-title="Filmler | Geil | TR Dublaj",Zodiac (2007)
 https://supervideo.cc/e/vti4kxk5cdno
+#EXTINF:-1 tvg-id="" tvg-name="Terabithia Köprüsü (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/k8a3I6CirbPiemdU2LPyOis51XU.jpg" group-title="Filmler | Geil | TR Dublaj",Terabithia Köprüsü (2007)
+https://dpqgxlksc6.mxcontent.net/v2/jd9pz983ur1eqv.mp4?s=Im9JyZEGYIHOQzndNnQc2g&e=1797509663&_t=1797496055
+#EXTINF:-1 tvg-id="" tvg-name="Çok Fena (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/sq6yex7KcUuNW8Kh4fuMi3us1wR.jpg" group-title="Filmler | Geil | TR Dublaj",Çok Fena (2007)
+https://h5y4th9xb2.mxcontent.net/v2/z1gqxxmkskk6p7.mp4?s=u_kh8onUfM-3vN6FcvwF2w&e=1797509635&_t=1797493933
+#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Dünyanın Sonu (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/w5EB5nFC3V6ceCEp1tG9nyCiDqW.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Dünyanın Sonu (2007)
+https://a-delivery35.mxcontent.net/v2/z1gqgkwnc3w6q8.mp4?s=TouJ1M3Iw5XxZAKq544MAQ&e=1797509619&_t=1797495008
 #EXTINF:-1 tvg-id="" tvg-name="Ben Efsaneyim (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/6aN0R1fmC4H5CeWWOm6WikyNgMP.jpg" group-title="Filmler | Geil | TR Dublaj",Ben Efsaneyim (2007)
 https://supervideo.cc/e/wdk4vchnicrp
+#EXTINF:-1 tvg-id="" tvg-name="300 Spartalı (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/i2XE3HrL7s01HwElCkvno86pU0Q.jpg" group-title="Filmler | Geil | TR Dublaj",300 Spartalı (2007)
+https://h5y4th9xb2.mxcontent.net/v2/9wqeednlt36lowx.mp4?s=POh4V2YlGhJJc0uCjda4lQ&e=1797509641&_t=1797495503
 #EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam 3 (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/dxAWGyDADSazvz9pfPWPjryIVoE.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek Adam 3 (2007)
 https://supervideo.cc/e/4euv7v4jw9tr
+#EXTINF:-1 tvg-id="" tvg-name="Şrek Üç (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/757zlPtYNARFlEkQ7xGhP8CYzmN.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek Üç (2007)
+https://a-delivery47.mxcontent.net/v2/nlvgog9gf0weel.mp4?s=EGL80qPoTuOjqg_QWkPUzA&e=1797509642&_t=1797489303
+#EXTINF:-1 tvg-id="" tvg-name="Prestij (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/wiSuje8hdVuwM0pvhtSFirCHmJF.jpg" group-title="Filmler | Geil | TR Dublaj",Prestij (2006)
+https://dpqgxlksc6.mxcontent.net/v2/l787q40qbqd07el.mp4?s=cZmouNZHTK8oaZGZLYz_2Q&e=1797509559&_t=1797489497
 #EXTINF:-1 tvg-id="" tvg-name="V for Vendetta (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/wpm0WskmVH5GCKiRSvWsTeqhMBm.jpg" group-title="Filmler | Geil | TR Dublaj",V for Vendetta (2006)
 https://vidsonic.net/e/xcipth6jnc6m
+#EXTINF:-1 tvg-id="" tvg-name="Umudunu Kaybetme (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/39jT9HTTmWUSzDsPBhztN9k6lum.jpg" group-title="Filmler | Geil | TR Dublaj",Umudunu Kaybetme (2006)
+https://a-delivery31.mxcontent.net/v2/67dmpg88ilm0ox6.mp4?s=WuGmn5gvM6X1TVJhc1smjA&e=1797509621&_t=1797493137
 #EXTINF:-1 tvg-id="" tvg-name="Pan'ın Labirenti (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/vbumwidvLwQ3IOFVGnFRHB5aZ3c.jpg" group-title="Filmler | Geil | TR Dublaj",Pan'ın Labirenti (2006)
 https://supervideo.cc/e/myy9blwnu51h
+#EXTINF:-1 tvg-id="" tvg-name="Casino Royale (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg" group-title="Filmler | Geil | TR Dublaj",Casino Royale (2006)
+https://sdve6xsfox.mxcontent.net/v2/9wxzwoxeh90zz9.mp4?s=cGHOqiqh4A8jV8aJ3PaszA&e=1797509591&_t=1797492088
+#EXTINF:-1 tvg-id="" tvg-name="Şeytan Marka Giyer (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/3hOdkmU8Y2C1vO1cyBcBVUmrj04.jpg" group-title="Filmler | Geil | TR Dublaj",Şeytan Marka Giyer (2006)
+https://a-delivery34.mxcontent.net/v2/syij0.mp4?s=wxLMBL9GaEnJk4NMq-LoeQ&e=1797509574&_t=1797495180
 #EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Ölü Adam'ın Sandığı (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/kbHReT65bMcy0jyz7tMUi9NMuOd.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Ölü Adam'ın Sandığı (2006)
 https://supervideo.cc/e/q1p0bh0h4wle
 #EXTINF:-1 tvg-id="" tvg-name="Tatil (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/nE0DeVPiTyehQBmINpZQqXbxwpU.jpg" group-title="Filmler | Geil | TR Dublaj",Tatil (2006)
 https://supervideo.cc/e/5xw01iwf4ngf
 #EXTINF:-1 tvg-id="" tvg-name="Da Vinci Şifresi (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/hQblPWgaugaqumQMXEmklxahZCN.jpg" group-title="Filmler | Geil | TR Dublaj",Da Vinci Şifresi (2006)
 https://supervideo.cc/e/e5h0hzs58l8p
+#EXTINF:-1 tvg-id="" tvg-name="Buz Devri 2: Erime Başlıyor (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/qMA976CKnxCQRHy19MnZawjgfbB.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri 2: Erime Başlıyor (2006)
+https://a-delivery50.mxcontent.net/v2/jd98m4jmhk6kj4.mp4?s=Bfh58AGZd5dcU9ZL5XxJaQ&e=1797509633&_t=1797490169
 #EXTINF:-1 tvg-id="" tvg-name="Müzede Bir Gece (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/tbA3OJWaIL8PKp1IX9ETcZo5trv.jpg" group-title="Filmler | Geil | TR Dublaj",Müzede Bir Gece (2006)
 https://supervideo.cc/wzkj7d326402
+#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/kQI7KgSdh0UuHEkk2XWx7udA9Wd.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk ve Gurur (2005)
+https://a-delivery32.mxcontent.net/v2/zp7m6gplb4v93o.mp4?s=JT8Ukk2E9F0njUXafGamcg&e=1797509567&_t=1797494883
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Ateş Kadehi (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/5jhuepk2hnINBE2RtsEgffdXLXW.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Ateş Kadehi (2005)
 https://supervideo.cc/e/28fmsmkl0eky
+#EXTINF:-1 tvg-id="" tvg-name="Brokeback Dağı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/lqaoMO0unKUDaJVqWTmFHvHQZbM.jpg" group-title="Filmler | Geil | TR Dublaj",Brokeback Dağı (2005)
+https://a-delivery33.mxcontent.net/v2/03plkdpxcnqnwn.mp4?s=ms_TK7cC4O0bn6Ekh73mBQ&e=1797509651&_t=1797488376
+#EXTINF:-1 tvg-id="" tvg-name="Batman Başlıyor (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/f1pQPzFmBXyFaScnrqeSm8lvCH9.jpg" group-title="Filmler | Geil | TR Dublaj",Batman Başlıyor (2005)
+https://a-delivery33.mxcontent.net/v2/03vdn8e0hkldz37.mp4?s=-nEYRBbtkbj0pT2P_MDQMg&e=1797509575&_t=1797491760
+#EXTINF:-1 tvg-id="" tvg-name="Ölü Gelin (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/qE3dAUInYF2OXvuGbcIkKUaTdlE.jpg" group-title="Filmler | Geil | TR Dublaj",Ölü Gelin (2005)
+https://a-delivery31.mxcontent.net/v2/pwpuerr.mp4?s=zvJ4NcXVDOM7EqOMHghwdg&e=1797509621&_t=1797495415
 #EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Bölüm III - Sith'in İntikamı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/xTkVxnku6YzjPoME5OvxnXeJTZr.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: Bölüm III - Sith'in İntikamı (2005)
 https://vidsonic.net/e/hmr4ggmq6fhj
 #EXTINF:-1 tvg-id="" tvg-name="Constantine (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/vPYgvd2MwHlxTamAOjwVQp4qs1W.jpg" group-title="Filmler | Geil | TR Dublaj",Constantine (2005)
 https://supervideo.cc/e/kirfqfo7u1vu
+#EXTINF:-1 tvg-id="" tvg-name="Cadı ve Dolap (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/xLw3vdBIwVptsyoIqRfXva9SLxK.jpg" group-title="Filmler | Geil | TR Dublaj",Cadı ve Dolap (2005)
+https://sdve6xsfox.mxcontent.net/v2/qlr0ozwra4exo.mp4?s=nibW0-z8YyhrRoJ1F_877Q&e=1797509564&_t=1797494850
+#EXTINF:-1 tvg-id="" tvg-name="Cennet'in Krallığı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/8eZs5SiPj5KDII4DTorXmBcrzE7.jpg" group-title="Filmler | Geil | TR Dublaj",Cennet'in Krallığı (2005)
+https://streamtape.com/v/A6KB34KaByHXymM
 #EXTINF:-1 tvg-id="" tvg-name="Charlie'nin Çikolata Fabrikası (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/mGcjOcYAmu58j2bbFt9JYcEQsDj.jpg" group-title="Filmler | Geil | TR Dublaj",Charlie'nin Çikolata Fabrikası (2005)
 https://vidsonic.net/e/trvco0xrpl2d
+#EXTINF:-1 tvg-id="" tvg-name="Madagaskar (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/2yHiW0RRwoMXkuI2bYIIoxNH93P.jpg" group-title="Filmler | Geil | TR Dublaj",Madagaskar (2005)
+https://h5y4th9xb2.mxcontent.net/v2/o7mee8jra9rmqx.mp4?s=NJLxjJwvf22VAQdzZOmTRg&e=1797509614&_t=1797490262
 #EXTINF:-1 tvg-id="" tvg-name="King Kong (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg" group-title="Filmler | Geil | TR Dublaj",King Kong (2005)
 https://supervideo.cc/e/ur750251510w
+#EXTINF:-1 tvg-id="" tvg-name="Bay ve Bayan Smith (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/8HSzHtfxAAxdzLx7dYmYyKjHd22.jpg" group-title="Filmler | Geil | TR Dublaj",Bay ve Bayan Smith (2005)
+https://a-delivery38.mxcontent.net/v2/xh1sfu.mp4?s=n2zu5G-GuI6VNmkM9GpLdg&e=1797509624&_t=1797489219
 #EXTINF:-1 tvg-id="" tvg-name="Dünyalar Savaşı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/v7E7JfySEUtPM6b2EDANZGB3ZmG.jpg" group-title="Filmler | Geil | TR Dublaj",Dünyalar Savaşı (2005)
 https://supervideo.cc/e/6l5log5i43sz
+#EXTINF:-1 tvg-id="" tvg-name="Fantastik Dörtlü (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/5zG07ExIrWtZoxWlMOyhBszWAwf.jpg" group-title="Filmler | Geil | TR Dublaj",Fantastik Dörtlü (2005)
+https://a-delivery35.mxcontent.net/v2/7m4ra.mp4?s=I5dkA7AAeLQUqK95_HPpuw&e=1797509624&_t=1797493463
+#EXTINF:-1 tvg-id="" tvg-name="Yürüyen Şato (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/8rUEO5BjmWEQcGUm5SmO134NBC3.jpg" group-title="Filmler | Geil | TR Dublaj",Yürüyen Şato (2004)
+https://a-delivery36.mxcontent.net/v2/l76ne7kzbngr10.mp4?s=RLV_0lH-_Y2Qc_H6MB1x7w&e=1797509555&_t=1797495042
+#EXTINF:-1 tvg-id="" tvg-name="Sil Baştan (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zZl2T3yj80dwaWBeOWZQoFOJwGe.jpg" group-title="Filmler | Geil | TR Dublaj",Sil Baştan (2004)
+https://a-delivery46.mxcontent.net/v2/7rzw7oqqb8kwwj.mp4?s=WEnDSxWHowvOP3qL0n30Xg&e=1797509577&_t=1797497146
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Azkaban Tutsağı (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/hyxksRw6NmbPqGI2z7pebORvjx3.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Azkaban Tutsağı (2004)
 https://vidsonic.net/e/d7qmau93lszn
+#EXTINF:-1 tvg-id="" tvg-name="Not Defteri (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zOQxNgI8aTS5Wcv6qVu2fpVErZo.jpg" group-title="Filmler | Geil | TR Dublaj",Not Defteri (2004)
+https://streamtape.com/e/lW1xOL8GdKsmGG
+#EXTINF:-1 tvg-id="" tvg-name="Kill Bill: Vol. 2 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg" group-title="Filmler | Geil | TR Dublaj",Kill Bill: Vol. 2 (2004)
+https://a-delivery42.mxcontent.net/v2/xw94w8qocw9x4n.mp4?s=FVeIQ4Zxzkiin5EzNNUtTg&e=1797509659&_t=1797489706
+#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/lYO0iRJIqRcqO7lWS5jYDc8mvLo.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Aile (2004)
+https://a-delivery30.mxcontent.net/v2/0vdg31pxakonkex.mp4?s=pTvLJBlsVN5PmtqnB5Z1Tg&e=1797509584&_t=1797489323
+#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/lYO0iRJIqRcqO7lWS5jYDc8mvLo.jpg" group-title="Filmler | Geil | TR Dublaj",İnanılmaz Aile (2004)
+https://a-delivery30.mxcontent.net/v2/0vdg31pxakonkex.mp4?s=pTvLJBlsVN5PmtqnB5Z1Tg&e=1797509584&_t=1797493920
+#EXTINF:-1 tvg-id="" tvg-name="Testere (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/k5m4Ll14CDozShdArWNArK2dUWa.jpg" group-title="Filmler | Geil | TR Dublaj",Testere (2004)
+https://a-delivery33.mxcontent.net/v2/z1zzvvw9c6xnlw.mp4?s=0hyBlvEkiwMHEWO4l69u4g&e=1797509634&_t=1797488677
+#EXTINF:-1 tvg-id="" tvg-name="Şrek 2 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/s1ET30p6cf02yNvFcEYHqxKVwoA.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek 2 (2004)
+https://a-delivery42.mxcontent.net/v2/knowqqzphmv07p.mp4?s=YDisqtt_eJkdX164SgGaZA&e=1797509607&_t=1797491849
 #EXTINF:-1 tvg-id="" tvg-name="Kötü Kızlar (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/cHVeqE5vTljcRrdQA8mWhqlqhwR.jpg" group-title="Filmler | Geil | TR Dublaj",Kötü Kızlar (2004)
 https://supervideo.cc/e/sa6wzo13e9rp
 #EXTINF:-1 tvg-id="" tvg-name="Truva (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/qKIzedklQlIKw2Y05JMoIaf3Sv2.jpg" group-title="Filmler | Geil | TR Dublaj",Truva (2004)
 https://supervideo.cc/e/o3a00nv4dk62
+#EXTINF:-1 tvg-id="" tvg-name="Ben Robot (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/vJtiODarGlSbMAjMPM5dAsWDsYW.jpg" group-title="Filmler | Geil | TR Dublaj",Ben Robot (2004)
+https://q2dgt5pce.mxcontent.net/v2/o7od1jgebzw7n4.mp4?s=2cWBoOI87eRzA3TpAM5C9Q&e=1797509618&_t=1797497602
+#EXTINF:-1 tvg-id="" tvg-name="Kutup Ekspresi (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zc5P0TqXdkBnrUFoLcNt2ZG0ane.jpg" group-title="Filmler | Geil | TR Dublaj",Kutup Ekspresi (2004)
+https://w9iuf7sh.mxcontent.net/v2/rj1tu.mp4?s=NBCvvqAAVUOPvWM-fMPKWw&e=1797509560&_t=1797497265
 #EXTINF:-1 tvg-id="" tvg-name="Casshern (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/7yXYh3h3cslP5tjbWKSAJIyfoDJ.jpg" group-title="Filmler | Geil | TR Dublaj",Casshern (2004)
 https://mixdrop.ps/f/84edm8qxh7g8qz
 #EXTINF:-1 tvg-id="" tvg-name="Yüzüklerin Efendisi: Kralın Dönüşü (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/qwigzi0gOcXZRxbm488wT31t2UZ.jpg" group-title="Filmler | Geil | TR Dublaj",Yüzüklerin Efendisi: Kralın Dönüşü (2003)
 https://supervideo.cc/e/r1f7ikp4t36q
+#EXTINF:-1 tvg-id="" tvg-name="İhtiyar Delikanlı (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/xpa9ybm6tYGna5LseqSXvKpSSJn.jpg" group-title="Filmler | Geil | TR Dublaj",İhtiyar Delikanlı (2003)
+https://a-delivery43.mxcontent.net/v2/364rk1jwf7xln4.mp4?s=ccx0PSxv8Ai_BLXtwQlAFA&e=1797509596&_t=1797497745
 #EXTINF:-1 tvg-id="" tvg-name="Cinayet Günlüğü (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/wrsf1ebQ6S4gVhjR9FJElfdxAjj.jpg" group-title="Filmler | Geil | TR Dublaj",Cinayet Günlüğü (2003)
 https://supervideo.cc/e/lek5emz8tpiy
+#EXTINF:-1 tvg-id="" tvg-name="Kill Bill: Vol. 1 (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg" group-title="Filmler | Geil | TR Dublaj",Kill Bill: Vol. 1 (2003)
+https://a-delivery48.mxcontent.net/v2/wlwrn7zes0jr3x.mp4?s=I2-Ax405c_BfiLcHbzsFPA&e=1797509580&_t=1797497557
 #EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Siyah İnci'nin Laneti (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/hGIDdwPMM8tusFMiobZiJ942O4c.jpg" group-title="Filmler | Geil | TR Dublaj",Karayip Korsanları: Siyah İnci'nin Laneti (2003)
 https://luluvdo.com/d/6kddrzeunjq8
+#EXTINF:-1 tvg-id="" tvg-name="Kayıp Balık Nemo (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/vz6BmebarfIsK1ZSzSXonZsuY3c.jpg" group-title="Filmler | Geil | TR Dublaj",Kayıp Balık Nemo (2003)
+https://w9iuf7sh.mxcontent.net/v2/03pe0vk8hgpjx4.mp4?s=otVsxwn3EK2j1tXNXJr1iA&e=1797509576&_t=1797488940
 #EXTINF:-1 tvg-id="" tvg-name="Son Samuray (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/g0S29nH9G40rGognyqDawc3W1Ql.jpg" group-title="Filmler | Geil | TR Dublaj",Son Samuray (2003)
 https://supervideo.cc/e/iitni6wjnme0
 #EXTINF:-1 tvg-id="" tvg-name="Tutkular ve Suçlar (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/lIqpxbImQYwJXZThQ7bEDykFSO0.jpg" group-title="Filmler | Geil | TR Dublaj",Tutkular ve Suçlar (2003)
 https://supervideo.cc/e/8lzq050jk72s
+#EXTINF:-1 tvg-id="" tvg-name="Aşk Her Yerde (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/l3oRz0V8cru08ieJOVwqRTk80XP.jpg" group-title="Filmler | Geil | TR Dublaj",Aşk Her Yerde (2003)
+https://30xplewoo.mxcontent.net/v2/369e7673u793lg.mp4?s=P0Djsc-RlU9HGQWkwJHPaA&e=1797509555&_t=1797497927
 #EXTINF:-1 tvg-id="" tvg-name="Matrix Reloaded (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK.jpg" group-title="Filmler | Geil | TR Dublaj",Matrix Reloaded (2003)
 https://supervideo.cc/e/sxd5kae1g70j
 #EXTINF:-1 tvg-id="" tvg-name="Matrix Revolutions (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg" group-title="Filmler | Geil | TR Dublaj",Matrix Revolutions (2003)
@@ -6146,30 +6394,90 @@ https://supervideo.cc/e/vhnvs31moe3g
 https://supervideo.cc/e/5mjn7o5h258i
 #EXTINF:-1 tvg-id="" tvg-name="Lilo ve Stiç (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/cFuLvQJPoZpuruAtN3rVnMmLIH8.jpg" group-title="Filmler | Geil | TR Dublaj",Lilo ve Stiç (2002)
 https://supervideo.cc/e/trei7p7wxrgf
+#EXTINF:-1 tvg-id="" tvg-name="Geçmişi Olmayan Adam (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/8eFSIS6P1gm1RrKbkDiUKzfOKsa.jpg" group-title="Filmler | Geil | TR Dublaj",Geçmişi Olmayan Adam (2002)
+https://a-delivery44.mxcontent.net/v2/3nxwkxj9tk0pp7.mp4?s=j34LdXjL2Mkg5V9OXM2EGw&e=1797509635&_t=1797495605
+#EXTINF:-1 tvg-id="" tvg-name="Buz Devri (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/aa1EbBjzHHfUry3ymThTuP9BpQp.jpg" group-title="Filmler | Geil | TR Dublaj",Buz Devri (2002)
+https://a-delivery43.mxcontent.net/v2/6qppe0ldslle7g3.mp4?s=8yh-lnKaDWyBKUzjBtAs_w&e=1797509583&_t=1797489138
+#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/5FyIHcUTLFNSk4D5rfsGRTkSwie.jpg" group-title="Filmler | Geil | TR Dublaj",Örümcek Adam (2002)
+https://592lvpizh.mxcontent.net/v2/z1pxjnkxix3qjg.mp4?s=JnjRWYe8hM7eUFFWuiHYkA&e=1797509555&_t=1797495282
+#EXTINF:-1 tvg-id="" tvg-name="28 Gün Sonra (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/3BF0L0fQm3oLC2yWJIPyUBRG2Q5.jpg" group-title="Filmler | Geil | TR Dublaj",28 Gün Sonra (2002)
+https://h5y4th9xb2.mxcontent.net/v2/zpeo4036h461n1.mp4?s=_k0ASlXUcB0xlkyGheTT4w&e=1797509629&_t=1797497987
+#EXTINF:-1 tvg-id="" tvg-name="Sadakatsiz (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/f1d8Nv40AFeQAwIotvzG3NNlVJW.jpg" group-title="Filmler | Geil | TR Dublaj",Sadakatsiz (2002)
+https://a-delivery48.mxcontent.net/v2/ynucdui.mp4?s=bCSB50aPmKntYcK2zdZY1g&e=1797509601&_t=1797488290
+#EXTINF:-1 tvg-id="" tvg-name="Yeni Nesil Ajan (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/xeEw3eLeSFmJgXZzmF2Efww0q3s.jpg" group-title="Filmler | Geil | TR Dublaj",Yeni Nesil Ajan (2002)
+https://2dncph4n5u.mxcontent.net/v2/zp79l6x3igr8znn.mp4?s=OkaIyam_M8Fiy2RtEJ3iEg&e=1797509647&_t=1797490891
+#EXTINF:-1 tvg-id="" tvg-name="Ruhların Kaçışı (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/xvOEOMCzfV8qXkd1n1btZ8q4Psd.jpg" group-title="Filmler | Geil | TR Dublaj",Ruhların Kaçışı (2001)
+https://sdve6xsfox.mxcontent.net/v2/pk7v7pnocgwv3kn.mp4?s=ionLsbTd9O_dpCskdUvp6w&e=1797509544&_t=1797492061
 #EXTINF:-1 tvg-id="" tvg-name="Yüzüklerin Efendisi: Yüzük Kardeşliği (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/37kdeAEyw8YlVLaAhYazBRAni9S.jpg" group-title="Filmler | Geil | TR Dublaj",Yüzüklerin Efendisi: Yüzük Kardeşliği (2001)
 https://vidsonic.net/e/ox7xojdf0246
 #EXTINF:-1 tvg-id="" tvg-name="Amelie (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/d6aA2hQmrUN1pGzioXldstNelur.jpg" group-title="Filmler | Geil | TR Dublaj",Amelie (2001)
 https://supervideo.cc/e/5biaxe9qv7tj
 #EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Felsefe Taşı (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/3mDokw9KewPQMpY1pB912Y9SVYB.jpg" group-title="Filmler | Geil | TR Dublaj",Harry Potter ve Felsefe Taşı (2001)
 https://supervideo.cc/e/71feumnf956w
+#EXTINF:-1 tvg-id="" tvg-name="Mulholland Çıkmazı (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/dlb343fQkqHDJMD2XxHPYaqmp94.jpg" group-title="Filmler | Geil | TR Dublaj",Mulholland Çıkmazı (2001)
+https://a-delivery38.mxcontent.net/v2/7r7lvz70f6vxe9.mp4?s=yPPNcBO-pqtZpCkoyob0bw&e=1797509632&_t=1797488874
+#EXTINF:-1 tvg-id="" tvg-name="Şrek (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/cVeJ2kQ9qZmpud57iSKsANyAsNp.jpg" group-title="Filmler | Geil | TR Dublaj",Şrek (2001)
+https://ok2cl0c87o.mxcontent.net/v2/8lovgvjktzm7x6.mp4?s=4TnpXU1cimOIVCxrdGpBXQ&e=1797509560&_t=1797494804
+#EXTINF:-1 tvg-id="" tvg-name="Karanlık Yolculuk (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/j2AtZFsflxiluaNtajMTI0Avm8C.jpg" group-title="Filmler | Geil | TR Dublaj",Karanlık Yolculuk (2001)
+https://a-delivery33.mxcontent.net/v2/pj6ow7vesoo99p.mp4?s=vz6uE5qO1-JDkFMYt9U89Q&e=1797509654&_t=1797496791
+#EXTINF:-1 tvg-id="" tvg-name="Ocean's Eleven (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg" group-title="Filmler | Geil | TR Dublaj",Ocean's Eleven (2001)
+https://yn7gqv6kvu.mxcontent.net/v2/1v36gwrdax040m.mp4?s=F1s6zNDUT6akgB0bIqXDKA&e=1797509604&_t=1797493127
+#EXTINF:-1 tvg-id="" tvg-name="Yapay Zeka (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/kBIL0VALvYV6Veya2mglFJSvji5.jpg" group-title="Filmler | Geil | TR Dublaj",Yapay Zeka (2001)
+https://sdve6xsfox.mxcontent.net/v2/r6wp0mmlhv86go9.mp4?s=ioVSR5QIuMWtkwvs2M226A&e=1797509621&_t=1797492760
+#EXTINF:-1 tvg-id="" tvg-name="Mumya Dönüyor (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/uIUIA16GTSFdRvOZDAYK71nr7E9.jpg" group-title="Filmler | Geil | TR Dublaj",Mumya Dönüyor (2001)
+https://yn7gqv6kvu.mxcontent.net/v2/848n487qcz8zjv.mp4?s=2PCrAFcHuOKZyeKYUPrIBg&e=1797509658&_t=1797489436
 #EXTINF:-1 tvg-id="" tvg-name="Gladyatör (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg" group-title="Filmler | Geil | TR Dublaj",Gladyatör (2000)
 https://mixdrop.ps/f/4dmrll0ebm4j4q
+#EXTINF:-1 tvg-id="" tvg-name="Akıl Defteri (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/31yNVJl968krAHy3f5nFB6kLl7i.jpg" group-title="Filmler | Geil | TR Dublaj",Akıl Defteri (2000)
+https://2dncph4n5u.mxcontent.net/v2/921z4lu.mp4?s=kfNjfBpul7w5LEe0FgUAxg&e=1797509594&_t=1797495773
+#EXTINF:-1 tvg-id="" tvg-name="Kapışma (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/26Pdbk6iNjNiHi1KnSoytCKnTSQ.jpg" group-title="Filmler | Geil | TR Dublaj",Kapışma (2000)
+https://streamtape.com/e/jVPmeYMQ6bCzWWq
+#EXTINF:-1 tvg-id="" tvg-name="Yeni Hayat (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/tFV8sdzithtgqjabGiPPAGz1fNi.jpg" group-title="Filmler | Geil | TR Dublaj",Yeni Hayat (2000)
+https://a-delivery49.mxcontent.net/v2/l3c5xp9u.mp4?s=6K2tJbdUGPYBMQp3n86l1Q&e=1797509637&_t=1797489470
+#EXTINF:-1 tvg-id="" tvg-name="Amerikan Sapığı (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/fKZq9UdctmeTl5Gic5FeC3o6qSZ.jpg" group-title="Filmler | Geil | TR Dublaj",Amerikan Sapığı (2000)
+https://a-delivery49.mxcontent.net/v2/knqw3o6wt0ldld.mp4?s=YDO1Wnf8rNczhRdyE3NmRQ&e=1797509613&_t=1797496922
 #EXTINF:-1 tvg-id="" tvg-name="Grinç (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/6i4h80hwv8rYiFgyDk4SJ5WReDU.jpg" group-title="Filmler | Geil | TR Dublaj",Grinç (2000)
 https://supervideo.cc/e/dim12blx7jjq
+#EXTINF:-1 tvg-id="" tvg-name="Korkunç Bir Film (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/5zfr8OzSddfRPnjTHICRAh4H86B.jpg" group-title="Filmler | Geil | TR Dublaj",Korkunç Bir Film (2000)
+https://ok2cl0c87o.mxcontent.net/v2/4njlrlq7uxgomp.mp4?s=Iusd_b1UmBpHL7986CvEhA&e=1797509648&_t=1797491712
+#EXTINF:-1 tvg-id="" tvg-name="Yeşil Yol (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/6ZNnKbdDRQm0ftkq3OKiDrwZkIN.jpg" group-title="Filmler | Geil | TR Dublaj",Yeşil Yol (1999)
+https://dpqgxlksc6.mxcontent.net/v2/vnj78e04bnr4w.mp4?s=M-n1iRT4z21wVI1rdWUejw&e=1797509555&_t=1797490317
+#EXTINF:-1 tvg-id="" tvg-name="Dövüş Kulübü (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/yjMuqAyJUoQZGWsZ0vZuYj5inAR.jpg" group-title="Filmler | Geil | TR Dublaj",Dövüş Kulübü (1999)
+https://usx2f826m.mxcontent.net/v2/03jlpj17t8zn4n.mp4?s=BVNha9NdL-sCNtDjAStI6Q&e=1797509544&_t=1797491939
 #EXTINF:-1 tvg-id="" tvg-name="Matrix (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg" group-title="Filmler | Geil | TR Dublaj",Matrix (1999)
 https://supervideo.cc/e/xv7aaegss8c0
+#EXTINF:-1 tvg-id="" tvg-name="Amerikan Güzeli (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/al7lLfyGPtzJivdcK6dl67B2Z6S.jpg" group-title="Filmler | Geil | TR Dublaj",Amerikan Güzeli (1999)
+https://yn7gqv6kvu.mxcontent.net/v2/363zz633horrme.mp4?s=Yi5Ovz3WLKslXKTM00ymaQ&e=1797509643&_t=1797488096
+#EXTINF:-1 tvg-id="" tvg-name="Altıncı His (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/bnbKY0F0LgQlsXMKk1v2IqnUbM8.jpg" group-title="Filmler | Geil | TR Dublaj",Altıncı His (1999)
+https://a-delivery38.mxcontent.net/v2/wlpl3jkqtodmn9.mp4?s=2kKyX0EG2sVehW7OCnsu3g&e=1797509604&_t=1797491230
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi 2 (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/df437IDV5xku4mYmvOCBMIqLXzj.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi 2 (1999)
 https://mixdrop.ps/f/mk9e7eq0umeqk6
 #EXTINF:-1 tvg-id="" tvg-name="Senden Nefret Etmemin 10 Sebebi (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/ujERk3aKABXU3NDXOAxEQYTHe9A.jpg" group-title="Filmler | Geil | TR Dublaj",Senden Nefret Etmemin 10 Sebebi (1999)
 https://supervideo.cc/e/udn7sih81zej
 #EXTINF:-1 tvg-id="" tvg-name="Gözü Tamamen Kapalı (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/g3gNM2OxqUq25Pe5wYJq1RUZoQA.jpg" group-title="Filmler | Geil | TR Dublaj",Gözü Tamamen Kapalı (1999)
 https://supervideo.cc/e/uf6sv50x4g51
+#EXTINF:-1 tvg-id="" tvg-name="Mumya (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/7m9WF2avkvPrUpU7S8nUzx9zb8b.jpg" group-title="Filmler | Geil | TR Dublaj",Mumya (1999)
+https://q2dgt5pce.mxcontent.net/v2/dkjlk8zla7xr8pq.mp4?s=WF6dwVqVjv4GzBsHRSSR2Q&e=1797509603&_t=1797489323
+#EXTINF:-1 tvg-id="" tvg-name="Amerikan Pastası (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/pNzarHZjSGo6NgotluiAG3U2nwy.jpg" group-title="Filmler | Geil | TR Dublaj",Amerikan Pastası (1999)
+https://a-delivery36.mxcontent.net/v2/jdjd0lx9hv0og7.mp4?s=HpkbCQyMgDLp50x9zUwE2A&e=1797509630&_t=1797488369
 #EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Bölüm I - Gizli Tehlike (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/oHVjAucv1yMPIxwBX6WvEMNJvTj.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: Bölüm I - Gizli Tehlike (1999)
 https://supervideo.cc/e/g42jodn68nxj
+#EXTINF:-1 tvg-id="" tvg-name="Geçmişin Gölgesinde (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/gR1LQ4WEO9eJlA1Niv6JxOcukUY.jpg" group-title="Filmler | Geil | TR Dublaj",Geçmişin Gölgesinde (1998)
+https://yn7gqv6kvu.mxcontent.net/v2/rw7xorgvurr3n9.mp4?s=bBsWpNsGGsovhw1Vx20FKg&e=1797509652&_t=1797489790
 #EXTINF:-1 tvg-id="" tvg-name="Mükemmel Mavi (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/79vujbsWEbX4dzffBV541QXN6sf.jpg" group-title="Filmler | Geil | TR Dublaj",Mükemmel Mavi (1998)
 https://supervideo.cc/e/e8gocx9osa1r
 #EXTINF:-1 tvg-id="" tvg-name="Er Ryan'ı Kurtarmak (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/b9QqS5Hz1CqT16ZxwxJqwzCfIgr.jpg" group-title="Filmler | Geil | TR Dublaj",Er Ryan'ı Kurtarmak (1998)
 https://supervideo.cc/e/0y6swocfc58e
+#EXTINF:-1 tvg-id="" tvg-name="Truman Show (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg" group-title="Filmler | Geil | TR Dublaj",Truman Show (1998)
+https://a-delivery34.mxcontent.net/v2/l79xxqqnsqrpn8n.mp4?s=9l_zun8YO94vON2TsdweFg&e=1797509564&_t=1797490107
+#EXTINF:-1 tvg-id="" tvg-name="Mulan (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg" group-title="Filmler | Geil | TR Dublaj",Mulan (1998)
+https://h5y4th9xb2.mxcontent.net/v2/elzrq8wxsq1lqdg.mp4?s=dOmx3r0YyYg6cVQoSOsDng&e=1797509610&_t=1797492762
+#EXTINF:-1 tvg-id="" tvg-name="Büyük Lebowski (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/gtrCjDRxFf5YAXJDzQbT1B4yRnF.jpg" group-title="Filmler | Geil | TR Dublaj",Büyük Lebowski (1998)
+https://yn7gqv6kvu.mxcontent.net/v2/o761pmxqtlzrdo.mp4?s=Sc_FAR2ciUN2jRuOBR1E5A&e=1797509641&_t=1797495487
+#EXTINF:-1 tvg-id="" tvg-name="Bıçağın İki Yüzü (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/jsKoFFD9uaF1zibQPeINP925iXm.jpg" group-title="Filmler | Geil | TR Dublaj",Bıçağın İki Yüzü (1998)
+https://a-delivery37.mxcontent.net/v2/nlvgroj0sllm3e9.mp4?s=tBW0hVy6qNfREDZbUqFK1A&e=1797509642&_t=1797489235
+#EXTINF:-1 tvg-id="" tvg-name="Armageddon (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg" group-title="Filmler | Geil | TR Dublaj",Armageddon (1998)
+https://a-delivery37.mxcontent.net/v2/knj1xox0c1nnw1.mp4?s=7qHVy8Fqg9wklNfUZoZHjQ&e=1797509661&_t=1797495606
 #EXTINF:-1 tvg-id="" tvg-name="Hayat Güzeldir (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/bPliFlnRsZmH9Mr7F2CDqRsh50H.jpg" group-title="Filmler | Geil | TR Dublaj",Hayat Güzeldir (1997)
 https://supervideo.cc/e/nrefcb170dcq
 #EXTINF:-1 tvg-id="" tvg-name="Prenses Mononoke (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/8d1goRMzqe0lonBQXaVaqmEXA8n.jpg" group-title="Filmler | Geil | TR Dublaj",Prenses Mononoke (1997)
@@ -6178,46 +6486,132 @@ https://supervideo.cc/e/xszy4ih7wtfa
 https://supervideo.cc/e/oscrzhw4ybca
 #EXTINF:-1 tvg-id="" tvg-name="Titanik (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/hEntfzxB8yUXIxqZY929dELjLsi.jpg" group-title="Filmler | Geil | TR Dublaj",Titanik (1997)
 https://vidsonic.net/e/4b0rnen4gzbb
+#EXTINF:-1 tvg-id="" tvg-name="Beşinci Güç (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/Q2sXW0nceeGhJNRfB6X3oVYzG0.jpg" group-title="Filmler | Geil | TR Dublaj",Beşinci Güç (1997)
+https://h5y4th9xb2.mxcontent.net/v2/364rkllxfmwre13.mp4?s=Y48UVpKaa0iK1VS7_ZwQBQ&e=1797509597&_t=1797496623
 #EXTINF:-1 tvg-id="" tvg-name="Siyah Giyen Adamlar (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/8XvAQZqXOYubts11WbXtgdEnpJR.jpg" group-title="Filmler | Geil | TR Dublaj",Siyah Giyen Adamlar (1997)
 https://supervideo.cc/e/r90kz136mgl3
 #EXTINF:-1 tvg-id="" tvg-name="Lolita (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/ipUnC11mOr7TCRUyVgGjYK1aUpu.jpg" group-title="Filmler | Geil | TR Dublaj",Lolita (1997)
 https://supervideo.cc/e/vtxjptkbsrbm
+#EXTINF:-1 tvg-id="" tvg-name="Evde Tek Başına 3 (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/gL34FKe3ii7g9cNkNtWQVOT67vb.jpg" group-title="Filmler | Geil | TR Dublaj",Evde Tek Başına 3 (1997)
+https://a-delivery38.mxcontent.net/v2/7him95.mp4?s=RSLdg_Ym9kpynooUCyS0-A&e=1797509616&_t=1797492834
 #EXTINF:-1 tvg-id="" tvg-name="Trainspotting (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/1jUC02qsqS2NxBMFarbIhcQtazV.jpg" group-title="Filmler | Geil | TR Dublaj",Trainspotting (1996)
 https://supervideo.cc/e/1d3f81cux3qg
 #EXTINF:-1 tvg-id="" tvg-name="Fargo (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg" group-title="Filmler | Geil | TR Dublaj",Fargo (1996)
 https://supervideo.cc/e/aoby4vw0a9kz
+#EXTINF:-1 tvg-id="" tvg-name="Çığlık (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/smtHlaYfM17BUUpAgDyfOCT4pPY.jpg" group-title="Filmler | Geil | TR Dublaj",Çığlık (1996)
+https://a-delivery49.mxcontent.net/v2/67d9l4r1tl8ej00.mp4?s=82VmlpfEknuQmp6M9cXW5w&e=1797509613&_t=1797494422
 #EXTINF:-1 tvg-id="" tvg-name="Görevimiz Tehlike (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/gYncuoFqeyhK2bgBIJAm7o8t8ec.jpg" group-title="Filmler | Geil | TR Dublaj",Görevimiz Tehlike (1996)
 https://supervideo.cc/e/hwwhqixjnk0w
 #EXTINF:-1 tvg-id="" tvg-name="Kurtuluş Günü (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/2zys4v8oxqNbE5xg08b1NExESzW.jpg" group-title="Filmler | Geil | TR Dublaj",Kurtuluş Günü (1996)
 https://supervideo.cc/e/tvcjno0h7rbn
+#EXTINF:-1 tvg-id="" tvg-name="Babam Söz Verdi (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/ivPCaeL5uijHFuNlxyQVZmqLh3c.jpg" group-title="Filmler | Geil | TR Dublaj",Babam Söz Verdi (1996)
+https://30xplewoo.mxcontent.net/v2/9n9e1lvxb3l9no9.mp4?s=ZTPi4KwfQWxe722ie91E3w&e=1797509610&_t=1797492298
 #EXTINF:-1 tvg-id="" tvg-name="Yedi (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/3qpOnTbxPK2HeHObBHttcvQHLGI.jpg" group-title="Filmler | Geil | TR Dublaj",Yedi (1995)
 https://vidsonic.net/e/zwoyyrn5vcey
+#EXTINF:-1 tvg-id="" tvg-name="Olağan Şüpheliler (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/6GZuBIZnBvbt3yi8hfq4RHVIb5P.jpg" group-title="Filmler | Geil | TR Dublaj",Olağan Şüpheliler (1995)
+https://a-delivery34.mxcontent.net/v2/84m1w6z8u6mj98q.mp4?s=DvsMcekPOlMqwcHdjDrM0g&e=1797509623&_t=1797492921
 #EXTINF:-1 tvg-id="" tvg-name="Oyuncak Hikayesi (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/4KAtscEx3Pt9YPpNuK3BO6irQn1.jpg" group-title="Filmler | Geil | TR Dublaj",Oyuncak Hikayesi (1995)
 https://filemoon.to/e/78llc9rag12j
+#EXTINF:-1 tvg-id="" tvg-name="Gün Doğmadan (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/wxHSvwq08RKqSVHk4iBPC0erUg2.jpg" group-title="Filmler | Geil | TR Dublaj",Gün Doğmadan (1995)
+https://a-delivery31.mxcontent.net/v2/9ng8jz3gdx.mp4?s=h6LKohNuowfAfChjbpb8AQ&e=1797509665&_t=1797494345
+#EXTINF:-1 tvg-id="" tvg-name="Büyük Hesaplaşma (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/avp9LgmtnCiOj9l07SYA7U0yNkG.jpg" group-title="Filmler | Geil | TR Dublaj",Büyük Hesaplaşma (1995)
+https://a-delivery44.mxcontent.net/v2/o764o18eh7qgm4.mp4?s=_Y4Cg1WOkcFToJ9ynRxccQ&e=1797509575&_t=1797496064
+#EXTINF:-1 tvg-id="" tvg-name="Cesur Yürek (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/h98Ml18umVRDuS9nLoJoLK7qIm8.jpg" group-title="Filmler | Geil | TR Dublaj",Cesur Yürek (1995)
+https://2dncph4n5u.mxcontent.net/v2/z1gqlpm3tgoqkno.mp4?s=HuHj6jwaS-PKdPIAhQXLVg&e=1797509614&_t=1797489921
+#EXTINF:-1 tvg-id="" tvg-name="Kabuktaki Hayalet (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/m8SZ2umV6ySGvCneOlMT3B0hAS0.jpg" group-title="Filmler | Geil | TR Dublaj",Kabuktaki Hayalet (1995)
+https://sdve6xsfox.mxcontent.net/v2/knx1r0nzu1gevd.mp4?s=46rQwxcAjEaqSW06XazRkw&e=1797509666&_t=1797490122
+#EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm 3 (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/74uUII45VCjrar1v0DCcwJ4EFBi.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Ölüm 3 (1995)
+https://a-delivery35.mxcontent.net/v2/8l7z61ezh66wndz.mp4?s=p5zsGqcLGpaA9CQM_z1spw&e=1797509613&_t=1797490451
+#EXTINF:-1 tvg-id="" tvg-name="Altın Göz (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/crbpm5A01XfmtKmjykcfRDu47wL.jpg" group-title="Filmler | Geil | TR Dublaj",Altın Göz (1995)
+https://ok2cl0c87o.mxcontent.net/v2/wlwmj0okazdkep.mp4?s=lYDesntT_ukLmKnbnZp4Ng&e=1797509660&_t=1797494649
 #EXTINF:-1 tvg-id="" tvg-name="Esaretin Bedeli (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/bAEV6D3M4tRVGBZca69BMYtxxFv.jpg" group-title="Filmler | Geil | TR Dublaj",Esaretin Bedeli (1994)
 https://vidsonic.net/e/ozk248ibdhrx
+#EXTINF:-1 tvg-id="" tvg-name="Ucuz Roman (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/AgY33Wtg4737MhYopJSFyKWhKsO.jpg" group-title="Filmler | Geil | TR Dublaj",Ucuz Roman (1994)
+https://h5y4th9xb2.mxcontent.net/v2/4d9ezwk8ckw7oq.mp4?s=kY4hVT1KB314D6rIXZmaog&e=1797509549&_t=1797491926
 #EXTINF:-1 tvg-id="" tvg-name="Forrest Gump (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg" group-title="Filmler | Geil | TR Dublaj",Forrest Gump (1994)
 https://supervideo.cc/e/eibyj1uq6jzk
+#EXTINF:-1 tvg-id="" tvg-name="Leon: Sevginin Gücü (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/5wc5a1z0POdwMfDVrjbeTEhfygV.jpg" group-title="Filmler | Geil | TR Dublaj",Leon: Sevginin Gücü (1994)
+https://a-delivery50.mxcontent.net/v2/owzvgvqdclqvmml.mp4?s=_YuxIYH7kgmMdVPiD3tkQg&e=1797509576&_t=1797495477
+#EXTINF:-1 tvg-id="" tvg-name="Aslan Kral (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/fevIusz4PyAwrlU8CmIfATVJf3K.jpg" group-title="Filmler | Geil | TR Dublaj",Aslan Kral (1994)
+https://a-delivery38.mxcontent.net/v2/pj910xelhgvpkn.mp4?s=08KS0JWDq5d40AYn78uN1w&e=1797509576&_t=1797493477
+#EXTINF:-1 tvg-id="" tvg-name="Hong Kong Ekspresi (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/fv0KUkKoEr1P6Z0lltVyWwtFg5e.jpg" group-title="Filmler | Geil | TR Dublaj",Hong Kong Ekspresi (1994)
+https://81bfqpx79.mxcontent.net/v2/q19l883lielwg3.mp4?s=dfAS8bt9Rz86L-6PMceLaQ&e=1797509632&_t=1797489742
+#EXTINF:-1 tvg-id="" tvg-name="Maske (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/q1iOertvAYxy3HWc2lmYgG69oty.jpg" group-title="Filmler | Geil | TR Dublaj",Maske (1994)
+https://dpqgxlksc6.mxcontent.net/v2/369mzxk0aqlq3w.mp4?s=urhfZeRtnKI4GZYEbgvRNg&e=1797509638&_t=1797491710
 #EXTINF:-1 tvg-id="" tvg-name="Noel Baba (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/6D59JGWoEZUer8WaiRkcNH71GuV.jpg" group-title="Filmler | Geil | TR Dublaj",Noel Baba (1994)
 https://supervideo.cc/e/bjnmd9cu1f9m
+#EXTINF:-1 tvg-id="" tvg-name="Schindler'ın Listesi (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/2mOH8EqumIaepdP94e0cy4Xnyg7.jpg" group-title="Filmler | Geil | TR Dublaj",Schindler'ın Listesi (1993)
+https://a-delivery44.mxcontent.net/v2/0vljqzlwukkrlrq.mp4?s=XrFAAxNtYQd35-2VRkd7xg&e=1797509559&_t=1797495465
+#EXTINF:-1 tvg-id="" tvg-name="Noel Gecesi Kabusu (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/4RTTyUUaYXsADB0loE2dSWYdsMc.jpg" group-title="Filmler | Geil | TR Dublaj",Noel Gecesi Kabusu (1993)
+https://yn7gqv6kvu.mxcontent.net/v2/nlplz7ekbmerlx.mp4?s=4vxv6Eh_fvj-2kiFDfBuYg&e=1797509579&_t=1797495685
+#EXTINF:-1 tvg-id="" tvg-name="Bugün Aslında Dündü (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/88NSZjWGBYoEsPpaxnM5SKthhuh.jpg" group-title="Filmler | Geil | TR Dublaj",Bugün Aslında Dündü (1993)
+https://nwb9pvzgc3.mxcontent.net/v2/elxlvjd8azrx16.mp4?s=J4Wjj8FZPKjZQkY0dLWjew&e=1797509668&_t=1797494298
+#EXTINF:-1 tvg-id="" tvg-name="Rezervuar Köpekleri (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/s20CFCa4rlkL2l3uDJyljkZwB90.jpg" group-title="Filmler | Geil | TR Dublaj",Rezervuar Köpekleri (1992)
+https://a-delivery38.mxcontent.net/v2/z1oze60ztgvvoqp.mp4?s=LbM8gQrX2qG87T8A4_JkPQ&e=1797509619&_t=1797488078
+#EXTINF:-1 tvg-id="" tvg-name="Alaaddin (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg" group-title="Filmler | Geil | TR Dublaj",Alaaddin (1992)
+https://a-delivery31.mxcontent.net/v2/pjpewwwnbgnk967.mp4?s=D0ETL4RYnDHVpgAkFVykVw&e=1797509616&_t=1797496467
+#EXTINF:-1 tvg-id="" tvg-name="The Muppet Christmas Carol (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg" group-title="Filmler | Geil | TR Dublaj",The Muppet Christmas Carol (1992)
+https://ebij8ni1d.mxcontent.net/v2/r6p3o4lnul4gzg.mp4?s=wqnVL7h2bp3BS_KCf8bAkw&e=1797509610&_t=1797490222
 #EXTINF:-1 tvg-id="" tvg-name="Batman Dönüyor (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/g0MNvahWXbPAAx4yPGjJhLb8Qtt.jpg" group-title="Filmler | Geil | TR Dublaj",Batman Dönüyor (1992)
 https://mixdrop.ps/e/gjze94rniwwnrx0
+#EXTINF:-1 tvg-id="" tvg-name="Temel İçgüdü (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/y55OWp7hi7XoEkXdFBz39HMHM3j.jpg" group-title="Filmler | Geil | TR Dublaj",Temel İçgüdü (1992)
+https://mixdrop.ps/f/4dvmgndouk39jd
 #EXTINF:-1 tvg-id="" tvg-name="Evde Tek Başına 2: New York'ta Kayıp (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/7YY9olih5CJEqNoTxLF3Fsjjbu4.jpg" group-title="Filmler | Geil | TR Dublaj",Evde Tek Başına 2: New York'ta Kayıp (1992)
 https://supervideo.cc/e/i2uk9tbcyk01
+#EXTINF:-1 tvg-id="" tvg-name="Terminatör 2: Mahşer Günü (1991)" tvg-logo="https://image.tmdb.org/t/p/w500/2e2oJJKdNrxg8k74ty3fB90xLfl.jpg" group-title="Filmler | Geil | TR Dublaj",Terminatör 2: Mahşer Günü (1991)
+https://q2dgt5pce.mxcontent.net/v2/1no76mjmb1o690.mp4?s=9RphSw2CjTsMaslW26bhTg&e=1797509557&_t=1797493216
+#EXTINF:-1 tvg-id="" tvg-name="Güzel ve Çirkin (1991)" tvg-logo="https://image.tmdb.org/t/p/w500/erfm2nSEU958S5HljJoopZzsePM.jpg" group-title="Filmler | Geil | TR Dublaj",Güzel ve Çirkin (1991)
+https://a-delivery37.mxcontent.net/v2/n0qkq44pupvxzo.mp4?s=Ml1G8gciCHKBfXCF2HQXeQ&e=1797509595&_t=1797488519
+#EXTINF:-1 tvg-id="" tvg-name="Sıkı Dostlar (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/oMPDt1rNLYEVRpigNLaiTnibVn8.jpg" group-title="Filmler | Geil | TR Dublaj",Sıkı Dostlar (1990)
+https://nwb9pvzgc3.mxcontent.net/v2/7k98z49ocexv1q.mp4?s=ebWsWaK2mXA6r-ZeXpeVpA&e=1797509564&_t=1797497700
+#EXTINF:-1 tvg-id="" tvg-name="Makas Eller (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/kW3oZGqWJlcnvKRgqCa5eQVAhME.jpg" group-title="Filmler | Geil | TR Dublaj",Makas Eller (1990)
+https://a-delivery50.mxcontent.net/v2/owxwlpl6cllgglr.mp4?s=ex0s6cy6V0_XgAO9tL8QLg&e=1797509612&_t=1797496278
 #EXTINF:-1 tvg-id="" tvg-name="Baba III (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/gy6fk1Af2pgdzxt8NcfPwpPVoQj.jpg" group-title="Filmler | Geil | TR Dublaj",Baba III (1990)
 https://supervideo.cc/e/yjevhjqsm5ic
+#EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/avMKy9MPtGAMo3NU6vLyj4HriD6.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Ölüm 2 (1990)
+https://o230m5y6z.mxcontent.net/v2/1vx6wdqxukwn8ne.mp4?s=jKRJC_B3k5B0Z9GamYxlAw&e=1797509623&_t=1797490932
+#EXTINF:-1 tvg-id="" tvg-name="Ölü Ozanlar Derneği (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/kz3DcDo6SOH1Yf18fQXQOj62lTu.jpg" group-title="Filmler | Geil | TR Dublaj",Ölü Ozanlar Derneği (1989)
+https://a-delivery32.mxcontent.net/v2/pjpn8dzgc47evx.mp4?s=wmJ600OjTXV65pV61ybVtw&e=1797509583&_t=1797488717
+#EXTINF:-1 tvg-id="" tvg-name="Indiana Jones: Son Macera (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/grTXFQ12RWr0u4qmAEqFFrWOQpg.jpg" group-title="Filmler | Geil | TR Dublaj",Indiana Jones: Son Macera (1989)
+https://h5y4th9xb2.mxcontent.net/v2/r6w9kjrou8k3l.mp4?s=pux6AgwNoKYGQ4CAUs72EA&e=1797509651&_t=1797495191
+#EXTINF:-1 tvg-id="" tvg-name="Küçük Cadı Kiki (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/uq8UlhwNAHpAbQANBwPTW8looka.jpg" group-title="Filmler | Geil | TR Dublaj",Küçük Cadı Kiki (1989)
+https://h5y4th9xb2.mxcontent.net/v2/zpw38xkptzq6rg.mp4?s=zN5n7qToisEdBdeaoh7GzQ&e=1797509635&_t=1797495153
+#EXTINF:-1 tvg-id="" tvg-name="Geleceğe Dönüş II (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/9en7rsecFBOMAZYqwuVeZpTjtpl.jpg" group-title="Filmler | Geil | TR Dublaj",Geleceğe Dönüş II (1989)
+https://2dncph4n5u.mxcontent.net/v2/vnjvzn6vs08867.mp4?s=kLIOcRrkrzpYc9AjZmw4xA&e=1797509643&_t=1797494674
+#EXTINF:-1 tvg-id="" tvg-name="Küçük Denizkızı (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/rvTKYudD0z9JdqCR4pEApK2Iel5.jpg" group-title="Filmler | Geil | TR Dublaj",Küçük Denizkızı (1989)
+https://a-delivery37.mxcontent.net/v2/nl67z1mmtp49wn.mp4?s=xnd3iPRhbG2qXK5vdMVH1g&e=1797509648&_t=1797496813
 #EXTINF:-1 tvg-id="" tvg-name="Batman (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg" group-title="Filmler | Geil | TR Dublaj",Batman (1989)
 https://supervideo.cc/e/c12pdf9x7oi4
 #EXTINF:-1 tvg-id="" tvg-name="Çılgın Aile Yılbaşı Tatilinde (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/7VrdLVo9fQWnCdEjTOl052TcWD8.jpg" group-title="Filmler | Geil | TR Dublaj",Çılgın Aile Yılbaşı Tatilinde (1989)
 https://supervideo.cc/e/pqaoajs6ytg3
+#EXTINF:-1 tvg-id="" tvg-name="Cennet Sineması (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/3hcXpztAe9L6VLpDGwohS01ZSxw.jpg" group-title="Filmler | Geil | TR Dublaj",Cennet Sineması (1988)
+https://mixdrop.ps/f/9wkwe1xmbw3ndw
+#EXTINF:-1 tvg-id="" tvg-name="Komşum Totoro (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/rdTqsyc7vuMVGDsnDRTv0Xk4rm9.jpg" group-title="Filmler | Geil | TR Dublaj",Komşum Totoro (1988)
+https://2dncph4n5u.mxcontent.net/v2/mdl7640os89egr.mp4?s=HNTKa3jQlToFV2rWZod1NQ&e=1797509585&_t=1797496810
+#EXTINF:-1 tvg-id="" tvg-name="Akira (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/oVc2I0WBRaVCmnL3DO0LaPQuEqh.jpg" group-title="Filmler | Geil | TR Dublaj",Akira (1988)
+https://nwb9pvzgc3.mxcontent.net/v2/9wvemr0xhz0m7e.mp4?s=1pn3ScU7q6mb0Eh_25ws9Q&e=1797509632&_t=1797488973
 #EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/sORxMyv9odFNY97T9XMsS465293.jpg" group-title="Filmler | Geil | TR Dublaj",Zor Ölüm (1988)
 https://supervideo.cc/e/33061tzk0rr4
 #EXTINF:-1 tvg-id="" tvg-name="Benim Gecem (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/uO0znfB2ZzTXA1IS7jkrjNbpkYK.jpg" group-title="Filmler | Geil | TR Dublaj",Benim Gecem (1988)
 https://supervideo.cc/e/m129bbumlho4
+#EXTINF:-1 tvg-id="" tvg-name="Full Metal Jacket (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg" group-title="Filmler | Geil | TR Dublaj",Full Metal Jacket (1987)
+https://yn7gqv6kvu.mxcontent.net/v2/pjpjqx77hxrx48.mp4?s=ejeYqH8eFJidwlpBJOEzvw&e=1797509628&_t=1797491758
+#EXTINF:-1 tvg-id="" tvg-name="Düğün Çiçeği (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/86TVUGHynXbnrhZl0XXyhl0VfQP.jpg" group-title="Filmler | Geil | TR Dublaj",Düğün Çiçeği (1987)
+https://mixdrop.ps/e/rw8rpvgdavq8o9k
+#EXTINF:-1 tvg-id="" tvg-name="Av (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg" group-title="Filmler | Geil | TR Dublaj",Av (1987)
+https://o230m5y6z.mxcontent.net/v2/owzpod17ckl3go.mp4?s=n4vsG4V94CMD7Wyjs231cw&e=1797509606&_t=1797492177
 #EXTINF:-1 tvg-id="" tvg-name="İlk Dans (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/sSgZEboH3345O8y1hPKVyQdstDG.jpg" group-title="Filmler | Geil | TR Dublaj",İlk Dans (1987)
 https://supervideo.cc/e/7uq3h8s5q5i3
+#EXTINF:-1 tvg-id="" tvg-name="Uzay Topları (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/mgzF5FRFZEYdqnZBydEeNv3ovNn.jpg" group-title="Filmler | Geil | TR Dublaj",Uzay Topları (1987)
+https://a-delivery43.mxcontent.net/v2/7r7ee7pdcjr6j0.mp4?s=n3SizzEctUwam_2NBXSRWg&e=1797509626&_t=1797489637
+#EXTINF:-1 tvg-id="" tvg-name="Yaratığın Dönüşü (1986)" tvg-logo="https://image.tmdb.org/t/p/w500/vhtEL7itK7BErXTWtcKSspUuIdE.jpg" group-title="Filmler | Geil | TR Dublaj",Yaratığın Dönüşü (1986)
+https://a-delivery35.mxcontent.net/v2/84m808l4tno1zj.mp4?s=kdc1WM2Dn-dAn28VlOK_Fg&e=1797509610&_t=1797492106
 #EXTINF:-1 tvg-id="" tvg-name="Top Gun (1986)" tvg-logo="https://image.tmdb.org/t/p/w500/qxOQksxfJK8vUyDgK9vLg4rXt58.jpg" group-title="Filmler | Geil | TR Dublaj",Top Gun (1986)
 https://supervideo.cc/e/el4f5p5c6nnk
+#EXTINF:-1 tvg-id="" tvg-name="Geleceğe Dönüş (1985)" tvg-logo="https://image.tmdb.org/t/p/w500/s6pfkJuTFZe7BCfJ5vOCECNmQbW.jpg" group-title="Filmler | Geil | TR Dublaj",Geleceğe Dönüş (1985)
+https://a-delivery46.mxcontent.net/v2/en7094voao4r4.mp4?s=zE696aOE7OO7ES3Aw8QnNQ&e=1797509557&_t=1797497748
+#EXTINF:-1 tvg-id="" tvg-name="Bir Zamanlar Amerika (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/vpbS5T9Y6y1ozK5p1ECwGAaZz9m.jpg" group-title="Filmler | Geil | TR Dublaj",Bir Zamanlar Amerika (1984)
+https://a-delivery34.mxcontent.net/v2/en6lzl41cv3ogj.mp4?s=k0g2vMLnn2kCF25jlqxLOA&e=1797509626&_t=1797494831
 #EXTINF:-1 tvg-id="" tvg-name="Terminatör (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/XgnjObKKM0QNfwDFI421NW65mv.jpg" group-title="Filmler | Geil | TR Dublaj",Terminatör (1984)
 https://supervideo.cc/e/s5l3ex4b0jzi
 #EXTINF:-1 tvg-id="" tvg-name="Hayalet Avcıları (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/fTiiq21WmX9LDZFNzDSJZ6hWUYs.jpg" group-title="Filmler | Geil | TR Dublaj",Hayalet Avcıları (1984)
@@ -6228,14 +6622,38 @@ https://supervideo.cc/e/9d6nhj654nfe
 https://supervideo.cc/e/ri0sf8x7ti3l
 #EXTINF:-1 tvg-id="" tvg-name="Gremlinler (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg" group-title="Filmler | Geil | TR Dublaj",Gremlinler (1984)
 https://supervideo.cc/e/x5p6ih4k9txr
+#EXTINF:-1 tvg-id="" tvg-name="Dune (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg" group-title="Filmler | Geil | TR Dublaj",Dune (1984)
+https://a-delivery42.mxcontent.net/v2/67o380p6iwkw8q.mp4?s=in6ubd49L2jcyf6HjcUHDg&e=1797509598&_t=1797490543
 #EXTINF:-1 tvg-id="" tvg-name="Yaralı Yüz (1983)" tvg-logo="https://image.tmdb.org/t/p/w500/9F7xtVA6cKGdjkVu2s33C09oZAP.jpg" group-title="Filmler | Geil | TR Dublaj",Yaralı Yüz (1983)
 https://supervideo.cc/e/31kmafrwlwv8
+#EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Jedi'nin Dönüşü (1983)" tvg-logo="https://image.tmdb.org/t/p/w500/jxtM1EwUO5GuucY6MqGR9r17AYN.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: Jedi'nin Dönüşü (1983)
+https://a-delivery44.mxcontent.net/v2/4d7jj87jt86nmj.mp4?s=MM0WfqYKeU5bTcU5NwbpWw&e=1797509655&_t=1797493865
+#EXTINF:-1 tvg-id="" tvg-name="Şey (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/9bpMNsWNouFdHAl25Bm8J3wy9jC.jpg" group-title="Filmler | Geil | TR Dublaj",Şey (1982)
+https://a-delivery30.mxcontent.net/v2/dko883eja7mn6gr.mp4?s=pO7TNzkvVKV1H4eRWkz6wQ&e=1797509603&_t=1797497808
 #EXTINF:-1 tvg-id="" tvg-name="Bıçak Sırtı (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/8VGASxEyFErWwEXDbyEKX9lKntZ.jpg" group-title="Filmler | Geil | TR Dublaj",Bıçak Sırtı (1982)
 https://supervideo.cc/e/n8e8nv8zryj0
+#EXTINF:-1 tvg-id="" tvg-name="E.T. (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/zC6tKwa9O3lTFtngCBHqGOkxWk.jpg" group-title="Filmler | Geil | TR Dublaj",E.T. (1982)
+https://a-delivery46.mxcontent.net/v2/xowj7g9nhw3g69.mp4?s=nXF55Fw1fEwyQvokP2EZog&e=1797509597&_t=1797488150
+#EXTINF:-1 tvg-id="" tvg-name="Indiana Jones: Kutsal Hazine Avcıları (1981)" tvg-logo="https://image.tmdb.org/t/p/w500/o79udSXjgwW1KBZSv9sGYGKf9Aa.jpg" group-title="Filmler | Geil | TR Dublaj",Indiana Jones: Kutsal Hazine Avcıları (1981)
+https://ok2cl0c87o.mxcontent.net/v2/k0nml6k3u31x76d.mp4?s=XvvzP-A0xuSTroKd7gnoGg&e=1797509591&_t=1797488897
+#EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: İmparator'un Dönüşü (1980)" tvg-logo="https://image.tmdb.org/t/p/w500/r9w1NH3495IW27qEjUCJ8r7Wt4Y.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: İmparator'un Dönüşü (1980)
+https://a-delivery49.mxcontent.net/v2/z1z7xqe3igr0zme.mp4?s=ssAAQIBxApuohed55GZl9w&e=1797509610&_t=1797494673
+#EXTINF:-1 tvg-id="" tvg-name="Cinnet (1980)" tvg-logo="https://image.tmdb.org/t/p/w500/yA02bdLNrd8Vbots5qiw9zAD2jC.jpg" group-title="Filmler | Geil | TR Dublaj",Cinnet (1980)
+https://a-delivery35.mxcontent.net/v2/0v0weddnukxwodw.mp4?s=IYETmmwOaTp4g-Fu8ce9BA&e=1797509564&_t=1797489126
 #EXTINF:-1 tvg-id="" tvg-name="Uçak (1980)" tvg-logo="https://image.tmdb.org/t/p/w500/3VLrdyPGRTi5LFBfMZEHCwUJQYA.jpg" group-title="Filmler | Geil | TR Dublaj",Uçak (1980)
 https://supervideo.cc/e/fjfne8il8pht
+#EXTINF:-1 tvg-id="" tvg-name="Kıyamet (1979)" tvg-logo="https://image.tmdb.org/t/p/w500/d4upwbYvt4p293O4Fo38alH9mQ3.jpg" group-title="Filmler | Geil | TR Dublaj",Kıyamet (1979)
+https://h5y4th9xb2.mxcontent.net/v2/r6p0kpg0svv6rg0.mp4?s=jnR9Hck0eZScp4GdB0QFqA&e=1797509601&_t=1797488952
+#EXTINF:-1 tvg-id="" tvg-name="Yaratık (1979)" tvg-logo="https://image.tmdb.org/t/p/w500/dH1emjWR6ZsYsnsetlFU65KaCnb.jpg" group-title="Filmler | Geil | TR Dublaj",Yaratık (1979)
+https://2dncph4n5u.mxcontent.net/v2/hf92bj.mp4?s=3cex5IWXtN5VyDSbsfimCg&e=1797509558&_t=1797491441
+#EXTINF:-1 tvg-id="" tvg-name="Cadılar Bayramı (1978)" tvg-logo="https://image.tmdb.org/t/p/w500/9lf7nonQuYNQ1GOHSgjjy85V05e.jpg" group-title="Filmler | Geil | TR Dublaj",Cadılar Bayramı (1978)
+https://a-delivery37.mxcontent.net/v2/7kpdmmz8ig847d.mp4?s=zeP9jaZTUtF0wzGfFSG1cg&e=1797509612&_t=1797489661
 #EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Yeni Umut (1977)" tvg-logo="https://image.tmdb.org/t/p/w500/fT9pEpt2pd0m7ZC0shQo08E77xI.jpg" group-title="Filmler | Geil | TR Dublaj",Yıldız Savaşları: Yeni Umut (1977)
 https://vidsonic.net/e/um5tdtcx573o
+#EXTINF:-1 tvg-id="" tvg-name="Taksi Şoförü (1976)" tvg-logo="https://image.tmdb.org/t/p/w500/pnPFEAOr8Spf1eQC8Cy5nLZWxuz.jpg" group-title="Filmler | Geil | TR Dublaj",Taksi Şoförü (1976)
+https://a-delivery43.mxcontent.net/v2/vnezokz6i61dkw.mp4?s=rmmz88fCYF94S2DvmQe5CQ&e=1797509596&_t=1797492695
+#EXTINF:-1 tvg-id="" tvg-name="Guguk Kuşu (1975)" tvg-logo="https://image.tmdb.org/t/p/w500/ctsV8lVuuuQqAYvv4dJuN5GYwMU.jpg" group-title="Filmler | Geil | TR Dublaj",Guguk Kuşu (1975)
+https://a-delivery50.mxcontent.net/v2/dk36wrj1h41gjp.mp4?s=ZL5QM6s7wJwFe9SVTTY0kw&e=1797509603&_t=1797497108
 #EXTINF:-1 tvg-id="" tvg-name="Jaws (1975)" tvg-logo="https://image.tmdb.org/t/p/w500/tZB1crCkYi3DI90lwYgZlnmeRw6.jpg" group-title="Filmler | Geil | TR Dublaj",Jaws (1975)
 https://supervideo.cc/e/bb3xec77rx4d
 #EXTINF:-1 tvg-id="" tvg-name="Baba II (1974)" tvg-logo="https://image.tmdb.org/t/p/w500/3Yaj5y25485A2YeixwayoP8ywZ0.jpg" group-title="Filmler | Geil | TR Dublaj",Baba II (1974)
@@ -6244,731 +6662,27 @@ https://vidsonic.net/e/zfpoxvt2wwv6
 https://supervideo.cc/e/m5f8sora3lao
 #EXTINF:-1 tvg-id="" tvg-name="Otomatik Portakal (1971)" tvg-logo="https://image.tmdb.org/t/p/w500/kOcJpqibBezU00tG4FVEhML8PU8.jpg" group-title="Filmler | Geil | TR Dublaj",Otomatik Portakal (1971)
 https://supervideo.cc/e/fcs6bvgfi8r2
+#EXTINF:-1 tvg-id="" tvg-name="2001: Uzay Yolu Macerası (1968)" tvg-logo="https://image.tmdb.org/t/p/w500/9dQnDc1tPrfLjqlBU4H5ai1ysHa.jpg" group-title="Filmler | Geil | TR Dublaj",2001: Uzay Yolu Macerası (1968)
+https://a-delivery46.mxcontent.net/v2/q1dz3dp0ux8wjjd.mp4?s=sejOzchDmdIPaTP_JFf36Q&e=1797509547&_t=1797489718
+#EXTINF:-1 tvg-id="" tvg-name="Kötü ve Çirkin (1966)" tvg-logo="https://image.tmdb.org/t/p/w500/c7xlVD3VVn5skrhvy03NbNx5FhR.jpg" group-title="Filmler | Geil | TR Dublaj",Kötü ve Çirkin (1966)
+https://a-delivery30.mxcontent.net/v2/4dm8q9qms9kllp.mp4?s=3PXE8Vru6ChaQiXECWTPwA&e=1797509581&_t=1797496821
+#EXTINF:-1 tvg-id="" tvg-name="Neşeli Günler (1965)" tvg-logo="https://image.tmdb.org/t/p/w500/fAIkPvmlIsOAChA3lQIw6dg6Oz1.jpg" group-title="Filmler | Geil | TR Dublaj",Neşeli Günler (1965)
+https://a-delivery36.mxcontent.net/v2/dkr0pnj7uxoeqj.mp4?s=a7DZOoIkyunCutccEkX9iA&e=1797509645&_t=1797497614
+#EXTINF:-1 tvg-id="" tvg-name="Sapık (1960)" tvg-logo="https://image.tmdb.org/t/p/w500/uFEF28UQcxKAWKhOrK6RhS9S1Yj.jpg" group-title="Filmler | Geil | TR Dublaj",Sapık (1960)
+https://a-delivery32.mxcontent.net/v2/846v463xt93vwq.mp4?s=q_CqskfQ6_ARz43YCOjZHA&e=1797509591&_t=1797496337
+#EXTINF:-1 tvg-id="" tvg-name="12 Öfkeli Adam (1957)" tvg-logo="https://image.tmdb.org/t/p/w500/jA3MHw8Nl4sevDqhgS8ZptwXN8b.jpg" group-title="Filmler | Geil | TR Dublaj",12 Öfkeli Adam (1957)
+https://a-delivery36.mxcontent.net/v2/knolrpr1s31mrv4.mp4?s=coKKSJxZr7y58CSoHXg5dA&e=1797509559&_t=1797497409
+#EXTINF:-1 tvg-id="" tvg-name="Arka Pencere (1954)" tvg-logo="https://image.tmdb.org/t/p/w500/g50uFnTJy6NnC23NGbE7FmZWHjC.jpg" group-title="Filmler | Geil | TR Dublaj",Arka Pencere (1954)
+https://a-delivery37.mxcontent.net/v2/vknkqqqdtq8dq3m.mp4?s=PxE4D24asbdEfmPfyBBPKQ&e=1797509646&_t=1797494568
 #EXTINF:-1 tvg-id="" tvg-name="34. Caddedeki Mucize (1947)" tvg-logo="https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg" group-title="Filmler | Geil | TR Dublaj",34. Caddedeki Mucize (1947)
 https://mixdrop.ps/f/r6x4zw90ceeg9z
+#EXTINF:-1 tvg-id="" tvg-name="Şahane Hayat (1946)" tvg-logo="https://image.tmdb.org/t/p/w500/i5Sh0aNPx1Vxe6yXgwphKipBLrj.jpg" group-title="Filmler | Geil | TR Dublaj",Şahane Hayat (1946)
+https://h5y4th9xb2.mxcontent.net/v2/03zw9pqvbxxl4j.mp4?s=Xfk6avWvosu2CTOr_NBoNQ&e=1797509561&_t=1797491460
+#EXTINF:-1 tvg-id="" tvg-name="Kazablanka (1943)" tvg-logo="https://image.tmdb.org/t/p/w500/LYOxIeQ1SsSjGQ4c4saBaQdYTJ.jpg" group-title="Filmler | Geil | TR Dublaj",Kazablanka (1943)
+https://a-delivery36.mxcontent.net/v2/3ngxoj89a9ddv9.mp4?s=hbAX5jN8LCKOcunsNqL3fw&e=1797509642&_t=1797497328
+#EXTINF:-1 tvg-id="" tvg-name="Yurttaş Kane (1941)" tvg-logo="https://image.tmdb.org/t/p/w500/jqd48O8dKrevZfEJaWFukJ5vBmr.jpg" group-title="Filmler | Geil | TR Dublaj",Yurttaş Kane (1941)
+https://yn7gqv6kvu.mxcontent.net/v2/wngrjwnqcln38v.mp4?s=zLmH29xbP5T63KtHpF2hVw&e=1797509664&_t=1797490018
 #EXTINF:-1 tvg-id="" tvg-name="Oz Büyücüsü (1939)" tvg-logo="https://image.tmdb.org/t/p/w500/lo2JL1tAPGqHBAS53zyKuEq9wtQ.jpg" group-title="Filmler | Geil | TR Dublaj",Oz Büyücüsü (1939)
 https://supervideo.cc/e/6lzlz4t2bj94
-#EXTINF:-1 tvg-id="" tvg-name="Scorpion (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg" group-title="Filmler | Arşiv | TR Dublaj",Scorpion (2026)
-https://sdve6xsfox.mxcontent.net/v2/pjj9zv3lu66vlx.mp4?s=3u4i4kJau5HAE4_oKklKDA&e=1797508384&_t=1797492275
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Yepyeni Bir Gün (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9r8kzuHQ4m9vvoyJO3fVH5nj8yC.jpg" group-title="Filmler | Arşiv | TR Dublaj",Örümcek-Adam: Yepyeni Bir Gün (2026)
-https://gfve4dog1.mxcontent.net/v2/l7640ldzbqd3ok9.mp4?s=2siukq40zja7F6YsNci0nw&e=1797508317&_t=1797490585
-#EXTINF:-1 tvg-id="" tvg-name="Hayalet Asker (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9dVOCuzVIUkRYf3jFSEujbA9Z1I.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hayalet Asker (2026)
-https://n1sxu2vld.mxcontent.net/v2/033v7v07fk96el.mp4?s=YX64arvjT31alZmQM4gIgg&e=1797508322&_t=1797489173
-#EXTINF:-1 tvg-id="" tvg-name="Sınırsız (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/pZaaOG9H5qJT8PpgRzbkAQQJo1h.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sınırsız (2026)
-https://gfve4dog1.mxcontent.net/v2/8l4ewn7qu6me81m.mp4?s=lVCWSPWV6rciG6otu3je4w&e=1797508370&_t=1797490434
-#EXTINF:-1 tvg-id="" tvg-name="Odyssey (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/edC4JzDHJUoQddhbHlBNSU3RHPR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Odyssey (2026)
-https://81bfqpx79.mxcontent.net/v2/q11vo4q4a3m09z.mp4?s=kcDzYaLvcqdRzlGf6BMG-Q&e=1797508317&_t=1797494025
-#EXTINF:-1 tvg-id="" tvg-name="Şampiyon Keçi: Tüm Zamanların En İyisi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/nFzNpaniq5qQxWio18oJZQXeaZb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şampiyon Keçi: Tüm Zamanların En İyisi (2026)
-https://a-delivery34.mxcontent.net/v2/7krgqp98srn6z9.mp4?s=Oy5mDt7PPqVlCULT-BYqkA&e=1797508425&_t=1797492994
-#EXTINF:-1 tvg-id="" tvg-name="Unutulmuş Ada (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/uYYe3C57nsqw3bA84tSR58g4EFx.jpg" group-title="Filmler | Arşiv | TR Dublaj",Unutulmuş Ada (2026)
-https://q2dgt5pce.mxcontent.net/v2/dkkelkqlaz8mvd.mp4?s=H4C6vNPfKqxXsKogtVXetg&e=1797508385&_t=1797492997
-#EXTINF:-1 tvg-id="" tvg-name="Kalbin Kırılacak (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iGpMm603GUKH2SiXB2S5m4sZ17t.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kalbin Kırılacak (2026)
-https://gfve4dog1.mxcontent.net/v2/z1pn4rkkidolx6.mp4?s=F3l9a899XJmJYfIwEM0-zw&e=1797508388&_t=1797494561
-#EXTINF:-1 tvg-id="" tvg-name="Clayface (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/1Xkpx33q2wZ9DEfdJbz1l1id00A.jpg" group-title="Filmler | Arşiv | TR Dublaj",Clayface (2026)
-https://usx2f826m.mxcontent.net/v2/owwp3rjlhvxl9k.mp4?s=8ppIR1pGXm2MhNR3BgkkmA&e=1797508317&_t=1797490596
-#EXTINF:-1 tvg-id="" tvg-name="Godzilla Minus Zero (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/itc9L5YQ8bECwMDRvgVcaZ6SbiK.jpg" group-title="Filmler | Arşiv | TR Dublaj",Godzilla Minus Zero (2026)
-https://592lvpizh.mxcontent.net/v2/wllkd33wb9xpq7.mp4?s=qxrYncEveLWlRcwMHV3vcw&e=1797508325&_t=1797496256
-#EXTINF:-1 tvg-id="" tvg-name="Ruhlar Bölgesi: Aramızdalar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ruhlar Bölgesi: Aramızdalar (2026)
-https://usx2f826m.mxcontent.net/v2/03v7eqljuk7nrmg.mp4?s=3jMLcgAFfpez6820PRf_uA&e=1797508370&_t=1797495346
-#EXTINF:-1 tvg-id="" tvg-name="Ebenezer: Bir Noel Şarkısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/vUEIcdHPXJ0JTkKqaxpoHKmx4mI.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ebenezer: Bir Noel Şarkısı (2026)
-https://gfve4dog1.mxcontent.net/v2/r66w760rfl7kl6.mp4?s=bre8MDX2fI5ZEnxG-7iHfQ&e=1797508331&_t=1797488342
-#EXTINF:-1 tvg-id="" tvg-name="Gardiyan 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg" group-title="Filmler | Arşiv | TR Dublaj",Gardiyan 2 (2026)
-https://yn7gqv6kvu.mxcontent.net/v2/9wwv6l7vi3q1q3.mp4?s=-PIE1JU5ms8yRwan0_yl4Q&e=1797508408&_t=1797492969
-#EXTINF:-1 tvg-id="" tvg-name="Saklambaç 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg" group-title="Filmler | Arşiv | TR Dublaj",Saklambaç 2 (2026)
-https://592lvpizh.mxcontent.net/v2/el6e83ldax171l.mp4?s=SjkxH3Fse-RzlERa6ygTFw&e=1797508440&_t=1797487919
-#EXTINF:-1 tvg-id="" tvg-name="Digger (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tPvspXZzprJhYu6jGXvX1myfmlj.jpg" group-title="Filmler | Arşiv | TR Dublaj",Digger (2026)
-https://81bfqpx79.mxcontent.net/v2/9wnm981dt3zqzng.mp4?s=xTK-FQU344jIC1HXQjnzKQ&e=1797508331&_t=1797494803
-#EXTINF:-1 tvg-id="" tvg-name="Matchbox the Movie (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg" group-title="Filmler | Arşiv | TR Dublaj",Matchbox the Movie (2026)
-https://q2dgt5pce.mxcontent.net/v2/ow7v8dpounxovg.mp4?s=mz0cWKw3L_YlM4Cq_u_UFQ&e=1797508460&_t=1797487881
-#EXTINF:-1 tvg-id="" tvg-name="Savaş Kupası (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg" group-title="Filmler | Arşiv | TR Dublaj",Savaş Kupası (2026)
-https://n1sxu2vld.mxcontent.net/v2/9wwqvmrohz3d4g.mp4?s=JqATluGHPURG5WbDwjS8wQ&e=1797508373&_t=1797488551
-#EXTINF:-1 tvg-id="" tvg-name="Olası Aşklar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg" group-title="Filmler | Arşiv | TR Dublaj",Olası Aşklar (2026)
-https://a-delivery32.mxcontent.net/v2/k00wpvx6c93jgd.mp4?s=h-IvCuYiTTFbrHyO3LXA6A&e=1797508381&_t=1797491690
-#EXTINF:-1 tvg-id="" tvg-name="Fall 2: Ölümcül Tırmanış (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zP0U2J7eyrbRhgmDWa0xcWTqvqR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Fall 2: Ölümcül Tırmanış (2026)
-https://a-delivery42.mxcontent.net/v2/03vk6pdes8rxkp.mp4?s=0u2T783aHgU6qRlzQOc4HA&e=1797508342&_t=1797491229
-#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Yaşam (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/iJliiWkqzr8sFJ7FHyJI5SeZXcr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Aşk ve Yaşam (2026)
-https://a-delivery50.mxcontent.net/v2/1nn68rdph1z9xx.mp4?s=z5xFMRX2ogMeqzKGiZvGfw&e=1797508387&_t=1797495826
-#EXTINF:-1 tvg-id="" tvg-name="Hope (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/bwJE5UPzgiANYmux3t1dccYU0yc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hope (2026)
-https://n1sxu2vld.mxcontent.net/v2/q117j7pebjpndr.mp4?s=G3NWDefFKr9mCpCrJqUnyg&e=1797508325&_t=1797494299
-#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra: Kemik Tapınağı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/bNdARJFYbQZ4Md4wr7EEIRr91Nd.jpg" group-title="Filmler | Arşiv | TR Dublaj",28 Yıl Sonra: Kemik Tapınağı (2026)
-https://nwb9pvzgc3.mxcontent.net/v2/mkn0pkkqs1rzgq.mp4?s=nhS2Qs-Sm-imYMnqnLimMg&e=1797508437&_t=1797491457
-#EXTINF:-1 tvg-id="" tvg-name="The Rip (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg" group-title="Filmler | Arşiv | TR Dublaj",The Rip (2026)
-https://streamtape.com/v/XP4vwA6m3dfDMvW
-#EXTINF:-1 tvg-id="" tvg-name="Hansel & Gretel's Halloween (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hansel & Gretel's Halloween (2026)
-https://o230m5y6z.mxcontent.net/v2/mkdxjnl3uxwwogz.mp4?s=i4mmDIX5fxX37DOFyMVXCQ&e=1797508329&_t=1797487722
-#EXTINF:-1 tvg-id="" tvg-name="Verity: Gerçeğin Diğer Kıyısı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yKLBWj6KXJNgRQtzZ9aCgSxyYEC.jpg" group-title="Filmler | Arşiv | TR Dublaj",Verity: Gerçeğin Diğer Kıyısı (2026)
-https://a-delivery48.mxcontent.net/v2/03v0k8w3hwkk8e.mp4?s=zEb7W7BuaqGdgdUZcuJTyg&e=1797508340&_t=1797493477
-#EXTINF:-1 tvg-id="" tvg-name="Can Dostumun Mükemmel Noel'i (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Can Dostumun Mükemmel Noel'i (2026)
-https://a-delivery30.mxcontent.net/v2/7kkp1kxzc0zx40.mp4?s=bbyOu7ET42ECEB2mPlKaLA&e=1797508357&_t=1797493165
-#EXTINF:-1 tvg-id="" tvg-name="Detective Conan: Fallen Angel of the Highway (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/l2kfiNoRi6ofM5pSjr1rCloOfpx.jpg" group-title="Filmler | Arşiv | TR Dublaj",Detective Conan: Fallen Angel of the Highway (2026)
-https://a-delivery37.mxcontent.net/v2/q1v0j06ntxkkmn.mp4?s=3epJqu3WpBR-zogvIZQZZg&e=1797508436&_t=1797489985
-#EXTINF:-1 tvg-id="" tvg-name="Sapık (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sapık (2026)
-https://w9iuf7sh.mxcontent.net/v2/q11l0l3os4jr6j.mp4?s=JsFRFsuj9uOv8B3DgR3E_w&e=1797508337&_t=1797489584
-#EXTINF:-1 tvg-id="" tvg-name="Sosyal Hesaplaşma (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sosyal Hesaplaşma (2026)
-https://a-delivery44.mxcontent.net/v2/gjn9r8j4bwd8xnn.mp4?s=cyNBdPDTtz732kX-YNwnFA&e=1797508379&_t=1797491513
-#EXTINF:-1 tvg-id="" tvg-name="Doraemon: Yeni Nobita Ve Şeytanların Denizaltı Kalesi (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/wPzyoIvJBOXFnuGWgu09gnlO26K.jpg" group-title="Filmler | Arşiv | TR Dublaj",Doraemon: Yeni Nobita Ve Şeytanların Denizaltı Kalesi (2026)
-https://sdve6xsfox.mxcontent.net/v2/36nwn4nvtmvr4me.mp4?s=T0bT9jfAaoiqXF-4nNJgYQ&e=1797508410&_t=1797495542
-#EXTINF:-1 tvg-id="" tvg-name="Buddy (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/qgypiPLlCo2BEAqB2Nk4E3pAMG9.jpg" group-title="Filmler | Arşiv | TR Dublaj",Buddy (2026)
-https://o230m5y6z.mxcontent.net/v2/4ddoeoxrs1nzzq.mp4?s=0sJ8BQY2fQvk8DZo6hjcqQ&e=1797508386&_t=1797494161
-#EXTINF:-1 tvg-id="" tvg-name="Primetime (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg" group-title="Filmler | Arşiv | TR Dublaj",Primetime (2026)
-https://q2dgt5pce.mxcontent.net/v2/vkngwpp7clpg1n.mp4?s=noOaQT9JIRHRbehzNorKog&e=1797508356&_t=1797493132
-#EXTINF:-1 tvg-id="" tvg-name="A Story of Derry (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg" group-title="Filmler | Arşiv | TR Dublaj",A Story of Derry (2026)
-https://a-delivery44.mxcontent.net/v2/l779p3w0fkmm0r.mp4?s=7iBpPQ7sjtNERi-tCsclKA&e=1797508452&_t=1797496323
-#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/p7rhLltWk0wx6cNB0uPl95wPTUG.jpg" group-title="Filmler | Arşiv | TR Dublaj",Street Fighter (2026)
-https://30xplewoo.mxcontent.net/v2/1nn1nexnfk8pkqq.mp4?s=ZbZrFzkz1-hy6ZcyMs9jYw&e=1797508322&_t=1797493389
-#EXTINF:-1 tvg-id="" tvg-name="Your Mother Your Mother Your Mother (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg" group-title="Filmler | Arşiv | TR Dublaj",Your Mother Your Mother Your Mother (2026)
-https://a-delivery32.mxcontent.net/v2/ow7lvx6vu38d71.mp4?s=5XJfPzemYBeeHvMqb1FuFQ&e=1797508368&_t=1797493554
-#EXTINF:-1 tvg-id="" tvg-name="Amazonda Dehşet (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg" group-title="Filmler | Arşiv | TR Dublaj",Amazonda Dehşet (2026)
-https://sdve6xsfox.mxcontent.net/v2/ow760qgqt10gre.mp4?s=FCVH4J8m_mmi2VfoPXApcA&e=1797508404&_t=1797488926
-#EXTINF:-1 tvg-id="" tvg-name="Kung Fu Soccer (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/jc1SybJxwSqZMATFghslCk011Wp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kung Fu Soccer (2026)
-https://o230m5y6z.mxcontent.net/v2/gjn91nmghxonxq.mp4?s=sinvTvTIy_hcAPbuOUOa6A&e=1797508418&_t=1797488228
-#EXTINF:-1 tvg-id="" tvg-name="Halat (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/jaUEZi2kKNDfgeVQttsIRveH9y0.jpg" group-title="Filmler | Arşiv | TR Dublaj",Halat (2026)
-https://a-delivery42.mxcontent.net/v2/elzepv78fq8rox.mp4?s=c-nwOMswqHKUB25gsGcQsA&e=1797508405&_t=1797491826
-#EXTINF:-1 tvg-id="" tvg-name="Saldırı (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/y2TQRUaG5APH7mtDdxVXQ9QMkcW.jpg" group-title="Filmler | Arşiv | TR Dublaj",Saldırı (2026)
-https://dpqgxlksc6.mxcontent.net/v2/1nvw1mp4skpgd0.mp4?s=XgGtWidnzgNPtF1Ma43_bg&e=1797508444&_t=1797495319
-#EXTINF:-1 tvg-id="" tvg-name="Canavar (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg" group-title="Filmler | Arşiv | TR Dublaj",Canavar (2026)
-https://sdve6xsfox.mxcontent.net/v2/xwwgx46pheqd1m.mp4?s=Ik0I3DbN_Sb0F7YwlWwUZQ&e=1797508441&_t=1797489216
-#EXTINF:-1 tvg-id="" tvg-name="Sex Drive (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5fPMOvgKCDmvJHL3zbeldOiTwDr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sex Drive (2026)
-https://w9iuf7sh.mxcontent.net/v2/vknm46w1a1kqln.mp4?s=w43I6bT2pruqGaX1d1PAzw&e=1797508341&_t=1797489349
-#EXTINF:-1 tvg-id="" tvg-name="Gölge Avı (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/o25Tk1FYQi2BLk0OEAvx2h69QvB.jpg" group-title="Filmler | Arşiv | TR Dublaj",Gölge Avı (2025)
-https://streamtape.com/v/3x1MrZ760RCdY48
-#EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/7boG6uqhMHNuAyYIiLCUgxFzZGJ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ejderhanı Nasıl Eğitirsin (2025)
-https://dpqgxlksc6.mxcontent.net/v2/k01lnr71f33dgnw.mp4?s=enGfzCGMxnrXLVd5cF2VEA&e=1797508352&_t=1797495051
-#EXTINF:-1 tvg-id="" tvg-name="Silahlar (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/xhOBuRRfQFH0IQyLPJeMOCa4hlY.jpg" group-title="Filmler | Arşiv | TR Dublaj",Silahlar (2025)
-https://a-delivery31.mxcontent.net/v2/k0nxlpnecrozl4.mp4?s=xVIoFaW-CgFmCsJEcLY0ig&e=1797508377&_t=1797493776
-#EXTINF:-1 tvg-id="" tvg-name="Çıkış 8 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/lBV7EBuCKPdLxABnHV9qVATi8Tc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çıkış 8 (2025)
-https://a-delivery38.mxcontent.net/v2/q1lxz6k9b7qwrq.mp4?s=DkPjcttSeUHPiMgoGBVrlQ&e=1797508447&_t=1797488954
-#EXTINF:-1 tvg-id="" tvg-name="28 Yıl Sonra (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/9r5MhviULOsrmHb3IUwCt6I2Bf.jpg" group-title="Filmler | Arşiv | TR Dublaj",28 Yıl Sonra (2025)
-https://a-delivery43.mxcontent.net/v2/z1dz9d01tzw67k.mp4?s=GqkxpA2iYS7XXaAYD1csYQ&e=1797508464&_t=1797488048
-#EXTINF:-1 tvg-id="" tvg-name="Pamuk Prenses (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/13iAm4aXBvnXBBSxUjtU2USzL6S.jpg" group-title="Filmler | Arşiv | TR Dublaj",Pamuk Prenses (2025)
-https://h5y4th9xb2.mxcontent.net/v2/q199qmwja0kzm.mp4?s=c6_uHh0gs-0fbkXeC9VnGQ&e=1797508330&_t=1797488749
-#EXTINF:-1 tvg-id="" tvg-name="Flow: Bir Kedinin Yolculuğu (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/yyJuEsfrksJTZnf5Ah2WU7l8k30.jpg" group-title="Filmler | Arşiv | TR Dublaj",Flow: Bir Kedinin Yolculuğu (2024)
-https://a-delivery32.mxcontent.net/v2/vk7g3mvvbqq89zj.mp4?s=mhNpezZHIT0vzBN3cbIETw&e=1797508426&_t=1797493811
-#EXTINF:-1 tvg-id="" tvg-name="Transformers: Başlangıç (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/5tlRopdbFf8rFjPmDY56WmnkmR3.jpg" group-title="Filmler | Arşiv | TR Dublaj",Transformers: Başlangıç (2024)
-https://ok2cl0c87o.mxcontent.net/v2/l7n83788t0z17q.mp4?s=9TDrc_ifoVyy5c6BR_dbwg&e=1797508416&_t=1797493957
-#EXTINF:-1 tvg-id="" tvg-name="Arıcı: Ölüm Kovanı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/4WKkyMWaI1RdDjF2TSMp7ZMHn31.jpg" group-title="Filmler | Arşiv | TR Dublaj",Arıcı: Ölüm Kovanı (2024)
-https://2dncph4n5u.mxcontent.net/v2/q176l487t3rmje.mp4?s=mWvjGMQPpABrRs1XR9OQTQ&e=1797508413&_t=1797492600
-#EXTINF:-1 tvg-id="" tvg-name="Konsey (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/u5iu2SRjXRpcu6gDkCXS1itguyk.jpg" group-title="Filmler | Arşiv | TR Dublaj",Konsey (2024)
-https://a-delivery47.mxcontent.net/v2/el8qevv3hndmjx.mp4?s=68LQfWhUC1-sj2xsUxPKUw&e=1797508447&_t=1797496688
-#EXTINF:-1 tvg-id="" tvg-name="Alien: Romulus (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Alien: Romulus (2024)
-https://a-delivery36.mxcontent.net/v2/elnxpzw6aznjqq.mp4?s=2nkFt2R1cG1KuFHVYhUxMg&e=1797508378&_t=1797489086
-#EXTINF:-1 tvg-id="" tvg-name="Kung Fu Panda 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/ewHfahsUgKtvYJwmwVuNsKwkc39.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kung Fu Panda 4 (2024)
-https://a-delivery47.mxcontent.net/v2/el6qkg8vbq0vwd9.mp4?s=vdUdWfw9-p_30hKxlFYN0Q&e=1797508449&_t=1797493229
-#EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/t61Yo3P7k0rBO4Oq9whSj0nX5Fc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çılgın Hırsız 4 (2024)
-https://sdve6xsfox.mxcontent.net/v2/xwlov9w9slov3g6.mp4?s=08s2Sh1lgPX9jmRFIHGxag&e=1797508391&_t=1797489336
-#EXTINF:-1 tvg-id="" tvg-name="Dublör (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/mfSDEiuMiZyzr1dCyHxbQVxoQMk.jpg" group-title="Filmler | Arşiv | TR Dublaj",Dublör (2024)
-https://a-delivery34.mxcontent.net/v2/4dvp81jwi7oep.mp4?s=o9pCc4P2N8c8DDtYmsaljg&e=1797508422&_t=1797495835
-#EXTINF:-1 tvg-id="" tvg-name="Rekabet (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/kfMGUZ7JEtLZEqlvIijbUmHRn5V.jpg" group-title="Filmler | Arşiv | TR Dublaj",Rekabet (2024)
-https://a-delivery35.mxcontent.net/v2/pkredngrhxr8dr.mp4?s=nwrdypo55M1-OLjJnIqUyg&e=1797508435&_t=1797493047
-#EXTINF:-1 tvg-id="" tvg-name="Kod Adı: Kırmızı (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/ymEu97tJ8h2sUAhaw8CU3MGTi9v.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kod Adı: Kırmızı (2024)
-https://a-delivery35.mxcontent.net/v2/r6k03dogtv8vmoq.mp4?s=fL-O03XNuy6PjtCHFRh0oA&e=1797508349&_t=1797489640
-#EXTINF:-1 tvg-id="" tvg-name="Wicked (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/qaqQqYRjK3djrOZAeKQBdVFtQqh.jpg" group-title="Filmler | Arşiv | TR Dublaj",Wicked (2024)
-https://a-delivery31.mxcontent.net/v2/7kwor36jbl7k6o.mp4?s=N-zcBWWc1LltC5fYlwcTrQ&e=1797508388&_t=1797490416
-#EXTINF:-1 tvg-id="" tvg-name="İç Savaş (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/6MhvqGiiylncH61BfiX4GwwKDaN.jpg" group-title="Filmler | Arşiv | TR Dublaj",İç Savaş (2024)
-https://a-delivery48.mxcontent.net/v2/8lrdeed3ingez0.mp4?s=HKzSOSyV8NsMCTOy59Emww&e=1797508459&_t=1797495651
-#EXTINF:-1 tvg-id="" tvg-name="Venom: Son Dans (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/zXuJod6c9NyPwHJiT3HxsZDquLZ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Venom: Son Dans (2024)
-https://sdve6xsfox.mxcontent.net/v2/9wqm1e74i9l0n7.mp4?s=VZgu3GKjhEqI0p2zOFDRmA&e=1797508406&_t=1797491452
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Örümcek-Evrenine Geçiş (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/2k49onFB4SnbMWgczIhf1JWl6Tr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Örümcek-Adam: Örümcek-Evrenine Geçiş (2023)
-https://streamtape.com/v/z63Ky6pP4qhYDWL
-#EXTINF:-1 tvg-id="" tvg-name="Mükemmel Günler (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/kl20QZje7hmD5nUVMgXAI67G32Y.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mükemmel Günler (2023)
-https://h5y4th9xb2.mxcontent.net/v2/1n91qnl7fppwd9.mp4?s=1So55t3lr0lAqVV8GUcFYg&e=1797508426&_t=1797493226
-#EXTINF:-1 tvg-id="" tvg-name="Geride Kalanlar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/eUjdYgEo3m3Pq4jbHKUz2bGotWb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Geride Kalanlar (2023)
-https://2dncph4n5u.mxcontent.net/v2/4nw14dvwbq337em.mp4?s=w9wz2s1LPbb_qccJqO40kw&e=1797508383&_t=1797489821
-#EXTINF:-1 tvg-id="" tvg-name="Godzilla Minus One (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/dHiXX2YPkkxQ8XvR49xuX0XoGar.jpg" group-title="Filmler | Arşiv | TR Dublaj",Godzilla Minus One (2023)
-https://592lvpizh.mxcontent.net/v2/dqnz6l0nczpg40.mp4?s=rM_mq0-uv7sCQ0x4dkMqRg&e=1797508365&_t=1797491784
-#EXTINF:-1 tvg-id="" tvg-name="Süper Mario Kardeşler Filmi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/1AlZ25eQsA36dMzVmUuorTjwgAy.jpg" group-title="Filmler | Arşiv | TR Dublaj",Süper Mario Kardeşler Filmi (2023)
-https://2dncph4n5u.mxcontent.net/v2/4d9wg7npcpk4od.mp4?s=RJF8h9pKdGplB-jzhGMWNg&e=1797508358&_t=1797493288
-#EXTINF:-1 tvg-id="" tvg-name="Elemental: Doğanın Güçleri (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/8cv1usgB33fqyRjzbKnTGkCiNvi.jpg" group-title="Filmler | Arşiv | TR Dublaj",Elemental: Doğanın Güçleri (2023)
-https://a-delivery50.mxcontent.net/v2/1n918kd1igvw03.mp4?s=oySlzXihIiPjVretWOc9xA&e=1797508420&_t=1797487433
-#EXTINF:-1 tvg-id="" tvg-name="Bir Düşüşün Anatomisi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/qhnwiOV3nMmbEOuwesr1xyezWOp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bir Düşüşün Anatomisi (2023)
-https://a-delivery32.mxcontent.net/v2/36n1ezp0fg17xm.mp4?s=ui67GNKZ6w5JVRDrBEpejw&e=1797508413&_t=1797489880
-#EXTINF:-1 tvg-id="" tvg-name="Çocuk ve Balıkçıl (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/h5tSkhc8aDnW3g5Yj8wkNAthehc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çocuk ve Balıkçıl (2023)
-https://h5y4th9xb2.mxcontent.net/v2/q17g8l6jbdemgr.mp4?s=Fbse77lYOSwlFEghzKr-Rg&e=1797508419&_t=1797493545
-#EXTINF:-1 tvg-id="" tvg-name="Freddy'nin Pizza Dükkanında Beş Gece (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/z9GinPUm7cxu1Fud4fxDmIhoCpj.jpg" group-title="Filmler | Arşiv | TR Dublaj",Freddy'nin Pizza Dükkanında Beş Gece (2023)
-https://a-delivery46.mxcontent.net/v2/9wogq7j6f1vlo7.mp4?s=OXduOyyEw3bEJIIDQgOgYw&e=1797508455&_t=1797490495
-#EXTINF:-1 tvg-id="" tvg-name="Transformers: Canavarların Yükselişi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/dliDBovX7XM42YnK5bZXLu44Rrr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Transformers: Canavarların Yükselişi (2023)
-https://a-delivery36.mxcontent.net/v2/wlwq491ktw6rmo.mp4?s=DKv2y199KuKy2kNW0tpsfw&e=1797508450&_t=1797494089
-#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 10 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/Am1mIWClibXSNcDudFRV9F9RdBm.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hızlı ve Öfkeli 10 (2023)
-https://streamtape.com/v/r97e2QMzZrFMYR
-#EXTINF:-1 tvg-id="" tvg-name="Çığlık 6 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/l16wpQSFzdmAiMc8kD8SumxqBvL.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çığlık 6 (2023)
-https://a-delivery43.mxcontent.net/v2/q19xg9wvi0l7qk.mp4?s=5bYhNuH347PpaeGMK6S7kQ&e=1797508430&_t=1797494472
-#EXTINF:-1 tvg-id="" tvg-name="Barbie (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/iPtla6hJOerwsgw0zMxyEI6pR3Q.jpg" group-title="Filmler | Arşiv | TR Dublaj",Barbie (2023)
-https://a-delivery30.mxcontent.net/v2/wlnm31djt0qm7pl.mp4?s=RRaT0ZlXFSWqpjY4AJY7ZA&e=1797508342&_t=1797492590
-#EXTINF:-1 tvg-id="" tvg-name="Indiana Jones ve Kader Kadranı (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/uPcFKXTJoPKs9W1jtKYNnCBEesl.jpg" group-title="Filmler | Arşiv | TR Dublaj",Indiana Jones ve Kader Kadranı (2023)
-https://a-delivery48.mxcontent.net/v2/67q9okm4sggjl4.mp4?s=Ep1qicsnczow4a8K0EOqVg&e=1797508406&_t=1797492327
-#EXTINF:-1 tvg-id="" tvg-name="The Marvels (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/laGm5l1tF2xhjbZipoZUc4yyl7d.jpg" group-title="Filmler | Arşiv | TR Dublaj",The Marvels (2023)
-https://a-delivery34.mxcontent.net/v2/nlvgdopncj93qg.mp4?s=7frnVV0gP9NiAXxZo4Cx0A&e=1797508392&_t=1797489461
-#EXTINF:-1 tvg-id="" tvg-name="Çizmeli Kedi: Son Dilek (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/8HrGy5aPcOwqpykEFyDGegT4gsR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çizmeli Kedi: Son Dilek (2022)
-https://a-delivery32.mxcontent.net/v2/dqpwe1r3s7rd4q.mp4?s=-Rhtg5s6zsOA7fq9k2woQQ&e=1797508385&_t=1797494613
-#EXTINF:-1 tvg-id="" tvg-name="Top Gun: Maverick (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Top Gun: Maverick (2022)
-https://a-delivery34.mxcontent.net/v2/7kqgq49ph0wdkr.mp4?s=Cf-RJxTTqBbdSEeF-x9Z5Q&e=1797508340&_t=1797492860
-#EXTINF:-1 tvg-id="" tvg-name="RRR (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/1dGapGFlyGepGfBbpKTfEImdiWN.jpg" group-title="Filmler | Arşiv | TR Dublaj",RRR (2022)
-https://a-delivery49.mxcontent.net/v2/zpw69qv4hm0nq3.mp4?s=wr6TPMBx5btT31JAOadDsw&e=1797508441&_t=1797490986
-#EXTINF:-1 tvg-id="" tvg-name="Her Şey Her Yerde Aynı Anda (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/vt5Fd1wouNEL7HN3TQ0PMls4auE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Her Şey Her Yerde Aynı Anda (2022)
-https://a-delivery37.mxcontent.net/v2/k0146mn6bvvkp8.mp4?s=VGeiDJY0FdehQMulgyE4Kg&e=1797508344&_t=1797493251
-#EXTINF:-1 tvg-id="" tvg-name="Suikast Treni (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/aNk1X15NaqY6Mcw15kkgxD1C53V.jpg" group-title="Filmler | Arşiv | TR Dublaj",Suikast Treni (2022)
-https://dpqgxlksc6.mxcontent.net/v2/zpvkg1g1tlozxw.mp4?s=gdet2Yr_UlpNCXkl_fFXxg&e=1797508395&_t=1797491025
-#EXTINF:-1 tvg-id="" tvg-name="Kirpi Sonic 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/eBvwkphipS0A58usMNpBASPY5sT.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kirpi Sonic 2 (2022)
-https://sdve6xsfox.mxcontent.net/v2/8ljzeexma6ekon.mp4?s=JOG0el6r_yIAiHbrV5R_pQ&e=1797508414&_t=1797496472
-#EXTINF:-1 tvg-id="" tvg-name="Babil (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/aVuMUqlDn8dV404OSNQkoXKbiTe.jpg" group-title="Filmler | Arşiv | TR Dublaj",Babil (2022)
-https://dpqgxlksc6.mxcontent.net/v2/l7n97znzb4p3ww.mp4?s=QmThFPH_1C8nITq34Kmsfw&e=1797508426&_t=1797495072
-#EXTINF:-1 tvg-id="" tvg-name="Kırmızı (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/pYL76LYdVKIxwumg5O23be3uEIv.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kırmızı (2022)
-https://nwb9pvzgc3.mxcontent.net/v2/dk34391msvmvdz.mp4?s=4CqRUDuwfK_o9eRP0sJ1ow&e=1797508441&_t=1797494231
-#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange Çoklu Evren Çılgınlığında (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/3kNtKwps884KDg92N9HapnBi7T8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Doktor Strange Çoklu Evren Çılgınlığında (2022)
-https://sotlpy6yh.mxcontent.net/v2/dkempkg8u7xgzj6.mp4?s=_kkCjYL0FXKPrq8fjgb9MQ&e=1797508334&_t=1797489105
-#EXTINF:-1 tvg-id="" tvg-name="Vahşi Gece (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/7ouQ7JOxzBnvXbRuG1Ae6cGu3cs.jpg" group-title="Filmler | Arşiv | TR Dublaj",Vahşi Gece (2022)
-https://gfve4dog1.mxcontent.net/v2/l791pdmvuomn1n.mp4?s=qZYzY1ge44YWWrSfF_DWpg&e=1797508366&_t=1797496732
-#EXTINF:-1 tvg-id="" tvg-name="Menü (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg" group-title="Filmler | Arşiv | TR Dublaj",Menü (2022)
-https://h5y4th9xb2.mxcontent.net/v2/wl934k1rax48m6.mp4?s=tJRCTX4aSoai5NLq-z_u7A&e=1797508429&_t=1797494796
-#EXTINF:-1 tvg-id="" tvg-name="Bıçaklar Çekildi: Gizemli Bir Serüven (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/5nVRMEnjQ4yDOdDdRZehqqBac9p.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bıçaklar Çekildi: Gizemli Bir Serüven (2022)
-https://a-delivery46.mxcontent.net/v2/zpvm3771ago396n.mp4?s=iPH-9CgZvuaOjbgeFXPa5w&e=1797508450&_t=1797493221
-#EXTINF:-1 tvg-id="" tvg-name="Barbarian (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg" group-title="Filmler | Arşiv | TR Dublaj",Barbarian (2022)
-https://a-delivery43.mxcontent.net/v2/4dpxk4q9fqrnldp.mp4?s=qrqi4OJabPvxgIoV9ArobA&e=1797508424&_t=1797488873
-#EXTINF:-1 tvg-id="" tvg-name="Uncharted (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/KQHC5rCzFkvqhu9bYiSJYFcz3j.jpg" group-title="Filmler | Arşiv | TR Dublaj",Uncharted (2022)
-https://30xplewoo.mxcontent.net/v2/r69m3x8kbj7j7p.mp4?s=H6YzDdXi7UEsU4rftjRoGw&e=1797508445&_t=1797493989
-#EXTINF:-1 tvg-id="" tvg-name="X (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/vWjXZ1o864XjEMolycNRDfxiTMz.jpg" group-title="Filmler | Arşiv | TR Dublaj",X (2022)
-https://a-delivery42.mxcontent.net/v2/n0klqk1ganlnng.mp4?s=FGdVo37Q3cYNx0nbsKYtKg&e=1797508336&_t=1797493847
-#EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Hâkimiyet (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/x6tTeF2cSwinSXBLqRwy7Byiqy1.jpg" group-title="Filmler | Arşiv | TR Dublaj",Jurassic World: Hâkimiyet (2022)
-https://a-delivery48.mxcontent.net/v2/nlnr1mw1aedogl.mp4?s=KVID7TI6ifU9KSMDhEmZfw&e=1797508412&_t=1797492035
-#EXTINF:-1 tvg-id="" tvg-name="365 Gün: Bugün (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/kkVbZoe9mpEgT7LSKjpG9n78v0V.jpg" group-title="Filmler | Arşiv | TR Dublaj",365 Gün: Bugün (2022)
-https://a-delivery44.mxcontent.net/v2/l6kmo0n7h47o0e.mp4?s=DP-BhW-wSO18O5q5q1VCvg&e=1797508392&_t=1797490429
-#EXTINF:-1 tvg-id="" tvg-name="Önemsiz Biri (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/vTPu8T8f1XSFdXFFkJ2lsQYzCRQ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Önemsiz Biri (2021)
-https://a-delivery37.mxcontent.net/v2/4nxm9zomsnjv1m.mp4?s=gXJt_Z5nMsvv0orFPlFI7g&e=1797508408&_t=1797488881
-#EXTINF:-1 tvg-id="" tvg-name="Raya ve Son Ejderha (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/k3ISNO0IWe1Hv8l77pojyIGOw95.jpg" group-title="Filmler | Arşiv | TR Dublaj",Raya ve Son Ejderha (2021)
-https://dpqgxlksc6.mxcontent.net/v2/vk9zmmqrbpze9z.mp4?s=GqJCNvjDqgCiHgmQyNMlfA&e=1797508457&_t=1797492201
-#EXTINF:-1 tvg-id="" tvg-name="Enkanto: Sihirli Dünya (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/8IqZyN9urUNlT4OeUkQULc2Hv95.jpg" group-title="Filmler | Arşiv | TR Dublaj",Enkanto: Sihirli Dünya (2021)
-https://sdve6xsfox.mxcontent.net/v2/vkqww38ltz9lp9.mp4?s=Gz12MMXEVmH0dfN8U190pg&e=1797508406&_t=1797487943
-#EXTINF:-1 tvg-id="" tvg-name="Gerçek Kahraman (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/4zLpPo5aj7kBTP5nU0vj1juzz4u.jpg" group-title="Filmler | Arşiv | TR Dublaj",Gerçek Kahraman (2021)
-https://a-delivery31.mxcontent.net/v2/7k3klpoxhv8g76.mp4?s=iQ7A4odPexjHKmufZWtpGQ&e=1797508376&_t=1797492673
-#EXTINF:-1 tvg-id="" tvg-name="Ölmek İçin Zaman Yok (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/rI3Qe9hGsPLqs3QlXTlEvz4GWrw.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ölmek İçin Zaman Yok (2021)
-https://a-delivery36.mxcontent.net/v2/owpmg8m4br3p3z.mp4?s=fDoXfjV1ogGZ7wDXk_KUGQ&e=1797508395&_t=1797492464
-#EXTINF:-1 tvg-id="" tvg-name="Black Widow (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/iMEOdAaAm0ITMfH7nubY6ZQJC76.jpg" group-title="Filmler | Arşiv | TR Dublaj",Black Widow (2021)
-https://1y04jx1s6.mxcontent.net/v2/84m3pwjru6pl94q.mp4?s=OhwL73eI2fFLQq6jRmP4vQ&e=1797508358&_t=1797492664
-#EXTINF:-1 tvg-id="" tvg-name="Don't Look Up (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/j42pUYxgO0zg414d3PG3ug6OcJG.jpg" group-title="Filmler | Arşiv | TR Dublaj",Don't Look Up (2021)
-https://nwb9pvzgc3.mxcontent.net/v2/k0lxp931fdw04x.mp4?s=l8NYyUjuuWzN6a7GUgQaOQ&e=1797508442&_t=1797493046
-#EXTINF:-1 tvg-id="" tvg-name="Eternals (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg" group-title="Filmler | Arşiv | TR Dublaj",Eternals (2021)
-https://a-delivery46.mxcontent.net/v2/7rop6ok3hqm1d.mp4?s=zm_LG6fe8Zh9jHgeEyghqQ&e=1797508384&_t=1797496113
-#EXTINF:-1 tvg-id="" tvg-name="Venom: Zehirli Öfke 2 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500/ia0Q1KKvSWwYbywWcm49uXIZCZ3.jpg" group-title="Filmler | Arşiv | TR Dublaj",Venom: Zehirli Öfke 2 (2021)
-https://a-delivery34.mxcontent.net/v2/qlznpgmjcvgn69.mp4?s=YukLhKP9CA-BIf2YAzIO8A&e=1797508450&_t=1797495096
-#EXTINF:-1 tvg-id="" tvg-name="Soul (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/nEnPHSZlr0zOqW1LVyFrkvbyhpr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Soul (2020)
-https://sdve6xsfox.mxcontent.net/v2/7kjpw996bvmrzk.mp4?s=uC-fmRrca1m5Yp7RKFVc1Q&e=1797508376&_t=1797493407
-#EXTINF:-1 tvg-id="" tvg-name="The Gentlemen (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/z217Zf9SjLZEWRolMzRd7IgpYbu.jpg" group-title="Filmler | Arşiv | TR Dublaj",The Gentlemen (2020)
-https://a-delivery37.mxcontent.net/v2/xomp8gnobllzv18.mp4?s=8LoP-eM70_wUvcxLtqnZNg&e=1797508436&_t=1797492207
-#EXTINF:-1 tvg-id="" tvg-name="Troller Dünya Turu (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/l49xspKiCmXAw2ukDq8wWrit1Wf.jpg" group-title="Filmler | Arşiv | TR Dublaj",Troller Dünya Turu (2020)
-https://a-delivery44.mxcontent.net/v2/z1z3w104al4d17.mp4?s=4lEw-tN8PE6fAMDFIjDu7w&e=1797508461&_t=1797493916
-#EXTINF:-1 tvg-id="" tvg-name="Tenet (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/dj6ji5YuvYK4TqfrI7N3EwoRstA.jpg" group-title="Filmler | Arşiv | TR Dublaj",Tenet (2020)
-https://592lvpizh.mxcontent.net/v2/mdpnoz83arr61m.mp4?s=c4kpudIfeXpIVOAmT25JWg&e=1797508381&_t=1797495684
-#EXTINF:-1 tvg-id="" tvg-name="Av (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/fO37XMWyoiD76DWqrJBXG5wjWtm.jpg" group-title="Filmler | Arşiv | TR Dublaj",Av (2020)
-https://a-delivery47.mxcontent.net/v2/z1ge166rtqv3p.mp4?s=iTFnvjMNZ93b5iZEd-bMSg&e=1797508458&_t=1797496067
-#EXTINF:-1 tvg-id="" tvg-name="Klaus - Sihirli Plan (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/bMTauRqrwvwHFLWI2b2DJ4GLH8Q.jpg" group-title="Filmler | Arşiv | TR Dublaj",Klaus - Sihirli Plan (2019)
-https://a-delivery38.mxcontent.net/v2/4d9mmoelbnm36r.mp4?s=jO0wCf3q4hcG62xEV3LsyQ&e=1797508371&_t=1797496148
-#EXTINF:-1 tvg-id="" tvg-name="Joker (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/3DeEAwO42j4VmRdI4KSSN1VloM.jpg" group-title="Filmler | Arşiv | TR Dublaj",Joker (2019)
-https://a-delivery36.mxcontent.net/v2/dk36vxw1s7mppxn.mp4?s=kY_DUnRz4vGwhmSsiFw5Fg&e=1797508343&_t=1797494584
-#EXTINF:-1 tvg-id="" tvg-name="Asfaltın Kralları (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/7yXOh2PqutxhruHzVuoR35D1r4m.jpg" group-title="Filmler | Arşiv | TR Dublaj",Asfaltın Kralları (2019)
-https://sdve6xsfox.mxcontent.net/v2/xwgrm180bl8qex7.mp4?s=E6ecMNWynmurM0Am59hW3A&e=1797508434&_t=1797491311
-#EXTINF:-1 tvg-id="" tvg-name="1917 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/cTzIxbvk3zcvN2X4PLaEdnRkPvh.jpg" group-title="Filmler | Arşiv | TR Dublaj",1917 (2019)
-https://a-delivery38.mxcontent.net/v2/8lqlxlmjs64doe9.mp4?s=mO6kb4AgcoPMGyv3ceDNvw&e=1797508378&_t=1797492834
-#EXTINF:-1 tvg-id="" tvg-name="Küçük Kadınlar (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/wsbWKfQKUOAzFNpsQTE9BOQJTUl.jpg" group-title="Filmler | Arşiv | TR Dublaj",Küçük Kadınlar (2019)
-https://a-delivery30.mxcontent.net/v2/8ljgwg83uqdpwo.mp4?s=yNyycBMPCNpQEXXaKezClg&e=1797508381&_t=1797495416
-#EXTINF:-1 tvg-id="" tvg-name="Bıçaklar Çekildi (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/tZ6ABcJr1GeGff7fyEsReWXnXN.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bıçaklar Çekildi (2019)
-https://dpqgxlksc6.mxcontent.net/v2/zpedwe04a67z33.mp4?s=LtkuJ3bSl-UMfq9YXl8TsQ&e=1797508370&_t=1797491399
-#EXTINF:-1 tvg-id="" tvg-name="The Irishman (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg" group-title="Filmler | Arşiv | TR Dublaj",The Irishman (2019)
-https://a-delivery37.mxcontent.net/v2/364r4ne7fmvlq9j.mp4?s=0mHvXVlZFCPqM_n7wLZEzA&e=1797508453&_t=1797494047
-#EXTINF:-1 tvg-id="" tvg-name="Bir Zamanlar… Hollywood'da (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/8irilDRdSFs93B5qyaPNbHiytt8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bir Zamanlar… Hollywood'da (2019)
-https://dpqgxlksc6.mxcontent.net/v2/jdj1oj7eurv88r.mp4?s=fKpPKum-fHQLRhkVZigw3A&e=1797508368&_t=1797488135
-#EXTINF:-1 tvg-id="" tvg-name="Ritüel (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/4hUSc9oKcudbYOyt8EVP65LnaQV.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ritüel (2019)
-https://yn7gqv6kvu.mxcontent.net/v2/q1d7z7mmilg0zv.mp4?s=F4jqn3gOhIJGOlNzsPeCiQ&e=1797508395&_t=1797491971
-#EXTINF:-1 tvg-id="" tvg-name="Aladdin (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg" group-title="Filmler | Arşiv | TR Dublaj",Aladdin (2019)
-https://a-delivery46.mxcontent.net/v2/gjglrr6ebww0qzk.mp4?s=O1eyRQCcG0HGRoUECcQMZA&e=1797508446&_t=1797495099
-#EXTINF:-1 tvg-id="" tvg-name="Jumanji: Yeni Seviye (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/uslyV3FkKdQHMxpdnvq1bL4YfYV.jpg" group-title="Filmler | Arşiv | TR Dublaj",Jumanji: Yeni Seviye (2019)
-https://a-delivery46.mxcontent.net/v2/xw9dn6z9clde0xo.mp4?s=t1ITiW9WX56_dI3FxhcirA&e=1797508400&_t=1797492276
-#EXTINF:-1 tvg-id="" tvg-name="Godzilla II: Canavarlar Kralı (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/nw6ESoFfYLLZjudNc3uR6OrJSZ0.jpg" group-title="Filmler | Arşiv | TR Dublaj",Godzilla II: Canavarlar Kralı (2019)
-https://a-delivery30.mxcontent.net/v2/vk9nk8w7f8olo7.mp4?s=RTis6v-uc7bpskINrJ_O4g&e=1797508397&_t=1797487252
-#EXTINF:-1 tvg-id="" tvg-name="Korku Hikayeleri (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/hVQ0m50v4RZ4nQsvrmyNRiCi7CI.jpg" group-title="Filmler | Arşiv | TR Dublaj",Korku Hikayeleri (2019)
-https://a-delivery47.mxcontent.net/v2/gnvxn4nmcw4730x.mp4?s=sB8ouULtv04-StQ1yR7W1w&e=1797508453&_t=1797488435
-#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Skywalker'ın Yükselişi (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/e1YcZy8HMEn4fNGf18losEWblCl.jpg" group-title="Filmler | Arşiv | TR Dublaj",Star Wars: Skywalker'ın Yükselişi (2019)
-https://a-delivery38.mxcontent.net/v2/l7qoljlpaqq67l4.mp4?s=BHyyDRO2wnIMARDTyiFaJg&e=1797508427&_t=1797492512
-#EXTINF:-1 tvg-id="" tvg-name="X-Men: Dark Phoenix (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/5Ew3c5MTo3Tb903Cps0k1qAcbUD.jpg" group-title="Filmler | Arşiv | TR Dublaj",X-Men: Dark Phoenix (2019)
-https://a-delivery36.mxcontent.net/v2/wln701pxaz0lrz.mp4?s=3YsFyQgPFxuTi0ksybMSRw&e=1797508458&_t=1797495904
-#EXTINF:-1 tvg-id="" tvg-name="Yeşil Rehber (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/vEzS2VOhdpBIANoEYBHRvcaeBXD.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yeşil Rehber (2018)
-https://a-delivery31.mxcontent.net/v2/xwo8klp1s1jz8w.mp4?s=C_DdMtYH5h__lj9BYmkFXw&e=1797508383&_t=1797496104
-#EXTINF:-1 tvg-id="" tvg-name="Başlat: Ready Player One (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/mzJTcyCXXVTaF6lgkfXMXQUaWZh.jpg" group-title="Filmler | Arşiv | TR Dublaj",Başlat: Ready Player One (2018)
-https://yn7gqv6kvu.mxcontent.net/v2/know1l7jc3m99pl.mp4?s=PYKO_sVoo-b8MoKtoz2GCA&e=1797508381&_t=1797492154
-#EXTINF:-1 tvg-id="" tvg-name="Deadpool 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/oTUIcMwOgAeA0Z7PIMKeNqutqmQ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Deadpool 2 (2018)
-https://a-delivery36.mxcontent.net/v2/vkpv0vzpcl9ozq.mp4?s=-PtdZP7k0asq_zY2-JRjQQ&e=1797508376&_t=1797487623
-#EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible - Yansımalar (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/xFYK4V2albAweOZ1LFBREJ5vslB.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mission: Impossible - Yansımalar (2018)
-https://h5y4th9xb2.mxcontent.net/v2/4dmr6jjvslx80g.mp4?s=f-CEl8sXANy3IvXEMTMF_A&e=1797508410&_t=1797496570
-#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/9Hxx811Z56FtBX2HW7FTQZzFxl2.jpg" group-title="Filmler | Arşiv | TR Dublaj",İnanılmaz Aile 2 (2018)
-https://a-delivery30.mxcontent.net/v2/1vkmw784soe1x7.mp4?s=EakGx0nH0BFHmwg3UhrJwg&e=1797508438&_t=1797489257
-#EXTINF:-1 tvg-id="" tvg-name="Black Panther (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/i86opH1OBRjBvNmjbGhHjbJ0ybU.jpg" group-title="Filmler | Arşiv | TR Dublaj",Black Panther (2018)
-https://a-delivery31.mxcontent.net/v2/nlx6wrqzfl1emrj.mp4?s=4Ut9rulN2l2YbAU9GSy3Yg&e=1797508347&_t=1797491451
-#EXTINF:-1 tvg-id="" tvg-name="Ayin (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/tMIKsS1nbaJSVRfVqt4JN9A3eEI.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ayin (2018)
-https://a-delivery34.mxcontent.net/v2/pjmd4rpeu34qvj.mp4?s=fZa8MXOLOIe70ETCzrdTWw&e=1797508412&_t=1797493229
-#EXTINF:-1 tvg-id="" tvg-name="Jurassic World: Yıkılmış Krallık (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/jyzpYINa5p2YTZ1M8aE5T3IUexR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Jurassic World: Yıkılmış Krallık (2018)
-https://nwb9pvzgc3.mxcontent.net/v2/r60edm0lhwe37.mp4?s=jPzaFsGBcnzfjwbac6vHSA&e=1797508455&_t=1797489004
-#EXTINF:-1 tvg-id="" tvg-name="Yok Oluş (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/pHPN5FEsSlfUxH4mX0ILtiEPOVE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yok Oluş (2018)
-https://92xseh0ry.mxcontent.net/v2/67dqn3gxfz7wxv.mp4?s=VgonO2e9ne5gPEc7srF9BA&e=1797508433&_t=1797493283
-#EXTINF:-1 tvg-id="" tvg-name="Meg: Derinlerdeki Dehşet (2018)" tvg-logo="https://image.tmdb.org/t/p/w500/u9htyz3ua5ELz0dsBMt4PWcSDAp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Meg: Derinlerdeki Dehşet (2018)
-https://a-delivery32.mxcontent.net/v2/pj9891kvudl8or.mp4?s=FExEIuL6CYwfOdp4H4Eu8w&e=1797508454&_t=1797488354
-#EXTINF:-1 tvg-id="" tvg-name="Coco (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/f9Ro5x36UTDdHFrhnHeXqlhBVRF.jpg" group-title="Filmler | Arşiv | TR Dublaj",Coco (2017)
-https://a-delivery47.mxcontent.net/v2/z1xpqod3i8zlm0.mp4?s=DlZ8-YhKWlG-pjfbSUE7GA&e=1797508346&_t=1797496587
-#EXTINF:-1 tvg-id="" tvg-name="Beni Adınla Çağır (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/udBxshZ2Zue9fZQXqfuuNCox1FP.jpg" group-title="Filmler | Arşiv | TR Dublaj",Beni Adınla Çağır (2017)
-https://nwb9pvzgc3.mxcontent.net/v2/gjg14xqramppmk.mp4?s=XCIheOgA_yu0HmUdDN_kGQ&e=1797508398&_t=1797487705
-#EXTINF:-1 tvg-id="" tvg-name="Görünmeyen Misafir (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/pppmnzEYHLKsvAxToHOR0J69xnp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Görünmeyen Misafir (2017)
-https://a-delivery32.mxcontent.net/v2/4rwgidol.mp4?s=frOrsoH4XEWZ9c7befSNqQ&e=1797508428&_t=1797493314
-#EXTINF:-1 tvg-id="" tvg-name="Deha (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/3ycOzpclrnYkFgKutcNsuFZYm4I.jpg" group-title="Filmler | Arşiv | TR Dublaj",Deha (2017)
-https://2dncph4n5u.mxcontent.net/v2/jdjm9qwwc6gnnl.mp4?s=oe7vWWVGw5LhTLEjF7GSqg&e=1797508422&_t=1797492353
-#EXTINF:-1 tvg-id="" tvg-name="Muhteşem Showman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/g6OqSghMeHSETHG9lphKaPCsQEs.jpg" group-title="Filmler | Arşiv | TR Dublaj",Muhteşem Showman (2017)
-https://ok2cl0c87o.mxcontent.net/v2/67r6k8qzbg3n1w.mp4?s=cpuHCghDbdHtvJxrVlqF1g&e=1797508455&_t=1797487814
-#EXTINF:-1 tvg-id="" tvg-name="Logan: Wolverine (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/3U06IOlGpzIX1b6RsqXqqjv9EpU.jpg" group-title="Filmler | Arşiv | TR Dublaj",Logan: Wolverine (2017)
-https://a-delivery36.mxcontent.net/v2/4dp84o9mtq3mkwe.mp4?s=M5VM8nob3bpJ5RPmdNqxtw&e=1797508369&_t=1797495908
-#EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/gDQXXrL6aBqIQ38GivPVWgjZXv7.jpg" group-title="Filmler | Arşiv | TR Dublaj",Galaksinin Koruyucuları 2 (2017)
-https://a-delivery36.mxcontent.net/v2/4dvrq4q0aqq3j7w.mp4?s=TXJLct4KfkDu2n5md9mxIQ&e=1797508360&_t=1797492120
-#EXTINF:-1 tvg-id="" tvg-name="Tam Gaz (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/8JQrW26Ft0jbGlKrpcGTR1mfT3f.jpg" group-title="Filmler | Arşiv | TR Dublaj",Tam Gaz (2017)
-https://a-delivery32.mxcontent.net/v2/xoxzloqqhkq7nq.mp4?s=ssH7edTOqb2CTYfu5EXSkQ&e=1797508414&_t=1797491083
-#EXTINF:-1 tvg-id="" tvg-name="Parçalanmış (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/27oonhoCgaf0qKWIkNF3EkqsWON.jpg" group-title="Filmler | Arşiv | TR Dublaj",Parçalanmış (2017)
-https://a-delivery35.mxcontent.net/v2/mk93xd6qb9zodx.mp4?s=5FPkcXrLA32UtPm-ctVlpA&e=1797508427&_t=1797487556
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek-Adam: Eve Dönüş (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/7KQ8dSUHk1yDpiBfOQ4hqMLAqrX.jpg" group-title="Filmler | Arşiv | TR Dublaj",Örümcek-Adam: Eve Dönüş (2017)
-https://streamtape.com/e/1baGkpOA1Yceo4g
-#EXTINF:-1 tvg-id="" tvg-name="Maymunlar Cehennemi: Savaş (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/CX5H9KDaukasw8We246N0c40yi.jpg" group-title="Filmler | Arşiv | TR Dublaj",Maymunlar Cehennemi: Savaş (2017)
-https://a-delivery38.mxcontent.net/v2/owx37mlrhl6xqnv.mp4?s=-h2pJO5CgzJL2JtPdE_7g&e=1797508452&_t=1797490778
-#EXTINF:-1 tvg-id="" tvg-name="Suyun Sesi (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/o0cnudVI3BL9UUbk4zHMYyaIs8V.jpg" group-title="Filmler | Arşiv | TR Dublaj",Suyun Sesi (2017)
-https://a-delivery44.mxcontent.net/v2/4dp8nv94bl8q8e.mp4?s=N_aWyIoqD67HcMCk0Q1D2Q&e=1797508449&_t=1797493319
-#EXTINF:-1 tvg-id="" tvg-name="Wonder Woman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/cMZBmwjxAaLiE3mgNxv76Ryev9O.jpg" group-title="Filmler | Arşiv | TR Dublaj",Wonder Woman (2017)
-https://a-delivery50.mxcontent.net/v2/ql0m870zsw778z.mp4?s=iN2z5fPwx-JQ_utYA5R3lQ&e=1797508435&_t=1797487484
-#EXTINF:-1 tvg-id="" tvg-name="Güzel ve Çirkin (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/xoYqn1dS0DgxDsRqQ3Aqms72yGL.jpg" group-title="Filmler | Arşiv | TR Dublaj",Güzel ve Çirkin (2017)
-https://a-delivery31.mxcontent.net/v2/vklxmdd7sx43jz.mp4?s=6Q45EZZZXdkd5Pv7dgjJYw&e=1797508399&_t=1797491621
-#EXTINF:-1 tvg-id="" tvg-name="Jumanji: Vahşi Orman (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/hDmrv2Ac65QNHxFu8ZcePwlDgc0.jpg" group-title="Filmler | Arşiv | TR Dublaj",Jumanji: Vahşi Orman (2017)
-https://o230m5y6z.mxcontent.net/v2/z1gempe6h1l39v.mp4?s=p4j5N-NpECnG65CnC3CY9Q&e=1797508403&_t=1797490725
-#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Son Jedi (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/xen8Co12JmW5Qi5gkjjtUhP5gw8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Star Wars: Son Jedi (2017)
-https://a-delivery46.mxcontent.net/v2/xwjz94l7bwro7w.mp4?s=Au3iMiNfEJcHYjWqpZSw9w&e=1797508353&_t=1797492283
-#EXTINF:-1 tvg-id="" tvg-name="Yaratık: Covenant (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/nhSaEaAbh8JEZjmocpnTSSZL7or.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yaratık: Covenant (2017)
-https://a-delivery35.mxcontent.net/v2/gjg14e1oaq8gwv.mp4?s=Lmu2bAgNsIT5_t2S7Ztcng&e=1797508423&_t=1797491695
-#EXTINF:-1 tvg-id="" tvg-name="Yeni Nesil Ajan: Xander Cage'in Dönüşü (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/pma8DToD47ZabVgdM3YT4r3BnZp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yeni Nesil Ajan: Xander Cage'in Dönüşü (2017)
-https://h5y4th9xb2.mxcontent.net/v2/67rowxxnilezkg1.mp4?s=zQI3vueNcRfda5KsgxoVPA&e=1797508450&_t=1797495888
-#EXTINF:-1 tvg-id="" tvg-name="Justice League: Adalet Birliği (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/k1EapjttxBZ69m2FydocO10OGfb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Justice League: Adalet Birliği (2017)
-https://a-delivery46.mxcontent.net/v2/vnje1xjwhqqn414.mp4?s=PzPnpo1FaMF2tpjSNG5j-A&e=1797508406&_t=1797487072
-#EXTINF:-1 tvg-id="" tvg-name="Sesin Şekli (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/ndlHzeb0WwdorqDzikjuQg9Lxw1.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sesin Şekli (2016)
-https://a-delivery48.mxcontent.net/v2/8l401m09u6p6epz.mp4?s=p1ok06Grox2T_cUtpNatjQ&e=1797508398&_t=1797490153
-#EXTINF:-1 tvg-id="" tvg-name="Savaş Vadisi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/2Sy0anrKQ13GKgX78EXnGGpYUtz.jpg" group-title="Filmler | Arşiv | TR Dublaj",Savaş Vadisi (2016)
-https://a-delivery33.mxcontent.net/v2/wlw6zvk0sm8pxj.mp4?s=qs4_-DHp_1LCqWKluvmPug&e=1797508415&_t=1797493640
-#EXTINF:-1 tvg-id="" tvg-name="Hizmetçi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/90UG9Nt9EsvxA2eTdiIEIYJYl8z.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hizmetçi (2016)
-https://2dncph4n5u.mxcontent.net/v2/03v9zr3vsll7q0.mp4?s=7MFPZa-NqUTzqGuNiLv0dw&e=1797508365&_t=1797489826
-#EXTINF:-1 tvg-id="" tvg-name="Gizli Sayılar (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/mcBOzZXgdsEd4ADWFvBQq3TzIYK.jpg" group-title="Filmler | Arşiv | TR Dublaj",Gizli Sayılar (2016)
-https://yn7gqv6kvu.mxcontent.net/v2/k0l3qzd0i8n87j.mp4?s=MW0FpqHQ_hsFEY0C6mIfnw&e=1797508465&_t=1797487187
-#EXTINF:-1 tvg-id="" tvg-name="Zombi Ekspresi (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/uDSm2WqdaNPEMrkRM4tOacg4a9G.jpg" group-title="Filmler | Arşiv | TR Dublaj",Zombi Ekspresi (2016)
-https://81bfqpx79.mxcontent.net/v2/4drj7n17hq3erwm.mp4?s=miDEDPTJcAd7uat1oKuGVg&e=1797508378&_t=1797494788
-#EXTINF:-1 tvg-id="" tvg-name="Geliş (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/gZbIAIOwkjapfhBGOzPMCdjdih3.jpg" group-title="Filmler | Arşiv | TR Dublaj",Geliş (2016)
-https://streamtape.com/e/3JKwZGvOZWUd16J
-#EXTINF:-1 tvg-id="" tvg-name="Doktor Strange (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/nifqM5VkblSttwwqGXoDXmXwrHA.jpg" group-title="Filmler | Arşiv | TR Dublaj",Doktor Strange (2016)
-https://a-delivery50.mxcontent.net/v2/pj6w0d89b8xdw6.mp4?s=NnpcR7ozxhFbk24ku0R4jA&e=1797508366&_t=1797489839
-#EXTINF:-1 tvg-id="" tvg-name="Nerede Bulunurlar? (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/v8tiQIgNItsuJuZdw44kqWGl3GT.jpg" group-title="Filmler | Arşiv | TR Dublaj",Nerede Bulunurlar? (2016)
-https://a-delivery37.mxcontent.net/v2/nlnkq37wuedo8p.mp4?s=n0hHbeT1EJ___ktoT3uKvQ&e=1797508419&_t=1797487786
-#EXTINF:-1 tvg-id="" tvg-name="Cadı (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/2ejJscMrehkhqpjdCw07lA6Vr02.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cadı (2016)
-https://a-delivery46.mxcontent.net/v2/7kjq1p4lf1g7nm.mp4?s=qev_J7UJzatB0sjmLtg5uQ&e=1797508421&_t=1797490180
-#EXTINF:-1 tvg-id="" tvg-name="Batman v Superman: Adaletin Şafağı (2016)" tvg-logo="https://image.tmdb.org/t/p/w500/hePGzjKsUfusCrqN2dKbnZVH3Q2.jpg" group-title="Filmler | Arşiv | TR Dublaj",Batman v Superman: Adaletin Şafağı (2016)
-https://a-delivery30.mxcontent.net/v2/67rgw98zi4ggx4.mp4?s=X5SWZgGQuZPwXCfNkKDt5A&e=1797508376&_t=1797488460
-#EXTINF:-1 tvg-id="" tvg-name="Ters Yüz (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/1EPfG2nVMhF5CDcAK0IeSsnBsVw.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ters Yüz (2015)
-https://a-delivery30.mxcontent.net/v2/1n9qwnxoc0171e.mp4?s=nY1MgQvFCf0WkPvMe8OXXw&e=1797508348&_t=1797492695
-#EXTINF:-1 tvg-id="" tvg-name="The Hateful Eight (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/7eIfWfqoptIV3R4OMW5JeEeEGzV.jpg" group-title="Filmler | Arşiv | TR Dublaj",The Hateful Eight (2015)
-https://yn7gqv6kvu.mxcontent.net/v2/j9gnw4o0h93jjn.mp4?s=NI6qvyG6sfzzLPdkZos5Ow&e=1797508408&_t=1797492034
-#EXTINF:-1 tvg-id="" tvg-name="Marslı (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/dET1KGozUz3FW7ZO60ybCV8MsTh.jpg" group-title="Filmler | Arşiv | TR Dublaj",Marslı (2015)
-https://a-delivery43.mxcontent.net/v2/wlnmx07qtg1dle.mp4?s=Rha1GX9EXQzIjnhwe0Xpsg&e=1797508363&_t=1797496416
-#EXTINF:-1 tvg-id="" tvg-name="Kingsman: Gizli Servis (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/rpLm9lHd96ygcqxR6DicmnI5AvF.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kingsman: Gizli Servis (2015)
-https://a-delivery33.mxcontent.net/v2/363pk1x4bl966j.mp4?s=mAfSraVY22TWM76I5EpITA&e=1797508412&_t=1797490965
-#EXTINF:-1 tvg-id="" tvg-name="Diriliş (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/vpNOjiOZ9dSmj8COISLCQhWENnL.jpg" group-title="Filmler | Arşiv | TR Dublaj",Diriliş (2015)
-https://a-delivery35.mxcontent.net/v2/03969mdgfkom1vp.mp4?s=McRW--8IWF_VjwKcVciiIA&e=1797508397&_t=1797487843
-#EXTINF:-1 tvg-id="" tvg-name="Sicario (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sicario (2015)
-https://sdve6xsfox.mxcontent.net/v2/o7reqd36aorj1j.mp4?s=otwXAzvWcHitFwggUwb7XQ&e=1797508401&_t=1797495437
-#EXTINF:-1 tvg-id="" tvg-name="Star Wars: Güç Uyanıyor (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/omceYLcr6oDmZ7eNOpj9YIY5WZ1.jpg" group-title="Filmler | Arşiv | TR Dublaj",Star Wars: Güç Uyanıyor (2015)
-https://sdve6xsfox.mxcontent.net/v2/owz3j134hmmepo.mp4?s=zAzIPyuk6AkdavXbyOBovw&e=1797508402&_t=1797489231
-#EXTINF:-1 tvg-id="" tvg-name="Hızlı ve Öfkeli 7 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/fvxAFADmcbYSMJ6GYqkHqcELczd.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hızlı ve Öfkeli 7 (2015)
-https://a-delivery47.mxcontent.net/v2/8l7m1elmfoe6x3.mp4?s=v2i9AlAGwcnWK8yrZ1hx5g&e=1797508452&_t=1797489236
-#EXTINF:-1 tvg-id="" tvg-name="Ant-Man (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/vURbKrz7fD7vVWm3CtkKafxezqh.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ant-Man (2015)
-https://a-delivery44.mxcontent.net/v2/z1jzxorqtmkwde.mp4?s=Nt4xSs9AU5qBM7BU2OSs4Q&e=1797508371&_t=1797488613
-#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Alaycı Kuş Bölüm 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/9OdipcYw8GQ3vBpWW1nRkdMXumk.jpg" group-title="Filmler | Arşiv | TR Dublaj",Açlık Oyunları: Alaycı Kuş Bölüm 2 (2015)
-https://592lvpizh.mxcontent.net/v2/l7exx1lpuqd9wrm.mp4?s=ONXOe2VqIXrO3Jm63181IA&e=1797508362&_t=1797491412
-#EXTINF:-1 tvg-id="" tvg-name="Sindirella (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/ijDT8hWUpeF8FWfqNySnOYbGUmx.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sindirella (2015)
-https://yn7gqv6kvu.mxcontent.net/v2/offnx6m.mp4?s=Nd9C8C8HkKAgN6c6DFf2gA&e=1797508410&_t=1797496782
-#EXTINF:-1 tvg-id="" tvg-name="Jurassic World (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/bkXjL03yWPmiuFqxWEp4zSYVZBY.jpg" group-title="Filmler | Arşiv | TR Dublaj",Jurassic World (2015)
-https://a-delivery33.mxcontent.net/v2/pkg6wkn3ukompg.mp4?s=KZ9609ZuzapubVvDbws1ZQ&e=1797508420&_t=1797487921
-#EXTINF:-1 tvg-id="" tvg-name="Spectre (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg" group-title="Filmler | Arşiv | TR Dublaj",Spectre (2015)
-https://o230m5y6z.mxcontent.net/v2/k0m697xks314op9.mp4?s=liL1X1giMe0ma18Z33iG_g&e=1797508434&_t=1797490363
-#EXTINF:-1 tvg-id="" tvg-name="Ayı Teddy 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/2WK30CWMcRI8rO0qIfbuQA3TTSS.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ayı Teddy 2 (2015)
-https://dpqgxlksc6.mxcontent.net/v2/3njnvxq4bmz80vx.mp4?s=qW5iCavU2gxpT7fQJYxIzw&e=1797508461&_t=1797496734
-#EXTINF:-1 tvg-id="" tvg-name="Grinin Elli Tonu (2015)" tvg-logo="https://image.tmdb.org/t/p/w500/4bwczoC6xzbSw7WCW7HgzN0D8Mt.jpg" group-title="Filmler | Arşiv | TR Dublaj",Grinin Elli Tonu (2015)
-https://2dncph4n5u.mxcontent.net/v2/q19lkkd3aeogwq.mp4?s=qD-Yr5OXo5sYktRNxHyUdQ&e=1797508379&_t=1797490831
-#EXTINF:-1 tvg-id="" tvg-name="Yıldızlararası (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/xbiycuc84TrieEWwkkuH2hoEa9S.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yıldızlararası (2014)
-https://592lvpizh.mxcontent.net/v2/pj4p4r1qc0wr7k.mp4?s=O4e538EuVgxixu7kWdbS-g&e=1797508321&_t=1797495924
-#EXTINF:-1 tvg-id="" tvg-name="Enigma (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg" group-title="Filmler | Arşiv | TR Dublaj",Enigma (2014)
-https://streamtape.com/e/7BLkXovvRzuA6vw
-#EXTINF:-1 tvg-id="" tvg-name="Galaksinin Koruyucuları (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/g9NAhhkM3nSstFRVHWgnnDdavv5.jpg" group-title="Filmler | Arşiv | TR Dublaj",Galaksinin Koruyucuları (2014)
-https://h5y4th9xb2.mxcontent.net/v2/k0e37z1gt31o8vr.mp4?s=U_fWYGtQquFKHMLEmdwZKQ&e=1797508402&_t=1797488954
-#EXTINF:-1 tvg-id="" tvg-name="Ejderhanı Nasıl Eğitirsin 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/xU92bgrpkTPuQ9A4C4vYSLVnOzj.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ejderhanı Nasıl Eğitirsin 2 (2014)
-https://a-delivery34.mxcontent.net/v2/pkxx1eegtqd3rr.mp4?s=1wq0r7Se5bZOEIWZZ-0R0w&e=1797508390&_t=1797495658
-#EXTINF:-1 tvg-id="" tvg-name="Kaptan Amerika: Kış Askeri (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/dgqEHkpBLa1JhN1QtdIyrqFmDWE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kaptan Amerika: Kış Askeri (2014)
-https://a-delivery33.mxcontent.net/v2/9wx3616kteevon.mp4?s=nknL8qJ69qg0tVLPNuaV3A&e=1797508394&_t=1797495936
-#EXTINF:-1 tvg-id="" tvg-name="Lego Filmi (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/hKTQx7jgblQsEhVGrvzJNxPBeTL.jpg" group-title="Filmler | Arşiv | TR Dublaj",Lego Filmi (2014)
-https://yn7gqv6kvu.mxcontent.net/v2/dkdn0le3tpgm8q.mp4?s=MWV7PDbsabxrTvMaxJUssA&e=1797508439&_t=1797496157
-#EXTINF:-1 tvg-id="" tvg-name="Birdman veya (Cahilliğin Umulmayan Erdemi) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/ueSmUbyr36raTlRKCLCT5WmvvwG.jpg" group-title="Filmler | Arşiv | TR Dublaj",Birdman veya (Cahilliğin Umulmayan Erdemi) (2014)
-https://a-delivery43.mxcontent.net/v2/j9lrkxxouvzzdq.mp4?s=rY709N8PqdYAZNOms5MSXw&e=1797508465&_t=1797488374
-#EXTINF:-1 tvg-id="" tvg-name="Maymunlar Cehennemi: Şafak Vakti (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/rAdGkcRlunJkvxlInazxr62iSpn.jpg" group-title="Filmler | Arşiv | TR Dublaj",Maymunlar Cehennemi: Şafak Vakti (2014)
-https://a-delivery35.mxcontent.net/v2/9wk6zdxpue44zl.mp4?s=QZ_ptCNgZE0F21a9Oq4hGA&e=1797508429&_t=1797487003
-#EXTINF:-1 tvg-id="" tvg-name="Adalet (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/3PFAwjZEys8QYbENNMWjCIhWsF9.jpg" group-title="Filmler | Arşiv | TR Dublaj",Adalet (2014)
-https://a-delivery50.mxcontent.net/v2/36n68030fmr477.mp4?s=kNDwfnSVIBRSp91kZupk5A&e=1797508380&_t=1797490166
-#EXTINF:-1 tvg-id="" tvg-name="Labirent: Ölümcül Kaçış (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/guxVSOrqCkETy5fsLZGnedWSOr2.jpg" group-title="Filmler | Arşiv | TR Dublaj",Labirent: Ölümcül Kaçış (2014)
-https://yn7gqv6kvu.mxcontent.net/v2/iw4qa8237.mp4?s=IAWhjmTL8eB0JxQjuUnxxw&e=1797508344&_t=1797490342
-#EXTINF:-1 tvg-id="" tvg-name="Malefiz (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/7uyP5XIKFoESDx13736ioQ8ROWe.jpg" group-title="Filmler | Arşiv | TR Dublaj",Malefiz (2014)
-https://a-delivery42.mxcontent.net/v2/67le1zr3ujo3ll.mp4?s=J4CFP1U8qvAujrRg4Qb2Xg&e=1797508443&_t=1797496610
-#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Alaycı Kuş Bölüm 1 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/7aTwGE1JyUIuXIoxVJYf5pVzX2A.jpg" group-title="Filmler | Arşiv | TR Dublaj",Açlık Oyunları: Alaycı Kuş Bölüm 1 (2014)
-https://1y04jx1s6.mxcontent.net/v2/q1p443mwt86jo1.mp4?s=j3opVO-uUbYqrKGknBo0cg&e=1797508337&_t=1797487700
-#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Örümcek-Adam 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/82bZ816lXLqAVPp0wsvE5S2SuGu.jpg" group-title="Filmler | Arşiv | TR Dublaj",İnanılmaz Örümcek-Adam 2 (2014)
-https://a-delivery31.mxcontent.net/v2/7kj887k1a03rdr.mp4?s=pdwkJfcYUGchLyoWzqnUkg&e=1797508372&_t=1797488892
-#EXTINF:-1 tvg-id="" tvg-name="Madagaskar Penguenleri (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/uEXW4qIspz8KQ9LBBpRhBYKumgm.jpg" group-title="Filmler | Arşiv | TR Dublaj",Madagaskar Penguenleri (2014)
-https://nwb9pvzgc3.mxcontent.net/v2/dkeeq1v3c9gvkr.mp4?s=u2AtGFanSowkRIqhZmB2WA&e=1797508436&_t=1797491654
-#EXTINF:-1 tvg-id="" tvg-name="Müzede Bir Gece: Lahitteki Sır (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/7y1qzrTpVh72oEA1CHOrpe5J8is.jpg" group-title="Filmler | Arşiv | TR Dublaj",Müzede Bir Gece: Lahitteki Sır (2014)
-https://2dncph4n5u.mxcontent.net/v2/owz66pzra9oojm.mp4?s=PZCRe77BWuZ5OaIBTUKS4w&e=1797508433&_t=1797488989
-#EXTINF:-1 tvg-id="" tvg-name="Tutsak (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/eAFaMmceNmX4OZbmmzWQY4n9yIw.jpg" group-title="Filmler | Arşiv | TR Dublaj",Tutsak (2013)
-https://sotlpy6yh.mxcontent.net/v2/x887lr6xs9.mp4?s=XZPjQpvZg-dD4oa0OTbTkQ&e=1797508384&_t=1797492440
-#EXTINF:-1 tvg-id="" tvg-name="12 Yıllık Esaret (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/nDULvi2x4IO82lFlXMpnJxU27pS.jpg" group-title="Filmler | Arşiv | TR Dublaj",12 Yıllık Esaret (2013)
-https://a-delivery48.mxcontent.net/v2/vkznxn01ix3gml.mp4?s=5oGqGYvzMBRU31O6l6eloQ&e=1797508462&_t=1797487383
-#EXTINF:-1 tvg-id="" tvg-name="Açlık Oyunları: Ateşi Yakalamak (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/5BJDcOEX4WgSTWlxBb4K2t4lf41.jpg" group-title="Filmler | Arşiv | TR Dublaj",Açlık Oyunları: Ateşi Yakalamak (2013)
-https://streamtape.com/v/2q7DKY2kdRhjYZ
-#EXTINF:-1 tvg-id="" tvg-name="Sihirbazlar Çetesi (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/oNbhs8OQQ5I9aoYD4eBusazBKSc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sihirbazlar Çetesi (2013)
-https://a-delivery31.mxcontent.net/v2/z1jn08xmtjl464.mp4?s=nUQYjWAy-sOTkZc9Yl-5Ew&e=1797508441&_t=1797492102
-#EXTINF:-1 tvg-id="" tvg-name="Walter Mitty'nin Gizli Yaşamı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/5UQEe4wQvvQwGQ8hIQW2JWlHztK.jpg" group-title="Filmler | Arşiv | TR Dublaj",Walter Mitty'nin Gizli Yaşamı (2013)
-https://streamtape.com/e/yGm6l8eX2eC1YwB
-#EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wbHL4gTuRdalVy6dJaY9SZ9O5ne.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çılgın Hırsız 2 (2013)
-https://a-delivery36.mxcontent.net/v2/dk3x0okwt9zk4k.mp4?s=zp-Egw378WpzcJmMi1xohQ&e=1797508421&_t=1797492686
-#EXTINF:-1 tvg-id="" tvg-name="Pasifik Savaşı (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/hr0iQoEGLNt87TtES4dIPfJR5Hd.jpg" group-title="Filmler | Arşiv | TR Dublaj",Pasifik Savaşı (2013)
-https://a-delivery42.mxcontent.net/v2/l791dj4nulgp7p.mp4?s=sYAdLNapP050pewj6eV9OA&e=1797508430&_t=1797488507
-#EXTINF:-1 tvg-id="" tvg-name="Dünya Savaşı Z (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/zfrtFsgX9xkgQuQBoBu92wP89VB.jpg" group-title="Filmler | Arşiv | TR Dublaj",Dünya Savaşı Z (2013)
-https://o230m5y6z.mxcontent.net/v2/pkgjpwzzud4wr7.mp4?s=hykCmySOkDjkhmnVbaKbsg&e=1797508350&_t=1797494687
-#EXTINF:-1 tvg-id="" tvg-name="Thor: Karanlık Dünya (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/wAyzsAo1v94uJ4kDUE8ucOT5FUk.jpg" group-title="Filmler | Arşiv | TR Dublaj",Thor: Karanlık Dünya (2013)
-https://a-delivery36.mxcontent.net/v2/8lj6wnlzu4vjnk.mp4?s=hu3YjVIjHmlEg4mwjS9PoQ&e=1797508386&_t=1797488451
-#EXTINF:-1 tvg-id="" tvg-name="Zincirsiz (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/wjN6Cg2Ow7eP1HotskuDyVQQiKb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Zincirsiz (2012)
-https://gfve4dog1.mxcontent.net/v2/gj0jm83ru7nedl.mp4?s=yZEDl6rfVQwr67qWII8ygw&e=1797508368&_t=1797487902
-#EXTINF:-1 tvg-id="" tvg-name="Efsane Beşli (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/r0myWdEv3LJjOQoBPoeth7E3ZD5.jpg" group-title="Filmler | Arşiv | TR Dublaj",Efsane Beşli (2012)
-https://h5y4th9xb2.mxcontent.net/v2/o711xneqfpnj3o.mp4?s=Jor-kv63nK77ecJMWP75EQ&e=1797508440&_t=1797491683
-#EXTINF:-1 tvg-id="" tvg-name="Oyunbozan Ralph (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/jIHDW73xe2dSkekkdFSLvqp7mYD.jpg" group-title="Filmler | Arşiv | TR Dublaj",Oyunbozan Ralph (2012)
-https://yn7gqv6kvu.mxcontent.net/v2/el01xjprinznv7.mp4?s=JQTMGzhgMX3G1Cm89ryhtw&e=1797508421&_t=1797494982
-#EXTINF:-1 tvg-id="" tvg-name="Skyfall (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/821e8TvvueE72hqO4JCy4HJdmHv.jpg" group-title="Filmler | Arşiv | TR Dublaj",Skyfall (2012)
-https://yn7gqv6kvu.mxcontent.net/v2/q1dlj31ps9w4x8.mp4?s=P_MDmJjZDIzHlazP8tbOUw&e=1797508396&_t=1797495261
-#EXTINF:-1 tvg-id="" tvg-name="Cesur (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/3atixgdhtMtELyyaIOUlm4k2gMM.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cesur (2012)
-https://ok2cl0c87o.mxcontent.net/v2/67978vm7a0q9md.mp4?s=ys72kJRytveEwddUUzQnRQ&e=1797508435&_t=1797488292
-#EXTINF:-1 tvg-id="" tvg-name="Loraks (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/tePFnZFw5JvjwjQjaKkqDPNMLPU.jpg" group-title="Filmler | Arşiv | TR Dublaj",Loraks (2012)
-https://sdve6xsfox.mxcontent.net/v2/rwmk6em4uv4dgnd.mp4?s=o2wvQ-DKQ1cBjjaBiUunYw&e=1797508432&_t=1797488161
-#EXTINF:-1 tvg-id="" tvg-name="Buz Devri 4: Kıtalar Ayrılıyor (2012)" tvg-logo="https://image.tmdb.org/t/p/w500/l2O2H18Ku2InlquBRQhOnUU0Nax.jpg" group-title="Filmler | Arşiv | TR Dublaj",Buz Devri 4: Kıtalar Ayrılıyor (2012)
-https://a-delivery43.mxcontent.net/v2/dkdq7319u84g4g.mp4?s=IKeIB-ewSw-PUUw4FBNrpw&e=1797508436&_t=1797488674
-#EXTINF:-1 tvg-id="" tvg-name="Can Dostum (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/tiyHlhIS4Tm6HK8XdwRZX4cc4tS.jpg" group-title="Filmler | Arşiv | TR Dublaj",Can Dostum (2011)
-https://a-delivery33.mxcontent.net/v2/1v0473q9ukk70d0.mp4?s=_5tdqVj9FBpHqg0-qIax9w&e=1797508393&_t=1797487171
-#EXTINF:-1 tvg-id="" tvg-name="Sürücü (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/2bLsLJTlzcBVt8oUZ4krtXOvNue.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sürücü (2011)
-https://a-delivery50.mxcontent.net/v2/039pdxpnuk9dd6q.mp4?s=2y38bQ4Lf9BpL1VHbp_QPQ&e=1797508418&_t=1797492808
-#EXTINF:-1 tvg-id="" tvg-name="Yaşam Şifresi (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/bRrB2Sg1Bo3afE6TCTQQTFoToRQ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yaşam Şifresi (2011)
-https://a-delivery35.mxcontent.net/v2/q1vd1zmnuxg33pv.mp4?s=LlJbVOHi7H_TmUIwei_zvA&e=1797508377&_t=1797494493
-#EXTINF:-1 tvg-id="" tvg-name="Çelik Yumruklar (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/zicjRCEM7xqFgPLqO0fU7IgaAp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çelik Yumruklar (2011)
-https://a-delivery35.mxcontent.net/v2/l79vl63lcq1zdgx.mp4?s=BWbcDNzNj1750QyAhXeJUw&e=1797508444&_t=1797488757
-#EXTINF:-1 tvg-id="" tvg-name="Mission: Impossible - Ghost Protocol (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/maAPMNIvXKabYo9ytxtjLRH5yN7.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mission: Impossible - Ghost Protocol (2011)
-https://a-delivery46.mxcontent.net/v2/gjkrkxxdhwwm181.mp4?s=WXg69SL0Y--RUc8KhjVmeQ&e=1797508462&_t=1797487570
-#EXTINF:-1 tvg-id="" tvg-name="İlk Yenilmez: Kaptan Amerika (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/jN9CTWJjL1j1F0OokhnyiRGYFu4.jpg" group-title="Filmler | Arşiv | TR Dublaj",İlk Yenilmez: Kaptan Amerika (2011)
-https://a-delivery37.mxcontent.net/v2/9wp1lnvmf06prx.mp4?s=OcnZXBaNaJ2hhB-R9d0y3g&e=1797508387&_t=1797493690
-#EXTINF:-1 tvg-id="" tvg-name="Zamana Karşı (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/o7GxBv3bJRGJFmCK0WYGfWikZPw.jpg" group-title="Filmler | Arşiv | TR Dublaj",Zamana Karşı (2011)
-https://usx2f826m.mxcontent.net/v2/0vn1n9qebd3zv.mp4?s=aLgsgvd9QS1M6nWW15GtTw&e=1797508461&_t=1797496838
-#EXTINF:-1 tvg-id="" tvg-name="Hediye Operasyonu (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/iVoqBJRaWEoMNoyD2LiQlj5dzRE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hediye Operasyonu (2011)
-https://ok2cl0c87o.mxcontent.net/v2/dkr06pkwa34x64.mp4?s=WneRBejDz0u_RgZTyvmZpg&e=1797508422&_t=1797488246
-#EXTINF:-1 tvg-id="" tvg-name="Thor (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/gwxKoaCOEso9Rk2bAxZTZmpup4S.jpg" group-title="Filmler | Arşiv | TR Dublaj",Thor (2011)
-https://ok2cl0c87o.mxcontent.net/v2/xwonozl0czxgdn.mp4?s=_ACgrcIBpWSYVbbbbYTguw&e=1797508361&_t=1797495336
-#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Gizemli Denizlerde (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/9CqNYF0kEXulBFwKExSeojrPcxV.jpg" group-title="Filmler | Arşiv | TR Dublaj",Karayip Korsanları: Gizemli Denizlerde (2011)
-https://sdve6xsfox.mxcontent.net/v2/owxgxnzliqdzep.mp4?s=TSn2JiIH8aO_Bvgo_yNtHw&e=1797508407&_t=1797487441
-#EXTINF:-1 tvg-id="" tvg-name="Arabalar 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/kvvQErZ8uBGXGKKsxQmAcuUIp8y.jpg" group-title="Filmler | Arşiv | TR Dublaj",Arabalar 2 (2011)
-https://a-delivery48.mxcontent.net/v2/k0mvvgm9h36qe3.mp4?s=196HH6uBYW3qRNgE048yOg&e=1797508398&_t=1797489122
-#EXTINF:-1 tvg-id="" tvg-name="Zindan Adası (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/epp8lnSQEWe9cYQACEhBDZTY18L.jpg" group-title="Filmler | Arşiv | TR Dublaj",Zindan Adası (2010)
-https://q2dgt5pce.mxcontent.net/v2/z1j4jqq7ckx8kz.mp4?s=e7X2cJIlKtJX1jB4nfKsog&e=1797508360&_t=1797495771
-#EXTINF:-1 tvg-id="" tvg-name="Harry Potter ve Ölüm Yadigârları: Bölüm 1 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qYIA1d3mktpLsfaIpkLzLr3OH62.jpg" group-title="Filmler | Arşiv | TR Dublaj",Harry Potter ve Ölüm Yadigârları: Bölüm 1 (2010)
-https://a-delivery33.mxcontent.net/v2/k08nj64ot3mqz93.mp4?s=hlQjvI-wa_1zqYiPwSVX3A&e=1797508354&_t=1797491488
-#EXTINF:-1 tvg-id="" tvg-name="Siyah Kuğu (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/nJLkcR8tptrWZefPYRRkfWwKBoa.jpg" group-title="Filmler | Arşiv | TR Dublaj",Siyah Kuğu (2010)
-https://q2dgt5pce.mxcontent.net/v2/l78glz4ebdxd78.mp4?s=3bOdjjmLL1HyUY2_dXfvxA&e=1797508402&_t=1797495461
-#EXTINF:-1 tvg-id="" tvg-name="Sosyal Ağ (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/rgK99zH1HbfbWPHyGJBlumJCeXf.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sosyal Ağ (2010)
-https://streamtape.com/e/eKxBQBb6XWhYbX0
-#EXTINF:-1 tvg-id="" tvg-name="Çılgın Hırsız (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/qB1x5Rnx3HHbecoIkpr98BXV2dB.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çılgın Hırsız (2010)
-https://a-delivery34.mxcontent.net/v2/67p0qm34cqqewz.mp4?s=haN8yCgkoGxfzNhDWedLUg&e=1797508369&_t=1797491913
-#EXTINF:-1 tvg-id="" tvg-name="Megazeka (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/sh4tir8JMaj8bSLc5cYiqKuP3Iq.jpg" group-title="Filmler | Arşiv | TR Dublaj",Megazeka (2010)
-https://h5y4th9xb2.mxcontent.net/v2/67rwgvq8twqg1p.mp4?s=rLmxjeqT1q8JKcaEnFp4zA&e=1797508466&_t=1797493501
-#EXTINF:-1 tvg-id="" tvg-name="Şrek: Sonsuza Dek Mutlu (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/r51o1rUyPvR2bQFy09uItJrlNmd.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şrek: Sonsuza Dek Mutlu (2010)
-https://a-delivery33.mxcontent.net/v2/owxgowjrum7wrj.mp4?s=wxxaebG_c8hC6TK0ggxcWA&e=1797508454&_t=1797491476
-#EXTINF:-1 tvg-id="" tvg-name="Yukarı Bak (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/c9QLSX3qEW8FO7UgT2pyfC1LDzb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yukarı Bak (2009)
-https://a-delivery50.mxcontent.net/v2/pj93rmwxtgj3x8.mp4?s=6E55ZAMvRxFEqAh_SLk0ZQ&e=1797508355&_t=1797488130
-#EXTINF:-1 tvg-id="" tvg-name="Uzay Yolu Gelecek Başlıyor (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/lV5OpzAss1z06YNagOVap1I35mH.jpg" group-title="Filmler | Arşiv | TR Dublaj",Uzay Yolu Gelecek Başlıyor (2009)
-https://a-delivery37.mxcontent.net/v2/l79760l0an8pl3.mp4?s=9g_rOM2FMxcStQ6Up_Cqqw&e=1797508459&_t=1797488180
-#EXTINF:-1 tvg-id="" tvg-name="Buz Devri 3: Dinozorların Şafağı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/4yuACTdTILadeZloQJMAAO1O29s.jpg" group-title="Filmler | Arşiv | TR Dublaj",Buz Devri 3: Dinozorların Şafağı (2009)
-https://a-delivery35.mxcontent.net/v2/7kjr6z0ghz898q.mp4?s=gWW-g47KlYruM_jAUixdsA&e=1797508413&_t=1797490424
-#EXTINF:-1 tvg-id="" tvg-name="Canavarlar Yaratıklara Karşı (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/cvDzqJHBV4oM5WE6Vbdc7SwtB71.jpg" group-title="Filmler | Arşiv | TR Dublaj",Canavarlar Yaratıklara Karşı (2009)
-https://a-delivery32.mxcontent.net/v2/q1v3p90kfwz14r.mp4?s=uTDz7txeo7eIfRBPGeQE8g&e=1797508433&_t=1797489317
-#EXTINF:-1 tvg-id="" tvg-name="2012 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500/7pbUJFMeP2M1OkL1O6krIL1blVp.jpg" group-title="Filmler | Arşiv | TR Dublaj",2012 (2009)
-https://dpqgxlksc6.mxcontent.net/v2/nlmdzrg4iloevjv.mp4?s=ZeG7sCMd_q8L2ei_AmalmA&e=1797508446&_t=1797489887
-#EXTINF:-1 tvg-id="" tvg-name="VOL·İ (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/rVhrlk7GiRRCypNhykRElob9pEW.jpg" group-title="Filmler | Arşiv | TR Dublaj",VOL·İ (2008)
-https://a-delivery48.mxcontent.net/v2/364rx89xtmv367k.mp4?s=Ln_8pxOU-mgp_HsE3dZQLg&e=1797508349&_t=1797493886
-#EXTINF:-1 tvg-id="" tvg-name="Küçük Deniz Kızı Ponyo (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/iNWKvzajBoQmKli4Z9Vsu5Ov42d.jpg" group-title="Filmler | Arşiv | TR Dublaj",Küçük Deniz Kızı Ponyo (2008)
-https://2dncph4n5u.mxcontent.net/v2/pk17pe3zhm8x8w.mp4?s=UG-cNZy2Nsq_L8y7ffj8DA&e=1797508459&_t=1797487277
-#EXTINF:-1 tvg-id="" tvg-name="96 Saat (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/amo3OtwQQl0N3uZ1b5xtLG7nMQj.jpg" group-title="Filmler | Arşiv | TR Dublaj",96 Saat (2008)
-https://2dncph4n5u.mxcontent.net/v2/03zogvpqhkx69gn.mp4?s=bj8fk0v7D0AhZKEUefy48A&e=1797508452&_t=1797488546
-#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Hulk (2008)" tvg-logo="https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg" group-title="Filmler | Arşiv | TR Dublaj",İnanılmaz Hulk (2008)
-https://a-delivery35.mxcontent.net/v2/7rznejmgf8kepr.mp4?s=vazOPG-YdpHSCxf41WdFhw&e=1797508375&_t=1797489383
-#EXTINF:-1 tvg-id="" tvg-name="Ratatuy (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/a7hjVvftDqdgqZidGyoDkpXWjtK.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ratatuy (2007)
-https://a-delivery31.mxcontent.net/v2/dkrk8w8dinjknr.mp4?s=w_bO4AC8zH1-bQhdg-OHKQ&e=1797508365&_t=1797488378
-#EXTINF:-1 tvg-id="" tvg-name="Terabithia Köprüsü (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/k8a3I6CirbPiemdU2LPyOis51XU.jpg" group-title="Filmler | Arşiv | TR Dublaj",Terabithia Köprüsü (2007)
-https://dpqgxlksc6.mxcontent.net/v2/jd9pz983ur1eqv.mp4?s=j-3pIffDfwSprvYpS1dTIA&e=1797508460&_t=1797489383
-#EXTINF:-1 tvg-id="" tvg-name="Çok Fena (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/sq6yex7KcUuNW8Kh4fuMi3us1wR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çok Fena (2007)
-https://h5y4th9xb2.mxcontent.net/v2/z1gqxxmkskk6p7.mp4?s=yiz4K8yMalVDU8wx_YNaYA&e=1797508432&_t=1797487587
-#EXTINF:-1 tvg-id="" tvg-name="Karayip Korsanları: Dünyanın Sonu (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/w5EB5nFC3V6ceCEp1tG9nyCiDqW.jpg" group-title="Filmler | Arşiv | TR Dublaj",Karayip Korsanları: Dünyanın Sonu (2007)
-https://a-delivery35.mxcontent.net/v2/z1gqgkwnc3w6q8.mp4?s=lNMGXbmAxdavBkfYOAHXFA&e=1797508414&_t=1797495682
-#EXTINF:-1 tvg-id="" tvg-name="300 Spartalı (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/i2XE3HrL7s01HwElCkvno86pU0Q.jpg" group-title="Filmler | Arşiv | TR Dublaj",300 Spartalı (2007)
-https://h5y4th9xb2.mxcontent.net/v2/9wqeednlt36lowx.mp4?s=bxr92kRI5IYP-gGql_9Tog&e=1797508438&_t=1797496592
-#EXTINF:-1 tvg-id="" tvg-name="Şrek Üç (2007)" tvg-logo="https://image.tmdb.org/t/p/w500/757zlPtYNARFlEkQ7xGhP8CYzmN.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şrek Üç (2007)
-https://ok2cl0c87o.mxcontent.net/v2/elzxjqjdfmx6ll.mp4?s=JLzQ2_2agaAUwu_sKAQYbA&e=1797508436&_t=1797496316
-#EXTINF:-1 tvg-id="" tvg-name="Prestij (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/wiSuje8hdVuwM0pvhtSFirCHmJF.jpg" group-title="Filmler | Arşiv | TR Dublaj",Prestij (2006)
-https://dpqgxlksc6.mxcontent.net/v2/l787q40qbqd07el.mp4?s=WG55b3_AXwp1my27Yu4wWQ&e=1797508345&_t=1797493904
-#EXTINF:-1 tvg-id="" tvg-name="Umudunu Kaybetme (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/39jT9HTTmWUSzDsPBhztN9k6lum.jpg" group-title="Filmler | Arşiv | TR Dublaj",Umudunu Kaybetme (2006)
-https://a-delivery31.mxcontent.net/v2/67dmpg88ilm0ox6.mp4?s=PYpGLFRekXrif3fNNIQlPA&e=1797508416&_t=1797489301
-#EXTINF:-1 tvg-id="" tvg-name="Casino Royale (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg" group-title="Filmler | Arşiv | TR Dublaj",Casino Royale (2006)
-https://sdve6xsfox.mxcontent.net/v2/9wxzwoxeh90zz9.mp4?s=L2zuDJysO6clOhuV4Jn9Ow&e=1797508381&_t=1797495445
-#EXTINF:-1 tvg-id="" tvg-name="Şeytan Marka Giyer (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/3hOdkmU8Y2C1vO1cyBcBVUmrj04.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şeytan Marka Giyer (2006)
-https://a-delivery34.mxcontent.net/v2/syij0.mp4?s=Hfi5DmYDXikwyGnvWWY2aw&e=1797508363&_t=1797489645
-#EXTINF:-1 tvg-id="" tvg-name="Buz Devri 2: Erime Başlıyor (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/qMA976CKnxCQRHy19MnZawjgfbB.jpg" group-title="Filmler | Arşiv | TR Dublaj",Buz Devri 2: Erime Başlıyor (2006)
-https://a-delivery50.mxcontent.net/v2/jd98m4jmhk6kj4.mp4?s=itc7WEco_B9Vhea9t92qGg&e=1797508429&_t=1797490692
-#EXTINF:-1 tvg-id="" tvg-name="Aşk ve Gurur (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/kQI7KgSdh0UuHEkk2XWx7udA9Wd.jpg" group-title="Filmler | Arşiv | TR Dublaj",Aşk ve Gurur (2005)
-https://a-delivery32.mxcontent.net/v2/zp7m6gplb4v93o.mp4?s=SMz64VfEH0fKT1mpSzuM6w&e=1797508354&_t=1797495952
-#EXTINF:-1 tvg-id="" tvg-name="Brokeback Dağı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/lqaoMO0unKUDaJVqWTmFHvHQZbM.jpg" group-title="Filmler | Arşiv | TR Dublaj",Brokeback Dağı (2005)
-https://a-delivery33.mxcontent.net/v2/03plkdpxcnqnwn.mp4?s=Mml3jgD2dzKjjbui6INGmw&e=1797508447&_t=1797495037
-#EXTINF:-1 tvg-id="" tvg-name="Batman Başlıyor (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/f1pQPzFmBXyFaScnrqeSm8lvCH9.jpg" group-title="Filmler | Arşiv | TR Dublaj",Batman Başlıyor (2005)
-https://a-delivery33.mxcontent.net/v2/03vdn8e0hkldz37.mp4?s=GRSqdAfDQnuwHE4J2nkNqQ&e=1797508363&_t=1797487864
-#EXTINF:-1 tvg-id="" tvg-name="Ölü Gelin (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/qE3dAUInYF2OXvuGbcIkKUaTdlE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ölü Gelin (2005)
-https://a-delivery31.mxcontent.net/v2/pwpuerr.mp4?s=VW_VF47VLMHszeS-j8qljg&e=1797508416&_t=1797495581
-#EXTINF:-1 tvg-id="" tvg-name="Cadı ve Dolap (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/xLw3vdBIwVptsyoIqRfXva9SLxK.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cadı ve Dolap (2005)
-https://sdve6xsfox.mxcontent.net/v2/qlr0ozwra4exo.mp4?s=j3ysC9uQzuP-OOcp78fBJg&e=1797508351&_t=1797494223
-#EXTINF:-1 tvg-id="" tvg-name="Cennet'in Krallığı (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/8eZs5SiPj5KDII4DTorXmBcrzE7.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cennet'in Krallığı (2005)
-https://streamtape.com/v/A6KB34KaByHXymM
-#EXTINF:-1 tvg-id="" tvg-name="Madagaskar (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/2yHiW0RRwoMXkuI2bYIIoxNH93P.jpg" group-title="Filmler | Arşiv | TR Dublaj",Madagaskar (2005)
-https://h5y4th9xb2.mxcontent.net/v2/o7mee8jra9rmqx.mp4?s=WghA7tPcixRGQ1FqApJ4GA&e=1797508408&_t=1797496719
-#EXTINF:-1 tvg-id="" tvg-name="Bay ve Bayan Smith (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/8HSzHtfxAAxdzLx7dYmYyKjHd22.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bay ve Bayan Smith (2005)
-https://a-delivery38.mxcontent.net/v2/xh1sfu.mp4?s=AIgwjbZpRa3BY9T_pN3kcw&e=1797508419&_t=1797493905
-#EXTINF:-1 tvg-id="" tvg-name="Fantastik Dörtlü (2005)" tvg-logo="https://image.tmdb.org/t/p/w500/5zG07ExIrWtZoxWlMOyhBszWAwf.jpg" group-title="Filmler | Arşiv | TR Dublaj",Fantastik Dörtlü (2005)
-https://a-delivery35.mxcontent.net/v2/7m4ra.mp4?s=V2wCecxxEG2xewwvF2eyiA&e=1797508419&_t=1797492582
-#EXTINF:-1 tvg-id="" tvg-name="Yürüyen Şato (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/8rUEO5BjmWEQcGUm5SmO134NBC3.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yürüyen Şato (2004)
-https://a-delivery36.mxcontent.net/v2/l76ne7kzbngr10.mp4?s=D0KscGwkn8ZOKOfjhH7l5g&e=1797508340&_t=1797490765
-#EXTINF:-1 tvg-id="" tvg-name="Sil Baştan (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zZl2T3yj80dwaWBeOWZQoFOJwGe.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sil Baştan (2004)
-https://a-delivery46.mxcontent.net/v2/7rzw7oqqb8kwwj.mp4?s=s9BxVN38CeM18ZQG20ijtA&e=1797508365&_t=1797494325
-#EXTINF:-1 tvg-id="" tvg-name="Not Defteri (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zOQxNgI8aTS5Wcv6qVu2fpVErZo.jpg" group-title="Filmler | Arşiv | TR Dublaj",Not Defteri (2004)
-https://streamtape.com/e/lW1xOL8GdKsmGG
-#EXTINF:-1 tvg-id="" tvg-name="Kill Bill: Vol. 2 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kill Bill: Vol. 2 (2004)
-https://a-delivery42.mxcontent.net/v2/xw94w8qocw9x4n.mp4?s=7C14rNmColPk7ORtNvk7ww&e=1797508456&_t=1797489199
-#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/lYO0iRJIqRcqO7lWS5jYDc8mvLo.jpg" group-title="Filmler | Arşiv | TR Dublaj",İnanılmaz Aile (2004)
-https://a-delivery30.mxcontent.net/v2/0vdg31pxakonkex.mp4?s=j3d9rHrRCU8TgaN6CH1PpQ&e=1797508373&_t=1797494916
-#EXTINF:-1 tvg-id="" tvg-name="İnanılmaz Aile (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/lYO0iRJIqRcqO7lWS5jYDc8mvLo.jpg" group-title="Filmler | Arşiv | TR Dublaj",İnanılmaz Aile (2004)
-https://a-delivery30.mxcontent.net/v2/0vdg31pxakonkex.mp4?s=j3d9rHrRCU8TgaN6CH1PpQ&e=1797508373&_t=1797493720
-#EXTINF:-1 tvg-id="" tvg-name="Testere (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/k5m4Ll14CDozShdArWNArK2dUWa.jpg" group-title="Filmler | Arşiv | TR Dublaj",Testere (2004)
-https://a-delivery33.mxcontent.net/v2/z1zzvvw9c6xnlw.mp4?s=Jm19sX0SPPYxOiTcAQ945A&e=1797508430&_t=1797489668
-#EXTINF:-1 tvg-id="" tvg-name="Şrek 2 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/s1ET30p6cf02yNvFcEYHqxKVwoA.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şrek 2 (2004)
-https://a-delivery42.mxcontent.net/v2/knowqqzphmv07p.mp4?s=m6Fuy1BrC3LpSxNLxqTkuQ&e=1797508400&_t=1797493699
-#EXTINF:-1 tvg-id="" tvg-name="Ben Robot (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/vJtiODarGlSbMAjMPM5dAsWDsYW.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ben Robot (2004)
-https://q2dgt5pce.mxcontent.net/v2/o7od1jgebzw7n4.mp4?s=MuSPbB0l2iSLfJJF0N2d1g&e=1797508413&_t=1797494251
-#EXTINF:-1 tvg-id="" tvg-name="Kutup Ekspresi (2004)" tvg-logo="https://image.tmdb.org/t/p/w500/zc5P0TqXdkBnrUFoLcNt2ZG0ane.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kutup Ekspresi (2004)
-https://w9iuf7sh.mxcontent.net/v2/rj1tu.mp4?s=q_tbQ7pipMm6mkGIp_c4xg&e=1797508346&_t=1797495827
-#EXTINF:-1 tvg-id="" tvg-name="İhtiyar Delikanlı (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/xpa9ybm6tYGna5LseqSXvKpSSJn.jpg" group-title="Filmler | Arşiv | TR Dublaj",İhtiyar Delikanlı (2003)
-https://a-delivery43.mxcontent.net/v2/364rk1jwf7xln4.mp4?s=0ngC5ZhkmrK4Wp4z-F8qFQ&e=1797508387&_t=1797493812
-#EXTINF:-1 tvg-id="" tvg-name="Kill Bill: Vol. 1 (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kill Bill: Vol. 1 (2003)
-https://a-delivery48.mxcontent.net/v2/wlwrn7zes0jr3x.mp4?s=aKWLlJQ1-C1lTg-SdWecsg&e=1797508368&_t=1797491830
-#EXTINF:-1 tvg-id="" tvg-name="Kayıp Balık Nemo (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/vz6BmebarfIsK1ZSzSXonZsuY3c.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kayıp Balık Nemo (2003)
-https://w9iuf7sh.mxcontent.net/v2/03pe0vk8hgpjx4.mp4?s=LZk4qy39T9sQBCVQ8Ukj5Q&e=1797508364&_t=1797487745
-#EXTINF:-1 tvg-id="" tvg-name="Aşk Her Yerde (2003)" tvg-logo="https://image.tmdb.org/t/p/w500/l3oRz0V8cru08ieJOVwqRTk80XP.jpg" group-title="Filmler | Arşiv | TR Dublaj",Aşk Her Yerde (2003)
-https://30xplewoo.mxcontent.net/v2/369e7673u793lg.mp4?s=vldHsOpuRKIl-VKtRukvzA&e=1797508339&_t=1797490869
-#EXTINF:-1 tvg-id="" tvg-name="Geçmişi Olmayan Adam (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/8eFSIS6P1gm1RrKbkDiUKzfOKsa.jpg" group-title="Filmler | Arşiv | TR Dublaj",Geçmişi Olmayan Adam (2002)
-https://a-delivery44.mxcontent.net/v2/3nxwkxj9tk0pp7.mp4?s=zMfzwExUmEfWeNNZufNPtg&e=1797508431&_t=1797489035
-#EXTINF:-1 tvg-id="" tvg-name="Buz Devri (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/aa1EbBjzHHfUry3ymThTuP9BpQp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Buz Devri (2002)
-https://a-delivery43.mxcontent.net/v2/6qppe0ldslle7g3.mp4?s=4oIs3zIwGRxqXlAoLEbU5Q&e=1797508372&_t=1797491089
-#EXTINF:-1 tvg-id="" tvg-name="Örümcek Adam (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/5FyIHcUTLFNSk4D5rfsGRTkSwie.jpg" group-title="Filmler | Arşiv | TR Dublaj",Örümcek Adam (2002)
-https://592lvpizh.mxcontent.net/v2/z1pxjnkxix3qjg.mp4?s=17Wmd3PEvc5eu6kPxfPDbg&e=1797508339&_t=1797494077
-#EXTINF:-1 tvg-id="" tvg-name="28 Gün Sonra (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/3BF0L0fQm3oLC2yWJIPyUBRG2Q5.jpg" group-title="Filmler | Arşiv | TR Dublaj",28 Gün Sonra (2002)
-https://h5y4th9xb2.mxcontent.net/v2/zpeo4036h461n1.mp4?s=uQXN8VYOXE3kEZW2BqK2Gg&e=1797508424&_t=1797491178
-#EXTINF:-1 tvg-id="" tvg-name="Sadakatsiz (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/f1d8Nv40AFeQAwIotvzG3NNlVJW.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sadakatsiz (2002)
-https://a-delivery48.mxcontent.net/v2/ynucdui.mp4?s=in6N7NMpzQ9eNRkvcQHIig&e=1797508393&_t=1797495323
-#EXTINF:-1 tvg-id="" tvg-name="Yeni Nesil Ajan (2002)" tvg-logo="https://image.tmdb.org/t/p/w500/xeEw3eLeSFmJgXZzmF2Efww0q3s.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yeni Nesil Ajan (2002)
-https://2dncph4n5u.mxcontent.net/v2/zp79l6x3igr8znn.mp4?s=AgylzJ_BGG1a7NCZZsJMzA&e=1797508443&_t=1797487409
-#EXTINF:-1 tvg-id="" tvg-name="Ruhların Kaçışı (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/xvOEOMCzfV8qXkd1n1btZ8q4Psd.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ruhların Kaçışı (2001)
-https://sdve6xsfox.mxcontent.net/v2/pk7v7pnocgwv3kn.mp4?s=Fh1E3iMn___t-GSQevKmDQ&e=1797508326&_t=1797490515
-#EXTINF:-1 tvg-id="" tvg-name="Mulholland Çıkmazı (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/dlb343fQkqHDJMD2XxHPYaqmp94.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mulholland Çıkmazı (2001)
-https://a-delivery38.mxcontent.net/v2/7r7lvz70f6vxe9.mp4?s=BEVxbPN7DyGRpbY8XRx5Lw&e=1797508428&_t=1797494135
-#EXTINF:-1 tvg-id="" tvg-name="Şrek (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/cVeJ2kQ9qZmpud57iSKsANyAsNp.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şrek (2001)
-https://ok2cl0c87o.mxcontent.net/v2/8lovgvjktzm7x6.mp4?s=HMvsxf2255SSf-Vznm0g4w&e=1797508346&_t=1797492183
-#EXTINF:-1 tvg-id="" tvg-name="Karanlık Yolculuk (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/j2AtZFsflxiluaNtajMTI0Avm8C.jpg" group-title="Filmler | Arşiv | TR Dublaj",Karanlık Yolculuk (2001)
-https://a-delivery33.mxcontent.net/v2/pj6ow7vesoo99p.mp4?s=U3thFx0Co0mli5xAoe4g6g&e=1797508450&_t=1797487955
-#EXTINF:-1 tvg-id="" tvg-name="Ocean's Eleven (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ocean's Eleven (2001)
-https://yn7gqv6kvu.mxcontent.net/v2/1v36gwrdax040m.mp4?s=NaQquK2WzH7ISrcLIT9k7g&e=1797508397&_t=1797496158
-#EXTINF:-1 tvg-id="" tvg-name="Yapay Zeka (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/kBIL0VALvYV6Veya2mglFJSvji5.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yapay Zeka (2001)
-https://sdve6xsfox.mxcontent.net/v2/r6wp0mmlhv86go9.mp4?s=v_SbfUc65q3zgmJygd5_8A&e=1797508416&_t=1797495327
-#EXTINF:-1 tvg-id="" tvg-name="Mumya Dönüyor (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/uIUIA16GTSFdRvOZDAYK71nr7E9.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mumya Dönüyor (2001)
-https://yn7gqv6kvu.mxcontent.net/v2/848n487qcz8zjv.mp4?s=-BwnPBBzTWB3HBql6DR-g&e=1797508454&_t=1797489640
-#EXTINF:-1 tvg-id="" tvg-name="Akıl Defteri (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/31yNVJl968krAHy3f5nFB6kLl7i.jpg" group-title="Filmler | Arşiv | TR Dublaj",Akıl Defteri (2000)
-https://2dncph4n5u.mxcontent.net/v2/921z4lu.mp4?s=yvgUTblG2U5yYYbeywsWiw&e=1797508385&_t=1797493443
-#EXTINF:-1 tvg-id="" tvg-name="Kapışma (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/26Pdbk6iNjNiHi1KnSoytCKnTSQ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kapışma (2000)
-https://streamtape.com/e/jVPmeYMQ6bCzWWq
-#EXTINF:-1 tvg-id="" tvg-name="Yeni Hayat (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/tFV8sdzithtgqjabGiPPAGz1fNi.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yeni Hayat (2000)
-https://a-delivery49.mxcontent.net/v2/l3c5xp9u.mp4?s=3kZAu8M-VtoLHXocHEyAyA&e=1797508433&_t=1797496217
-#EXTINF:-1 tvg-id="" tvg-name="Amerikan Sapığı (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/fKZq9UdctmeTl5Gic5FeC3o6qSZ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Amerikan Sapığı (2000)
-https://a-delivery49.mxcontent.net/v2/knqw3o6wt0ldld.mp4?s=ChedkSvvZZZ8XAOihcXL_g&e=1797508407&_t=1797489275
-#EXTINF:-1 tvg-id="" tvg-name="Korkunç Bir Film (2000)" tvg-logo="https://image.tmdb.org/t/p/w500/5zfr8OzSddfRPnjTHICRAh4H86B.jpg" group-title="Filmler | Arşiv | TR Dublaj",Korkunç Bir Film (2000)
-https://ok2cl0c87o.mxcontent.net/v2/4njlrlq7uxgomp.mp4?s=0dWQrdPOVTK1k-EGP-7N9A&e=1797508443&_t=1797488971
-#EXTINF:-1 tvg-id="" tvg-name="Yeşil Yol (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/6ZNnKbdDRQm0ftkq3OKiDrwZkIN.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yeşil Yol (1999)
-https://dpqgxlksc6.mxcontent.net/v2/vnj78e04bnr4w.mp4?s=bCD_WW-lwyiOh4P8x1dZKw&e=1797508340&_t=1797488712
-#EXTINF:-1 tvg-id="" tvg-name="Dövüş Kulübü (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/yjMuqAyJUoQZGWsZ0vZuYj5inAR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Dövüş Kulübü (1999)
-https://usx2f826m.mxcontent.net/v2/03jlpj17t8zn4n.mp4?s=rpwQ8yr83UUr60qzWamDtw&e=1797508327&_t=1797492882
-#EXTINF:-1 tvg-id="" tvg-name="Amerikan Güzeli (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/al7lLfyGPtzJivdcK6dl67B2Z6S.jpg" group-title="Filmler | Arşiv | TR Dublaj",Amerikan Güzeli (1999)
-https://yn7gqv6kvu.mxcontent.net/v2/363zz633horrme.mp4?s=S4-FYXfzkCHfD33sTVJGcA&e=1797508438&_t=1797491589
-#EXTINF:-1 tvg-id="" tvg-name="Altıncı His (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/bnbKY0F0LgQlsXMKk1v2IqnUbM8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Altıncı His (1999)
-https://a-delivery38.mxcontent.net/v2/wlpl3jkqtodmn9.mp4?s=n2UOq4sEtuoYlVbDA2QSJg&e=1797508397&_t=1797491747
-#EXTINF:-1 tvg-id="" tvg-name="Mumya (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/7m9WF2avkvPrUpU7S8nUzx9zb8b.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mumya (1999)
-https://q2dgt5pce.mxcontent.net/v2/dkjlk8zla7xr8pq.mp4?s=NfvcJOA0lEVKw32_cPVxNg&e=1797508396&_t=1797490228
-#EXTINF:-1 tvg-id="" tvg-name="Amerikan Pastası (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/pNzarHZjSGo6NgotluiAG3U2nwy.jpg" group-title="Filmler | Arşiv | TR Dublaj",Amerikan Pastası (1999)
-https://a-delivery36.mxcontent.net/v2/jdjd0lx9hv0og7.mp4?s=JQYC15ggMI9ajUmqvDdPbg&e=1797508425&_t=1797493246
-#EXTINF:-1 tvg-id="" tvg-name="Geçmişin Gölgesinde (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/gR1LQ4WEO9eJlA1Niv6JxOcukUY.jpg" group-title="Filmler | Arşiv | TR Dublaj",Geçmişin Gölgesinde (1998)
-https://yn7gqv6kvu.mxcontent.net/v2/rw7xorgvurr3n9.mp4?s=4UKEHKnZXqqhuIEAhQnXGw&e=1797508448&_t=1797491994
-#EXTINF:-1 tvg-id="" tvg-name="Truman Show (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Truman Show (1998)
-https://a-delivery34.mxcontent.net/v2/l79xxqqnsqrpn8n.mp4?s=NlfR_y5CIB_REfDohzYz-w&e=1797508349&_t=1797489684
-#EXTINF:-1 tvg-id="" tvg-name="Mulan (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg" group-title="Filmler | Arşiv | TR Dublaj",Mulan (1998)
-https://h5y4th9xb2.mxcontent.net/v2/elzrq8wxsq1lqdg.mp4?s=INBBUw58N-46cgwT7holOQ&e=1797508404&_t=1797487885
-#EXTINF:-1 tvg-id="" tvg-name="Büyük Lebowski (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/gtrCjDRxFf5YAXJDzQbT1B4yRnF.jpg" group-title="Filmler | Arşiv | TR Dublaj",Büyük Lebowski (1998)
-https://yn7gqv6kvu.mxcontent.net/v2/o761pmxqtlzrdo.mp4?s=_OV2RhzMRNCP-CBB6ftvcA&e=1797508436&_t=1797488618
-#EXTINF:-1 tvg-id="" tvg-name="Bıçağın İki Yüzü (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/jsKoFFD9uaF1zibQPeINP925iXm.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bıçağın İki Yüzü (1998)
-https://a-delivery37.mxcontent.net/v2/nlvgroj0sllm3e9.mp4?s=7Cdo1UTLPv4Gx-sAEZ0s9A&e=1797508438&_t=1797489495
-#EXTINF:-1 tvg-id="" tvg-name="Armageddon (1998)" tvg-logo="https://image.tmdb.org/t/p/w500/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg" group-title="Filmler | Arşiv | TR Dublaj",Armageddon (1998)
-https://a-delivery37.mxcontent.net/v2/knj1xox0c1nnw1.mp4?s=Xw0fN9Cr26K0RGaQwuNbSA&e=1797508457&_t=1797493094
-#EXTINF:-1 tvg-id="" tvg-name="Beşinci Güç (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/Q2sXW0nceeGhJNRfB6X3oVYzG0.jpg" group-title="Filmler | Arşiv | TR Dublaj",Beşinci Güç (1997)
-https://h5y4th9xb2.mxcontent.net/v2/364rkllxfmwre13.mp4?s=XJXGb-5Vl4PcrO-qhQAsBw&e=1797508389&_t=1797491147
-#EXTINF:-1 tvg-id="" tvg-name="Evde Tek Başına 3 (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/gL34FKe3ii7g9cNkNtWQVOT67vb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Evde Tek Başına 3 (1997)
-https://a-delivery38.mxcontent.net/v2/7him95.mp4?s=cSwuvJbpQiDVwzD5A9TVMA&e=1797508410&_t=1797493334
-#EXTINF:-1 tvg-id="" tvg-name="Çığlık (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/smtHlaYfM17BUUpAgDyfOCT4pPY.jpg" group-title="Filmler | Arşiv | TR Dublaj",Çığlık (1996)
-https://a-delivery49.mxcontent.net/v2/67d9l4r1tl8ej00.mp4?s=imtCKDH4m8kZ2TUBMbISlg&e=1797508408&_t=1797492500
-#EXTINF:-1 tvg-id="" tvg-name="Babam Söz Verdi (1996)" tvg-logo="https://image.tmdb.org/t/p/w500/ivPCaeL5uijHFuNlxyQVZmqLh3c.jpg" group-title="Filmler | Arşiv | TR Dublaj",Babam Söz Verdi (1996)
-https://30xplewoo.mxcontent.net/v2/9n9e1lvxb3l9no9.mp4?s=VxCBXDfE21tJYVJaEdoDTw&e=1797508404&_t=1797494427
-#EXTINF:-1 tvg-id="" tvg-name="Olağan Şüpheliler (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/6GZuBIZnBvbt3yi8hfq4RHVIb5P.jpg" group-title="Filmler | Arşiv | TR Dublaj",Olağan Şüpheliler (1995)
-https://a-delivery34.mxcontent.net/v2/84m1w6z8u6mj98q.mp4?s=PxRDj6F7-hc5iqlG4eTw1g&e=1797508418&_t=1797491661
-#EXTINF:-1 tvg-id="" tvg-name="Gün Doğmadan (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/wxHSvwq08RKqSVHk4iBPC0erUg2.jpg" group-title="Filmler | Arşiv | TR Dublaj",Gün Doğmadan (1995)
-https://a-delivery31.mxcontent.net/v2/9ng8jz3gdx.mp4?s=K5DJk76ZXbb30-oa4Ktgzg&e=1797508463&_t=1797495310
-#EXTINF:-1 tvg-id="" tvg-name="Büyük Hesaplaşma (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/avp9LgmtnCiOj9l07SYA7U0yNkG.jpg" group-title="Filmler | Arşiv | TR Dublaj",Büyük Hesaplaşma (1995)
-https://a-delivery44.mxcontent.net/v2/o764o18eh7qgm4.mp4?s=xfIRYNp8w72lM7H8SWpJvA&e=1797508363&_t=1797491097
-#EXTINF:-1 tvg-id="" tvg-name="Cesur Yürek (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/h98Ml18umVRDuS9nLoJoLK7qIm8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cesur Yürek (1995)
-https://2dncph4n5u.mxcontent.net/v2/z1gqlpm3tgoqkno.mp4?s=P7am8eUoJiCkg2CldpdiVA&e=1797508409&_t=1797496208
-#EXTINF:-1 tvg-id="" tvg-name="Kabuktaki Hayalet (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/m8SZ2umV6ySGvCneOlMT3B0hAS0.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kabuktaki Hayalet (1995)
-https://sdve6xsfox.mxcontent.net/v2/knx1r0nzu1gevd.mp4?s=D-9ZlvlykWnzBHLXOnXu7Q&e=1797508463&_t=1797494366
-#EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm 3 (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/74uUII45VCjrar1v0DCcwJ4EFBi.jpg" group-title="Filmler | Arşiv | TR Dublaj",Zor Ölüm 3 (1995)
-https://a-delivery35.mxcontent.net/v2/8l7z61ezh66wndz.mp4?s=CZrrnCW8oRyNUd5qkGyQZw&e=1797508407&_t=1797487260
-#EXTINF:-1 tvg-id="" tvg-name="Altın Göz (1995)" tvg-logo="https://image.tmdb.org/t/p/w500/crbpm5A01XfmtKmjykcfRDu47wL.jpg" group-title="Filmler | Arşiv | TR Dublaj",Altın Göz (1995)
-https://ok2cl0c87o.mxcontent.net/v2/wlwmj0okazdkep.mp4?s=SuCle-3pAfkNMBIYGbvSnw&e=1797508456&_t=1797495858
-#EXTINF:-1 tvg-id="" tvg-name="Ucuz Roman (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/AgY33Wtg4737MhYopJSFyKWhKsO.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ucuz Roman (1994)
-https://h5y4th9xb2.mxcontent.net/v2/4d9ezwk8ckw7oq.mp4?s=GSPZO2IrwTh98Mjh5p7XeQ&e=1797508333&_t=1797488137
-#EXTINF:-1 tvg-id="" tvg-name="Leon: Sevginin Gücü (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/5wc5a1z0POdwMfDVrjbeTEhfygV.jpg" group-title="Filmler | Arşiv | TR Dublaj",Leon: Sevginin Gücü (1994)
-https://a-delivery50.mxcontent.net/v2/owzvgvqdclqvmml.mp4?s=QwfTbT4N13-HFiVncnI-Tg&e=1797508364&_t=1797490819
-#EXTINF:-1 tvg-id="" tvg-name="Aslan Kral (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/fevIusz4PyAwrlU8CmIfATVJf3K.jpg" group-title="Filmler | Arşiv | TR Dublaj",Aslan Kral (1994)
-https://a-delivery38.mxcontent.net/v2/pj910xelhgvpkn.mp4?s=jZwisTZVK52C19xldZjOwQ&e=1797508363&_t=1797489253
-#EXTINF:-1 tvg-id="" tvg-name="Hong Kong Ekspresi (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/fv0KUkKoEr1P6Z0lltVyWwtFg5e.jpg" group-title="Filmler | Arşiv | TR Dublaj",Hong Kong Ekspresi (1994)
-https://81bfqpx79.mxcontent.net/v2/q19l883lielwg3.mp4?s=pkeGxtuaVF-fv3cSFuSj9g&e=1797508428&_t=1797487892
-#EXTINF:-1 tvg-id="" tvg-name="Maske (1994)" tvg-logo="https://image.tmdb.org/t/p/w500/q1iOertvAYxy3HWc2lmYgG69oty.jpg" group-title="Filmler | Arşiv | TR Dublaj",Maske (1994)
-https://dpqgxlksc6.mxcontent.net/v2/369mzxk0aqlq3w.mp4?s=L4CjN7lEhGcAnSQUo6m2kQ&e=1797508434&_t=1797493333
-#EXTINF:-1 tvg-id="" tvg-name="Schindler'ın Listesi (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/2mOH8EqumIaepdP94e0cy4Xnyg7.jpg" group-title="Filmler | Arşiv | TR Dublaj",Schindler'ın Listesi (1993)
-https://a-delivery44.mxcontent.net/v2/0vljqzlwukkrlrq.mp4?s=pdYSMbQak1qKXjwP3b-BUg&e=1797508344&_t=1797487881
-#EXTINF:-1 tvg-id="" tvg-name="Noel Gecesi Kabusu (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/4RTTyUUaYXsADB0loE2dSWYdsMc.jpg" group-title="Filmler | Arşiv | TR Dublaj",Noel Gecesi Kabusu (1993)
-https://yn7gqv6kvu.mxcontent.net/v2/nlplz7ekbmerlx.mp4?s=IoOgXZE20qKJhGHyZpax8A&e=1797508368&_t=1797493361
-#EXTINF:-1 tvg-id="" tvg-name="Bugün Aslında Dündü (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/88NSZjWGBYoEsPpaxnM5SKthhuh.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bugün Aslında Dündü (1993)
-https://nwb9pvzgc3.mxcontent.net/v2/elxlvjd8azrx16.mp4?s=N7YAp93iNTBeS6vY6JtZPg&e=1797508465&_t=1797488768
-#EXTINF:-1 tvg-id="" tvg-name="Rezervuar Köpekleri (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/s20CFCa4rlkL2l3uDJyljkZwB90.jpg" group-title="Filmler | Arşiv | TR Dublaj",Rezervuar Köpekleri (1992)
-https://a-delivery38.mxcontent.net/v2/z1oze60ztgvvoqp.mp4?s=fzRb89PoXX5hoOBN8VeFpg&e=1797508414&_t=1797492311
-#EXTINF:-1 tvg-id="" tvg-name="Alaaddin (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg" group-title="Filmler | Arşiv | TR Dublaj",Alaaddin (1992)
-https://a-delivery31.mxcontent.net/v2/pjpewwwnbgnk967.mp4?s=Gd12rnY92UryC3IUn3VamA&e=1797508410&_t=1797492145
-#EXTINF:-1 tvg-id="" tvg-name="The Muppet Christmas Carol (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg" group-title="Filmler | Arşiv | TR Dublaj",The Muppet Christmas Carol (1992)
-https://ebij8ni1d.mxcontent.net/v2/r6p3o4lnul4gzg.mp4?s=1Oz2bfz_3BeF9p0griZVeA&e=1797508404&_t=1797491541
-#EXTINF:-1 tvg-id="" tvg-name="Temel İçgüdü (1992)" tvg-logo="https://image.tmdb.org/t/p/w500/y55OWp7hi7XoEkXdFBz39HMHM3j.jpg" group-title="Filmler | Arşiv | TR Dublaj",Temel İçgüdü (1992)
-https://nwb9pvzgc3.mxcontent.net/v2/4dvmgndouk39jd.mp4?s=e91Cw8tpKczU4cjUAMcmKA&e=1797508458&_t=1797488054
-#EXTINF:-1 tvg-id="" tvg-name="Terminatör 2: Mahşer Günü (1991)" tvg-logo="https://image.tmdb.org/t/p/w500/2e2oJJKdNrxg8k74ty3fB90xLfl.jpg" group-title="Filmler | Arşiv | TR Dublaj",Terminatör 2: Mahşer Günü (1991)
-https://q2dgt5pce.mxcontent.net/v2/1no76mjmb1o690.mp4?s=JWrMGdoFCsJm94CEceIp8Q&e=1797508342&_t=1797488164
-#EXTINF:-1 tvg-id="" tvg-name="Güzel ve Çirkin (1991)" tvg-logo="https://image.tmdb.org/t/p/w500/erfm2nSEU958S5HljJoopZzsePM.jpg" group-title="Filmler | Arşiv | TR Dublaj",Güzel ve Çirkin (1991)
-https://a-delivery37.mxcontent.net/v2/n0qkq44pupvxzo.mp4?s=mlFClA6SvfBA5cUS3EE-Tw&e=1797508386&_t=1797490344
-#EXTINF:-1 tvg-id="" tvg-name="Sıkı Dostlar (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/oMPDt1rNLYEVRpigNLaiTnibVn8.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sıkı Dostlar (1990)
-https://nwb9pvzgc3.mxcontent.net/v2/7k98z49ocexv1q.mp4?s=ntSwycOGsGhLdEn4jBwqLw&e=1797508351&_t=1797490676
-#EXTINF:-1 tvg-id="" tvg-name="Makas Eller (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/kW3oZGqWJlcnvKRgqCa5eQVAhME.jpg" group-title="Filmler | Arşiv | TR Dublaj",Makas Eller (1990)
-https://a-delivery50.mxcontent.net/v2/owxwlpl6cllgglr.mp4?s=bEqVy25qLL7GDN3ZOG4Pbw&e=1797508406&_t=1797487803
-#EXTINF:-1 tvg-id="" tvg-name="Zor Ölüm 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500/avMKy9MPtGAMo3NU6vLyj4HriD6.jpg" group-title="Filmler | Arşiv | TR Dublaj",Zor Ölüm 2 (1990)
-https://o230m5y6z.mxcontent.net/v2/1vx6wdqxukwn8ne.mp4?s=zdv6YF4D4YaPaxpanAtq7w&e=1797508418&_t=1797490373
-#EXTINF:-1 tvg-id="" tvg-name="Ölü Ozanlar Derneği (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/kz3DcDo6SOH1Yf18fQXQOj62lTu.jpg" group-title="Filmler | Arşiv | TR Dublaj",Ölü Ozanlar Derneği (1989)
-https://a-delivery32.mxcontent.net/v2/pjpn8dzgc47evx.mp4?s=yfYOcYKEO4StXzd5yq7J9g&e=1797508372&_t=1797492662
-#EXTINF:-1 tvg-id="" tvg-name="Indiana Jones: Son Macera (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/grTXFQ12RWr0u4qmAEqFFrWOQpg.jpg" group-title="Filmler | Arşiv | TR Dublaj",Indiana Jones: Son Macera (1989)
-https://h5y4th9xb2.mxcontent.net/v2/r6w9kjrou8k3l.mp4?s=4t3HCZmB9N0DwLFB7hwFPQ&e=1797508448&_t=1797492542
-#EXTINF:-1 tvg-id="" tvg-name="Küçük Cadı Kiki (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/uq8UlhwNAHpAbQANBwPTW8looka.jpg" group-title="Filmler | Arşiv | TR Dublaj",Küçük Cadı Kiki (1989)
-https://h5y4th9xb2.mxcontent.net/v2/zpw38xkptzq6rg.mp4?s=OKYusWYXvrnAcPs7Bhdiew&e=1797508431&_t=1797491970
-#EXTINF:-1 tvg-id="" tvg-name="Geleceğe Dönüş II (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/9en7rsecFBOMAZYqwuVeZpTjtpl.jpg" group-title="Filmler | Arşiv | TR Dublaj",Geleceğe Dönüş II (1989)
-https://2dncph4n5u.mxcontent.net/v2/vnjvzn6vs08867.mp4?s=Wit8Mk56xXhzP7NVTSZCZg&e=1797508439&_t=1797494086
-#EXTINF:-1 tvg-id="" tvg-name="Küçük Denizkızı (1989)" tvg-logo="https://image.tmdb.org/t/p/w500/rvTKYudD0z9JdqCR4pEApK2Iel5.jpg" group-title="Filmler | Arşiv | TR Dublaj",Küçük Denizkızı (1989)
-https://a-delivery37.mxcontent.net/v2/nl67z1mmtp49wn.mp4?s=IgqUUD5eM2TpVfY20o8SiA&e=1797508443&_t=1797488492
-#EXTINF:-1 tvg-id="" tvg-name="Cennet Sineması (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/3hcXpztAe9L6VLpDGwohS01ZSxw.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cennet Sineması (1988)
-https://nwb9pvzgc3.mxcontent.net/v2/9wkwe1xmbw3ndw.mp4?s=H0DhMZTaJqpigvV4SJ9tPA&e=1797508419&_t=1797488397
-#EXTINF:-1 tvg-id="" tvg-name="Komşum Totoro (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/rdTqsyc7vuMVGDsnDRTv0Xk4rm9.jpg" group-title="Filmler | Arşiv | TR Dublaj",Komşum Totoro (1988)
-https://2dncph4n5u.mxcontent.net/v2/mdl7640os89egr.mp4?s=6XqI32xn69ZGSvJiPuul6Q&e=1797508374&_t=1797492853
-#EXTINF:-1 tvg-id="" tvg-name="Akira (1988)" tvg-logo="https://image.tmdb.org/t/p/w500/oVc2I0WBRaVCmnL3DO0LaPQuEqh.jpg" group-title="Filmler | Arşiv | TR Dublaj",Akira (1988)
-https://nwb9pvzgc3.mxcontent.net/v2/9wvemr0xhz0m7e.mp4?s=U7DxBkdhLuF9KnUjkCwjow&e=1797508427&_t=1797494580
-#EXTINF:-1 tvg-id="" tvg-name="Full Metal Jacket (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg" group-title="Filmler | Arşiv | TR Dublaj",Full Metal Jacket (1987)
-https://yn7gqv6kvu.mxcontent.net/v2/pjpjqx77hxrx48.mp4?s=jtK1RuWTOSZY1RFzZvTjaQ&e=1797508423&_t=1797488421
-#EXTINF:-1 tvg-id="" tvg-name="Düğün Çiçeği (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/86TVUGHynXbnrhZl0XXyhl0VfQP.jpg" group-title="Filmler | Arşiv | TR Dublaj",Düğün Çiçeği (1987)
-https://a-delivery47.mxcontent.net/v2/rw8rpvgdavq8o9k.mp4?s=LKkE2TKlvrcgvJmcVpKjGQ&e=1797508454&_t=1797490200
-#EXTINF:-1 tvg-id="" tvg-name="Av (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg" group-title="Filmler | Arşiv | TR Dublaj",Av (1987)
-https://o230m5y6z.mxcontent.net/v2/owzpod17ckl3go.mp4?s=z_FHWknVZ59CL2gI9jS4sg&e=1797508399&_t=1797488041
-#EXTINF:-1 tvg-id="" tvg-name="Uzay Topları (1987)" tvg-logo="https://image.tmdb.org/t/p/w500/mgzF5FRFZEYdqnZBydEeNv3ovNn.jpg" group-title="Filmler | Arşiv | TR Dublaj",Uzay Topları (1987)
-https://sdve6xsfox.mxcontent.net/v2/r6dx77vrtz63xz.mp4?s=eltcJnZVtJtKCm4Nykf29g&e=1797508419&_t=1797492545
-#EXTINF:-1 tvg-id="" tvg-name="Yaratığın Dönüşü (1986)" tvg-logo="https://image.tmdb.org/t/p/w500/vhtEL7itK7BErXTWtcKSspUuIdE.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yaratığın Dönüşü (1986)
-https://a-delivery35.mxcontent.net/v2/84m808l4tno1zj.mp4?s=O_NVn49xrLgJy3q7j8dpOw&e=1797508403&_t=1797493229
-#EXTINF:-1 tvg-id="" tvg-name="Geleceğe Dönüş (1985)" tvg-logo="https://image.tmdb.org/t/p/w500/s6pfkJuTFZe7BCfJ5vOCECNmQbW.jpg" group-title="Filmler | Arşiv | TR Dublaj",Geleceğe Dönüş (1985)
-https://a-delivery46.mxcontent.net/v2/en7094voao4r4.mp4?s=g9M33axHwmJSnfGtNak8iQ&e=1797508342&_t=1797489593
-#EXTINF:-1 tvg-id="" tvg-name="Bir Zamanlar Amerika (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/vpbS5T9Y6y1ozK5p1ECwGAaZz9m.jpg" group-title="Filmler | Arşiv | TR Dublaj",Bir Zamanlar Amerika (1984)
-https://a-delivery34.mxcontent.net/v2/en6lzl41cv3ogj.mp4?s=0cTniZxy08HGbRvdY_xvZg&e=1797508421&_t=1797488407
-#EXTINF:-1 tvg-id="" tvg-name="Dune (1984)" tvg-logo="https://image.tmdb.org/t/p/w500/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg" group-title="Filmler | Arşiv | TR Dublaj",Dune (1984)
-https://a-delivery42.mxcontent.net/v2/67o380p6iwkw8q.mp4?s=Vjr6q0UJXVZCJ9IfEoubqw&e=1797508390&_t=1797492915
-#EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: Jedi'nin Dönüşü (1983)" tvg-logo="https://image.tmdb.org/t/p/w500/jxtM1EwUO5GuucY6MqGR9r17AYN.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yıldız Savaşları: Jedi'nin Dönüşü (1983)
-https://a-delivery44.mxcontent.net/v2/4d7jj87jt86nmj.mp4?s=0Q19QN-VrU8KGxT-uzuTwg&e=1797508452&_t=1797494311
-#EXTINF:-1 tvg-id="" tvg-name="Şey (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/9bpMNsWNouFdHAl25Bm8J3wy9jC.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şey (1982)
-https://a-delivery30.mxcontent.net/v2/dko883eja7mn6gr.mp4?s=B762jWbnL8-bbtdLQHe6sg&e=1797508395&_t=1797489095
-#EXTINF:-1 tvg-id="" tvg-name="E.T. (1982)" tvg-logo="https://image.tmdb.org/t/p/w500/zC6tKwa9O3lTFtngCBHqGOkxWk.jpg" group-title="Filmler | Arşiv | TR Dublaj",E.T. (1982)
-https://a-delivery46.mxcontent.net/v2/xowj7g9nhw3g69.mp4?s=ispxjsp8xB9SvhNScs11vw&e=1797508388&_t=1797489778
-#EXTINF:-1 tvg-id="" tvg-name="Indiana Jones: Kutsal Hazine Avcıları (1981)" tvg-logo="https://image.tmdb.org/t/p/w500/o79udSXjgwW1KBZSv9sGYGKf9Aa.jpg" group-title="Filmler | Arşiv | TR Dublaj",Indiana Jones: Kutsal Hazine Avcıları (1981)
-https://ok2cl0c87o.mxcontent.net/v2/k0nml6k3u31x76d.mp4?s=dlA64IX6IaG5mFgS6Ptr9w&e=1797508382&_t=1797488018
-#EXTINF:-1 tvg-id="" tvg-name="Yıldız Savaşları: İmparator'un Dönüşü (1980)" tvg-logo="https://image.tmdb.org/t/p/w500/r9w1NH3495IW27qEjUCJ8r7Wt4Y.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yıldız Savaşları: İmparator'un Dönüşü (1980)
-https://a-delivery49.mxcontent.net/v2/z1z7xqe3igr0zme.mp4?s=spaXT9uYeBaObNoMhbzfXw&e=1797508404&_t=1797487758
-#EXTINF:-1 tvg-id="" tvg-name="Cinnet (1980)" tvg-logo="https://image.tmdb.org/t/p/w500/yA02bdLNrd8Vbots5qiw9zAD2jC.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cinnet (1980)
-https://a-delivery35.mxcontent.net/v2/0v0weddnukxwodw.mp4?s=IJqN-n9rkBf1_WrDQdJ48Q&e=1797508351&_t=1797488760
-#EXTINF:-1 tvg-id="" tvg-name="Kıyamet (1979)" tvg-logo="https://image.tmdb.org/t/p/w500/d4upwbYvt4p293O4Fo38alH9mQ3.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kıyamet (1979)
-https://h5y4th9xb2.mxcontent.net/v2/r6p0kpg0svv6rg0.mp4?s=pnaJ32jM30EG_8DwafT7jA&e=1797508393&_t=1797490363
-#EXTINF:-1 tvg-id="" tvg-name="Yaratık (1979)" tvg-logo="https://image.tmdb.org/t/p/w500/dH1emjWR6ZsYsnsetlFU65KaCnb.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yaratık (1979)
-https://2dncph4n5u.mxcontent.net/v2/hf92bj.mp4?s=UR_FV5AXNGweOIRZYN24bQ&e=1797508343&_t=1797489673
-#EXTINF:-1 tvg-id="" tvg-name="Cadılar Bayramı (1978)" tvg-logo="https://image.tmdb.org/t/p/w500/9lf7nonQuYNQ1GOHSgjjy85V05e.jpg" group-title="Filmler | Arşiv | TR Dublaj",Cadılar Bayramı (1978)
-https://a-delivery37.mxcontent.net/v2/7kpdmmz8ig847d.mp4?s=aYr3_f78E0mf8Gh5vw12rA&e=1797508405&_t=1797487239
-#EXTINF:-1 tvg-id="" tvg-name="Taksi Şoförü (1976)" tvg-logo="https://image.tmdb.org/t/p/w500/pnPFEAOr8Spf1eQC8Cy5nLZWxuz.jpg" group-title="Filmler | Arşiv | TR Dublaj",Taksi Şoförü (1976)
-https://a-delivery43.mxcontent.net/v2/vnezokz6i61dkw.mp4?s=x_PfpZnJTkKcxXN9i-pGww&e=1797508387&_t=1797491701
-#EXTINF:-1 tvg-id="" tvg-name="Guguk Kuşu (1975)" tvg-logo="https://image.tmdb.org/t/p/w500/ctsV8lVuuuQqAYvv4dJuN5GYwMU.jpg" group-title="Filmler | Arşiv | TR Dublaj",Guguk Kuşu (1975)
-https://a-delivery50.mxcontent.net/v2/dk36wrj1h41gjp.mp4?s=D4HEZYHnbFLXu0NdaigmCg&e=1797508396&_t=1797496466
-#EXTINF:-1 tvg-id="" tvg-name="2001: Uzay Yolu Macerası (1968)" tvg-logo="https://image.tmdb.org/t/p/w500/9dQnDc1tPrfLjqlBU4H5ai1ysHa.jpg" group-title="Filmler | Arşiv | TR Dublaj",2001: Uzay Yolu Macerası (1968)
-https://a-delivery46.mxcontent.net/v2/q1dz3dp0ux8wjjd.mp4?s=NuNijy9u8ZBbVlDAVzB5-w&e=1797508330&_t=1797496071
-#EXTINF:-1 tvg-id="" tvg-name="Kötü ve Çirkin (1966)" tvg-logo="https://image.tmdb.org/t/p/w500/c7xlVD3VVn5skrhvy03NbNx5FhR.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kötü ve Çirkin (1966)
-https://a-delivery30.mxcontent.net/v2/4dm8q9qms9kllp.mp4?s=wTa4yTmPi83pVtKMSP6Dhg&e=1797508370&_t=1797492651
-#EXTINF:-1 tvg-id="" tvg-name="Neşeli Günler (1965)" tvg-logo="https://image.tmdb.org/t/p/w500/fAIkPvmlIsOAChA3lQIw6dg6Oz1.jpg" group-title="Filmler | Arşiv | TR Dublaj",Neşeli Günler (1965)
-https://a-delivery36.mxcontent.net/v2/dkr0pnj7uxoeqj.mp4?s=zTHfTO2Kik6j3JWBiVFHLw&e=1797508440&_t=1797490159
-#EXTINF:-1 tvg-id="" tvg-name="Sapık (1960)" tvg-logo="https://image.tmdb.org/t/p/w500/uFEF28UQcxKAWKhOrK6RhS9S1Yj.jpg" group-title="Filmler | Arşiv | TR Dublaj",Sapık (1960)
-https://a-delivery32.mxcontent.net/v2/846v463xt93vwq.mp4?s=MTlG0HaPsNeN_wGwzuz4qQ&e=1797508381&_t=1797495979
-#EXTINF:-1 tvg-id="" tvg-name="12 Öfkeli Adam (1957)" tvg-logo="https://image.tmdb.org/t/p/w500/jA3MHw8Nl4sevDqhgS8ZptwXN8b.jpg" group-title="Filmler | Arşiv | TR Dublaj",12 Öfkeli Adam (1957)
-https://a-delivery36.mxcontent.net/v2/knolrpr1s31mrv4.mp4?s=x7OkSdpVKckb03_qQMuySg&e=1797508344&_t=1797496442
-#EXTINF:-1 tvg-id="" tvg-name="Arka Pencere (1954)" tvg-logo="https://image.tmdb.org/t/p/w500/g50uFnTJy6NnC23NGbE7FmZWHjC.jpg" group-title="Filmler | Arşiv | TR Dublaj",Arka Pencere (1954)
-https://a-delivery37.mxcontent.net/v2/vknkqqqdtq8dq3m.mp4?s=OgAFcD39Aj48309z4-IBbQ&e=1797508443&_t=1797489646
-#EXTINF:-1 tvg-id="" tvg-name="Şahane Hayat (1946)" tvg-logo="https://image.tmdb.org/t/p/w500/i5Sh0aNPx1Vxe6yXgwphKipBLrj.jpg" group-title="Filmler | Arşiv | TR Dublaj",Şahane Hayat (1946)
-https://h5y4th9xb2.mxcontent.net/v2/03zw9pqvbxxl4j.mp4?s=XNXl5RIFS607ivbZf7Kcpg&e=1797508347&_t=1797493110
-#EXTINF:-1 tvg-id="" tvg-name="Kazablanka (1943)" tvg-logo="https://image.tmdb.org/t/p/w500/LYOxIeQ1SsSjGQ4c4saBaQdYTJ.jpg" group-title="Filmler | Arşiv | TR Dublaj",Kazablanka (1943)
-https://a-delivery36.mxcontent.net/v2/3ngxoj89a9ddv9.mp4?s=ixxUEhgQa2CPf6hyqdr6WA&e=1797508439&_t=1797489856
-#EXTINF:-1 tvg-id="" tvg-name="Yurttaş Kane (1941)" tvg-logo="https://image.tmdb.org/t/p/w500/jqd48O8dKrevZfEJaWFukJ5vBmr.jpg" group-title="Filmler | Arşiv | TR Dublaj",Yurttaş Kane (1941)
-https://yn7gqv6kvu.mxcontent.net/v2/wngrjwnqcln38v.mp4?s=-8S1YXm3j7RQWKxEvT7dw&e=1797508461&_t=1797491127
-#EXTINF:-1 tvg-id="" tvg-name="Pamuk Prenses ve Yedi Cüceler (1938)" tvg-logo="https://image.tmdb.org/t/p/w500/17vZbCbAUbGR212na3hoqsxXpwG.jpg" group-title="Filmler | Arşiv | TR Dublaj",Pamuk Prenses ve Yedi Cüceler (1938)
-https://a-delivery33.mxcontent.net/v2/irmjbtvtg.mp4?s=2Bmalqu715lMoTsZQVXAiw&e=1797508451&_t=1797492844
+#EXTINF:-1 tvg-id="" tvg-name="Pamuk Prenses ve Yedi Cüceler (1938)" tvg-logo="https://image.tmdb.org/t/p/w500/17vZbCbAUbGR212na3hoqsxXpwG.jpg" group-title="Filmler | Geil | TR Dublaj",Pamuk Prenses ve Yedi Cüceler (1938)
+https://a-delivery33.mxcontent.net/v2/irmjbtvtg.mp4?s=TpfoOxO1Hny5jsEzdQedjQ&e=1797509655&_t=1797497556
