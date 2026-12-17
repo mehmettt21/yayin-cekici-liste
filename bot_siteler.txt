@@ -10,7 +10,6 @@ https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.jso
 https://repo.bigbullapp.com/nuvio/manifest.json
 https://digitaliptvx.com/izle
 https://ddizimom.biz/
-https://www.dizibox.live/
 https://dizisol.com/
 https://dizifilmizle.to/
 https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json
