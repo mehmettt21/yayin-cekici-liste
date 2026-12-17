@@ -1945,7 +1945,7 @@ function kaynakCiz(){
    if(dc===cip)eq=KDUR[d];
   });
   if(eq!=null)return eq;
-  var KW=['wiospor','tvvoo','ntv.cx','bigbull','beyazelma','hdfilmcehennemi','geil','freedomx','ddizimom','dizisol','dizifilmizle','dizibox','digitaliptvx','anthology','all-in-one-nuvio','nuviotr','apk'];
+  var KW=['wiospor','tvvoo','ntv.cx','bigbull','beyazelma','hdfilmcehennemi','geil','freedomx','ddizimom','dizisol','dizifilmizle','dizibox','digitaliptvx','anthology','all-in-one-nuvio','nuviotr','apk','vavoo'];
   for(var i=0;i<KW.length;i++){
    if(tam.indexOf(KW[i])>-1){
     var t=0,bul=0;
@@ -2052,7 +2052,8 @@ var AJANLAR=[
  {ad:'Ölü-Sayacı',emoji:'🧮',rol:'ana-ölü-envanteri (olu_yayin.json)'},
  {ad:'Kalite-Aracı',emoji:'🎬',rol:'4K/1080/720-UltraHD-liste-yazıcı'},
  {ad:'Kalite-Denetcisi',emoji:'📊',rol:'kalite-dosyaları-sağlığı'},
- {ad:'APK-URL-Ajanı',emoji:'📦',rol:'.apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)'}];
+ {ad:'APK-URL-Ajanı',emoji:'📦',rol:'.apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)'},
+ {ad:'Vavoo-URL-Ajanı',emoji:'🛰️',rol:'VavooStream-APK açık-API (catalog+resolve)'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('http_modu.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){HTTPMOD=d;ajansCiz()}).catch(function(){HTTPMOD=null;ajansCiz()});

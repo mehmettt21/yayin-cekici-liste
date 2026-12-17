@@ -567,7 +567,7 @@ def _vod_satirlari():
     return satir
 
 
-def ciktilari_yaz(tr_ent, tum_ent):
+def ciktilari_yaz(tr_ent, tum_ent):  # v119o: vavoo.m3u ayrı-liste
     _kim = kimlik_oku()
     login = json.dumps({
         "user_info": {"username": _kim["kullanici"], "password": _kim["sifre"],
@@ -582,6 +582,12 @@ def ciktilari_yaz(tr_ent, tum_ent):
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
     kl_tr, kl_tum = kanal_listesi(tr_ent), kanal_listesi(tum_ent)
+    try:  # v119o: Vavoo ayrı-liste (resolve-taze-URL'ler)
+        _vkl = [k for k in kl_tr if str(k.get("grup", "")).startswith("Vavoo |")]
+        if _vkl:
+            yaz("vavoo.m3u", gy._m3u_plus(_vkl))
+    except Exception:
+        pass
     # JSON'lara da profesyonel başlık (player çipleri = playlist başlıkları)
     def _prof(kl):
         return [dict(k, grup=gy.kategori_grubu(k)) for k in kl]
@@ -942,6 +948,79 @@ def hizli_tur(url):
     ajan_kaydet('📦', 'Yayıncı-Ajanı', 'Liste-derleme+yayın', 'ciktilar+tazeleme',
                 time.time() - TUR_BAS, '+%s-yeni-kanal-yayınlandı' % len(eklenen), 'ok')
     ajans_yaz('hizli')
+
+
+# ─── v119o: VAVOO-HAT — VavooStream-APK-kesif acik-API hatti ───
+# APK-dex tespiti: /live/catalog/live/channels.json (kanal-listesi)
+#                  /live/resolve?url=<play-url> (taze-imzali HLS — token-bile-gerekmez)
+# saglayici-zinciri (arsc): geil.to → vavoo.to → kool.to
+_VAVOO_UC = ["https://geil.to", "https://vavoo.to", "https://kool.to"]
+_VAVOO_UA = "VLC/3.0.20 LibVLC/3.0.20"
+
+
+def vavoo_hat(log=print, isci=12, timeout=18, tavan=360):
+    """Vavoo-kanal-katalog + per-kanal-HLS-resolve (her-tur-taze).
+    Döndürür: (entries[{name,group,url,tvg,logo}], rapor-dict)."""
+    kanal = []
+    _base = ''
+    for base in _VAVOO_UC:
+        try:
+            rq = _Req(base + '/live/catalog/live/channels.json',
+                      headers={'User-Agent': _VAVOO_UA, 'Accept': '*/*'})
+            d = _uopen(rq, timeout=timeout).read()
+            if d[:1] == b'\x1f':
+                import gzip as _g
+                d = _g.decompress(d)
+            kanal = (json.loads(d.decode('utf-8', 'replace')) or {}).get('items') or []
+            if kanal:
+                _base = base
+                log('🛰 Vavoo-katalog: %s → %d-kanal (apk-API-kesif)' % (base, len(kanal)))
+                break
+        except Exception as _e:
+            log('🛰 katalog-dene %s: %s' % (base, str(_e)[:64]))
+    if not kanal:
+        return [], {'kanal': 0, 'ok': 0, 'fail': 0, 'base': '', 'zaman': _utcnow()}
+
+    def _coz(it):
+        u = str(it.get('url') or '')
+        if not u.startswith('http') or '/live/play/' not in u:
+            return None
+        b2 = u.split('/live/play/')[0]
+        try:
+            rq = _Req(b2 + '/live/resolve?url=' + _urlquote(u, safe=''),
+                      headers={'User-Agent': _VAVOO_UA, 'Accept': '*/*'})
+            d = _uopen(rq, timeout=timeout).read()
+            if d[:1] == b'\x1f':
+                import gzip as _g
+                d = _g.decompress(d)
+            ru = (json.loads(d.decode('utf-8', 'replace')) or {}).get('url')
+            if ru and ru.startswith('http'):
+                return (it, ru)
+        except Exception:
+            return None
+        return None
+
+    from concurrent.futures import ThreadPoolExecutor as _TPE
+    with _TPE(max_workers=isci) as _ex:
+        _sonuc = list(_ex.map(_coz, kanal[:tavan]))
+    _ok = [x for x in _sonuc if x]
+    vav_ent = []
+    for it, ru in _ok:
+        _tg = (it.get('tags') or ['Vavoo'])[:1] or ['Vavoo']
+        _nm = re.sub(r'\s+', ' ', str(it.get('name') or 'Vavoo kanal')).strip()
+        _tv = str(((it.get('ids') or {}).get('tvg')) or _nm)
+        _e = yc.mk_entry(_nm, 'Vavoo | ' + str(_tg[0]), ru, tvg=_tv)
+        _e['logo'] = str(it.get('logo') or ('https://vavoo.to/live2/logo/' + str(it.get('id'))))
+        vav_ent.append(_e)
+    _rap = {'kanal': len(kanal), 'ok': len(vav_ent),
+            'fail': len(kanal[:tavan]) - len(vav_ent), 'base': _base,
+            'zaman': _utcnow()}
+    try:
+        yaz('vavoo.json', json.dumps(_rap, ensure_ascii=False).encode('utf-8'))
+    except Exception:
+        pass
+    log('🛰 Vavoo-hasat: %d/%d-kanal-resolve-OK (vavoo.m3u + listelere-eşleşti)' % (len(vav_ent), len(kanal)))
+    return vav_ent, _rap
 
 
 def tam_tur():
@@ -1392,6 +1471,26 @@ def tam_tur():
         sys.exit(2)
     print("🇹🇷 Türkiye filtresi: {} → {} kanal (tur süresi %.0f sn)".format(
         len(tum_ent), len(tr_ent), time.time() - TUR_BAS), flush=True)
+    # ═══ v119o: VAVOO-HAT — katalog+resolve (listeler YAZILMADAN önce) ═══
+    try:
+        _t0 = time.time()
+        _vav, _vrap = vavoo_hat(log=lambda s: print(s, flush=True))
+        if _vav:
+            _vset = {e['url'] for e in tr_ent}
+            _vav_y = [e for e in _vav if e['url'] not in _vset]
+            tr_ent = tr_ent + _vav_y
+            tum_ent = tum_ent + [dict(e) for e in _vav_y]
+        ajan_kaydet('🛰', 'Vavoo-URL-Ajanı',
+                    'VavooStream-APK açık-API (catalog+resolve)',
+                    '%d-kanal-katalog' % _vrap.get('kanal', 0), time.time() - _t0,
+                    '%d/%d-resolve-OK · %d-fail · base=%s — vavoo.m3u+vavoo.json-her-tur-taze' % (
+                        _vrap.get('ok', 0), _vrap.get('kanal', 0),
+                        _vrap.get('fail', 0), _vrap.get('base', '') or '-'),
+                    'ok' if _vrap.get('ok', 0) > 0 else 'uyari')
+    except Exception as _vex:
+        print('⚠ Vavoo-hat atlandı: %s' % _vex, flush=True)
+        ajan_kaydet('🛰', 'Vavoo-URL-Ajanı', 'VavooStream-APK açık-API (catalog+resolve)',
+                    'katalog-erişim', 0, 'hat-hatası: %s' % str(_vex)[:70], 'uyari')
     ciktilari_yaz(tr_ent, tum_ent)
     cikti_tazele(tr_ent)
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
@@ -2416,6 +2515,8 @@ TUM_AJANLAR = [
     ("🧮", "Ölü-Sayacı", "ana-ölü-envanteri (olu_yayin.json)"),
     ("🎬", "Kalite-Aracı", "4K/1080/720-UltraHD-liste-yazıcı"),
     ("📊", "Kalite-Denetcisi", "kalite-dosyaları-sağlığı"),
+    ("📦", "APK-URL-Ajanı", ".apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)"),
+    ("🛰", "Vavoo-URL-Ajanı", "VavooStream-APK açık-API (catalog+resolve)"),
     ("🔓", "HTTP-Modu-Ajanı", "http-yayın-açma-sigortası"),
 ]
 
