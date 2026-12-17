@@ -386,7 +386,8 @@ BILINEN_HOST = [("ntv.cx", "ntv.cx"),
                 ("luluvdo", "geil.to"), ("mixdrop", "geil.to"),
                 ("supervideo", "geil.to"), ("veev", "geil.to"),
                 ("vidoza", "geil.to"), ("vidsonic", "geil.to"),
-                ("voe", "geil.to")]
+                ("voe", "geil.to"),
+                ("mxcontent", "geil.to"), ("streamtape", "geil.to")]
 BILINEN_GRUP = [("wiospor", "WioSpor"), ("geil", "geil.to"), ("tvvoo", "tvvoo"),
                 ("ntv.cx", "ntv.cx"), ("beyazelma", "beyazelma78.com"),
                 ("bigbull", "bigbullapp.com"),
@@ -426,10 +427,19 @@ def _kaynak_durumu():
                 ks = json.load(f).get("kanallar", [])
         except Exception:
             continue
+        _KAYNAK_SITELERI = {"geil.to", "ntv.cx", "freedomx.alwaysdata.net",
+                            "beyazelma78.com", "digitaliptvx.com",
+                            "hdfilmcehennemi.nl", "ddizimom.biz",
+                            "bigbullapp.com", "tvvoo", "wiospor",
+                            "dizisol.com", "dizifilmizle.to", "dizibox.live"}
         for k in ks:
             u = str(k.get("url") or "")
             h = hostname(u)
             src = k.get("kaynak") or _bilinen_kaynak(u, h, k.get("grup"))
+            # v119g: kaynak alanı stream-HOST olabilir (filemoon/mxcontent/…)
+            # → GERÇEK-kaynak-site'a kanonlaştır (geil-VOD-fleet = geil.to)
+            if src not in _KAYNAK_SITELERI and "manifest.json" not in src:
+                src = _bilinen_kaynak(u, h, k.get("grup")) or src
             say[src] = say.get(src, 0) + 1
     return {"guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S"),
             "kaynaklar": [{"site": s, "kanal": n}
