@@ -438,7 +438,12 @@ def _kaynak_durumu():
             src = k.get("kaynak") or _bilinen_kaynak(u, h, k.get("grup"))
             # v119g: kaynak alanı stream-HOST olabilir (filemoon/mxcontent/…)
             # → GERÇEK-kaynak-site'a kanonlaştır (geil-VOD-fleet = geil.to)
-            if src not in _KAYNAK_SITELERI and "manifest.json" not in src:
+            # v119h3: ama TAM-URL'ler (manifest.json / direkt-M3U / kaynak-sayfası)
+            # KORUNUR — panel-o-URL-ile-birebir-eşleşir (sadece BARE-host normalize)
+            if (src not in _KAYNAK_SITELERI
+                    and "manifest.json" not in src
+                    and "://" not in src
+                    and ".m3u" not in src):
                 src = _bilinen_kaynak(u, h, k.get("grup")) or src
             say[src] = say.get(src, 0) + 1
     return {"guncelleme": time.strftime("%Y-%m-%dT%H:%M:%S"),
