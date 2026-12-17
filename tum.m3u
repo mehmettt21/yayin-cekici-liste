@@ -3196,7 +3196,7 @@ https://vidmody.com/mm/tt1462759/main/index.m3u8
 https://vidmody.com/mm/tt0066907/main/index.m3u8
 #EXTINF:-1 tvg-id="The Kid-Vahşi Batı-Dram-Aksiyon (2019)" tvg-name="The Kid-Vahşi Batı-Dram-Aksiyon (2019)" tvg-logo="" group-title="📡 Diğer",The Kid-Vahşi Batı-Dram-Aksiyon (2019)
 https://vidmody.com/mm/tt4975920/main/index.m3u8
-#EXTINF:-1 tvg-id="1000_QL80_.jpg" group-title="✨WESTERN✨",Jane Got a Gun-Vahşi Batı-Dram-Aksiyon (2015)" tvg-name="1000_QL80_.jpg' group-title='✨WESTERN✨',Jane Got a Gun-Vahşi Batı-Dram-Aksiyon (2015)" tvg-logo="" group-title="📡 Diğer",1000_QL80_.jpg' group-title='✨WESTERN✨',Jane Got a Gun-Vahşi Batı-Dram-Aksiyon (2015)
+#EXTINF:-1 tvg-id="1000_QL80_.jpg" tvg-name="Jane Got a Gun-Vahşi Batı-Dram-Aksiyon (2015)" tvg-logo="" group-title="📡 Diğer",Jane Got a Gun-Vahşi Batı-Dram-Aksiyon (2015)
 https://vidmody.com/mm/tt2140037/main/index.m3u8
 #EXTINF:-1 tvg-id="The Stolen-Vahşi Batı-Dram-Aksiyon (2017)" tvg-name="The Stolen-Vahşi Batı-Dram-Aksiyon (2017)" tvg-logo="" group-title="📡 Diğer",The Stolen-Vahşi Batı-Dram-Aksiyon (2017)
 https://vidmody.com/mm/tt1680140/main/index.m3u8
@@ -3218,7 +3218,7 @@ https://vidmody.com/mm/tt18071972/main/index.m3u8
 https://vidmody.com/mm/tt8593824/main/index.m3u8
 #EXTINF:-1 tvg-id="Blackthorn-Western-Macera-Aksiyon (2011)" tvg-name="Blackthorn-Western-Macera-Aksiyon (2011)" tvg-logo="" group-title="📡 Diğer",Blackthorn-Western-Macera-Aksiyon (2011)
 https://vidmody.com/mm/tt1629705/main/index.m3u8
-#EXTINF:-1 tvg-id="1000_QL80_.jpg" group-title="✨WESTERN✨",The Sisters Brothers-Western-Dram-Komedi (2018)" tvg-name="1000_QL80_.jpg' group-title='✨WESTERN✨',The Sisters Brothers-Western-Dram-Komedi (2018)" tvg-logo="" group-title="📡 Diğer",1000_QL80_.jpg' group-title='✨WESTERN✨',The Sisters Brothers-Western-Dram-Komedi (2018)
+#EXTINF:-1 tvg-id="1000_QL80_.jpg" tvg-name="The Sisters Brothers-Western-Dram-Komedi (2018)" tvg-logo="" group-title="📡 Diğer",The Sisters Brothers-Western-Dram-Komedi (2018)
 https://vidmody.com/mm/tt4971344/main/index.m3u8
 #EXTINF:-1 tvg-id="The Power of the Dog-Western-Dram (2021)" tvg-name="The Power of the Dog-Western-Dram (2021)" tvg-logo="" group-title="📡 Diğer",The Power of the Dog-Western-Dram (2021)
 https://vidmody.com/mm/tt10293406/main/index.m3u8
@@ -3608,8 +3608,6 @@ http://162.212.179.32/akamaissh101/ssh101/084952510aaa/playlist.m3u8
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
 #EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Diğer",EXXEN TV
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
-#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Diğer",KRT
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="EKOL TV" tvg-name="EKOL TV" tvg-logo="" group-title="📡 Diğer",EKOL TV
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F414950309.m3u8
 #EXTINF:-1 tvg-id="24" tvg-name="24" tvg-logo="" group-title="📡 Diğer",24
@@ -4718,704 +4716,6 @@ https://dizisol.com/</style></div><div class="absolute inset-x-0 top-0 h-36 bg-g
 https://dizisol.com/<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a67a884c5c0e4bb6',t:'MTc5Njg4NzcwMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a67a884c5c0e4bb6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 #EXTINF:-1 tvg-id="html>" tvg-name="html>" tvg-logo="" group-title="📡 Diğer",html>
 https://dizisol.com/</html>
-#EXTINF:-1 tvg-id="{" tvg-name="{" tvg-logo="" group-title="📡 Diğer",{
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/{
-#EXTINF:-1 tvg-id="'name': 'All-in-One-Nuvio'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "All-in-One-Nuvio",
-#EXTINF:-1 tvg-id="'version': '1.0.0'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.0.0",
-#EXTINF:-1 tvg-id="'scrapers': [" tvg-name="'scrapers': [" tvg-logo="" group-title="📡 Diğer",'scrapers': [
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"scrapers": [
-#EXTINF:-1 tvg-id="'id': 'allanime'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "allanime",
-#EXTINF:-1 tvg-id="'name': 'AllAnime'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AllAnime",
-#EXTINF:-1 tvg-id="'description': 'AllAnime - Anime and Manga c" tvg-name="'description': 'AllAnime - Anime and Manga c" tvg-logo="" group-title="📡 Diğer",'description': 'AllAnime - Anime and Manga c
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "AllAnime - Anime and Manga content streaming",
-#EXTINF:-1 tvg-id="'author': ''," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "",
-#EXTINF:-1 tvg-id="allanime.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/allanime.js",
-#EXTINF:-1 tvg-id="'enabled': true," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"enabled": true,
-#EXTINF:-1 tvg-id="'hasSettings': true," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"hasSettings": true,
-#EXTINF:-1 tvg-id="'formats': ['mp4', 'mkv', 'm3u8']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mp4", "mkv", "m3u8"],
-#EXTINF:-1 tvg-id="allanime.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/DwpqLJWV/allanime.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'ja']" tvg-name=" 'ja']" tvg-logo="" group-title="📡 Diğer", 'ja']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "ja"]
-#EXTINF:-1 tvg-id="}," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/},
-#EXTINF:-1 tvg-id="'id': '4khdhub'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "4khdhub",
-#EXTINF:-1 tvg-id="'name': '4KHDHub'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "4KHDHub",
-#EXTINF:-1 tvg-id="'description': '4KHDHub direct links'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "4KHDHub direct links",
-#EXTINF:-1 tvg-id="'version': '1.0.3'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.0.3",
-#EXTINF:-1 tvg-id="'author': 'Nuvio Team'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Nuvio Team",
-#EXTINF:-1 tvg-id="'supportedTypes': [" tvg-name="'supportedTypes': [" tvg-logo="" group-title="📡 Diğer",'supportedTypes': [
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"supportedTypes": [
-#EXTINF:-1 tvg-id="'tv'" tvg-name="'tv'" tvg-logo="" group-title="📡 Diğer",'tv'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"tv"
-#EXTINF:-1 tvg-id="]," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/],
-#EXTINF:-1 tvg-id="4khdhub.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/4khdhub.js",
-#EXTINF:-1 tvg-id="'formats': [" tvg-name="'formats': [" tvg-logo="" group-title="📡 Diğer",'formats': [
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": [
-#EXTINF:-1 tvg-id="'mkv'" tvg-name="'mkv'" tvg-logo="" group-title="📡 Diğer",'mkv'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"mkv"
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=4khdhub.click&sz=128",
-#EXTINF:-1 tvg-id="'contentLanguage': [" tvg-name="'contentLanguage': [" tvg-logo="" group-title="📡 Diğer",'contentLanguage': [
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": [
-#EXTINF:-1 tvg-id="'en'" tvg-name="'en'" tvg-logo="" group-title="📡 Diğer",'en'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"en"
-#EXTINF:-1 tvg-id="]" tvg-name="]" tvg-logo="" group-title="📡 Diğer",]
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/]
-#EXTINF:-1 tvg-id="'id': '1shows'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "1shows",
-#EXTINF:-1 tvg-id="'name': '1Shows'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "1Shows",
-#EXTINF:-1 tvg-id="'author': 'A2R14N - Nuvio Team'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "A2R14N - Nuvio Team",
-#EXTINF:-1 tvg-id="1shows.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/1shows.js",
-#EXTINF:-1 tvg-id="'hasSettings': false," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"hasSettings": false,
-#EXTINF:-1 tvg-id="'formats': ['mkv', 'mp4', 'm3u8']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mkv", "mp4", "m3u8"],
-#EXTINF:-1 tvg-id="1shows.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/9fDVBvn5/1shows.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi']" tvg-name=" 'hi']" tvg-logo="" group-title="📡 Diğer", 'hi']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi"]
-#EXTINF:-1 tvg-id="'id': 'allwish'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "allwish",
-#EXTINF:-1 tvg-id="'name': '🌟 All-Wish'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🌟 All-Wish",
-#EXTINF:-1 tvg-id="'description': 'All-Wish TV episodes via All" tvg-name="'description': 'All-Wish TV episodes via All" tvg-logo="" group-title="📡 Diğer",'description': 'All-Wish TV episodes via All
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "All-Wish TV episodes via All-Wish servers",
-#EXTINF:-1 tvg-id="'version': '1.0.1'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.0.1",
-#EXTINF:-1 tvg-id="'author': 'Kabir'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Kabir",
-#EXTINF:-1 tvg-id="allwish.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/allwish.js",
-#EXTINF:-1 tvg-id="'limited': true," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"limited": true,
-#EXTINF:-1 tvg-id="'formats': ['mp4', 'm3u8']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mp4", "m3u8"],
-#EXTINF:-1 tvg-id="allwish.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/WpFW45WQ/allwish.png",
-#EXTINF:-1 tvg-id="'id': 'animekai'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animekai",
-#EXTINF:-1 tvg-id="'name': 'AnimeKai'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AnimeKai",
-#EXTINF:-1 tvg-id="'description': 'AnimeKai TV episodes via Ani" tvg-name="'description': 'AnimeKai TV episodes via Ani" tvg-logo="" group-title="📡 Diğer",'description': 'AnimeKai TV episodes via Ani
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "AnimeKai TV episodes via AnimeKai servers",
-#EXTINF:-1 tvg-id="animekai.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animekai.js",
-#EXTINF:-1 tvg-id="animekai.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/MKJd7fy7/animekai.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en']" tvg-name="'contentLanguage': ['en']" tvg-logo="" group-title="📡 Diğer",'contentLanguage': ['en']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en"]
-#EXTINF:-1 tvg-id="'id': 'anizone'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "anizone",
-#EXTINF:-1 tvg-id="'name': 'AniZone'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AniZone",
-#EXTINF:-1 tvg-id="'description': 'AniZone high-quality anime s" tvg-name="'description': 'AniZone high-quality anime s" tvg-logo="" group-title="📡 Diğer",'description': 'AniZone high-quality anime s
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "AniZone high-quality anime streaming with multi-audio and soft subtitles",
-#EXTINF:-1 tvg-id="'version': '1.0.2'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.0.2",
-#EXTINF:-1 tvg-id="anizone.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/anizone.js",
-#EXTINF:-1 tvg-id="'formats': ['m3u8']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["m3u8"],
-#EXTINF:-1 tvg-id="favicon.ico'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://anizone.to/favicon.ico",
-#EXTINF:-1 tvg-id="'id': 'anikototv'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "anikototv",
-#EXTINF:-1 tvg-id="'name': 'AnikotoTV'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AnikotoTV",
-#EXTINF:-1 tvg-id="'description': 'Anime provider for AnikotoTV" tvg-name="'description': 'Anime provider for AnikotoTV" tvg-logo="" group-title="📡 Diğer",'description': 'Anime provider for AnikotoTV
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Anime provider for AnikotoTV.to via Mapper API + Native Extractor",
-#EXTINF:-1 tvg-id="'version': '1.0.5'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.0.5",
-#EXTINF:-1 tvg-id="'author': 'piratezoro9'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "piratezoro9",
-#EXTINF:-1 tvg-id="anikototv.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/anikototv.js",
-#EXTINF:-1 tvg-id="'formats': ['mp4']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mp4"],
-#EXTINF:-1 tvg-id="anikototv.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/JhL3HBR4/anikototv.png",
-#EXTINF:-1 tvg-id="'id': 'anidb'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "anidb",
-#EXTINF:-1 tvg-id="'name': 'AniDB'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AniDB",
-#EXTINF:-1 tvg-id="'description': 'Subbed and dubbed anime from" tvg-name="'description': 'Subbed and dubbed anime from" tvg-logo="" group-title="📡 Diğer",'description': 'Subbed and dubbed anime from
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Subbed and dubbed anime from AniDB.",
-#EXTINF:-1 tvg-id="'author': 'Nuvio Team (ChillPill)'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Nuvio Team (ChillPill)",
-#EXTINF:-1 tvg-id="anidb.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/anidb.js",
-#EXTINF:-1 tvg-id="anidb.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/rmMzZ45K/anidb.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'ja', 'ko']" tvg-name=" 'ko']" tvg-logo="" group-title="📡 Diğer", 'ko']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "ja", "ko"]
-#EXTINF:-1 tvg-id="'id': 'animepahe'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animepahe",
-#EXTINF:-1 tvg-id="'name': 'AnimePahe'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AnimePahe",
-#EXTINF:-1 tvg-id="'description': 'Watch anime online free in H" tvg-name="'description': 'Watch anime online free in H" tvg-logo="" group-title="📡 Diğer",'description': 'Watch anime online free in H
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Watch anime online free in HD with fast streaming servers. Stream latest anime episodes and movies daily",
-#EXTINF:-1 tvg-id="animepahe.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animepahe.js",
-#EXTINF:-1 tvg-id="'formats': ['m3u8', 'mp4']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["m3u8", "mp4"],
-#EXTINF:-1 tvg-id="animepahe.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/c4ZBGNNs/animepahe.png",
-#EXTINF:-1 tvg-id="'id': 'animesalt'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animesalt",
-#EXTINF:-1 tvg-id="'name': 'AnimeSalt'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AnimeSalt",
-#EXTINF:-1 tvg-id="'description': 'AnimeSalt anime streaming wi" tvg-name="'description': 'AnimeSalt anime streaming wi" tvg-logo="" group-title="📡 Diğer",'description': 'AnimeSalt anime streaming wi
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "AnimeSalt anime streaming with multi-language audio (Hindi, Tamil, Telugu, English) and high-quality direct HLS streams",
-#EXTINF:-1 tvg-id="animesalt.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animesalt.js",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
-#EXTINF:-1 tvg-id="'contentLanguage': ['hi', 'ta', 'te', 'en'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["hi", "ta", "te", "en", "ja"]
-#EXTINF:-1 tvg-id="'id': 'animedekho'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animedekho",
-#EXTINF:-1 tvg-id="'name': 'AnimeDekho'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AnimeDekho",
-#EXTINF:-1 tvg-id="'description': 'AnimeDekho streaming anime s" tvg-name="'description': 'AnimeDekho streaming anime s" tvg-logo="" group-title="📡 Diğer",'description': 'AnimeDekho streaming anime s
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "AnimeDekho streaming anime series and movies with Hindi dub, multi-audio and high-speed multi-server support",
-#EXTINF:-1 tvg-id="animedekho.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animedekho.js",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=animedekho.app&sz=128",
-#EXTINF:-1 tvg-id="'contentLanguage': ['hi', 'en', 'ja']" tvg-name=" 'ja']" tvg-logo="" group-title="📡 Diğer", 'ja']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["hi", "en", "ja"]
-#EXTINF:-1 tvg-id="'id': 'animetsu'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animetsu",
-#EXTINF:-1 tvg-id="'name': 'Animetsu'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Animetsu",
-#EXTINF:-1 tvg-id="'description': 'Lightning fast sub & dub ani" tvg-name="'description': 'Lightning fast sub & dub ani" tvg-logo="" group-title="📡 Diğer",'description': 'Lightning fast sub & dub ani
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Lightning fast sub & dub anime streams via Animetsu",
-#EXTINF:-1 tvg-id="animetsu.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animetsu.js",
-#EXTINF:-1 tvg-id="animetsu.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/0Q3DvLx7/animetsu.png",
-#EXTINF:-1 tvg-id="'id': 'animeworld'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animeworld",
-#EXTINF:-1 tvg-id="'name': '🗡️ AnimeWorld'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🗡️ AnimeWorld",
-#EXTINF:-1 tvg-id="'description': 'Watch AnimeWorld India'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Watch AnimeWorld India",
-#EXTINF:-1 tvg-id="animeworld.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animeworld.js",
-#EXTINF:-1 tvg-id="animeworld.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/wxD6rVKX/animeworld.png",
-#EXTINF:-1 tvg-id="'id': 'anime-sama'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "anime-sama",
-#EXTINF:-1 tvg-id="'name': '🐍 Anime-Sama'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🐍 Anime-Sama",
-#EXTINF:-1 tvg-id="'description': 'Watch AnimeSama France'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Watch AnimeSama France",
-#EXTINF:-1 tvg-id="'version': '1.1.27'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.1.27",
-#EXTINF:-1 tvg-id="'author': 'Gowaru'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Gowaru",
-#EXTINF:-1 tvg-id="anime-sama.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/anime-sama.js",
-#EXTINF:-1 tvg-id="'formats': ['mp4', 'mkv']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mp4", "mkv"],
-#EXTINF:-1 tvg-id="animesama.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/tgYt2pYG/animesama.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['fr']" tvg-name="'contentLanguage': ['fr']" tvg-logo="" group-title="📡 Diğer",'contentLanguage': ['fr']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["fr"]
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi', 'ta', 'te']" tvg-name=" 'te']" tvg-logo="" group-title="📡 Diğer", 'te']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi", "ta", "te"]
-#EXTINF:-1 tvg-id="'id': 'animezey'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "animezey",
-#EXTINF:-1 tvg-id="'name': 'AnimeZeY'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AnimeZeY",
-#EXTINF:-1 tvg-id="animezey.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/animezey.js",
-#EXTINF:-1 tvg-id="ainimezey.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/RVTy2djk/ainimezey.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'pt']" tvg-name=" 'pt']" tvg-logo="" group-title="📡 Diğer", 'pt']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "pt"]
-#EXTINF:-1 tvg-id="'id': 'desiflix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "desiflix",
-#EXTINF:-1 tvg-id="'name': 'DesiFlix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "DesiFlix",
-#EXTINF:-1 tvg-id="'description': 'Bollywood, Hollywood, and So" tvg-name=" and So" tvg-logo="" group-title="📡 Diğer", and So
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Bollywood, Hollywood, and South Indian movies, in Dual Language",
-#EXTINF:-1 tvg-id="desiflix.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/desiflix.js",
-#EXTINF:-1 tvg-id="desiflix.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/Vvs4fmwM/desiflix.png",
-#EXTINF:-1 tvg-id="'id': 'castle'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "castle",
-#EXTINF:-1 tvg-id="'name': '🏰 Castle'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🏰 Castle",
-#EXTINF:-1 tvg-id="'description': 'Multi Lang provider'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Multi Lang provider",
-#EXTINF:-1 tvg-id="'version': '2.0.0'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "2.0.0",
-#EXTINF:-1 tvg-id="castle.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/castle.js",
-#EXTINF:-1 tvg-id="castle.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/0NvGzFyK/castle.png",
-#EXTINF:-1 tvg-id="'id': 'Cineby'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "Cineby",
-#EXTINF:-1 tvg-id="'name': 'Cineby'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Cineby",
-#EXTINF:-1 tvg-id="720p from Videasy network without subtitles'" tvg-name="720p from Videasy network without subtitles'" tvg-logo="" group-title="📡 Diğer",720p from Videasy network without subtitles'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Multi-server movie and TV streaming — 4K/1080p/720p from Videasy network without subtitles",
-#EXTINF:-1 tvg-id="'version': '1.9.2'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.9.2",
-#EXTINF:-1 tvg-id="cineby.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/cineby.js",
-#EXTINF:-1 tvg-id="cineby.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/dV1HWbqX/cineby.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['ar', 'en']" tvg-name=" 'en']" tvg-logo="" group-title="📡 Diğer", 'en']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["ar", "en"]
-#EXTINF:-1 tvg-id="'id': 'cinefreak'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "cinefreak",
-#EXTINF:-1 tvg-id="'name': 'CineFreak'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "CineFreak",
-#EXTINF:-1 tvg-id="'description': 'Direct MKV streams from cine" tvg-name="'description': 'Direct MKV streams from cine" tvg-logo="" group-title="📡 Diğer",'description': 'Direct MKV streams from cine
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Direct MKV streams from cinefreak.nl",
-#EXTINF:-1 tvg-id="cinefreak.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/cinefreak.js",
-#EXTINF:-1 tvg-id="'formats': ['mkv', 'mp4']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mkv", "mp4"],
-#EXTINF:-1 tvg-id="cinefreak.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/rpDB2284/cinefreak.png",
-#EXTINF:-1 tvg-id="'id': 'moonflix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "moonflix",
-#EXTINF:-1 tvg-id="'name': 'MoonFlix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "MoonFlix",
-#EXTINF:-1 tvg-id="'description': 'Bollywood, Hollywood, South" tvg-name=" South" tvg-logo="" group-title="📡 Diğer", South
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Bollywood, Hollywood, South Indian Movies & Series",
-#EXTINF:-1 tvg-id="moonflix.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/moonflix.js",
-#EXTINF:-1 tvg-id="moonflix.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/90dVRJJq/moonflix.png",
-#EXTINF:-1 tvg-id="'description': 'Multi Language Provider'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Multi Language Provider",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi', 'ar']" tvg-name=" 'ar']" tvg-logo="" group-title="📡 Diğer", 'ar']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi", "ar"]
-#EXTINF:-1 tvg-id="'formats': ['m3u8', 'mp4', 'mkv']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["m3u8", "mp4", "mkv"],
-#EXTINF:-1 tvg-id="'description': 'Only works on Android TV'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Only works on Android TV",
-#EXTINF:-1 tvg-id="'id': 'dooflix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "dooflix",
-#EXTINF:-1 tvg-id="'name': 'DooFlix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "DooFlix",
-#EXTINF:-1 tvg-id="'description': 'Fast streaming provider with" tvg-name="'description': 'Fast streaming provider with" tvg-logo="" group-title="📡 Diğer",'description': 'Fast streaming provider with
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Fast streaming provider with direct TMDB integration",
-#EXTINF:-1 tvg-id="dooflix.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/dooflix.js",
-#EXTINF:-1 tvg-id="dooflix.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/59H1DmRk/dooflix.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'es']" tvg-name=" 'es']" tvg-logo="" group-title="📡 Diğer", 'es']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "es"]
-#EXTINF:-1 tvg-id="'id': 'einthusan'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "einthusan",
-#EXTINF:-1 tvg-id="'name': 'Einthustan'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Einthustan",
-#EXTINF:-1 tvg-id="'author': '✮☆[D3ADLY]☆✮'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "✮☆[D3ADLY]☆✮",
-#EXTINF:-1 tvg-id="einthusan.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/einthusan.js",
-#EXTINF:-1 tvg-id="einthusan.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/QCFYLyRR/einthusan.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['hi', 'ta', 'te', 'ba']" tvg-name=" 'ba']" tvg-logo="" group-title="📡 Diğer", 'ba']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["hi", "ta", "te", "ba"]
-#EXTINF:-1 tvg-id="'id': 'fibwatch'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "fibwatch",
-#EXTINF:-1 tvg-id="'name': 'FibWatch'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "FibWatch",
-#EXTINF:-1 tvg-id="fibwatch.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/fibwatch.js",
-#EXTINF:-1 tvg-id="'m3u8'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"m3u8",
-#EXTINF:-1 tvg-id="'mp4'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"mp4",
-#EXTINF:-1 tvg-id="'hi'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"hi",
-#EXTINF:-1 tvg-id="'bn'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"bn",
-#EXTINF:-1 tvg-id="'id': 'goated'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "goated",
-#EXTINF:-1 tvg-id="'name': '🐐 Goated'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🐐 Goated",
-#EXTINF:-1 tvg-id="goated.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/goated.js",
-#EXTINF:-1 tvg-id="goated.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/qqsfgS0F/goated.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi', 'ru', 'es']" tvg-name=" 'es']" tvg-logo="" group-title="📡 Diğer", 'es']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi", "ru", "es"]
-#EXTINF:-1 tvg-id="'description': 'Streams in Multi Lang from B" tvg-name="'description': 'Streams in Multi Lang from B" tvg-logo="" group-title="📡 Diğer",'description': 'Streams in Multi Lang from B
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Streams in Multi Lang from Bollywood.eu.org. Requires Cookie Token.",
-#EXTINF:-1 tvg-id="'author': 'Xyr0nX • =[D3adly]='," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Xyr0nX • =[D3adly]=",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi', 'ta', 'ru']" tvg-name=" 'ru']" tvg-logo="" group-title="📡 Diğer", 'ru']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi", "ta", "ru"]
-#EXTINF:-1 tvg-id="'id': 'hdghartv'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "hdghartv",
-#EXTINF:-1 tvg-id="'name': 'HDGharTV'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "HDGharTV",
-#EXTINF:-1 tvg-id="'description': 'HDGhar TV allows users to wa" tvg-name="'description': 'HDGhar TV allows users to wa" tvg-logo="" group-title="📡 Diğer",'description': 'HDGhar TV allows users to wa
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "HDGhar TV allows users to watch movies, TV shows and web series in English & Hindi.",
-#EXTINF:-1 tvg-id="hdghartv.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/hdghartv.js",
-#EXTINF:-1 tvg-id="hdghartv.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/761WVpJS/hdghartv.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi"],
-#EXTINF:-1 tvg-id="'limited': false" tvg-name="'limited': false" tvg-logo="" group-title="📡 Diğer",'limited': false
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"limited": false
-#EXTINF:-1 tvg-id="'id': 'hdhub4u'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "hdhub4u",
-#EXTINF:-1 tvg-id="'name': 'HDHub4u'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "HDHub4u",
-#EXTINF:-1 tvg-id="'description': 'Direct links from HDHub4u wi" tvg-name="'description': 'Direct links from HDHub4u wi" tvg-logo="" group-title="📡 Diğer",'description': 'Direct links from HDHub4u wi
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Direct links from HDHub4u with high-speed download support",
-#EXTINF:-1 tvg-id="'version': '1.1.1'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.1.1",
-#EXTINF:-1 tvg-id="hdhub4u.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/hdhub4u.js",
-#EXTINF:-1 tvg-id="'mkv'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"mkv",
-#EXTINF:-1 tvg-id="'mp4'" tvg-name="'mp4'" tvg-logo="" group-title="📡 Diğer",'mp4'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"mp4"
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo&sz=128",
-#EXTINF:-1 tvg-id="'en'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"en",
-#EXTINF:-1 tvg-id="'hin'" tvg-name="'hin'" tvg-logo="" group-title="📡 Diğer",'hin'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"hin"
-#EXTINF:-1 tvg-id="'id': 'hianime'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "hianime",
-#EXTINF:-1 tvg-id="'name': 'HiAnime'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "HiAnime",
-#EXTINF:-1 tvg-id="'description': 'HiAnime multi-server anime s" tvg-name="'description': 'HiAnime multi-server anime s" tvg-logo="" group-title="📡 Diğer",'description': 'HiAnime multi-server anime s
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
-#EXTINF:-1 tvg-id="hianime.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/hianime.js",
-#EXTINF:-1 tvg-id="hianime.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/13SYJPTx/hianime.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['ja', 'en']" tvg-name=" 'en']" tvg-logo="" group-title="📡 Diğer", 'en']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["ja", "en"]
-#EXTINF:-1 tvg-id="4K)'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "HindMoviez - Hindi & English Movies and Series (480p / 720p / 1080p / 4K)",
-#EXTINF:-1 tvg-id="'author': 'Sanchit (@S4NCHITT) — Murph's Str" tvg-name="'author': 'Sanchit (@S4NCHITT) — Murph's Str" tvg-logo="" group-title="📡 Diğer",'author': 'Sanchit (@S4NCHITT) — Murph's Str
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Sanchit (@S4NCHITT) — Murph's Streams",
-#EXTINF:-1 tvg-id="'id': 'kurage'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "kurage",
-#EXTINF:-1 tvg-id="'name': 'Kurage'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Kurage",
-#EXTINF:-1 tvg-id="'description': 'Kurage.live anime streaming" tvg-name="'description': 'Kurage.live anime streaming" tvg-logo="" group-title="📡 Diğer",'description': 'Kurage.live anime streaming
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Kurage.live anime streaming with tRPC API and multi-server proxy support",
-#EXTINF:-1 tvg-id="'author': 'Paregi12'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Paregi12",
-#EXTINF:-1 tvg-id="kurage.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/kurage.js",
-#EXTINF:-1 tvg-id="'resources': ['stream']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"resources": ["stream"],
-#EXTINF:-1 tvg-id="'formats': ['mkv', 'm3u8']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mkv", "m3u8"],
-#EXTINF:-1 tvg-id="kurage.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/3N2V7pHc/kurage.png",
-#EXTINF:-1 tvg-id="'version': '1.2.3'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.2.3",
-#EXTINF:-1 tvg-id="'mpd'" tvg-name="'mpd'" tvg-logo="" group-title="📡 Diğer",'mpd'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"mpd"
-#EXTINF:-1 tvg-id="favicon.ico'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://moviebox.ph/favicon.ico",
-#EXTINF:-1 tvg-id="'hin'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"hin",
-#EXTINF:-1 tvg-id="'tam'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"tam",
-#EXTINF:-1 tvg-id="'tel'" tvg-name="'tel'" tvg-logo="" group-title="📡 Diğer",'tel'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"tel"
-#EXTINF:-1 tvg-id="Series with multi-quality streams'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "MovieBlast - Hindi, Tamil, Telugu & English Movies/Series with multi-quality streams",
-#EXTINF:-1 tvg-id="'version': '3.0.1'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "3.0.1",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=moviesdrives.my&sz=128",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=moviesmod.farm&sz=128",
-#EXTINF:-1 tvg-id="'contentLanguage': ['hi', 'en']" tvg-name=" 'en']" tvg-logo="" group-title="📡 Diğer", 'en']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["hi", "en"]
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi', 'ta']" tvg-name=" 'ta']" tvg-logo="" group-title="📡 Diğer", 'ta']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi", "ta"]
-#EXTINF:-1 tvg-id="'id': 'movix'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "movix",
-#EXTINF:-1 tvg-id="'name': 'Movix VF'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Movix VF",
-#EXTINF:-1 tvg-id="subtitled)'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Movies and TV series in English & French (dubbed/subtitled)",
-#EXTINF:-1 tvg-id="'author': 'wooodyhood'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "wooodyhood",
-#EXTINF:-1 tvg-id="movix.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/movix.js",
-#EXTINF:-1 tvg-id="movix.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/XYrPQm87/movix.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'fr']" tvg-name=" 'fr']" tvg-logo="" group-title="📡 Diğer", 'fr']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "fr"]
-#EXTINF:-1 tvg-id="'id': 'nakios'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "nakios",
-#EXTINF:-1 tvg-id="'name': 'Nakios'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Nakios",
-#EXTINF:-1 tvg-id="'description': 'Mainly French, Some English" tvg-name=" Some English" tvg-logo="" group-title="📡 Diğer", Some English
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Mainly French, Some English & 4K Quality",
-#EXTINF:-1 tvg-id="'version': '3.8.2'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "3.8.2",
-#EXTINF:-1 tvg-id="'author': 'Wooodyhood'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Wooodyhood",
-#EXTINF:-1 tvg-id="nakios.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/nakios.js",
-#EXTINF:-1 tvg-id="nakios.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/nLwY1pJB/nakios.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['fr', 'en']" tvg-name=" 'en']" tvg-logo="" group-title="📡 Diğer", 'en']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["fr", "en"]
-#EXTINF:-1 tvg-id="'id': 'netmirror'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "netmirror",
-#EXTINF:-1 tvg-id="'name': 'NetMirror'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "NetMirror",
-#EXTINF:-1 tvg-id="'description': 'Streaming links from netmirr" tvg-name="'description': 'Streaming links from netmirr" tvg-logo="" group-title="📡 Diğer",'description': 'Streaming links from netmirr
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Streaming links from netmirror.",
-#EXTINF:-1 tvg-id="'version': '1.0.10'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.0.10",
-#EXTINF:-1 tvg-id="netmirror.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/netmirror.js",
-#EXTINF:-1 tvg-id="favicon.ico'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://net22.cc/favicon.ico",
-#EXTINF:-1 tvg-id="'supportsExternalPlayer': false" tvg-name="'supportsExternalPlayer': false" tvg-logo="" group-title="📡 Diğer",'supportsExternalPlayer': false
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"supportsExternalPlayer": false
-#EXTINF:-1 tvg-id="'id': 'persianstremio'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "persianstremio",
-#EXTINF:-1 tvg-id="'name': '🌸 PersianStremio'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🌸 PersianStremio",
-#EXTINF:-1 tvg-id="'description': 'Persian Stremio plugin for m" tvg-name="'description': 'Persian Stremio plugin for m" tvg-logo="" group-title="📡 Diğer",'description': 'Persian Stremio plugin for m
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Persian Stremio plugin for movies, series,and Persian media content in Iranian & English.",
-#EXTINF:-1 tvg-id="'version': '1.4.0'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.4.0",
-#EXTINF:-1 tvg-id="persianstremio.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/persianstremio.js",
-#EXTINF:-1 tvg-id="persian.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/qq6V2fTL/persian.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'pe']" tvg-name=" 'pe']" tvg-logo="" group-title="📡 Diğer", 'pe']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "pe"]
-#EXTINF:-1 tvg-id="'id': 'peachify'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "peachify",
-#EXTINF:-1 tvg-id="'name': '🍑 Peachify'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🍑 Peachify",
-#EXTINF:-1 tvg-id="Air) via Cloudflare Workers with AES-256-GCM" tvg-name="Air) via Cloudflare Workers with AES-256-GCM" tvg-logo="" group-title="📡 Diğer",Air) via Cloudflare Workers with AES-256-GCM
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Streams from peachify.top — 3 server sources (MovieBox/Holly/Air) via Cloudflare Workers with AES-256-GCM decryption",
-#EXTINF:-1 tvg-id="peachify.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/peachify.js",
-#EXTINF:-1 tvg-id="peachify.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/tCz8CDH3/peachify.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'hi', 'te', 'ta'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "hi", "te", "ta", "pt"]
-#EXTINF:-1 tvg-id="'id': 'playimdb'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "playimdb",
-#EXTINF:-1 tvg-id="'name': 'PlayIMDb'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "PlayIMDb",
-#EXTINF:-1 tvg-id="'description': 'High-Speed Direct Streaming" tvg-name="'description': 'High-Speed Direct Streaming" tvg-logo="" group-title="📡 Diğer",'description': 'High-Speed Direct Streaming
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "High-Speed Direct Streaming for Movies (IMDb ID Extract)",
-#EXTINF:-1 tvg-id="'author': 'PirateZoro9'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "PirateZoro9",
-#EXTINF:-1 tvg-id="playimdb.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/playimdb.js",
-#EXTINF:-1 tvg-id="imdb.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/KzjPtYWY/imdb.png",
-#EXTINF:-1 tvg-id="'id': 'purstream'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "purstream",
-#EXTINF:-1 tvg-id="'name': 'Purstream'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Purstream",
-#EXTINF:-1 tvg-id="multi-language (MULTI) from purstream.art.'" tvg-name="multi-language (MULTI) from purstream.art.'" tvg-logo="" group-title="📡 Diğer",multi-language (MULTI) from purstream.art.'
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Films and series in French (VF) / subtitled French (VOSTFR) / multi-language (MULTI) from purstream.art.",
-#EXTINF:-1 tvg-id="'version': '3.0.0'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "3.0.0",
-#EXTINF:-1 tvg-id="purstream.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/purstream.js",
-#EXTINF:-1 tvg-id="purstream.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/7L5shxmC/purstream.png",
-#EXTINF:-1 tvg-id="'id': 'showbox'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "showbox",
-#EXTINF:-1 tvg-id="'name': 'ShowBox'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "ShowBox",
-#EXTINF:-1 tvg-id="'description': 'ShowBox streaming with multi" tvg-name="'description': 'ShowBox streaming with multi" tvg-logo="" group-title="📡 Diğer",'description': 'ShowBox streaming with multi
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "ShowBox streaming with multiple quality options and versions",
-#EXTINF:-1 tvg-id="showbox.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/showbox.js",
-#EXTINF:-1 tvg-id="showbox.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/8c5XGzsx/showbox.png",
-#EXTINF:-1 tvg-id="'author': 'Phisher'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Phisher",
-#EXTINF:-1 tvg-id="'id': 'torrentio'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "torrentio",
-#EXTINF:-1 tvg-id="'name': '🧲 Torrentio'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🧲 Torrentio",
-#EXTINF:-1 tvg-id="'description': 'Torrentio – Torrent streamin" tvg-name="'description': 'Torrentio – Torrent streamin" tvg-logo="" group-title="📡 Diğer",'description': 'Torrentio – Torrent streamin
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Torrentio – Torrent streaming. Supports optional debrid services.",
-#EXTINF:-1 tvg-id="torrentio.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/torrentio.js",
-#EXTINF:-1 tvg-id="torrentio.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/ZRYTCy0T/torrentio.png",
-#EXTINF:-1 tvg-id="'id': 'vidrock'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vidrock",
-#EXTINF:-1 tvg-id="'name': '🪨 VidRock'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🪨 VidRock",
-#EXTINF:-1 tvg-id="vidrock.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vidrock.js",
-#EXTINF:-1 tvg-id="multivid.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/brxL7qg3/multivid.png",
-#EXTINF:-1 tvg-id="'version': '1.2.1'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "1.2.1",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=uhdmovies.pink&sz=128",
-#EXTINF:-1 tvg-id="'version': '2.0'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"version": "2.0",
-#EXTINF:-1 tvg-id="'id': 'vidlink'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vidlink",
-#EXTINF:-1 tvg-id="'name': 'VidLink'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "VidLink",
-#EXTINF:-1 tvg-id="'description': 'Vidlink streaming with encry" tvg-name="'description': 'Vidlink streaming with encry" tvg-logo="" group-title="📡 Diğer",'description': 'Vidlink streaming with encry
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Vidlink streaming with encrypted TMDB ID support for movies and TV shows",
-#EXTINF:-1 tvg-id="vidlink.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vidlink.js",
-#EXTINF:-1 tvg-id="vidlink.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/RZRHQd75/vidlink.png",
-#EXTINF:-1 tvg-id="'id': 'videasy'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "videasy",
-#EXTINF:-1 tvg-id="'name': 'VidEasy'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "VidEasy",
-#EXTINF:-1 tvg-id="'description': 'Videasy streaming with encry" tvg-name="'description': 'Videasy streaming with encry" tvg-logo="" group-title="📡 Diğer",'description': 'Videasy streaming with encry
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Videasy streaming with encrypted TMDB ID support for movies and TV shows",
-#EXTINF:-1 tvg-id="videasy.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/videasy.js",
-#EXTINF:-1 tvg-id="videasy.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/7LHYMtVV/videasy.png",
-#EXTINF:-1 tvg-id="'id': 'vidsrc'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vidsrc",
-#EXTINF:-1 tvg-id="'name': 'VidSrc'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "VidSrc",
-#EXTINF:-1 tvg-id="'description': 'Vidsrc - The best place to w" tvg-name="'description': 'Vidsrc - The best place to w" tvg-logo="" group-title="📡 Diğer",'description': 'Vidsrc - The best place to w
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Vidsrc - The best place to watch movies and TV shows online for free. Stream in 1080p HD",
-#EXTINF:-1 tvg-id="vidsrc.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vidsrc.js",
-#EXTINF:-1 tvg-id="vidsrc.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/ncMLBsLJ/vidsrc.png",
-#EXTINF:-1 tvg-id="'id': 'vixsrc'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vixsrc",
-#EXTINF:-1 tvg-id="'name': 'VixSrc'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "VixSrc",
-#EXTINF:-1 tvg-id="'description': 'VixSrc - The best place to w" tvg-name="'description': 'VixSrc - The best place to w" tvg-logo="" group-title="📡 Diğer",'description': 'VixSrc - The best place to w
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "VixSrc - The best place to watch movies and TV shows online for free. Stream in 1080p HD",
-#EXTINF:-1 tvg-id="vixsrc.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vixsrc.js",
-#EXTINF:-1 tvg-id="vixsrc.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/1tHrBvzs/vixsrc.png",
-#EXTINF:-1 tvg-id="'contentLanguage': ['en', 'Ita']" tvg-name=" 'Ita']" tvg-logo="" group-title="📡 Diğer", 'Ita']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["en", "Ita"]
-#EXTINF:-1 tvg-id="'id': 'vidfast'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vidfast",
-#EXTINF:-1 tvg-id="'name': 'VidFast'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "VidFast",
-#EXTINF:-1 tvg-id="'author': 'Dustincos'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Dustincos",
-#EXTINF:-1 tvg-id="vidfast.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vidfast.js",
-#EXTINF:-1 tvg-id="vidfast.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/0Qp8PSx5/vidfast.png",
-#EXTINF:-1 tvg-id="'id': 'vidlove'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vidlove",
-#EXTINF:-1 tvg-id="'name': '❤️ VidLove'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "❤️ VidLove",
-#EXTINF:-1 tvg-id="'author': 'Jeff'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Jeff",
-#EXTINF:-1 tvg-id="vidlove.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vidlove.js",
-#EXTINF:-1 tvg-id="'formats': ['mp4', 'm3u8', 'mkv']," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"formats": ["mp4", "m3u8", "mkv"],
-#EXTINF:-1 tvg-id="vidlove.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/ZRjQytBY/vidlove.png",
-#EXTINF:-1 tvg-id="'id': 'xpass'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "xpass",
-#EXTINF:-1 tvg-id="'name': 'XPass'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "XPass",
-#EXTINF:-1 tvg-id="TV by TMDB ID or IMDb ID'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Play Movie/TV by TMDB ID or IMDb ID",
-#EXTINF:-1 tvg-id="xpass.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/xpass.js",
-#EXTINF:-1 tvg-id="xpass.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/tgqNQxdy/xpass.png",
-#EXTINF:-1 tvg-id="'id': 'onlykdrama'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "onlykdrama",
-#EXTINF:-1 tvg-id="'name': '🫰 OnlyKDrama'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🫰 OnlyKDrama",
-#EXTINF:-1 tvg-id="'description': 'Asian Drama'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Asian Drama",
-#EXTINF:-1 tvg-id="'author': 'Moiz Ahmed + Codex'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Moiz Ahmed + Codex",
-#EXTINF:-1 tvg-id="onlykdrama.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/onlykdrama.js",
-#EXTINF:-1 tvg-id="onlykdrama.jpg'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/dtX84Gqc/onlykdrama.jpg",
-#EXTINF:-1 tvg-id="'contentLanguage': ['ko']" tvg-name="'contentLanguage': ['ko']" tvg-logo="" group-title="📡 Diğer",'contentLanguage': ['ko']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["ko"]
-#EXTINF:-1 tvg-id="'id': 'kisskh'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "kisskh",
-#EXTINF:-1 tvg-id="'name': '💋 Kisskh'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "💋 Kisskh",
-#EXTINF:-1 tvg-id="'description': 'Streams Korean dramas and mo" tvg-name="'description': 'Streams Korean dramas and mo" tvg-logo="" group-title="📡 Diğer",'description': 'Streams Korean dramas and mo
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Streams Korean dramas and movies from onlykdrama.top",
-#EXTINF:-1 tvg-id="'author': 'Michat88'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"author": "Michat88",
-#EXTINF:-1 tvg-id="kisskh.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/kisskh.js",
-#EXTINF:-1 tvg-id="kisskh.jpg'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/2yLnTzPP/kisskh.jpg",
-#EXTINF:-1 tvg-id="'contentLanguage': ['ko', 'ch', 'ja', 'th']" tvg-name=" 'th']" tvg-logo="" group-title="📡 Diğer", 'th']
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"contentLanguage": ["ko", "ch", "ja", "th"]
-#EXTINF:-1 tvg-id="'id': 'reanime'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "reanime",
-#EXTINF:-1 tvg-id="'name': 'Reanime'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Reanime",
-#EXTINF:-1 tvg-id="'description': 'Reanime anime streaming with" tvg-name="'description': 'Reanime anime streaming with" tvg-logo="" group-title="📡 Diğer",'description': 'Reanime anime streaming with
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Reanime anime streaming with automated AniList mapping and subtitle support",
-#EXTINF:-1 tvg-id="reanime.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/reanime.js",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=reanime.to&sz=128",
-#EXTINF:-1 tvg-id="'id': 'mapple'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "mapple",
-#EXTINF:-1 tvg-id="'name': 'Mapple'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Mapple",
-#EXTINF:-1 tvg-id="mapple.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Diğer",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/mapple.js",
-#EXTINF:-1 tvg-id="favicons" tvg-name="favicons" tvg-logo="" group-title="📡 Diğer",favicons
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://www.google.com/s2/favicons?domain=mapple.fun&sz=128",
-#EXTINF:-1 tvg-id="}" tvg-name="}" tvg-logo="" group-title="📡 Diğer",}
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/}
 #EXTINF:-1 tvg-id="4K TR: A HABER HD" tvg-name="4K TR: A HABER HD" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1064954896000000000000
 #EXTINF:-1 tvg-id="4K TR: BLOOMBERG HT HD" tvg-name="4K TR: BLOOMBERG HT HD" tvg-logo="" group-title="📡 Haber",4K TR: BLOOMBERG HT HD
@@ -5872,8 +5172,6 @@ https://kool.ws/live/play/960578312
 https://kool.ws/live/play/1910048817
 #EXTINF:-1 tvg-id="TGRT Belgesel" tvg-name="TGRT Belgesel" tvg-logo="" group-title="📡 Haber",TGRT Belgesel
 https://kool.ws/live/play/3925938631
-#EXTINF:-1 tvg-id="EURO STAR TV" tvg-name="TRT 2" tvg-logo="" group-title="📡 Haber",TRT 2
-https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tur/estar.m3u8
 #EXTINF:-1 tvg-id=" STAR TV" tvg-name="TRT 2" tvg-logo="" group-title="📡 Haber",TRT 2
 http://trn03.tulix.tv/gt-star-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Now TV" tvg-name="Now TV" tvg-logo="" group-title="📡 Haber",Now TV
@@ -5900,8 +5198,6 @@ http://95.174.71.114/TR-CNN-TURK/tracks-v1a1/mono.m3u8
 http://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3mk01mkmk01mkapp=7c4bb802-0c41-409e-8cd2-799984995694
 #EXTINF:-1 tvg-id=" A HABER" tvg-name="A HABER" tvg-logo="" group-title="📡 Haber",A HABER
 https://b.fulltvizle.com/ahaber/playlist.m3u8
-#EXTINF:-1 tvg-id="Sozcu TV" tvg-name="Sozcu TV" tvg-logo="" group-title="📡 Haber",Sozcu TV
-https://raw.githubusercontent.com/tecotv2025/tecotv/refs/heads/main/playlist/Sozcu_Tv.m3u8
 #EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Haber",Tele 1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Haber",TGRT Haber
@@ -5926,8 +5222,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3030241554.m3u8
 #EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Haber",TRABZON HABER 61 TV HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
-#EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 #EXTINF:-1 tvg-id="EKOL TV" tvg-name="EKOL TV (1080p 25fps)" tvg-logo="" group-title="📡 Haber",EKOL TV (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2706210049.m3u8
 #EXTINF:-1 tvg-id="KRT" tvg-name="KRT (1080p 25fps)" tvg-logo="" group-title="📡 Haber",KRT (1080p 25fps)
@@ -6494,9 +5788,9 @@ https://vidmody.com/mm/tt35079363/main/index.m3u8
 https://vidmody.com/mm/tt14685602/main/index.m3u8
 #EXTINF:-1 tvg-id="Hemme'nin Öldüğü Günlerden Biri (2024)" tvg-name="Hemme'nin Öldüğü Günlerden Biri (2024)" tvg-logo="" group-title="📡 Sinema",Hemme'nin Öldüğü Günlerden Biri (2024)
 https://vidmody.com/mm/tt33030347/main/index.m3u8
-#EXTINF:-1 tvg-id="0,190,281_.jpg" group-title="✨YERLI FILM✨",Nemlizade (2024)" tvg-name="0,190,281_.jpg' group-title='✨YERLI FILM✨',Nemlizade (2024)" tvg-logo="" group-title="📡 Sinema",0,190,281_.jpg' group-title='✨YERLI FILM✨',Nemlizade (2024)
+#EXTINF:-1 tvg-id="0,190,281_.jpg" tvg-name="Nemlizade (2024)" tvg-logo="" group-title="📡 Sinema",Nemlizade (2024)
 https://vidmody.com/mm/tt34339057/main/index.m3u8
-#EXTINF:-1 tvg-id="0,190,281_.jpg" group-title="✨YERLI FILM✨",0000 Kilometre (2024)" tvg-name="0,190,281_.jpg' group-title='✨YERLI FILM✨',0000 Kilometre (2024)" tvg-logo="" group-title="📡 Sinema",0,190,281_.jpg' group-title='✨YERLI FILM✨',0000 Kilometre (2024)
+#EXTINF:-1 tvg-id="0,190,281_.jpg" tvg-name="0000 Kilometre (2024)" tvg-logo="" group-title="📡 Sinema",0000 Kilometre (2024)
 https://vidmody.com/mm/tt31852587/main/index.m3u8
 #EXTINF:-1 tvg-id="Durak-Emre Altuğ-Görkem Yeltan-Deniz Şen Hamzaoğlu-Gerilim (2016)" tvg-name="Durak-Emre Altuğ-Görkem Yeltan-Deniz Şen Hamzaoğlu-Gerilim (2016)" tvg-logo="" group-title="📡 Sinema",Durak-Emre Altuğ-Görkem Yeltan-Deniz Şen Hamzaoğlu-Gerilim (2016)
 https://vidmody.com/mm/tt5612326/main/index.m3u8
@@ -6606,7 +5900,7 @@ https://vidmody.com/mm/tt22394800/main/index.m3u8
 https://vidmody.com/mm/tt21482312/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Anunnakiler (2024)" tvg-name="TR Anunnakiler (2024)" tvg-logo="" group-title="📡 Sinema",TR Anunnakiler (2024)
 https://vidmody.com/mm/tt33504617/main/index.m3u8
-#EXTINF:-1 tvg-id="0,280,280_.jpg" group-title="✨YERLI FILM✨",TR Turkler Cildirmis Olmali 2 Mavi Vatan (2024)" tvg-name="0,280,280_.jpg' group-title='✨YERLI FILM✨',TR Turkler Cildirmis Olmali 2 Mavi Vatan (2024)" tvg-logo="" group-title="📡 Sinema",0,280,280_.jpg' group-title='✨YERLI FILM✨',TR Turkler Cildirmis Olmali 2 Mavi Vatan (2024)
+#EXTINF:-1 tvg-id="0,280,280_.jpg" tvg-name="TR Turkler Cildirmis Olmali 2 Mavi Vatan (2024)" tvg-logo="" group-title="📡 Sinema",TR Turkler Cildirmis Olmali 2 Mavi Vatan (2024)
 https://vidmody.com/mm/tt23667286/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Arap Kadri (2024)" tvg-name="TR Arap Kadri (2024)" tvg-logo="" group-title="📡 Sinema",TR Arap Kadri (2024)
 https://vidmody.com/mm/tt29551250/main/index.m3u8
@@ -6650,7 +5944,7 @@ https://vidmody.com/mm/tt28350395/main/index.m3u8
 https://vidmody.com/mm/tt11849874/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Dreamcoin (2022)" tvg-name="TR Dreamcoin (2022)" tvg-logo="" group-title="📡 Sinema",TR Dreamcoin (2022)
 https://vidmody.com/mm/tt16711756/main/index.m3u8
-#EXTINF:-1 tvg-id="0,190,281_.jpg" group-title="✨YERLI FILM✨",TR Dilemma (2024)" tvg-name="0,190,281_.jpg' group-title='✨YERLI FILM✨',TR Dilemma (2024)" tvg-logo="" group-title="📡 Sinema",0,190,281_.jpg' group-title='✨YERLI FILM✨',TR Dilemma (2024)
+#EXTINF:-1 tvg-id="0,190,281_.jpg" tvg-name="TR Dilemma (2024)" tvg-logo="" group-title="📡 Sinema",TR Dilemma (2024)
 https://vidmody.com/mm/tt31918070/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Mutluyuz (2023)" tvg-name="TR Mutluyuz (2023)" tvg-logo="" group-title="📡 Sinema",TR Mutluyuz (2023)
 https://vidmody.com/mm/tt30644187/main/index.m3u8
@@ -6736,7 +6030,7 @@ https://vidmody.com/mm/tt15193040/main/index.m3u8
 https://vidmody.com/mm/tt23334464/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Mihrez 2 Cin Padisahi (2022)" tvg-name="TR Mihrez 2 Cin Padisahi (2022)" tvg-logo="" group-title="📡 Sinema",TR Mihrez 2 Cin Padisahi (2022)
 https://vidmody.com/mm/tt22263080/main/index.m3u8
-#EXTINF:-1 tvg-id="0,190,281_.jpg" group-title="✨YERLI FILM✨",TR Vay Babam Vay (2021)" tvg-name="0,190,281_.jpg' group-title='✨YERLI FILM✨',TR Vay Babam Vay (2021)" tvg-logo="" group-title="📡 Sinema",0,190,281_.jpg' group-title='✨YERLI FILM✨',TR Vay Babam Vay (2021)
+#EXTINF:-1 tvg-id="0,190,281_.jpg" tvg-name="TR Vay Babam Vay (2021)" tvg-logo="" group-title="📡 Sinema",TR Vay Babam Vay (2021)
 https://vidmody.com/mm/tt13324510/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Yasakli Koy (2022)" tvg-name="TR Yasakli Koy (2022)" tvg-logo="" group-title="📡 Sinema",TR Yasakli Koy (2022)
 https://vidmody.com/mm/tt17632256/main/index.m3u8
@@ -6744,7 +6038,7 @@ https://vidmody.com/mm/tt17632256/main/index.m3u8
 https://vidmody.com/mm/tt12587236/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Iz Surucu (2022)" tvg-name="TR Iz Surucu (2022)" tvg-logo="" group-title="📡 Sinema",TR Iz Surucu (2022)
 https://vidmody.com/mm/tt21990210/main/index.m3u8
-#EXTINF:-1 tvg-id="0,190,281_.jpg" group-title="✨YERLI FILM✨",TR Hic Bir Yere Cikmayan Yol (2022)" tvg-name="0,190,281_.jpg' group-title='✨YERLI FILM✨',TR Hic Bir Yere Cikmayan Yol (2022)" tvg-logo="" group-title="📡 Sinema",0,190,281_.jpg' group-title='✨YERLI FILM✨',TR Hic Bir Yere Cikmayan Yol (2022)
+#EXTINF:-1 tvg-id="0,190,281_.jpg" tvg-name="TR Hic Bir Yere Cikmayan Yol (2022)" tvg-logo="" group-title="📡 Sinema",TR Hic Bir Yere Cikmayan Yol (2022)
 https://vidmody.com/mm/tt24517146/main/index.m3u8
 #EXTINF:-1 tvg-id="TR Iblis Karanligin Sahibi (2022)" tvg-name="TR Iblis Karanligin Sahibi (2022)" tvg-logo="" group-title="📡 Sinema",TR Iblis Karanligin Sahibi (2022)
 https://vidmody.com/mm/tt19357834/main/index.m3u8
@@ -7086,170 +6380,6 @@ https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/sinemax-dram
 https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/sinemax-komedi.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sinemax Türk" tvg-logo="https://digitaliptvx.com/duzenle/logo/wm_85faa32c851c47.png" group-title="📡 Sinema",Sinemax Türk
 https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/sinemax-turk.m3u8
-#EXTINF:-1 tvg-id="'supportedTypes': ['movie', 'tv']," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"supportedTypes": ["movie", "tv"],
-#EXTINF:-1 tvg-id="'movie'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"movie",
-#EXTINF:-1 tvg-id="'description': '1Shows- Movies | Series in 4" tvg-name="'description': '1Shows- Movies | Series in 4" tvg-logo="" group-title="📡 Sinema",'description': '1Shows- Movies | Series in 4
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "1Shows- Movies | Series in 4k, 1080p, 720p & 480p",
-#EXTINF:-1 tvg-id="'supportedTypes': ['movie', 'tv', 'anime']," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"supportedTypes": ["movie", "tv", "anime"],
-#EXTINF:-1 tvg-id="'id': 'allmovieland'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "allmovieland",
-#EXTINF:-1 tvg-id="'name': 'AllMovieLand'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "AllMovieLand",
-#EXTINF:-1 tvg-id="'description': 'AllMovieLand streaming provi" tvg-name="'description': 'AllMovieLand streaming provi" tvg-logo="" group-title="📡 Sinema",'description': 'AllMovieLand streaming provi
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "AllMovieLand streaming provider with multi-language support",
-#EXTINF:-1 tvg-id="allmovieland.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/allmovieland.js",
-#EXTINF:-1 tvg-id="allmovieland.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/hhWqkVQs/allmovieland.png",
-#EXTINF:-1 tvg-id="'description': 'Movies via AnimeZeY, indexed" tvg-name=" indexed" tvg-logo="" group-title="📡 Sinema", indexed
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Movies via AnimeZeY, indexed by TMDB",
-#EXTINF:-1 tvg-id="'id': 'cinemacity'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "cinemacity",
-#EXTINF:-1 tvg-id="'name': 'CinemaCity'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "CinemaCity",
-#EXTINF:-1 tvg-id="cinemacity.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/cinemacity.js",
-#EXTINF:-1 tvg-id="cinemacity.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/XYjKhS3b/cinemacity.png",
-#EXTINF:-1 tvg-id="'id': 'ctgmovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "ctgmovies",
-#EXTINF:-1 tvg-id="'name': 'CTGMovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "CTGMovies",
-#EXTINF:-1 tvg-id="'description': 'English | Hindi Movies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "English | Hindi Movies",
-#EXTINF:-1 tvg-id="ctgmovies.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/ctgmovies.js",
-#EXTINF:-1 tvg-id="ctgmovies.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/jSQmk9B3/ctgmovies.png",
-#EXTINF:-1 tvg-id="'id': 'dahmermovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "dahmermovies",
-#EXTINF:-1 tvg-id="'name': 'Dahmermovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Dahmermovies",
-#EXTINF:-1 tvg-id="'description': '1080p Movies from Dahmermovi" tvg-name="'description': '1080p Movies from Dahmermovi" tvg-logo="" group-title="📡 Sinema",'description': '1080p Movies from Dahmermovi
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "1080p Movies from Dahmermovies",
-#EXTINF:-1 tvg-id="dahmermovies.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/dahmermovies.js",
-#EXTINF:-1 tvg-id="dhamermovies.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/hGt3dV6Z/dhamermovies.png",
-#EXTINF:-1 tvg-id="'id': 'dahmermovies-tv'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "dahmermovies-tv",
-#EXTINF:-1 tvg-id="'name': 'Dahmermovies-TV'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Dahmermovies-TV",
-#EXTINF:-1 tvg-id="dahmermovies-4k.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/dahmermovies-4k.js",
-#EXTINF:-1 tvg-id="'description': '1080p Movies in Multi-Lang'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "1080p Movies in Multi-Lang",
-#EXTINF:-1 tvg-id="'description': 'FibWatch movie and TV stream" tvg-name="'description': 'FibWatch movie and TV stream" tvg-logo="" group-title="📡 Sinema",'description': 'FibWatch movie and TV stream
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "FibWatch movie and TV streams with episode selection",
-#EXTINF:-1 tvg-id="'description': '4K • 1080p Movies & Series i" tvg-name="'description': '4K • 1080p Movies & Series i" tvg-logo="" group-title="📡 Sinema",'description': '4K • 1080p Movies & Series i
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "4K • 1080p Movies & Series in Multi Language",
-#EXTINF:-1 tvg-id="'id': 'gramcinema'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "gramcinema",
-#EXTINF:-1 tvg-id="'name': 'GramCinema'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "GramCinema",
-#EXTINF:-1 tvg-id="gramcinema.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/gramcinema.js",
-#EXTINF:-1 tvg-id="gramcinema.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/WbNPW7Jv/gramcinema.png",
-#EXTINF:-1 tvg-id="'id': 'hindmoviez'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "hindmoviez",
-#EXTINF:-1 tvg-id="'name': 'HindMoviez'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "HindMoviez",
-#EXTINF:-1 tvg-id="hindmoviez.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/hindmoviez.js",
-#EXTINF:-1 tvg-id="hindmoviez.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/5t55Csm4/hindmoviez.png",
-#EXTINF:-1 tvg-id="'id': 'moviebox'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "moviebox",
-#EXTINF:-1 tvg-id="'name': 'MovieBox'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "MovieBox",
-#EXTINF:-1 tvg-id="'description': 'MovieBox streaming with mult" tvg-name="'description': 'MovieBox streaming with mult" tvg-logo="" group-title="📡 Sinema",'description': 'MovieBox streaming with mult
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "MovieBox streaming with multiple language support (DASH + MP4)",
-#EXTINF:-1 tvg-id="moviebox.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/moviebox.js",
-#EXTINF:-1 tvg-id="'id': 'movieblast'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "movieblast",
-#EXTINF:-1 tvg-id="'name': 'MovieBlast'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "MovieBlast",
-#EXTINF:-1 tvg-id="movieblast.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/movieblast.js",
-#EXTINF:-1 tvg-id="movieblast.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/qqkLSyhN/movieblast.png",
-#EXTINF:-1 tvg-id="'id': 'moviesdrive'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "moviesdrive",
-#EXTINF:-1 tvg-id="'name': 'MoviesDrive'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "MoviesDrive",
-#EXTINF:-1 tvg-id="'description': 'MoviesDrive streaming with H" tvg-name="'description': 'MoviesDrive streaming with H" tvg-logo="" group-title="📡 Sinema",'description': 'MoviesDrive streaming with H
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "MoviesDrive streaming with HubCloud and Google Drive extraction",
-#EXTINF:-1 tvg-id="moviesdrive.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/moviesdrive.js",
-#EXTINF:-1 tvg-id="'id': 'moviesmod'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "moviesmod",
-#EXTINF:-1 tvg-id="'name': 'MoviesMod'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "MoviesMod",
-#EXTINF:-1 tvg-id="'description': 'Movie and TV show streams fr" tvg-name="'description': 'Movie and TV show streams fr" tvg-logo="" group-title="📡 Sinema",'description': 'Movie and TV show streams fr
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Movie and TV show streams from MoviesMod with multiple quality options",
-#EXTINF:-1 tvg-id="moviesmod.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/moviesmod.js",
-#EXTINF:-1 tvg-id="'id': 'movieshunt'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "movieshunt",
-#EXTINF:-1 tvg-id="'name': '🎬 MoviesHunt'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "🎬 MoviesHunt",
-#EXTINF:-1 tvg-id="'description': 'Hollywood & Bollywood Movies" tvg-name="'description': 'Hollywood & Bollywood Movies" tvg-logo="" group-title="📡 Sinema",'description': 'Hollywood & Bollywood Movies
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Hollywood & Bollywood Movies in Multi Language",
-#EXTINF:-1 tvg-id="'supportedTypes': ['movie']," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"supportedTypes": ["movie"],
-#EXTINF:-1 tvg-id="movieshunt.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/movieshunt.js",
-#EXTINF:-1 tvg-id="movieshunt.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/3Rc34LJj/movieshunt.png",
-#EXTINF:-1 tvg-id="'id': 'movies4u'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "movies4u",
-#EXTINF:-1 tvg-id="'name': 'Movies4u'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "Movies4u",
-#EXTINF:-1 tvg-id="'description': 'Hollywood, Bollywood movies" tvg-name=" Bollywood movies" tvg-logo="" group-title="📡 Sinema", Bollywood movies
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Hollywood, Bollywood movies including web series, & Hindi dubbed movies in HD quality",
-#EXTINF:-1 tvg-id="movies4u.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/movies4u.js",
-#EXTINF:-1 tvg-id="movies4u.jpg'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/J0QG1QhQ/movies4u.jpg",
-#EXTINF:-1 tvg-id="'id': 'uhdmovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "uhdmovies",
-#EXTINF:-1 tvg-id="'name': 'UHDMovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "UHDMovies",
-#EXTINF:-1 tvg-id="'description': 'UHD Movies streaming with mu" tvg-name="'description': 'UHD Movies streaming with mu" tvg-logo="" group-title="📡 Sinema",'description': 'UHD Movies streaming with mu
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "UHD Movies streaming with multiple resolution",
-#EXTINF:-1 tvg-id="uhdmovies.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/uhdmovies.js",
-#EXTINF:-1 tvg-id="'id': 'vegamovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "vegamovies",
-#EXTINF:-1 tvg-id="'name': 'VegaMovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "VegaMovies",
-#EXTINF:-1 tvg-id="'description': 'VegaMovies streaming with hi" tvg-name="'description': 'VegaMovies streaming with hi" tvg-logo="" group-title="📡 Sinema",'description': 'VegaMovies streaming with hi
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "VegaMovies streaming with high-quality direct links",
-#EXTINF:-1 tvg-id="vegamovies.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/vegamovies.js",
-#EXTINF:-1 tvg-id="vegamovies.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/TwYK26jn/vegamovies.png",
-#EXTINF:-1 tvg-id="'description': 'Stream movies and TV shows f" tvg-name="'description': 'Stream movies and TV shows f" tvg-logo="" group-title="📡 Sinema",'description': 'Stream movies and TV shows f
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Stream movies and TV shows from vidfast.pro.",
-#EXTINF:-1 tvg-id="'description': 'Movie and TV show streams fr" tvg-name="'description': 'Movie and TV show streams fr" tvg-logo="" group-title="📡 Sinema",'description': 'Movie and TV show streams fr
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Movie and TV show streams from MovieBox, LookMovie, VidnNest etc",
-#EXTINF:-1 tvg-id="'id': 'zinkmovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "zinkmovies",
-#EXTINF:-1 tvg-id="'name': 'ZinkMovies'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "ZinkMovies",
-#EXTINF:-1 tvg-id="'description': 'Bollywood Movies, Hollywood" tvg-name=" Hollywood" tvg-logo="" group-title="📡 Sinema", Hollywood
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Bollywood Movies, Hollywood Movies, South Indian Movies, Hindi Dubbed Movies, Web Series, OTT Releases, & Trending Cinema",
-#EXTINF:-1 tvg-id="zinkmovies.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/zinkmovies.js",
-#EXTINF:-1 tvg-id="zinkmovies.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Sinema",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/XqCZyCgp/zinkmovies.png",
-#EXTINF:-1 tvg-id="'description': 'Mapple multi-hoster movies a" tvg-name="'description': 'Mapple multi-hoster movies a" tvg-logo="" group-title="📡 Sinema",'description': 'Mapple multi-hoster movies a
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Mapple multi-hoster movies and TV streaming with PoW session verification and direct HLS streams",
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 1 HD" tvg-name="4K TR: EUROSPORT 1 HD" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 1 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2078862937000000000000
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 2 HD" tvg-name="4K TR: EUROSPORT 2 HD" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 2 HD
@@ -7874,8 +7004,6 @@ https://g1b.d72577a9dd0ec74.cfd/ex1/mono.m3u8
 https://matchora-edge.newpee.workers.dev/hls/913394/index.m3u8?t=OTEzMzk0fDE3OTcwNzMwMTF8fHx8Yjg4ZDQ2YjQ.pjlJ6m20ZFhqYtyiL6FTCVAAMjtdqlVmvNUP-lDwHM0
 #EXTINF:-1 tvg-id="🟡 Sarı Spor 3" tvg-name="🟡 Sarı Spor 3" tvg-logo="" group-title="📡 Spor",🟡 Sarı Spor 3
 https://matchora-edge.newpee.workers.dev/hls/913392/index.m3u8?t=OTEzMzkyfDE3OTcwNzMwMTV8fHx8Yjg4ZDQ2YjQ.h-b3FjYVxJbUw6qa2g3phkDVAmShdlsRx1ygpLN4MrU
-#EXTINF:-1 tvg-id="🟡 Sarı Spor 4" tvg-name="🟡 Sarı Spor 4" tvg-logo="" group-title="📡 Spor",🟡 Sarı Spor 4
-https://raw.githubusercontent.com/Playtvapp/Playdeneme/main/channels/Exxen_HD.m3u8
 #EXTINF:-1 tvg-id="🟡 Sarı Spor 5" tvg-name="🟡 Sarı Spor 5" tvg-logo="" group-title="📡 Spor",🟡 Sarı Spor 5
 https://matchora-edge.newpee.workers.dev/hls/913388/index.m3u8?t=OTEzMzg4fDE3OTcwNzMwMjB8fHx8Yjg4ZDQ2YjQ.ajMjd1hNURdeFwBv28af87PzqVSS_P996vnbVEA2mXc
 #EXTINF:-1 tvg-id="🟡 Sarı Spor 6" tvg-name="🟡 Sarı Spor 6" tvg-logo="" group-title="📡 Spor",🟡 Sarı Spor 6
@@ -10408,7 +9536,7 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor HD" tvg-logo="" group-title="📡 Spor",HT Spor HD
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="5' tvg-logo='https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv85.png' tvg-lang='tr' group-title='🇹🇷 SPOR KANALLARI',TV8.5 HD" tvg-logo="" group-title="📡 Spor",5' tvg-logo='https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv85.png' tvg-lang='tr' group-title='🇹🇷 SPOR KANALLARI',TV8.5 HD
+#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8.5 HD" tvg-logo="" group-title="📡 Spor",TV8.5 HD
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV HD" tvg-logo="" group-title="📡 Spor",FB TV HD
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
@@ -10632,8 +9760,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3343300331.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 1" tvg-name="TIVIBU SPOR 1" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 1
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1159899920.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Spor",Tivibu Spor
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 3 HD" tvg-name="BEIN SPORTS 3 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 3 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1797459602.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS HABER FHD" tvg-name="BEIN SPORTS HABER FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS HABER FHD (1080p 25fps)
@@ -11070,7 +10196,7 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3508477481000000000000
 #EXTINF:-1 tvg-id="4K TR: TV8 HD" tvg-name="4K TR: TV8 HD" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2693299013000000000000
-#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="4K TR: TV8,5 HD" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8,5 HD
+#EXTINF:-1 tvg-id="4K TR: TV8,5 HD" tvg-name="5 HD" tvg-logo="" group-title="📡 Ulusal",5 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1886743624000000000000
 #EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F759245925000000000000
@@ -11350,7 +10476,7 @@ https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AGPDnC7n9eOSV9usjn
 https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LR5yOl1b63tOcteQbIHAfFf08g_WkuvVIMYUV2BdrD69gk58prkBNNUHZnQ_fxaihn7q2Ei8yeG8fOsXPcwKfN7Bj55Y7FJ81pFklXQ_0dn_Qd4tQfjHoqqkdlsKn9HdQ_XoeP7Yp9qmQ69VdEQv08qrYe7QjkvcDYLtzpdjgBpAVWl16DxfyMbzvb8jCi746SgELnKfF_2mGywm6NWmayoZ5xSpDno6TKHdXSY8BldkYI3j5mwhS3eWx-TZJ1mWjsqTKG2vCbnguwvKO7zo2PmaylFRdd4A0EXX6k7W3_xW41vzdosM55SQN8RyFaMV/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8 HD (1)
 http://185.244.37.56:8008/sunshine/RsJ8lxHYcTPCtFPxaaMrrdMNah95Amkpz3WD9WYP5thmF-HzsTWTWNdWSl9x2OqmYnIHYDtnkOewpRV1uQ3hqga9EVxgPBK4BOjAbgmsXJJuR1KJrYhxzm8J7oxGezWBF79fMdMw3Vqy7ytN0Wy3lqOyq5V-0Ov_aiWb9j0DxfPtNgRZ_mi6C-2W96y8WVfAGUJI2yrYHqcoQJNAkO_ZBWnAnGpWSv-81s7YSGM-u0JuGWFxjWLysExaOJUCkMk6HRB4JEarZDsloZgQlZRoXQrtzvj-4t1hWYAJ_DI92kli4W369nLNY_NJM998Ksq6/hls/index.m3u8
-#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8,5 HD (1)
+#EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="5 HD (1)" tvg-logo="" group-title="📡 Ulusal",5 HD (1)
 http://31.43.191.154:8008/sunshine/JY2eD1UtQ3y2phvOSbzNnQGe5JeJ0DoN8cd9YTBeADgQ_Sk_Q6YAvqEnjbjqpaI1q7M1S6-tiuD4kJ-UPl_ChWnYlu6mgHFB7nXEMTiNQidAAcgx-6VUPhFMBiYtXba9QPTfuct1o7QwuTbYcMfgqYKhtfI9MvVXYJoC5klz2LMUHrxZfkLU5SIeCjkpdbcl6EVC0LbPUMAR1Vh34-0vxs-u9uOxlqvql13RqSu5fkKFonvZEMM_J93AsFb98at1Ww-bgYVNNQrUfz4X7GYDihdIjEDHPhKfKsdG6K3mGAYtINzhbTTqDeQqwvfr3mRs/hls/index.m3u8
 #EXTINF:-1 tvg-id="5STAR.uk" tvg-name="5 STAR (1)" tvg-logo="" group-title="📡 Ulusal",5 STAR (1)
 https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/j8reUHc45I4Gc0apW2UMPj88foJWS20pe73H6Ej_uCrnc23xWm2r4i9qmHrzjFloRlYTtlzLd8JfMbwl_J9dk1aZ4Duq7Ayz5UgUvmE8uar4nHuIBD_AtOOhpT6JtNRdOCcJlaanVp9gBScgLvUzZjeoK5neO775aABx46dTjCRfsO_svACvNoBQ40CEiiHpl3qykwYlb3DQukesqgmjH8RhNt8W6FesCiw_m6eH4f6TYRReuBN_-oVZUY_9JaTwseOOjvbOhhYSYeVLVI_eb4L5EupCYTwltIUsB3GWUALArUL28VfFkzYSTw5r68T9/hls/index.m3u8
@@ -11968,8 +11094,6 @@ https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/trt-eba-lise
 https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/trt-genc.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV42" tvg-logo="https://digitaliptvx.com/duzenle/logo/d98ba184f0665b2e.png" group-title="📡 Ulusal",TV42
 https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/tv42.m3u8
-#EXTINF:-1 tvg-id="'description': 'VidRock - 1080p 480p and 360" tvg-name="'description': 'VidRock - 1080p 480p and 360" tvg-logo="" group-title="📡 Ulusal",'description': 'VidRock - 1080p 480p and 360
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "VidRock - 1080p 480p and 360p",
 #EXTINF:-1 tvg-id="AKSARAY KANAL 68" tvg-name="AKSARAY KANAL 68" tvg-logo="" group-title="📡 Yerel",AKSARAY KANAL 68
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F955806672000000000000
 #EXTINF:-1 tvg-id="ANTALYA KANAL V" tvg-name="ANTALYA KANAL V" tvg-logo="" group-title="📡 Yerel",ANTALYA KANAL V
@@ -12474,16 +11598,6 @@ https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/disney-chann
 https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/disney-xd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Nicktoons" tvg-logo="https://digitaliptvx.com/duzenle/logo/7090e8918af3ad1c.png" group-title="📡 Çocuk",Nicktoons
 https://digitaliptvx.com/duzenle/play/u/Mehmet/p/R6xgtqXx/1907/main/nicktoons.m3u8
-#EXTINF:-1 tvg-id="'id': 'topcartoons'," tvg-name="Kanal" tvg-logo="" group-title="📡 Çocuk",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"id": "topcartoons",
-#EXTINF:-1 tvg-id="'name': 'TopCartoons'," tvg-name="Kanal" tvg-logo="" group-title="📡 Çocuk",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"name": "TopCartoons",
-#EXTINF:-1 tvg-id="'description': 'Popular cartoons streaming'," tvg-name="Kanal" tvg-logo="" group-title="📡 Çocuk",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"description": "Popular cartoons streaming",
-#EXTINF:-1 tvg-id="topcartoons.js'," tvg-name="Kanal" tvg-logo="" group-title="📡 Çocuk",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"filename": "providers/topcartoons.js",
-#EXTINF:-1 tvg-id="topcartoons.png'," tvg-name="Kanal" tvg-logo="" group-title="📡 Çocuk",Kanal
-https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/"logo": "https://i.postimg.cc/3xVsbwp8/topcartoons.png",
 # === 📺 DİZİLER ===
 #EXTINF:-1 tvg-id="" tvg-name="Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory" tvg-logo="" group-title="Diziler | HD Cehennemi | TR Dublaj",Bertie Gregory Kurtlarla Yüz Yüze - Wolves Up Close with Bertie Gregory
 https://www.hdfilmcehennemi.nl/dizi/wolves-up-close-with-bertie-gregory-2026-1/
