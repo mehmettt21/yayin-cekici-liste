@@ -13,6 +13,7 @@ import re
 import time
 import json as _json
 from urllib.request import Request, urlopen
+from urllib.parse import quote as _urlquote
 
 UA = ("Mozilla/5.0 (Linux; Android 13; SM-G991B) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124 Mobile Safari/537.36")
@@ -52,6 +53,20 @@ def _jina_get(url, sn):
     return r.status, r.read(3_000_000).decode("utf-8", "replace")
 
 
+def _allorigins_get(url, sn):
+    r = urlopen(Request("https://api.allorigins.win/raw?url="
+                        + _urlquote(url, safe=""), headers={"User-Agent": UA}),
+                timeout=sn)
+    return r.status, r.read(3_000_000).decode("utf-8", "replace")
+
+
+def _codetabs_get(url, sn):
+    r = urlopen(Request("https://api.codetabs.com/v1/proxy?quest="
+                        + _urlquote(url, safe=""), headers={"User-Agent": UA}),
+                timeout=sn)
+    return r.status, r.read(3_000_000).decode("utf-8", "replace")
+
+
 def _urllib_get(url, sn):
     r = urlopen(Request(url, headers={"User-Agent": UA,
                                       "Accept": "*/*",
@@ -67,7 +82,9 @@ def get(url, sn=25, log=None):
     """(ok, metin, kanal-adı) — merdiven-sırayla; 200-olmayanlar-denilir."""
     global _KANALLAR
     for ad, fn in (("curl_cffi", _curl_get), ("cloudscraper", _scraper_get),
-                   ("jina-render", _jina_get), ("urllib", _urllib_get)):
+                   ("jina-render", _jina_get),
+                   ("allorigins", _allorigins_get), ("codetabs", _codetabs_get),
+                   ("urllib", _urllib_get)):
         try:
             st, metin = fn(url, sn)
             _bas = (metin or "")[:2500].lower()
