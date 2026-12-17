@@ -1129,6 +1129,14 @@ def tam_tur():
         anahtar = "klasik:" + (ad or s)
         ok, sure, r = sonuc.get(anahtar, (False, 0, "yok"))
         if ok and isinstance(r, list) and r:
+            # v119h: doğrudan-playlist (.m3u/.m3u8/.json-list) kaynak-atribüsyonu
+            # — panel-kaynak_durum bu-URL ile birebir-eşleşir (yoksa stream-
+            # hostlara dağılır ve panel 0-yayın-gösterir)
+            _low = (s or "").lower()
+            if _low.endswith((".m3u", ".m3u8")) or _low.endswith(".json"):
+                for _e in r:
+                    if not _e.get("kaynak"):
+                        _e["kaynak"] = s
             ent = ent + r
             print("✅ %s: %s kanal" % (ad or s, len(r)), flush=True)
         else:
