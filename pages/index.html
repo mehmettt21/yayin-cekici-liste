@@ -161,7 +161,24 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 .ajanDurum.beklemede{background:#88888822;color:var(--ikinci)}
 .ajanDurum.calisiyor{background:#3c8fe522;color:#7ab8f0;animation:ajansNabiz 1.2s infinite}
 .ajansFeedSatir{padding:3px 0;border-bottom:1px dashed var(--cizgi)}
-</style></head><body>
+</style><style>
+html{scroll-behavior:smooth}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.p.aktif{animation:fadeUp .28s ease}
+.kart,.heroTile,.ajanTile,.satir{transition:transform .16s ease,box-shadow .16s ease,background .15s ease}
+.kart:hover,.heroTile:hover{transform:translateY(-2px)}
+.kart:active,.heroTile:active{transform:scale(.985)}
+.satir:hover{background:var(--kart2)}
+.tab{transition:color .15s ease,background .15s ease}
+.skel{border-radius:14px;background:linear-gradient(100deg,var(--kart2) 40%,var(--kart) 50%,var(--kart2) 60%);background-size:200% 100%;animation:skm 1.1s infinite linear}
+@keyframes skm{to{background-position:-200% 0}}
+.mnav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--kart);border-top:1px solid var(--cizgi);padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around}
+.mnav button{background:none;border:none;color:var(--ikinci);font-size:.58rem;font-weight:800;display:grid;justify-items:center;gap:2px;padding:4px 8px}
+.mnav button.aktif{color:var(--vurgu)}
+.mnav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+@media(max-width:760px){.mnav{display:flex}body{padding-bottom:62px}}
+</style>
+</head><body>
 <div class="ustsabit">
 <header><div class="logo"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></div><div class="hbas"><h1>Yayın Çekici Web</h1><p id="ust">Yükleniyor…</p></div><span class="pro-rozet">PRO</span></header>
 <nav class="tabs">
@@ -220,7 +237,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <div class="cips" id="cipsyil" style="max-width:860px;margin:0 auto"></div>
 <div class="cips" id="kaynakcips" style="max-width:860px;margin:0 auto"></div>
 <h2 id="kaynakBaslik" style="display:none;max-width:860px;margin:18px auto 10px;font-size:1.05rem;text-align:center"></h2>
-<div class="izge" id="izge" style="max-width:860px"></div>
+<div class="izge" id="izge" style="max-width:860px"><div class="skel" style="height:150px"></div><div class="skel" style="height:150px"></div><div class="skel" style="height:150px"></div><div class="skel" style="height:150px"></div><div class="skel" style="height:150px"></div><div class="skel" style="height:150px"></div></div>
 <p class="bilgi" style="max-width:860px;margin:14px auto 0">▶︎ Chrome'da http yayınlar bloklanabilir: kanala dokun → linki kopyala → IPTV/VLC uygulamasında aç. Bu sayfa sonsuz sabittir (GitHub CDN).</p>
 
 </section>
@@ -318,7 +335,8 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
   <button class="btn" id="httpmodBtn" style="min-width:110px">🔓 AÇIK</button>
  </div>
  <div id="kaynaklar"><p class="bilgi">Yükleniyor…</p></div>
- <div class="etik" style="margin-top:12px">🔗 Bağlantı ekle — site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk</div>
+ <div class="etik" style="margin-top:12px">🔗 Bağlantı ekle (SINIRSIZ) — site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk</div>
+ <p class="bilgi" style="margin:2px 0 0">🥷 Her-eklenen-için-kesin-çekim: WAF-rotasyonu-(6-katman) + mirror + Wayback + embed-aşma — bot-mutlaka-bir-şey-çekmeye-çalışır.</p>
  <div class="ara" style="margin-top:0">
   <input id="ySite" placeholder="➕ Kaynak linkini yapıştır…" autocomplete="off" style="flex:1">
   <button class="btn" id="yEkle" style="width:auto;padding:0 16px">Ekle</button>
@@ -2001,12 +2019,14 @@ function sekDegistir(ad){
  ['izleme','vod','baglanti','kaynak','ayar'].forEach(function(a){
   var s=$('p-'+a);if(s)s.classList.toggle('aktif',a===ad);
   var t=$('tab-'+a);if(t)t.classList.toggle('aktif',a===ad);
+  var m=$('mnav-'+a);if(m)m.classList.toggle('aktif',a===ad);
  });
  try{localStorage.setItem('sekme',ad)}catch(e){}
  try{window.scrollTo(0,SEK_SCROLL[ad]||0)}catch(e){window.scrollTo(0,0)}
 }
 ['izleme','vod','baglanti','kaynak','ayar'].forEach(function(a){
- var b=$('tab-'+a);if(b)b.onclick=function(){sekDegistir(a)}
+ var b=$('tab-'+a);if(b)b.onclick=function(){sekDegistir(a)};
+ var m=$('mnav-'+a);if(m)m.onclick=function(){sekDegistir(a);try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){window.scrollTo(0,0)}}
 });
 (function(){var s='izleme';try{s=localStorage.getItem('sekme')||'izleme'}catch(e){}
  if(['izleme','vod','baglanti','kaynak','ayar'].indexOf(s)<0)s='izleme';sekDegistir(s)})();
@@ -2502,4 +2522,11 @@ if(location.hash && location.hash.indexOf('#ghp')===0){
 fetch('guncellik.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){if(!$('ust').textContent.includes('kanal'))$('ust').textContent='Sabit adres · bot güncellemesi: '+d.guncelleme}).catch(function(){});
 yukle();kaynakYukle();runDurum();ajansYukle();
 </script>
+<nav class="mnav" id="mnav">
+ <button id="mnav-izleme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 9.5v5l4-2.5z"/></svg>İzleme</button>
+ <button id="mnav-vod"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4-2.5z"/></svg>VOD</button>
+ <button id="mnav-baglanti"><svg viewBox="0 0 24 24"><path d="M9.5 14.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 1 0-5.7-5.7l-1.2 1.2M14.5 9.5a4 4 0 0 0-5.7 0L6 12.3a4 4 0 1 0 5.7 5.7l1.2-1.2"/></svg>Bağlantı</button>
+ <button id="mnav-kaynak"><svg viewBox="0 0 24 24"><path d="M5 19a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M4 11a9 9 0 0 1 9 9M4 5a15 15 0 0 1 15 15"/></svg>Kaynaklar</button>
+ <button id="mnav-ayar"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7.5" cy="17" r="2"/></svg>Ayarlar</button>
+</nav>
 </body></html>
