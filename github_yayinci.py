@@ -158,7 +158,8 @@ def kategori_grubu(k):
     g = (k.get("grup") or "").strip()
     if g.startswith(("📡 Spor", "📡 Belgesel", "📡 Haber",
                      "📡 Ulusal", "📡 Müzik", "📡 Çocuk", "📡 Sinema", "📡 Yerel",
-                     "📡 Diğer", "Filmler", "Diziler")):
+                     "📡 Diğer", "📡 Canlı Yayınlar | Vavoo",
+                     "Filmler", "Diziler")):
         return g
     u = str(k.get("url") or "")
     if "Diziler" in g:
@@ -195,10 +196,13 @@ def kategori_grubu(k):
             paket = "Cloudstream"
         elif g.lower().startswith("dosya"):
             paket = "Dosya"
+        elif g.startswith("Vavoo |"):  # v119o: Vavoo-APK-API hattı
+            paket = "Vavoo"
         if paket:
             parca = [p for p in parca
                      if p.lower() not in ("apk", "📦 apk", "nuvio",
-                                          "cloudstream", "dosya", "📁 dosya")]
+                                          "cloudstream", "dosya", "📁 dosya",
+                                          "vavoo")]
             alt = " | ".join(p for p in parca if p)
             return ("%s | %s | %s" % (baslik, paket, alt)) if alt else ("%s | %s" % (baslik, paket))
         # v110 İÇERİK-KATEGORİSİ (kullanıcı-istegi): canlı yayınlar
