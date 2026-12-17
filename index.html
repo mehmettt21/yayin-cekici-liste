@@ -358,6 +358,7 @@ html{scroll-behavior:smooth}
  <div id="kaynaklar"><p class="bilgi">Yükleniyor…</p></div>
  <div class="etik" style="margin-top:12px">🔗 Bağlantı ekle (SINIRSIZ) — site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk</div>
  <p class="bilgi" style="margin:2px 0 0">🥷 Her-eklenen-için-kesin-çekim: WAF-rotasyonu-(6-katman) + mirror + Wayback + embed-aşma — bot-mutlaka-bir-şey-çekmeye-çalışır.</p>
+ <p class="bilgi" style="margin:2px 0 0">📦 <b>APK-URL-ajanı:</b> <b>.apk</b>-ile-biten-link-yapıştır → bot-paketi-indirir (80MB'a-kadar) → assets/res-raw + <b>classes.dex</b> string-pool + binary-XML + native-.so + gizli/şifreli-katmanlar-(b64/hex/XOR/AES)-içindeki m3u/m3u8/JSON-yayınları-otomatik-hasat eder → <b>APK | paket-adı</b>-grubuyla-listeye.</p>
  <div class="ara" style="margin-top:0">
   <input id="ySite" placeholder="➕ Kaynak linkini yapıştır…" autocomplete="off" style="flex:1">
   <button class="btn" id="yEkle" style="width:auto;padding:0 16px">Ekle</button>
@@ -1797,7 +1798,7 @@ function kaynakCiz(){
    if(dc===cip)eq=KDUR[d];
   });
   if(eq!=null)return eq;
-  var KW=['wiospor','tvvoo','ntv.cx','bigbull','beyazelma','hdfilmcehennemi','geil','freedomx','ddizimom','dizisol','dizifilmizle','dizibox','digitaliptvx','anthology','all-in-one-nuvio','nuviotr'];
+  var KW=['wiospor','tvvoo','ntv.cx','bigbull','beyazelma','hdfilmcehennemi','geil','freedomx','ddizimom','dizisol','dizifilmizle','dizibox','digitaliptvx','anthology','all-in-one-nuvio','nuviotr','apk'];
   for(var i=0;i<KW.length;i++){
    if(tam.indexOf(KW[i])>-1){
     var t=0,bul=0;
@@ -1903,7 +1904,8 @@ var AJANLAR=[
  {ad:'Dil-Sağlığı',emoji:'🌍',rol:'TR-dil-tutarlılık-tespiti'},
  {ad:'Ölü-Sayacı',emoji:'🧮',rol:'ana-ölü-envanteri (olu_yayin.json)'},
  {ad:'Kalite-Aracı',emoji:'🎬',rol:'4K/1080/720-UltraHD-liste-yazıcı'},
- {ad:'Kalite-Denetcisi',emoji:'📊',rol:'kalite-dosyaları-sağlığı'}];
+ {ad:'Kalite-Denetcisi',emoji:'📊',rol:'kalite-dosyaları-sağlığı'},
+ {ad:'APK-URL-Ajanı',emoji:'📦',rol:'.apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('http_modu.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){HTTPMOD=d;ajansCiz()}).catch(function(){HTTPMOD=null;ajansCiz()});
