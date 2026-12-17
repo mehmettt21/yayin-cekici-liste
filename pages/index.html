@@ -313,6 +313,10 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
 <div class="kart">
  <h2>Kaynaklar &amp; Tarama</h2>
  <p>Bot şunları düzenli tarayıp yayınları listelere ekler:</p>
+ <div class="kartk" style="margin:6px 0 10px;display:flex;align-items:center;gap:10px;justify-content:space-between">
+  <div><b>🔓 HTTP-Modu (engelli-aşma)</b><br><small class="bilgi" id="httpmodAciklama"></small></div>
+  <button class="btn" id="httpmodBtn" style="min-width:110px">🔓 AÇIK</button>
+ </div>
  <div id="kaynaklar"><p class="bilgi">Yükleniyor…</p></div>
  <div class="etik" style="margin-top:12px">🔗 Bağlantı ekle — site / m3u / JSON / Stremio / Nuvio / Cloudstream / .apk</div>
  <div class="ara" style="margin-top:0">
@@ -329,7 +333,7 @@ header{position:sticky;top:8px;z-index:40;max-width:884px;margin:0 auto 14px;pad
  <p class="bilgi" id="dosyaDurum" style="display:none"></p>
  <div class="dl" style="margin-top:10px">
   <button class="btn btn2" id="tazele">⚡ Şimdi Tazele (GitHub botu)</button>
-  <button class="btn" id="arsivBtn">🧨 TÜM-ARŞİVİ-SÜPÜR (14-ajan)</button>
+  <button class="btn" id="arsivBtn">🧨 TÜM-ARŞİVİ-SÜPÜR (44-ajan)</button>
   <span class="bilgi" id="runDurum" style="align-self:center"></span>
  </div>
  <p class="bilgi" id="kuyrukDurum" style="display:none"></p>
@@ -1116,6 +1120,7 @@ function oynat(u,meta,zorla){
  $('yHiz').style.display='inline-block';
  v.src=u;pipKur();
  v.onerror=function(){
+  if(/^http:\/\//i.test(u||'')&&HTTPMOD_ACIK&&typeof SECMELI!=='undefined'&&SECMELI&&!SECMELI._relaydendi){SECMELI._relaydendi=true;durumYaz('🔓 HTTP-Modu: engel-aşma — relay-ile-deneniyor…');relayDene(u,meta);return}
   var _sy=(typeof SECMELI!=='undefined'&&SECMELI&&SECMELI.embed_yedek&&!SECMELI._yedekdendi)?SECMELI:null;
   if(_sy){_sy._yedekdendi=true;durumYaz('🎬 Direkt-yayın-yanıt-vermedi — yedek-embed-e-geçiliyor…');oynat(_sy.embed_yedek);return}
   durumYaz('⚠ Bu format tarayıcıda açılamadı.',[
@@ -1459,8 +1464,7 @@ function ac(i){
  $('yLink').value=k.url;
  sunucuCiz(k);
  alternatifCiz(k);
- if(/^http:\/\//i.test(k.url||'')){oynatDur();relayDene(k.url,k)}
- else if(k.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=k.url;$('yNot').style.display='block'}
+ if(k.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=k.url;$('yNot').style.display='block'}
  else oynat(k.url);
  $('yaprak').style.display='flex';
  try{if(!(history.state&&history.state.yc))history.pushState({yc:1},'')}catch(e){}
@@ -1706,17 +1710,47 @@ $('hepsiCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici
 $('cdnCopy').onclick=function(){kop('https://cdn.jsdelivr.net/gh/mehmettt21/yayin-cekici-liste@main/get.php','📋 jsDelivr ayna-kopyalandı — her ağda çalışır')};
 $('rawCopy').onclick=function(){kop('https://raw.githubusercontent.com/mehmettt21/yayin-cekici-liste/main/get.php','📋 raw ayna-kopyalandı')};
 /* ---------- kaynaklar ---------- */
+var HTTPMOD_ACIK=true;try{HTTPMOD_ACIK=(localStorage.getItem('httpmod')||'acik')==='acik'}catch(e){}
+function httpmodCiz(){
+ var b=$('httpmodBtn');if(!b)return;
+ b.textContent=HTTPMOD_ACIK?'🔓 AÇIK':'🔒 KAPALI';
+ b.style.background=HTTPMOD_ACIK?'':'#3a3a3a';
+ $('httpmodAciklama').textContent=HTTPMOD_ACIK
+  ?'AÇIK: tazele-dersen-engelli/WAF-kaynaklar-dahil-HER-ŞEY-aşılmaya-çalışılır (merdiven+arşiv+14-kaynak-süpürge) — http-yayınlar-korunur, oynatmada-relay-aşması'
+  :'KAPALI: standart-hafif-tarama — engelli-kaynaklar-atlanır (http-yayınlar-yine-silinmez)';
+}
+$('httpmodBtn').onclick=function(){
+ HTTPMOD_ACIK=!HTTPMOD_ACIK;
+ try{localStorage.setItem('httpmod',HTTPMOD_ACIK?'acik':'kapali')}catch(e){}
+ httpmodCiz();
+ toast(HTTPMOD_ACIK?'🔓 HTTP-Modu-AÇIK — ⚡Şimdi-Tazele-dersen-engelli-kaynaklar-da-aşılır':'🔒 HTTP-Modu-KAPALI — standart-tarama');
+};
+httpmodCiz();
 var SITELER=[];
 function kaynakCiz(){
  function say(s){
-  var h=String(s).replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/:\d+$/,'').toLowerCase();
   var tam=String(s).toLowerCase();
-  var n=0;
+  var cip=tam.replace(/^https?:\/\//,'');
+  if(KDUR[tam]!=null)return KDUR[tam];
+  if(KDUR[cip]!=null)return KDUR[cip];
+  var eq=null;
   Object.keys(KDUR).forEach(function(d){
-   var dl=String(d).toLowerCase();
-   if(dl.indexOf(h)>-1||h.indexOf(dl)>-1||tam.indexOf(dl)>-1)n+=KDUR[d];
+   var dc=String(d).toLowerCase().replace(/^https?:\/\//,'');
+   if(dc===cip)eq=KDUR[d];
   });
-  return n;
+  if(eq!=null)return eq;
+  var KW=['wiospor','tvvoo','ntv.cx','bigbull','beyazelma','hdfilmcehennemi','geil','freedomx','ddizimom','dizisol','dizifilmizle','dizibox','digitaliptvx','anthology','all-in-one-nuvio','nuviotr'];
+  for(var i=0;i<KW.length;i++){
+   if(tam.indexOf(KW[i])>-1){
+    var t=0,bul=0;
+    Object.keys(KDUR).forEach(function(d){
+     if(String(d).toLowerCase().indexOf(KW[i])>-1){t+=KDUR[d];bul++}
+    });
+    if(bul>0)return t;
+    break;
+   }
+  }
+  return 0;
  }
  function sayNedir(s){
   var n=say(s);
@@ -1724,8 +1758,11 @@ function kaynakCiz(){
   var tam=String(s).toLowerCase();
   for(var i=ISTEK_SONUC.length-1;i>=0;i--){
    if(String(ISTEK_SONUC[i].url||'').toLowerCase()===tam){
-    var nd=String(ISTEK_SONUC[i].neden||'yayın bulunamadı').replace(/</g,'&lt;');
+    var so=String(ISTEK_SONUC[i].sonuc||'');
+    var nd=String(ISTEK_SONUC[i].neden||'').replace(/</g,'&lt;');
     if(nd.length>72)nd=nd.slice(0,72)+'…';
+    if(so.indexOf('✅')===0)return{n:0,durum:' · <b style="color:#6fd68f">'+so.slice(1).trim()+'</b>'};
+    if(so.indexOf('🛡')===0)return{n:0,durum:' · <span style="color:#e8b96f">'+so.slice(1).trim()+'</span>'};
     return{n:0,durum:' · <span style="color:#e5533c">💀 ÖLÜ: '+nd+' · Sil-e — ya-da-yeniden-dene</span>'};
    }
   }
@@ -1787,7 +1824,8 @@ var AJANLAR=[
  {ad:'Şüpheli-Avçısı',emoji:'🕵',rol:'Tokenli-url-tespiti'},
  {ad:'Kuyruk-Bekçisi',emoji:'📫',rol:'Ekleme-kuyruk-kolonu'},
  {ad:'Panel-Uyumu',emoji:'🧿',rol:'Panel-sayacı↔liste-tutarlılığı'},
- {ad:'HTTP-Modu-Ajanı',emoji:'🔓',rol:'http-yayın-açma-sigortası'}];
+ {ad:'HTTP-Modu-Ajanı',emoji:'🔓',rol:'http-yayın-açma-sigortası'},
+ {ad:'Kaynak-Doktoru',emoji:'🩺',rol:'kaynak-panel-tazeliği (son-tur-dürüst-durum)'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
  fetch('http_modu.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){HTTPMOD=d;ajansCiz()}).catch(function(){HTTPMOD=null;ajansCiz()});
@@ -2105,7 +2143,7 @@ function tetikle(url,msj,sil,arsivx){
  tokenIste(function(tk){
   fetch('https://api.github.com/repos/mehmettt21/yayin-cekici-liste/actions/workflows/kaynak-ekle.yml/dispatches',{
    method:'POST',headers:{'Authorization':'token '+tk,'Accept':'application/vnd.github+json'},
-   body:JSON.stringify({ref:'main',inputs:{url:url||'',sil:sil||'',arsiv:(typeof arsivx!=='undefined'&&arsivx)||''}})
+   body:JSON.stringify({ref:'main',inputs:{url:url||'',sil:sil||'',arsiv:(typeof arsivx!=='undefined'&&arsivx)||'',httpmod:HTTPMOD_ACIK?'1':'0'}})
   }).then(function(r){
    if(r.status===204){toast(msj);runDurum()}
    else if(r.status===401){toast('🔑 Anahtar geçersiz — yeniden gir');anahtarYenile()}
