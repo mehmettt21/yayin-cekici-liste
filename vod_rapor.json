@@ -1,17 +1,17 @@
 {
- "film_katalog": 721,
- "film_ok": 544,
+ "film_katalog": 791,
+ "film_ok": 596,
  "film_supurge": 0,
- "film_olu": 177,
- "film_direkt": 322,
- "film_dusen": 354,
+ "film_olu": 195,
+ "film_direkt": 347,
+ "film_dusen": 390,
  "dizi_katalog": 80,
  "dizi_ok_meta": 80,
  "bolum_katalog": 2400,
- "bolum_ok": 419,
+ "bolum_ok": 186,
  "bolum_supurge": 0,
  "bolum_direkt": 0,
- "bolum_dusen": 1454,
- "sure_sn": 808,
- "zaman": "2026-12-15T18:03:22Z"
+ "bolum_dusen": 1257,
+ "sure_sn": 806,
+ "zaman": "2026-12-17T05:16:59Z"
 }
