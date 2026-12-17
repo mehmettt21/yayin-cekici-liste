@@ -356,28 +356,18 @@ def _xtream_dosyalari(kimlik=None):
     login = json.dumps({
         "user_info": {"username": kim["kullanici"], "password": kim["sifre"],
                       "message": "", "auth": 1, "status": "Active",
-                      "exp_date": "1893456000", "is_trial": "0",
-                      "active_conns": "0", "created_at": "1577836800",
+                      "exp_date": None, "is_trial": "0",
+                      "active_conns": "0", "created_at": "0",
                       "max_connections": str(kim["baglanti"]),
                       "allowed_output_formats": ["m3u8", "ts"]},
-        "server_info": {"url": "mehmettt21.github.io", "port": "443",
+        "server_info": {"url": "raw.githubusercontent.com", "port": "443",
                         "https_port": "443", "server_protocol": "https",
                         "rtmp_port": "0", "timezone": "Europe/Istanbul",
                         "timestamp_now": int(time.time()), "time_offset": "0"},
     }, ensure_ascii=False).encode("utf-8")
-    # v119k: APP-UYUMLULUK —
-    #  get.m3u = get.php-ile-birebir AMA .m3u uzantısıyla DOĞRU-MIME
-    #  (GitHub-Pages .php'yi application/x-httpd-php verir — çok-app-bunda
-    #   liste-ayrıştırıp-spin'e-takılır; .m3u audio/x-mpegurl döner)
-    #  panel_api.php = bazı-appler-login-oncesi-bunu-çağırır (login-aynı)
-    #  xmltv.php = minimal-geçerli-EPG — app-EPG-adımında-404'te-takılmasın
-    xmltv = (b'<?xml version="1.0" encoding="UTF-8"?>\n'
-             b'<tv generator-info-name="YayinCekici"></tv>\n')
     # liste.m3u: uzantısı .m3u — TÜM IPTV programlarının direkt kabul ettiği form
     # canli.m3u: SADECE canlı yayınlar — dizi/film canlıdan AYRI playlist
-    return {"get.php": m3u, "get.m3u": m3u, "liste.m3u": m3u,
-            "player_api.php": login, "panel_api.php": login,
-            "xmltv.php": xmltv,
+    return {"get.php": m3u, "liste.m3u": m3u, "player_api.php": login,
             "canli.m3u": m3u_profesyonel(kanallar, []),
             "hepsi.json": hepsi_json}
 

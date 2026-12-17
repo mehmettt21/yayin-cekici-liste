@@ -297,16 +297,6 @@ html{scroll-behavior:smooth}
  </div>
  <p style="margin-top:8px" class="bilgi">ℹ Bu linkler sayfanın kendi alanından (GitHub Pages) servis edilir — bot push'undan <b>~1 dk</b> sonra tazelenir (5 dk CDN bekleme yok). "Xtream API" girişinde kategori listesi boş gelirse uygulamada <b>"Playlist URL / M3U URL"</b> modunu seç (yukarıdaki get.php linki).</p>
  <div class="ayrac" style="margin:14px 0 0"></div>
- <div class="kart" style="margin-top:14px">
-  <div class="etik">📱 APP-UYUMLULUK — Xtream/Smart-IPTV appleri (Xtreme-Play, Smarters, XCIPTV…)</div>
-  <p class="bilgi">1️⃣ <b>Xtream-API-modu</b>: Sunucu <b>mehmettt21.github.io</b> · HTTPS-✓ · Port <b>443</b> · Kullanıcı <b>yayin</b> · Şifre <b>cekici6703</b> — hesap-2030'e-kadar-(exp-fix'li). App-kategoride-takılırsa (statik-hosting-FAQ-limiti):</p>
-  <p class="bilgi">2️⃣ <b>M3U/Playlist-modu</b>-(HER-app'te-çalışır): URL → <b>get.m3u</b> — get.php-ile-BİREBİR ama DOĞRU-MIME (x-httpd-php-sorunu-olan-appler-için) · Hızlı-(sadece-canlı): <b>canli.m3u</b> · Yavaş-abağda-mirror: jsDelivr</p>
-  <div class="dl" style="margin-top:6px;gap:8px;flex-wrap:wrap">
-   <a class="btn kucuk btn2" href="get.m3u" download="get.m3u">⬇ get.m3u indir</a>
-   <button class="btn kucuk btn2" id="getm3uCopy">📋 get.m3u URL kopyala</button>
-   <button class="btn kucuk btn2" id="canliCopy2">📋 canli.m3u kopyala</button>
-  </div>
- </div>
  <div class="ayrac" style="margin:14px 0 0"></div>
  <div class="etik" style="margin-top:12px">🌍 Aynalar — github.io açılmayan ağlarda da çalışır (her yerde kullanım)</div>
  <div class="kod" id="cdnurl">https://cdn.jsdelivr.net/gh/mehmettt21/yayin-cekici-liste@main/get.php</div>
@@ -1746,8 +1736,6 @@ $('kKaydet').onclick=function(){
 $('urlCopy').onclick=function(){kop(document.getElementById('geturl').textContent.replace(/&amp;/g,'&'),'📋 Playlist URL kopyalandı')};
 $('tumCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/tum.m3u','📋 TÜM kanallar URL kopyalandı')};
 $('hepsiCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/hepsi.m3u','📋 HEPSİ URL kopyalandı (canlı+film+dizi)')};
-$('getm3uCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/get.m3u','📋 get.m3u URL kopyalandı — app M3U-moduna yapıştır')};
-$('canliCopy2').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/canli.m3u','📋 canli.m3u (sadece-canlı) kopyalandı')};
 $('q4c').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/4k.m3u','📋 4K-UltraHD listesi kopyalandı')};
 $('q1c').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/1080.m3u','📋 1080p listesi kopyalandı')};
 $('q7c').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/720.m3u','📋 720p listesi kopyalandı')};
