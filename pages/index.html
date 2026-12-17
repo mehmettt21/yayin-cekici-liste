@@ -1459,7 +1459,8 @@ function ac(i){
  $('yLink').value=k.url;
  sunucuCiz(k);
  alternatifCiz(k);
- if(k.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=k.url;$('yNot').style.display='block'}
+ if(/^http:\/\//i.test(k.url||'')){oynatDur();relayDene(k.url,k)}
+ else if(k.embed){oynatDur();$('yPlayer').style.display='none';var fr=$('yFrame');fr.style.display='block';fr.src=k.url;$('yNot').style.display='block'}
  else oynat(k.url);
  $('yaprak').style.display='flex';
  try{if(!(history.state&&history.state.yc))history.pushState({yc:1},'')}catch(e){}
@@ -1742,7 +1743,7 @@ function kaynakCiz(){
  });
 }
 /* ---- v106 BOT-AJANSI-PANELİ ---- */
-var AJANS_SON=null,AJANS_STAT=null;
+var AJANS_SON=null,AJANS_STAT=null,HTTPMOD=null;
 var AJANLAR=[
  {ad:'Keşif-Ajanı',emoji:'🔍',rol:'Kaynak-tarama-komutanı'},
  {ad:'İstek-Ajanı',emoji:'📥',rol:'Kuyruk-işleyici (ekle/sil)'},
@@ -1785,9 +1786,11 @@ var AJANLAR=[
  {ad:'Başlık-Doktoru',emoji:'🧵',rol:'Başlık-hijyeni'},
  {ad:'Şüpheli-Avçısı',emoji:'🕵',rol:'Tokenli-url-tespiti'},
  {ad:'Kuyruk-Bekçisi',emoji:'📫',rol:'Ekleme-kuyruk-kolonu'},
- {ad:'Panel-Uyumu',emoji:'🧿',rol:'Panel-sayacı↔liste-tutarlılığı'}];
+ {ad:'Panel-Uyumu',emoji:'🧿',rol:'Panel-sayacı↔liste-tutarlılığı'},
+ {ad:'HTTP-Modu-Ajanı',emoji:'🔓',rol:'http-yayın-açma-sigortası'}];
 function ajansYukle(){
  fetch('ajans.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){AJANS_SON=d;ajansCiz()}).catch(function(){AJANS_SON=null;ajansCiz()});
+ fetch('http_modu.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){HTTPMOD=d;ajansCiz()}).catch(function(){HTTPMOD=null;ajansCiz()});
  fetch('kaynak_durum.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
   var k=0;((d&&d.kaynaklar)||[]).forEach(function(x){k+=x.kanal||0});
   AJANS_STAT=AJANS_STAT||{};AJANS_STAT.kaynak=((d&&d.kaynaklar)||[]).length;AJANS_STAT.kanal=k;ajansCiz()}).catch(function(){});
@@ -1798,7 +1801,7 @@ function ajansCiz(){
  var g=$('ajansGrid');if(!g)return;
  var kayit={};((AJANS_SON&&AJANS_SON.ajanlar)||[]).forEach(function(a){kayit[a.ad]=a});
  var u=$('ajansUst');
- if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_SON?' · <b style="color:#6fd68f">42/42-ajan-hazır ✓</b>':'')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
+ if(u)u.innerHTML=((AJANS_SON)?('Son-tur: <b style="color:var(--vurgu)">'+AJANS_SON.tur+'</b> · '+(AJANS_SON.zaman||'').slice(0,16).replace('T',' ')+' UTC · '+((AJANS_SON.sure_sn||0)|0)+'-sn · '+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevi'):'Ajans-ilk-görevini-bekliyor (saatlik-tur-veya-⚡-görevle)')+(AJANS_SON?' · <b style="color:#6fd68f">'+((AJANS_SON.ajanlar||[]).length)+'/'+((AJANS_SON.ajanlar||[]).length)+'-ajan-görevli ✓</b>':'')+(HTTPMOD&&HTTPMOD.mod==='acik'?' · <b style="color:#6fd68f">🔓 HTTP-modu-AÇIK ('+(HTTPMOD.http||0)+'-http-yayın-korunur)</b>':'')+(AJANS_STAT&&AJANS_STAT.kaynak?(' · <b>'+AJANS_STAT.kaynak+'</b>-kaynak · <b>'+AJANS_STAT.kanal+'</b>-kanal'):'')+(AJANS_STAT&&AJANS_STAT.film!=null?(' · <b>'+AJANS_STAT.film+'</b>-film/<b>'+AJANS_STAT.dizi+'</b>-dizi'):'');
  g.innerHTML=AJANLAR.map(function(a){
   var k=kayit[a.ad],cal=window.BOT_CALISIYOR&&a.ad==='Keşif-Ajanı';
   var durum=cal?'calisiyor':(k?(k.durum||'hazir'):'hazir');
