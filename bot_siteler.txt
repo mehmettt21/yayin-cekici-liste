@@ -18,3 +18,9 @@ https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json
 https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json
 https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/manifest.json
 https://geil.to/#/
+
+# v119h: engelli-manifest-icerikleri KAYNAKLARIN KENDI direkt-playlist'lerinden asilir
+https://raw.githubusercontent.com/falsisdev/anthology/main/providers/M3U/Liste/canli.m3u
+https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/film.m3u
+https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/dizi.m3u
+https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/canli.m3u
