@@ -1755,11 +1755,25 @@ def tam_tur():
         # eski-ÖLÜ/sırada-panelleri-dürüst-güncel-duruma-çeker (geil-örneği:
         # 12.12-dead-kaydı-5-gün-sürdü — artık-her-tur-yenilenir)
         _t0 = time.time()
+        # PRİMER: kaynak_durum.json (cikti_tazele-1339'da-YAZILDI — kanıtla-dolu);
+        # fallback: gy._kaynak_durumu() canlı-hesap
+        _kd = {}
         try:
-            import github_yayinci as _gy
-            _kd = _gy._kaynak_durumu() or {}
+            _kdf = json.load(open(os.path.join(ROOT, "kaynak_durum.json"),
+                                  encoding="utf-8"))
+            _kd = {str(x.get("site", "")).lower(): int(x.get("kanal", 0) or 0)
+                   for x in (_kdf.get("kaynaklar") or [])}
         except Exception:
             _kd = {}
+        if not _kd:
+            try:
+                import github_yayinci as _gy
+                _kd = {str(x.get("site", "")).lower(): int(x.get("kanal", 0) or 0)
+                       for x in (_gy._kaynak_durumu().get("kaynaklar") or [])}
+            except Exception:
+                _kd = {}
+        print('🩺 doktor-_kd-üst5: %s' % sorted(_kd.items(),
+              key=lambda x: -x[1])[:5], flush=True)
         try:
             _es = json.load(open(os.path.join(ROOT, "istek_sonuc.json"),
                                  encoding="utf-8"))
