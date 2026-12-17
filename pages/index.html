@@ -311,9 +311,9 @@ html{scroll-behavior:smooth}
  <div class="ayrac" style="margin:14px 0 0"></div>
  <div class="kart" style="margin-top:14px">
   <div class="etik">📦 APK-HASAT-STUDYOSU — APK-dosyası-yükle-veya-URL-ver → yayın-çek (tamamen-tarayıcında)</div>
-  <p class="bilgi">1️⃣ <b>Dosya-yükle:</b> cihazından-.apk-seç → assets/m3u/JSON + <b>classes.dex</b>-string-katmanları-taranır → M3U-indir-veya-kopyala. 2️⃣ <b>URL:</b> .apk-linki-ver-(host-izinliyse-anında; CORS-engelliyse-bot-turunda-otomatik-hasat). Dosya-cihazından-çıkmaz.</p>
+  <p class="bilgi">1️⃣ <b>Dosya-yükle:</b> cihazından-<b>.apk/.xapk/.apks/.apkm</b>-seç → iç-APK'ler-otomatik-açılır → assets/m3u/JSON + <b>classes.dex</b>-katmanları-taranır; Vavoo-tipi-API'li-paketlerde-🛰-katalog-butonu-ÇALIŞAN-streamler-verir. 2️⃣ <b>URL:</b> .apk-linki-ver-(host-izinliyse-anında; CORS-engelliyse-bot-turunda-otomatik-hasat). Dosya-cihazından-çıkmaz.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 4px;align-items:center">
-   <input type="file" id="apkDosyaIn" accept=".apk,application/vnd.android.package-archive" style="max-width:220px;font-size:12px">
+   <input type="file" id="apkDosyaIn" accept=".apk,.xapk,.apks,.apkm,application/vnd.android.package-archive" style="max-width:220px;font-size:12px">
    <button class="btn kucuk btn2" id="apkDosyaBtn">📦 Dosyadan-hasat</button>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin:4px 0;align-items:center">
@@ -1765,7 +1765,7 @@ $('hepsiCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici
 $('getm3uCopy').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/get.m3u','📋 get.m3u URL kopyalandı — app M3U-moduna yapıştır')};
 $('canliCopy2').onclick=function(){kop('https://mehmettt21.github.io/yayin-cekici-liste/canli.m3u','📋 canli.m3u (sadece-canlı) kopyalandı')};
 /* ═══ v119m APK-HASAT-STUDYOSU — dosya+URL, tamamen-tarayıcıda ═══ */
-var apkSonuc=[],apkPak='apk-hasat',apkKat={dex:0,xml:0,so:0,asset:0,dgr:0,arsc:0};
+var apkSonuc=[],apkPak='apk-hasat',apkKat={dex:0,xml:0,so:0,asset:0,dgr:0,arsc:0},apkVavoo=null,apkVBase=['https://geil.to','https://vavoo.to','https://kool.to'];
 function apkU16(v,o){return v[o]|(v[o+1]<<8)}
 function apkU32(v,o){return ((v[o]|(v[o+1]<<8)|(v[o+2]<<16)|(v[o+3]<<24))>>>0)}
 function apkBek(){return new Promise(function(r){setTimeout(r,25)})}
@@ -1775,7 +1775,11 @@ function apkMetin(u8){try{return new TextDecoder('utf-8',{fatal:false}).decode(u
 function apkLatin(u8){var s='',CH=8192;for(var i=0;i<u8.length;i+=CH)s+=String.fromCharCode.apply(null,u8.subarray(i,Math.min(u8.length,i+CH)));return s}
 var APK_URL_RE=/(?:https?|rtmps?|rtsp|udp|rtp):\/\/[^\s"'<>\\]{6,}/g;
 function apkHostAd(u,c){var hh=(u.match(/:\/\/([^\/:]+)/)||[])[1]||'apk';return 'APK-'+hh.replace(/^www\./,'').split('.')[0].slice(0,18)+'-'+c}
-function apkEk(ad,grp,url,hedef){url=String(url||'').trim().replace(/[^\x21-\x7e]+$/,'').replace(/[.,;:)\]]+$/,'');if(!/^((https?|rtmps?|rtsp|udp|rtp):\/\/)/i.test(url))return;if(url.length<14||/\s/.test(url))return;if(hedef.has(url))return;hedef.set(url,{ad:String(ad||'APK-Kanal').slice(0,60),grup:grp,url:url})}
+var APK_BLOK=['xmlsoap','w3.org','purl.org','xmlpull','json.org','apache.org','videolan','ffmpeg.org','sil.org','jetbrains','kotlinlang','github.com/androidx','developer.android.com','android.com','g.co','publicsuffix.org','mozilla.org','google.com','googleapis.com','gstatic.com','doubleclick','googletag','example.com','example.org','localhost','127.0.0.1','0.0.0.0','10.0.0.','192.168.','sqlite.org','bouncycastle','icu-project','unicode.org','json-schema','wikipedia','creativecommons','opensource.org','adobe.com','ns.adobe','chromium.org','dart.dev','flutter.dev','kotlin.github','android.googlesource','crates.io','npmjs','yaml.org','protobuf.dev','grpc.io','okhttp','squareup','conscrypt','llvm.org','gcc.gnu','kernel.org','gnu.org','www.w3','schemas.microsoft','aomedia','api.github.com','api.ipify','checkip','cloudflare-dns','ipify','ipinfo','ifconfig','icanhazip','default.url','developer.apple','dns.google','flagcdn'];
+function apkEk(ad,grp,url,hedef){url=String(url||'').trim().replace(/[\x00-\x1f\x7f]+/g,'').replace(/[^\x21-\x7e]+$/,'').replace(/[.,;:)\]]+$/,'');if(!/^((https?|rtmps?|rtsp|udp|rtp):\/\/)/i.test(url))return;if(url.length<14||/\s/.test(url))return;var lz=url.toLowerCase();
+ if(/\.(apk|apks|apkm|xapk|zip|tar|gz|xz|jar|png|jpe?g|gif|webp|ttf|otf|woff2?|exe|dll|so|dex|pdf|txt|dat|xml|html?|mp3|aac|ogg|iso|bin)([?#]|$)/.test(lz))return;
+ for(var ib=0;ib<APK_BLOK.length;ib++)if(lz.indexOf(APK_BLOK[ib])>-1)return;
+ if(hedef.has(url))return;hedef.set(url,{ad:String(ad||'APK-Kanal').slice(0,60),grup:grp,url:url})}
 function apkM3uPar(met,pak,hedef){var L=met.split(/\r?\n/),ad='',gt='';
  for(var i=0;i<L.length;i++){var s=L[i].trim();
   if(s.indexOf('#EXTINF')===0){ad=s.slice(s.lastIndexOf(',')+1).trim();var g=s.match(/group-title="([^"]*)"/);gt=g?g[1]:'';
@@ -1790,7 +1794,7 @@ function apkJsonPar(met,pak,hedef){var j;try{j=JSON.parse(met)}catch(e){apkGenel
   var g=no.group||no.groupTitle||no.category||no.genre||grp||'';
   if(typeof u==='string'&&u)apkEk(a,'APK | '+pak+(g?' | '+g:' | JSON'),u,hedef);
   for(var kk in no)if(no[kk]&&typeof no[kk]==='object')yur(no[kk],g||grp)})(j,'')}
-function apkGenelMetin(met,pak,hedef,alt){var m,c=0;APK_URL_RE.lastIndex=0;
+function apkGenelMetin(met,pak,hedef,alt){if(met&&(met.indexOf('live/resolve?url=')>-1||met.indexOf('live/catalog/live/channels.json')>-1))apkVavoo=true;met=String(met||'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/g,'\n');var m,c=0;APK_URL_RE.lastIndex=0;
  while((m=APK_URL_RE.exec(met))!==null&&c<4000){c++;apkEk(apkHostAd(m[0],c),'APK | '+pak+' | '+(alt||'Uygulama'),m[0],hedef)}}
 function apkDexStr(u8,cb){try{var n=apkU32(u8,56),off=apkU32(u8,60);
   if(n<=0||n>80000||off<=0||off+4*n>u8.length)return;
@@ -1817,12 +1821,16 @@ function apkCoz(met,pak,hedef){if(!met)return;var tk=met.split(/[^A-Za-z0-9+/=:\
 function apkDexPar(u8,pak,hedef){var s=apkLatin(u8),m,c=0;APK_URL_RE.lastIndex=0;
  while((m=APK_URL_RE.exec(s))!==null&&c<4000){c++;apkEk(apkHostAd(m[0],c),'APK | '+pak+' | Uygulama',m[0],hedef)}
  apkXorKalan=600;
+ var bq=/"([A-Za-z0-9+\/=]{16,})"/g,mb,cq=0;
+ while((mb=bq.exec(s))!==null&&cq<400){cq++;try{apkGenelMetin(atob(mb[1]),pak,hedef,'b64')}catch(e){}}
+ var hq=/"([0-9a-fA-F]{24,})"/g,mh,ch=0;
+ while((mh=hq.exec(s))!==null&&ch<200){ch++;try{var hx='';for(var hj=0;hj<mh[1].length-1;hj+=2)hx+=String.fromCharCode(parseInt(mh[1].substr(hj,2),16));apkGenelMetin(hx,pak,hedef,'hex')}catch(e){}}
  apkDexStr(u8,function(b2){var st2=apkLatin(b2);
   if(st2.length>=4)apkGenelMetin(st2,pak,hedef,'Uygulama');
   apkCoz(st2,pak,hedef)})}
 function apkGenelPar(u8,pak,hedef,alt){apkGenelMetin(apkLatin(u8),pak,hedef,alt);
  try{apkGenelMetin(new TextDecoder('utf-16le').decode(u8),pak,hedef,alt)}catch(e){}}
-async function apkZipe(buf,pak,hedef,dur){
+async function apkZipe(buf,pak,hedef,dur,derinlik){derinlik=derinlik||0;
  var v=new Uint8Array(buf),n=v.length,eo=-1,i,k;
  for(i=n-22;i>=Math.max(0,n-65558);i--)if(v[i]===80&&v[i+1]===75&&v[i+2]===5&&v[i+3]===6){eo=i;break}
  if(eo<0)throw new Error('ZIP-imzası-yok — dosya-.apk-değil');
@@ -1831,7 +1839,8 @@ async function apkZipe(buf,pak,hedef,dur){
   var nl=apkU16(v,o+28),ad='';for(k=0;k<Math.min(nl,300);k++)ad+=String.fromCharCode(v[o+46+k]);
   ent.push({ad:ad,ynt:apkU16(v,o+10),cs:apkU32(v,o+20),us:apkU32(v,o+24),lo:apkU32(v,o+42)});
   o+=46+nl+apkU16(v,o+30)+apkU16(v,o+32)}
- if(!ent.some(function(e){return e.ad==='AndroidManifest.xml'||e.ad.slice(-4)==='.dex'}))throw new Error('APK-yapısı-yok (AndroidManifest/dex-yok)');
+ var _icApk=ent.some(function(e){var z=e.ad.toLowerCase();return z.slice(-4)==='.apk'||z.slice(-5)==='.apks'||z.slice(-5)==='.apkm'||z.slice(-5)==='.xapk'});
+ if(!ent.some(function(e){return e.ad==='AndroidManifest.xml'||e.ad.slice(-4)==='.dex'})&&!_icApk)throw new Error('APK-yapısı-yok (AndroidManifest/dex-yok)');
  dur('📦 '+ent.length+'-dosya — katman-seçimi…');await apkBek();
  var sec=[];ent.forEach(function(e){var z=e.ad.toLowerCase();
   if(z.slice(-4)==='.dex'&&dex<8&&e.us<25165824){e.tip='dex';dex++;sec.push(e)}
@@ -1839,6 +1848,7 @@ async function apkZipe(buf,pak,hedef,dur){
   else if(z==='resources.arsc'&&arsc<2){e.tip='arsc';arsc++;sec.push(e)}
   else if(z.slice(-3)==='.so'&&so<8&&e.us<8388608){e.tip='so';so++;sec.push(e)}
   else if((z.indexOf('assets/')>=0||z.indexOf('res/raw')===0)&&e.us<8388608&&met<120){e.tip='asset';met++;sec.push(e)}
+  else if((z.slice(-4)==='.apk'||z.slice(-5)==='.apks'||z.slice(-5)==='.apkm'||z.slice(-5)==='.xapk')&&e.us<125829120&&derinlik<2&&_icApk&&z.indexOf('base')>=0){e.tip='ic';sec.push(e)}
   else if(e.us<524288&&dgr<80){e.tip='diger';dgr++;sec.push(e)}});
  apkKat={dex:dex,xml:axml,so:so,asset:met,dgr:dgr,arsc:arsc};
  for(i=0;i<sec.length;i++){var e=sec[i];
@@ -1847,6 +1857,10 @@ async function apkZipe(buf,pak,hedef,dur){
   var bs=e.lo+30+apkU16(v,e.lo+26)+apkU16(v,e.lo+28),ham=v.subarray(bs,Math.min(n,bs+e.cs)),u8=null;
   if(e.ynt===0)u8=ham;else if(e.ynt===8){u8=await apkInflate(ham);if(!u8){sk++;continue}}else{sk++;continue}
   if(!u8||u8.length<4)continue;
+  if(e.tip==='ic'){var ub=await apkInflate(ham);
+   if(ub&&ub.length>4){dur('📦 iç-APK-açılıyor: '+e.ad.slice(-34)+' ('+(ub.length/1048576).toFixed(1)+'MB)…');await apkBek();
+    try{await apkZipe(ub,pak+'+ic',hedef,dur,derinlik+1)}catch(e2){dur('⚠ iç-APK: '+e2.message)}}
+   else{sk++;continue}await apkBek();continue}
   if(e.tip==='dex')apkDexPar(u8,pak,hedef);
   else if(e.tip==='asset'){var m=apkMetin(u8),z2=e.ad.toLowerCase();
    if(z2.slice(-5)==='.json')apkJsonPar(m,pak,hedef);
@@ -1863,7 +1877,8 @@ function apkIndir(){if(!apkSonuc.length)return;var b=new Blob([apkM3uYaz()],{typ
  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},900);apkDur('⬇ '+apkPak+'.m3u indirildi ('+apkSonuc.length+'-yayın)')}
 function apkKopyala(){if(!apkSonuc.length)return;kop(apkM3uYaz(),'📋 APK-hasat M3U kopyalandı ('+apkSonuc.length+'-yayın)')}
 function apkGoster(){var k=document.getElementById('apkSonuc');if(!k)return;
- if(!apkSonuc.length){k.innerHTML='';return}
+ if(!apkSonuc.length&&!apkVavoo){k.innerHTML='';return}
+ if(!apkSonuc.length&&apkVavoo){k.innerHTML='<div class="ayrac" style="margin:8px 0"></div><p class="bilgi" style="margin:0 0 6px">🛰 <b>Vavoo-tipi-API-tespit-edildi</b> — pakette-gömülü-liste-yok (API-den-çekiyor) → aşağıdaki-butonla-300-kanal-ÇALIŞAN-stream-olarak-çekilir:</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"><button class="btn kucuk btn2" id="apkVavooBtn">🛰 Katalogdan-yayın-çek (Vavoo-API)</button></div>';var vb2=document.getElementById('apkVavooBtn');if(vb2)vb2.onclick=function(){vavooKaset(180)};return}
  var g={};apkSonuc.forEach(function(e){var key=e.grup.split(' | ').slice(0,2).join(' | ');g[key]=(g[key]||0)+1});
  var oz=Object.keys(g).map(function(x){return x.split(' | ')[1]+'-'+g[x]}).join(' · ');
  var bd='dex-'+apkKat.dex+' · xml-'+apkKat.xml+' · so-'+apkKat.so+' · asset-'+apkKat.asset+' · arşiv-'+apkKat.arsc+' · diğer-'+apkKat.dgr;
@@ -1872,19 +1887,51 @@ function apkGoster(){var k=document.getElementById('apkSonuc');if(!k)return;
  k.innerHTML='<div class="ayrac" style="margin:8px 0"></div><p class="bilgi" style="margin:0 0 4px">✔ <b>'+apkSonuc.length+'-yayın</b> — '+apkEsc(oz)+' <span style="color:#6b7488">['+apkEsc(bd)+(apkKat.sk?' · tarayıcıda-açılamayan-'+apkKat.sk:'')+']</span></p>'+prv+tum+
   '<div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"><button class="btn kucuk btn2" id="apkM3uIndir">⬇ M3U-indir</button><button class="btn kucuk btn2" id="apkM3uKopy">📋 kopyala</button></div>';
  document.getElementById('apkM3uIndir').onclick=apkIndir;document.getElementById('apkM3uKopy').onclick=apkKopyala;
+ if(apkVavoo){var _vhtml='<button class="btn kucuk btn2" id="apkVavooBtn" style="margin-top:6px">🛰 Katalogdan-yayın-çek (Vavoo-API — bu-APK)</button>';
+  k.innerHTML=k.innerHTML+'</div>'+_vhtml+'<div style="display:flex;gap:8px;flex-wrap:wrap"></div>';
+  var vb3=document.getElementById('apkVavooBtn');if(vb3)vb3.onclick=function(){vavooKaset(180)}}
  var tb=document.getElementById('apkTumBtn');
  if(tb)tb.onclick=function(){var kutu=document.getElementById('apkTumKutu');
   if(kutu.style.display==='none'){kutu.innerHTML=apkSonuc.slice(0,2000).map(function(e){return '<div style="font-size:11px;color:#9aa3b2;margin:1px 0">• <b style="color:#e8eaf0">'+apkEsc(e.ad.slice(0,40))+'</b> — '+apkEsc(e.url.slice(0,70))+'</div>'}).join('');kutu.style.display='block';tb.textContent='▴ kapat'}
   else{kutu.style.display='none';tb.textContent='▾ tümünü-göster ('+apkSonuc.length+')'}}}
-async function apkTur(buf,pak){apkPak=pak;apkDur('📦 ZIP-ayıştırılıyor…');await apkBek();
+async function apkTur(buf,pak){apkPak=pak;apkVavoo=null;apkDur('📦 ZIP-ayıştırılıyor…');await apkBek();
  var hedef=new Map(),sk=0;
  try{sk=await apkZipe(buf,pak,hedef,apkDur)}catch(e){apkDur('⚠ '+e.message);return}
  apkSonuc=Array.from(hedef.values());
- if(!apkSonuc.length){apkDur('⚠ yayın-yok'+(sk?' ('+sk+'-katman-tarayıcıda-açılamadı — URL-i-bot-a-bırak)':' — paket-içinde-liste-gömülü-değil'));apkGoster();return}
+ if(!apkSonuc.length){apkDur('⚠ yayın-yok'+(sk?' ('+sk+'-katman-tarayıcıda-açılamadı — URL-i-bot-a-bırak)':' — paket-içinde-liste-gömülü-değil')+(apkVavoo?' — 🛰 Vavoo-API-tespit-edildi!':''));apkGoster();return}
  apkDur('✔ '+apkSonuc.length+'-yayın-hasat');apkGoster()}
 async function apkDosya(f){if(!f)return;if(f.size>120*1048576){apkDur('⚠ 120MB-üzeri — URL-i-Kaynaklar-a-ekle (bot)');return}
  apkDur('📦 okunuyor: '+f.name+' ('+(f.size/1048576).toFixed(1)+'-MB)…');await apkBek();
- var buf=await f.arrayBuffer();apkTur(buf,f.name.split('?')[0].replace(/\.apk$/i,'')||'APK')}
+ var buf=await f.arrayBuffer();apkTur(buf,f.name.split('?')[0].replace(/\.(apk|apks|apkm|xapk)$/i,'')||'APK')}
+async function vavooKaset(limit){limit=limit||180;apkDur('🛰 Vavoo-katalog (3-sağlayıcı × 3-geçit)…');await apkBek();
+ var katal=null,base='';
+ for(var bi=0;bi<apkVBase.length&&!katal;bi++){
+  for(var gi=0;gi<3&&!katal;gi++){
+   var cu=apkVBase[bi]+'/live/catalog/live/channels.json';
+   cu=gi===0?cu:(gi===1?'https://api.allorigins.win/raw?url='+encodeURIComponent(cu):'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(cu));
+   apkDur('🛰 katalog: '+apkVBase[bi].replace('https://','')+' — geçit-'+(gi+1)+'/3…');await apkBek();
+   try{var r=await fetch(cu,{mode:'cors'});if(!r.ok)throw new Error('HTTP-'+r.status);
+    var j=await r.json();var its=(j&&j.items)||[];
+    if(its.length){katal=its;base=apkVBase[bi]}}catch(e){}}}
+ if(!katal){apkDur('⚠ katalog-erişilemedi (ağ/CORS) — URL-i-Kaynaklar-a-ekle (bot-turunda-otomatik)');return}
+ apkDur('🛰 '+katal.length+'-kanal-bulundu — resolve (ilk-'+limit+')…');await apkBek();
+ var hedef=new Map(),ix=0,ok=0,adet=Math.min(katal.length,limit);
+ async function bir(){
+  while(ix<adet){var it=katal[ix++];var pu=String(it.url||'');
+   if(pu.indexOf('/live/play/')<0)continue;var b2=pu.split('/live/play/')[0];
+   var ru=null;
+   for(var g=0;g<3&&!ru;g++){var ru2=b2+'/live/resolve?url='+encodeURIComponent(pu);
+    ru2=g===0?ru2:(g===1?'https://api.allorigins.win/raw?url='+encodeURIComponent(ru2):'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(ru2));
+    try{var rr=await fetch(ru2,{mode:'cors'});if(!rr.ok)throw new Error('HTTP-'+rr.status);
+     var jj=await rr.json();ru=(jj||{}).url||null}catch(e){}}
+   if(ru){var tg=String(((it.tags||['Vavoo'])[0])||'Vavoo')||'Vavoo';
+    apkEk(String(it.name||'Vavoo kanal'),'Vavoo | '+tg,ru,hedef);ok++}
+   if(ok>0&&ok%15===0){apkDur('🛰 '+ok+'-kanal-ÇALIŞAN-stream-hazır…');await apkBek()}}}
+ var w=[];for(var q=0;q<6;q++)w.push(bir());
+ await Promise.all(w);
+ apkSonuc=Array.from(hedef.values());
+ apkDur('🛰 '+apkSonuc.length+'-yayın-çekildi (katalog-resolve · base='+base.replace('https://','')+')');
+ apkGoster()}
 async function apkUrl(){var u=document.getElementById('apkUrlIn').value.trim();if(!u){apkDur('⚠ önce-URL-yaz');return}
  var pk=(u.split('?')[0].split('/').pop()||'APK-URL').replace(/\.apk$/i,'')||'APK-URL';
  var gw=[['direkt',u],['allorigins','https://api.allorigins.win/raw?url='+encodeURIComponent(u)],['codetabs','https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u)]];
