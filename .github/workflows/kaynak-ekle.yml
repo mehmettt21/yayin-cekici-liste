@@ -19,6 +19,10 @@ on:
         description: '"1" ise tum kaynaklarin arsivi supurulur (Arsiv-Ajani)'
         required: false
         default: ''
+      httpmod:
+        description: '"0" ise HTTP-modu KAPALI (panel-switchten gelir)'
+        required: false
+        default: ''
   schedule:
     - cron: '0 * * * *'
 
@@ -62,6 +66,7 @@ jobs:
           DIGI_U: ${{ secrets.DIGI_U }}
           DIGI_P: ${{ secrets.DIGI_P }}
           ARSIV: ${{ github.event.inputs.arsiv }}
+          HTTP_MODU: ${{ github.event.inputs.httpmod }}
         run: python actions_tur.py "${{ github.event.inputs.url }}"
 
       - name: Yayinla (commit + push)
