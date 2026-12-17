@@ -22,3 +22,4 @@ https://raw.githubusercontent.com/falsisdev/anthology/main/providers/M3U/Liste/c
 https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/film.m3u
 https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/canli.m3u
 https://geil.to/#/channels
+https://github.com/pQu4k3r/vavoo_android-releases/releases/download/v1.3.8/VavooStream.apk
