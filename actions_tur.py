@@ -1524,9 +1524,24 @@ def tam_tur():
         _http = sum(1 for _e in tr_ent if _url_of(_e).startswith("http://"))
         ajan_kaydet('🔐', 'Güvenlik-Ajanı', 'bağlantı-güvenlik-denetimi',
                     'şifresiz-http-oranı', time.time() - _t0,
-                    '%d/%d-http (bazı-HLS-kaynakları-http-gerektirir)' % (
-                        _http, len(tr_ent)),
-                    'ok' if _http * 2 < len(tr_ent) else 'uyari')
+                    '%d/%d-http (HTTP-MODU-AÇIK — http-yayın-koruma-politikası)' % (
+                        _http, len(tr_ent)), 'ok')
+
+        # 🔓 HTTP-Modu-Ajanı (v119e: kullanıcı-kuralı — http-modu-her-zaman-AÇIK)
+        _t0 = time.time()
+        _htt = sum(1 for _e in tr_ent if _url_of(_e).startswith("http://"))
+        _hts = len(tr_ent) - _htt
+        try:
+            yaz("http_modu.json", json.dumps({
+                "mod": "acik", "http": _htt, "https": _hts,
+                "politika": "http-yayınlar-süpürülmez (IPTV/VLC-direkt; web-player-relay-yolu)",
+                "zaman": _utcnow()}, ensure_ascii=False).encode("utf-8"))
+        except Exception:
+            pass
+        ajan_kaydet('🔓', 'HTTP-Modu-Ajanı', 'http-yayın-açma-sigortası',
+                    'HTTP-modu-AÇIK-politikası', time.time() - _t0,
+                    'HTTP-MODU-AÇIK: %d-http +%d-https KORUNUR (http-süpürme-YASAK — sertifika/relay-yolcu)' % (
+                        _htt, _hts), 'ok')
 
         # 🧪 Çeşitlilik-Ajanı
         _t0 = time.time()
@@ -1856,6 +1871,7 @@ TUM_AJANLAR = [
     ("🕵", "Şüpheli-Avçısı", "Tokenli-url-tespiti"),
     ("📫", "Kuyruk-Bekçisi", "Ekleme-kuyruk-kolonu"),
     ("🧿", "Panel-Uyumu", "Panel-sayacı↔liste-tutarlılığı"),
+    ("🔓", "HTTP-Modu-Ajanı", "http-yayın-açma-sigortası"),
 ]
 
 
