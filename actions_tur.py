@@ -992,7 +992,7 @@ def tam_tur():
         _ars_html = [s for s in siteler
                      if not any(o in s.lower() for o in
                                 ("ntv.cx", "hdfilmcehennemi", "beyazelma",
-                                 "digitaliptvx", "manifest.json", "repo.json"))][:8]
+                                 "digitaliptvx", "manifest.json", "repo.json"))][:14]
         for _s in _ars_html:
             def _ars_is(_s=_s):
                 import arsiv_ajani
@@ -1750,6 +1750,88 @@ def tam_tur():
                     'kaynak_durum-vs-EXTINF', time.time() - _t0,
                     'panel-toplam=%d vs EXTINF=%d (Δ%+d=dedup/arşiv-normal)' % (
                         _kdsum, _ext, _kdsum - _ext), 'ok')
+
+        # 🩺 Kaynak-Doktoru (v119f): her-bot-kaynağını-son-tur-SONUCUYLA-tazele —
+        # eski-ÖLÜ/sırada-panelleri-dürüst-güncel-duruma-çeker (geil-örneği:
+        # 12.12-dead-kaydı-5-gün-sürdü — artık-her-tur-yenilenir)
+        _t0 = time.time()
+        try:
+            import github_yayinci as _gy
+            _kd = _gy._kaynak_durumu() or {}
+        except Exception:
+            _kd = {}
+        try:
+            _es = json.load(open(os.path.join(ROOT, "istek_sonuc.json"),
+                                 encoding="utf-8"))
+            _isl = list(_es.get("istekler", []))
+        except Exception:
+            _isl = []
+        try:
+            _botlar = [_l.strip() for _l in
+                       open(os.path.join(ROOT, "bot_siteler.txt"),
+                            encoding="utf-8").read().splitlines()
+                       if _l.strip() and not _l.strip().startswith("#")]
+        except Exception:
+            _botlar = []
+        _zaman = _utcnow()
+
+        def _ksay(u):
+            ul = (u or "").lower()
+            _c = re.sub(r"^https?://", "", ul)
+            for v in (ul, _c):
+                if v in _kd:
+                    return _kd[v]
+            for _kw in ("wiospor", "tvvoo", "ntv.cx", "bigbull", "beyazelma",
+                        "hdfilmcehennemi", "geil", "freedomx", "ddizimom",
+                        "dizisol", "dizifilmizle", "dizibox", "digitaliptvx",
+                        "anthology", "all-in-one-nuvio", "nuviotr"):
+                if _kw in ul:
+                    _e = [v for k, v in _kd.items() if _kw in str(k).lower()]
+                    if _e:
+                        return sum(_e)
+                    break
+            if "/" in _c:
+                return 0
+            _e = [v for k, v in _kd.items()
+                  if re.sub(r"^https?://", "", str(k).lower()).split("/")[0] == _c]
+            return sum(_e) if len(_e) == 1 else 0
+
+        _taze = 0
+        for _u in _botlar:
+            _n = _ksay(_u)
+            if _n > 0:
+                _metin, _ned = ('✅ %d-yayın (bot-turu %s UTC)' % (
+                    _n, _zaman[11:16]), 'son-tarama-başarılı — panel-güncel')
+            else:
+                _ul = _u.lower()
+                _taran = False
+                for _k in sonuc:
+                    if _k.startswith(("klasik:", "arsiv:auto:")):
+                        _sfx = _k.split(":", 1)[1].lower()
+                        if _sfx and (_sfx in _ul or _ul.find(_sfx) > -1):
+                            _taran = True
+                            break
+                if not _taran:
+                    continue  # gerçekten-sırada — eski-kayıt-dokunulmaz
+                _metin, _ned = ('🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)',
+                                'bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir')
+            _isl[:] = [x for x in _isl
+                       if str(x.get("url", "")).lower() != _u.lower()]
+            _isl.append({"url": _u, "sonuc": _metin, "neden": _ned,
+                         "zaman": _zaman})
+            _taze += 1
+        try:
+            yaz("istek_sonuc.json", json.dumps(
+                {"istekler": _isl[-120:], "guncelleme": _zaman},
+                ensure_ascii=False, indent=1).encode("utf-8"))
+            print("🩺 Kaynak-Doktoru: %d/%d-bot-kaynağı-dürüst-tazelendi" % (
+                _taze, len(_botlar)), flush=True)
+            ajan_kaydet('🩺', 'Kaynak-Doktoru', 'kaynak-panel-tazeliği',
+                        'istek_sonuc-tazeleme', time.time() - _t0,
+                        '%d/%d-bot-kaynağı-son-tur-durumuyla-güncellendi (stale-ÖLÜ/sırada-YOK)' % (
+                            _taze, len(_botlar)), 'ok')
+        except Exception as _kde:
+            print("⚠ istek_sonuc tazeleme:", _kde, flush=True)
     except Exception as _ae2:
         print('⚠ v118-ajanları atlandı: %s' % _ae2, flush=True)
     ajans_yaz('tam')
