@@ -158,7 +158,7 @@ def kategori_grubu(k):
     g = (k.get("grup") or "").strip()
     if g.startswith(("📡 Spor", "📡 Belgesel", "📡 Haber",
                      "📡 Ulusal", "📡 Müzik", "📡 Çocuk", "📡 Sinema", "📡 Yerel",
-                     "📡 Diğer", "📡 Canlı Yayınlar | Vavoo",
+                     "📡 Diğer",
                      "Filmler", "Diziler")):
         return g
     u = str(k.get("url") or "")
@@ -196,15 +196,19 @@ def kategori_grubu(k):
             paket = "Cloudstream"
         elif g.lower().startswith("dosya"):
             paket = "Dosya"
-        elif g.startswith("Vavoo |"):  # v119o: Vavoo-APK-API hattı
-            paket = "Vavoo"
+        elif g.startswith("Vavoo |") or g.startswith("📡 Canlı Yayınlar | Vavoo"):
+            paket = "Vavoo"  # v119o+s: eski/yeni Vavoo-formatları-ikisi-de
         if paket:
+            # v119s: KATEGORİ-DAĞITIM — paket-kanalları (Vavoo/APK/Nuvio/Dosya/Cloudstream)
+            # içerik-kategorisine gider: 📡 Spor | Vavoo | Turkey · 📡 Haber | APK | app
+            _bkat = ("📡 " + _canli_kategori(k.get("ad") or "", g)
+                     if baslik == "📡 Canlı Yayınlar" else baslik)
             parca = [p for p in parca
                      if p.lower() not in ("apk", "📦 apk", "nuvio",
                                           "cloudstream", "dosya", "📁 dosya",
-                                          "vavoo")]
+                                          "vavoo", "📡 canlı yayınlar")]
             alt = " | ".join(p for p in parca if p)
-            return ("%s | %s | %s" % (baslik, paket, alt)) if alt else ("%s | %s" % (baslik, paket))
+            return ("%s | %s | %s" % (_bkat, paket, alt)) if alt else ("%s | %s" % (_bkat, paket))
         # v110 İÇERİK-KATEGORİSİ (kullanıcı-istegi): canlı yayınlar
         # Spor/Belgesel/Haber/Ulusal/Müzik/Çocuk/Sinema/Yerel/Diğer başlıklarına
         # ayrılır; kaynak-bilgisi hostname'den görünür, chip'ler sade kategori
