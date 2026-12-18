@@ -568,6 +568,10 @@ def _vod_satirlari():
 
 
 def ciktilari_yaz(tr_ent, tum_ent):  # v119o: vavoo.m3u ayrı-liste
+    try:  # v119u: SADECE-TÜRKİYE — tum-hepsi de TR (yabancı-ülke-süpürme)
+        tum_ent = ba.turkiye_filtresi(tum_ent)
+    except Exception:
+        pass
     _kim = kimlik_oku()
     login = json.dumps({
         "user_info": {"username": _kim["kullanici"], "password": _kim["sifre"],
@@ -1051,9 +1055,16 @@ def vavoo_hat(log=print, isci=16, timeout=18, tavan=360):
                 continue
         return None
 
+    # v119u: SADECE-TÜRKİYE — Turkey-tagli-kanallar-resolve (yabancı-kaynak-taraymaz)
+    _tr_kanal = [it for it in kanal
+                 if 'turkey' in str((it.get('tags') or [''])[0]).lower()
+                 or 'turkiye' in str((it.get('tags') or [''])[0]).lower()]
+    if _tr_kanal:
+        log('🛰 Vavoo-TR: %d-Türkiye-kanalı (yabancı-ülkeler-istenmedi)' % len(_tr_kanal))
+    _hedef_k = _tr_kanal if _tr_kanal else kanal[:tavan]
     from concurrent.futures import ThreadPoolExecutor as _TPE
     with _TPE(max_workers=isci) as _ex:
-        _sonuc = list(_ex.map(_coz, kanal[:tavan]))
+        _sonuc = list(_ex.map(_coz, _hedef_k[:tavan]))
     _ok = [x for x in _sonuc if x]
     vav_ent = []
     for it, ru in _ok:
@@ -1528,7 +1539,8 @@ def tam_tur():
         _vav, _vrap = vavoo_hat(log=lambda s: print(s, flush=True))
         if _vav:
             _vset = {e['url'] for e in tr_ent}
-            _vav_y = [e for e in _vav if e['url'] not in _vset]
+            _vav_y = ba.turkiye_filtresi(
+                [e for e in _vav if e['url'] not in _vset])
             tr_ent = tr_ent + _vav_y
             tum_ent = tum_ent + [dict(e) for e in _vav_y]
         ajan_kaydet('🛰', 'Vavoo-URL-Ajanı',
@@ -1548,7 +1560,8 @@ def tam_tur():
         _trent, _trrap = tr_liste_hat(log=lambda s: print(s, flush=True))
         if _trent:
             _trset = {e['url'] for e in tr_ent}
-            _tr_y = [e for e in _trent if e['url'] not in _trset]
+            _tr_y = ba.turkiye_filtresi(
+                [e for e in _trent if e['url'] not in _trset])
             tr_ent = tr_ent + _tr_y
             tum_ent = tum_ent + [dict(e) for e in _tr_y]
         ajan_kaydet('📺', 'TR-Liste-Ajanı',
