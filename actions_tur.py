@@ -387,7 +387,7 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
                 urlset.add(ku)
                 yeni.append(yc.mk_entry(str(k.get("ad") or "Yayın"),
                                         str(k.get("grup") or "Dosya"), ku))
-            yeni = yeni[:20000]
+            yeni = yeni[:5000]
             ent = ent + yeni
             print("📁 Dosya-istek: %s → %d kanal (cihazdan-paket-ici-cekim)"
                   % (str(ist.get("dosya") or "?")[:40], len(yeni)), flush=True)
@@ -958,31 +958,26 @@ _VAVOO_UC = ["https://geil.to", "https://vavoo.to", "https://kool.to"]
 _VAVOO_UA = "VLC/3.0.20 LibVLC/3.0.20"
 
 
-def vavoo_hat(log=print, isci=16, timeout=18, tavan=360):
+def vavoo_hat(log=print, isci=12, timeout=18, tavan=360):
     """Vavoo-kanal-katalog + per-kanal-HLS-resolve (her-tur-taze).
     Döndürür: (entries[{name,group,url,tvg,logo}], rapor-dict)."""
     kanal = []
     _base = ''
     for base in _VAVOO_UC:
-        _cu = base + '/live/catalog/live/channels.json'
-        for _pth in (_cu,
-                     'https://api.allorigins.win/raw?url=' + _urlquote(_cu, safe=''),
-                     'https://api.codetabs.com/v1/proxy?quest=' + _urlquote(_cu, safe='')):
-            try:
-                rq = _Req(_pth, headers={'User-Agent': _VAVOO_UA, 'Accept': '*/*'})
-                d = _uopen(rq, timeout=timeout).read()
-                if d[:1] == b'\x1f':
-                    import gzip as _g
-                    d = _g.decompress(d)
-                kanal = (json.loads(d.decode('utf-8', 'replace')) or {}).get('items') or []
-                if kanal:
-                    _base = base
-                    log('🛰 Vavoo-katalog: %s → %d-kanal (%s)' % (base, len(kanal), 'direkt' if _pth == _cu else 'proxy-geçit'))
-                    break
-            except Exception as _e:
-                log('🛰 katalog-dene %s: %s' % (base, str(_e)[:64]))
-        if kanal:
-            break
+        try:
+            rq = _Req(base + '/live/catalog/live/channels.json',
+                      headers={'User-Agent': _VAVOO_UA, 'Accept': '*/*'})
+            d = _uopen(rq, timeout=timeout).read()
+            if d[:1] == b'\x1f':
+                import gzip as _g
+                d = _g.decompress(d)
+            kanal = (json.loads(d.decode('utf-8', 'replace')) or {}).get('items') or []
+            if kanal:
+                _base = base
+                log('🛰 Vavoo-katalog: %s → %d-kanal (apk-API-kesif)' % (base, len(kanal)))
+                break
+        except Exception as _e:
+            log('🛰 katalog-dene %s: %s' % (base, str(_e)[:64]))
     if not kanal:
         return [], {'kanal': 0, 'ok': 0, 'fail': 0, 'base': '', 'zaman': _utcnow()}
 
@@ -991,21 +986,18 @@ def vavoo_hat(log=print, isci=16, timeout=18, tavan=360):
         if not u.startswith('http') or '/live/play/' not in u:
             return None
         b2 = u.split('/live/play/')[0]
-        _ru = b2 + '/live/resolve?url=' + _urlquote(u, safe='')
-        for _pth in (_ru,
-                     'https://api.allorigins.win/raw?url=' + _urlquote(_ru, safe=''),
-                     'https://api.codetabs.com/v1/proxy?quest=' + _urlquote(_ru, safe='')):
-            try:
-                rq = _Req(_pth, headers={'User-Agent': _VAVOO_UA, 'Accept': '*/*'})
-                d = _uopen(rq, timeout=timeout).read()
-                if d[:1] == b'\x1f':
-                    import gzip as _g
-                    d = _g.decompress(d)
-                ru = (json.loads(d.decode('utf-8', 'replace')) or {}).get('url')
-                if ru and ru.startswith('http'):
-                    return (it, ru)
-            except Exception:
-                continue
+        try:
+            rq = _Req(b2 + '/live/resolve?url=' + _urlquote(u, safe=''),
+                      headers={'User-Agent': _VAVOO_UA, 'Accept': '*/*'})
+            d = _uopen(rq, timeout=timeout).read()
+            if d[:1] == b'\x1f':
+                import gzip as _g
+                d = _g.decompress(d)
+            ru = (json.loads(d.decode('utf-8', 'replace')) or {}).get('url')
+            if ru and ru.startswith('http'):
+                return (it, ru)
+        except Exception:
+            return None
         return None
 
     from concurrent.futures import ThreadPoolExecutor as _TPE
@@ -1491,7 +1483,7 @@ def tam_tur():
         ajan_kaydet('🛰', 'Vavoo-URL-Ajanı',
                     'VavooStream-APK açık-API (catalog+resolve)',
                     '%d-kanal-katalog' % _vrap.get('kanal', 0), time.time() - _t0,
-                    '%d/%d-resolve-OK · %d-fail · base=%s — motorlar: 3-sağlayıcı×3-geçit+16-işçi · vavoo.m3u+taze' % (
+                    '%d/%d-resolve-OK · %d-fail · base=%s — vavoo.m3u+vavoo.json-her-tur-taze' % (
                         _vrap.get('ok', 0), _vrap.get('kanal', 0),
                         _vrap.get('fail', 0), _vrap.get('base', '') or '-'),
                     'ok' if _vrap.get('ok', 0) > 0 else 'uyari')
@@ -1973,7 +1965,7 @@ def tam_tur():
             ajan_kaydet('📦', 'APK-URL-Ajanı',
                         '.apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)',
                         '%d-APK-URL-takip' % len(_apkler), time.time() - _t0,
-                        '%d/%d-paket-hasat · %d-yayın (apk_rapor.json) — motorlar: zip+dex+şifre+API+proxy-hop' % (
+                        '%d/%d-paket-hasat · %d-yayın (apk_rapor.json) — dex/AXML/.so/gizli-şifre-katmanları' % (
                             _apk_ok, len(_apkler), _apk_y),
                         'ok' if _apk_ok else 'uyari')
         else:
