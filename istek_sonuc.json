@@ -19,137 +19,137 @@
    "zaman": "2026-12-17T20:06:22Z"
   },
   {
-   "url": "https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json",
-   "sonuc": "✅ 874-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
-  },
-  {
-   "url": "https://ntv.cx",
-   "sonuc": "✅ 1288-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
-  },
-  {
-   "url": "https://freedomx.alwaysdata.net/izle",
-   "sonuc": "✅ 315-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
-  },
-  {
-   "url": "https://katalog.bigbullapp.com/manifest.json",
-   "sonuc": "✅ 146-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
-  },
-  {
-   "url": "https://repo.bigbullapp.com/repo.json",
-   "sonuc": "✅ 146-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
-  },
-  {
    "url": "https://beyazelma78.com/",
    "sonuc": "✅ 39-yayın (bot-turu 15:42 UTC)",
    "neden": "son-tarama-başarılı — panel-güncel",
    "zaman": "2026-12-18T15:42:48Z"
   },
   {
-   "url": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json",
-   "sonuc": "✅ 1194-yayın (bot-turu 15:42 UTC)",
+   "url": "https://tvvoo.stremio-italia.eu/cfg-tr/manifest.json",
+   "sonuc": "✅ 874-yayın (bot-turu 16:23 UTC)",
    "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
+  },
+  {
+   "url": "https://ntv.cx",
+   "sonuc": "✅ 1288-yayın (bot-turu 16:23 UTC)",
+   "neden": "son-tarama-başarılı — panel-güncel",
+   "zaman": "2026-12-18T16:23:22Z"
+  },
+  {
+   "url": "https://freedomx.alwaysdata.net/izle",
+   "sonuc": "✅ 275-yayın (bot-turu 16:23 UTC)",
+   "neden": "son-tarama-başarılı — panel-güncel",
+   "zaman": "2026-12-18T16:23:22Z"
+  },
+  {
+   "url": "https://katalog.bigbullapp.com/manifest.json",
+   "sonuc": "✅ 33-yayın (bot-turu 16:23 UTC)",
+   "neden": "son-tarama-başarılı — panel-güncel",
+   "zaman": "2026-12-18T16:23:22Z"
+  },
+  {
+   "url": "https://repo.bigbullapp.com/repo.json",
+   "sonuc": "✅ 33-yayın (bot-turu 16:23 UTC)",
+   "neden": "son-tarama-başarılı — panel-güncel",
+   "zaman": "2026-12-18T16:23:22Z"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/live/wiospor/manifest.json",
+   "sonuc": "✅ 1194-yayın (bot-turu 16:23 UTC)",
+   "neden": "son-tarama-başarılı — panel-güncel",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://repo.bigbullapp.com/nuvio/manifest.json",
-   "sonuc": "✅ 146-yayın (bot-turu 15:42 UTC)",
+   "sonuc": "✅ 33-yayın (bot-turu 16:23 UTC)",
    "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://digitaliptvx.com/izle",
    "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
    "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://ddizimom.biz/",
-   "sonuc": "✅ 1-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://dizisol.com/",
    "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
    "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://dizifilmizle.to/",
-   "sonuc": "✅ 2-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json",
-   "sonuc": "✅ 346-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/manifest.json",
    "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
    "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/manifest.json",
-   "sonuc": "✅ 531-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://geil.to/#/",
-   "sonuc": "✅ 726-yayın (bot-turu 15:42 UTC)",
+   "sonuc": "✅ 726-yayın (bot-turu 16:23 UTC)",
    "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/M3U/Liste/canli.m3u",
-   "sonuc": "✅ 346-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/film.m3u",
-   "sonuc": "✅ 508-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/canli.m3u",
-   "sonuc": "✅ 23-yayın (bot-turu 15:42 UTC)",
-   "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
+   "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://geil.to/#/channels",
-   "sonuc": "✅ 726-yayın (bot-turu 15:42 UTC)",
+   "sonuc": "✅ 726-yayın (bot-turu 16:23 UTC)",
    "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://github.com/pQu4k3r/vavoo_android-releases/releases/download/v1.3.8/VavooStream.apk",
    "sonuc": "🛡 0-yayın (engel/WAF/bot-engeli — ⚡Dene-yeniden)",
    "neden": "bot-taradı-içerik-vermedi — addon-bot-engelli-olabilir",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   },
   {
    "url": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-   "sonuc": "✅ 400-yayın (bot-turu 15:42 UTC)",
+   "sonuc": "✅ 421-yayın (bot-turu 16:23 UTC)",
    "neden": "son-tarama-başarılı — panel-güncel",
-   "zaman": "2026-12-18T15:42:48Z"
+   "zaman": "2026-12-18T16:23:22Z"
   }
  ],
- "guncelleme": "2026-12-18T15:42:48Z"
+ "guncelleme": "2026-12-18T16:23:22Z"
 }
