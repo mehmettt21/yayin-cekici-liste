@@ -2560,7 +2560,7 @@ function metinKanallar(metin,grup,baz){ /* v105-SAĞLAM: göreli-çözüm + esca
  }
  return out;
 }
-var KOTU='schemas.android.com,w3.org,xmlpull.org,apache.org,json-schema.org,example.com,example.org,schema.org,github.com,google.com,android.com,googleapis.com,gstatic.com,ns.adobe.com,purl.org,xml.org,youtube.com,youtu.be,ytimg.com,googlevideo.com,ggpht.com,play.google.com,docs.google.com,firebaseio.com,crashlytics.com,sentry.io,app-measurement.com,doubleclick.net,googleadservices.com'.split(',');
+var KOTU='schemas.android.com,w3.org,xmlpull.org,apache.org,json-schema.org,example.com,example.org,schema.org,github.com,google.com,android.com,googleapis.com,gstatic.com,ns.adobe.com,purl.org,xml.org,youtube.com,youtu.be,ytimg.com,googlevideo.com,ggpht.com,play.google.com,docs.google.com,firebaseio.com,crashlytics.com,sentry.io,app-measurement.com,doubleclick.net,googleadservices.com,xmlsoap.org,videolan.org,ffmpeg.org,sil.org,jetbrains.com,kotlinlang.org,publicsuffix.org,mozilla.org,g.co,sqlite.org,bouncycastle.org,icu-project.org,unicode.org,wikipedia.org,creativecommons.org,opensource.org,chromium.org,dart.dev,flutter.dev,crates.io,npmjs.com,yaml.org,protobuf.dev,grpc.io,okhttp,squareup.com,conscrypt,llvm.org,gcc.gnu,kernel.org,gnu.org,schemas.microsoft.com,aomedia.org,api.github.com,api.ipify.org,checkip.amazonaws.com,cloudflare-dns.com,ipify.org,ipinfo.io,ifconfig.me,icanhazip.com,default.url,developer.apple.com,dns.google,flagcdn.com,localhost,127.0.0.1,192.168.,10.0.0.'.split(',');
 function kotuHost(u){try{var h=u.split('://')[1].split('/')[0].toLowerCase();for(var i=0;i<KOTU.length;i++)if(h.indexOf(KOTU[i])>-1)return true;return false}catch(e){return true}}
 function dec(u8){try{return new TextDecoder().decode(u8)}catch(e){return ''}}
 function dexStr(u8){
@@ -2663,7 +2663,9 @@ function aesCoz(u8,aesK,al){
  });
  return Promise.all(isler);
 }
-function apkcikar(u8,grup){
+var apkVavooSign=false;
+function apkcikar(u8,grup,derin){derin=derin||0;if(derin===0)apkVavooSign=false;
+ var icler=[];
  return zipOku(u8).then(function(z){
   if(!z)throw new Error('zip-okunamadi');
   if(z.zip64)throw new Error('zip64');
@@ -2671,25 +2673,30 @@ function apkcikar(u8,grup){
   z.girdiler.forEach(function(gg){
    if(gg.uboy<=0)return;
    var n=gg.ad.toLowerCase();
-   if(/\.dex$/.test(n)){if(dexler.length<4&&gg.uboy<20971520)dexler.push(gg)}
-   else if(n==='androidmanifest.xml'||(/\.xml$/.test(n)&&n.indexOf('res/')===0)){if(axmller.length<40)axmller.push(gg)}
-   else if(/\.so$/.test(n)){if(solar.length<4&&gg.uboy<8388608)solar.push(gg)}
-   else if((n.indexOf('assets/')>-1||n.indexOf('res/raw')>-1)&&gg.uboy<3145728){if(metinler.length<40)metinler.push(gg)}
-   else if(gg.uboy<262144){if(diger.length<30)diger.push(gg)}
+   /* v119r KÖK-MODU: katman-sayısı-SINIRSIZ */
+   if(/\.(png|jpe?g|gif|webp|ico|ttf|otf|woff2?|mp3|mp4|ogg|wav|flac|m4a|bin|prof(m)?)$/.test(n))return;
+   if(/\.dex$/.test(n)&&gg.uboy<41943040){dexler.push(gg)}
+   else if((/\.xml$/.test(n)||n==='resources.arsc')&&gg.uboy<41943040){axmller.push(gg)}
+   else if(/\.so$/.test(n)&&gg.uboy<12582912){solar.push(gg)}
+   else if((n.indexOf('assets/')>-1||n.indexOf('res/raw')>-1||/\.(m3u8?|json|txt|cfg|ini|properties|list|yaml|yml|csv|tsv|dat|db)$/.test(n))&&gg.uboy<12582912){metinler.push(gg)}
+   else if((/\.(apk|apks|apkm|xapk|zip)$/.test(n))&&gg.uboy<125829120&&derin<4){icler.push(gg)}
+   else if(gg.uboy<1048576){diger.push(gg)}
   });
   var sec=dexler.concat(axmller,solar,metinler,diger);
-  dosyaDurum('📦 '+z.girdiler.length+' paket-dosyası — '+sec.length+' aday derin-taranıyor (dex/xml/şifre-çözüm)…');
+  dosyaDurum('📦 '+z.girdiler.length+' paket-dosyası — '+sec.length+' aday'+(icler.length?' + '+icler.length+' iç-paket':'')+' KÖK-tarama (dex/xml/so/arsc/şifre-çözüm — sınırsız)…');
   return Promise.all(sec.map(function(gg){return zipAc(u8,gg).then(function(b){return{ad:gg.ad,b:b}}).catch(function(){return null})}));
  }).then(function(par){
   par=par.filter(Boolean);
   dosyaDurum('🔎 gizli-katman çözülüyor (dex · binary-xml · şifre-bataryası)…');
   var kan=[],havuz={},anahtarlar=[],aesK=[];
   function urlEkle(u,gizli){
-   u=u.replace(/[.,;)\]}'">]+$/,'');
+   u=String(u||'').replace(/[\x00-\x1f\x7f]+/g,'').replace(/[.,;)\]}'">]+$/,'');
    if(!/^https?:\/\/.+\./.test(u)||u.length>220||kotuHost(u))return;
+   var lz=u.toLowerCase().split('?')[0];
+   if(/\.(apk|apks|apkm|xapk|zip|tar|gz|xz|jar|png|jpe?g|gif|webp|ttf|otf|woff2?|exe|dll|so|dex|pdf|xml|html?|mp3|aac|ogg|iso|bin)([?#]|$)/.test(lz))return;
    if(!(u in havuz))havuz[u]=!!gizli;else if(!gizli)havuz[u]=false;
   }
-  function urlTara(metin,gizli){if(!metin)return;var m,rx=/https?:\/\/[^\s"'<>\\]{6,}/g;while((m=rx.exec(metin)))urlEkle(m[0],gizli)}
+  function urlTara(metin,gizli){if(!metin)return;if(metin.indexOf('live/resolve?url=')>-1||metin.indexOf('live/catalog/live/channels.json')>-1)apkVavooSign=true;metin=String(metin).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/g,'\n');var m,rx=/https?:\/\/[^\s"'<>\\]{6,}/g;while((m=rx.exec(metin)))urlEkle(m[0],gizli)}
   function anahtarAday(s){if(!/^[\x20-\x7e]{4,32}$/.test(s))return;if(anahtarlar.length<40)anahtarlar.push(s);if((s.length===16||s.length===32)&&aesK.length<24)aesK.push(s)}
   function strIsle(s){anahtarAday(s);urlTara(s,false);derinStr(s,function(m){urlTara(m,true)})}
   var isler=[];
@@ -2707,7 +2714,7 @@ function apkcikar(u8,grup){
    var b1=b64Bayt(temiz);
    if(b1){urlTara(dec(b1),true);var b2=b64Bayt(dec(b1).replace(/\s+/g,''));if(b2)urlTara(dec(b2),true)}
    if(/^[0-9a-fA-F]{48,}$/.test(temiz)&&temiz.length%2===0){
-    var hx='';for(var i=0;i<Math.min(temiz.length,8192);i+=2)hx+=String.fromCharCode(parseInt(temiz.substr(i,2),16));
+    var hx='';for(var i=0;i<Math.min(temiz.length,65536);i+=2)hx+=String.fromCharCode(parseInt(temiz.substr(i,2),16));
     urlTara(hx,true);
    }
    if(metin.length<1048576)urlTara(metin.split('').reverse().join(''),true);
@@ -2715,21 +2722,26 @@ function apkcikar(u8,grup){
    xorCok(b,anahtarlar,function(m){urlTara(m,true)});
    isler.push(aesCoz(b,aesK,function(m){urlTara(m,true)}));
   });
-  return Promise.all(isler).then(function(){
+  var icProm=(derin<4&&icler.length)?Promise.all(icler.map(function(gg){
+   return zipAc(u8,gg).then(function(bb){return apkcikar(new Uint8Array(bb),grup+'+ic',derin+1)}).catch(function(){return []})
+  })):Promise.resolve([]);
+  return Promise.all([Promise.all(isler),icProm]).then(function(r2){
+   var icK=r2[1]||[];
+   icK.forEach(function(kl2){if(Array.isArray(kl2))kan.push.apply(kan,kl2)});
    var gor={},cik=kan;
    kan.forEach(function(k){gor[k.url]=1});
    Object.keys(havuz).forEach(function(u){
     if(gor[u])return;gor[u]=1;
     cik.push({ad:dosyaAdi(u),grup:grup+(havuz[u]?' | Gizli':' | Uygulama'),url:u});
    });
-   return cik.slice(0,5000);
+   return cik.slice(0,20000);
   });
  });
 }
 function dosyaEkle(f){
  var ad=(f.name||'').toLowerCase();
  var stem=(f.name||'Dosya').replace(/\.[^.]*$/,'').replace(/[<>"&|]/g,'').slice(0,38)||'Dosya';
- var tur=(/\.apk$|\.zip$/.test(ad))?'apk':(/\.m3u8?$/.test(ad))?'m3u':(/\.json$/.test(ad))?'json':null;
+ var tur=(/\.apk$|\.apks$|\.apkm$|\.xapk$|\.zip$/.test(ad))?'apk':(/\.m3u8?$/.test(ad))?'m3u':(/\.json$/.test(ad))?'json':null;
  if(!tur){toast('⚠ APK / ZIP / M3U / M3U8 / JSON dosyası seç');return}
  if(f.size>120*1024*1024){toast('⚠ Dosya çok büyük (en fazla 120 MB)');return}
  var grup=(tur==='apk'?'APK | ':'Dosya | ')+stem;
@@ -2738,10 +2750,10 @@ function dosyaEkle(f){
   var u8=new Uint8Array(buf);
   var zincir=tur==='apk'?apkcikar(u8,grup):Promise.resolve([metinKanallar(new TextDecoder().decode(u8),grup)]);
   zincir.then(function(kanallar){
-   if(!kanallar.length){dosyaDurum('');toast('⚠ Dosya içinde yayın-listesi bulunamadı (gizli/şifreli olabilir)');return}
+   if(!kanallar.length){dosyaDurum('');toast(apkVavooSign?'🛰 Vavoo-tipi-API tespit — paket-gömülü-liste-siz; BOT bu-katalogdan-300-kanal-otomatik-çekiyor (vavoo.m3u). Kök-studyoda 🛰 butonu da var':'⚠ Dosya içinde yayın-listesi bulunamadı (gizli/şifreli olabilir)');return}
    var gs=kanallar.filter(function(k){return /\| Gizli$/.test(k.grup)}).length;
    dosyaDurum('✔ '+kanallar.length+' yayın bulundu'+(gs?' ('+gs+' gizli-katmandan çözüldü)':'')+' — kuyruğa yazılıyor…');
-   var govde=JSON.stringify({tur:'dosya',dosya:f.name,kanallar:kanallar.slice(0,5000),zaman:new Date().toISOString()});
+   var govde=JSON.stringify({tur:'dosya',dosya:f.name,kanallar:kanallar.slice(0,20000),zaman:new Date().toISOString()});
    ghYaz('istekler/istek-'+Date.now()+'.json',govde,'istek: dosya '+f.name,function(ok,kod){
     dosyaDurum(ok?('✔ '+kanallar.length+' yayın bulundu — bot ~1-2 dk içinde listelere ekler'):'');
     if(ok){toast('📁 '+kanallar.length+' yayın eklendi'+(gs?' ('+gs+' gizli)':'')+' — bot ~1-2 dk içinde işler');tetikle('','⚡ Dosya-turu başladı — kanallar ~1-2 dk içinde listelerde')}
