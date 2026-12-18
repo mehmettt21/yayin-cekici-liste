@@ -950,6 +950,49 @@ def hizli_tur(url):
     ajans_yaz('hizli')
 
 
+# ─── v119t: TR-LISTE-HAT — günlük-canlilik-testli-direkt-TR-listeleri ───
+_TR_LISTE_URL = "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u"
+_TR_LISTE_UA = "Mozilla/5.0"
+
+
+def tr_liste_hat(log=print):
+    """Günlük-canlilik-testli TR-m3u (beIN/Spor/Ulusal/Haber dahil ~462-direkt-m3u8) —
+    her-tur-taze-fetch + kategori-grupları-korunur. Döndürür: (entries, rapor)."""
+    try:
+        rq = _Req(_TR_LISTE_URL, headers={'User-Agent': _TR_LISTE_UA, 'Accept': '*/*'})
+        d = _uopen(rq, timeout=30).read()
+        if d[:1] == b'\x1f':
+            import gzip as _g
+            d = _g.decompress(d)
+        sat = d.decode('utf-8', 'replace').splitlines()
+    except Exception as _e:
+        log('📺 TR-liste-fetch: %s' % str(_e)[:64])
+        return [], {'toplam': 0, 'zaman': _utcnow()}
+    ent = []
+    _ad = _gt = None
+    for s in sat:
+        s = s.strip()
+        if s.startswith('#EXTINF'):
+            _ad = s.rsplit(',', 1)[-1].strip()
+            _gt = ''
+            try:
+                _gt = s.split('group-title="')[1].split('"')[0]
+            except Exception:
+                pass
+        elif s and not s.startswith('#') and _ad:
+            u = s
+            if u.startswith('http') and len(u) > 14:
+                ent.append(yc.mk_entry(_ad or 'Yayın', _gt or 'TR Kanal', u))
+            _ad = _gt = None
+    _rap = {'toplam': len(ent), 'zaman': _utcnow()}
+    try:
+        yaz('trliste.json', json.dumps(_rap, ensure_ascii=False).encode('utf-8'))
+    except Exception:
+        pass
+    log('📺 TR-liste: %d-direkt-kanal (gunluk-canlilik-testli)' % len(ent))
+    return ent, _rap
+
+
 # ─── v119o: VAVOO-HAT — VavooStream-APK-kesif acik-API hatti ───
 # APK-dex tespiti: /live/catalog/live/channels.json (kanal-listesi)
 #                  /live/resolve?url=<play-url> (taze-imzali HLS — token-bile-gerekmez)
@@ -1499,6 +1542,25 @@ def tam_tur():
         print('⚠ Vavoo-hat atlandı: %s' % _vex, flush=True)
         ajan_kaydet('🛰', 'Vavoo-URL-Ajanı', 'VavooStream-APK açık-API (catalog+resolve)',
                     'katalog-erişim', 0, 'hat-hatası: %s' % str(_vex)[:70], 'uyari')
+    # ═══ v119t: TR-LISTE-HAT — gunluk-testli-direkt-liste (deterministik-merge) ═══
+    try:
+        _t0 = time.time()
+        _trent, _trrap = tr_liste_hat(log=lambda s: print(s, flush=True))
+        if _trent:
+            _trset = {e['url'] for e in tr_ent}
+            _tr_y = [e for e in _trent if e['url'] not in _trset]
+            tr_ent = tr_ent + _tr_y
+            tum_ent = tum_ent + [dict(e) for e in _tr_y]
+        ajan_kaydet('📺', 'TR-Liste-Ajanı',
+                    'gunluk-canlilik-testli-TR-direkt-liste (beIN/ulasal/haber)',
+                    'm3u-fetch', time.time() - _t0,
+                    '%d-kanal-hazır · +%d-yeni-merge — kategoriler (Spor/Ulusal/Haber/Belgesel/Sinema) korunur' % (
+                        _trrap.get('toplam', 0), len(_tr_y) if _trent else 0),
+                    'ok' if _trrap.get('toplam', 0) > 0 else 'uyari')
+    except Exception as _tex:
+        print('⚠ TR-liste-hat atlandı: %s' % _tex, flush=True)
+        ajan_kaydet('📺', 'TR-Liste-Ajanı', 'gunluk-canlilik-testli-TR-direkt-liste',
+                    'fetch', 0, 'hat-hatası: %s' % str(_tex)[:70], 'uyari')
     ciktilari_yaz(tr_ent, tum_ent)
     cikti_tazele(tr_ent)
     print("✔ Çıktılar yazıldı —", datetime.now(), flush=True)
@@ -2525,6 +2587,7 @@ TUM_AJANLAR = [
     ("📊", "Kalite-Denetcisi", "kalite-dosyaları-sağlığı"),
     ("📦", "APK-URL-Ajanı", ".apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)"),
     ("🛰", "Vavoo-URL-Ajanı", "VavooStream-APK açık-API (catalog+resolve)"),
+    ("📺", "TR-Liste-Ajanı", "gunluk-canlilik-testli-TR-direkt-liste (beIN/ulasal/haber)"),
     ("🔓", "HTTP-Modu-Ajanı", "http-yayın-açma-sigortası"),
 ]
 
