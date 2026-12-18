@@ -920,6 +920,24 @@ def try_apk(site, opener, timeout, log, limit=5000):
     if kanal:
         log("  ✔ APK-derin: %d yayın (%d gizli-katmandan çözüldü)"
             % (len(kanal), gizli_say))
+    else:
+        # v119t: İnat-BOX-tipi nativ-API dürüst-tespit — JNI-sabitleri-.so-stringlerinde
+        _imza = ("baseUrl_playHost", "baseUrl_playSH", "dataTypeLiveUrl",
+                 "baseUrl_ChannelName", "dataTypeXLive")
+        _bul = set()
+        for _n in soler[:8]:
+            try:
+                _v = zf.read(_n)
+            except Exception:
+                continue
+            for _s in _ascii_stringler(_v):
+                for _im in _imza:
+                    if _im in _s and len(_s) < 90:
+                        _bul.add(_im)
+        if _bul:
+            log("  🔒 nativ-şifreli-API-tespit (JNI: %s) — yayın-URLleri-sunucu-tarafında-üretiliyor, "
+                "APK-içinde-gömülü-değil (İnat-BOX-tipi). Kanallar site-listelerinden+taramadan-gelir"
+                % ", ".join(sorted(_bul)[:3]))
     return kanal[:limit]
 
 
