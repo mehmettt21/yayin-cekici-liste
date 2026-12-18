@@ -21,3 +21,4 @@ https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/
 https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/M3U/Liste/canli.m3u
 https://geil.to/#/channels
 https://github.com/pQu4k3r/vavoo_android-releases/releases/download/v1.3.8/VavooStream.apk
+https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u
