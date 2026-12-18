@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
@@ -54,16 +55,36 @@ def turkiye_filtresi(ent):
     - 'tvvoo' / 'elfhosted' içerir (cfg-tr Türkçe paketi)
     - 'beyazelma' içerir (beyazelma78 canlı maç/kanal — TR içerik)
     """
+    # v119u: yabancı-ülke-tagleri — WORD-BOUNDARY regex ("ulusal"→usa-hatası-yok)
+    _YAB_RX = re.compile(
+        r"\b(arabia|france|russia|united kingdom|germany|spain|poland|"
+        r"portugal|netherlands|romania|albania|bulgaria|italy|greece|"
+        r"ukraine|serbia|croatia|hungary|austria|switzerland|belgium|"
+        r"sweden|norway|denmark|finland|czech|slovakia|israel|iran|iraq|"
+        r"egypt|morocco|tunisia|algeria|kurdistan|india|pakistan|usa|"
+        r"united states|canada|australia|japan|china|vietnam|thailand|"
+        r"korea|brazil|mexico|nigeria|kenya|africa)\b", re.I)
+    # TR-liste-hatı-(Yosemite)-kategori-seti — bunlar-zaten-Türkiye-listesi
+    _TR_ETIKET = {"tüm kanallar (a-z sıralı)", "top 50", "yerel", "haber",
+                  "müzik", "spor", "kültür & dini", "çocuk",
+                  "sinema & dizi", "belgesel"}
+
     def tr(k):
-        g = (k.get("group") or "").lower()
-        return (g.startswith("tr ") or g.startswith("tr |")
-                or "turkey" in g or "türkiye" in g or "turkiye" in g
-                or "| tr |" in g or g.endswith("| tr")
-                or "tvvoo" in g or "elfhosted" in g
-                or "beyazelma" in g or "bigbull" in g
-                or "wiospor" in g or "ntv" in g
-                or "apk" in g or "nuvio" in g or "cloudstream" in g
-                or "stremio" in g or "dosya" in g)
+        g = (k.get("group") or "").strip()
+        gl = g.lower()
+        if _YAB_RX.search(gl) and not (
+                "turkey" in gl or "türkiye" in gl or "turkiye" in gl):
+            return False
+        if gl in _TR_ETIKET:
+            return True
+        return (gl.startswith("tr ") or gl.startswith("tr |")
+                or "turkey" in gl or "türkiye" in gl or "turkiye" in gl
+                or "| tr |" in gl or gl.endswith("| tr")
+                or "tvvoo" in gl or "elfhosted" in gl
+                or "beyazelma" in gl or "bigbull" in gl
+                or "wiospor" in gl or "ntv" in gl
+                or "apk" in gl or "nuvio" in gl or "cloudstream" in gl
+                or "stremio" in gl or "dosya" in gl)
     return [e for e in ent if tr(e)]
 
 
@@ -84,10 +105,10 @@ def bir_tur():
     tar.entries = ent
     if ent:
         tar.dosyalari_yaz()
-    # TÜM kanallar (ülke filtresiz) — CDN'e tum.m3u olarak gider
+    # v119u: SADECE-TÜRKİYE — tum-çıkışı-da TR-filtreli
     try:
         tum_kan = []
-        for e in tum_ent:
+        for e in turkiye_filtresi(tum_ent):
             k = {"ad": e["name"], "grup": e["group"], "tvg": e["tvg"],
                  "url": e["url"]}
             if e.get("embed"):
