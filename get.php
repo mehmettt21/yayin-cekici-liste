@@ -66,15 +66,21 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1165670263000000000000
 #EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET HD (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",ANIMAL PLANET HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3913298991.m3u8
+#EXTINF:-1 tvg-id="BBC EARTH HD" tvg-name="BBC EARTH HD" tvg-logo="" group-title="📡 Belgesel",BBC EARTH HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2228496856.m3u8
+#EXTINF:-1 tvg-id="BBC EARTH PREMIERE" tvg-name="BBC EARTH PREMIERE (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",BBC EARTH PREMIERE (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3542661904.m3u8
 #EXTINF:-1 tvg-id="DISCOVERY CHANNEL" tvg-name="DISCOVERY CHANNEL (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",DISCOVERY CHANNEL (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3079995901.m3u8
 #EXTINF:-1 tvg-id="DISCOVERY CHANNEL HD" tvg-name="DISCOVERY CHANNEL HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",DISCOVERY CHANNEL HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4017734592.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY IDX HD" tvg-name="DISCOVERY IDX HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",DISCOVERY IDX HD (1080p 25fps)
+#EXTINF:-1 tvg-id="DISCOVERY ID" tvg-name="DISCOVERY ID (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",DISCOVERY ID (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2095404060.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY IDX HD" tvg-name="DISCOVERY IDX HD (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",DISCOVERY IDX HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F970098662.m3u8
 #EXTINF:-1 tvg-id="DISCOVERY SCIENCE HD+" tvg-name="DISCOVERY SCIENCE HD+ (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",DISCOVERY SCIENCE HD+ (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2818684271.m3u8
-#EXTINF:-1 tvg-id="DOCUBOX HD" tvg-name="DOCUBOX HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",DOCUBOX HD (1080p 25fps)
+#EXTINF:-1 tvg-id="DOCUBOX HD" tvg-name="DOCUBOX HD (1080p 24fps)" tvg-logo="" group-title="📡 Belgesel",DOCUBOX HD (1080p 24fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3650386062.m3u8
 #EXTINF:-1 tvg-id="HISTORY HD" tvg-name="HISTORY HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",HISTORY HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4207487562.m3u8
@@ -88,23 +94,21 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1960546091.m3u8
 #EXTINF:-1 tvg-id="NAT GEO WILD" tvg-name="NAT GEO WILD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",NAT GEO WILD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1999823186.m3u8
-#EXTINF:-1 tvg-id="NAT GEO WILD HD" tvg-name="NAT GEO WILD HD (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",NAT GEO WILD HD (720p 25fps)
+#EXTINF:-1 tvg-id="NAT GEO WILD HD" tvg-name="NAT GEO WILD HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",NAT GEO WILD HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1519237116.m3u8
-#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC HD" tvg-name="NATIONAL GEOGRAPHIC HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",NATIONAL GEOGRAPHIC HD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1078355325.m3u8
+#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC HD+" tvg-name="NATIONAL GEOGRAPHIC HD+ (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",NATIONAL GEOGRAPHIC HD+ (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1514492628.m3u8
 #EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC WILD HD" tvg-name="NATIONAL GEOGRAPHIC WILD HD (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",NATIONAL GEOGRAPHIC WILD HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F132416616.m3u8
-#EXTINF:-1 tvg-id="TARIH TV" tvg-name="TARIH TV (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",TARIH TV (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3856957052.m3u8
 #EXTINF:-1 tvg-id="TLC TV" tvg-name="TLC TV (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",TLC TV (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3281641786.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL HEVC" tvg-name="TRT BELGESEL HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Belgesel",TRT BELGESEL HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3340997026.m3u8
-#EXTINF:-1 tvg-id="TRT BELGESEL RAW" tvg-name="TRT BELGESEL RAW (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",TRT BELGESEL RAW (720p 25fps)
+#EXTINF:-1 tvg-id="TRT BELGESEL RAW" tvg-name="TRT BELGESEL RAW (1080p 50fps)" tvg-logo="" group-title="📡 Belgesel",TRT BELGESEL RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F836826697.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL HD+" tvg-name="TRT BELGESEL HD+ (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",TRT BELGESEL HD+ (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2661394868.m3u8
-#EXTINF:-1 tvg-id="VIASAT EXPLORE" tvg-name="VIASAT EXPLORE (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",VIASAT EXPLORE (1080p 25fps)
+#EXTINF:-1 tvg-id="VIASAT EXPLORE" tvg-name="VIASAT EXPLORE (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",VIASAT EXPLORE (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1451950581.m3u8
 #EXTINF:-1 tvg-id="VIASAT HISTORY HEVC" tvg-name="VIASAT HISTORY HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Belgesel",VIASAT HISTORY HEVC (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1165670263.m3u8
@@ -112,64 +116,26 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1335130209.m3u8
 #EXTINF:-1 tvg-id="YABAN TV HD" tvg-name="YABAN TV HD (720p 25fps)" tvg-logo="" group-title="📡 Belgesel",YABAN TV HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1788503935.m3u8
-#EXTINF:-1 tvg-id="BBC EARTH" tvg-name="BBC EARTH" tvg-logo="" group-title="📡 Belgesel",BBC EARTH
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2618455562.m3u8
 #EXTINF:-1 tvg-id="DOCUSCREEN" tvg-name="DOCUSCREEN" tvg-logo="" group-title="📡 Belgesel",DOCUSCREEN
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F21456218.m3u8
-#EXTINF:-1 tvg-id="NAT GEO" tvg-name="NAT GEO" tvg-logo="" group-title="📡 Belgesel",NAT GEO
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1845660630.m3u8
-#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Viasat Explore" tvg-name="Viasat Explore" tvg-logo="" group-title="📡 Belgesel",Viasat Explore
-https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="" group-title="📡 Belgesel",TLC
-https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
-#EXTINF:-1 tvg-id="Insight TV" tvg-name="Insight TV" tvg-logo="" group-title="📡 Belgesel",Insight TV
-https://insighttv-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Woman TV" tvg-name="Woman TV" tvg-logo="" group-title="📡 Belgesel",Woman TV
-https://embedlp.becdn.net/womantv.m3u8
-#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="" group-title="📡 Belgesel",BBC Earth
-http://109.205.187.150:8008/sunshine/QzZ562eFCEKaPXo8ZnXFuS6E-qdrkx7k7G9iccGJDKTJ_1MD5z-wq-F2fKVHu-MW6fzgOFot9_VlN2aftk074CXcUAwgWrcWeyWKujcFrwfFB4R3H1LYaBsy5OpRjqM2aZW99GYfmbv1Xn7x18QbBnpU2z1522JjJypOVtm7Ifyd8ywcTIzt5tlCyw_1OM2grtc8q71HDMFfBl5sxhWbd-ikYKW1tBBfOj3pBYERmRe2S9Kd08g9kN7uTT7kz6gL/hls/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="" group-title="📡 Belgesel",Discovery Channel
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zGM_0fblOOQXWyzeRaUk02-GGjPlQV6QBiOcl6LnpyMgNMqqPIrbfkil39zR3On3R45ousaHAZKw0z8CcyFR_41NO1XEg8-cFSwXJUbK2gVtyLOlg4DH5QuahpZGhaTueqe-2TArvLmdM-n2DYkqWjbEN59TN1Bm6V_ZKZkicVoErU-A2tiGUiO9SoQyJzwD3W_RkUJsiVKy7IE-bwPrNyqUOzESfIife0q0kzPK1j93rl_3qmvW9aV3dZolomuz/hls/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="" group-title="📡 Belgesel",Discovery Science
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TkJoGWFElP2CT00biAvhSzd7s516GxbBLkq2IcvJZlY2UA2RaFy-rkxqooco6ty6Cd9VrTBptnwLwPHmYfACb0W9Zi9BdFIw5ty2NvEI8_2mm69uwN4ijqNe127kFOJsUA_WtT22L99XYg7rQ3m7l500gkgY2fzZcvEE82oHOP4w3G6KiqVP93nJ0Py91JPvVqPcFjlkSOvjtMqr6u-9Hk4HHUGRrLeFHAdgAiVvzsfrMjDRvinc-mZNgGteg15A/hls/index.m3u8
-#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="" group-title="📡 Belgesel",Animal Planet
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ckCjZeMoBY2f9cwvRUxboHGMP_u9y8e6T4R1gHpFboecGrRNCT6K63UEPbcwDV3m5nMHfPdZdzJ2Off2opPpJrC6tkYzQsgIvlpq-x7-NbgHAFtoRe5-rGfrWlGxhZMtfIzrq_K_vxq0sHSZpaIdPYMnarDQORnJqJHj4o82vvoK26ZgCkeAsfNe-xCK106TCk1_rT1Gg2VxaBIBhrPqPPNRkfWP5J0lfxeyrtuNyUJWHdj0ISMCo6ZgQLH4eJ43/hls/index.m3u8
-#EXTINF:-1 tvg-id="History Channel" tvg-name="History Channel" tvg-logo="" group-title="📡 Belgesel",History Channel
-http://109.205.187.150:8008/sunshine/4m8r1mcyyaYqlH9G4Udecxb4CMgF2AHGwgr0RkzlVmoeqRe7sAl8eb6nUHCigfLSMTKQIChBXBzBKhsLwGtl2RtUPjn7pWHd7QtvQQEG_zOv8K_U9GHg1cGi6yLPrBI9foZrXF89-2-EV8Sjym795yqO_Oz-ngGKdYA6nYwVQ80Orv9MYrB1j8sTAjNy4vblI1Tz7o39Hw4SiEfmU9mc6ZX6dh0bI-rMSf-q46Z9A1F8VBdBPMGIwz_zgoM29NPr/hls/index.m3u8
-#EXTINF:-1 tvg-id="Viasat History" tvg-name="Viasat History" tvg-logo="" group-title="📡 Belgesel",Viasat History
-http://109.205.187.150:8008/sunshine/1DXVhmBZeqvLKw9PR8hH-GeeMRGGPJf7MVEdumARytyDG5lvSCRPr0X8rm7gsS7UkPL187seNpHoqOQiUb9_wnzAtzf-JYr2NBWzaWC3LiX84UBf2pVxAr-NKqPL7MXEv6Xg-9dMBgnRECl8NxU5PMqrCA_fIVcq6xp_-V4x_coToVYBDszUVuj_TFl2hKK5vOJq1Gi0Ievd8UTpo8AoNyNcjc5By_T4XaizXULyzxfP57vZt5BKRLw-Stt_YGaJ/hls/index.m3u8
-#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="" group-title="📡 Belgesel",Love Nature
-http://109.205.187.150:8008/sunshine/hyi9L9DK6ymlan2kDnkcAtXYfRqbkY3XHhyVgghvQ9mEGBDLplXhYYm2Tp6FmOSq6tPcSFKnDlpHuhWrcN-Cmwdvst15Q_E0jMSTDKy0ffMh0ioKVk5sgQi5TMLqJ-y6NhgF2Iam-JX2yjE60zNpDxNn7Lm21IaBwLJyCZCQwiRBJIR-5pgKLw9VyEQDpoTMFG1f0A-X7vJuLCiTDPiqYIBKcgMNR5lIyFs9Nn0RrIPXqkUqJvkkd4A0Y7FAKV-k/hls/index.m3u8
-#EXTINF:-1 tvg-id="Yaban TV" tvg-name="Yaban TV" tvg-logo="" group-title="📡 Belgesel",Yaban TV
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Lz185On76GZktZ5rmijkS74NcXkiZAEKGXtteIqc5ScyyxM0e8ljQ1Lqf_SfMkc-A8-a_INy50m2wadsyu907qfVBLN0BH_taVmPdvZ62vYX7xg7I_EOrEMpuB9Vq7TY53LqRmmyw8w0ZhFTCx13rHrAswpbkox7-WjsO_vZQ5Wk81vLKh3FoZJtYbO6BlKCTa4gPT-99Afxofz6-DE5qEIxsO2Db-hY3K1lZQa--WCr6el8zHYfjiOITRdRN6Zq/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN İz" tvg-name="beIN İz" tvg-logo="" group-title="📡 Belgesel",beIN İz
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QlDgqvkTMR-pehSuHRKXJ2u44_Pd-WT7rMQYy68MvnbwHtfqC9KHmn0nWPvIrnNTre2iA27SkOZYeSIlPN_uszUDIQF_8rElW2A5ZiFYMez2y3R5D49rVsdLQjwDs65pSk8wNdkI_R4vU3_wGWMEWIZcAhi-CblRDEXK0IO2UGLGOfS6rwqvgPQtz-7l6BwjzCtaFKF2FQR_HO7c2vIPfGVHotz5hmH6Gk2JaarcUFv-Z8hnMvHGPF4ur_DpEOmA/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Gurme" tvg-name="beIN Gurme" tvg-logo="" group-title="📡 Belgesel",beIN Gurme
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4dMb82DjSkfpSBSLOFqET-Gmya4V-AzZeQNFIteH3U7i5DEyE6Aa58LTXUWHmtEk4S5sUR8UsK3uD_Eg07yEs0g4C5nDKZ-OoRPwyCAIhuV0ixpIyJxoxzGIkzVA9_RVHx9xIbaiPHWMUMiFPCY5zB2p5T9_NNQgeeWGzKQQSEZxV_QdDncnv0q0-6yPHwILnZmQohR0riOGQkjeZEq5DkJE0yMP9CGhP99s69tForZKODJaE3VKJXY9xhQ42xU4/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tarih TV" tvg-name="Tarih TV" tvg-logo="" group-title="📡 Belgesel",Tarih TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dCxc_Oeja30WgmWdt20fBuqVXy2WeMtv9MJgnqAgdfNFgXSTIVC3vpsgsZerR5wAZDlx1lxptXMD1ZO3N_b6GxwPKnDzWfHmkq9uGnmTAjQ1Sz6aGSnVkb6TYxgoiKnxPM_INV6-_qhyPlZ1qr7yqmhOjFFnmqrWmNIc-8e0GW69rfARfKPmwOlJO2cEcyHYh-6Z-JLz4heWAEQoYLoXiPTUD0ebxTdBoGbKpnWkfYCxuPdmWvhQYKfDaPtpG6LB/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDiscoveryChannel.tr" tvg-name="4K TR: DISCOVERY CHANNEL HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: DISCOVERY CHANNEL HD (1)
-http://109.205.187.150:8008/sunshine/H6_PraYY7C6t7wv-ewqzx3WHeHc3FLG5W8RKth0qFQXeL1JE3ibH8Q9aiGTdzYkCoWT6R6ervI17chqoMBhgL2g9guA23Zpiyz9odhgDTWRFWPYfnsBv-TO5VcT1bYuJIbadSH3zw5cAT-HiSA2nDXoNO6f638K3tYppteGBaQsU_Qny9HgXp1FWCyPwFATRzz573Xo6EWD4S9EN6nmCQKzcctT2iPmSdwuuKe7z731i2JFjfT7ZPPnyB6moHmdGp_PRn93OdptuncNWsfWs4oPMLSJjRs7nIWtJ2cgKA2HmQgoiFVL3XcQScE0DzGKF/hls/index.m3u8
-#EXTINF:-1 tvg-id="TrNationalGeographic.tr" tvg-name="4K TR: NATIONAL GEOGRAPHIC HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: NATIONAL GEOGRAPHIC HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CZUHF24GICSzvOxOaOYPsVU0CLpReLye7RwIZerOIDK7XsZYa8-C1OuufGB4IE4x5GX0NJ_NFZDbXSPU-1RHLXlb8KSEY7xzPlrQ7N43mEMM_cqvaXbfdP5zOdmG9auFF1ExzRjekAjC6VI-hvo6PfGOShZHwMucoYT543TZGBf-36wMLxNmsVD5GrRppiWucfep6fwL0xIjvaJON7A7GWd6krGv-QCg2nlnqC9qu_8JtEBobc7H56fairZibb_RwKvkvKW6k9sqmQ84K6B9T0qGvC6gUDGAi1ptT-dAaaKCqBO8-51r320mePq14V4J/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/_7igy0jH6L3xc8fKJEv9yMmrWWVFkFKOFaAnaAoDwngcRWknbfaxs2cFJZMe_U6wuuhowKBkqk-j3tbB4nUR2mpuRPG03rKs4258qcYXOjfMGWVb3n5NNhxrw0cSPlzsvGxRezQGXiNg19eSUWWB-RyEt9qra0skUztw-Xw5p3-D_W0ym8NkCZEhIYjC1PAvB_g4sWN1lBeTR7OsDBzuY4BqIZoGhzTE4Epe2KJBU5QSoJozazOK6sV1lETIZ-FhkNU3--ReQjvsCprAr_5ga1kiLMLPWS5lwa54N59kvvPqE6YaoKtqv87FNFdMhpVT/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNationalGeographicWild.tr" tvg-name="4K TR: NATIONAL GEOGRAPHIC WILD HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: NATIONAL GEOGRAPHIC WILD HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-OECblMnOa_dMupMKFpqlGm8t73SmMS6rawGSsquzID_uk7J2q8lB218NJAaexZnvHSYebKo6Q7i1GR8vvcL3exd6F5NnZodOR1kEmpgc4Y8qiQcU1Zy8qGA2WLA5Yw0T9cKd5lbrNthFxSzJlDM30JuZnNHQ-bdoy-g8eAUbuqpaZRprb9IBYu_lyCov9YFCsgM3CN7KoaHxMocc5IFBVoztCle2nX4QWVDUbgvCrFR-d1hwu8Y-5HBnynWs7vzXTQR-ruHNRWZaUoZBIVzV6YKJA2dfoZNc4xmps87COfwwAHh-FhN6yOoIk3lhagu/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/NQf3Klv2AmsoVtZlCPzOItVHuFi267gY5TXwpfMEeCGbRsHLboZ3Ai24x11As-eY87upUTC7MRPJBbOrgiCKdZuN9PxL_ae0udoEq0_h5oJ5gwN2KBj6L8GB13bHh6hz-snxJq84oppDME_VmTHXY2f5XUNJrHEDjpGGYUwO_kSzz-7BLzevnzbV5mDdqTPomKZDPy87SSX1CyAoM8eNdTEshwX7ZA9S1LP-TzbaVgJpQlSoDYPx5N-SjYnCq1zt9B0zsXBs8FPDO2bWsJtBQfHXNKxkaXqc8NVZ95_yMinm5KdqAFGwyHBmvdLSPUxO/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtBelgesel.tr" tvg-name="4K TR: TRT BELGESEL HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: TRT BELGESEL HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iaZQNI86w11AlDu20xrFBYUJyVS8kbY0BA9qoG7qzk3-smItycRPLlwK3R8qRK7snxNtkrzzjZnUk6avohwq8p705860bLeqfR-kUFB0G8Ltmu34e3T0FFxibvCACFoEr9_EXftu4jyGgulaxxZRIuy093rfbPulIGh_JT3VCU-5PI4tvBTUtfA-satn9XsCpgbA6KUs56M9Pu3WT3c_s2AWVpHuuzNTR8FBxX19D5-iPhoa7t5P8pv764qUCPjYJZ0mGwlLcAO7S-WFcrnzHW710JOPg1kgSvcq62V5okQo4hjj654G4cgVIo681HRA/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zpXdJLO3bbsoRjr1bcTnJ97IgJ4dVPDQTniwyt80J0uAR40dgw7XIcSVogEb-faQ6XIIji7KAJfxFO9zswfLw8f_F3MQxGrJz5UWWqYQQdtrGJWuyKUsKu0pVP0GLUYjJ_phe_5AHs76rUeU2vKTniXV-zynK9kSYkqP4HKlMPFiQRUU3MP5VhGKLXiZaDi_ERaMtNPHUgabQurRUnkklhdVZO0ykwdM6DRbplVINT8ujBLfbp3NyIVI-qNyTsKumgCB4S2ZW41PcnyVzteIMdBvGYD3bvGjbZYAYOGPDiXPNiUxnWZjvE3I_Yvvc3pD/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrViasatExplore.tr" tvg-name="4K TR: VIASAT EXPLORE (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: VIASAT EXPLORE (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1KvwwXrQGeNlhVjeBCvh7yt01Qz0BQ3ZVwOuYRWjcKxt8MNHr8-PnsM8sIHgLlWtxsK6JnQv6Afaby8bXMp7MpAESuS2QCNOyCfbr89usZ20jFsbImcrd0xMkxeboa6kBsAN-7PwVEEx1JJrwlcHOm8liHkfZ5I1Snetzl8e-T21C5X6ofPeCfMIYmSqvF5ahfaTcm3pfZFALGrv0vaMopWnMTp-d9fGYeC8LNix_7BN0ZHIb6SWgZFNez2jUJHetU_YiyW4iVeVfn_Pv7qt_oqyOypHvbePBQHPRac5X53FlrZ4ZcWl6Pm8HVANtseK/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/iD3a7uyb6AGc6RRLG3Qxreev9FFIcEna3pXasMbUAAC9_JSLaqFIhjAMAPqoi_PuYQ5d1W4okESOOYw2udlHmrOsJFAE9sYcA-2hL9x6ptC8pRIv6f3KLtGPxmpSZyEK3kgNNuhH06hd2py3txgA1WAKeT99cJqiTymcQTQzY0i06kak3FGA5Py9BwSMIfVjeYj1O-l_A2pIWoVwj0FI3i57bshDzKZRuPqezNotyH8Tq7rTCKpWTigetDmGJegx3llYdYBk9qNFTjfnM9jD8b_zvBYMknmwCTAhUVfOmm3ee8oMlB-X1yVwnqN_pErr/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrViasatHistory.tr" tvg-name="4K TR: VIASAT HISTORY HD (1)" tvg-logo="" group-title="📡 Belgesel",4K TR: VIASAT HISTORY HD (1)
-http://109.205.187.150:8008/sunshine/CXXh6zczvb9NxV5wC3s8-3SGjIc3QHh75WAZW2zXY9AE_KfQnmBaV10KxwEhSj9o3fSTJVRaZ0_MQltEp26wEIGPfBwYuHov05gdg2Ic1hAr2nyOUlkZCKjDsIhZRlsD5iSMIxVFaqF7-ks9307npfetTUTkRgFdv1fpJlC1HJdK3n3gqLmMlgjqCayaSuYoZihFzeDiyqKBN7m8GftigaxafW9ubw_mzFJOmge36bkY_-aiYn9yWymWh5VqbwbafMIGAU7rWlllwtnkx5MCmnxzPTmEeuCbvpK2j3EAT4JSB1Zs7_LdRqLgDIDMKn88/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/1XKq0PbLtwxNd_FQjqx5HDxVi-AmxfFq5Tlmj8pO-Lp38u52nCNzN5xRpwzPBUzKaPs4pCT6q-gY0YTtmc9HVV4iKecPPIFJvEYibhFI-4ZpQOywAQ_J-qzv5MIFH0A3hqOZNmXgnLGTnS7FXJvI6sapfZ_nhFT12rtplfkHYmUTlfQocGALC-LTp8VhU6NA_6aUzZdV2j7O5-0UuYozByY93G4N2ftw1NZF08cJzRGLW5CmkyU8m4fNV2HyzX0wg5oBUeDaywCxqeG8OmDqYQkXbiPfVLPqwetMhVTvelCQ3h99PDD2Iy9p9WM4kwOW/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.tr" tvg-name="ANIMAL PLANET (7)" tvg-logo="" group-title="📡 Belgesel",ANIMAL PLANET (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6cE-ocYgNKgVNVEbX8jtQdldt1HyFIsXRCQtIV2DaBfxe3bovzjbvFeS7Ofs2oQyMK1YTXXMo37FNYo26HMlRTNU7mypQ3I2y8f0XvCUZ0hjwXQhBy49Gu8UFX7bPjASPldgC6tBkmfxfg8gVdHLB8eqtF3vwaoX42fXDPpMyHTEi3n8wV3fx0oR6_X5NwLq13_coXdE4WB2U8K2rnx8EVeGYvnQOsZovALedvwsOC7ylynKsFXNLLgp0r78SytDtvNUCAUli9zsKv11A70bSxZUN9gtA3AovyAG47YMFdJVQd5T5B37DQ0PbgWN0RdD/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fFPw3I8OJz_vJ3sNRSLU4C0q0fo6FrJr5zRrTiB7sG_tpk4dgU3NDlYM0_BKN7eT2fkB4bW5uN3R9UXTMLDGPiNjN7kmM2yTIR4P9JBofOiC8nafzOwjXn6_EMRFPCyDTBn_0nqOYmcILrK0RK2oxxpKh-4Q8ZSe5KQoS3jV32kplF_HiMNxVJfr9KY_LUlU-Nrx96bMsLrsWeHxwI8kL17bIG2vM6Tgfgzn0BJUHAUsigXthDbc1fT1F62YZ2HOW_UM0zqWqZJoBON8nc_bZf27trh9fp2NABAWnfuK6-Imn00o3ylkT1vrzZezYE3G/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.tr" tvg-name="ANIMAL PLANET HD (1)" tvg-logo="" group-title="📡 Belgesel",ANIMAL PLANET HD (1)
-http://109.205.187.150:8008/sunshine/LP-6Ue470Edhvk_5DscqUAnVSmRDGRNQbZTyVoXwi8HSA-uP8fpR7prblwiMBhFY0KyeVQfoFkamRjwWQgSgPtXZpDjGUHDtyWHwGfi6WB0wcDZAkqYXzYrOS1Wgk5sNfpeltR3mDMkrtbxBW3_9P13brT7ax1jTwD6VsmUILRhfd-A1SVf80nh95UzymNG-hxfAVqyMXQ-kL8SZKx0RKvOy8Zyun2GZwRHv7ER0ijREGiyai1OzDZfMTvUyEqJ_BqlSf6Dk5qUtDlApvlodzhsdxQzUftZy25BNYG3XcIfrHF6fTDKxLYvJLWPTA3GV/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/UYu7MQozCbbeHyIZiEl7h4dbsH7BPFFvvtycujojL1mKHZiahWM31z7SQpCWWIad6HS0oZfHuFLtRYSzeskYOU87nbsT8iGnCguZKCRn-7sqGFoFqSY3BeTKru9WKiuMJXtdj1EmEV0jLKa5k5OtW00Y57IkErISCli0ZLn9efY0PJBOOlU6YjzwuK5-l1XnnqkbWUAjg1EbaE7uxpYuleN8I-2HnNkHu9woCV-jNsXpO3a414m8WUJbp2ttNMjPJEV6bVRw_6Wt6AgRuy4iBHD15B2cHnTvvTrbNVtcIssrX3VVSBHT-dvzeoaPjAWE/hls/index.m3u8
 #EXTINF:-1 tvg-id="BbcEarth.tr" tvg-name="BBC EARTH HD (1)" tvg-logo="" group-title="📡 Belgesel",BBC EARTH HD (1)
-http://109.205.187.150:8008/sunshine/h1bq0h25yImYZqfsaVLRoxJe0THWlYV87vt2DmJewM9f4JfbIYoKcZwIC2CMXIBgrvT5f9ALRMcBqrby0Q0SaB4_AIW7o3zEKCy3wF83plALO-2ODG4IBBOieluIQwpx-3AkIep8Dtti3k5m7q8hS6c3KJlUgJ-ZnsejacRxu6SRM5SJGAjKs2znwlsZTlevlBKzCEUi71jBMiOeQ0s9D1BVqsYNq7MEoQXHzXigDzhp2eX8kRoJGJj9AgIjXSkONYG2sheZ-vdfvgTRWDaFH2zU9kz0FTlf4-amnaMWWjkMW0K7-PtaPgvFwDgL_WiR/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/ssT7yVZdl5UAeWuU2gA9aBsEe2gCEFWB-PO9GIg_K7NUkPNw8hRRHPZVjxAkWmrEbA0bCOLmuORG4q8BLcrvAhBrswxDbbIL2VbCECK7LLDxihBaePx_V9LJVg9WeQYa33RfEU7BoE7SsOIr8PIMusyd_qUaw5Hqvpl9TbKAZxiW5nEubrH_KIozW-E6VKwa1HaLU_OHqoAUxM-5OhcpVF9-easRLR4mJBnMTx10jrU66uk_xCnCKchoxCXK0RpbnI_0K8aoMgyi2jsdxNPoLiwCOpiLDfzeZh6MmCqZc-py6TS7po9k2iTgvIVPOL9b/hls/index.m3u8
 #EXTINF:-1 tvg-id="BbcEarthPremiere.tr" tvg-name="BBC EARTH PREMIERE (7)" tvg-logo="" group-title="📡 Belgesel",BBC EARTH PREMIERE (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OJBaKVpl6NLItnqkVD77cB9dlAGGXiePCFNiX8DrsaJ-VCs448aOvnP-iAqYCbPdQhWbnDkovPyXMNw1Djkg7Gx1X7zVbsqpLQ7givr1UcVHRK3RT5BO1KA0fU6WW-YDrhzmtgGNN7g1POovyqI7V0QFQhweJm3Ja6dyfRCGtrUaiGNZf6fsugOBh7kEyjI3OzOQj0dQyNW0Nye2EZyY6-hxz7-3bbV3FDWStyMokBjFD6Zv56vVjPthq27SSGKOiTybQq28PJYeT8eYefoCYQ3QpNGA0ckA37Mm5L5ZjOxMakl_WnYWwRx_2oTmjjO1/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_y7EPQOgbEDfQjjqEP6VM1FFpOtvoah_hOaoPd16rJs1BGeVLRtK-n0P4pRL4mX5K-fZxaO0Ry7yGTMfnCTMYDTNyjluOJEjh9u1v2IhQ1Ul12HYxq8xtHSDtJfbM2JW-1vgkmHVyOlgmSQ8u4gHG8uDgmESfPggu4Gp_ipCy_6Vml36Ty2SYgcta0j8-_s8-qhRZf2gzbcBYY6TSYLPRkFumCSiT3dSCzL4UtZUWDhLWIoy2L9zaGXgwkZyGKVcPWdt260CJ2zR5tTRnzzA31NfcmC1Li3OR9kGxNrZuEW00CXR6eZ3C6uazeGjyiRx/hls/index.m3u8
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
@@ -180,16 +146,18 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-id="TRT 2 (Kültür & Belgesel)" tvg-name="TRT 2 (Kültür & Belgesel)" tvg-logo="" group-title="📡 Belgesel",TRT 2 (Kültür & Belgesel)
 https://tv-trt2.medya.trt.com.tr/master.m3u8#belgesel
+#EXTINF:-1 tvg-id="TRT Belgesel" tvg-name="TRT Belgesel" tvg-logo="" group-title="📡 Belgesel",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TrDiscoveryChannel.tr" tvg-name="4K TR: DISCOVERY CHANNEL HD (1)" tvg-logo="https://vavoo.to/live2/logo/4017734592" group-title="📡 Belgesel | Vavoo | Turkey",4K TR: DISCOVERY CHANNEL HD (1)
-http://109.205.187.150:8008/sunshine/WSteZ5u9sSV_3lXZHmPWssqNuMjvGW0jcvRP0FWEpfCr7GfNj1wL4eY99F4EaQs7-NzO3NlaCx9wbSB4oJ2D3xWyuQ0iYQXrkWwFEShkdVNaED_F08wXAayuQNoAFaGD2QUvfOA5uFAOHM90F2Sd58bXwHjYCaDa6rNxVQYXvdl6N4eV0ZnWA0n6ARRSAfvPvi1L6PV1QF8TbNEzZ6T9mMt887GqF0MY3QrKLbbxOwxGdN5ZRM_U0dhhNlEPg3lX74UOVaOQDkK5Tu17Ma2UjA1a_RxnwonmfpozYG_JMZ4hG25LEA4mtPrmE9s83SET/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/BQhjqTt4gXy46dUC4Vd5buf3z1aIM7MgvmYAwLQV8zxvv5BfhgMIbe5NFXH0QRoefUKeIfQSsfDar4hB_uHRsFf10CDsRNvqKgxhI7u9rHXf22Ht20lW0F-IejFB1ch9fP9wFpfakSKE5fmZojKNQrPNAWWuAzMGGpM5mxMk5_VLq9dfPAKplVzOPsw4fOcoG6x_2DUsq52U4ubKMZ9WMaKN_9rPuPkU85XgKAlC0vJph7XunsDbneEe4iOZvXvUpUgCn5teIZ0OW9XgiIWPF8cCbig2cBzrTBfkllPD-r7pyZkANvr9hsxN0Zyz0TnN/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNationalGeographicWild.tr" tvg-name="4K TR: NATIONAL GEOGRAPHIC WILD HD (1)" tvg-logo="https://vavoo.to/live2/logo/132416616" group-title="📡 Belgesel | Vavoo | Turkey",4K TR: NATIONAL GEOGRAPHIC WILD HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Tp5TyipkXvRL7fegcW9tiaxemc8iHJq_7-mnmMvLXthMblsx6HhZW6Z_aTDq8moaB1O1vgKyk7RROUkyvF9_vN7Tf4BW6qsxW9oO9JXdZctsovUE7sxXJgYb31QhSg3fhJStR4IxQbaVryXjldDHHTsNDg7wLtiL5KaCZBffqXNCi8dI1Ml3NzYuUWX02QZ7zcoOhlVyll7REoJ2uVTjdSrEVA0Lr8dCgh20WEkwqhO9IjaO9_qCFUP1Wb-Ok9QhvrA5mur7dXso7kRbV2lFYBUtbMlnZAutyiuTD3nOowo8fC7BSPWzZiEN-YgZO1di/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/uZS1276yttXeuJwFwpPL_iCiRWRxv-r5o_Um00ZDL14IZoXxDE0tdBcKjJPneDb8XNAF2KnK87hpFzTenhum_JoT31ftN2crSWYvYTZ1YOpSuMYSH0w9Jr5VNwtmIqP1JjfwUJP_fedPPrfpXfse4fEF-UwHl6VLchDl-gemEsg0LX2RUJHXx5bPGg2a_TFBQ0L853INZQ-1eTNxTp1ril4jNHLFiXUMGuZZ37yIQpeJ1wYnNT0wP1w32ZG4FRGP1eKOfCfNJMiqhvOhM3BzA8hCaZlM83rdclw6fkN1WSNGCm6amgK75GaQhJH_KlcS/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtBelgesel.tr" tvg-name="4K TR: TRT BELGESEL HD (1)" tvg-logo="https://vavoo.to/live2/logo/786973656" group-title="📡 Belgesel | Vavoo | Turkey",4K TR: TRT BELGESEL HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nEj09jkxjOQIzPln1Cw8U5XQFsuzJPxaCx-3mgcv9KEE8ioVlyJXbRxLXnhTKQdtivL7FO5cwTxZ9-fyr0V2ZidhSAcALFMiWzjSFsyN0Suz3I4ejepNHP4SM3QyrINXEh49dXCTEYCCImEJRkp3E5Cl58N9yaLl99P4SatDi3mSORbPzSOKn0ToeOW-JpP1tFRH-MAEfU5OmcoVPrRCS2Nl15f_ex0owcbs5JX9hXO3uECCfxuXAGHjTd8_Dcb9xKj1tFNLKtsvABWCGf9G6-AMu9PUhntHlVqAs6Da73o31kVWnaqX8r9G09rcilYd/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Q56S3TkHz7BziyI657HGgumuWI0nTLsCjIKJDLquXcmqVmjYxDN04fPOlrtLWcCsE7QM_d6Q-44f2DMmMDiXlEsQ3AqczFsIalELwewD9FCvHti-z0Ma7kSChrJEvcmRQVSzy4EUgAdbg5gf5q2MjiEkwTQ5SQNun3GXew79FIfgCg_RvHiZbav40ML_y6CwEdbJDBrqQ2Xfh9YldDnZqG3cwVfft_vUCHRjPjR5QSnIi5mPNAPEmFPMoqnKUdoFKDmvhJJRGrhtcrVkQYZdYoFvaXDz5RXs6SVnCcrz_TIAvkaI_z0rMZkFCtEBqytE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrViasatExplore.tr" tvg-name="4K TR: VIASAT EXPLORE (1)" tvg-logo="https://vavoo.to/live2/logo/1451950581" group-title="📡 Belgesel | Vavoo | Turkey",4K TR: VIASAT EXPLORE (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0wWHFJ5kXP5mKVlKilKwp3Dg9z1-nOwLGzUr1lJ1RX0kyCcURdFao5jFI9mmVP3VtrCqbyM5KAUDmZVC9Wetlqqdb_hC9UXUZG5QGl7xRDUcJoebpiFIbF9-RShDgc7RqSufXSdEifXHFIQKCDlX5P0L_uLmtWMwB_zJZQqqbRSVR3V7_VdUEWRXklweojBpMeFN9NLWYLLzba6gzR0VkCzS4lCfOsALc42n3jmgaLLb6SCtttFKXEygXKZJaDvnm1gr6w2OF9-QTefLa0SFnF2RSJkdrkjUGsRmsg7M07yOySav4melj8JwJn9dPs0S/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/6P6iniHHfENg10xdh1QXjKFVTSvamrXmvIVHpt99dqYkRWaX0aXzmVslpVErMdw8LQifw3xULtCKmxg4IqDAInkQeXkfyTSUPUMFZ286BENAEyP1hVIhlfJR8T2u_OUcDcGlBwbjRWdlb3LJM8SgLrkVcrmevaJn62AEAiNCvo8ONWI5wuzsuvRRHhvPXjQIdrCILOq1XsrLWJGdz1b2bR22gyy5uPYtS7p0o9I1PzCfvOPjCTM-fAOPvQvYsBn7Clv1MDrkOne5uj8UW5NlEEjy_1RTrlRol0brKRFPr4ugTfmEhQ32ChyhxncrCTTs/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrViasatHistory.tr" tvg-name="4K TR: VIASAT HISTORY HD (1)" tvg-logo="https://vavoo.to/live2/logo/1335130209" group-title="📡 Belgesel | Vavoo | Turkey",4K TR: VIASAT HISTORY HD (1)
-http://109.205.187.150:8008/sunshine/zwgTLWHhhTOBDFWJhGpOtDVOtaIxBznbanT6SRtbENVoDj1lyIWAqn51fOBEm6j1a7mcbOJ9ZH8xzzYiymWHSujLQA1lO-8Xt2p5lzznEUVzt-p_10aqRSFL3N3MBgGvPCo82w1rGLBhxU0FOPSr7pYSRl9AEXN3kh_ycH_fKqW_R2fCGMIUGtDsuZxZetmFKW7IEvTulD_tfpFHK_eLAE3f0OsWew2ss0JFKRwZRF2CFgjCXmE6DYlywmIB46qsmafWFDWRV0B1G9iBGe6zYCIIkgl-BK9q6aGxF1XFELSBcDnk30MkIdKL18EaXNzk/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/fe7DtAjQndy22sciJzCMzMbQg65x6dtq8GPrsFNQ_JY1CIKZx9Cp2XjzIZ0VNKSi9U4H6pb7LSpgCERn844H3HYCZ7sk5VP1E33C4hm1JLJylsTtn2P70N7w1yO74VFhd9mFRXayIAmRNYVp1hyx5wfAxAFMQGMKmelV68qqNtvbcGmozX-tQ3cpLSA42nVdJLibvf713YIKr9TZ6CsfO5c3MDusy6tsr4LZEvCv3x23s-mdh1MrBt5-a8MEePAo-jqdSQYjzevV66JytFTAO2F7GatjoOhDctyE6qkjXpEVmIt4ImnUlAF_DtIMp2PC/hls/index.m3u8
 #EXTINF:-1 tvg-id="24 KITCHEN" tvg-name="24 KITCHEN" tvg-logo="" group-title="📡 Diğer",24 KITCHEN
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3295699287000000000000
 #EXTINF:-1 tvg-id="24 RAW" tvg-name="24 RAW" tvg-logo="" group-title="📡 Diğer",24 RAW
@@ -1078,218 +1046,196 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F861645232000000000000
 #EXTINF:-1 tvg-id="ZERRIN OZER" tvg-name="ZERRIN OZER" tvg-logo="" group-title="📡 Diğer",ZERRIN OZER
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2655157451000000000000
-#EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Diğer",Kanal 7
-https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?app=web
-#EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Diğer",CNBC-e
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="" group-title="📡 Diğer",TV5
-https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
-#EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" tvg-logo="" group-title="📡 Diğer",TV Den
-https://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:-1 tvg-id="İlke TV" tvg-name="İlke TV" tvg-logo="" group-title="📡 Diğer",İlke TV
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Diğer",Edessa TV
-https://canli.edessatv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Diğer",Sercem TV
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" tvg-logo="" group-title="📡 Diğer",YOL TV
-https://live.yoltv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="4U TV" tvg-name="4U TV" tvg-logo="" group-title="📡 Diğer",4U TV
-https://hls.4utv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TYT Türk" tvg-name="TYT Türk" tvg-logo="" group-title="📡 Diğer",TYT Türk
-https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
-#EXTINF:-1 tvg-id="Kanal Avrupa" tvg-name="Kanal Avrupa" tvg-logo="" group-title="📡 Diğer",Kanal Avrupa
-http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
-#EXTINF:-1 tvg-id="Aksu TV" tvg-name="Aksu TV" tvg-logo="" group-title="📡 Diğer",Aksu TV
-https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Diğer",Altas TV
-https://edge2.taksimbilisim.com/altastv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Diğer",Anadolu Net TV
-https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-#EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Diğer",Aras TV
-http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Benguturk TV" tvg-name="Benguturk TV" tvg-logo="" group-title="📡 Diğer",Benguturk TV
-https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-#EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Diğer",Bi Kanal
-https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
-#EXTINF:-1 tvg-id="Cay TV" tvg-name="Cay TV" tvg-logo="" group-title="📡 Diğer",Cay TV
-https://edge2.taksimbilisim.com/caytv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" tvg-logo="" group-title="📡 Diğer",Cine 1
-https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Diğer",Deniz Postasi TV
-https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-#EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="" group-title="📡 Diğer",KRT
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
-#EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Diğer",Spacetoon Turkey
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Diğer",PowerTurk TV
-https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-id="TV 100 HD" tvg-name="TV 100 HD" tvg-logo="" group-title="📡 Diğer",TV 100 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F504009173.m3u8
+#EXTINF:-1 tvg-id="BENGU TURK" tvg-name="BENGU TURK" tvg-logo="" group-title="📡 Diğer",BENGU TURK
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3030241554.m3u8
+#EXTINF:-1 tvg-id="TARIH TV" tvg-name="TARIH TV" tvg-logo="" group-title="📡 Diğer",TARIH TV
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3856957052.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="24 (7)" tvg-logo="" group-title="📡 Diğer",24 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9fuyERk0z9iX5HZN8IKQL-MchWtuWO_M9dCB6AXBm4r5s3r5hvdhwAWIb7_2UHpgiM18t94kvGqoy0yEbfUq6vtRp4fuosvr9NfEFaZ91WaQD2eX_QXOtP3pz7nOmKivdVUpLHvt-3IiQJjhxwhb0AykrfQhJICgJDypkpxrcve4oht7oCy4pLBhJARB9j08ANs1uPwOO1dA0Pxoqh_pQLw2zZErIjjBLHP6PBkpd8yKMXuWqbBzui1vxh7T-8zdjyRoq47TmMaBYGHgXcFrxj7HBjjr5YGHfKYAqMW7NyoRrXaKzSD6ZgV1LaiKrfUF/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wXHhslTk0ebu85TwJSXY9FGfzmS08Qfq0oGztfWLNYB0l5S-dgKTXgix8h9DLFSHwMlu5fhGEFFlcY8a-AVFw4kcI5CjUaoKtmonXWQT5BtyLcn9hUIZS2MpQ_Ip-JwZ24rIbZWJkPHixq7aFdpI3Qorr1BPFg7fOf4RkSnitW6AJi-d9M9bIh9i_XZRxTIFpV8nFwYkSDGopLptStaCyD3P7TffzabUXl2Y7zX3C-b12LqpwUjujldwuJLmT6v8laZgOpAmAhEhYpsAIuGVUHrlYW8SOKuPyh04y0W16CH4ksmqm0UAvzuLc_YNGcoV/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN (7)" tvg-logo="" group-title="📡 Diğer",24 KITCHEN (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yi1XNW87xx4a3wpgZkIdp5vBz4jPPt9y34hE7Cth3yhz-BhL5RyW2PKbVzcIo_VubgTz_WYTeOpysVwuEYEg1FgbmFUKGxJfqGzTG4ew9uYJ46MVfESYs-2FusWirgTOflKIFMgqJGmWljyRNlXkWe1ekMqA8GboGNdGPJrlW3TKgx4bVyaJJGBRjsRhh8ZSEYu_fP8eHAa_Wo7-7fKP8OABpqv_l8mSidhSzAwmuzk5dxcospT6iS08LuD6BQRgAcXKbCaNHwXPIOs7mNAtqGUjt1_4Z6FfYuaLTlA5P1mQ3WMg7rwUrhu6wvrpXTVs/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7nhHJzniATyOwM5TOrftUIKzXZnYhX-fe-KdK1Dzo8E-XUV50wqswntZEz-toGeBXf8_wdjwHQ-38KeuoogiZbeyNaMTBEXk8OVoraWQeTS6Adk4Ahif5XRc093SG52M3FrZTpmSeWTHreeqjUpRAgkgqZP0aMW8wO7Rz__SR8MVQHa5GKfep4EFwkAtIqck-os-oykGldXzspL8evtqaHOl9KULgT5TDo4yhbDtKOTw_FhgQkqqADUgQPh5EBpXw1YJM5aYWotaWawYFf8WfINgKowBpxGJAQsIJhVs-eqltVP3ZbAG6R-E7z4V-qm7/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN HD (1)" tvg-logo="" group-title="📡 Diğer",24 KITCHEN HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2F-AVCpEZ-4FLKb6n88aZkONwHvTxPXLzp0ykpPisIXoO_H1IlIDtg8kaULcEe4M9nNOCOY4aWB21QAS-nhrbY8IUJjss-kuoGuzdMF6KQRJMPA7B5U5mEKJWx5EfNXOGYf9-nBbHs0Bl7x44Gry6d9yyRGZD3ptn5dDkHgK3NWI2HyunQ_iKsRnQh9KUf2ESI8_RWrqkzFouGPWN74l2nvt6u1fbBerh1hkMMNqxGm3qhU5r6FAER0c-0JT2OA2Xb6P-F6WrEkgEBLzCFI8OOTxsvu97bdzQfypoc9x3CzPZnWhJWxmj6g5DXxL7xQD/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AosPt7D24Gd8CoOdogyrzjwEU6EaZZlrFr-h_fjn774ry_4M49vA50dm8iY-9G2tnfSdE8wxllgwjc8bmBNjJKYmB3y0ZMSG0VCzYqRV65WgU433zNEw0ghyU24ks4_sgwBwTqNCDY76ckpx94ZGRrxdk_1ivWoirtm3Ij0IEjdmKrcJ9d1Snr62fT5TmwGUxgy8rZ0fgq48BTMmHnLNfdqJtWXtsp5YcqYhFAmwRtU272ME7yp5zINYov6PCdGnihczaqmvojR5GFT1YzuqCYnWoFL0ApCwFXj7-b11Ptbyd7ZbbTxK4igAIG2j8I3a/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Raw.tr" tvg-name="24 RAW (1)" tvg-logo="" group-title="📡 Diğer",24 RAW (1)
-http://109.205.187.150:8008/sunshine/Ee6xVWrZnwQUrC6VFfg_fJLvL7bcbmd15mpXHCC78PN6bm4IFNzkjhqfEqUTutWqRS4MtNfYAyZzVo5706sKHPzq4nW9LRazNNY6YH7IADuM3Och1BIFkbx66CIRnmuvQFCu5i5vh8rmroyLYHa6RdZ_NwIR-YcYk5pshb_-QN-HJspBgSKDst3Ej46_sHft2VDuyqBhMQ1HOmReus5mFmrpPlKaaqe_J6i0Z_SD-6VAgYbAoUVtWiwcqs5xqKVs1_mfeFBtPqWdWrmronGUrrdMMED-XPf4s_X0ZmrHGg4-O00rBDv9Mxeovzy8UOqn/hls/index.m3u8
-#EXTINF:-1 tvg-id="24TV.tr" tvg-name="24 TV (6)" tvg-logo="" group-title="📡 Diğer",24 TV (6)
-http://109.205.187.150:8008/sunshine/0CN3J3RFwqAOB-3_lfkj0U2mxa8SRtEokCKC87SNkdreqHCCvjyj7ox6k3A_swT317MOoY7fkB7d6sXpyfWGAhy5ElpShCKKmCTbnEj28oXpwFRz4E89zRrnZW7OsYTWADtB-9Lufp5hHW9iZ7_j2XVpAoWbjzboTqF_Qnhs9dPf-O5mDu4qNtrIXl0xQZnvZfvLovyq87PiLIHM08_Smx1R6iozsn1fL26qk1wzMLyw7Pu8t2P7V8r3uDUcbou_pkdiWCWDj6EPsuDooku6P1_TdLy7RIa6bRBexQjHBx-HrfHEpiIUf7-Fa6p0rq7J/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/jk-YeloCsiffiXHQKn2cBXnVRgcMLzUde_YTEtYBm9IZ_4L-owfHJs5ro2WXshMozJ0p8FFtrNtNCSLd1X1A-uqOe211lNvuxCjU9BDd-CZu2nmCGY4NYouVBaKkrJBSVs1LdBbG-AlA0ZAvVQ64pSrjBrcA92Swv5XFU_37bGwK_VcFho9myIBzovolUWI_4DKXj6iLAVG2i0xOXm-zCkYf9uQ95YFuVFtTR80VnrYZE6xN-t1vJ-5NA5QoSZPZ3bde7tHt3AwNBx0A05EmLF0UTp35U5CPmjX_7uuJ-XqFXWKPH3WlaGigouvPwpua/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tr24.tr" tvg-name="4K TR: 24 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: 24 HD (1)
-http://109.205.187.150:8008/sunshine/EOH2kYq02hGqzg6yaAA2Qd0LuqZ6KivnJFdObKqS_MZVQsMJIAn7ZIzVnrw3AlJQMQcDSsVqDHcqflEpcRF3wZrLUnPJz6xJkxPui1kGc0nQEZo1BHxEGdQAuKtZibX5o8uxkIGwC70hQ-NhqvY0Y_R_Pi3GAl7rMrH-Havp4JKrhBvKaY8xokr4Q0n5BW0LPwB9u5TzDW9LeQL2fxCOV-7isQajCzUwXV3j2HVmsroXmAghQQgQtXJ4Dxu8rkPsRHLv-MsGeghT0tNkEVBwt-drPRMgxmzzLWQyqyhypGHwOqxSTIBGIxSnKofUEySi/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/LTCRUWc8rzwHj-Tqyum-gIYoLPF6z3LiFQD9o5tTHaAknadxGtq_nYzqT0h-01qVA3Au-vTTnFsfcz1BmObTEN5R8Xn1ZGO410wSnetWjxdvxoQW0PblANQ6PVa3XJ6CxoOlK9lMOR2ErHhfRB5Ky0IlwiQp1UfETU4_ZJqV6wHKeU2NC2PtE8zLdOHIE8zdKiG9Vg3eyg0t1hglAuCXHaWqevBx3FDlniVmiENpXW1uOMn9-zOLe2sckBMjgqiRWVGfj5viu4N_TkvklznloMDAMWj9jK55yhrVK2QWPx4Zb9OGoEDhWQFRmr8U_Spm/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrAkTTv.tr" tvg-name="4K TR: AK T TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: AK T TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ioz3ETDmeCGMyOz6ckF5D6C9vrTX0MzK98u-FVO_YMnvzMHB7u4oTgV1x_SIPKlz7x3dsinkso6VWImzf2F21OR0CamSLHYmXT02MrW9gxl5n8ywV-qys7Q31RHgSX-SiI37ndiREFyfciixAqSHZnnXt9c0PmREtGM_ERTW4Uq0IvHLxYPFkL-eE0rSKrhD1mqDkSz-3FsC00y8tAb_t7QubGbJHT9YnD3tN_ZjWY5OjwrHSs-xU84sDV0LY_mvU4XZPNciWtuJiiWqybPqnCUgJj9xReIUAsKDxWNp2G6iYloUzE9Qa2vjc1A4nR78/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/f5NsCsg3Hw7f7jGU5RQTe9Pk8Ocm_0uqQBuWsx7yYxD0_Y5WUF4LhhRzy5Ps3EPjFwQD_kK04CaJ-StoRIDme3DFTIWIlOgLDJT-2uOUI35HTSjev4eHudmF78yqDGfgoWE_MoKiWqsc85dfYm7eqFuejOtD2oIyxSB6I-qTep6oeNiaA6Z-PQBECz2O5Tq5p6keKjG0RhbLkpFQv1yGHALRDDRZb-0hkrN7eT1M8jwxevVph7mQK9gvIMF5uQsAxhHzlyDLmLbwamLEXOuEsDL5S-_JFC73GCnluRluyyDnNoBRYPN3U7sH-N8ElmS7/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBengTRk.tr" tvg-name="4K TR: BENG T RK (1)" tvg-logo="" group-title="📡 Diğer",4K TR: BENG T RK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uGPtnLXGBNeWwBZotAi1hF1-Kw8kcFjIfiZeySPA_BPuGJMDDP79O_BzSN2CMm9iGmcYwjvVzEd5ujUgMrRXhvY_CFQxYPtCHyxDsWZF9SuSF5vK4UIh1AALh3nQp6wxnNw--B_OeiLBBbKUqyfvuO7xsXhJn5-rdm-tNRM0skGVa-qENfD4grjZSwp1CFE8icXB_4DXSzBrIgFTxqC_KiA5g3dA_QsFmcOc1GlbyiXqaxKp2NELJw3ryaf2jdbk4ur7Z_Y81FZTjDp8kg5bmOQ97LtX7GIl_tn0YESMLcC-mXOrHx5QakqdkXLlYEXY/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0xUbplmBn3kK7Uf4oGxuvG4YKFeTNNkT_FYqGgBQRFq4J4WrjOcwCaA58oAe9dqte7SXrbZjnfnWtFtH76VYYA1AO8b-_tvET4KSh3X0pSwMedICwO7F9GDgc7-oF1RGogAtTzprTPjXgRn8sBDz4E3DcT7W_hQuxkEBgqPrAzTl5FkutmK7kiXQtqvt37Zqx78IleNrofGSzumfUVpJQse91VvE-8U7qBDTLqILCrO8rZl7OsxC07LJf0Ab94ODmdUCHyPHxxjjv6vi6yk5q3FrSoCrGi509PVkBaJIt0GuBRKDXNb6JSrfU_F1YeGX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDaVinci.tr" tvg-name="4K TR: DA VINCI (1)" tvg-logo="" group-title="📡 Diğer",4K TR: DA VINCI (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ywfDkZV-7YilMtT7FHWYaALkISDu_GVV1ffeg4TIfTi4hfuFxl2qmMJhK96EkfNvnqTofMaLoihFM7jMFQWt_PR8dGM-6klej8oyw3rF8UsWi9vSgyMcrwgIqAuuDCtgb2mndfYLCxxUbvyRzdaXs_xTPtKK5Y4QVENr63D6OvvDA820rasoH_bouBZtJYIGpDPoxlvIRtQg5Gl2xCXQLhGDYV-3HE2-5g5sxBO_w0xn8FvaQb3RpakWfoSL46heVUjka-gUxgWM704W6XEiYKHMUR2Nnjbk1IerUSZpJCtwS3vmr6jRUeCo6UiHnvNO/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2k7aVkNHl65OlZDt_KrX-rjB6m5uHnrn7tnVDTV5uBQz_ngVEKYG_1jUIKCLHi2rOrrJ0_4pIearqM2HKs_m8wQcP_fpG8oSUsDY-g62XQJhgVt8IruItgwEBMFraPaYYh0fZmM5xi44wdeaE28rAKBKJWW68Biw5qjbeTV7Mx89NQlBO8MZ7pv-kC07kyjo5PF0WKZ31-1Tkww6E1bsaEaR6S4TmGFwlgXuk3u0TdXHo-mqGeaT4gseYCwyqA8q5N_aRvE_LAHQk4aX7ga8HZVgXR3TMHV_Ww14U4Ux5Gr2fr-2t6XNtRQkT_avJRMK/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrDuckTv.tr" tvg-name="4K TR: DUCK TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: DUCK TV HD (1)
+http://109.205.187.150:8008/sunshine/3fNDOso3AiXK60-hx5eT9kGSJXdVq_UtHSx3ARADCFW54ShQ9ByavoaH2Tu1wQ_X8OipM37Hn9ApP1FGEy-J_HYFcOAbSnPt93tF25dcDpiby92vtT5Dkq7Z7-xnDqC3znT3C1Ive3nLURGBfaUhSnlE_5_5cKaQ4QRWEiLC2vphluHP1uwcUFox01z20zUcpojX3l8mAH31ck42ClInTJCLkGy1zqpJDH0M2ZN5iIwpVgyPN9v6LmvYw6zvM-Q8pK5GvVMlIwvS_wQMMYgry_AvGTrmJmeoZKvfF8xUK42wSKTC3ltQRzyQDPhNA7Da/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEkolTv.tr" tvg-name="4K TR: EKOL TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: EKOL TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WEM7ZGVSPH_5xJ6pPtGeszJQQ8BMNYm0D7n0n7xH6nMpqic2u0P74BpFvEWkcvB-T6UW8E2k_UTR5nVMqLmZ7xrI5TSO81K16paHmDzugR_7e94G8UppTs3PxEBGdOhrNVg10Lr23wV8FWgKBDigtKFTkDFvwOeS2VfhNPsNX3oRn0uQC-8WqkM89F1po2TDOZSjVOUFOvat2uqZpZ1akuahy8VVYQe4DE3nRlM8N5gpIVkwp2WoQn-i3aY891ArAFTZO9z4mKjH0uk-lp2-ng1ZN2DRerNdGSdznNHTX9F5bEKxJ85bN4T6sgeyA03S/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Bk08OQR-WsYjiNpj_pFMbtcBeuunT9oa_lkKqMlEqkIuJWDpFjTb4_V4Dnaf7C1UVflGzqMKrHddV4dwqTCcLrLRXOky3kNQIxIFBv6Hzhm4tcJZw8mI73w4WPVxymFT1O4brukJ0wlYYMzX61YNbOgCCk2hGEmygedfOjP9fXows5sg0D9fPykcB9ByJaZFdcbhW-AU64pzzDzOHYiMCrxEQwvYgjhqTCXkRXvxEz6EuRXvskyWowf8crjBezkPKvDUcl8hvfyF7PZyB9JGR8L94YJxnvrw5eQTmgMfue-OoZqS31P4lYpN82zsohBq/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrEnglishClubTv.tr" tvg-name="4K TR: ENGLISH CLUB TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: ENGLISH CLUB TV (1)
+http://109.205.187.150:8008/sunshine/zx4lw3wlauYaEqfVKYYkBGzV3Bxs_OCK35781b8YEiLjtD15QLR794qvn1ga-d92o6-_CRJ5cxbDYtjE7GWQOs0ySLBqqMZyIrsA8bt6Jd2QGwS2TutBq_ixdlKg9H4WJjdRj2PEkqUxbz1YrUU3Lkbc9bIRZQDVkL65H03WfxWjrChvGmdq63KaVvshxQDUOb-RFWYEWDCs9z_Ihg-1C-l5TRCMqedrIUwOw03cBgpyuvPgw6fjO9ie0QtTAse1BPgeQsBk6sQdCqLFDFZSNoJpZqXsVr1Ln-RG6Hy4vQfs7fNEC4slvNqik7Wdp0sD/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEpicDrama.tr" tvg-name="4K TR: EPIC DRAMA (1)" tvg-logo="" group-title="📡 Diğer",4K TR: EPIC DRAMA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sKbTCZylTPook-W29IPoAWrsXuyK02fxPg_L5yqoLutO9n1NYJr4KMx3F3Djr4pJtCbTQLVi8-k2ITOWg4s1ttk-lSSArG0CZ6lzgkH8Q9jgcj66V9ItiJ39IjLrE94rax7MUrFIjP49tHjD5-yUCl5XEv7RIWAX411L62jUmaM26PRe2EwStybDRTGZSVgyELHpQ8DbxxydnJmWMV2lTEyPWKRlHNgtsydALnpnoMDP_ZcqrPFXW0wSB5kILC6SPDyBxE-pDFGN46n5rZFYgQGRRELqKcLhkQkaQQBUT3hLJz0KJDsrVcqdcZHwl1K7/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-1ud1fvh4AjxM9jUGzY2lygCVKuZWtGyQDKag6yfiaoGlt0KPcOLoOQe0W7dDuqAEOqbB2Pk5AqZhA9-K9DnoyYMruyohZV1HEuSyaO9op3G4nMytWBtQQYiz3JYJ77TrvF0C-UVXzfVgE74lntcYziwNd1lHtXbu38CZSvO1kt96VZvSHGb_Z5glJ2c8TwRX3rOGK3eSn4OZTn9y-rTss_d8FysWlz6JVQOllsBRN8_bVP-EtIRfG6lEYlnPf5BMdy0BEBBqGNHjdI6JB1eP7OJuaP8t_sU_08Bk0qBBsSNRk211XIfVzDtkNlRxces/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFbTv.tr" tvg-name="4K TR: FB TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: FB TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nv4PTJFsBy2JVqKpU6Q5vW-mynqn67jiaE40uhD8jph2erwJb47aEhTs6yinenNCsNZYWsUIdO0k7KqhVp_QiHdkaOSWyvItBwktT3CufwMi1NYIUcs5jz_JZo8jb-xNRdSwKkUd1_XdbjUmGs0bTvFGIV8MJZK-TiMJxIoEy2p9FBTbPIyuGpX76j7BxfsebFkvire5-ryhusUJgbRZdVPyobLXJqkiy3RtAYXAVmvV9fzwp-XEDOAY7D4rdFg-ObbM0B5KIHcqjus9rnLWf0aLTf8vPVQMHi0938kTT89x_zeVXBXtVB6BROfgRVt8/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Lsk7bYi5rr-ygP92sNG7V3Fi50qcWewnAl1YrbiRX9zM46m1YHIzK1BYi0MC7lOpz6az5t3G8q7VDkD2za8ooAvOI3DgD1obRrSnFNeX9zRoxIugeg3uLXjDnCMndP9lDpmRzY8cHjBLLdxDdMCJMHA2boGzbK301UjD4Gmg2LkuJAll78xhdlo1IrAfgNW8xrNPqG84BQmGFnkmFJ1Pu1JfuqdUWHn0cHkETEeFDQaUQGA20fjj5LefqVerCikaH4XkfzLNGnVjQ9s_w2NsdXW_klgHthurgh_gUoDCId4vFzYWNhzb8dgl4FNcFbuZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFx.tr" tvg-name="4K TR: FX HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: FX HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/m913QbB4cHpnhhAojPyQcrsGfYSLBRnBOd0NVo7FRrgs4LHOoxpJphcwReUUNxeURf1p-ucv9XQvwav5v2EVo8399mPE_91BSzFEMv_TL9Jb3A7RcbVx5oN5Lt9EEy69_vbuC2c_W25v-M4jsSgRwKLmdVj0JdsJQ6U9evDtk5rSKEnwp0Nas_HxHboDIa8bwEbsE-yIOQVKXcQN-g7wibYcS8pcbnAPrki2A-sCnj5r4Ak37CEWIsHRSgqP3Jr-1wTGI-PUMkTcJXpZgfJudl6ym6zo-3U2sr6ucfAPKROwkXiKbRpkvXVYyiJR41mI/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6eREx98zM4x4TdKuIWo_sPZdDeojIIyCxU4y9LlP8G94SIyp8Wc6g82c7Fa1b7uQwupLACuog9tqImu5g4wDlWEKDDsN0Q3uRAuZjYCSnPhUsGnuCNUl8gdn3z_FxONxG9m8SU8lMJvrE2lmW3Lfaef-9rYoQTBfbDH6itea4OGKVrGhvocZJmlkQ5NwogglDpkaobrY47MuOMRZ1NiMeDsW0JE0P_5b4saPh1gSvZYFQyQGxG3Wow3zZ-6VWd2YAYZxFX6leCTnPI1Wy44F_iz42VzhzjHbBNoLsEOzVoten4FVR9eCXq13fjg1hirE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKanal7.tr" tvg-name="4K TR: KANAL 7 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: KANAL 7 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XpmmdXwxva7cwusU-RyFX_yQoqXxMC6dUhV0vztBQMB_iPwmLk8j9hB1YV9QacScvo3hmlNmjKbLX95kX35un6gWCZgusr9pEy8t93k9sNNDErOUJaZzF7KnR3-LK5DOoz7DFKeuTzXW9iL_qMc9vr38VbCVEe79ihA8aqq-LFarefimxHvJ1yGG8bic2XiQX3ykBJLQrj2NWO3TfkZqdNS2TsJ6fu0MoL4upxFW3Bp8AM8qWrYGgRMc6HpHgTQoU9zZE1QYdm7_vT_37VtByTM6mGYztqIQGbDq13ZRMga_-dcgYVZddKeyBF_G2-Gh/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7X0MFFTmXQNPiA6tPKap0IjAP9EbrNw7u2EDLjPwRqUFya9NQaksbR_RKubW98ZzlSLGvnVu4BIGv6R4agF5JdJscsLd8a38XhgW1XL1C-eBvESVU3en_MHAChuJyr-82y7tDY1wqQhyaiuAGsNp8NDN3c-iHax2kw3xdVtlDzj5OuOSutAVMu7oxMI_8q0GipgaG2wSmGiaIS6WBeWUwL1YcDsYthUMo88ziB2R4UcUtAa6D57pW5QksbYmFmPn1F2HScuDI81feCGr4FI1OsdzvpscTME9iijG6I67V6hY7uSxbdhZYpPghFt1BH-e/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKozaTv.tr" tvg-name="4K TR: KOZA TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: KOZA TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yHfoJEiTmfDVF_ncwrV0artZbFgW2tW_2O-c6Guv24reGnnvnUDGzlNB4BxlzgHdSa7trIEGY9FDC5kygwE3Fm2QvNLAOiXWh1CojcjwUkbpZHvPpS80_fmJwSMYFby-2lIqgGnffXcoEx_Pyj1ba_MvFuVEx2vToz74tbPcHeTKDIwexMFEgNwrKtRfECcEZyYVbuF8fOOrtEvyna67Slc-L9X-5952rc5_thl5Po7MGSitacVpkfemSaAtFRwKXTQ39P3gb7inK5N5Cnr2WfmT7O0yqbcOhCgtQc7oeuVfPeB0A--GcCXXCrkOvORU/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/ptbCPElzeYZLH0uyiQ5wlvw33tNSyHA82DstqhSOEy7t77eOE0247l2Sw6-G3iEppHGYG5YNAK3aVdEoa7GY-1aNrZ0czMQh9nHZryyRNy5yIeBuXdlpic8_olCTAt9cfhNdBMlP-VprHByqeg6g1zlqkF2GaaEZI08bL9s_N8KOyEtXwBRYEpb70y3bgxTjwRLhUqBHrq8Vau6Khc-BbaG4V7ZO7sxrDHGVzEXCXlo5cL264EPiYnve1D5tkRmgkZ0psjF_jg_cF_DEr6kU1dgCYFUS0_jmfHvv_i2e01mRxReSJPiGd9K4QC2vnzaf/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKrtTv.tr" tvg-name="4K TR: KRT TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: KRT TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BemolotpaCTjiTpNoWxXhhxH5DNx8wDqFoWbl2cP-3enMUevBEcEpIcG988DEJzSEH7JyyKiAf2r_ZaJ87JTKCKa-2RIV0U-gI6s5qjNOPhbDQC1J0LlHDt3pF5pn145FGeHLhhr5A9uLWRcCQ1_1Rpq574pppzLqco-s-oCkeFMcOHEURXa0EuFgpmxo4yXWZH1YWvgWJGZ241y06TFoovpcbDGSBKRap8csWVraUJSLTHsiWpiX-ZQT17WkGycg3VFozOp-xw8nR1B0zXBMV83exhOC60a6SzakvYpHCzeTHueg155rWVoZjhP0HLj/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/LeIe7xorVnaEm19lDMBEZx6RHrBL2gUY-q7giQXuR0Y-DMobY3i87LFAhNAB2C9HXzlRXqOxE_b_FPIIyY3woFnzjSQq8Yv8wztfQdvhd-VHgUgNjUgcZL7WN9cSLJGCA6vAIBh2PVmXbqdRG1bGVAM3gBwCkXJfrWJl128IHcUF_406Do4px1i6R7Cmy28pB6yBlCUMaS4TFSzGkbO5vEP9Sju8JNsxRWJxwy2HARK5505rjxq7TU6ftfBoNrJP9wFMtHxf9JaypLz0w4qO-n0vamvYTByyoBVdYHbQ3SWScu9mqHbhcQLHEE1ZmM4V/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrLkeTv.tr" tvg-name="4K TR: LKE TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: LKE TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/FgfQxbDZbvIjUt31OebzALPNgkdVj-2mOMAG2A87dHU0Zmwv3WOcbx-fSqfZ7ZqJzFTIFVqrk8sMhpnMskbrC_o_hvnTMu16ivYR4EVOvD-U9L5ypvDyJVV7QN7p5rFqU07dyr9Eazs8yQ6CYxLXJumSJhkEZYW5yg0PJ73Bgoa596VKhKLH4X64Y7qCE3vb6ihVjirYY2I0HUCQTy7rDvV0biHtfbtAZgPCiK86B_JKuH6uvrJd5znaNQivAAVTdxt4AVoD3JmqeMdY89xH_58UYDpu0DiSw9ctsZzgnsndsI5nyKE79hXtBN7GnLhf/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/pqNmzEsqSduiWdKSmag35504HyGP5Ao4Q5os_C3-4SLwFe2dbQho_-eR6WMmBQIzaWsLyFJVq6oM4FWrxfnGFRaD5pa-NFBvC2CVeq9aoDgvt5YdyItulTlqkPQwBeXN4V3-qHMtk-AXw3V9OtbL7asnvJU_bGfXfsw0wvAQS6euV73NjZF8wSXDpda1fOMEETWFTAP2ltVHNdrf_LIOq816MoF73rf6mJNXO546TEZQ1ZuIIr5dijm-SzV-CdrlsXuhHcJSbvcquLOTBIABgB-JuYD7v6PMXstbdk_OuaCGCauZAUYBdI5lEP7r-rSR/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrLoveNature.tr" tvg-name="4K TR: LOVE NATURE HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: LOVE NATURE HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XM2PKcvjMuEGaT9kVnG6xu7RTcS3He7w4DXoCvw0BjoAB0UPr2MEJYYUYiA9jw_Jekb66xomfkO8wDAvCF-YhVign_Q0AnNzNbRYC0KZhkvZqUxEscGoDQOWbSVgNOS9jwz_ymHED2Shl3Oo4iDh4Idr2UTlsLpt4-SIfQVqwgyHu2hiIIG4MC6dD9w0fb8NdrG-o9BNPJ_jqu9Hze77b1p6sJhZBfSzuHtBqiMG8Pah57mtaK8ZntVufehde6RUtirz0B9U9EKTlVoHaqRkWDxinrebfZJhidCLKJZ-TLEQELMszzKwUlLEamBEHSSE/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/jN-3-HXUH7YgbfQOoH9d7vroil-MKPxENmUviKqP3YViLNCUvSmZUKbtL7AN8pB6lnKyoJCeXBH7PZBKvt0Xmi5Pfa8CwE3g1A1-e7Wed02AJKS1QRdBf7262datK5mTAvW2d6ReXriVGuTcokr8HSdEjxI4t5oHeqcOIduR1wkwdXODigrkfwoEDggD2ZNaWx2-4Y-xww4JcbghLVnmH0bdjxKeemrzgdI6OSyAcAT4JcDnGZPdUZIGMHrPgxMB4Qb-kjOCWvaeE1-_hvG4end9bwK-tB_6Os8yAhaOQ4lTMxsFQwj5iiQYYPTIQXgq/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMNKaGo.tr" tvg-name="4K TR: M N KA GO (1)" tvg-logo="" group-title="📡 Diğer",4K TR: M N KA GO (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/244mU-OuaOLWCzvMY474SfPeorrXCnfYdfi4ikTfbP_aGn083qAuwpySSbszYQzAKV51zR6Jbs7nsPHY8MJgx48ShEbZABNgHzzRWKwxRonjpbegE05RZAFo4ArrP4NcW2fAUI1QsgA061esc7fr-cFohul5uIC_F499WidySS48IKutcqsDsBhz8_Cy3BYdPPALQQbvNhFL_WKbcUrc_RGgGehtAjAEH2ac_KHLbwTu20wiMtdydmC7N-DlGZYveQ4ld-PrmGnRfpjtw-GnQW_hIL2mh7quE_CcV8GTyme7aG66vELSjOVZteGV7aQZ/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4myBIuFOOnnSa3xCgF5Vtr5xUON5dw1Fghqhkkd2ReKfBn4OKKZnpVh05fxHF8lrqAOGgI2AZTZkkA-aZKjRF1W1ht_uXpz73IotXLPLOkw-qsF-RMZfh1mZPIRgawTFixvkzcKQEKVFeG6pKzj91M1D7Xm153cPGI8uZQ5wfCJipnI-Omzw3lzHIXmXqL-KldzTn4mlrz2n6lrJzbPfDea9bX-tzl59ytlocDId9XV7F1M_UdX-cJl8JK3t00yxBuaZBaB4rpBH4Higsh8PuhyJqXsYOuA0QSicYMPvMSSGT1LfJJ56vt0qk7i0y2Xv/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMNKaOcuk.tr" tvg-name="4K TR: M N KA OCUK (1)" tvg-logo="" group-title="📡 Diğer",4K TR: M N KA OCUK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fSJXFPS0VzsQied4_3mXEp5L0hjZ4Rw_vZkZp3NPX18naGswbyizrjQPpe4GDhPX11NvMH_R3na2cZMhHwfdOh8X2BQ_lK9TVyGP9xXk5WiqLwKfIbz0bpQUbT2kohpMBlml2zeKx_oyC53E873-UKAiF4T15kIqQadZreSH0zCqUmgQ1jiOOYcVzZ5F-62CGCXwc0fRwfaRdJXbS6eV8h_RSek7AaQdwlejUso__G9NsAh5u-NnGqsXn-xdb5sXVLJmlqI7G8BYGukYkoDlu64pHo4TMQCuso-ZozzNzm_cApel2zJUF6g7yg6gHxXe/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/wb7JjQwB2Ldr-vn89dEcqidIPJHHzOeYEl9tZSXoQ3BG2oMwmxmPxpAT_70xczTqBkf2Hq2EKTyLJjgusrRciRrwFcSJK6byEpgsblFGdUg6V9jgZWhOX_LKcgMJxNkfpCDKb0E28YKDxaIXbMuNh5Wh1PeL8SiIgyUJV9nXf9PpKLJ5IkS_hs-YwRzlxC0QpfbXXzzahYB8asqAriTJA3s5mL8RzTxaQ3TwqNNlW_q2gX5KmDW265BVE1fQXcc_Uo3xBfHxqgixFCDawPOjhhjfRVusD953U9iMlUG4M1x10TnPbY8VMB1eJvFQVDig/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMeltemTv.tr" tvg-name="4K TR: MELTEM TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: MELTEM TV (1)
-http://109.205.187.150:8008/sunshine/02PAg-uzcDOvntu9AFl2WNDs8CNi5wfx1e452-8te9OCgurPK1MIkT5P5CLStm97WCBkQ8rptf8ERUBDhq4gGSsrtkFNeOt81bj-S91HKqNylbg5LO1BY9-TZTTA0f0wU8QqVHI1Oqw0Viu0uO0vFPkLiAfqBuHdrQXBSdk7hpu3edS2ETcBPSVsmj0QhPyN0dNV78I2Gza1oZ955IdOHl4QervMGW29q_pQhnbw3YxXpYU7w4GU78jmYTmtOE484Qc7PN3J64o0g6eq4xULEmg00v7cpz9ElllJfPPY1S1bftX92n4Fn4vy9_nU6SYf/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/bHrQ3iVIg3ZtLmIh39BObBRNZIE8xTD8A3WDYDc5F7MOp1bBSRKVYREXaEwO-XcTXJMZwzbZ50Uq64Bei0NipR2xUY0GhRZ5e78yKCGz42-cUm28FxWdB4Nd9cU20Qtmaik--MKb_0DRMlFc2mrfsUPqv4T_j5MEZfvpuJut-GVOgSBvJZy3wZfpOlm3RrPJlvCLJZ-SBz5OA-ZwgWJbL4BVFE6g0iNROEgaCSUMPS2jxRhe3Z96OZWIPob_hlWfrxgrsWmj66pzA0nfE348RDtwYdIwTn3KQZIe4dD5plNzZz-ycWjaCNO9XE9ltXZE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNr1Damar.tr" tvg-name="4K TR: NR1 DAMAR HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: NR1 DAMAR HD (1)
-http://109.205.187.150:8008/sunshine/YJ0HnwHWWeSlLG0MhejhBMWMrcsmYIw_m8jVJXLleO0bElVpTPwVyjoNnP0QD6zy1Tza5nZRRZAAa0GHd6E-Q6jPFGRgSdzNNZQ6-EtMeNCMfWJbLINPGb_BDEsSGi-QyYQ8S25uNoUcHAhGF3RFIxgLGXMmkCP2NXzYRIRuoeD-9lrg9wqQ2BjkR3KHEKBnrVmjxE4nkMX2pkDiXKEUH_8S05fAP7yYob0Ijjkcm_TT3EhebINn-nJLow2H_SRzG24iPWbfH4ZJAnLbeRreOErATT5rZVYnn8rJ222UMTGUtTjYpgxVn_ynzK8H7m03/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/Vx7tt-GVLBzh3r93wZ-3RH_bdD32_bp9Wx9HSu827RQOg8Gm0l_P6hm_HDv5ihVY_9vd2NAu6lQ1MBYZlugAZVZXNHNxRMwlz5AjXDUraz2nscZKFGHd1yOQvx7qGQmtl071luGmDHW03qTgpj9bKDOoMukaTQwMy0l4IXBVmlFoHeuW8xb0ufBFav3WLXL0aiutG3Crb-aXkcq2Acp0SFwCuzx_X4i_eTwDSu0BhE9klU-QFsQJTVVyj84-I2ILugmH2BBd3IFzAKOUjv1fTdIAfNl6pd4Rq0V4579Bdb5TjIP_MS4_HDuIBiucjS-v/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrPowerTurk.tr" tvg-name="4K TR: POWER TURK HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: POWER TURK HD (1)
+http://185.244.37.56:8008/sunshine/d68MwA9UCoJXynb0pUNxLbt8slMbntNAoTJCHKHojz1SmFHcx9NPEL_0oMK3LritZK7_VKINaJ7pzRgvcWTSW5l2aMIcKLbJZSAprh-DYoocFaxthoFb3pjfCS1scjyvx7FnAHm5sX8ikckcJpRRlKJm6hqdyRLz0qqX1wNLw6b6se2Kl9UtFnpMBVu5cZJjFjamBU-R-5_YRVqXypiRg1p0cSnE0_788ajFWyeSjB6igBAgj6Ha8PHld9pReTKNHVvavdIKQDAcbFYWsc-Go_x-rTcBkMq7s6ZbDE-EdFmtsUxngRjNdP_hNU_JeRSS/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNema1002.tr" tvg-name="4K TR: S NEMA 1002 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA 1002 HD (1)
-http://109.205.187.150:8008/sunshine/jadHS3f6a4iwoJyLqkIqbD77PnkpnNqgdSkPd_eUI7GUMKAbmU0fyyW-ux0-LUbss1XXh3G79qr9gLuJRTX_29_L9wU1rnXFzBneswgpp8YISDszzAHGP2-87n68SFlT7d4ipc88vkXB67p9zi0Z-OeJB4yVG_08w6g9_ROWtTu6PCWxre6vWRgvvjjIcEZmYzs9vAUBhVjiFyp9lLcnFN6G2yeZVMEeYwn5apSOi2O8KAtpLsm55AJpUPcfhS68MFwdsEsHTEhwoXBWxK05VCt0LqQf6RwKHSGSsRTVIjfTj1DmEhCyl2QgdSZnUq7H/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/_RIwUGMqXFd8ND5mK0dYuvC13i3Imray1DFf767Kn8Ea6HF7kZwxWbTMWH2Zuss-UtSNSUVZMuEWNmR2HbI8hnnutKbVS9vpsBzEi5jip6wybcS7xVvBY7-mYGZwN1sElwHmFghEf-lPxbhQndWjmkQdvbK9mMu-6lTU44LluFmAJGehj1E-zLrCGGEpcNxWdPiqzAhErTQHkk_nvKjjveN4rBGr741HR32XjeHNzhPwMe2N1u7OXVD-askEJ8-WMxWs40ojBMLINCpoeNd4tpEBmlhjjIP0ndrrWdJFv-42Fb8d9cn2BqSX4H_u8hpp/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaALe2.tr" tvg-name="4K TR: S NEMA A LE 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA A LE 2 HD (1)
-http://109.205.187.150:8008/sunshine/pwFvfR0R8heTp5SjqqKq5h97-VvHEo8Oql3wrnm_0gyf8-SxaiUoysztdv22X5ecU0h2biYglnGF0h5gMxWlyvRpmSgI8unQk9hXIzSTvgsENB-76Dq2gitHyYcDjF-U2D77DVAUlwG5EWSGhOFSPYUXEfMUm_yNT9z2s6hlhjZG9jFpg03gDX1Q2UgxoqvpegVD5qkonWPppstFOiSXIw7-odrUfO6Il_80BFMpeE8wO5Xesy-6WHI7LPhWSsZeh8w1B9D4o-Xe8u9SL6EO8CEz0zIkI_DhhbyHWD-mDh3FccIEXejRXLdXUsITnn4Z/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/wqGDM9Dp0WbABIm5e9z85fWFnTVT4-XKjI7TZQWg3Nhy0WaToVj0QoUAm0YbbxSw6D0hXp3V6eq0_8Bt8BeIoTWWI0udVBcMLst0NbhsSKsIum86RlNVLmEsiVyY9nomllGrwgZCIJCnVNLKiOHJU-F6AQVqcmy2uzcgkt9VJGGNW-DcIJl4IEBfCF4pbe1cWlRmTJ4boMld_0z-QczwmcUX4GstEumVeuImvZSFD5-oEe5epH1ybBLcfpIqyGmCJJsdCgMVs5wpjJWvSmTpEjbAKD1fo6ABbL-JISofqskmRY330oAGskY81yWUNBxa/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaALe.tr" tvg-name="4K TR: S NEMA A LE HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA A LE HD (1)
-http://109.205.187.150:8008/sunshine/AfWqTew5wXNLZGEbXNVhAClEKBADm1K91QUbapBNzHSwUFYIe1vMgO9nYrlCquAg2MiBn_T6zw7WcHMfrGWgjWHXDPgdCrPodkRv8DY-S6ecxRAVbDhKJEVek5AKZtTHu1Ri9SaUrluirTXPj2jOeRsEZEPpNDQ4GyjmW441p98daHuabHU5rX2xyyrSRK5keR7fkAzVo-tX2mMi6nv1MqEZS-roPnQlAO5mXOFVhU-b3mysR9eaW9ARiBwiE9JCN2HfTtxTDHB8GtOfwWQKOFjsX23P79UssQJF-Vr9x6yYjeVFilXx25_uuFq3copH/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/Vz5q5Ld0MGwTVSbuxle-24pAbO6lVsKxxvriOID2-CdRcdSHY5KeXnemvgiZoVROEmqFTNlgQRdGxE37uu1DC7Gaolrs0I2TPUx1yOUPeESKh7uv6PHdo0qgg1GGCvJdU6ag9TVJq_ZaBMeHKo5C3AydgNS39mLLfE3mIhOKGYmv2S6W_uUNiwDkHNTT7JLBs2Yw-cp-dqDLzWQyeeBL66PzzkYnfU-rsPREMOSSugd8T9pteDlGRpERGFZFJD-hBc2ggVllCFiQmfsx52rq3hd7xxVLXA2_RZ9o6FrRdE7AczRyrJsKT1usva-C1AaF/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaAksYon2.tr" tvg-name="4K TR: S NEMA AKS YON 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA AKS YON 2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XtY04_2bXn5JShVu9wyxgp46jIM3wxvNuwcQxKPU46WvtIrqr9rEBYIyJ75EnKG_dgEFZ0yzfycbfxBtsZuQXfZLYqDwnJ5fRk7IVAzABRiAL8wgBUtwn_lYIul5nMlTgYoZfA3tzO81P-6ifPXCvt5jOdy87KFOuVr9hXaFexWzXQJZooXbe06kKDTBSFiE0rpNZbKJfsQExOq5ACph6rgKYdcwQUe0LP8KOCTLQ8ZrKlolbRZ30-YGFuncPuOEgK-gaMdVNSeuCqpNb9cLVprqoAdCmv1x9mghnWLyB_n83FsTLHyA1gCN9EhUqvy4/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7hagemJNDsXi8EEMXvWWVJnzZJSmS072IlPcbjhdd7e9bfn2U64aet9ZNT2OcTBNEfi27nkZS7h90-wSK-W_srrGtu_vkgyhYONM8IhMoM1Z0KlfyU-naS3w2ZzizSJznRXusfBgONMB7_A_XWZjqsJoP0hLnvsJGXoZGKQEVP8j-5lUwzkxuivqE6J_XTKLs1ArUoZrkjLoTXPbZ9lnld_4JfKh-YI5ToqOZ-ISPrUAfBcteXkUvD5S9tvk_sQNmR4kfOWmalkrCzJxkPkkGP85a-uSzd2hLlwr8eh7dl5Y39sTYLA5jtnjGd8O-V21/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaKomed.tr" tvg-name="4K TR: S NEMA KOMED HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA KOMED HD (1)
-http://109.205.187.150:8008/sunshine/UxDgv0E43UjoH4U4fwRrYlADnjtagwx05B1eibKQQTaDUEZYwV0x2BjsKKlV3jRUJklIxLgfQP6nvOgOvwG7rOrSInyCEuR51UPUsbbVGlQF7NVgzme3JDx3bI8OB7MSzVLt_5NNfRs5fHf4SqPU0cWux2KuPnr5icsehQxSMEWdO__omWwp5aTaqYN2zaJmYHjDvGd_maVobNxrzFEFZ-DJ7c5zoj9uLOvNA1EbwbyVV9BllTF_hmPOqV9kT8WRC9vO4KVosJWJdwBu95ukoBj-YSO8CtkuMQ63cehJTp3dmBTO1vEt1juMlESxEixy/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/2jz4Uv-407Gw-k_VdcvsHezk-k6jpnULt6a0cwK1WnpkqYH36bBiRXKj3aSpyH9U92led4AAsqOktLxrSN8s_M84j6cHHmqM1jMSlT8GKcZ47SC9OQT_nzz2Kzq_ceCe4x7r9SUU82F5B5txiAIzjPXEkRBq2lkO1B3OcWBQ9FmNIYPE-LmjIz7KZi-JzL8iClmudEyD_iz0sgyQqFtc4-Mhljiw7CmEFbtMV33k1ILFLljvNQSozqplMnCBn9UdZaXtYdCvVYu0gU4VPgRTW9RltlQNvwdMDGu-7M3OpV2xElw7YVu4DgTKQTUhYKdD/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv1001.tr" tvg-name="4K TR: S NEMA TV 1001 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV 1001 HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qXiN6aZ9rmwlxNKfhp8sggwnIvJDh95hgXrv8AOe5_7XSK7gC4HjdWIXUrdikJTskUevrn-Pz19xLRx1SsPJJNErjTotU34jQl70bzfsFypNkQGcWRPHZ5PkEkAi28jd_AETHZjPLcFixfvh-OwUVRWYYwaKmcZkhvyOUqM7DJCwFrsC_jToYObyUsiBGzK53mTNcQidY_UZZw7D1bcpt0K9TDYAGqIasFkbkQBPopliXu-lNoujpfyLQMuvA-74glVAGSti8dyx0-sFgWvXo-v7neKaoMpJ4XVa7iUagSHh3TtzdcJT8cpDfLlPIPyB/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/ZDqtVUkygMb29vTiCCo8Z8bTH37Ym0RizR_hoffbD4Lzw2_gCtpPiltcDbRVpkqE1SrX8sDJil5Fmj9ch_fgzy9IC1Ra120WrUx9zzg4j9G9vSV0GLOoVLwYEArTXD-2TG_xuyaUY4VVDZgzHVOxCUsXfIzsCRXt3l_cB-wWewZJOx8xl0QNVxqPcIXfrk20qWaB-GNtoC5UR5eBaskG-O2v9k0Y3Juwo_Gb_z6Z1Fun21uYTchMGizp_TXEPPfF84Vlz0nHz2BcdnZYwNbL1zLHvPe0tOtbHght4Qtn_3RLB3fLOI_4-yFmk05zNlU_/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv2.tr" tvg-name="4K TR: S NEMA TV 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV 2 HD (1)
-http://109.205.187.150:8008/sunshine/QfRlpDOCsh3jOZDTaiS4HcOzIMc6vNSQ7u2pIgysa3PUBZZw4adixsKbtknvL6FV5TrsLlcwyV1e2IPt-ONuYOUMIyzKKjr9OpBH_etdBTn-sNQF_h5vPGSwt1J_sxjAKvcLvHQKwfbP6AN4F9vT-rG7GRvR0H_qW_fcQ-N6sl-DwRT7xepZ9LMpZmuUeNX2qe-TSNe6hdDR_iGYZEzmia2rbChdnhYRom2bg-Tm1F7vFgCDlFtelYVsiRpaJoU6pj_5bT8WkZHjAPvYtBlpNRwCPZ1_Mb3GaZnk1edC4VBBIDu9u70fOziQrQFVZVGM/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/juyaB5GuC8bTiIk1NaRZpBE0GWCUlUvlq2EHI46yIj2rBmU8JhIV-gWaMdcYB617ftchn5gJLHdnDvA-IIvv-6p0RgTKPBUK5r9Jfzdshf8s1jRgN_8tiQCDOKZT3lWLX-mJp5aGvkUT8fDtex5D16pvti9NtaiSpODFJ5Iglb_bRGsup-SnG0iIBLu5ckIVPihkU8evo75d8jS9mz22LEx4R6UoZ9ZyRAFE8bTJlGlVlmihUU0Di9zLPy2fo8Eeu2ke66xGvIll_EZ_rLLAAQn4fRnr5tEd-Rozt2PqlyuPuNxW9m6m_6seoL9EdFNX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTvAksYon.tr" tvg-name="4K TR: S NEMA TV AKS YON HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV AKS YON HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_rZYeZlAtevbdQUr-svG9Ht65jGyK-yvyhy5mwqQrYkpGhWVV_5ssus2XOtJBd-XnScZ078Gg5wCI7cL68B5pR7oCe4Br1_toguVA1li4cR1A2JI1BwKkhGH0lQ2gFGOGWWGu9PP28bT56MSW9QNa5b-hooxa2NpHMr-gRKU8YtMFUBSW2bP-8RcE3C_glSnzoDDZwW_HQc5aHBy_ZkfpCvKS1fN4zpewPENwyTYl6WvpeKZTj0mc2r8KOXu6OzDO3PFVY8ZoWJbxd3-03iKzziIRxDa1JL95XopTFgea2WIiTpGYd-LtKmWvobg5pto/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/s_8bZ5yaBf1SVp89UmbGSK6ww1crX97ROl9NzHOec0A1H9CgbmVa_ZlJzg5NT3U7sIpMV0Cad382qdlqJ8W6Nauzkz3VLqkD8lEiPhL80RbuyIbuWz_Fk_LziClTkAHDCFItMkOGOySc8WMmU1uq7SsOCDM039kWORKoP9CccacKfPxXDCtkvVJUMhXFwWgVBBti0TC6iKjnuYyq8W_96xxE7YCzH_d-spb7vqHZcW7aN7wtvNOl9TEUSW8skWYLaaV9A5B80tRLFdo4nUPvLh98L_I1DbwtVjDBIhg6Wu-DOMD33o6pSp25MS4V8DtE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv.tr" tvg-name="4K TR: S NEMA TV HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8Ir_UvI1sNdZbc1X0lLHRT3LPqZgc18eS2YHTe6qComD01AvSG0loy_5W8R9Lp0AnixQd6lk21YNBzgWGIY2Rl6wdu92EQYJmliFp9bLSfQC5JaFToLltLsI6dacRjPyCAcCoeYeJbo-sqno2-CRg3HCwxTw9mC6_wxRgcPzXxQUddFPavou06YBVGOyeDWnKlKgTuhG9ZEbDUOL-h2xkAa_Xptq5-78huGqPr7McvCkTf-b62-7gWns_EhAKDO0uLgWe-1UO6QnQxlkISeeGgcl-hTAYW8YOyjfCVbFgUWidaOYOiJNZcuNr8nolQ2s/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/ItYvXmq74kOwx39Ht346SNz6MM9pjfRa5VSuh5c-MI_ifAFjd78elzUoI_WM03ff2MZsrKzHwBIfZiREbJhNWzdfXlIWPwZY2mGp3oGTqwmql3DiC2OY2jQpj54BSOvy0fx6EnIDk1lxT9_AKNgAfTniBJPGewcY179C81tLlAx9qRBDC25XVnwCAL8nxLs5Xj564kMoEjxGwvCkMg08GoIbU9qfs0HhlL1FwoDcSGhfjpOE4TqM44be5nIe_KeFQQioKM36rJ__KHYPkNkAnBz9b5NSGDcSkLWt493j9GaLbDS7EFKT1olSY3eRP2Qy/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaYerl2.tr" tvg-name="4K TR: S NEMA YERL 2 HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA YERL 2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/g0wvgjiemqsBlofpC4mJnqUekKmam706X4mFqYnsSTfEUDGAXAX24CQOL4OPHmEkeSqOAmJD8fj07kbCgnJTLm-MBP0wqyLX5xr8WF5e7yV4x3c6VyRUo8uo8yNa9cSs5ntdDVk3dZsmDKxGsffrLwncUDpNy7sT18FBFr2jZhddFKarYigKilobi4voDbVZ81YENUgjEqefMlrEPB3Vs0w-gK15pk0drSwtPssrhG89JaaKXSwYvLd7gdXSvhhuFNENNRLahLz2gE50eujmtnGDaYBAFUcM1vRJlXgLMTLCZhymsLpwqii3QktIXA-H/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/otqI9Nx4QlNMznXjTpAcW5hvv-_biky3VkV3G1GoFlQ5CcpEZLTCOpaDaxpgAr7VRTn5OAfUTM5Zkpwwn9_8tSvFxTm2cJB1L8-Fw7Hv6w9D9Bi0xUjmg33M3nrUQRgqE_rRUqquhLZwqzZyFRBB38Gufj6BvJp4QB1GauNg1WljW9CvjbBC0zecnF79dfdKQEakALx5H7RInu-jO1dK7sqz7mMyZU3waP_i7xvxk_x2Tsos-tE64tqSfg6mBBQxA9DVR6CBPLm39aPOyZoVC30ruSuXThKlPF2jZD4eR4sCXKLEYq1c_mp22C2UUq-w/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaYerl.tr" tvg-name="4K TR: S NEMA YERL HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: S NEMA YERL HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oE1o8qMDkQfdn2xZ3VFvBX75E5DcMeGM0EB8KPxngxo_RS3dRZnTCbCdMNtksGUG-DJsKpCHMLU4cUbleQh3-zNCuNxrh53omvx6MXyrqWoAsBy7W3TRDvZV1g4p6-g36rOXb4HrUTZe5NTSM5bPNcB_lY7ML0wzfb63lvV5JEEX7-C4xiyR8383ddtonerinA-Ijm6_AtyXsRVads7eukAWIoPBU8ut3JelANuhQz4355N2erllnS82I3sEzZ_JIFUMcNf_YqiMVzp9kMQVxL-j9fHFRGKYB0K2QdBO3oEeAm3g3dgs2i6j-imEgj4T/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-UMlz3AafJ_y00uBedrW03KxlDXHjXBuDfkX5afBpZesbe4fYP2dF4Nern_X0UDc9u6ABABFECCkhGvfSZwbruA_FR40-fzVCgEe7gDQ0eC52tZlra0O-Qpacbxc_SRjMDkQ9UkhbXhvHky18MqV6uJ3Ra2HL4u4tYgeHmCRGa32zdqfsItFD4olXOGfIC9Q6zC7X67NFWsSaoqgmm-3tqlyuyNFWACqgyQZ-Jr8lJJcw1WI96NrsdmQLMisLQGeELsmn0HYlcqJ7XqjuQ37nP7uHBKZOlTN21ZaiWzB0prjYxCg0XyF5XUFKp5Hn84O/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSozcuTv.tr" tvg-name="4K TR: SOZCU TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: SOZCU TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5ZFLAItdDgXl6U24jGdj6YBsvPZD4oFh-EzrbqHNMiWuBuAG0sMnbv5ti4vi8X2-pdHP_VPyi6A_Fw6ZqyO3DKAvH469sUdLso9zLpkHIx02-T2QLJjiOxkuc-dZ_dhG3jk8EJne67QOdp_M9whEqBIPGBbGV9oQNk0OI3jufxLqLgRaJiljjQO3Y59swKRHKaB-AX_YcmuPyP3tW5yRwkums1J0dS2bh3MzdF8B_8fyqVyjChQEbF3nru5mfxATeCM3fGD_hX128jBkg0uieOaaVO_Wz-BP-RHH5yjYmubN8eBK4__6_28gkY0uS6-9/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GLm0lzflZ4e3ogV3AzaZwjgs9k8evaZfDrrS9_AZzKudMn7BwWk3XkZVcueER9KfrRZmhXd2BDEblxIKu_Z6cucUbTYUbstWIf1QouTIXOE0wES3QjKQopS5v5r0NeipKW6XUIDFUURj47652KxEId0ePrHEbk9u3ecorUEJ2JrbZpSzuiLxaZJM1G7DFAgYaFaaFf9cLkM8krOCpOqwPlD-rBwqy-jMVKe-QQ8Ptbx_RdZ7fMaaNgivExgKqiMrT12Ukn_It_5R1ufgIHDTDY-TWFp8HDKGIWm--LyBLAT76dvOLwENrgi0VLoUcS_p/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTjkTv.tr" tvg-name="4K TR: TJK TV (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TJK TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Po8kTDPsFSuTMhudhAW6rsKBhaQv_JxreFAVlOMmT0zwIBVvSsUMCr2MDEDQ6W3g2guVvS77uqJOi1-GVmkQp8HYAbf-qq_roW4rtPdJm7ZbRQ2NVZHGc7MW1HAKbhA50hnSuh-OuJryB51k5rOdFW-oYTVbeiOkpQ0I4jYF_hKbs7fviRUoidaXJe0o_qRotVAti2cdNiTtpN2u1z35L5uQZrZhkduzT7pDbo_9jwpvjZnH4_VWFsurlC11auiymwANyjnSqeMOrgECLe5d8usi4h8KIc7tzQJZaOZMYbL1xtp5Tq_kqKvTWKtxqa6-/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-qfXGJIUPP6u1yRHfGWnXlC2_ukfj4W-wU7YlZvyccEEVDwx9d7VkR7SBUe0IwaUVPVpTTadb9Iq2O8Sn2s7vytAs4Od7yVP4BCN9La6I691pzvjQykswEbqaQv1zt8CZZYefGFj72kf5S0Sebunea1pbLr656hBiDNX3ENEezfcd51s3l9vdfcYHTKugkddT0p_dGr5kDTr9u-xsvrtuGqM0yvTcVRGBtHlVMAMnQpXcJdaWnKtIR3oldGwTiOb5lVLH_CGTBq00pSFcSeWnfLS1JuUmA93ZSbduR7O80HUKqWN-poGyi5YGkqA9E8c/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv100.tr" tvg-name="4K TR: TV 100 (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TV 100 (1)
-http://109.205.187.150:8008/sunshine/RQMvK0AlNzf7MoWE4xTd55gS6l6u32CA59n1xMOu5cB3yBjuzXyc0gCkP9nq6fkroE156y6A14cTvDh46KQ7-wkflVdMH5gvNwyrLedw1KIVHMYc2HAJBBmFOUBXatMpvWtIkOmLwBhEJqBxlgF4XXcqoeIvA-tthU6Q0TM3QGYuAZalxusS7C5f-2Aw6jq6JUgDNc4FcGnqG8Jp87oAi3rEcGfx_k56IIPi2RtUlsUQXIHS78fGD4foRbyMl51mjCWs32wk1uTVYh6_OYCGqmYmNgyFwdkusald5PsKXz34Eqong9hOJM2AioM3Wsgt/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/rCF6bj7dCRK0gzeAMBr090Ezqi5ZJ9j5hP_A1esunAhJ_SKVpe1l4r-tW8ZWE5GzvKua5IZoIBlxkAvDpxEspX6ICqNq73yc39tZjr0q-HEJeJnRppAbrUSwsO8rXTS4THdUA9M9ooDn9lhSKu4D3cUjDNEv6gZ7CKSyYMoZGm3yQc2dFfnEDwv_CnyUZnn8YpneysYAjUKpQYFDxvF8tW8EbV1wxdIF_LbSF5UeoLKZ8u8aMoaqj0HtgKPDBYrX2boO56NGwl8VfAqmzyPf9dwaKppyyEyJ1o5jN1Gp82F66vhUfBPSGCXsEoYjw0E2/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv4.tr" tvg-name="4K TR: TV 4 (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TV 4 (1)
-http://109.205.187.150:8008/sunshine/91Me5p7MGFEdkdPuV8kZfufZiqD4VU0Zr0JgznUkhQHsaIl2DBf9JpwNHAOQZc672Y3J6GG6Y2v5y-KJ5_c117FmEdf04kT5pKeLZ8zH9Mjq_2PP52Rk9NzuPwDXSjdnaf3RogprTTaMpKd28JIkCgtR5mnQ3g2SmSWTpDNm1JxGUhsImeL4pAijWF_uD2K9bXQ1_1fWoZn5pxQhS-XC4EFh0h116ocr8OQmbZ21T3r2KlXZ0RcwKq7Gtnp0A9IuwA1wa3nTikHt8_6QQa0NGI7uQ4AIktTY_JLM5b_ewQG4H-3Qg8co5xBkxIIAHOSH/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/40TPgYh6MQCcW1c1Dhx7qlHAXiqVyyMfTkMcvg1FQiO-unDFG8kN01IetVf2bbxnuoRNKbrMWzy0j2vHqQVeh8HVmbkXgyXredLHAUmbfWUQgtU63xBdbNXCr52adiNdIsWFniz6SptjICRkjVqjDdKEdu7H3bma5cK0wqrc45pYOafi8RA_OMhVO-ZXXb1MDjAC5QcLstJiJDwdMrgLSJQ_giYSly-dz2Xyu7yIzol2QUR9mzDTc0-miwYSflUTLocvwoKLTrrh5v4qKXRtVwAorQYuDxcCU6Vd4eDJ2qZviInIXht6RZaQnXL0HEyY/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTvnet.tr" tvg-name="4K TR: TVNET HD (1)" tvg-logo="" group-title="📡 Diğer",4K TR: TVNET HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0QomtJYDOPDYfq_SoanwzfQDRaX0a6OLC2eRUoe02d9An5zLcmRjLGf0xnLbeN3cxT46fJCn72fPtE2fQYYZ5PWVImJ2Nl_4CjNogCcZEnklRw7rNaqyoYo0U23eJo7zzUeueccAH4xOnPogyIuUNLtf5BlerxDvV0vZzfp-RgSdIR0jANs_rfkkq-kiuFK_kF5WCARcq-c-gwZILajMQNb5cFVXftep6rNHXR87di_f8fFeBE_JKa04sKbmZXxz2YJBqDgl23c4NBGBeaTN7cAckqZ3bnnmSrBgfDso6fK_nSd0u3HEVmD3efFjTo-W/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wtFPDC8Q5QpGe9FqZu_IGcz_E60ycSgBpVcVkazD6R6w-8zzINlqADvcNvPBCcmsTdLjUl_9GA_jvwYWmsiE1v7F7SQ3OdspiY58idEmtdQMseJUDTTuZXXxorw4BPZpssZ-6bWdO0Gm4J6390W_rF9O0MONkxLqueMYCNzpEeKdNOZmsmVgWyDGHy40D3UONUL4CBK0sc40CHaxNwboJfwAqVTGkbKPoQh_iWexm2V6MDIiTFjO30M6bio3-wqFodKBUpJuH98icmphFv3AJl4JN2soEzeyxEBdZUJ2-t4zPTul2HYtIXmACQQl78Jx/hls/index.m3u8
 #EXTINF:-1 tvg-id="90Lar.tr" tvg-name="90 LAR (1)" tvg-logo="" group-title="📡 Diğer",90 LAR (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/f2vLjb0lyvdZc3lojIJD82SMl3wCXiKr0KXThPIz7joYevLUN8oC1v9scipB1_evVCYcTfbS8tKj4NzmOcuLwMPt_E4xaxMwqUFj08Zta5NtpFJ7xlg2hX3qO3Sw5_f6kuQSGny6gsnZsFTkzYQJ8lZAu6lBORth6NDnGK2OuZa5S99GkEEtJftKNNSykn-NklMymn5rj0NsOjvyP4h--JdQ8mU6nybbyW3omYxOwT5Kop51f8n9cvsR8EFEJcrWeYLbQa1ppQLwahutXDPviGO_YIijtmz7sBovv_LnlJ0jIy81swLWGlwDZDJOrZl3/hls/index.m3u8
-#EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA (6)" tvg-logo="" group-title="📡 Diğer",A PARA (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kSzo39oyed-WbY_ggFUHJyfXR3RqBnVMdhkuAROnJSBjnclKxy1XEFZHDrBzeshfefjhtzSb2kMN_7k7ZoMHYCTvpEku786CKgiNoqqL24AfFZtQUIL6u70jMxWX2XxwK_PfTXGnruru3aHQK46Vjbi_NcVoN4_WCRAtPkEmGPAZDqAA2qsxGCRHCBEP_l8p-n4Y0ApdbwnhO5DYWkmhOgK6jwkP491vVOwZ2GouO7_Tg9i9Lda963K8XzOtJKMKpjA_dGznFsKdQglINx3-CscRpEL4JFx72xXnJWDopKFk17TXGPAuMgCzRC5nfCAC/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OG4pZebSTyxiYwatNtivmb5F_bgddF1-vahoo7Y1bix3m8o1GYFWrLjeT3R2El80xFUaBcxY-Jk_jeDrGF_ncVY6JjwM5RF944b4Sbluf_d9qT2PQ-RJtXWm1eZEOa-KVc7WzUPZdp2MDMHw65xmSwTsE1a8BFHAuZZVkUrGj4YqPO2QQ8HEyQU85VsBX4JyX_mByFWCoj87YeAj2A6fHMJmthRCTRF4dsTr1KsaIxyyVNe9chUITkYUJd-H7B6Yje1a_103S10KiOfgn0OIC1uoVGF3O8lmI2Uq9mkpZeufArb5E84CYpt01MT8_WN5/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA (7)" tvg-logo="" group-title="📡 Diğer",A PARA (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XZOsUN8TMCGzLBE_y4KHXF9NlybzxHUPMuNN3gPvo-yEd-WDBHyww1ZnQBXbaqkNcF0kav8PtrcHU3tGshzMHREKMsC27irBoEztJQKPWkCurIZx8-WL-0PnJ_2-acPpypfUw6OSmnY1B6AR58rvPQVBnpNBHvP5jS8z4vRIjW5YBjUK7tVb3JwZUr_Cyv0g1rcqHzupdLqhgQpolc9csF0NU-mcr7ilWN8-XIU8ttVFmMWHp5bwyKmswnnraAmRQi4O2l0xQViNFUY75V7KqKtmwWb_VE5x2Uq-DWeBojzW1hb8XdPTKoTxRmB0cL2a/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2H4Cd4O30YTadclQktxxOFN6n_WPGk0z0e7NOSjHWHhrMLIWu9ORm6-J_Bt9fBVun6l9EaQjYcfAT5JcEMGRGr80RC4xBiDbRdAyyBENLroubiHZPhfSAx9iOoxt2nYtMt3sFZ4g4OaFvyv-yxPNtqeu60uV0OmaakPlBpTZzLuMQ27sywAfGhjRrFkFMRq39fGq7BBPxci4ectCrTwmA7OEbjCJqGm3nAoZ4w0qWAa_LekT9V8f_x_Twze_CKvUz1OuaHOPDacz_obk9ZkVJzSQwPmdxZy_zdSKSGID20k80zZUIsxA6x9XBPPg_Z9m/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA RAW (1)" tvg-logo="" group-title="📡 Diğer",A PARA RAW (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_lS-Sn_1plBo1t-oGPjhsaHULMZaVYzPiHa8-P3s4uhdpRGy3120jNTJwSia6_jtSPd3xuf4HS_Q3BMwOxpdHXtwSWPcSdkwbkTL7Jk7knElqxq0JYXljkMt0MCcWOv1kRj2-PtteK5T3qkfcVJ_0BE4dYg0NKu5lquBBl1W8M8FsAFxf-LtZbAjE63ce5UJHpmv7Q8RkbXNZcgHyguqJciqbpoNS44hNe0Rs2N3lBipU4ILhAyctEfnDmxOpEqpwYq_Z3B50-b8rwe9Tx1Cr1iNm5IVpN_LqtRNm2Z2NNaKNx-MtNEI3NKx4azfvuyh/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wPPOrrQnGLG9MD88xb93jzlRJl9pTJadaTLKGscTASJnFsKeQH7LqEV7iUF-foQUeRijxyrsRee8drdo5Z6Vkoz8KkuiSKyEG6MKJltE1MtFaDxtfy7NDH2lhtpzU3PIFCa3DQ79CultcaIEgIctW82v3QCZvGOkN2P9NBVIflmAPFFIt1TyIKKgmbKEMl_KO_RqOrBekT1b6NtPnQ7DEYirzXZFnkU-jZmimDg_lijfGv5r0XDLQhSPdUsggXbpvPh-sTvP6BVW6PM5gTZC2lmW3iT9XBUc0kMdfEdwlaPR2cJTrIrnUjywoidBnNPY/hls/index.m3u8
 #EXTINF:-1 tvg-id="AdaTv.tr" tvg-name="ADA TV (1)" tvg-logo="" group-title="📡 Diğer",ADA TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NbrkNybGRdf91NNiyNy4IqE4p6Ik1bhhGpHX4G62_WNTfc3o8m1B_Q6UTHQMLza-FsMdmfY3a6hvQOiGnNkGdzUHIXOqtZEyK4uTK846XF7rmPFfDWfUqdJ5yacqRb4MTmjN0oKnFTqeo1oN4YAYDFNpwNFLI6Dc76qgcz3lqiCUOITEoIhLqCvfZ6vYtjM83MOiYmHIY-P5rLpnvQuw4PIvhec4jhdHgIegOspAT8ErmzvcBbmnDkBvwa2PpadG01G2Id-1TAzgvVEaZf4O63VZmeEmZtNUoC0rZNe59uoEOVEujr9onXa-PqZ-yIQv/hls/index.m3u8
-#EXTINF:-1 tvg-id="AdaTv.tr" tvg-name="ADA TV (6)" tvg-logo="" group-title="📡 Diğer",ADA TV (6)
-http://109.205.187.150:8008/sunshine/epxn54XwrXrITIm0kMEqt6RF7IptYUKPOYRaBOO8fj3Tf_UNvc9oHBQn5G40a4CL7CMYDzXw6beHVa8UdnRd6WYBl_71JMevh8cq4ZPZl0MnwcEfzejyglw5orJWEUUC8cG_PUGjM5ldluwfhbYvTr0kT0LsGn1hGIyVV4bIMYpTHIImLJJhWTwkyECqlQ_USnOENagRpYTURU4O4g6eLHH5eeNs57VUeDfOBATVBSsp_OKmy9oxfbm2byY47DYpMflbTt2dFUbaKZCNVqLDeglLOSef0WQMV4emOS1Nu4HiFXjuQqM4a9SohCfunTkG/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/kLoetsWVc4BW6IYtgmoryOoepZ1pxEgLMaFTZ83dR-qrvs4RHCb6BXC5-U9cTD8k5PbrUXfPYmKWdhnkmjx5vgTg9rAoDNHr4hwviSoeFE6ek43nPR3AY0ecWclHuq_3eyShbN0GSeL2P1rGUgE_LhKlKUKKzh9dg-e2Hf_hBCoghb1OcTx2Nh2Lz0I9EVjfDb-VGgcQ5BON633h8ekDa9OanN5_ApwzAuKqtlcvq2BrcXO6H0zFa_pVH43tU0mMHzOme77KH5AggnuN_1HjDi4HYS_i1xw2PFgKs1dmNsuCBtlahG8ruEdRcN_vNilP/hls/index.m3u8
 #EXTINF:-1 tvg-id="AdiyamanMercanTv.tr" tvg-name="ADIYAMAN MERCAN TV (1)" tvg-logo="" group-title="📡 Diğer",ADIYAMAN MERCAN TV (1)
-http://109.205.187.150:8008/sunshine/Lh8bxtkgWs5UJtyL1EiF8-mwB8ZDrhuOtlvpvgWKtrO2szUNW0MTGhRid8Om2diRiPBO9pBeQOjMMLXSa-bl_CBKPjYx2MglJiGZE-va-3CjiG4c6i9BPVOHgpHWHvzuRfj2WjVXpzuTiehg6yq4cYdK-Vw_cjVtdg9EH1XI6LWiJz8TnrU7fWeCmBYZPt9d-VYY9EWCXEYIjT09lU5hL9080oFAfNN89pBQIGruiZH_W2dBbYKGXmFfo6S8MnqGCNF8E39po5VgR_0Od3tbvQw5OxcYUTI2J2dGk5fNm09sXqKi_1poj07d472cIR-N/hls/index.m3u8
-#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="AFROTURK TV (6)" tvg-logo="" group-title="📡 Diğer",AFROTURK TV (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/A6ER3aO0Ib79jgI3qPCp8akJqRMPD_4C70q8UrYmXzYr9T9TZOw5gqIwPpH2TXYfwZfqsg8MiKTz2XOt4WZFEVCjt6oe5GevWw9Yrvo8QYD697O0NdBBs4w4lTdTPM44349FvyvKHd_pZgQCCmN09gJbzt2kotLdvjnARmW1QBf-N5r3qQjE_XnBtZ9raZYHHjhDdWTkFP-CRGIfz33I5MBOFToizOxBvo8i50iCP4H3_5E-EP7X5zz39qD6SguKKlJJCD0n4YPxsbOoGcJ04C5zsqsCEFpyebHDyiP3KGrAYg4mfCYIj4l3_F7l9j2v/hls/index.m3u8
-#EXTINF:-1 tvg-id="AfyonTRkTv.tr" tvg-name="AFYON T RK TV (1)" tvg-logo="" group-title="📡 Diğer",AFYON T RK TV (1)
-http://109.205.187.150:8008/sunshine/lzcizgofIjdCXiNtkJmiBGHQ-BJUuw5ajCab3m0YdYoqLfckVRV__lQN0ogKLUCxHP89zNluWVBXbz9cnZ9Uj6xT-sm3TJge-6H7457LgCwuKgD5ZeeMngc0hwGR7w-iYiXMhI98cGbBSDFCWzWKcimiY40sBbC4m7VX1lDSv9WNAAB9U6Cda2mT59N_kGAOqlCLJuGSU9yASF6LKpZvviQLEmZHDARcJoNS6ddM18AzzUX7H6DRUnQ2POGAt322WZCYHGhB7fzf-S1wzywA6VjmqeSXmSUIfXRdbAlftvb7abqaGQ5Fh4PCXAqrxu3N/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/kOdlawDsh2EV5A7V0rVcJo83qfgW5C1g1oIPatFFTLaPD5fLwtCyPJCRW4k2ZyEnWz6O79HrewZNOASbG6B5mZxaE3w4Pe_p5TUXqu8pn9GhANsHSEEEICSDk1piCBMwQyWUj7K2alqot_xKPJn6UbwE5qIA2bXSy0s1kcWzTzaIyT94JLEnhTvlbr42LxF9B1yPg0RCT-gaL0xEjBJ_oQvIB1A0zCW1PKRV25glqenHiWk0arOttM14fH9Dhx4VBcwpLZDHDYZzXcN58rAYYpvtKxgce5PvM0RbLc2JG5s8XHFTUU3QR1Tno2byifMp/hls/index.m3u8
 #EXTINF:-1 tvg-id="AfyonTurk.tr" tvg-name="AFYON TURK (7)" tvg-logo="" group-title="📡 Diğer",AFYON TURK (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AVVOaSl_JgoWpQTuqep6BYgEXwi_3msNjpJkE7_vVJVqUFkb2MpPDNcbagO7bSewAnCGlGDhzfItfQ3zuPZfVKxtRZhSEoblFbqHUgZzsiuSJlK0cwSpbxY4PM4W_YTxjSl_F4A3Qb_c33BPgPAy7LrCm01DF4TGd6q77OI9pp2kQHTNWmOFGJSlhqLtXkpsT_F1DlIVXQC4K0jtC8SliA4_Z_gDzeGvU0wSVSHEMcqb4X6VKgpMCQAKKZA1wydyZBMlaJwczkAYA403VFhDtBOR4cpRf2od1eYx7aleNvxsEBrSVeE_Yk55e8b9DQmX/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/FsCsMNg9bCiwHwC-IfC1hXfCvW06j_ZAbNfsnAngvqtptu84Dir5dcN8xcyJ34MXASta-xkx1x2nOlkgxB-w9BJ794G4F4-BLDO32xVDCYXv2_0mr_m6F45tgWrooshlBmY_VtQ7MFMnCYz6_Lbv7m-7T48ejCbzXRWuY-iDWrIJIh9rP9VbYv1jIjs3HtPEUx-QIGVolXz8ZUOP2rFZRHQcyvoOoP_K-QrcPVIXc_TOv4D7pQHWczeULDjCMQJwPgaFtZW16KpsDzjeRnpzRNdyq6oICa6mfLRIHD4coKKKKnNTe2vmsaieKVOeRM1-/hls/index.m3u8
 #EXTINF:-1 tvg-id="AgroTV.tr" tvg-name="AGRO TV (6)" tvg-logo="" group-title="📡 Diğer",AGRO TV (6)
-http://109.205.187.150:8008/sunshine/-Mqp1p6rmcrXZYspB98DL2vsD_4ZypXIr-Sq0AJiR4lagMM9Y1Ic5mZKAGFXq8wqp0nImormyTsvjXR44563V7oUsQGKWNJqtx7bamc6GAKnnjnDFB0u9jvzySEzj8KO_pl0xXRuaCbBWGREDgM3slW-9MQhxFqkOK9t4Srt4Oq4WJL_xDkLNKLMI0lZW9LUMMGa49uETK2zslPhgvkh6WXcegEO1jflF52WDWvU21VSQjbU4_iAWQXvQXTqYVz3Hc1g53ziz8UWcGZDYrsqlZY6wnWuu1CRxkOQVD_BuPMXLMIgoagaKIXZpAhacDU8/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/4-nJszIJSrLrrKem1d5Xv_3WBb1KgkTCdjs7LA4R-_2ShX97qiMSP_02E-e-p1wn2u9DhdiB0Ysdz791ydH_s-UG-Ji8VLr4pA71lNG-VrW9lFY4LEo5OPTglI3-REfe7xZ6nv1BtuNH7_T-hkNFac_vpsp34lcxc4A0NoSG4StZu3LTjb8jcCxYypa3VHxyHDaL0SalOI_qC2bO7IACEWTgLM1WM-nColUgYeOdhZDyK3s4fVn2ASs00oAfKFsnAfo-2sPCrclVHiuZ7xISRNgcvQaOkhR12Npo8eqEMVsOI4CtbJ-B-J7_1NVxW9K6/hls/index.m3u8
 #EXTINF:-1 tvg-id="AhmetKaya.tr" tvg-name="AHMET KAYA (1)" tvg-logo="" group-title="📡 Diğer",AHMET KAYA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gANbFWrFVAJXu6AyXd3huIkMKwU4M20W940-FXE4tn74fzChGcbc5yYdWJw9YyHlRxgWyIRM0Zh9j_B6u_y68SHSThZFtV-BKCYYoNio_NRSLXuPwjuYCxoSm4AibwPs6_56WV3LLge0H0by3x15Pt_mrSMphZ-EcxPsNOa6uQIBsNKt9gWyPWUqhphqeY_YfWgEjAMJO5cQjjW8bN9bHy5IuoUlVqEBS52Ps9Xzvlu4uZ6DtIrdIip56qjphtmOAsI49PtAqTY_jrIJ1aUAZNW8LNcx2v-uPL-O5g7xicjafnYmtlsSkxO4f2Bk7Kn6/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gDRmH8lcOrUK2N4Yc3UhJHzXfQuAzf88y4n87flM1j6HEjT5mQk-dEmokXq_E8QooG7GlVC7nN31qAh0rzl7s2bj6huMHSLm-jHzuNCBI7eYDYtT9dq0nvEMRPvX966j7lY5go5gPdMLK2MThS_Zy0OEhUozUgX1yYNsVVXeL9lbmkOScFng_2YoxOX8RXwRGKud2FsD1gAieQzYrOUdacAvehjNaUyaXrVQKMwooSxxvJdMJhOPYK8tbz4d2WpKANEHLePEt7AtpaWgIr4xfiD_SU2HxcKF0X9_nrMFJo2mWObRRVDyI0u-3TlWBoNm/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkilliTavsanMomo.tr" tvg-name="AKILLI TAVSAN MOMO (7)" tvg-logo="" group-title="📡 Diğer",AKILLI TAVSAN MOMO (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MXxn9esKQFKmI8__1DtF0o1fastQX5V4HoLSmmOdcHBmSSIVl9BVoTYEIpGhqnM2f5l4OtVGaan4BgDixQzypK2qfEfDauwLjDPNuOSY2dYu_GbZjzvOMjmizTHmC4iBRwi2HjD44VXxXEXMHN4-z5Na0XRVCE796l2AsP1xsaJtfXVNbyUADJq6GK0-2IdGleP-Ai-hZVwc1wzm30IAhiu_zga4iYGzIu9vRv1hPN_FJ2m1IbJaQM2FRPxclb3-PT4R3Gbt85Wj-fAPTd8uol-ilsSqTnbKyISw0rK_UWKqTTrgU9FuLohrftewXthT/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/jroXFWYI8V0059TXsCwBEZcHFB6hEK8H2T9YXep36FTP_Ujc6OkomEB8Lty_sDgTZpPnuxv37GKgct67xIqzn1_3tvm_lFS_89RUiRvlmii5jkYQniDmssOIAfELEWdYmQmfuyVTYSu146OBcNJ02x_t5-NSiLfOL744aYhv6jBtPQ2QI3Xlwrz-lSDEHIpEVkeNQUxOKrvheYiQQUThR_WIPdzoUivvYR07C8-0e0vPi2uM95doODPDNxG4QYRSgrheQeuHsZhbXDYFfPcJnRv3nkcuI-neYjt6t7TNZwtwBUZ3gxN68g-jVq8-t08X/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (1)" tvg-logo="" group-title="📡 Diğer",AKIT TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0uOjF5BAJj3H0AmydDwDlLaZde81DzAAqBpT7GH9zScQzpy6-OGJeMoFwQFAgwv07JdbfrQ1dluCertwEGg-krtsPlWzXI1sjXqQzdt9PoRquUWVy9L9x9qySQkrFd1p7T8tS62KF-IWh5phScIxiAlojdvM8AHAojtPekYD61zpL1n-mQPs4aps8pUsESCHBZN2aBxwL-KAvV-eiJHwSLmR0z8UjY4v4yNNQ935xhmqjnrmO48A9RySCezS6hOXvu6ZHwIM44x6rp_QpAYOhVtIs9jDE9XUcQmZTvj2h9Tak0A5QtfV_dIwhqRTmt5N/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Pmfb41XVEdHuTD77LANJcJ3pgqK4xy2HDLENVs01E-5uqjoNpBdwm9WNN3N3BTpqBSaR-i-OV6r0SwTU_f53abj8cx0hM4umncSZE7GgS3y7HcjcAetobb4rHBCyvJJV4DDnmeg6iT8blXbfbBuF7dPGe3lCNSDnxjtqPMbLSu7ec_gh7AstY0SpL2yvVYB0ItNw2AnFU77KAh92QnK2ytYe0Iwfrcb7wcTPtjvr5nLALd0EP-8bSHxdnTBkQN5Pf1F-HqF7fLoVO_LprcOf5vl8sOvjAc_fv0KTDBNFVff1jXjLnq3cOeS5SWwJiRvt/hls/index.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (7)" tvg-logo="" group-title="📡 Diğer",AKIT TV (7)
-http://109.205.187.150:8008/sunshine/wuPMolxaZn9L959NhOKtUQBCGO62Vn9ixwPPkX6vBjqoUPHoWYDyp6Q_uZAVUqzVFhlnkTetmD1jh73-P82-8iuRiwjBCvRGWqYQK0mbkvG2QYIEzOR28WJ3YXgMJ-1PolfxuRiUxt-Cn1PoH8FirxFDExNU8NhJgirVS8eTK5CIu0Xba2DZYfOxxO-WW96lIzpiSm8MoVNJ76Mb2HdCl-a7aJbfYT6YCoU2BdiF9PEYZUYdvB8gJZ1L4Ph0YqpqzWDtfhUetJIXhgXMeCo8JcEmJbhojQcBYGmEAXWQiDNWT24szbUO6wphEcv7J7RP/hls/index.m3u8
-#EXTINF:-1 tvg-id="AkliliTv.tr" tvg-name="AKLILI TV (7)" tvg-logo="" group-title="📡 Diğer",AKLILI TV (7)
-http://109.205.187.150:8008/sunshine/d6mRSdje6aFoKgAyYgdd2yFMmIHnH_ubpixcuBMcBwXVebjRdgNHfMAZDGcVWVFS27FjH8LurDLmvdSDlJolz2nrhnyjLZFD4Do3kEk3arQhaZ2axvfYKbrcFd1gXHv_ly63ly3KS2e_5xeXgTPScUxG4pTR9L6DTqTrf7aPuUuDZfLK5ojej7LXkqSCDdpz6ry9hZsjeOYbFMiwI0nzeqXHdvxiwXHBC6jMfJoccquahBHwseWb9maRjNcnpIHMfysQVnxUJYqPmpabQvktigCQPfqe5k1Pl87Xi0t3uYCXR3WzCIUEqPPsoZiy5coK/hls/index.m3u8
-#EXTINF:-1 tvg-id="AksuTV.tr" tvg-name="AKSU TV (6)" tvg-logo="" group-title="📡 Diğer",AKSU TV (6)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7YhgBYgfz7PbxEoNqUgXL9ZpUXxjdHwhyxRXV1f2YMUZBKO4fX2zd38vsIFzrFMcujDKEuboiCxRJ9mO_27QP6KzgDuwddKcihBfdkDPma_ibKmLbuZREq8RCHYM_3C0BruTr02_cYVxQreI_c0ogeguqxiZE31Zs-bMJAaGigeyc5EZc5PxEpb-8U7GOc1q6A13O0Xqt9U-_Pm2zhjPyYXJthbE5EWZdaMLNLrkWJa1a9sZ3TdJpBIJBGx0XXr5X0I5VQw6K6sDSOuZ1-twWGkq7csm8PQI9KvKMBVzq4Wuy3rXz21carT5Esu7hxsR/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/TIiKkqg3ydiiHXRJdH7489PpAU3jDA-P3-tUgil-HQbg2sQZiYo8Lyvf2lxYXCiith-92kdoTLTL7j_T9QyHsfyfm6lthLzO91VZAAY6qCIVGzBFbYAN026cceOLzCdAVDRCyD0jFQYMKy6d0tvL0IvQj32eVzbJjakC1lxYUGy3SfLf3rwN-aaV2Ouq9uhqjvgwvywhpslbSM6nVotHKafkLVMuLbbXnRz0yP6_aTkJSqvOcD3z6GPfd7ld8wCbE1-8gaYuv9BLEwO3cI2kzo70Q-ojVtShPTZ00RGv1S7cGLRPf12BMzGAHgkwIH0d/hls/index.m3u8
 #EXTINF:-1 tvg-id="Akustik.tr" tvg-name="AKUSTIK (1)" tvg-logo="" group-title="📡 Diğer",AKUSTIK (1)
-http://109.205.187.150:8008/sunshine/-VAd233BZU6Ug6DPr1XUYgsEUXDhBX1b6gPBUoBP5JBruMlP8_gSh2Bza_ftIp0N5FPBwbjngnECmVt1ygGWcM2MYtR1pGVFHIcSHARJqGb3EKKW2RN0UDE2Qu91MK3ZCqDh92Ta6Rsa7fnu9jVHcGtIU6As__jQStqKdHiflbGbcMfYeZXUHQypLaxscG6X-weQZFFv9788J_czN3Gh3vW_5bGkMvroZ8bFrLVUtXnGKjjCe1eJYJYcDFIcA5nqIUMthcYQnYvLN6F3itsBMda6K0T7tGTn_eKk5o5N6zaxHQLCZTfLL0R45WMErCEP/hls/index.m3u8
-#EXTINF:-1 tvg-id="AlZahraTv.tr" tvg-name="AL ZAHRA TV (6)" tvg-logo="" group-title="📡 Diğer",AL ZAHRA TV (6)
-http://109.205.187.150:8008/sunshine/gXmn3U3r5CviV40CeoVgSJKBbFcBMiarTDSxbPg8qeTEzZY0nMDPtaWcVRuXVORxH64v2T1fG2S3M9Y2-l-61AT5t1FI7GZuuvr2O30j2Z-tqryC3yKe5o6Ti1Axmu6DHKXk85AIsBsK1Q5YQ-O5LPovUvYNuFbgY35iyoUDdiVnItWgXu4JXXfnFcNfjGnfM9pmx6imOOVNYiUQF8lka50fgGm3naNt-RwWrDHEK7fZFpmYa0iafgEWDNwKBINnvSStp-FLr7H49lnGg-jeYxQWtabOCXwpul_IN-5MLKbS34RDNgpO_tEmimH-I3gg/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/MQEUM8SircqPExcHYcydDVk7JS0GyX7tZJjhF4nUWudjV4VVibCK68qV8g_ek5HrQ4ySokZ0CarPHy1qiCu8fAqAtBVVJ_mVZI2o2XcPXbThb8Oa_F4dhAqT5Bs9sigH3eJR54XcbRMqdmImXD9oos0x7bIvjeRXrQlM5Otxbf599U3jBoyEuTWNf7MOeYcGDZmfvFU_BomuMi_ZRt73lxEuXqj_p55SDYhecqrelyZzeK1wcLNq307ZkNhExp4niar3JuCfIpA8aLWRm50dNTiT9faJ9ENuOnxnEJP1-KmaxJgfGNrKnbTP1hOceiqv/hls/index.m3u8
 #EXTINF:-1 tvg-id="AlanyaPostaTV.tr" tvg-name="ALANYA POSTA TV (6)" tvg-logo="" group-title="📡 Diğer",ALANYA POSTA TV (6)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1eYMfxVUIy6LjFcT7QeTa-aLw9sD5fC9lBDMRXqv-3WkRG7eUogq7TGXuzej_8Lbp8iNgpzn1BnEyP3MMYoKd6nNqm7o4L32NN7u1FGG2extPUOEN46yvlAd7g5O-m3VTY4JGUfL16JVlTDeXWBrKpMfwLjsEZDPOQ8oMICzI_enSaiSDG-ry0asXyONRb_kD53rWwWK5w93gtJTC11R9R64ehSZOOXQmGT2o4zIKKsBJ6LdnPCD2ITAqfuqSrLoJZRCLsuyvZtdiopoJpznztqyqacQovkrV2IT1DJi3VxMXCszX-wetaUpP7Mp-GNN/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5M2M3aTuE1moOAcoVGYrYyCwCGG1GhsGmXPyWx94py-G4GbR8CGxXLVDHDUUizJTjTXXxdhtU5N1ncEBmFi6WR0kQGCWQjeZcjlW_7fn1QxS2rHWl-xy7EYhKsAn4KMFCqIIJ9aUOfcqQdvGIyPz5lfbPehQx-13I1pOuyQ_GpTXbsjWqL0vifurWtvIZf61fghr27U0h9GWPjLJGuiG61E0uPKiCH0s19tOU-X1-ZqNHOz1AsI1IjvAyRTz6l84FxWbBQ7HKo69SrgzF2ncj1c8EEC26lniS3c4v0mZ_ojWAdc6bydTZ-P0OihoxlpY/hls/index.m3u8
 #EXTINF:-1 tvg-id="AltasTV.tr" tvg-name="ALTAS TV (6)" tvg-logo="" group-title="📡 Diğer",ALTAS TV (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GasQ0_HMsSSIguvsvukq-z_Ei1CUzw3lUXtwyzh5kje7y8muCtkBV6NP4CFysMhSpEa1kkIaWR30zlTjCImT69EUBiltrVgNz_-soY5G2ruAXR0dWrc9C9Vf9g9e29pj7Stt8vhfI-og6ezfrMBqUxrSD2Y6IOrQfAbqkNLXl2UB8KefQOLoG92SK4E6eVcgxWOExCWDr9VNmENikXe4lpzJLvWICVUnXzkl93ofgXZ0feyxNyTDPUmZwzr-1RkVBiQkJLnECb1DGf3-gU2N-7USds_2IqAC8L3XJTTpXQ-44dobX08OriVQyqJ_MxuM/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/f3omxSn8kN74a34N_sO1QE82TAwSm_EeX7ZIMbwYbqeH3AGm_tmYUkV3bz5GlMeAhE16amDNsezfrdKk60AqAi-FesFIc4oTQd-kU01yFbxr2Q6DSIOrAuSKSNjcPs9wDeufI4d8Z8hl4WS0G2HVYcsuJ8qa3yKvztDamEjOq12co1sUWLLf2i9_b40-BVKnK0Ig8OZV58snKx5FGXY_iyocoTpbiLz3b-o8XDsUReCOSDTJ3pGEHNGfLmRYw7ZYPdG_v1uZ0RR5U-FaPPp_8bMY3Km4BR6lTfrD7pUzyHk6go4XFGmyPelWc7ybelMo/hls/index.m3u8
 #EXTINF:-1 tvg-id="AltasTvOrdu.tr" tvg-name="ALTAS TV ORDU (7)" tvg-logo="" group-title="📡 Diğer",ALTAS TV ORDU (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ovP89BNs-UCZpJGTkQSfQ__fFL9Qz2h3FfJmfsKLh9J0_QXiNhDkr0KFznRkLT4EFCfsUP2N64bFL-QGb7_HbAAN7spapSrjJSiS-HshVgUXNkJrIj_ZJNXAVM4qcwUYb3kdne__SQl0WIpzyXwK0kSvc6-HKBtD-EqXqYVMQuP96--fwSv5Vwd2UKrU22pvTNJ1JzAd9qErCFCVGFV7NojZvh6LGjkLTz47kU4zXsEe_WREmWO4yqlfGtifQrDFf4xSFphiZbMLqtTvXjKAH_Vb7LvO_Ikx1_PGi3nHwDyKFLNpsf37axZuSyEgJqYF/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ok8_DccddohXk3Guwa6WZ751QgDTgnxQOY1NBCoZpfXrhZVZZOZKlXCINROydg_HE0_bf3bh9nbOKAh6aySGVut2hb6w2LC7aEWvDUHCFZ5BX1gEMLaSbjRMBIDd6I6qUzUM3YdHFvhykbhRrSuGrP0RI7v7i9jKzotzlCVAsNX1uv8xYfk0JZmndhty_ppBji8dkZuLUtD47wv1aK9CYPlBCuF17g7yDKtQjAMQGGRSgA_Bi1cWWOJz3b1ePOWIbEbHXYPVqFUNProbGuydZw6r-VXalWuC_e8T0f0KB_oIcBXm99ZcQMtWPyRrHblH/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnadoluDernek.tr" tvg-name="ANADOLU DERNEK (7)" tvg-logo="" group-title="📡 Diğer",ANADOLU DERNEK (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IBt-EeG892brx1KE8XV4t_yoB6ZZdzUIoOiM-qn57_0i8L3Ma2KEGCUo65mlTXxGz6OE3kw1L0Q52F6L9M-y1mGtqePx-66YpiQJ3vzrm5CtHJmbWO93jLNNvmCfiOYK00Lhy6HwF2uak0oWA_BKk_f3X2ymsQSLHmx2maUv3Cbdn2kYGjtxq0M8Y2kii2jj0gB8xbq39JeJdq7wSHE7GwLX-jemPqOjSQfeRn0YcL3Vng0mbiUxdUAPfe6wbmyFccKqTqQPOcjFGBCIc9fHb0dzF9BN2ho2gjyFeAtezkIHWtJOfv9GP7yl4l6suUNq/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/KoZrPvCUNz_cEj2ZoDA1D6xLFP2T950vswoe-bps93MI39MS1stYclWg6oOr9c4RF8D7n4kxVhrsCIJYELyhnTHcpyomOy0CMbRe8nDy0xevpWYR90V6xtEzqzX1ybhYpekv9GJotAQe-d0z5Q8pMzXYRh_CYsXdT1AKjbrUPrdjo9FEW3HQBafBRDhpJMPnT5lVQ3wKYeHxqrKdmO_u4F5MPM8OwU74C2wC_CpAbSk78DGGt2Cdt903chQxDJwR5bRJD-S4efJ1hurWLbEj9Ffw-d0aEuWkkosQLLwDvEGRtMvapiwRffpezXODEufd/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnadoluDernekTV.tr" tvg-name="ANADOLU DERNEK TV (1)" tvg-logo="" group-title="📡 Diğer",ANADOLU DERNEK TV (1)
-http://109.205.187.150:8008/sunshine/u3ZEkBpDUgKznBBE3-_4eUlPYPoO9zCa_RMXIORxnsE8H_6FsQdK3obccA5Rnk_JLD7TWWGweewK0vvbzlXa8DEPri1_pzR-lPijTp5kFev_OsCIwd1lwDW3MUp8BXBMGlq4EgEFSTBmy-nmRldrHTUzIkRkDzoJnFm5WoLVy88Li026U7SJ_cZDoV4j-qYeVpToet8oaSNPdBNFRHAwMmsAk0_GFve3wiOXBD5KICxUroll5ZCiEa-H9SJBj_1wQriw7TFAQi_k5thtiLSt0WqgvNczw86ZYu_KrTwzaB3xjaY7sF6_9PfKJY36OxkN/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/cDrxS6hceSd0ZWfGe1Kftu-TvjAyXC1Jdglr4DkbTUU8iuE0DHX2E05rrGji91BxZEr5RMcTmaD88XESJrPeWH8aJXWHCLBtojiwDBlDWZ1X0kn7V3VicAQgJ9N2s82zS_XGL6RHo1Mf9qIAgbNEWNBFLLvfSk1PXajg05spIyG1s2cPigHr6nDG0BN2gGNy7SR8hJMoThOHey4hxFiqLWmUM0tHaPbYRscYbRKWUcIIodfGniRC8lLpAhHCDxV75j89vnoR11HeJXsxFH21MhRxVm5ZRtbmjfaJ0xzNqz1WsNZazHWaAMQrdAGHQwC0/hls/index.m3u8
+#EXTINF:-1 tvg-id="AnadoluDernekTV.tr" tvg-name="ANADOLU DERNEK TV (6)" tvg-logo="" group-title="📡 Diğer",ANADOLU DERNEK TV (6)
+http://185.244.37.56:8008/sunshine/KmCXFKXyYXPhG_WUnBBSxBjfEP7GQLBWIg1Nr8Y0oar8eDwypkO-t8dexybnk9vm1XTbcUvv9C7FpmayarvrdzNMFkcmhefGssES-J2k8YqttBgcMXZoYlxtvWmSsXGXqDTgDL6ktwdIw40xWVHjh9Cr2SLekTSJo4BYqAMHwaWPKjPZg_cn2P9Jd1mQK0rQjKjHHh8wTJZQm06wemvn4ytD5HkyN2rS7N8FXDe242MFASvaf-r1Of33JGqfkvEDm18tr5NEyIGg5M3rn8w2wkRJWeMqBxA_BlD8GvzN40ER5UD_Zzoz8qIcZCUe9MQ6/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnadoluTv.tr" tvg-name="ANADOLU TV (6)" tvg-logo="" group-title="📡 Diğer",ANADOLU TV (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NkMQcmshv5PBk_Xhgo1G8FG-bexQFWIsfqqr2msJD6owbnTwi_I9QKA8OMsh9B8P-geuyBMjGu0a4p0x74VCTEMuNpXXqm3Tk5kGmCasOo-IIlsFs2Q5v2n2IlwL1U-4WM_jP7bCgOf_i2rpUyFlDMjoWqqMHDNLLQZz0KzJiP0Ma3PN6HJYI7X2LROySbxYib6sH9GoFN56oIE4BjkPGV4elRyN66yJHhA1VhJEeNjmpmtqn0vyGKD6i74zikosXIhY3Q_6AAvN9u8trvCRLvamF3vW5EwyrjNwZ3ekVtHOenaBCi1wphluCsAcHiWY/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/ccsjD67OUXn7XrN_GGehw8mQMAFoonJMKRfk7DSBCWIenbi5V0C2EXi8KMc5rrWfQwD5bmChlXPXZ1SVI_sMXGbjhFlJrV-2tdpMRVCxLCpDblWboQkN4uoLk0O_Pnx0o7xEGhgQWqgzcmG7Hvs16otKhgU4K3gRCKJb6XAi8UN4oVrYn7_48TGy6fN66BT6D2Pm9pIbK8mFjcocMW3IDvbB-1-4S1Z5K2_H8g68aUj5cjM3MyevW78XAPdYTYP9gUaGi-GtdaPdGX78aOHjiFZVU1uviNhKXv-LgB61lLuLMv_6q9B7AJ8fnkwyhwcR/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnakkaleBoazTv.tr" tvg-name="ANAKKALE BOĞAZ TV (1)" tvg-logo="" group-title="📡 Diğer",ANAKKALE BOĞAZ TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5beBXXZ4NWl2my0ztIAP3wYUjEa1zKECNjcvigjmcsdXpp5eZ-wnoDC42DeVShqeBGtrMXWtSXlcVHMIx9_M7MCjX7LbjiDUWjMD2y2t7eUflvdBMGfU0YqzqWA3b7or0YhFuSVZKejYX7CW0TVNQPlmoo89BbPHdAg0uxrt5pSsVIUpMkLYpm214MGGHc_ZW4xWbXrz2Y5LX3LWa2hIosOrOvUZuBs-GNh5S8J1OLZo42y_jIAHNM1D5yIndXHPn-QSR4P5jP6mwf1S7wT3Bwo5PkK79V-NCV7U4CX6MqH_p3t12T6PdmU5F-5Uhm_R/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sq6WHJMv7LqXca8zVbgu6NBGxsifyh_yrTNUtScfd4XKg8_wwHxLdL_J5ZD8Up7xDqP-uUGQM9XdZBiLN9zgLA6-MZSwPuf_4EZ6V3HNQMm1qKC3F3z0Wie22Jk8l6mJ_RHjruk7GFQ5xv2oF9PJ6tAw9Y70HpqA8FArIy6zlqWTZn0oeauFyFJQJgojs1etPH8nO6TKLisT6s_4qs9U-2DSsSov51QytPoGKKCzLVaXdt7xWUGF6X2dAXUK1gtisUUrSf1TH8D1-ajrE0QGynjOUm1DjApWd9jfRaYpVCD7gfgTQBioOuN6QL38uKrM/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnakkaleTonTv.tr" tvg-name="ANAKKALE TON TV (1)" tvg-logo="" group-title="📡 Diğer",ANAKKALE TON TV (1)
-http://109.205.187.150:8008/sunshine/GHltXfMgw5wNSJbQdsjIkJ7_LeTRkUfCTvNJPYuUcTB1tSSTvvohBxOAaEFBjX4cVBjRwmlo3hLaNAAfCxc7b-tE0oIn_jRP8oEHN4BJbjddNuHTOfn4OcFpJULrRPsMclmpjoccxPvJkvCpRweUh2Ccopsoitb1-MH8VfZyeqPU7ZzgvI8LP0ydQuh_BSwSZCEpRXtIQFgLCZQ-hQ1E8aP8yma6uFZXxYVXyBi6rCZdRWkE5GnP9DSXFGehqM5qzBjW8IaHKOFBBi1lumNVHQktRqNP66hpXb3R-vHpW8v5uAo9Nhb5Zir_Nd3ZYRcg/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ekz-hmnvu9Xi1GNnpxodrhct1SSZMCQ2X4k0E8bekJk2R2UMrcETiZ-yDg_ldmsumYJx8aLoqktazlpYCOEYtkKo7Ibx647EBn0PxXZcCM4LxY4LH9dItQ3wlSXjk1EgZl-uMMw_3KTwjXIEZTSzfLnm0C0wo-zhWV2cvmACOicFLscMKwjqUfqHJXQW_XR4QJS-I6cYmsHpYqaIRN6qd1msGzZQAak0E6wetPwNgtVdtR2LXx530HdEr-86Tc9ycNeRSAdSd_AwLJRgavg-X-74NCRmK9Cob50bvuB90Zyi9PFBURD9hUiiHibQKspw/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animation1.tr" tvg-name="ANIMATION 1 HD (1)" tvg-logo="" group-title="📡 Diğer",ANIMATION 1 HD (1)
-http://109.205.187.150:8008/sunshine/QwN4PUTq4m8k_gAmHgWu9rNBICdfD0TwnU6KeVRiqvC0R4hqWWnuLa7Ol4GPdNaDXEUBEBlomqqnUTFoRWJlTbbo-suxk8LudKyVP7Vq64nuSBxbD2w7bIPN2enE-PazO_2UiTOwZ__TAMebb1aH5_uzGWRfApjuHGntwDnxIhooAYZeUzVgTBikKlsB6_j-zPeKoClk-iUA4ujb_E8Z2M3KBHtLNzK3pox9TCevCvNroI03L6p3izGMnFItjM4smfMWP6IxnfzZCLGCLK9jo-bDng7zxsPdoRLQnKDq5smrg2eTNo32-FXjpyD6h81Y/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/uYGButXQ9uOC9RFK2YashMltbYvV5W2T9VSdwo_qhwaE7CEPvUOMaOPhj7mzkAwMF3XwPZ2qIFS6EvwGpD82px3E4NBOFehApj-eXoHE3RzER6Sg_bfUYaUZhXP5Sa9tDlkkjiTyGfNglppYzpRC6AewFCJNBJffCuzVa5emd5IcK8c6Ho3iUDRA3JU-8jg1lIHVfN6tYwyd65O4NJp0oJK7UDvYvIsJWbt-WgcCxYyGQsc9XIfPWnvQkAhtVuM3uMFcTiVX4TdeAY5xEETT_FjoOrrIxwJydh6_6MO2uqBVIEpZg-1GN_TScDiqxnyF/hls/index.m3u8
 #EXTINF:-1 tvg-id="Animaux.tr" tvg-name="ANIMAUX (1)" tvg-logo="" group-title="📡 Diğer",ANIMAUX (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fbPfP-DB44ZeOGl0INx5mS-RoMrI2e5RnJhbrLIUMkfhWJ7lWAuAridjSKUQVDsngWHH0I_Enq1Xe6h0xzgso8VtcUJ3w8hBkCkIk-am7v-l8dhqiMUz5NEOiVYS5t3ul0vrX9SI4Zmmb2WxtfFLDdOC0y7IkSsrPD2cH4keW5IlpT7kXnO50RdXXcO_7gVgllFLLY6ZwXysiGD4KcgFyQjrRkPxy7xGIQJeJNv1AvW_o7etJN_GCzn9hLOWJIyhZJup-W0mSQxWkbwk6J6xq63tuPbcHBVsJsPkCZZvcDPjTvzzVkgO1JfE5eFTzRw9/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/Xe7b67P5FXgpooVWX2hhx_swxiSzP8J95ccH95BVqOVeiT98r6RhxaiNG867V9c1jbBUv1DAPFP7AKJPZujh3QOLx-yurhtxpSAB58rHziom1VoCdqenxGBHAx0e4dDMr258Mb0RmWL3TNlSlp-WKJ902cG-_5OjUHNgin_-SI418ErIebtqLcsOiZwXN6FSpBVlddbdhYi0rBOvBtZHHmhMrFvHlTNEZamQ9aipP9_XZtG88RvsyN7kkZQfp_rlK0c-acrlaC2jMy59XkmXL-KnWDmp-PtR06khDGo4ONVZL1hmouFbZVQRfbaTQ0lo/hls/index.m3u8
 #EXTINF:-1 tvg-id="AnliurfaKanalUrfa.tr" tvg-name="ANLIURFA KANAL URFA (1)" tvg-logo="" group-title="📡 Diğer",ANLIURFA KANAL URFA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/EpqmeEGAGFFz_K9xkwltZWaJCjOJcUfQ7ms9CoiZL2uqFpx5HTRG649Y6guG3D8iyeX84fte19HuGwzkuj1NmpvK4aY7ygEzcpusxJ7fqQKElNmRGjjoYwx5h3vY4KtD4r0JgAth-oBYxjaEwmjVUEnTyXDHkgPAT_e0BVxLNJjA_L8Z_FUniZyQQGBx40AIAxrRrem3YEyhsz9SKblHNTxn58ydaN3h_SDp566Pe6xcKluo8tUAnPX96XDs_mOcfgGh_2jJYbEM7pjBJys9CUxJC8GpReDWcM4owF7fp6yawbK6Fz2lPdEiOXmKFvxn/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Sqlc5ZAKyVnAKAdHciX2T9TwLjmPxCaa-rdmw0ADmrw7CZF4Pfag-IxcBHCeupsZfebbjooeh3fy62pOrsxOtmCQJV6HVUUkpqt4RPrMBMJJ7ZMMvzApjGyKYhjn57pj30kfU_xh8kRoQcd2r406urV-cPR4LqvyFAO_W8n6UjHelE7xkh1tfMXirTvhU4HGNf2yVU5vatBCeei8NpUFQDJ_E_4ydXSxk1luzGc9zodwarLFNsmsM1uOfB74nyd-4HDsxYoCmfv8bchyFXAQ9Qypg4rIBkWZf3EcG6D7W_oEgUFeu_AyoohKA0Jk3RnP/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="APARA HD (1)" tvg-logo="" group-title="📡 Diğer",APARA HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7eHoZmFzZrtOsrYFoHh-btNPPJ03W2vgyT4cRsW20LAq14-TiPwqhZi31-4QfLHWrDAOxz64pu1IxXtK2n2Nxk4dxRoMXt1gFxOC5UxLkRxMYfOjZ5xFaljbF3gGTRFFV0cefpyj-h-zlqc6JcHONFVV1TrsfQ2hD49KLxakMRfiT4OYXWEAdMaJ79O8Sjbas2NAfzL_SaOaEcTHkHUNYD0DWsKWk94a22web_lcOO6pt7styMzBPlsZi7kX5FXtuweOWNDQkX3nhrPebVYAhfP3xp9QCLXZGlhobN7kranwpXZ0G3Sn_br21EEah0Fd/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_EBjmiIDEHMzYz2nQh8c5No3cNtoNCoaxjLQSXDe9qLKdmqDLp8TJCeByMRWAjpDcmgSDuCd7uYkFniy2WTPhC7fo7BxNCeE5TUGEdLj4ra_mIKgVNWKtXPefTnsehKSjjKrSh73Q0u441QgksPIa7QD5a0w85X77UCutDbPQyzSmyUcQaR2kYCCrWxgo6mQ5wdojtosOpLSjceAFhuYpfGr8jrz9xW2XHn8_IiIUuazJgm4skG0c38pYzpg7Ww53Qj7C0rCEcL_hEYGgxr8dqoma0gnrOoc69NBcJURzgakE972UKAIyJIbhnotbLm2/hls/index.m3u8
 #EXTINF:-1 tvg-id="ArasTV.tr" tvg-name="ARAS TV (6)" tvg-logo="" group-title="📡 Diğer",ARAS TV (6)
-http://109.205.187.150:8008/sunshine/Xq62GG1Xlpip3gyfAgIfD-f7l6tMXgI5Tc3_SRv0pb9OGt1awdR7BL3rQatKYhw_m6W12FnGM-U7cy5Xb-pvSRebyDxTx7No9OlAp3zGVkH9aPFvard1eIi9jILsxRB3jouNjG4U0SlhTaGnIudKsWk_3wLKRsUD2uFAfWZq3yKBuHBCwko8seIyb_cvxC8Cxy7tBjnZC483tNdH_XUtf8EUtXdq5XOZ8zmiRt1TiP1xOqagGEQoCJ222h41VQ1V9QSjvaro3Xj23fDKgpT7qDKC71-o-MB-I6pFbaADLsvEtxwkSy38p1H6wpEC5PY9/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/mWu6WNjy8wcfX3W2siP3CktXJ0xUtKci371YgUPUr_MphbgQYHcdjVUU-hovdJ2Hq5t7unVu135hA9mDeixBuDms7rixXBAMLWIeh984bOX5narIFsUiY5gS9hf-Mst0LHC3J63sB1Y-LSN8JXjCfpYmmwggRlNDQUWigPPKYJ7viQVyoyjBgAc7eWnoeWSKOnakBCl_rrLii4Vx_Idku1zoBMGGbn_BbZl0Kek_YLDyERVJKgjrqbXTxfnl2tbJXqbWAD8eyyofD874u9xttQWxlcSVtco90QPdvbVz23hIe3wLhJnxyhCNqIxg0nXb/hls/index.m3u8
 #EXTINF:-1 tvg-id="ArenaBoxAction.tr" tvg-name="ARENA BOX ACTION (6)" tvg-logo="" group-title="📡 Diğer",ARENA BOX ACTION (6)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LYUX3a8KIxGK3Wz9ljGXyM_DmHo_BjLXHrTTfZzYqsLeXs5vtAjL1ejpjOd4x-J1o0-pBjMpqmcAgrT0nAPM5Oa_WHurV3mQ-e6yV-UDzu5mzLJZe_P5cxupQ5iq8SfKnG8fvEB0O34Q89tzCxACNvwt8-FhPk6eLySza8FOrbAWlhi_KbgvkVGJVeA7Yu5VAFs2NKu__jtjEq3DBGpbESE5CNY0kHuLQEpMDJhQPYWYSryS-3yjSSwrgtKrmTP2lGWVNtYnIZPyJeLUKt3rqPMwu9Lu9dJ1AMlKioqHP5Uf2nF7br18iUKyP-ls2ugo/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/czV51zgvRH_ch1ZfvRp9sRDytEscuCnb5KWOnUqQ_eFOmsbFRMB7NXWgj05IKj_lPwc9uGqVrR01MIdBhtAREMeN5lfhsWaFPIi-l98nPDPNOBjB5jnU5srZa--D40rp-clSeVnQb4-8ym6eLQJ0eqTWH04XGwPcTHhEPWhgv3j9idq0dOJUOUDtDzI3vTpkraLiYGxhzFhKJDovCZPnc3KPtLCU1EWHPzB4znhNBivmAJ7r93cCEelf9X_seEIAfV6DBnODJWYxEHw0wSfxYnWaGQc2nXG8NMqS5FSaERb4ROlbZW5EJVVkFG-E9kZF/hls/index.m3u8
+#EXTINF:-1 tvg-id="Arkadag.tr" tvg-name="ARKADAG (6)" tvg-logo="" group-title="📡 Diğer",ARKADAG (6)
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ECl9a_NmTgy5bSzCKif6JAgU8QnWtdClbgY21i024-g6ETdHx53kXFIZhn4q-8TLfnXJ960dGxZwo4aLj3cVdLPSk9xmwbXgevMMOOWR32zKhZ2qin7wmY08EMe2kvM-N38e4Q8JRrnPG9xSEVe-bWBc7Y5l1wjF31jQpiowUkBfJAnsVRsLCdCYC7RovDXo-8fLZ7AwhzG9PtV538-Nub7ebBDtY3x25K_9hykK0a737D0aCRUZpNxWBI8X3_d2SXSfpg1Va6z9PmD3E-I4ZyxHa4iGs_q_CWNEy3g6zECwgUkEsYX5sa-ZslWCTV_V/hls/index.m3u8
 #EXTINF:-1 tvg-id="ArtiTv.tr" tvg-name="ARTI TV (7)" tvg-logo="" group-title="📡 Diğer",ARTI TV (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ecIsD1nnPHpnWjbGVIszbyPlwgOw-r9z-iExba-lc9UwV7lGLRAu8-XvR93qHp6H0PRoQIXuutB8AAIKI766VgGzAecLBoRBBSVwcYSA02y17JjcWJg9wlNEI8aH-6XoHZU0tuy9MyXTtuDX0_CT64DpZBC5IXmoilFp1pp_J-Rp9U47pym4acqDhYYT0B47nutBntF0EMbsRonSZF7SlM7OVrHTROznzrdJACrRPRaLb_dUlRegZJk5yjXq1YocFXUGO3UP3JH4wKVSNRzRTLltP9kmzBme08l4MGEa7UTKD5rf-UoGhPdyGAv8iFbu/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bw9ZUZYbzJKBCbUId9Prkx3IJC-on450pk-SCyQXuZoeS3J_-hR_awojJd8bfIJqPnyNZlu-oE1HB0PF5PGYMUDytDDJObrcM4vgsnPZ5ajhzs0ZTtm-UdgNAi1lIlhYyaQovm_r2SxUBkrVES9IaJQV_fX3YOCKmabwRMfU9Fn65hmNmjl2vhNkbMQ6Fnc5y_tg7PRxocUKMrnzaxrJ3pSjSi3zB5_a6FFbRRF4tXKBwhMnsVJeFzfJWnFdSzBnSnbJZUANpDM6KZhz4iu3JYG3nqkOAFw2oTlAex52JV4j8B_OAP6E-IOZofp4vnJ0/hls/index.m3u8
 #EXTINF:-1 tvg-id="AshabiKehf.tr" tvg-name="ASHABI KEHF (1)" tvg-logo="" group-title="📡 Diğer",ASHABI KEHF (1)
-http://109.205.187.150:8008/sunshine/j5GsF2td0KhGt3TYdZ9F89_evPgsFHvVf9ZdygR21ZsMRyc8g2ob9vao3wyYUzLVFKiZJ3J_QTc0rIjO710YFz5Q8Inrob8hkUHVAT2dvhSukubTnO2XAh0xahhMjXOBwcCVOIiiqw-KTJHSs5QGHmhiIuySdDOr4UPVgMv8AGVnXrsmjNnJy_CPx4dFIvZSDkn1V9ViXpe5UkLJMGsMnSzyvl-LIUmwVfAEqpxINT88QqUHBsyD9Xh3FGZWSMAcbJ7YNCk-YzzLEvtMZW30EC1SuVMPwybAUmQcrX7kedtC6bqFxKg1KZQStJXM95cN/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/atuUWZNJtQ_yLT9Pc_ar3zY2-Uu8pCViHyB3FR8Z8gPMuoz6ANrzHJjMWiokYLO5w6t8F7Du5mRlrmVnoue3lCmV_OF5ezUAarqDGHQur3KrCxuYgeoMfhbuVANfWTh9Q5Rx7w9j95C-wPxJvNcmNHy0R_626Aldw0SQ3uLsQWr-2xR4w7WV6i2Z4DsE3lzVOFRr9H6OKp6tAXKTdYn5L0BZwryC0EhGmFg1DSFwtioL9tlTHsN6IWCXbA4KeiP9W_Egnl6fP_zsv8mRwjxUdcSKxK6PYhlyTdImnnFesM1HRs70FRhFbv056xobZxd0/hls/index.m3u8
 #EXTINF:-1 tvg-id="Automoto.tr" tvg-name="AUTOMOTO (FR) (7)" tvg-logo="" group-title="📡 Diğer",AUTOMOTO (FR) (7)
-http://109.205.187.150:8008/sunshine/fOieQB5EaL5bGjTRukkEvlyMYlu8idGqDUyBg-Rl11JKBa2Drt1vcmxu45GqTaA7uJKE_U_xklVzKn15Plx4HtX88qOaRZZmlj5-ZtMxtgX_jKZr_m0-Ni7ve2iW675064jevtxrBh55WADfojb9AIQnIN56UdlL3wDX1CIscrMkYd0ism5eCmB54OQWO1-BznEf9mkChMCxKPudPu6-WeWDp87FqOJ2eCcwLGSAV8Z4ntpY12GiYYBAJEF1P1TO463BBdkW8iYWpC0PWSHp6AIQeiOYTHGw6bz18FxtxGLI_bX5mBPokuUofBeHCpaL/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/XtkAjadAKcxfhtsL8IXkZd9byQ7e78tlAjdD_DmIN5SZ5iXyA5oIiiBkOSTeK_WXyOYqjiog2dLn-ga7zpm6zAyyvlUifH2BBlMmkyIpkapF1Z5FXenM1QjG832g4O_2JdhUPOvGVfGFH7CTvSTH3JtnzpbmC84bwiVV-RDazS3Ed1G5brHV6l7yfVAGUTEAftnXXyhZczz_B5arXLiq5QbnDKSK48V_Imps9_KMV6AaNcqgbDBVPDvT9alcaXwjwokhSaNArsDNTFG_yUEBmp6aUlmSYbnfIHuD9oe7EWknc2eRGrgJBDnsIGkQ3Hhr/hls/index.m3u8
 #EXTINF:-1 tvg-id="AvTv.tr" tvg-name="AV TV (1)" tvg-logo="" group-title="📡 Diğer",AV TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xTtwWoySANDtjvEAF-FMv8aTCDVfilkgijdzyRVwV095pVWuhyjoheuupRU6mRERXq-SL1ZnF95Pjdeeozq73EUmVUqcBWgc6YGVHPsXD7aJjXoaS2nynjKm1nEgZAnnjo7HojbB_thjL1YxH6t0c2tN9zzfBJou2TQKgn6lz9BIUF0KpOcs_h-cS4ON8T3E2Nu-rfBdXuTED9xwJjiTl8YLZ4Qhq4wi4gj4iSgSzC9fvVI4UmJpMeVfb_paLMI7pwsypR3U7RIlP2XJIEKVNZr15PedDV3duPItinfJw24KCEiVZvgJAVkXdux8rTdH/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wqOtRsIppAa-4SNP_pf_tWzMCXZDIvhlMqByksgVSp9qgtjv_2mrU1GuNOUEXl8comopvnEU-Z6fXlF1AwstWQy10njFa127y2gOWqVXYeBIeqaa8tdoV6YyZOOvH3LZ86kwW-0HvgqYItIb1hAEmpeXwH7Pa8GIHGJfLWFo8HGD_qTB8dMApJ2mQ7XcDXjnhEofzjC2WZ7uHRoPXn-gOdOd_ZlBB0Di4dPAsZj5q6_lCT6ilBUEg7osnhJ1XZbAoYSBgJ9NkQmUv9lWGO4oX_v7jQoRhgQmYnMXBycRYovOkta5oOxbA8_C-6DF76h3/hls/index.m3u8
 #EXTINF:-1 tvg-id="BarbieAnimation2.tr" tvg-name="BARBIE ANIMATION 2 HD (1)" tvg-logo="" group-title="📡 Diğer",BARBIE ANIMATION 2 HD (1)
-http://109.205.187.150:8008/sunshine/HmYUqngT-EFL-ecpOox4wfCJRZ_ArwHOG3UDdM0Jvt6lNclQmymtfm3uwydGGCNBkpHAWZN3ZS1x6IBzRLC7wh3fFI3EDlBpi6uQZFPR_i183rSu4L1H6wjVP0HgkXdI-Jcpx-cZeM0NlM4gDIs8xVhoDVCqUieVSB_gKC5hSMBqpijr19AZiJCAnVPpJr7HLVuGwojN9OwiyQtSC5u1cFovFHapn0kyYQKZ7jCYCXLZAn-sBrvPWWoxwYpKlXbR4PxnsurQu0cmOjDT2OYNPUgj5TcqwK1TLA-ZsHbEVES0Hdac480XM7mEy5MCfyBC/hls/index.m3u8
-#EXTINF:-1 tvg-id="cbeebies.tr" tvg-name="BBC CBEEBIES TV (7)" tvg-logo="" group-title="📡 Diğer",BBC CBEEBIES TV (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1z3JAIyQ04O729DhTIso41CBF4CyvQ1m0QwnXmic_1Qu374kyq6o2Ag-ilpJC3BUgx0-fBGFCKy3MakLqzXNpLv1fxXE8rXG5Q5CqwPmAd3jKgZ3UBOtRoZoyn_JsduhyYgHqJ10YJovGqZSBVBr4IeX5sA9NZfJye4c4YY1ac9Cn5svXmOlg2WAXmgcppPvfTmiZu90IYBgU4VE7XwP_YC3VHjhgfVPE1F6gPvT9QBSLn6TnMCwz0jg1US05aFFqT3OksDu9WuSDB1oAxrYMXklVRk6r9OwD2AsNpWhRA34pH9Jx_74T7dZ9M0Berjn/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/hsZMYucCTeUBLRvoxJCIcNICXH7NPFZ349OfJbk9eY__BrL_sFrTi9tAbulCb1wTb3h9pQIb508eP2LLgWYSG0TYtYKaFoSd8rry47OVFkBpQ6K6tMASzmqK1iBZhpMT_AHRRP42v16ioq6f3GcwEImpFTOUl94uzLztAcmkpyqYXw7o4FU5clwXs8hpBTos6VPZ6CY-53L92ktRV0GtxQ9NmdeGECT11J9V1i53_wP1pufMk3XKtv-cFi_ljLsdQGRYc9OQsF2t0HvmJUlOFFZNjY-khFTTpDRx-G8aH4XhVBN6323bcFSZu00ysv7f/hls/index.m3u8
+#EXTINF:-1 tvg-id="BarisManco.tr" tvg-name="BARIS MANCO (1)" tvg-logo="" group-title="📡 Diğer",BARIS MANCO (1)
+http://109.205.187.150:8008/sunshine/svz5Qm-bput2qL9X67V496DPmSYzaDbiuYRpywmRzaipRUEDFzQFfprGx9Sls7xZNW1kqbb8ZB4mOXbF-zHx_t3QXA3kwmYIYM0Ju5pG5kpr-PEM-XmaPXCaKSNpwU4mTLbOanZVC5hXCChCbpmVIpQn78eP2wzJEp1XWglSvuxRUlLmz6D_OhSKNWBmZfJZWp6j5vUOz-24vykOe4En9VkE5O7PKp30xb7hizHmTSrxymaUNftLKmiR6KepvV7EBJ-JSuQmnI1bzowMmCtAWNbAL5dCEFN-cuK9kPfNPoN5nt0kU4eJSk2YlkyK7K_b/hls/index.m3u8
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 1 FEED (720P) (1)" tvg-logo="" group-title="📡 Diğer",BEIN 1 FEED (720P) (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-BTSWAeB8kU7wgynpVQBDYTZf7ic9lF8w5AUDhR6XekqSo7YsM2c7vo3BqnrI4SGQMW4it8P4JtcmMcb0nveNyc8nnnHtpWFdFXcRIxOOf31XmV3ZaJJyw8FjUpW9P2lR7ApubAyC2Rvb7OLX4Vz4eHlrugQrpzUuza-Hq2FUQ7aFcjwEHjzOCvqSSm4jGBNXPDE4K7O8SMhQeeJE7eUEpYMKEIzGoL44SjN4QLX_mk177kcw3CECZsl2eUQjyjTewj3VyAGG2CB_C3RC8JLKPksWVNLA_4N8Y52RV6fgpXmVRBnSv09VbwrMAKhsUwM/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Z4mi14V0hvyWZBl27d7zQ7Kv1gMosFRjNcEG6-3naOo4SPS0yKZ_faFAhtCtODFcCNt8ssYrc0VJbN4dowDZbY_26MLyHwDpT6tPzP2Z1HEyo9NPCvvxr1Mjsl_7uwShf0CSVfzDzlHKXLUkEgtfIYVAihbvs6SgkGWX4HAohsoyNNk-gFICXf7qhnVmiEnbOXglxioz_myxAxcRL-o8xR3tm7WN2yu98OGTZ6S2XUoZzcpgSxGtNfWhZQPEQ2RPxgBE9hcasSz57gSkFSsfuqXpl2_Y0M0TngAtbz5DiD0O5DnAk-e-4V-ZYP_PJAKx/hls/index.m3u8
 #EXTINF:-1 tvg-id="Bein1.tr" tvg-name="BEIN 1 SD (360P) (1)" tvg-logo="" group-title="📡 Diğer",BEIN 1 SD (360P) (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0djf3d3o3tTWSjIwbgjv6cDXpvFXNmyIy0afGevdOD42fbehe85Hym-3SY5ioNG2JPcS0OE01L2fByJHY1zPx5aBBP-EUIuG-vyihcummKKoyzcx2w1OfOxm8fzlTMjzqTaotaTymheqSYOV2TGKhgcWVcza_Dt3ILcGfcO3GUHvrqLXvW4iKMt0jZN3ZzkNF21TLLVRPQSbGGtkJSSCW8mhRGYBsyiFjgk-TdQEGlF6KjWO_fiWLsjDGPR5X4L7ZcufaQFGKkxpnpZ4jeBZYmEQsal-7Kg1_w-NByb_dsqFJep2Azem19QRY4-OQ1B7/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xCSxmPexD4Bs_Bx7EYLSw2Tskz_gHqyG6tQrtj2L_ZyUZbkSNppH-iJhPeVvf_85WQFJ3Hky4erKi701XZwYlBuS5X2P9cuSn1uHUNfyo4DSdJkej1leibn86Q8urlGgLfhCfPpuBDqOwqiDw7SmlZjStrjhRwsT-Yv5Z2otDdsR5aZQMoiIAgDx7ZvIjEXH3oWdp9UFbCmqCx_-E5_-Z0BCdoc8f19_VcX1_d1hV85w-caRnxZMJgdan9SC3HGVCDQn2yG-UXAMbcOOOuXwYcfCIhIjuk_Eo1toc1fajyUkgYai8pg7v3otPTBx64q2/hls/index.m3u8
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 1 SD (480P) (1)" tvg-logo="" group-title="📡 Diğer",BEIN 1 SD (480P) (1)
-http://109.205.187.150:8008/sunshine/uh95O40XTsBd7tZrL-OUMN_ZNW6lqD8wJBp1SxZhhz7XtTjSfph8Uqc-Dd9GSN6-fqZ0BKERNHzril0-fAWPt0XXcj02pEQ4P9ZIxDu8lfstW00u8bFSFvVX7Qz7TqDU0BY5HG0cx6yeBke_CCfAxArGG5EGC8WyFWkOJDB09PbNWTvHZ88MJTnH3PS5Pi4hU97UctAUfmUlpnoCJm-nPqZ5k1j9sjxQ7Fq-7FlmmmJlAIfLhKPJGcsoiDbg90fxK7HnHQKdmnVDPunj-DiAATnwn-bQgDS_O6N6RFCLCMbWJLlKo-uojVeyCXTTgBaC/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/To3ShVQHTXILe53L8uL20NKNrAUr4YCF4JVW1sF6Mi_ckRFmCdTLNDWyxgFTut2sv5GKLxmVoftveU19PGSSBWFztrJNkSoXcEUA2h1Ei_KMmn6Q30Sk9SSKpwX7PNGqu0sInCdK7KglTJp3v7jdr2J5eXsIYNdQC_yPOH2GV0VEudw5u2YWNj0kGT2RANHGH8Nv3k6fc7i5j1Xqqw3oJovBCP9UuSYAAnjxp84nmSgFDYU14TSAxsIwaKU0LSJ253p2ic55wgJYaRxwGuTaPJU-WUlKdQxDoR0SqaqJAIvaKgmauInJpiPns1N3JODz/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice1.tr" tvg-name="BEIN BOX OFFICE 1 (7)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 1 (7)
-http://109.205.187.150:8008/sunshine/BtY2C1DhMVoAZt4MdvnBQbGpBo2dEkcKM682tjmH0I17cxU1K9qIqYWC-InBm8Pe8J87XPuW8zLkBw1xmF8b998IfKhjqoEYFEVkT8KYoHMq1IqAEVdR8KCp6Xefqf_0YySxE_0cMKiqeIt_HsRGpkQ5t7uSHsFMieulDiyr9flhJHcDe0FZRvagWEM80d4DI4vBtWqT7M403BpfLqxLuhPBNpffgPPHfm4PjegqyCoY2lu6AzUQ4oLraoQ1L8Oiv7Apk0v2v9Q0MyzCxPfPN7BACppXeJJfT-q4phRife2ptosi_kO7GbXFW9uTys2F/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/pq_ukEaA8ksWFzGq8Aiy2PNRBMdc082WIy842qSoWoNpen8gTDwaIj_Tr-7RjD1C81EAmAUnSRcM71Nw7rzg8ZeVCdYjD9K8p9zTyupXhTXqybkKNNPaMELxcxfwkyC9Jfx0Jh5iDEQ-j8eyfmS4WBBPD8--vBfKz5-ptJpNl43foHoVFi0WwRDopa9Cap6kbmmEq5wPRyLVUxyJIdr9noLLy64EB8JEzuIgcEjQDJGXLQ6mokJYfG1gcPeLRcutejL7SBmjKMRBUNwxZeND06VNM6kZyrwjkl7BdBsTSPu89naTNrSGdh2q6OeV_o4F/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice2.tr" tvg-name="BEIN BOX OFFICE 2 (7)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 2 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ZylPwSa3gQNifoVYfbUAK8OclWmWqPlpKAi28dRSmch-Pe_bXxJFJctegpnj042DRzE3I2LyM4-yI5uxyXWdV1K05jJKjv9lgLZ8OVKAGSRjnBbpbDufwrG2g_k7pP9Lu00OYNMfkkcyaJOa6l1dzCq8PKHmJcBLT3Dy7ibDHnrYn7oIXEwqHHPYi4XCqWGqCG-__tjUzV5N1YMWTwmj9jB2K4yoXuLS4ZOLw1g1Mremm1VVu-kxoN0iL8IjVdeT8G1W7kxIR6NioSScqGZ486gvi_bfM6DmxSCLQ_6A2ePywCkvi929Dl82wat8DJtR/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/B_h-4ks6fkNFH-Kg6AgusKH88w07XVS_BT_wOfCw7wT7DbCL1KFsrGkzuj3Nig-IG1pQ0JzuiJOkr4fqaXV4lhXkHv-rw0_52Pid-8k50Zs5pjSX9g8l6eSr-sZ1OIHUNUZMPsrDNSIMu7oUSewDd3RpCqOrVWWhrl5o0WvYi-_d5uy1hVTWAJH98KWYkxK7oQcqSWgTucdveF0BoBdCvM1ogUvG0Ht0WKU_WuWgNyFexc7zkaLA5QSU9g5tY7vkkRV8lq4unPh234LQf4AlZK3S07nfpQ5LZIdudKzzyh8hyTpconNHUF8WwL1Vpykt/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINBoxOffice3.tr" tvg-name="BEIN BOX OFFICE 3 (6)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 3 (6)
+http://185.244.37.56:8008/sunshine/ymzNSZO7hI8En-Uz3x9OYyNIJ_eiACDl_Lhhmr9tWOoLicCZwVgXii_5Dzgs3_b0LHozNPTDartredAzwgJitO-vt2AtvfZUpsN3zeVyyZ7bP2ojMiobJVLBrCX99uJI4WfJ0Tw09BDGvOKuql-WQYzG3qv0jKVvxpDfunQP5QuVik9oHwwDKIrBwFS_Fx5gK6_eDpwsWTJlSC4ilnxaUsxoA3XOBwZt5EsPSx1fbrzjq_lYdGmLVkp7oKnEoG3AGO5wwwDUp8r4oiU8UC0TzjAJzYp0W8BYUf1Q-Y-8xsa5bz3dzx1ekmhwcMsUK-I-/hls/index.m3u8
 #EXTINF:-1 tvg-id="beINBoxOffice3.tr" tvg-name="BEIN BOX OFFICE 3 (7)" tvg-logo="" group-title="📡 Diğer",BEIN BOX OFFICE 3 (7)
-http://109.205.187.150:8008/sunshine/zcyxUp-vTr4GArP81JxHe21HcjnPzT_mlkvHmKkJbnfruVB1M4Zew3YMjWzIJuV4LBof1o2Eas2CTgW335_ggUFFxA3GlDnZRvzpa0flh_DBe4tfqNcjFguWszgyM0_M3JoSFkvR0Bs76z7UAIMAkp97T262lqHPHYfkRZy7dwyToFuc4JQWyIYJqyKoivMV5W6-044oL00W4z7pi2NtAfWLz7dajmdrxM-AwBPhBj-IxT_IZA8qYCpMeKwBVRxqL8Prrn8uDwL_ZjrUPm7Eqon4M1fHGnN7b1nSEY1cjoJyz2dcfxxrVDwONBBfQxJl/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/bsSg4l2h616ZANZWi3tmWV6EcVo9m3zLHx2YUbdzXA9zRiYEFC5n1A8izxNClwiaQUX5OmjBP9N2jsqo8qYP3neL3KIqSilfyHZMYKYguvE9L602w_XGWo9SKvyJ-3E1BTPwYuH-uc2XqCqobyuUy05fR9c0z_kD8S0O9B6XYby5HNzXkxvbtbpE1r1WvpJQ2zVAHhdCYcmIBhQ2jA_FyygrNf3ASFOMB5UQ3vRoO-If7TZAQh_zjZBY4TmlXmCfZ4GBQcJYed4ml2xiDL1Wfcj62dbnwhklljSCR9b8T-Q7At51HcgTzvwXSITsyL9j/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINGurme.tr" tvg-name="BEIN GURME (7)" tvg-logo="" group-title="📡 Diğer",BEIN GURME (7)
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HsEy6s4nUJ6eSm5mQmvY3WPXvo0i4b2dd5BKKhdVRDdi-GO3zyIxAKmHgz03DlD-KlGU0gAMeaqJ3VO5dQlfQkVAJR4w_Yte-4Ixzpp5VGFA-6K0jow_XoewQe7JPcyJCWbbMpbqsK32nLenB8NaEaTjYqIblQcMb88DJGT49KOqWnyMBRVx4tUn6aUIGHSlL_vRf1zGf9pq41Inso-K0aAUZGB5PDEgbofC6Hi0sIcahHMLdZeAYLOD_pHk0NicPuHJTHoVHc4LqD5GqQckYsU1YNEYtTSioA73_6Qnl3S0W52wN4ouH2089Fk4LbuM/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINGurme.tr" tvg-name="BEIN GURME HD (1)" tvg-logo="" group-title="📡 Diğer",BEIN GURME HD (1)
+http://31.43.191.154:8008/sunshine/5IEhLDn8Scar51V4vn2rzdw86M1GAxBWMvUJcB-WUM4RlDleUIuG9X9tu7zvlBvN8Bn-Iya6_fCD8tXJBqQBb5nJ1q1sucl62svMuJUs_qeLw_WoALA1w7UeXJPv0vvkqhSFiUOxIbTAIia9yfWPTujc1HUO-AAp8WkgsNj-YFJw9epjf3M3SW3hW7QVP5nPP7mQpyRAGIib6wixFdsAw8wguXlRIbYzgSVLoHZyC_WdduUvMqk4d1gtc6pJeTn4B-FIuNY3BpeQ54ss9ivtR6C5htqv-s-SSEIDORyWl9rJc9Cs-vxOTS2ZfJxR93cJ/hls/index.m3u8
+#EXTINF:-1 tvg-id="BeinIzTv.tr" tvg-name="BEIN IZ TV (7)" tvg-logo="" group-title="📡 Diğer",BEIN IZ TV (7)
+http://109.205.187.150:8008/sunshine/53Xf17u_ufdHHvT0CYBtyDMIk5Sli_11uU7CBDGjFgCW6Z0jlpLDgY0dwkRkt0HD607HM25O0aEENLZAlMBT3U7wYZtbDYP445YUV65qvtzVeO2xid9l9oGvXafJ-POVnVicbqGwkgCwUyY9bFtHaEK30_gbpmSFEljb6fIMuYhzHA-DKNxRObyXw7Rrw93-QFdUw3viS77exbGzt-0C8BlfECbHR0Tusjoj0Q_VslcHUcLvZv3Weoh4AdGprX3-5-qHoqkUzwp6lS8jQo-va9kAMsj2LteJg0EFkdavPQmcSm_QVF7C6EhOKMxCi6bR/hls/index.m3u8
+#EXTINF:-1 tvg-id="BeinSeries1.tr" tvg-name="BEIN SERIES 1 (6)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES 1 (6)
+http://185.244.37.56:8008/sunshine/SMYIXyFGBESCv4P3tzQtaRVNX3Hz_4j5jYwg2tZq3ZVEQSwcKxFkpgY0KMwjpiquP5LIZeiWQjZhXIgyZ832p7isjZtk3mS-e3Qf_CuqC28B66m2t-K6dT0_-0VlTPVjtxbFZZuT8i_OnQuOdaZexCaIebUonPcNjziYIMmqbs-WsK_Y-M7uI5okKz_610ZNfZsO9PchpcrYoX_RkxZZzdLeY_L_OZSBwSyH_oL6CHFs7cg0hk-TQ97KvYa2-2h_j11B_GxPTKooz5N_CG5iriWNHUTCxo_CbPUU8HFWXFI06jDdoNu9QSjXw5W2kG9k/hls/index.m3u8
+#EXTINF:-1 tvg-id="BeinSeries2.tr" tvg-name="BEIN SERIES 2 (6)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES 2 (6)
+http://31.43.191.154:8008/sunshine/mRC12uKgF1T1xHupbwwH6fQINlPQAKGnMcefto9giyhKjWcTIH3WlmHwA7xJPkyp6VMWcQascamTFnN_F8v5OCmx97EbnR4pxeHXk_OWkUgmvDr7jA2MfzOr2jc-6wRKAlsOroP3frWmz_OPcsfb2Ymy_X-empScG-JtMI6iKc4IR54H8rvuppL7vVN1bkNaXfvDzqB5TyxUgMxqneL1KzR2-zq8qg_G_Ag_AAJD3n0B_r9ApvmdZLxDPl2v41Z3x9jDHhRURM3D5BKLOUxF9YmNX8P2Ny-HrWGmRJC1Z0ggwkO7_3xc3ASSCJbaYkYz/hls/index.m3u8
+#EXTINF:-1 tvg-id="BeinSeries3.tr" tvg-name="BEIN SERIES 3 (6)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES 3 (6)
+http://185.244.37.56:8008/sunshine/e7_LXbpZd8GZNynlBcVKNwgE-nV3ZZDC2zZ3DV_Wf9pjP1FD8OkvgQudBINlAmVRKvwBItTJIKxNyp7_OH-MVqOLiI1V84oqut177j1SUWu9eVtjeT562vd9mTarnEevFyyFLxOTnVEI-uLNpbhUH20yHQCJgFlV6CpRvmo18dHoiyTdNjtNqf8bAAW7WQPIQvUcUdtfJ5OnxwphvBZ0-US51mI9iGd2jtpXhk4Q-A5KaVaOh8lk1vc-9569r1jbaDS1WJTeMuT8l3F_OrOLeplKN9Xg4ZTRlYMFzrlXm6eb4vXRSoaNM5DYEBCvq-w9/hls/index.m3u8
+#EXTINF:-1 tvg-id="BeinSeries4.tr" tvg-name="BEIN SERIES 4 (6)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES 4 (6)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QlDRuz_G0TC_NXwEwQNePNrWITBEkmLbvI8kBoigOCRfBMFDo2SfUj8QNO72Qzr8ZqOW2sh96GR7hJ_mbzo-hyFn7PQCNfUi8ZfmM5d8jy1tup4Fy8bNDgszXFLcjUEHeuOHfzxZcmuqer0qlsE7-xe3yrtjLBdOM58eI77fd9ckh1tFT85Aza7wQqUPxcid6lPwQl9xuc8QpD3YDgJQyhikeAYWueWPUD0eWmUwJbUSf822ghBWgi4jGJnV20RsOzy8y2grN-ROLA-InWvKNxZGg8QrdO4sonLRakGRWzczmiTFj_NjxWabIO14nnNw/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINSeriesComedy.tr" tvg-name="BEIN SERIES COMEDY (7)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES COMEDY (7)
+http://109.205.187.150:8008/sunshine/Ui1GjqJBDd3PzQiOC7ohPCcBanSenN8H9Nd4dm6mEegCw6v3yXcgSGcRSDdMVKhJsJCF8yOoyJpKZDzgH52GZV4BH24_iC9dlt2vdspsODWQtXnOKbuwwgioe-O1gBJkcuQuIM4DRJtMhhRvY3dzMrnZ_JBcajovr1_iSetuQuaAG_nXQAp-ZlpUDXyNtnZs8wXTUbzYjn1kufPqs3VVM4mXW1odLq3hCSLC0xOvyi0aXJn_CYj1mx50qVBOQiK8M79WEYlxRmhGyYye5yb585VVqNKGeQJE1IKFMIuM9CBmljPFPHkRZ6JfQY10ORLg/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINSeriesDrama.tr" tvg-name="BEIN SERIES DRAMA (7)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES DRAMA (7)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UurbqMf5QJVV7v1Tysy2yh6SPGS2CEgsgBA785EPHL2E-4PCrP8fLCp_-NGM3lQfboP4L6e_5rZ3A4CWAef5HBKxINCZQw5qc7h64LNW1Xy59o9O-vmIJu7lX_a4lCTPTEj_3FmsXbFNogf6DmO94Je_aZXDU0ipmaOqEDPRqMDkYrPw1_VxsTOwuq9Bm9WNcUZ8vnV0ooKR8bAqrhLhw-NixQ2vDvIs-c4UTqAnLgwIDeNhFDV3yOXKdKVU_DiPM14DpJLUcWUjfiqtW0_Q7QZLN4XParuBZVlibcrgUvyWvq-uJUo6iN9f6VwhUGsv/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINSeriesSciFi.tr" tvg-name="BEIN SERIES SCI-FI (7)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES SCI-FI (7)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gFtEJtodxa2aVcbrEnuvgKUyQcFcVZG_NwEHsfjZFBUD0SPT-mrVWP7RQQ4UZzdpVGUaWs_ouYk5n8fswop0rPcoomLOOeqe5w1FmKXtTt56VLnM1iEYrOMukRjTrKH0tQMHWSgR2Xhdht8Rzuey4ZvKl5npZYjdZbJr16j8PXhOPv-W5L3CFz-zjjPEUdI1a6GuqnBW2rynznjSf_yNwwivof_i5cisX2MHcIg3fnX1moD9euFOTazOitCNvgHU1PwIDS6IMrQAZnW1tEe49fTG1YGfgxBjReLKU19zE0oSiQwYEANhYFdONp11Ivsu/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINSeriesVice.tr" tvg-name="BEIN SERIES VICE (7)" tvg-logo="" group-title="📡 Diğer",BEIN SERIES VICE (7)
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vceApffklYUG6iu0-OI_iWQxfBxZKQIB2a4kfgSveAgdLO9QOzlMHCTPqxIW1GPY7b9_JdIxvnZRaQvLPUwrk4yc6zKTqqeKqRhj9bEnZhteyZAous2hIlL6I02EHPQ2NHhNQu5c_C_jhr7zcCOH4ORdGXvyTgosoroZDpFAvfbwER2GSFvynwpM_0-wgZs8EJBXb9Wl5oGQoQNhcD7YCeWEpM8LvDO88BIu3yZrorF0bf2YJm8TFKcXwl_HFS427bw72FDpqb_r7NQC8L89_hD8Ulk2xefS0cDOn-X7Ke4IVErkn-VejAP--BfExdrR/hls/index.m3u8
 #EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Diğer",24 TV
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8#all
 #EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Diğer",A Para
@@ -1308,8 +1254,8 @@ https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8#all
 #EXTINF:-1 tvg-id="ARABESK TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',ARABESK TV" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',ARABESK TV
 https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8#all
-#EXTINF:-1 tvg-id="ARAS TV" tvg-name="ARAS TV" tvg-logo="" group-title="📡 Diğer",ARAS TV
-https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8#all
+#EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Diğer",Aras TV
+http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8#all
 #EXTINF:-1 tvg-id="ARMA TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',ARMA TV" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',ARMA TV
 https://tvsms.club/tvz.php?kanal=arma&file=.m3u8#all
 #EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Diğer",AS TV
@@ -1407,7 +1353,7 @@ https://i41.ozelip.com:3269/hybrid/play.m3u8#all
 #EXTINF:-1 tvg-id="İZMİR TIME 35 TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3E%C4%B0T3%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',İZMİR TIME 35 TV" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3E%C4%B0T3%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',İZMİR TIME 35 TV
 https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Kanal 7" tvg-name="Kanal 7" tvg-logo="" group-title="📡 Diğer",Kanal 7
-https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8#all
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8#all
 #EXTINF:-1 tvg-id="Kanal 7 Avrupa" tvg-name="Kanal 7 Avrupa" tvg-logo="" group-title="📡 Diğer",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Kanal Ada" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EKA%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',Kanal Ada" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EKA%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',Kanal Ada
@@ -1482,6 +1428,8 @@ https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8#all
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8#all
 #EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Diğer",PowerTurk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8#all
+#EXTINF:-1 tvg-id="Rehber TV" tvg-name="Rehber TV" tvg-logo="" group-title="📡 Diğer",Rehber TV
+https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8#all
 #EXTINF:-1 tvg-id="Rize Türk TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ERTT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',Rize Türk TV" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ERTT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',Rize Türk TV
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8#all
 #EXTINF:-1 tvg-id="RTG int." tvg-name="RTG int." tvg-logo="" group-title="📡 Diğer",RTG int.
@@ -1513,7 +1461,7 @@ http://62.60.207.173:8080/hls/thaqalayn/index.m3u8#all
 #EXTINF:-1 tvg-id="Tivi 6" tvg-name="Tivi 6" tvg-logo="" group-title="📡 Diğer",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8#all
 #EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Diğer",TJK TV
-https://tjktv-live.tjk.org/tjktv_1080p.m3u8#all
+https://tjktv-live.tjk.org/tjktv.m3u8#all
 #EXTINF:-1 tvg-id="Ton TV" tvg-name="Ton TV" tvg-logo="" group-title="📡 Diğer",Ton TV
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="TOP POP TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ETPT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',TOP POP TV" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ETPT%3C/text%3E%3C/svg%3E' group-title='TÜM KANALLAR (A-Z Sıralı)',TOP POP TV
@@ -1567,7 +1515,7 @@ https://tv.ensonhaber.com/benguturk/benguturk.m3u8#top50
 #EXTINF:-1 tvg-id="Ekol TV" tvg-name="Ekol TV" tvg-logo="" group-title="📡 Diğer",Ekol TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8#top50
 #EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Diğer",TJK TV
-https://tjktv-live.tjk.org/tjktv_1080p.m3u8#top50
+https://tjktv-live.tjk.org/tjktv.m3u8#top50
 #EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="" group-title="📡 Diğer",PowerTurk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8#top50
 #EXTINF:-1 tvg-id="Euro D" tvg-name="Euro D" tvg-logo="" group-title="📡 Diğer",Euro D
@@ -1582,94 +1530,108 @@ https://lbl.netmedya.net/hls/lalegultv.m3u8
 https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
 #EXTINF:-1 tvg-id="MUKABELE TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E' group-title='Kültür & Dini',MUKABELE TV" tvg-logo="" group-title="📡 Diğer",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E' group-title='Kültür & Dini',MUKABELE TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Rehber TV" tvg-name="Rehber TV" tvg-logo="" group-title="📡 Diğer",Rehber TV
+https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Semerkand TV" tvg-name="Semerkand TV" tvg-logo="" group-title="📡 Diğer",Semerkand TV
 http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" tvg-logo="" group-title="📡 Diğer",Sercem TV
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="Vav TV" tvg-name="Vav TV" tvg-logo="" group-title="📡 Diğer",Vav TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" tvg-logo="" group-title="📡 Diğer",YOL TV
+https://live.yoltv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Diyanet TV" tvg-name="Diyanet TV" tvg-logo="" group-title="📡 Diğer",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="24 (7)" tvg-logo="https://vavoo.to/live2/logo/1702937932" group-title="📡 Diğer | Vavoo | Turkey",24 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zxKEwZZrlmfjyd7_2Bri-ZkMN-n_rB5q_9wz5GC151L3qZJmA41KcQhjWXijZEnXfOcMc3CtmoC5w4PCJeD-J7Wq_cDE85oDhUKUN_xC0tQupxV85wNlVHrObpznX72gVw7_GtDWv1fm3SCuDagmp9DVD3umFqvpNkIf1rzIkv7C2kdFc-9q8TbBO-3UI7t_KA1QH6WhhiUDyPYgFV2y4gD9HBhKwSOPjMGDqBrv1IAOvHGVsu3H6VEB2bIkF0ByvjSoiAsdLeED8xsnxtCIxioEl0kBkkLVycBW51wJ97MCqwwTVE6t4EFjWxOwAOHi/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GbltfpJ69M3lxKKtkTeP5riCLcDX4scmtUR6qOd6hxv3bOtTR1O6TVN-chyQShOflzJqqo_tdfPC9ziPobSimQejKkhxZ01kUsSBTAtXk6hJ0DxOMkGPN7y3eGGgTUOuMnZrX-fVeQ7jL9xzbnjfaZKB9kkbdNiTyx2A7hiSowEmmghdX_mFBwkboMp2P0LSeGRs610A2hUdoxqzW00FPhoXPBoIn2XxqirIKkpxviL9HJ_p3okAfA0dVkqMRbcTASv4ONRvTh7PPn9ZgefBEfJ6-QE6r59mijly-_F5tdf33W7iL-jXWjZuBLOhJCu_/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN (7)" tvg-logo="https://vavoo.to/live2/logo/3329504843" group-title="📡 Diğer | Vavoo | Turkey",24 KITCHEN (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ulrtcazMuS42F2N1TfQQEXDPBG3HH2eFS_dLGOAyfdyWvlfxFtcpU401mRrDmf0vlzXMBJqtsM8dAFvbtwmHIQSvXNzOe-qMAB7pXq9-6EGdQ0c2cF1xd2Kg34sVSnyNfIpfyC7kS8A81NwruRM5-LFkcwHR_EIp4F-bac7fDwlKuglVXBIA4dKAZVhLlamrB_rp-43Vkxf4q0YrYe4nFnhlpiGjCxYzUtBYWBvwknfv_WDriSmM0YmGY-x7wlmsvqhZGFdCzezehIcZfKsktccCwMk4pgAeCoMQUTQ93PcnxoRoBI2jiMhmS-fVDjY9/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zGWaW3JKdRZ9EJKWBD3HAnqd8X2fc72pLP4-Zv2PfmptLSKl-1MPLOSWposu1VZvzM4eDsH0uiHCMMuCYXTce56US34QF_B1P1FV0IvziPIESHJsDW3N5osyVtfxI-oZth_m-eoniTieBku47Y4ZOiiSuetsEYIAiJvj2U29E5aCle_rIjE1gapHQHUWHMo9SXI2-YiH6662tYmzwOv1pkfOIWW4TdXJO6r6Xk9HhzZ6XBQ-R7zsQW6aPHG0Y2B4V1wd2vFePRsvqv5bnaPKxoW1QsqIA_urJDYXHwH11FeczvsaleD3eQzCYb0q9odU/hls/index.m3u8
+#EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN HD (1)" tvg-logo="https://vavoo.to/live2/logo/4285350247" group-title="📡 Diğer | Vavoo | Turkey",24 KITCHEN HD (1)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fnTnquTqsMXlnoFmxT90dSbeGsnoC0MBGUJ8lLIXxRFLF1mOuDSLgInU6l-sHrX6lt5nMfcAUTWQYESB9OH22GADdL7OhtQMSe_nJRglS-LeI2KK1ctf3z5IBQUilM121Qw0YzeSHb4rmlgeZs_Ehg_JtfPc7XF22EQXBZ-0rSWub55R1zKnqsohC64yA9iSI4ZCD7BiIo9a9bb20JVuilKERYpMyHNl-s0F65E8CcVEaB3Ul1LaiCb6TTvO8oqJffP4L7xKc5Cu40IUscFK61a8YkJXi1U55GRRyr61x3gT5jXih3UrLnhCGSvBiP4f/hls/index.m3u8
 #EXTINF:-1 tvg-id="24Raw.tr" tvg-name="24 RAW (1)" tvg-logo="https://vavoo.to/live2/logo/536029186" group-title="📡 Diğer | Vavoo | Turkey",24 RAW (1)
-http://109.205.187.150:8008/sunshine/SHyYatJNhQahwpYep8jOuln9Br5rMUIA94OGEP--LPVUflfHMszDlmj6v8eYdBPaFBUwT2d_RulaWRqtbBC4lXv2hfttBHs8MzXwEP9tHKtrmW9Iehgtae1JfXG69gu2IPhKXTZQeHCtOtb8BKayNzfR_H_VOAQ6KaoPmxkQb42aPBA_7qPZKa7lYhkFQs47auOoSpUzXwLTK1xJONiWjkaP4gfLYePVGLg-52bBep4NDD5DnGv0oQ-NUzqunDrzgVZ7mkoyXDpnnb9O2-4cLtIyu_Ap-AUVt6KchlEFwvxYSxY9jJHWGGtbnw1bNxPv/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/ANneAzbB7t1c-sPTPVjaB6NAZTwmGgWGAOkml-4n-LeAUvtnv1eTexkOkkFoaVIJFqC0PJCMlPHMmYU5eP5g0a3if-BX1G_G8OMAi-2E9O2vEsLhxYqbpa0ML6UHfvhWZ1nnwN_y-MzFlSv74Bpp_arIDUinc1R9c-LH7VRc9YUEcRG9IznjGyXvubJxVPuR8_6zZpRyajGfhZpBFI4ZbFXrBc7duPlF37YEMGkb8x7M6a4nZK8r6g_yYm8pXYF9bOYS92pt95PiuAKo9WMKznCY8jZivZrV8seux60Du6JCZPMi8u8n_V-xCAp3bXEq/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tr24.tr" tvg-name="4K TR: 24 HD (1)" tvg-logo="https://vavoo.to/live2/logo/1998168122" group-title="📡 Diğer | Vavoo | Turkey",4K TR: 24 HD (1)
-http://109.205.187.150:8008/sunshine/Wr5juE8Teld7JUwan6ESrAGiF32lV7p-HLAl6HzaGUcULS3nHS5QSOU_LJ45vXIBRXbyOPF_XVsPq5CccTuBoDzaJwKXqmGQ7wbWsLmpjhIakkI94QCwqe686MZoAMUZGSsoH1O4dabQWMh2xos3Zb05I1JMzv355z_fMhXM5JhnvQqECbpGOhvI_Qn-xySVsw_wJTi1_x-0Ej57J5We4gSwngNeS_QWfDE8_wwm_66AMIPFd7I91s-zxRw2MdA1db_qZVfMW3-Jj38Wstxd2nvWcP65PmosLwpb1l_SsrjAjMBIP0yCPCqvKur9Tb9E/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/VittFKJIuHob18JtnBL-2Tv5CDlPgKIjpo7cVV2c-JNe58R9vD7UvXiFSZ8qVDgepzqPhbZ-fn1diB-3g5glQ9Qq5uqHyQmQkwnoEZD1coRjb9cjczeX2nuA3_PKeK-UalXQElBaKNFWoftDp43K1Kxxd6b20h4ED_ST07DrRp2NGq-MrqGkxDOco36VzL-qysLrKW2CB_M7II86k2VzunCuqiCFEKI3ZpbNn4TcwT_H5TjYqJ18Zpu0SeCtDfiEC6sxRb_3QL8yAsi5eBKRCoRRI9IxGpKBVVVnS_tvawweyCwgFWCeKzCspIbrmN7q/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrAkTTv.tr" tvg-name="4K TR: AK T TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/3445585687" group-title="📡 Diğer | Vavoo | Turkey",4K TR: AK T TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OaPDGD-bdHfiwpr3MH6yK_Twuv2B4LbhwFeEogkj3BaBfFeB-d9Ny4V1r86zjdN1JGx1-_L0v3ecID_dqDwwReP8krlD8Ja2NqHfBv8bPeVk0D13LwD95skHtZpRu-w1cQ2Sq72cucLvbp_WGYn16BBfrevof7oefom_SqPcPx9EIvxAgeyW7rxQJOdHbKUC9HiQqw3gRS7MAfVoJZKFAv2m1ytNrJ7cvdfHbP8HZs3D8Dw9HcpM0eXd0YgyutI81g5hw0DUJaakusEOISmbDaAI6m738HgRZFMHoYynVGooNViPDOsQkbBdBJFjDGsw/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pEVnE0pMY4dfoZmAowxhi6oOe_MNB1WdcTNo5gLIrQCzEGP0zmntMSfUpkqXCw5dd26gO4npl9E154R2mX0FeAt6E-OSDZcvFyJ5cQGcYzB0-uygsWHQM6PIkTh-d-XCV5UHBJXZNf0J763gE6M22UOqUNiwH2_nIFjwhPuqmRJm3g-A1WhpdyADdn27PN4jBZ-OSLNjbUKWTjqOUtfMD4TxC94gaWqVPCmNNjvFWha8rXJyqal4qOLCBoPWYLytBWQpUFNMxsSzWM2Js5ggX49IeyMzL2boALWP0o4YLFrSE9UVaP1NbJN9TrWY5bFz/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBengTRk.tr" tvg-name="4K TR: BENG T RK (1)" tvg-logo="https://vavoo.to/live2/logo/2702376790" group-title="📡 Diğer | Vavoo | Turkey",4K TR: BENG T RK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eynbG0fD2tBXGxPS0UURCh3pDi_aV2baJLo0iI4nUel4pBgGYJooGJErJ8XFOpGf7gT7hL9KfOJYTeSy6mH5A2tlQEt4_fF_soJOKOfXMy6XTstPN3GRky2Vibp1PpN2sbbdLFrE-VK6ZvXd6liOoLsLJM-ARK2Kmyw4xOKZn8JJzsj1Sw7B39K6o4TIaYNzyXJI_fCC87ZOuqqu5cTxPYzF8oivuo2_Tyg9Mm8SCa7hcjaPHerprTDv__jBmcSsomJ29cUSOiy55ko65IKpesD3HVVAcWX5bSZ0DXVPMbixnmicYVVKN2-sNYZhzgEf/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/8yi36NWFoTXS68qn3b-3bpYtS2esYyXKLKbfDFyP1E-JGMdNpscrNTMNeXizm0Q_DiEOnNJpt2_jhsLRIbJJNgrBRqCYyru4JTe8IOXs-3hu0urQPFToEEQr1vZypLyabMboLfTaqn5NXi5YUJG_F5S1uSqc7ghiN_wwjCA_s6-nkD5lcXJxmKGez8diYVpPImCMStPo-jzHyCw_GnPTuNP_D82E48BT-Bxu0VTBXCSeG92523AvZ1OvAQHvSXDvFrf1nDml3qt7d2z4JnG7fYLl151aavQOmWF2ae6tISuBjtoyLAuMoDmq1TFO5xyi/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDaVinci.tr" tvg-name="4K TR: DA VINCI (1)" tvg-logo="https://vavoo.to/live2/logo/410345406" group-title="📡 Diğer | Vavoo | Turkey",4K TR: DA VINCI (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dYYVBrr_yiZg8MK2sppfxlc_WBfjfxqJlHM3fMTFbkAtTxbRkfBlfokO2v79uYBb7IW4iUeYcmC6SKH9uXrLTxd34Tgx77aFyJKM67HHM379QltRtyPt6x5o0fNbEnsyGgNqroWwy_66lL6nyddzenMVnvxk1VOYARmVy4SACwFATpIrz9Eq3YpoMILjL43AkRL5UmhZlLuCDq1lUTEUEnC0K6PRaF-5LWF2evfTBeFJUpKFuU7L7Ua-dBsFFhDWbNzGSh1AkCLbnAHLEMEkn7UQLLyXMRZZmySLWnYwHJNpqZ7tOnIZM_9_BAjef2iO/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/gsJGPhz-xTG6M-w5PD7aAwffXQ5XfXw_2-VY91HD__o5beJm_UHwH36fBYGdkvMEEFg08eJRmicaE1_Fvk3T29f8osxK1IK7LrkVECaYFHnnWMWFJCX62varX2VWcZj0Cq38iDBGnP7vcnD-OTTxwwX-PKBCbfuD2qXzEe8tD8XbNqrETr1fzQn77FqmJXAR_2eHF9m_P2e17ekueepwmg2-Su0i9pbOBOWv4cIDZ3jUDOWnZmIpgzLDkk5mJpfJwwE056KRaQRSTYfAUCiuGTN5uArmpIwzHD8hbeyIO1W7Q0sQGgM-XkdzJ_CYLIL_/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrDuckTv.tr" tvg-name="4K TR: DUCK TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/1709129189" group-title="📡 Diğer | Vavoo | Turkey",4K TR: DUCK TV HD (1)
+http://109.205.187.150:8008/sunshine/PQylLxnr5yxdjGQAP6TEYBCKXHy9nz_JO6lqjNENkZKyj48TWfB9jAo5HQUKuVdTVEtM9WzOLCr1x03MCKGHXyS6Q12xUHrcTQxrJ3pRnmdAw0YVt_GTvufC0f7wXuaANAWHiNjRt5F4iG8S1VYQGezhijyGHM1mZJI_5D2hEJAYA8mhvGq2chogndzb53yEfMFQlC1YHbVOirI-I2ITrALNyj_zWew016aA7sNG7EyRXS0ryh62ytt2WqBYL43a_sWdocxt23S0bQipZQtAHnCUpqBfU5JlRxymXLw7Y9aqEFTN5cd_JbZY04LiHiCE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEkolTv.tr" tvg-name="4K TR: EKOL TV (1)" tvg-logo="https://vavoo.to/live2/logo/2706210049" group-title="📡 Diğer | Vavoo | Turkey",4K TR: EKOL TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7NDwrKr0bO29csc8R9cwvJF88oFkm1bV_jus9t287rHIydUJms_LFIPp9L1qQ0YIZJqv1s5Wok2vuPVuTU4A3IqLFc9696SGFVPgJOg7dN67lcd6J5e_Fl2BJN7_0nLH5Ubx8CEqWD7dN5y0TBSBqqaCIuT1gcGfc3Xj-7kJrds_eQJJRm4di7zk0fuSONDvMkbQzcrYBWb74tBCGnbrw7IQNxDv49LmLsWcJP4AY9ByWs0Td8MvoIq6sLvqJ5fw9VHxL6BESSuWqdxitz5PRakHiBfm8qAPSvG1EFoz1x8rg_vCcz36D-eKE7IBp17Y/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/DGgExDZMCm30Zv7jIRlGdFL8VIyAJer43G_KKzNQ4MZypxJPcIdFhz7iHEf4Kzfw_m-bc6F5mIA76eozS4RfjNRFXQPZ729_tdRB8dAFxNLCDCdzqzhFo-WOtE4e0H_64EyRCGm73h9jaKjErBkMEO5ExPE4NKuZHN090ksijj3zruEmqMIcYCAmjYqpQjtQjEHp6UKo1YHWrppF44ItNjgF1gcr6XiGIPSyzRCsfiwfwfrSmffBJddc8g-75wSmhC3Y1Z_fbB57jWeNh8ib3W3uVlYGIRjFkKLTk3zz540BEvrXf1c-QTavvw5mhChO/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrEnglishClubTv.tr" tvg-name="4K TR: ENGLISH CLUB TV (1)" tvg-logo="https://vavoo.to/live2/logo/925055356" group-title="📡 Diğer | Vavoo | Turkey",4K TR: ENGLISH CLUB TV (1)
+http://109.205.187.150:8008/sunshine/8wuPGjeCooGmWwQDmOdp1bHblQU-iapKig3oIUSQ9sDjEmRJPxwQRSzEyOPPeWKqrQDdM-kn7RYBKZFptp3q5E24clUH25lqL_Kr7tdO67v73pSji2HvP77WuaVDZ3X7ECwwEWINfd0aC0u085go6xmuuhS2dtmZUfXVeOu3SSS01h_GgazjdC6yfdh-JpEhxyqdD0ikoa2J5ldVWCTJTuFLLDKfugmw9AiMOKtZJ9VTvL2DUE-0vFqtSPsMI5kx7gelTJwr-3jw6QdWb4ylUKIsVch5Zgcg2f7Kh_CifTkdV2tIgUmQLgoNBDr0dqg9/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEpicDrama.tr" tvg-name="4K TR: EPIC DRAMA (1)" tvg-logo="https://vavoo.to/live2/logo/678261693" group-title="📡 Diğer | Vavoo | Turkey",4K TR: EPIC DRAMA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vfANZHWAT15LSUMLDJJVXaYDTCZIv5GQqri02qPhHo95HiC92j3sQ-ttM674DQGiRQjZOZqyk9rqmalaWtocYQlo_037RoveAxhHjoipin0rhwKmDNYHFDISGr-L7Xi9W5kwYFHhy6ns3V0nXNEwUMVxgyK5B1pjvHJd_7NCTvAnnUaz7V03Z225Ia1Hc-fsRj_qZt59hgr6T6-H6pEPZoc9norq8OGaFVt1fJtsQp5-EGCFqsSv7H7U9MFQZJ6FUKcCnT5rwNYGhUvTt4P7dL-EbqSKOJYk7Zsi_uCZlogFjNgZ0zd730JB5hQPGGrk/hls/index.m3u8
-#EXTINF:-1 tvg-id="TrExxenTv.tr" tvg-name="4K TR: EXXEN TV (1)" tvg-logo="https://vavoo.to/live2/logo/194469526" group-title="📡 Diğer | Vavoo | Turkey",4K TR: EXXEN TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bWoMpRqhcts_2NeHG4M6TpUqhGQyo3dPYQlBLAtbXdZ9ignNi-rTDalff1T2joYPjL_9a88MTpVXLM9v5ljfSa0a0JU8ijcCl0WenDj1K5sq0rs4K8YytbxET3eXrQcIhV7OohUVC0Zn-uwxd_cLv9jaOIEt9e7WL8KHeTkFQGTNa22hk12HfPUZxzQYtH7Go3MwiRI9L96-XWuhfNMDxwzmqh0Cw5RsH_IhFK8Nsa6tz3CpFj64KcpbFRazoOh3UIQO71bP7V87juvmaaz8ldJB9ahq9GGIN7nsQ11x2y3mp_iExCEDLh0v6P1SD6-w/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mJKg9_2bQIvz37QDvqWSc492h6L_qN4nirm9yOo3wLoGLooC2UYp5Qxpy9PddP54SoXLp4qA-PTwrgimlXkURzOV_aoM-wMQvQ0Q_GyeHOWNr9CqMOaUuitjkrvI4ZmV0W9JbQPs0k31Cjho5vBlmgUI05CuNuqFlhglmDjphsbBy4vVMuCa4qW7Q3iAPsJgyxk7n9-DYZW1BaL5J3nqmIT5z7Higm5HiS0LeRsJTzVy5Gp-nscz0M8-HjsZGVq4lhuFYoGe5FTG8iM1rNPrqEjIwcFBbbp9Z5Bh1gB_3VknpXzBb9257juQck4UOo65/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFbTv.tr" tvg-name="4K TR: FB TV (1)" tvg-logo="https://vavoo.to/live2/logo/3730681078" group-title="📡 Diğer | Vavoo | Turkey",4K TR: FB TV (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/J3FeY6DQbVzFEq-b3gbtcwnHnR1EVIXkx_0fSTOhKLeLKQjQ2GIvbJMZr-Fzux425iSUfA4tnnH0IH9acXXqk4nww6aJYu7bzKXxplTL2WN3gTV1uUIydsaehjzJZ7gH9eO8pOyrvgHYkQdGIzolLXIuGfnlniAVKN4N-Z7kPfEIDvaXzXGUnr5i95xQ2adTlhs3zxBthB-cyt7ZBOKuHALWmNE2e_DXiJifS_0IIGB9eGq1BtV-KBa8F1fK9qqMD5JsbljJEY3sqMgkzgPfHbaAukAKnBkBEHPZI7z6CdGEVE8DLds5fZrHZoC8DgUn/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NYEKWJ7YWoLsgVcIp4u2vKJ4QQ0XS31qwfQpcUzmeaFG8RGVBduHOs-8bcYfu_X5oKuTgzG49N75WrszChJJPDgbkdlKrlL7GdnQmMwpHPE6rBUc95bIeFZPXBTsRRvbKHnqmZp-2vs90ykVsj6CbgZDwX9HVJGwKWBLMdzBLNdiHTY0b69RxxvaAtqpal9aeA82FbqXvugXWY9napIs5AfD9ndE0XRbOYOx7QqRrk1v3HGRVNaof3bdyaB3gHyqrRL1oQub4Oqz8xgMzSeNqblxgfV5F2ZV7YS4wllB-2_LO56_SQnPls1L3I92ldpv/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFx.tr" tvg-name="4K TR: FX HD (1)" tvg-logo="https://vavoo.to/live2/logo/1561495319" group-title="📡 Diğer | Vavoo | Turkey",4K TR: FX HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ubOIHu6juOV7c0ULBxdy-3br8ey2TJwptvUnAqXGzYH7hXvRiNGdKHU7dWg8qtFbV0H7J7hLu3IInodnN3rkBqPCSEkkCB372Kn0XbgKsNNw5Jbh16gl_UeYq5lcfNyS4LyiPHwyMfX8YbdWtoPQDhjOTobTX7F9yLfIsyLYFYybaQ0yqueV8y1SgAiWSWF4IMfGTokFq-YJAhqCPkdWf1OF0IxzQlWqSFs516zWgZM2Nb5scUPNKr4vZ1HReBHVX47pYUcqyo-oimCXYpdyt10XvVjsyVyQ31cN1Cih9_PxrGKco3RQaKM_NTh6ysxY/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tzdsq0TKm0HWl84iisHluNGxpR-BHbxQozegvW1ZW7jTA9Pl_CABZXc7LmJ0o4XBcbiMWryInmdNdhOt0jB0ikRnL2Mi7boKJ02UMxXFZjkWekmhpv-r1VFDM2LZ5R-l4_AIZPrvY1foruYASN2spuBpKmQ8YFLxHsxRC3YJx2r9ssqTLM0X-C7HnRYQpdcWHIBTwiXnVbU46iEXpEster6j4Nf8QBJh_r7Nn8nZCrJRsn_CXQAJemDzwpYx6mAsOkVNPQ8dhOal4HuyEk1bi8ZHnZ2vxfqnzYlR0-KSY1u0wrBFXNMv-X-IHhy2SoL-/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKanal7.tr" tvg-name="4K TR: KANAL 7 HD (1)" tvg-logo="https://vavoo.to/live2/logo/1092667959" group-title="📡 Diğer | Vavoo | Turkey",4K TR: KANAL 7 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JpQYQ9S6itMeEmwVoUytXG4cU_5xu1EYdxcZgg6h9COiV-Uf9sHGwve0jijq6QJ10XXcCdy0aZZblhDiQ3MiFZUj2LhDab-7JV5vvGEDrM_VKJYiNolemD3U3ShYBmGKFKF00oa8mfUpvHUfj-b4gNltoxbo6YGl0k_TFmA-vIGyTgmYvNXOlrGcm62_Aq8dbWxBm3MXJu2Qa9zxTCJuKKr5aFgSOaWvLzSlo0EnwJUNTO8OLH_BPF2fZZCpE9_eZVslTV0jp0wJcdksuW0bdVmMuhsfgYiXsjDp1-1i7fOKQj3-TLKcXRUppzMbbXMB/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/j_vRs9U3JuxMpexpp1UD7hrZhcXBYMj8RaFPg-7wZ5KmYy6LJlEx-mk6kged8Iq9jLUTCxFTWQEDYLUCynsUjQhwIi41aGjTUQSxx2y7CIPooX4dQkH45VJ_R0oqRndaq1DE3Moy2320ZnEn_FoCWknbU9zi1PakE_Tnk3E8iIEXOc-JknH-eGmmVY3izSudRpRHUwy-mlWrMX2683GOgQPqFLhgwsr9-NJAoR7yD77tvRmrLM7lcQmnMjr6_y6WzY5ixk9D5yg7o3puBzPZXmCAXKM85NxR1r8rjfEF7HJtpC7xCzKGAruR2mZMYRei/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKozaTv.tr" tvg-name="4K TR: KOZA TV (1)" tvg-logo="https://vavoo.to/live2/logo/2273502354" group-title="📡 Diğer | Vavoo | Turkey",4K TR: KOZA TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LqdCt1GuITqrTidjURKDkZf2ZjNyiaYUbLNBeA10-Z54ufLS8YNU0kRmI_bzwL00XeyVK7B6OHDYMKjpcazpNyA3nOmYvlI8jVdiDvY1qERbROSUF9URiGGcdrRkpHyKa5lyrwugESPPOV8TNcDA0APMA9QgiJ7ueGJwnVNyS7-MjAKkh5iqzPTWjqeDVSHhZA8WMBurIbX5_5vES98nqm393JuZbRqIweII2YQCRpKEkm9kJl-TrfCB14ntDeD-xXsmVh490Wj55IR8QWaoVUTSl0fyLZB7fIQem16krSqgOXRTbu55k2IZAymAjCUN/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/tGMiiKo0JU8GdPVdoNrVavlidi8XsVmeevGIq9wLS5aMbLXi8-i3fRaqMjTPHOGezuBPI32IkmrHbRt574t2y4l49xS8sV11pQO_p6lSmVvBW7b4kuaFz52ubdiK344qKWVQPAxXARGYOVHHurHZ3RnV9PpJ5NgFKVmY5IE0xsHu3yO5l7CMy3AJZGkPT3Jnw_vAzC9BEbhnKL-KvZcdsP7w7lK6AJXadu_DeXWbxikDUQpcqjSGhpYIbt6v6FLc5kK9SH1JbILSIa7_c91l1Ctq1D8G2dBdChhZlu51dbyebtRqyUX1qq1RGDHTAQPX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrKrtTv.tr" tvg-name="4K TR: KRT TV (1)" tvg-logo="https://vavoo.to/live2/logo/3266397146" group-title="📡 Diğer | Vavoo | Turkey",4K TR: KRT TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/SGWGU4j2Fda8SUfHuu0IgcnQh457HWvtUbM6bcVqwWlHmRMG_nVeqoE0RlJgN86zGJgKBhl2pO7aGOtpT4b1abtBLkIbK-EbGczY88vX2RpMpRNP8pS2QGnC_T0_Gty_R3ZrissdbHTY72j5qzwiwSqlwiHscDPiQFY2-WsTJ8xjo5jVm0UqfLZbTNZzZl9nwm79TT0UuNFTJxGR-2p-cWicNOGn8fXlF47uTmSHxsAWgbG-zCwJFJphmZAHriEy9vBZMoLHgDbxt3gINf6FhCzsbq7Yy_OUubvW7-mALdohSuOI5nlpzFXkgO4pThAT/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/L2Aph2QRO2_3MPKDIYnUIOVXu3to0JDVXLL6Lv3aoUZO03asGhagT8ux6UXB4oDkfXGP3P3bzZMUaLb3JqOOBrH6i6TxWIWZ5yTWs_zpi2sr_MXHZjWACZpznMnMO9ZmaMURKcSdNHn8y1uwCuRnGmZM6P-x1FVQ2Rk9a87280pOZbWFp-mF_yHgHenewxY0ATJwBHT__Liox8dtjcbIwPrNEqE97XQdrv1X18DSUw-vpPu9bFvn4bemvcVDU-Enq5s3xVb_w1JncU5CYFqjBQ12NpqAmlDYUpwcFrA37X_NDEqXRDtWoEaHxrKornvd/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrLkeTv.tr" tvg-name="4K TR: LKE TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/1839766333" group-title="📡 Diğer | Vavoo | Turkey",4K TR: LKE TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/SniFrJCB2SrTrhnmH5mpXi7EgKecFVbIw3ZEm4UFgF3BgsARZ2HH6VnAApTjVF1sKv6hsNlvbx96k8-C7i6HwtNgFxcSYil_Is4Py6JUJxlOHzEo0ry3aplQFo2cquAeCH9atPeGAB0wMWPKKUiT9ib32j60h8D0aQRye2ZcXWGnIiWbj5Knl_vDYWNMaGN67UW-kZEmqT7VLhWSFs6fdkWD4tbxvL_1pS9r9VgRCqLCzrKx3V1JOCTAI7EP4N_wDfTiwyd3ZBDbM6UbJo45LMR71-qfd6k55JYZ3eFmuK3o8keZJ8ukQGYuJ6zVJpFh/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/4japYDqNq2nEBpNuJh6e9NRfk2XLi-EG-g2L30IqGlTMk7lS0_sxSGzpQFLkAtjQBZiNBjX9NDJObmIwayab3_-vbS5jpW4kblxM75412grCkgi_4QQt-PxJyt25m-5PHig-og-WUYdpoHFfDapOAjCOkQVZORXogTipnH5q8_Sorw1jK3ORq6jxneY1nffROtQ8l7eEglplrkcNSEsa0usvKiYLLEgmBYdNkrcx_WzZ5HkV6hVEQUfAqIjhg-WiEcp1AP7bcbtXIlhr69Y6fIfc3y-7xkbbUfOSh-5QPYY8abGDE2fVbVOOprqJhw7s/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrLoveNature.tr" tvg-name="4K TR: LOVE NATURE HD (1)" tvg-logo="https://vavoo.to/live2/logo/3578706863" group-title="📡 Diğer | Vavoo | Turkey",4K TR: LOVE NATURE HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Kzc6C0vd6Tq7BfRicwak4d-DgNHr2tYxgFYXaPaHSPhk2Opm1caw7g_DeTmAm5Y4YUKNGB0bbkIwlvsYox0WooJ2tcCpjg3m0LyUEdr4AyZOv19K8Ip0uq5VpWqzcITLyHtyr5O4erwjh91UkvxfS2ShBQwHk4_Xj5q-1gYLUxv3wzmaJWVVFZQudOB6rIjafMEN0XP0nEciJFB2rlmnpiDIVVIHX7vOF6F3EIXMWPsQqjK0jRad34x8z6C9EmnqJpRbmA1dEXlu6XskqIeNgNVzDtXxR5EQQDoFenvBpxcfsdonRC3RHji0gk6preOG/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/K0CKyRnyHGjaNmsIcGIUZunFhYQMrtbzxoidGNnCy8XjXsQ0DOYsWKxJew80VTdR7ej4iw-IpHuNTDVKsCJnHDFNvUeLOf5KFLa-NQmufJ_DwfiWoIDg0zPXf55MSDhsqYklvafBxuFlEfTa5cqMF4MGPO8RWsLl2389OvB_7cPn2D-pgYXSmK3ln7gYXx_yjS8OlYiXgNGMWYChLaHaWGLEzR4Z792o_L6qmq9eFubpGnxitdglAOkErPIApLMeYTvt77EZVaSwNCEgrk80ETokbLmzKYAmiBkET20kaJlEfgWJ9Fflwp77seqFiM5I/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMNKaGo.tr" tvg-name="4K TR: M N KA GO (1)" tvg-logo="https://vavoo.to/live2/logo/1230912428" group-title="📡 Diğer | Vavoo | Turkey",4K TR: M N KA GO (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/32NVvd5Pxx5dCRWZvJWPtq5nEyukjqASLMtZYfGa0cphjjSU7--PBf6xB7Vb2nDuLRZ-B4-qqGbQYK2-pmTfFJ2fu9SQdXgTvKoKBZlG9wBi4AnzI8BxUBtvtlXNgViMcKSIE0FtdnRXuLI_2fXgSARNviyo1Xey2EKk2H-h47UUjsiVosx1DnI9e3Pgw7_ngt___X1MQ9hHqTNp9WVf_O8dE8PpR8hC3DkC7VIgPzLovW3swDGLMgg6kmUV4ipy93R7vLMMmqgibblLgqIXKN3bC-FDXtHVvSdXqUadP4sYt8bHivilvf0tN24UdEty/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_sdsdlBM5XCn3iKXfEQUC0Sdl3jZzR0T7G2zz9cjKCaaG2yqs2lkK20o4LvrR-j3ehjkT26rqvk6U9ZHIJgquH_AiXShxY1e3iy8_LTQksatWmMMab1qCsjbKGvYg108akUlNF12sGWxIsXDB3kj3bmUYGYh9RaEoMMmP9nm5wODSfhAk4QlRctUVaukjFkqbIT6GKMfAN1RQ_xfI8Sr5a-Kog7_RevNKZZkjx1sct-9hOJ7phftvmVceT_ayHbNsq9bsVuTUf1xJ1BCpFYQCm08pP7W0c0PY_aW-Ztr-61pcoOlGLxzcDYP1d9ABkmV/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMNKaOcuk.tr" tvg-name="4K TR: M N KA OCUK (1)" tvg-logo="https://vavoo.to/live2/logo/248538205" group-title="📡 Diğer | Vavoo | Turkey",4K TR: M N KA OCUK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QgQUBZoWaVgKgG4ORIogGet0wiVLPznXm1jk0i3_ciB0cgBhi7W7t1hSbKhzJjzj7ubJvcqb534GYvS4aolAr9031wwhZ-4614xDsWtqc8Vi4dgDLRRBUkAbDUumR59pl4CbvD5mswIXYDzv0K5bZTurXdnly61bN6G_pdDCRK0fCLF_nduSoKMSOIhpD27VXatf9YjLON0po99qdrJ9-15RUh5IqhaKdHfPPleTq4tj2GujbDTKZvWXbotnYpk2o-02AFZeMMiuM8m5cjYKpkr8uQaqxhMKxzwUgG_Y7fqyaTQhWkEGPgWQ2JkQgMjy/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/5aqxZcc_VKkwquk1uMolrUJcmTnPuvUPlyyzHfQFQ19v-ch1fGT95fYtLPczg6Gf-xwx7BboHZ2d-yx9htmu8W4QBMPT9a5kaUGAVsri6KlCAZPdDVrS99bus6FajyUIPz43FlrqgblXGMxdMlC_1AptnrVz7AO1UvocKZFK5MkS4wsHOK3b90xWgE_JSMbAaywu8Mysi2afWZDrbqRfAJ1_tYTPWozNzL7lwWVc2-XlEtagBbTZCoc8tyhYvDcesNKdyi2RSM576JgF06e-CcjAYrRo2wyKAF0CU9BWWOnhpcJmeCNaYA_P7JEUwzUA/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrMeltemTv.tr" tvg-name="4K TR: MELTEM TV (1)" tvg-logo="https://vavoo.to/live2/logo/700381068" group-title="📡 Diğer | Vavoo | Turkey",4K TR: MELTEM TV (1)
-http://109.205.187.150:8008/sunshine/gr2zuzQmKwJhAWzICr_bZIMz7WTP-OMDrmyghnLM8LaAntfPi5o6BuHTdvBoboAN2jvab_jatiKBr9AdbGU4pXLrjuRqKn7i6iubJ9NSS4oXHuf-c8S_UU-RpmerH5J8X9AkhRBDxZ3onA8csfc4UH6ljEgmk2RLbJ47bm16_g51MWGJBw6HKfcbMRSF7l6HEsoiy-_fwFAteqjxjCO463rvLU5aOwTq6QVjYSsdCNJqivBRntkEDZb-5LUscH9pcY2yqGzeoKqL-vVpO66dL1cwwVX8u8alYLRLtsDeGMf42L2hy81IntPo0tRFMsbC/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/g5rAHvnI1qYvCN7_8qYTuss9yo4V9PvbnAbzrzyvwe96xBEl6QTwa7skdeINATwjvqhFjR4P2V5O3aPc-qZqYV5gMchFa0YWOdWIf8rwENbpG3hG-orXlKGnje1fgv1iTq0gN9fwzhAU6c4U3pihEPxoToGaURdNYYNS8X-P0o3kirpRlzwxniGCavb5GhVBeOmz66O4c5iCvQk1sRhrCmccnlL-scUjqA4n09p000PMSYolUEY8O6NhsZB8I3RB7PpFCpo_c3gV9P0-VY8Rp5z651I9fMa5DBrteMGEwxchDTrMpaIWx7PKCPAtlhkl/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNr1Damar.tr" tvg-name="4K TR: NR1 DAMAR HD (1)" tvg-logo="https://vavoo.to/live2/logo/2432556224" group-title="📡 Diğer | Vavoo | Turkey",4K TR: NR1 DAMAR HD (1)
-http://109.205.187.150:8008/sunshine/bQhpOWn9x-wM1ysB0TerBRyNvy7XkHSMDcAQrmfnzm_omd2zlcPK_C-Y8l8iwfbmUfrMXE88Mjktk8guuMHR--Avzp4yke0A17OvVgVq-665emyGOganWGOvsG6mGrN9kjVA8x1knZAxJdhd4aByLEiTBmXXlG7BpJ9L1c87YGLrFodwwaca5woi0DKNO73NgiEGbMeZIinSUfQ-SHfhS2oQCQmiDahUh5eXGDZ4pbt6MPvkcfm5XCSjEl7x4rnqjAZdMVa4fNiymUsfwKa5KliO6EgD8Aqd8DshmQDmrx9-4kpfem7Do2ghD5q8zAdA/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/XZiAM53_JCNLkmAn1HVEfsTI0lg_AgnAs7wzNtGuwJPOLMkVdXuh2l4_VmCEoh21Bow8am4HsbxkzPTLza4D7jGXavT_THAOrjnLhyyDt2Yy6i_6VEjaX59rCGwFU7I00FmsjbbdVDFQM6TxnwDEYSF1fAI1zG8s51tSECkhos46_tjPyoBHsJItr6cBw4VWWNERXPTdG8iqI0vHlDpR6dHb_pyB59rzsANl04QulvU55VSyptJTrlGaHcv03HSw2GTHS5L3c5NbkpCsUdBEIS-ORpBfW3KL0o0lr_dokkTrwxwR1Mu44Uj8C53TbUMa/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrPowerTurk.tr" tvg-name="4K TR: POWER TURK HD (1)" tvg-logo="https://vavoo.to/live2/logo/4244447384" group-title="📡 Diğer | Vavoo | Turkey",4K TR: POWER TURK HD (1)
-http://109.205.187.150:8008/sunshine/sEMkkdBx6gGNOpF0b7_QC00ZYoii9Wsdzws8ICDfQgw5mKC9vEOmkcctsXxTp6jU4EqqrQQGEU8mgrYJVz0vr5Cf3_s-MCUSzPM2KePFjCs4rOoH-V-txsIZCPcQRiZwJhl5yAOoO3KXFefhQt1oWQMGkx68CYhvQrmwKXHoiVeGYE07b1sSbznWFGh-iiBXCPI3E55MfyJrjR8bICVyvJhBulTRk9YZh5sLMx6k214HNOJg4GF7pRJBe_UYRMpIPYlXxejOSTn9cR3hU4uV_kUrRTPpJm-tNLIy8mKyLRQCcNsBVMlmkv03ggb2AWe4/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/-12AAjjlz1R_pIDXLOXernC_Gq0i7Fcb-vpgfVKXN0sMZMVRBHQLZE6bAjR4j8fOQlXEDBYivqNDVo7G7YHvx43CP-6hfsKmaUsfAV-6d8aNih111MMmx8W3cO8-oZBeO_deGARsxK-rC4gkLCdZKDPUwZZ8Hl8DH8E7zaxma1whwabVFvMqBFsYFBSqXbSjPl5MeZPc7Asru3MCGGCtQ49L4sJbkh22qSox5xQ08oX_jWPqdoIy4kOE3CLkA-ya4GOiTT9xVbPNkNLq6pCkaOC7cgrmxgyD9_HeKQBrdk22C27F5J4QGJawD1YXgAvz/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNema1002.tr" tvg-name="4K TR: S NEMA 1002 HD (1)" tvg-logo="https://vavoo.to/live2/logo/1076643856" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA 1002 HD (1)
-http://109.205.187.150:8008/sunshine/4jDoSBpeVBWGMn9DqWdYazhqFs4xd5d44QnLflHxkPtXKbJ9RjV6LacbZdVxdzODjwx0FWaLV45EQkst6Cqo6XP1VXXKUjQMZTeuX46ueZgqMly5QHW3KhYXGIApDrnXQ_wEo16jE0wbDOhtd4ks_3zY9WFjbthmtlfHxRlTqy9qSQqygeiKRXD7fExI1v0uRdPWgGetGMHnAS7yj_NHjrgY7__srEjeNrto0_ZN8Mz1MH34i8pw36QeRIc5lt-yHWeG9w2wKQLINUfkfhifoLHpYxO2rrZUETo9T8l5gTOFwxtKXf7iXs4CaiJQhzGH/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/WHunFwcUj_s6PCLMDcfJWhCfcqOhY7MjRhiO76F4Gubf_sHrupM0QQ_CLhDlNAhdETbK2ZWLOneiN2NusbSEHKAdnbtn22erWRckDMj0rouHhiYOa2opumizzzdt_ByLMMVOzU2KJwgiLDmXBZXj2_T2FCfwCnNbUkfaDjtpsaxdtahPR3s4ia45pROtPeIDhYPsF_WRa3ZywYG6gtedDU_eVNqMf0tVOQW9wSSxY7lPlQ_1w03XtNdn1mPJOnH9Bnuz_dbToCBhKkr3IKmQ-MXugtYMF0BpWMNMggf9_wCtNCGzzPu06j0IoqxEzKx-/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaALe2.tr" tvg-name="4K TR: S NEMA A LE 2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/3000594763" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA A LE 2 HD (1)
-http://109.205.187.150:8008/sunshine/jp34OxIwsYAYLmwkEDWQHc-hZ3G4Dc8OcPu6qyetDbCeH7b0UQsdU3MGrhrJLrxlIyDTl1DSf8SA45UiT3X5_JDsTaBKScCHwkmaKLjU5keFa7cxMhYkEXdgjMcJTpZsSxJ2bQ1Br6-Pt_JGUrKWvQ3J134gtuFVnDBBKzZsVpY8FmgrMzc9AQr74hHwWQ13XXNyqeJlo5vAl0CFG_tKbYNGQYnq6uKkjKfCdjwZbSG0xr8eGJcTK46yZrjnPEApocWfiunfYcajbqwXDl_NRYYD9M490-jxBOFsb9dtyU6Fl-Mp8UZZ5-bA5caORbzR/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/96NnE6usudoCCCNv7RpA3qGp9usBvv0Yxt3HG1IbvzDy0Jk6up4TxAkwHiDccxtfuyPYX5UotpJ9tILZ-SewgHFrlhPaNiZ9jgoGSiEsmnvH2ena6SW-8SjX9fPh4AfoHQGVE3b2Sk1xtCEhZVxGnZjiDP24g_-oXi6-Z9roG6VaZeRNf2XWSmdpJMQECbdo9B1apaEbCHHb46peYdRoVkuELsDQtfuWeykq238AW6u4cct4skiTw34joi6tbvHKhavNDWFPKQVhJGR4ZxSNsrhW8bI6ADvfw3KPNzu25SVVL29DDJ4EjfWSV0zPcLSq/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaALe.tr" tvg-name="4K TR: S NEMA A LE HD (1)" tvg-logo="https://vavoo.to/live2/logo/698495811" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA A LE HD (1)
-http://109.205.187.150:8008/sunshine/rafB2g4nRis1pQg_syfLF8fjox3FKXTxx3dPXfODF6zdf5IslNXofnzClizzke3nvNuZIGsUgMW-Prwx_q4ciCR6ioipLtUzk8XTgLgTfmDh2Rw7DzDk4uU1ETJGB9dU3GsLhpjzjEzzNslysn3bL22sISUhL2n1HWRI7qm77iT3RBUAA-axIDV-eHDC5ij-Y0bG-6CXEZm5VIpY8q64kL2zcmK_ILwZbgo9mi1xT2cllOcQOtH4_G9LzZcQB-Jbc5_IaFiT4EqXXchmVq4bQK7ITXExRra_WI66EXWy-_OP5CrJiU8bpXOO9VGUcL3k/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/QcN949JQh-jEZwQDP2VJFMWOTO11NAFlbzK7e14XGOjQW1BUK6ZpRtXBZWoC-t-CYGxCSJOodghQ3TVtSKp45X8LdH9m9QrhBzkmtxYYyMp2uCncV2qDC_YxFnhnRzwt-53GGggvO2GvxCl5682EhthUQFayDfLmwG1F-Z7dSXUvV8fGw9F_t5o510ypz1D8xZdjmePSIexTSzD1SVqesvUlxq-213wPBXlMEFzDBuoxekWQO1F_xDWA9m_lJvXGoa8d15ApAutREooW4ZNTfn4NSUc1SaCj-bJcBDE-5SVi8ZCW0RjYYRhSaBpipMES/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaAksYon2.tr" tvg-name="4K TR: S NEMA AKS YON 2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/3440711580" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA AKS YON 2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5HD_R3uypti_JSJwLA1uKlH85EUuDS1GPe4PojzEFxc2l9cfSl9-xZlZUpM5oc9rdtehi9-q6fDytLDPWHdtFnwdZD33cUSQ1WdlSfrR7y4XCHfxkUxuNTa_azjlIBc_UXe-kW4Q8gBd-5F_0c9WecA1yCMHsEoSmjylGMRDhdowuuxiYdVkoszhORoztJjE4zH7RahySkCfgEeqpNlOp9b0rJGGInNnEaAVoBhJS11on-a8qttkdwJHJOCVK4dQ1V1P2ejyaCIpQ4w-JanS5eMHj5BvVEq78L8D_s0z9rnXdM0gg-jl1LSZJV34Bsx1/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/d81adHVhOgBFN5X7JB5ETbI1SxUXoBy1BKiU-fAyv7lGsDYqTGDrU4YVpToUZz7R_YIXvZcnMyOql3gmN-BRf798xytqpMH0EMxSDOQNpcRr8YxM7lJku0Pu8a4_Govh3GRsssfvyE4tBxLO3gb_6DXkKmFigZWQJNcUfcL8xUjG4aAVFHnMOkE3FldKYQuS6EXuZ8V6SuzQ59Jj-gCMVkE-OqjzXyUvQAmEvoOgPoY4W4aa4na6f18UpViD1-cej0T_wOlPst1L_QAbS_jYnk1_zyg5Yd85v7dLtTO67S8HbnRG4wQS9YqZLYWfziMc/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaKomed.tr" tvg-name="4K TR: S NEMA KOMED HD (1)" tvg-logo="https://vavoo.to/live2/logo/440774949" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA KOMED HD (1)
-http://109.205.187.150:8008/sunshine/pAv0QnOMlLuiiIlILu1fw5VRraCWtlUAMy6NI_2yV6tDW0NmF7UjxuBrVmjUTZYMRPZFpmCtf9KU6P6jioJyU91RvByAOfQo9dHPcsr0HaT7CA4ppLWPUMzLczWs--1rzOcFTuTplYwfpCccmt1lyd-iWbi9uq8SYHOFUKPBzv_Ntn3zOGxQoncL1w4GbPE3Pzm0QIct6KZsjKLl6CmVH6lSEFhFIZRGTYzF2kbddP7mZsidgb2vJC3P_a8vc5xttvYbf_G0-F2qqGKq2LbwQh3Z-kuL07Nn3Gd1VbwqtjhB1Mk4Vn3Ym2BqkkuxM_4t/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/zLZvYgOGEfxVk6tMV3-KgwTlFH5JyfuH7U0EguN0BfaGNPmAfTY4hD4Wpth6vZYOz7Ya8mE5fAGjZyC4EOBFFYUOEPIQU7wDtj6xLNWejPGHpACrlLasM6bZW1iKavd-rhskh1vQIhJ2pF6riA_SphKhPEhQ7hPdKG-6byvCK_KpB5EAcydoMdsYuB6kCFHZZf1Hw8naymfPoxRegTCJoylwHEGwZ-8HIUkXOPT4pngg-TehLg3hVcmg-UytTE3b8Jn2wKAVDjiCJo9TE9mX4tZn0n4mdot9_ou5IdV-kZDqd2niiqi4CcP9orqArEIH/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv1001.tr" tvg-name="4K TR: S NEMA TV 1001 HD (1)" tvg-logo="https://vavoo.to/live2/logo/2761385166" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA TV 1001 HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0LaAKoGeSdu97gGCdJAKjfbMgX8zUPxUUSnXvcsvRcq6ZzSM-ADtJoM-t62YuxyhRZDxRCaumVTRMhKM0Eoyqc7H7JGJe1jkLXZLoZy5bp2PQQ-syDwDkocAv2lFnm08yH4FQ2xnlHCeoTTVXS9YiSL5HRW1pJSXJMGZkaPLEjsJmIpRNEWYGENrwkE7D-WIuoFYrdvPE-ChV47MoLwTyzayYSPjhBZj6LZ-3zhDxmv2TiF5MNFzbO_b6m51qZq-eRxFRFgVHD6OIezZlqCExgwWcHKzAWksOy1M1TE4m3Rm7XSbEccRD2DCH47xx3yy/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/U4z9wfV7eHkbFsCA_bIm-mEan_szZzGVBeV1R3N6N9VGG3x6RXU8SX5KmAik7ZVEz9O5xhSzgQDxTY1GvpyXP9KAbRdo6EroPJyPWajer0_4yuCmAJcjh4IqsvsLAdUadvCrVlnEuXQwNs7rxjpd7lsNmg60WeLAg7SaxyU586z_Z7Yort7uk_OTGLWkVWkWbzKymcAcGe6_R2g0wQbNiGGbt9nIt4ODB-c9ObuM3lrD6tAwPyaMYHgUVjlz3UoJ2xeKpjcDU8OPhfA5gXi_bu0jYOlbFjk1H2nACPdzNCPflE69C4HFjpN5XBmsrP17/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv2.tr" tvg-name="4K TR: S NEMA TV 2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/295060524" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA TV 2 HD (1)
-http://109.205.187.150:8008/sunshine/hHbhAhTB-o7VQKlpc0UFE4VV-VuyvmVOCsbjjpbWml2SK9rl3C2X3bLEvVJkuQTsaR3R-roPEt79cnl3UeF5-CJqfjE9_6QdxjlTDQoiJ3e65-rCEsiiYhvHV7Ih1r0A1B0mDaoz4VdAI6fKsIyCotiJrorH5ZrUlKd1u133puxfXPPSsFLnCE7Vn3g7FlQeAoksX-F1iNAPWdHEbHBx4EF1DO-cI8kFPqTK-y53ax3pFL7GazUVBArz8bbsYP1DlSpqpEZLWwvyo-5cZCYAcfLll0Y1A6HTpJ_YZKc10858qiGmpYm1PaVnRH86XJnS/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/eBcmICaJ20ynIcXKaCXr432lGDnOm1E-TW1ql54SVtcwp85T1ebTqh6CnICaUhkNEdeDJuLGgMsyJAyIcsp2frQLPaq3gzM83idv91shOEoUK-AVkZNMm4WNiRAkNZ8ugUyeBPUtlQbAndMEwVBnNeH_iwX1SEWhkA_mA4nqACBuPQVLn8nOYtQUmxdkPxyTky-3E1L2TYYPRK8eh3nWLJ5OwBHQyX7gqzF4woo-COX8bWHdoe2d6vJ06Q8Mfy5Ge3GWWQRK3lOffuWLkBF-tp44EZfFS65wHoI_oMTI7tvS2FkkJ7tuhhU2OMwViFso/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTvAksYon.tr" tvg-name="4K TR: S NEMA TV AKS YON HD (1)" tvg-logo="https://vavoo.to/live2/logo/2246993811" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA TV AKS YON HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wafRIxu6PDY1iG1P7YdpFfxhKgCeIL-qrQbLte6UK6ZfGsQePFv6qu_1k2fHPhilykx_e0MA_dFcahlukghdfcYDF8BQ9WwlYCTlpzQd6HiSN6sNv3t5pRfREwef8bgdwLHhn3nVxSaMD1CAU1pPiQ3r_hhHe5mFTILH4dy2UKzyLoL4U4rp7HI3jh3gcOFbBSHNxdIexCzyNCS_EmOTZ257nj7n_slmYriPTYg-eFx3XX4xsNZFLmlU7lp2w6OWWOsSItsL2GuvEAvITh2dZoK8Xne8PFkFDGFY3YtAflJ_OumPSlGh3fkWvh02q1m4/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/5XKgth2rNYRC-KoiY5NBnI48Nbf_SsYDXepQupTSZ7uot1vJA-WYaHH1UHUiXdKe3ve7AJgyL9ddQJnScWUOT5hM583gyEv_bUSDiYaMI-AEDcgIzpFeZ2_OsFtGa4TSoF920PpC-EoawWgGQvtH4HtcD9ehvIqdyy4tg5LZQPphAEpgmr0MUBE06YY-rhxRYBuwZhQNbcjZ-JYJXyUKOZdKfq8gS14QwjyBb1HP1CncBmD32x2jeuV-OUdb6QBD7Zv9luaHf91_hJKTrt7NJUG4M3Ots3kWcKcIbHeOApoTNQTj1d084t7zc0YF9_-2/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaTv.tr" tvg-name="4K TR: S NEMA TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/2780830033" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MZsCMDRLRAlCkQuvld6fVV0CCefogs0Acmw0r0Po1o9QnL6BilSp3q2o8NK6JS9brX1Hke6X76C5JUgh3wh32fo7kPwoS_TK0uT7QodcOjJbZsCUNmI1nMv538DPe69jF-MWWGBiVpQS2n3hdTt9G9gUXOUx-2k148GQhC5QLbmwlgRt9BAKQYq3zHqfEkhOICOunCF1-zKV9Sd9eZJEDP9eb7RdWwutrjYmAjV2kobbPuCBUJiSlFBRi-TbYS7s0gc5AiG49vdAZtuDCOdHSZuqiti7CeB8d0oJXgHxbbkpYyXQoIIyI5DNqbv1VOPg/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/q403KFBtxZaKOngCYqURAmkP6R2IwV-RJIpSGgnXG7XSJjh-7GM75L2D3FD4tGbe1IaK6O9lW35uZJpXQU4PzZP00K8pR1atCcRGscFSscRkYSAmYmHSRlD8tZ_LkYMCLvE_L9yxqXKW3HTA5J8QTtWkmgKqfIOwPM8p4FwqUDsaMXZvJFWMS4NuV5RXxdQzutBWj12iQVId1UD3b989j3kS6M0OVmaIK5fw9ZSJNrce5eaW5EBqhyxSEGZ65tU4zWvmpadcbexrYcZ16Pqktrz1dSBTsdqHHI7ex3uWX95qtsGaxILDUBzc3fY8GVjA/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaYerl2.tr" tvg-name="4K TR: S NEMA YERL 2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/3971603427" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA YERL 2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/REBwtRG8gRh-LNvyE-NqDS_KJup_o9vmditIxQj6K9IdCtSIfvVxhFmbMdTF5ruzJgMGd6Z7QPK8vp607UlpQzBGevfUlX_5hgyqeRTFa3vSV58ofmFHLyENxzQ-gqPX2JzsqY-4iE3sJa4t4ARK1ar9h4fw6EDm_KsxPYHFDQZeYzv1rWwC5EnVHuXD6rU8jgEYmyTOWAl4OeqjfNevCEBvHzIQu3ymyu2SH1hNiSsHwJCvmPRUb6jbENPLNqeZv4H4LCECMy96ZLUKT8pYLjCH-bQ4VpU3JlgFwD1Hk8eIi1bqXCnnar2MLrUEyupl/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/oMJo9OquESe74HyyXGhBFfNSyueloJkzuhBxRppYR-jCO16UVwIBfqG22luB1z8SCbEaMWSNx0c5jcMFsIngkPPc-i0rtTd6bmV2x9U6tsxrcYiZ9ZyEaMLk7ZE4AJ0I-G0pGO5Ck2goypz62NPgCR3nBucKrM0Bfl361M66OFcSz83gWnslWXg1kYHuWJqnNxwq5jiMMU1ihPKBJZCh3ZVE8bFkZYSNIhiu9i8OFXgvWwdKAviKHmXz6K5xeHM8VcDHfp2Yf0S_vW1nUaMouGafZyQh03C7mxFG1yzgrUAL_nL6U9VpRk3X3cpIS7GP/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSNemaYerl.tr" tvg-name="4K TR: S NEMA YERL HD (1)" tvg-logo="https://vavoo.to/live2/logo/1897159473" group-title="📡 Diğer | Vavoo | Turkey",4K TR: S NEMA YERL HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/aZ7qYzikomoGLMXKztstYz3IJAAzva3QZmX_2VmuX9zszE1KWHYGt3qrJdWryQKEcAB-su6QPBNlYtn7KQ5WHam1wjZPTyXj5vPchhRhZ1rGEMZ_VmHoegysv9_dKSxEygOdBw4o2PC1Gc42hFxqd9w1dNyHhfuR6iWgr-pPFrfEs4oCHDXm1F0OR1du92jsLTunPqXcH7S0ILya90QQW3qvxqhP142kYGMYT9BGfEjWI88VL5CGc1uykyvJ34guxzyf-cro_tezKUfB7nfDub2QyShviXvbeCnMhfChpyefFFceCv3M1seOEcsLvOUX/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wbH899c1dDEV08T6lEoBPt68DxPnXk76jSqZhsVyjouTdN5dplwtUEgJtLuKyICVpW9Hy7ktsTqlcUCIKeuZMG2fA4Qz3_WEXJrOxspaDPVNh4d1DHZAIMu16MoialuYhM-Guxjjx0_lQokD51BzWeFL5d9U-hRmGTOUTf_wgl2thiK5yDQ9nbIaMl5L3sxipIrBl19l3LK_4LEkPSoFrkBr9edm2uPojhx0HVhKTo9BiZDbctemwsHIAr1-RJbN9hDlPFBqEePAzLt8TvJQ44CR8TpJEpFVqDAhHxh7F6cp1iqnUOPlgXGJYo4QbwLL/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSozcuTv.tr" tvg-name="4K TR: SOZCU TV (1)" tvg-logo="https://vavoo.to/live2/logo/960578312" group-title="📡 Diğer | Vavoo | Turkey",4K TR: SOZCU TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/U9Vrf4iBCPoSSCvlKj0w89mItduVMTsCmAng87_ovu7jXF1z2Ljl6kvRTpF907l7askutdTG6DfPcK66tpIsicGIMrd3BMH40U60peWEYr4TjjMmrpsx71o25fJlssj9sbrlUmbL7QpNu3gwaol14btns26WQ9XKHgQDNf4zYYiYHSHe2EhV3iAdgQ5KBQXu4GIOa5Aj1dSQ4RERQy7BpiNmRFkykqMG7o97z9q-k_tt0jHR8tvb5OczFlLDXoxXzwzbOQvkn7i6gcHOaDx4ig7N_tpuK9pKUWUXWkbb13UZE8J4ktexmVtg3NDPj_Rr/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4YE1rb82If7UhoCkP_Ro7es3ZN8DlwG8h4I2zP4GLHGbD6x1JNx6AmyY91-F6sp4Vnmh5UpzG9UAUSQ_FQBa0rOeUamh9diBI8gP6n10wJQIbdl0KVC988G94_BVqkC-Bqu5fGGRYArVcWE46mTYO9B-aVHiJrS5lhvIcLGMfejwsOHQkS_hErSnsOCQlemBIlqX6v3UoWwutZtqORaJNEkQypbQEAXG6LrHpCftEb5cP3qeh0UotOi20fY7VrhZI-8c59wasCLagKgZaeKtwUZg40_V5VA4W-ZqYi8o-6sX70g0k-varNymnAXnQM0Q/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTjkTv.tr" tvg-name="4K TR: TJK TV (1)" tvg-logo="https://vavoo.to/live2/logo/2794936913" group-title="📡 Diğer | Vavoo | Turkey",4K TR: TJK TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GnXLdR5oihjIDqO6ODHUYABaZ_Jv1cLzO4n922Mdtg7IdpTDWBtVHxz2Ph-A3YrBOh5-xZ6HhLy0Y0td-E64Ah505ydctoJ5tlyT9QN3MYjdUvFJH0otYzQtTODR2WiMfvXk_atEEg1OqrDx3s_pS0HbMge99O7OVhNnbybZkMXN3XqS5z9Vequ3nFpgS8viAI-Y-5-EO3oPWc-4NdVZEmMzyRdhCOXrvGsLip9pTcgBo7KMEScstWnGjsczhirHR7_bQdaxq_crHcluxCu9xCgLyngce4DSO68JxAovkWJ9VbKw4310nNgS7RmTm408/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jrw-ANNP6H9xwKjaBSezdyT6WMropWiqkc_kMEiI-zuyMFi3OkPADRFvunBQzePmDJzbdrXoDUjeLoDHowVpTEEtRgWzeS17jf59gg0hJbsPcjq9g8_eZHQIgTPOUIvyURc6bmXI24RHObWFYPS6-QeTGy3zGnNTSm1YTyC7qYKpjKicVHyLAr_fLTMSe344lFH9mkTO6A1HAN2Ddxw-39dSqaOsuGrd7lnKjUhSGcKO6CK_jtDtsnmXWone2e8JVrHWbr6zkkaDcoThQx-M5thsoO2Z85kTPDdrtCd07WfVTMBMSoYy4OYmfczZUW9r/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv100.tr" tvg-name="4K TR: TV 100 (1)" tvg-logo="https://vavoo.to/live2/logo/626790146" group-title="📡 Diğer | Vavoo | Turkey",4K TR: TV 100 (1)
-http://109.205.187.150:8008/sunshine/F5N9c2P0ANw3tDI-VG-2K1RSA1R8S4pFo6mmHe5PgZOMLiEU-zZUCx9MhjZmsNfnrhCQAWCQJwwfKZE4lr7P9ZdMnsps8a58G79gyGkhTvEGCDjVZrBAi6xxAExri8w6Aoq1khZvl4eLh1jfGFpmGv95EGtlrc5QtqC7N4I9jo9LfJS1Zgm4Ob3G28JUu3xaZoyyOqEyi3z24FxZgRSeLJwJ_-PY9zdHPz0zsi2lMq5ed6E7pAdPB3KDdRehPurg9eZUMj8uqoeYdZkg0LojJAEME-W5sad88jXpCXMghhoQWgacTJJi1u2eH8sQvV91/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/10CYPwdod7lLlAKZ2Tzl6giOF4DtsRugUzndhgF6H-KBfE9F1c4V3jNO35jsLzCQaEspgu9t1V-mWS8dq0505UG_jVYs2oR1PNHP8GyD6bEwvvK72RFceeuzPP42OKVj0hL0g9NemNw-XGPxx81DEy8ZNH1AhlZjy2ossJGQsVqAfLwh4S_cxVtC_w_QdO1tmdX_u4bNj6SKzIkA2EFZTncFlSmtVaaOzj3c-B1k3_lzOVDGJIWvV1es7uG5Ucs8bhTieWwXz66xeKG7hGy2Kxwu8d40Z4XAN6i9uHSG-1tUtAKiIFr4-jonoyhGpuc2/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv4.tr" tvg-name="4K TR: TV 4 (1)" tvg-logo="https://vavoo.to/live2/logo/357442962" group-title="📡 Diğer | Vavoo | Turkey",4K TR: TV 4 (1)
-http://109.205.187.150:8008/sunshine/aaXknX-cI1ZB5KDGiqLvsB9CHmSN_9ZnPct0GwhyW-3r_A2BiGd7H2Ot1Djo0lukNYSnHTtyqhPk8OvBBnY2op_SRxE8fY8E4fruX61XktjjEXGL0yVKTnYT9jt6VspuKQkOj8_CP1yXIFq0P-5avv-NeVArruCNVkNBM7C7zKkJWG2V0iY_7YA0fyVX9DXd-tBEDRjIam_oI-Juh4QrMArjlD7uOVitvHL9yYqSv7EXcpU-IN6ocAwodgJ-gDJ0AxQGj9MTlCHt8DS-swTCK4AakUAQ_BrvkyLd07OpBgB6bwx4N2zJdm1aFotNglZh/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/oNSNhioyMRNFCnHPvpX_uUzprnjeTN41OINE36P1B63SLiINSv2rm0OZC8SSRq_S5WxR0LRMPBsGFG0OWUP9iDU4d-6Ur_XpYPGL2SyZd_fkfMGvbY22SPMn73v1QooQ3SA569P7-xF-KOKZbsSMryoEMBCziJ0K14gLi9fw8Lk7O6Y-62DZOJWFAgGDh56uX57cd2hu8wuhcsrAqxYBWaif4vaN6sa8Gog8BDRhhRRgVjUWIjrXAv6hid8X6fT8CStJtolrcZs_TpGWk1rTzNPqrev-dRo3sB1hNPv4uJljMIWZIfd9BkOF6vd46BpX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTvnet.tr" tvg-name="4K TR: TVNET HD (1)" tvg-logo="https://vavoo.to/live2/logo/1738739277" group-title="📡 Diğer | Vavoo | Turkey",4K TR: TVNET HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0_Ts8pb192jGS3rEnGME5iPjeeGZo9VLh6l2As-j23g-GbwrvogbUgBLpXDYHp1BnoB9TyB1uFIOjUt-slf8gL8fiZDwkMMsMgofEkrhrEo1A7FT9xtR69sHCPX7mCdTlqI4c5DNwR3Qf904Z9cxaPqs8-8096ztj4LRKj03q7USQhi1jYIkcpqZR12mrLK1JfmbOwyxBZNzcU8KRr_mOhxML4C1SbM_Ob3FfYa-se-Ry1EMpmQr1c6lsDxeiaMsNMJs43BSeWGL39ukOBPioJP7SoZhsMFuWOhSxxYVzPTS9s-yvElNrzENCVKJd0xC/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/C3F5dPJY1zob2hNMQTdh9nO4naHREHcoUDAUk73WBHRglulhPYhjFbZ3Vda65Rl4NLoMvfEAMSeLINXI1t1Z8v4_h6HpraBVZ7XUnH91DrH4uAmE0go-KGXEhx3oPUk_g04pD5nmgAatQdveNuZZ7955T4OpZpBUJIIRQ417Bnde4VVaScfC3pDGjvQ2A7Zp4HqPUlBKIu3TOFNsQYEy729AeNr1Nu4GW28nq2JukMCckiAEYCMSetozQ2zFgjoAjsRpFf6aZA17AdDAXrLBmi6MlBqIZNSUwr-Yuc8jiGgpZcotZel_CvA8-bYJgmny/hls/index.m3u8
 #EXTINF:-1 tvg-id="90Lar.tr" tvg-name="90 LAR (1)" tvg-logo="https://vavoo.to/live2/logo/1174333978" group-title="📡 Diğer | Vavoo | Turkey",90 LAR (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xa71JJiMxMxStXNHxZ5wZP_8wG2YKql5TPuZwKdDln2Xy6RhREx17mnU4I-PaokKdrWcYDcbdjVOix1SpikpG0zzxJUOYG-hX_rlAbyS_wGb_zW7plOS1fnc4S4Y0W353Epzwns6YYHkshh1gdlyMdUql2UQ3uXRBO10Btqcx3rf3vc5VabtVIvDoGuQFwEPa93eNX4y8E_x5ckAR0qQ0EPWhJRrHqB044sra0c6zWacbH9ekuNlRC7m7M3wsP4SY4UzpXN4RqOoKjMJfGO0a0e-FMyqbTAjuHzYAdPSYEhBTMxqqvR5YP7pGSNQXrzm/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hbjYSnMzCmXIhJRnmcYfLO9WdnV5MmG9xAck5SjBV3aL1D1jE7HyObrMOwiS4wz1R4IGlKo5TLAXAg6Swpsb4ATyc131eAVg5AeLqrEBc6wWoHAOVAg078DhmuXxPXL-XTZAaC4QbYRfQdlZgbw-PL_Fh6vrnUN3hbOZa-7PKtqJ5cXMv-aNM2lsWn7XFPKEbP1khjr23ACZ2Q0QLmpsxWjLMJMBewjxPnPdjyWyC7sabhoBhGcm6R8r7RPPDr99emAplMBV2ihWgMC1OlyurJJ4tjaw56R3WjYLHk34reLQSSglNC04dCXx9QVqMJrn/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA (7)" tvg-logo="https://vavoo.to/live2/logo/2318923445" group-title="📡 Diğer | Vavoo | Turkey",A PARA (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tdcj7D0hdUU9gHptQC24tQpBtEwj1Kbw_Id1Ib0zjUlWBBQPjATDxRWP2VDe9SGoXgKJTr6kKL8ag02rDA7tvgYX13_LKkqbJ1_Y1-55Or8Fy9ZVVvw_WBEfA37HeaWYjMXTIi_6FKswzosAESOiBQ938rV_UuRRA6Qg9VOpPksfAZAIrAiC093Nm2RNoRBl6gmdXUaOf56PwGhMYWJ6NsTDUlSpCO1VRS_pXK0Z-rDYmqXYUR-0JUqHRq3Y-2NF8cxfqZHAEvH0kPTtB_LGgzXhiJsmYSm_8YQvpGN9CWchhhYGRmU7cwEJkB0GEqCe/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XdVLy_q2WXKu_ZKpLIJgV_tpfWd04zNfbRJITNTxpxiT0inPfRtekhM2NNTpjGBhMxe496O0H9o8i-n7ZB5LVoLL0M-Yi670H3jBpkcxHHhRpNumOgF55ee-PJJEuZWMCLF-x1AE6mCAR0fuiK2UxG53lOuxVG5Ik7VnUgPQsc3IpsFwg_d1bhmMY68XsIhx3DLZ7TQjtHmHip4jwsH94wZy-Iq1TXXVQ6m_hG0pTqUemuidGX9KO8BknkuX0JyqVK_KJ7jLBpmQAUc2scRvmOLwTQfH3VzF3Livv0ICF02kCZMw3fgwuu0wPZZLDJ8T/hls/index.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A PARA RAW (1)" tvg-logo="https://vavoo.to/live2/logo/4202445834" group-title="📡 Diğer | Vavoo | Turkey",A PARA RAW (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0Al9xnFyq4rraaCUMfmtJV3Y3nxXzw-EJTsEjNR3xMEw0gZHX9T8COgHgOTeCcEIwWJkXpim-buPLY-3UD-kJK5oZuN7TYmSIi30-c0hLxmtc_kkgZQcy5kjNQhQPdL3yezq_gCZo9gHT8L5fD9Ceqq-f2QW1PNK3G41yxf4oouIcR1btv9Fwm-bB6JATxyn34X44BAoyzhJDJV3hMT-TwuSk-IEHMGSMvHVwfA5BRzuN2Qe8zP__uPlHrADWkcLPAdRAImryYjUVDGhCdkH9pM28jSm6MH5_2pO-dXoH2OVcYMxa5FToPSp8I6AGwR5/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yuGikuYtNFl1aWfTQlBvczhXTRwQnUbMNcJ8_n96Awv-B-EdcLjL5tI2mhX9bmFI2zMDGHidzeTQ74B_78rRV2MJq_ttj6t2u73fKtox2Jn0icJ2N9llzNByZq6CP12PlP0llXUCdP09kHywH4qdAxeOL1GfepXStvJaALFfcoGt1OB-IHQ0wToDiRLPeQI6PbU14dwD9-fpoZtKqZZ2rFKKmA2G2FqC0U6OZ8SGfoJkEvjcKKlygp8JsrjFazdV553SGIEus_E9nwwSzu3MD8_7j0xCZ8LCafJ8NFSJZOIUNl-2L3ZAmX4utZJ3g6Lm/hls/index.m3u8
+#EXTINF:-1 tvg-id="AdaTv.tr" tvg-name="ADA TV (1)" tvg-logo="https://vavoo.to/live2/logo/4225961715" group-title="📡 Diğer | Vavoo | Turkey",ADA TV (1)
+http://31.43.191.140:8008/sunshine/XrjVjlpkTo7nqPKkMkLK_hnL-RDIKrxPfuo9Xl8PZpkNyaYnTYXnohXXG_KP0H6DNaopzI2pEwb1ZXszzaw-_JWOs6uA_zbtRi_Y3Vb54ucGO7IWBId8f6WmwuLm_Y2ZJG13BDLzcJ8W2H63mQgL-xweHkoByotY8Uf7NASoW5Xob4CpyJWnjl544vhSrVUffYLzix8FTEFeCiV5zbmlX_KK6riq3eCA09iXZ-RlAGJU5vvQhq4mNqG91OXubaQlW9Up7erxRzuGPISfPPQWQDWGOK-CC0-8tb3nalm7Iu-78zvzNDFv3FooLF5K4err/hls/index.m3u8
+#EXTINF:-1 tvg-id="AdiyamanMercanTv.tr" tvg-name="ADIYAMAN MERCAN TV (1)" tvg-logo="https://vavoo.to/live2/logo/3055235391" group-title="📡 Diğer | Vavoo | Turkey",ADIYAMAN MERCAN TV (1)
+http://31.43.191.140:8008/sunshine/iF0bDCixfIyIedUcu4e2kV5I50xzsGXlHgS3FTvJOcij6404BFeb1cqZyNPZjnA2p4RrpXyWYnM7tu_Nzk1Ljd2lT9fEkf9FOsiwZF1SX7Bo32HHT4vSJuU1X_quRV-WtSbP3JLSJ2LQMk1yXF9YMuD849Ss5NTsAgMWCS-ixk9QvkFQsIW17C7sQzNj27wlP2yxS7sTSDvTauvSw81Cx-2lGjXizNHjXWPt5XGsNW8pDqsPfvaRSLQxdStryMbSOuOH7AFe5KrXHyhJWtxoTjD7ML8zhJqmWdP7BjH6eeMOmplPt0928reqm-nTGa6V/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: A HABER HD" tvg-name="4K TR: A HABER HD" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1064954896000000000000
 #EXTINF:-1 tvg-id="4K TR: BLOOMBERG HT HD" tvg-name="4K TR: BLOOMBERG HT HD" tvg-logo="" group-title="📡 Haber",4K TR: BLOOMBERG HT HD
@@ -1796,26 +1758,22 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2249801655000000000000
 #EXTINF:-1 tvg-id="ULUSAL KANAL SD" tvg-name="ULUSAL KANAL SD" tvg-logo="" group-title="📡 Haber",ULUSAL KANAL SD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1917903629000000000000
-#EXTINF:-1 tvg-id="TV 100 HEVC" tvg-name="TV 100 HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TV 100 HEVC (1080p 25fps)
+#EXTINF:-1 tvg-id="TV 100 HEVC" tvg-name="TV 100 HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Haber",TV 100 HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3271096410.m3u8
-#EXTINF:-1 tvg-id="TV 100" tvg-name="TV 100 (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TV 100 (1080p 25fps)
+#EXTINF:-1 tvg-id="TV 100" tvg-name="TV 100 (1080p 50fps)" tvg-logo="" group-title="📡 Haber",TV 100 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F626790146.m3u8
-#EXTINF:-1 tvg-id="TV 100 HD" tvg-name="TV 100 HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TV 100 HD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F504009173.m3u8
 #EXTINF:-1 tvg-id="24 TV FHD" tvg-name="24 TV FHD (720p 25fps)" tvg-logo="" group-title="📡 Haber",24 TV FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3822901239.m3u8
-#EXTINF:-1 tvg-id="A HABER HEVC" tvg-name="A HABER HEVC (720p 25fps)" tvg-logo="" group-title="📡 Haber",A HABER HEVC (720p 25fps)
+#EXTINF:-1 tvg-id="A HABER HEVC" tvg-name="A HABER HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Haber",A HABER HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3766846723.m3u8
-#EXTINF:-1 tvg-id="A HABER RAW" tvg-name="A HABER RAW (720p 25fps)" tvg-logo="" group-title="📡 Haber",A HABER RAW (720p 25fps)
+#EXTINF:-1 tvg-id="A HABER RAW" tvg-name="A HABER RAW (1080p 50fps)" tvg-logo="" group-title="📡 Haber",A HABER RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2511732024.m3u8
-#EXTINF:-1 tvg-id="A HABER HD" tvg-name="A HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",A HABER HD (720p 25fps)
+#EXTINF:-1 tvg-id="A HABER HD" tvg-name="A HABER HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",A HABER HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1064954896.m3u8
 #EXTINF:-1 tvg-id="A PARA RAW" tvg-name="A PARA RAW (1080p 50fps)" tvg-logo="" group-title="📡 Haber",A PARA RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4202445834.m3u8
-#EXTINF:-1 tvg-id="APARA HD" tvg-name="APARA HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",APARA HD (1080p 50fps)
+#EXTINF:-1 tvg-id="APARA HD" tvg-name="APARA HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",APARA HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F931406409.m3u8
-#EXTINF:-1 tvg-id="BENGUTURK" tvg-name="BENGUTURK (1080p 25fps)" tvg-logo="" group-title="📡 Haber",BENGUTURK (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3677880546.m3u8
 #EXTINF:-1 tvg-id="BLOOMBERG" tvg-name="BLOOMBERG (720p 25fps)" tvg-logo="" group-title="📡 Haber",BLOOMBERG (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2603224141.m3u8
 #EXTINF:-1 tvg-id="BLOOMBERGHT RAW" tvg-name="BLOOMBERGHT RAW (1080p 50fps)" tvg-logo="" group-title="📡 Haber",BLOOMBERGHT RAW (1080p 50fps)
@@ -1828,8 +1786,6 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3583754923.m3u8
 #EXTINF:-1 tvg-id="CNN T RK HD" tvg-name="CNN T RK HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",CNN T RK HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2056768647.m3u8
-#EXTINF:-1 tvg-id="EKOL TV" tvg-name="EKOL TV (1080p 25fps)" tvg-logo="" group-title="📡 Haber",EKOL TV (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F414950309.m3u8
 #EXTINF:-1 tvg-id="EKOL TV" tvg-name="EKOL TV (1080p 50fps)" tvg-logo="" group-title="📡 Haber",EKOL TV (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2706210049.m3u8
 #EXTINF:-1 tvg-id="EKOTURK HD" tvg-name="EKOTURK HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",EKOTURK HD (720p 25fps)
@@ -1838,57 +1794,61 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2687017841.m3u8
 #EXTINF:-1 tvg-id="FLASH TV HD" tvg-name="FLASH TV HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",FLASH TV HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2027331096.m3u8
-#EXTINF:-1 tvg-id="GLOBAL HABER HD" tvg-name="GLOBAL HABER HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",GLOBAL HABER HD (1080p 50fps)
+#EXTINF:-1 tvg-id="FLASH HABER TV" tvg-name="FLASH HABER TV (1080p 25fps)" tvg-logo="" group-title="📡 Haber",FLASH HABER TV (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3806979011.m3u8
+#EXTINF:-1 tvg-id="GLOBAL HABER HD" tvg-name="GLOBAL HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",GLOBAL HABER HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1224377838.m3u8
 #EXTINF:-1 tvg-id="HABER GLOBAL HD" tvg-name="HABER GLOBAL HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",HABER GLOBAL HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1196626387.m3u8
 #EXTINF:-1 tvg-id="HABER TURK HEVC" tvg-name="HABER TURK HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Haber",HABER TURK HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1857563183.m3u8
-#EXTINF:-1 tvg-id="HABERTURK RAW" tvg-name="HABERTURK RAW (720p 25fps)" tvg-logo="" group-title="📡 Haber",HABERTURK RAW (720p 25fps)
+#EXTINF:-1 tvg-id="HABERTURK RAW" tvg-name="HABERTURK RAW (1080p 25fps)" tvg-logo="" group-title="📡 Haber",HABERTURK RAW (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2129890787.m3u8
 #EXTINF:-1 tvg-id="HABER TURK HD" tvg-name="HABER TURK HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",HABER TURK HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2360854158.m3u8
-#EXTINF:-1 tvg-id="HALK TV HD" tvg-name="HALK TV HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",HALK TV HD (1080p 50fps)
+#EXTINF:-1 tvg-id="HALK TV HD" tvg-name="HALK TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",HALK TV HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771999100.m3u8
-#EXTINF:-1 tvg-id="KRT" tvg-name="KRT (1080p 25fps)" tvg-logo="" group-title="📡 Haber",KRT (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F331685130.m3u8
-#EXTINF:-1 tvg-id="KRT TV HD" tvg-name="KRT TV HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",KRT TV HD (1080p 50fps)
+#EXTINF:-1 tvg-id="KRT TV" tvg-name="KRT TV (720p 25fps)" tvg-logo="" group-title="📡 Haber",KRT TV (720p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3266397146.m3u8
+#EXTINF:-1 tvg-id="KRT TV HD" tvg-name="KRT TV HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",KRT TV HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F535260022.m3u8
 #EXTINF:-1 tvg-id="MEDYA HABER" tvg-name="MEDYA HABER (1080p 25fps)" tvg-logo="" group-title="📡 Haber",MEDYA HABER (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2230968262.m3u8
-#EXTINF:-1 tvg-id="NTV RAW" tvg-name="NTV RAW (1080p 25fps)" tvg-logo="" group-title="📡 Haber",NTV RAW (1080p 25fps)
+#EXTINF:-1 tvg-id="NTV RAW" tvg-name="NTV RAW (1080p 50fps)" tvg-logo="" group-title="📡 Haber",NTV RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2862710352.m3u8
-#EXTINF:-1 tvg-id="NTV HD" tvg-name="NTV HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",NTV HD (1080p 25fps)
+#EXTINF:-1 tvg-id="NTV HD" tvg-name="NTV HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",NTV HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2073292907.m3u8
 #EXTINF:-1 tvg-id="NTV HABER HEVC" tvg-name="NTV HABER HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Haber",NTV HABER HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1712849933.m3u8
-#EXTINF:-1 tvg-id="NTV HABER HD" tvg-name="NTV HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",NTV HABER HD (720p 25fps)
+#EXTINF:-1 tvg-id="NTV HABER HD" tvg-name="NTV HABER HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",NTV HABER HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1220417659.m3u8
-#EXTINF:-1 tvg-id="SOZCU TV" tvg-name="SOZCU TV (1080p 25fps)" tvg-logo="" group-title="📡 Haber",SOZCU TV (1080p 25fps)
+#EXTINF:-1 tvg-id="SOZCU TV" tvg-name="SOZCU TV (720p 25fps)" tvg-logo="" group-title="📡 Haber",SOZCU TV (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F960578312.m3u8
-#EXTINF:-1 tvg-id="S ZC SZC TV" tvg-name="S ZC SZC TV (1080p 25fps)" tvg-logo="" group-title="📡 Haber",S ZC SZC TV (1080p 25fps)
+#EXTINF:-1 tvg-id="S ZC SZC TV" tvg-name="S ZC SZC TV (720p 25fps)" tvg-logo="" group-title="📡 Haber",S ZC SZC TV (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2466905700.m3u8
-#EXTINF:-1 tvg-id="SOZCU SZC TV SD" tvg-name="SOZCU SZC TV SD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",SOZCU SZC TV SD (1080p 25fps)
+#EXTINF:-1 tvg-id="SOZCU SZC TV SD" tvg-name="SOZCU SZC TV SD (720p 25fps)" tvg-logo="" group-title="📡 Haber",SOZCU SZC TV SD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1098172953.m3u8
 #EXTINF:-1 tvg-id="TELE 1" tvg-name="TELE 1 (1080p 50fps)" tvg-logo="" group-title="📡 Haber",TELE 1 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1025979520.m3u8
 #EXTINF:-1 tvg-id="TGRT HABER HEVC" tvg-name="TGRT HABER HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TGRT HABER HEVC (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1355881287.m3u8
-#EXTINF:-1 tvg-id="TGRT HABER UHD" tvg-name="TGRT HABER UHD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TGRT HABER UHD (1080p 25fps)
+#EXTINF:-1 tvg-id="TGRT HABER UHD" tvg-name="TGRT HABER UHD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",TGRT HABER UHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3562740054.m3u8
 #EXTINF:-1 tvg-id="TGRT HABER HD" tvg-name="TGRT HABER HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TGRT HABER HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1907154704.m3u8
-#EXTINF:-1 tvg-id="TRT HABER HEVC" tvg-name="TRT HABER HEVC (720p 25fps)" tvg-logo="" group-title="📡 Haber",TRT HABER HEVC (720p 25fps)
+#EXTINF:-1 tvg-id="TRABZON HABER 61 TV HD" tvg-name="TRABZON HABER 61 TV HD" tvg-logo="" group-title="📡 Haber",TRABZON HABER 61 TV HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1840643644.m3u8
+#EXTINF:-1 tvg-id="TRT HABER HEVC" tvg-name="TRT HABER HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TRT HABER HEVC (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2057965553.m3u8
 #EXTINF:-1 tvg-id="TRT HABER RAW" tvg-name="TRT HABER RAW (720p 25fps)" tvg-logo="" group-title="📡 Haber",TRT HABER RAW (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F93108665.m3u8
 #EXTINF:-1 tvg-id="TRT HABER HD" tvg-name="TRT HABER HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",TRT HABER HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F603651638.m3u8
-#EXTINF:-1 tvg-id="TVNET HD" tvg-name="TVNET HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",TVNET HD (1080p 25fps)
+#EXTINF:-1 tvg-id="TVNET HD" tvg-name="TVNET HD (720p 25fps)" tvg-logo="" group-title="📡 Haber",TVNET HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1738739277.m3u8
 #EXTINF:-1 tvg-id="ULKE TV" tvg-name="ULKE TV (576p 50fps)" tvg-logo="" group-title="📡 Haber",ULKE TV (576p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F216740557.m3u8
-#EXTINF:-1 tvg-id="ULKE TV HD" tvg-name="ULKE TV HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",ULKE TV HD (1080p 50fps)
+#EXTINF:-1 tvg-id="ULKE TV HD" tvg-name="ULKE TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Haber",ULKE TV HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3641991612.m3u8
 #EXTINF:-1 tvg-id="ULKETV HD" tvg-name="ULKETV HD (1080p 50fps)" tvg-logo="" group-title="📡 Haber",ULKETV HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3203334343.m3u8
@@ -1900,94 +1860,38 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3382394739.m3u8
 #EXTINF:-1 tvg-id="TÜRKHABER TV" tvg-name="TÜRKHABER TV" tvg-logo="" group-title="📡 Haber",TÜRKHABER TV
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2012038243.m3u8
-#EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Haber",TRT Haber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Haber",NTV
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:-1 tvg-id="CNN Turk" tvg-name="CNN Turk" tvg-logo="" group-title="📡 Haber",CNN Turk
-http://85.117.61.84/cnnturk/index.m3u8
-#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Haber",Habertürk TV
-https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Haber",A Haber
-https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
-#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Haber",Haber Global
-https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Haber",Halk TV
-https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Haber",Bloomberg HT
-https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
-#EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Haber",24 TV
-https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Haber",TVNET
-https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
-#EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Haber",TGRT Haber
-https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-id="Flash Haber" tvg-name="Flash Haber" tvg-logo="" group-title="📡 Haber",Flash Haber
-https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Ekoturk" tvg-name="Ekoturk" tvg-logo="" group-title="📡 Haber",Ekoturk
-https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" tvg-logo="" group-title="📡 Haber",TRT World
-https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Haber",TBMM TV
-https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-id="Lider Haber TV" tvg-name="Lider Haber TV" tvg-logo="" group-title="📡 Haber",Lider Haber TV
-http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
-#EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
-#EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Haber",A Para
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
-#EXTINF:-1 tvg-id="Almahriah TV" tvg-name="Almahriah TV" tvg-logo="" group-title="📡 Haber",Almahriah TV
-https://starmenajo.com/hls/almahriah/index.m3u8
-#EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Haber",AS TV
-https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 tvg-id="DHA" tvg-name="DHA" tvg-logo="" group-title="📡 Haber",DHA
-https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:-1 tvg-id="Finans Turk TV" tvg-name="Finans Turk TV" tvg-logo="" group-title="📡 Haber",Finans Turk TV
-https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" tvg-logo="" group-title="📡 Haber",Guneydogu TV
-https://edge2.taksimbilisim.com/gtv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" tvg-logo="" group-title="📡 Haber",Life TV
-https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-id="Mekameleen TV" tvg-name="Mekameleen TV" tvg-logo="" group-title="📡 Haber",Mekameleen TV
-https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OlayTurk TV" tvg-name="OlayTurk TV" tvg-logo="" group-title="📡 Haber",OlayTurk TV
-https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Haber",TurkHaber TV
-https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="Tele 1" tvg-name="Tele 1" tvg-logo="" group-title="📡 Haber",Tele 1
-http://109.205.187.150:8008/sunshine/JjjT-MNOSP86Aj5BoFU5kHqcB4GZLbwDaBhMl6IWjUQZNxC8bcM0Qm9NMRmXXCnzRnHJUM6ulPnEKuzZ2gA6fzDKBSW2jbOY9xPHbocMXY8hMxb6YNyH5sKnEuV6WICoHPVK1XmtD_m3W2j-qFQHgBEgroedrNBXkudiguYNxwsyQB0IUucqyfk4hxSoi72y4gfuuUZEjyMy7FqIN_XI1thCu3dRQkWCfnVUQ8ezwG3MgqYIa2GIeY5Nf5NNzn6a/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrAHaber.tr" tvg-name="4K TR: A HABER HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: A HABER HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4grXbk3q8OO-Tahr57MLYcJsNusVR1Dn454008RjxN51pZ-qh0ivhLEQLVgrTfXy9A9WgtNziJNR-a3PfpJDtwrHVjAPScAdYcDRsoaQnn5CQn4sMp9ihqSofl-IZ9CJ6p0pxA0vXEqIobI70xA4ZfSDOo71q4Q35zwI33Bst9f8eR_bCNncoFAtgCX9fbBpR94UffR7Kom2seND_3E_VXu8CYNI5z6lcq1FnJO17OdLWNwHWP4UdTCc-gMOnOkP_gpQfOIZzxgyNNI50yW_p70BT3-AWlyt-iLWZPlOkP36A4-D9rXw6BlbyedIfUNE/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/W7uyJlkI76tbkZk_wj77zPHUaq0TZJu8uLmFpqCtjw4xpG2XdlGpfjAEppxiTWk0WTPoiqfgxiaeG6MgTR1smSH2t1c96j1ZTd_BIrqtdRDAC5gbBPhKwNSjkYcTqtvgeYy8TuXET6NTt9gY4ZRSX_UjjLad9yb3aRTVZ7NfwzreygRBp5pEdb8dyVs3Iz-7eLL_Cyg-zaLSS0WTeHc_-rrWiBhQ4dRIRw7PF18grpdjlDOvNQxwWfOfQkrfMOirDRkMO77YYeM7T28t4QALTFibz8woTxFaiGf1FxSjpDJnE30lKReaOVSR1i_NBZ2M/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBloombergHt.tr" tvg-name="4K TR: BLOOMBERG HT HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: BLOOMBERG HT HD (1)
-http://109.205.187.150:8008/sunshine/C2TvNc3fDeQ0kpn0J32lpwx3AilD1QW5SKAyh2e1xfnQJhH742RrlylTd41o3XDpNU9C71fkEsgx6L2tHOhYXzbCwmNdy_pFZxtZGfwSnNdJ6vYuNKonk14shXwu9F2CqY2ZLf21hPV5-rUeyDQnP7gRoJrA8FW2s49eN7bqpHumQcLwdYDRaI57J0yFiKJdsA7AA-O0DLt5aHlNFlsguDTi5Uck2UpqVC8bnuLRlodM4DFdMA9RQV8DrolCYG-SXICZ9u75u1FRyRKQ7xaa0tWoqVhLxKt7m2LJVkmZaEKju6HPVLJWGUD6iZVgT-7c/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/II1FNyuh8VNDXbKrgnkUuWgV-STDCRACiTN2flUaXW6fYvzhgiR2sS6Xw6uVHivNihiVjo50uoWr5gWbnYBWqJCypjOWPOhbMmW8Mgo1cSAeKQj_4-aVktD-ADOeXcA8c_PugG1ugBxhbJERe9L_gdljNlEe9U5c52WvToVxp6jCsKE0VCV5r5oijTFziy_pwZn7bd0QCVgBvYaNdPgEa58AAFhBz-buec8T9qsialZG-9LQqpW-P4JZCH43a1XdD_SGXzlOBnfO5zphNC3AZJwpmDX2AqdKwRo5ZlcFgNoRCzuBklGCr5wAMBqBm8-J/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrCnnTRk.tr" tvg-name="4K TR: CNN T RK HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: CNN T RK HD (1)
-http://109.205.187.150:8008/sunshine/VWqP-qs3-MU9ikYs2tL8BVckHsp0jB0CBwtxMYqYAifxihBcaslHrV_5uOQt4x87BLpNRqPD9EomouCWwg6Y6Gv4WclN2EN4WwEnXecOhB6kAy8T1I9BbezFX3oBgjrilkHOA4UI58OrkeYuhYmknsC4BWIg7Al_hH7pEt0wygcr8KVdgZkaTwLu7PyjtGCqlPYIjjK8ly0-no9va-6YF_MenrxRVokXIq3g-b8NQvvhSF7Ek7s6YQ2cssttNC7hrtRMAxFCrAmugz1wia8N7qJOhReTSl1WnyaVKaC1fSjgms_3pbMdkC-ljo_mezPH/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/ew_qvo7iQScq1uc_YmKgprxuYUegGYf38-eGKPogHcnoxnsKmDwvMgVNISGJSMZa0fBxW0y_JSXwFENzolIn-X2hYkwOcCP02s4aywcnKUiWmoanY_q3hBUKSJeuhGJIBIQmvYEX00YUeobpwXmczu-udiDKA_KAAT-c_hY7JGjS-ShcCbSykHgeWi2hyeZmiWEW_7Nzz6qxLxKG-b5E1IhUUzoYot99WOjEIWR_wv681uIoH9UY4HPYdKAkL2xHidORI80mdEEgglNkz5tu4WQuO2FOyh9qWafNI6AHHvJH3sXYE64EmSImcN_LQW8d/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrHaberGlobal.tr" tvg-name="4K TR: HABER GLOBAL HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: HABER GLOBAL HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IjZplxbHTSeO8tSIkYOHbEem9l0QgYeAmiIT2X0GzUrltSEGBm40LYdYbC9j7p9UM9Zb9iWxxfozwVPZjbdR95jF9elFIAMvEVV304bTa3ED2B00K8arn90NdXP7KcyCGKN9jIGuVGJqiYE5zIu2CBI3nYkdl_MGE573DKn2M-XfUmMAT2Qku-kdJUywZ0n1q4K39KjQHdbD8NRkDnmYspUjfBZegxFWiyeMFRng4NRC_iUwk3zkAl0lx5Hzr7oGnuJEWNAiAvdZtV4dluw8Am8tK-7Bj_4usYtn2oMjPme3ktnBnpmTFI9s9YZ7OvzT/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/l90XcnW9CuguQxZqFh0drKuo7BLyxWTbNQsrTsruU1hEuUB2T6ZNkGaXIncQmzgzz95ZgTFAXwj0PeSjgicOf5ajT061wOhSbKC-UUfTAdDqY9P7DWFRnyODdKorrvW3uJcaeyOs5IehmjMRGX0l0Ic3wBOcKmnOWQzrfub-QOWrG0pjRL1tRzirA6We-w5VkD8LmOJ2xPuZVkFjZB0rPBP7PTk5NBiRgPhtwfj4tFg7HdI6pYDFWHuKlwOivZ2I4hQecsb8sZlLuYCheLg1ULiTh2tA3NTLnAG_9NFIyF3nujkSwwAQTr0VRhmsA6dA/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrHabertRk.tr" tvg-name="4K TR: HABERT RK HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: HABERT RK HD (1)
-http://109.205.187.150:8008/sunshine/Ky6QGIRYyJn3JW_FR7MeZDoyd86UoKr6W3cl9GgTWek-xo5LrzzpFB8JjWq7LBn7Xg_RZ5QLkhqQO0BxL5h3JlFxmb4eOseJPeDJGhgFRXHpvJTwvTh0stTni69QSztTo3GW38NmdSo6Qq5r78bQPzROdtinwWqS1W7nLdZPMKrJN3ITzp8JdorgfMTj83rELcW98A4xyRQGMa7CWbwG3Qxggi2RolG5Wp8O9q3UnIoA5SG6m-YBH0RVhEo2F_pKnA7y3ekUM_FvO4vgCiOfqdDo7yyGaWjthjZRlHeTkWVRZ3H9B5goY0H3LGs3367Z/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/5DDwoYiCnjCdGoEugTSf2GZAhYU2GZJ03St6qLK_n0qr00d5nl_cVzU7SZgyDEBZW4bY3RBWFuNhRVLKM1Sg6ViqGLwI9BvRqrz-HZ59TgAOg2jgUzSoKxFQ30AahfDYo8G54TaNL5eJ_nIVy-Muepe9WMbur8OXxPpVLLR0nkOgM7MEFAGvuHNTZHwQYbxaeMI9Rn9Se5yaS3GPDAmNk6nLR1xdmpdlftbn4UAyaRbbN-c0MvW35yL7uafOpI0JzUbnJExgggFTp4xNQlH_BzK281jxsUE9LGs-J0p252JhX1lgUIRLFxf9DDnbSVuC/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrHalkTv.tr" tvg-name="4K TR: HALK TV (1)" tvg-logo="" group-title="📡 Haber",4K TR: HALK TV (1)
+http://31.43.191.154:8008/sunshine/gAMA_0iK8U2l4WYRePgYWDRciC8RbXOQjTUjqIRkOVwMjcvlegWXLBaUdMvs7nPPGSikvyeug4oJZnEIr_415TxoYHNzmo8mWYk7ibD9yAqdUd8pVXRo6ENfXmcVM8HBVZskS5oH4oeVmVrWm0EYt-uWm24HfA1H739vVkwQvJJ1KrF4-HFrdgsn7Bk0wZI5CAP9pfe1IYmMSRTU5Rnutb-u2Y0rf-9hkWWoDeX2ocW_tk8a1CCRqKhGRD7YnQDusbiUrGkQEUtr-O44JQRBARp8bodd3gLGoHGRdCOuKrVau6goF3y7uux5zMigS9ei/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNtv.tr" tvg-name="4K TR: NTV HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: NTV HD (1)
-http://109.205.187.150:8008/sunshine/ufKf17JE4laKNp05DkLdZdgHvcwetuk6tUy08hYtXibPHtS_E3MJ_AEn1Aib74ys6dOL3Xads--HMPjmyOSMkcdwLyS0duYKTfTw2jxV3YgjpJCWVL3GtEyQtSurVqxtBAho8ojC_U_m6nDqBFh1FIMG6VdoNaJDWv1Mf3rGdPaImNMHbkYUoF8QYVlAsP5XRH9t3-vNvzB0Cvj_a6z-GILag1f2nZIRmcrDvBXht7GTC4urWACxooRPpV2800hjecdm_1dL6THMoc-eth8NZEsLN-aob8tKvk_6i2lIbfVXrKNsVvRaG12MQyc1xBGx/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/vJ8I-x0CRi0x8JhTu_HfdLQXfh__WbKsHQohFaM9aj7vSDQAx99Dl4Hjqn3LxFNQIR4RRo0iiwlgmt1tsP6WQ6JWn855fuxZQD3ugS3IKaCnbqmPx8Fz_hVviIM8IbLbwnhkstxBQ5rJlxzAgvSdDxolPvsAA3GU0CJT8Em6dNi-JEMkP0ITOUHM_sU-h8sVl_qwegCMvdODMon6mJcoy63SdHgdpS8eAMwMJSAiwaDXgCOQSbA_Ozc23U7Ly5T95w9oG2TFrT1UMXsapC6ij8-F4Sh4K2vsOuf4REKMYWnKQMw7jQt9bVYr8Qu5wT0E/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTgrtHaber.tr" tvg-name="4K TR: TGRT HABER HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: TGRT HABER HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MkIUgK98WXMPwQv-1jyuLAcTBrtWs6-Wzvg0u3xfhLAhwNF68NbfXrP-2pYYQskBF-CekdDymZz4D5ywlZIseEjhv8HN4pc9rKmiBx22vzMQkqQlQRVC9J5-VBUYVuEFyh41itggA3kD8UOWs2ftQnd8Y33eTx3w86zNSJWNW0nGLgzwYRMJmYEG0ubrMsjzKk6l5KrPfheuFy6Gsz12zIODkMSo0U9PXo8EWhTDsFJk5oRDefJlNQ35lfrS4gn_e0QR6Me3AUMDNiwJiiTIjI2hqMFnKl6J7NArn9fwWpW2aKFgsoz7insnF_Yc_fk5/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/bWm774DcJial_T0PPSnYWkDGvVXDfXu6H1W9sDFPiJqY884ra2FEKu_DHWI4UyHEiNC80dmfrFPzGkeQnamAbqaQEm9cNj8YjoVfvBRqTiOiQylEKlbb5tvV9WQvHq5tkPphpMmLhMhMOj8oDWaOkCaVX7TojH6nFjN7H4kha_xu5jlfCrWJzu7NglRV_15gD5I2bKRpV5bG6sSpxzV2eg9ZQvtUHoggY2okAiOEu9yaPNgbvhmtcWhSBsglFsrSKb-M5MoSnJ3ou5WKJEyzG1qoA54HK41E4o-0a9meekxzA9LjVb5GK1mg890FUBir/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtHaber.tr" tvg-name="4K TR: TRT HABER HD (1)" tvg-logo="" group-title="📡 Haber",4K TR: TRT HABER HD (1)
-http://109.205.187.150:8008/sunshine/-XTYqOjgtvgLrXW4auDWG69_xIwxSdulcsMv0pgU3X6PVnWKmKQFVg-eTcKMjqujJiuCnO4RlsfWhrewCfaXWvcTi5FwJRPQhqeIOoeZF3-sZIgEJ5XyfMnOURVsAt14DKtxDTOlLDluwWrDh6SSOgfrLkJxye06ZI1oaAW685NnGxieP1vlxsbVvKC2MJrOsyXFR-FkLXlProWFFITe_Ljr5dyOXp3FKPRViKzltY1-pR4vjNmOg-s7LEyljZbeBVt66j1SvT3evTCqTIF4cRisFr8vtRxQd8naUqkReFH4x2D-x3BSnzyQ_vAu0WRY/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/qLh26LtWPzdrhWnJtIab1SThT7tWaB7eVGhxrsDFT9AOaZp8lA0P6VAN2lfqCB2ohrkTEWBxsxlvBqp3-V0Re6HWFVUjcJhlOuSvuP_7TTQmVeGhfL7KwmsQ0iz3I13H4tAJFkg50H341G2TDeoNACeiKMCOHEosfV6H0bqQLMAZZyq5X8RsW_QsA6lZ1hvV2QADQ5Lqpyy7ljDecWLYrzZZuAsE1yYvzo6TuK7OSci13dHEG_r0oDM_Ld6X4AqO7eewCzusLO8wb0djt3OIMO-2S895c6TnGOwwqCSmQikxUJhUx7jtsjT78TisGn1V/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER (7)" tvg-logo="" group-title="📡 Haber",A HABER (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uLQKUHLO--fkarMEUwQLwadTkjNuBYYK-S6mhn9mi9hLrGr9ifgHpRoJLusphYQ3l6joosk94Nl-xzZ6bqUSj-WXItrg4i6vqHPwJu26iSdaRG_Ysjfl1JLFIC5FNiNS3pbDZzhhz0DheefhpO7HzOoV39ausPhCiS8bzCM-wpuyP6Z8iAkflwZ51NK1-miILWDB8eNt1i1z_mcJjEbq3ECC2ySyvau1k8LrFDN9UBzRzsXfUXYSgbjL9dOgWd9vNNnpKG296CVKFec6x2P1Mv2PbsctAc24PTKJXsXkbhbggdDGPJv8w2hdoF5U2r2c/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4NXVSIJ73krYYdg1nhh5YIJZbUYSJRpUzeFtoJsjzXKg8QGI2Mm6m1-I_YulpInRsv-0SgNuk-E2YFOpexur0R9qfwcOk_w2uiK2MJ3hfhH9c6GYMZKWUPINloV2dw9J5ipWfnlmR3-6qOJeD8q1sjjqHxLsgBLbsw-RkSzWPKdaBDWYeqUEIi9Lw4eocdDxEpeGxwV1zdSITWGR1gRZHPkLHrld6xyI-RCH61gjFxrQXfmFuW9dSTiZSwnVHPbQtKG7hCvxEeFLfPw2BgvwwLfTzhiSxk1HOhGXnaYs7efCT3ssfup7QBEZgK9NciOe/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER HD (1)" tvg-logo="" group-title="📡 Haber",A HABER HD (1)
-http://109.205.187.150:8008/sunshine/aVdXAO6rDkza-HgIPK55Ir6k5EMtXrwTjmLhUgafGWPFWPSgouV2SiFCRStut7Z7HWQS_R1YMn_ayYOQIuQ2h_xKsi6rH3FeyomrIyV0e_ediVJ4OTCCI1WJhEFSUzdcnvO4kZyY3oRCzYHB56T7JXLXoSc2-gF5ElQGphdcVV0cbQfjDgarOZd8zXH7nEb2nLrek8SVcJyCQN0Z7Lab1O1rS0V5HMCTGk-wDQWhSPu_YAPd6KUN22vCYHQidlmTFicVv5sP1OtHofMCiiuZ5HET2ukG4cn0Dgpo306akwDbZnaqb0AQzPaH36RgyvZA/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/p6DqAj8gyI_OOEPytC-lnX8U_41oVDMPa-wQadX2PF-oCtlCzPP1OS3KwtxF1TYPtj7aX1iR1zXYZ1984J7b7_iFpHPvHYu5amaAk9xs1Bo5z7zhgTRYqjhyE_B4qPoyxdNCdDeVqj0lOW8QocJImi-igl5Y3NIDHHKrMcxeYYgzRv36ehW4NjpLzk3D8MO4kb0TlDVa5cQVFME_qFjEXFrbmTaTF6c0idftC5yqYuwmd9LAnOVn2L-VVV8yndLy089D9AYnMdpp_5DoSUx9OktziZF3NCneEYFMIWM-TojJpQqMecA2gYtwtfx9iBvI/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER HEVC (1)" tvg-logo="" group-title="📡 Haber",A HABER HEVC (1)
-http://109.205.187.150:8008/sunshine/tEVbeefLbQ3W6CsdCT4t4Tf5DrBslkv7f5hbuaap6lV84QhUqe2lSa1VVfneGI7b43sQ9xMggBbdua7HxSgOr41UORhzCS1kdmPaMo1YksBP3_tfeR3fMCxvL1nEuKOF8vfIaiChFctQ7TxtMqudpBnxEnr7DH3RsyBaKGV1qeKhUzzAocxTQ8LGSdUGXyaMjOCTDbMMOdpsRvYUPNKEPs87r2j0A6g_MdKNrtQsKdz9TV_EgE6PKddCn_Q5k_bIL17ugSb-WkgiPwxQ9rNHbIyKY6VnVE1fIjOf4e5zypQgDfegTKu_XxrFIIXWo_SI/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/3ggQ1xd_3vMAtYxM8KG8BL7Z3wJG7IArzOeafHeSoLl9f86P7QuN_E3EeKiTKnT-Oj7zmwoyAfQlOSy3ehz0nXIBEKbcnWD9ck8aiNijL1IUnC55_hSKGDiIpsX1xWI_DDPKoFwOB0rtz_RbS7wtcwd7nqzSefA7-aAPv_zLfztvz7y5FuCa9JV5mrd5mR01KdQ8-LIhkLZ0Hfg4aXCqlegl7OJ8YMP8PFaiwSuGeZgU9157-NWQ5q6zb-DeE_qVvBnKesJriyF_s94gTwgc3l8x7OnOlhKBPzvCrEZ6bMYR-DcAFPWj1uWTyKH31ffZ/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER RAW (1)" tvg-logo="" group-title="📡 Haber",A HABER RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uGvcK69DfP96BHBFeMiuWAHY6YyhVAZ2pSjb0AJpN8NJzQh45dQ2Gd3Eg1SELgIjguBiwzMNnLx92MdmyzndqLk6ZVwZsCYSqhOrbMdqWlQKpzsuHmYjpMNEPP1kSN7DkwvEjM8r8aVKoTGmEbLfbO5OgYn0Q4l8liP-pah_5RduwuBKkFfmNe6Rdg9rnCRIyWn2xSvCDnf4Tra8S0nIE3a6d1LcnUC3L0SLzusHXzW2S5WZ0-IXJdH2ApujwcKT8KSzA71NN02OIYAW4guVfe9KCteXRm8IPzn-E7WoeOZeKoqFPuWi19_WRTU4yXt3/hls/index.m3u8
-#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS (6)" tvg-logo="" group-title="📡 Haber",A NEWS (6)
-http://109.205.187.150:8008/sunshine/TJVgM5HCAK-2NCx3ZfIi-djM51JtOJxcaUoTKh38Y7gy1yP3LvOcp8B_vMk8uGVIWwIJ9OSxDpn5cMagzfs7A0CYseh9svMi4zciIcyxSGieD5AmKw9GTMm3oVSXdfRIpLLMKV0f-avrIrQX7XsOpZKI8BAcu-5lKmOfyASIeLv6J63nfjf9I0-jVomdY31wxNLm6_oxuMF2Foxbwt-S_yaYD-_hpzoqyGWu90ABuxqiqUpmidXDk7RonPDbCV6XNFBws8qBjZOllNzVCfBfHmLqeI9NHo80ACTnA9-63LpqdzgoNBqgSEv7ODTaMGs8/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jww3wmwYpB3xHXgTtL1OyzQ9QlxSP7kDNKZIBneuLLEilg3uyD5ZjK0jtyVw_I8ZhthRIbOd0fGmGSTqoku0MWv1Dm3E4VUd4ZcNjggUg0LZ6z898cju5yPFVTlqfnzcHlXEtXQs2tjA_Ip6TcyhMVOofAgdT7pWJ_1-FSLdH85VYZd_yZY798vs9OB72hlVzgr-BEtq9i56J_e-7xXmNGlkHeuXbO8cz5wV_4xsqvW51PuapnQZS-u-VbfBkqvt_yEYPxtoC9hDIJx7q3Rj7KAZyHwoVZi-rn-dSBfnfJXR_Mf-QXy2bKwd2n68u7Ig/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS (7)" tvg-logo="" group-title="📡 Haber",A NEWS (7)
-http://109.205.187.150:8008/sunshine/opEIazkQVDNNunLmOoiiOrRxjBtidmHTw286hrOSj2Wn-EQWDCDKQBAp9y_WtILuxbdV6kgA-ftrpPOTDwz6HN8jDcUUO8cSRQ3tnoJ8uutRVITcgxhtIFVULDtl4VINI44TMIOL495pI6FNLIfmZjhh-rDofgOSpRnRlroKmrpdUJRFLgiis__RL7cPRncCwAw9c_mYKxXEl22QPxKwG9AlyVxtARDRT2NGyRiQySOIncsGXdaKkVn-RfKCDg78DhNDVHPbPSK69MBAPew3jyS1efjK2hm9UzN63qAkdfsb9GGEfVKEDbPP-xzCvQhk/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/6O7nHw1S-46I-gxxuHkwM4MV4aRt_CzJ9-RA_0oo4s9iu4Qsf-xvFjdcHALLO_onrGmmxqFAk8xH7tWKqlOCfj1Z-CIMNWB-GCVVHmUPqopPkj4_Q4q-raulydVJDG58Nu1pLukqllY3pNTIgc6X5r2pbvupNlz4t0qwDjQub3f7ihG8lqrJTZ7EmKt1FVes53qGLrrb7C74zdZo-DNy97_r2trFwnoOtxgoUo6SdYRkif_EHRLdoMZKK60CLZxnDU3m25LF2ODnDonyushT0YWwmCZiDs_Lq8XT7D5lfu5vWTSdxFl-GLKQ6B4uKkI3/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS HD (1)" tvg-logo="" group-title="📡 Haber",A NEWS HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PBEtW3hId1pf9H3VpL48emFfsiX-NCAF7Adf8dHHPa38lxK7mOjgCEQi7dHmmyd9CKWMGEYO6GaLPVxwnBv2zKj3BDD2Kuv4Ublovxas0TSXWuPbfX3ScFt9xjkxSvMprJ6Ohvzg_y1yia3tzC3oVMc5b-LEncf8VJXmSCe2_FZjxd-1tUciJ5jYOqRuItMRY-1WABIztjor4JKlaDgyb4af8x8ETOKA3xL-x-mOik4tRcoSqQ9YzlRPFUe6g_aNuN3In4STjcdeoTxOvMSRN7qUWP6ZA117Lcbw52SWiygJD8SWC0-gE6ql3_seesvn/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/XsQkddsC8UOMtjw4Y4F4X__Q2ZSR9uD72o3FuXnh0HY0UvdesB0P6c0ZAkBv9qMXWqKTZs0zcf51swr7nBYEh1wrbJPWA1vpb5lT3tR1dbtXOPjdqzfkmkq-BErEi5XXqoQVxUs8fDYt5Ix3H8bBfkaR6Sunv18ndr80mxONHDTJcg133v1XI9pUpxk_-VOJMn4EcxhHRvm2KVG8KEj_vBv3wvi_riJD6hZkcb72B1kiEaRya3k4B45pLnEyoKUgftObOskudwbXlML64fjht7iAvYz3hWckLOiDOF0badZqcPX0egHsGJ0HAuW6F11E/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS RAW (1)" tvg-logo="" group-title="📡 Haber",A NEWS RAW (1)
-http://109.205.187.150:8008/sunshine/isa1qpAwS792AmGj8qcWoZLUMkd2PcfXL_PRVsEBmonbsKoV4avJuJaSgseC076LsDsgW0ocWASU1yyczssYDsdepAYNZYj8GJWj1lGXneXPTvEsA0U16OAlzP8gwStwMdLnDy_eKoxJnP32uHJyh-Z7gZi4KfiCH-KFwat9ogZzWibChwYafYyV4nw84CiY301-3nLNAhep2qIPNvRbC1cfnJIXAo-OMNSEZhVCZXt6qshIsvvTkSdhT4SN_MSAKn_QmweAvdf2rTdMJsBCrU7Uq7EgPgLiP2lL1PjhSIc9aNOmBiUsKLK0MpNVOmSD/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/VJNxsr5uCoEHUiM-GOYIXoWzFClG_rFI5j6mOtqscTjtW5MkIsID_WljMo5Q7xuDNH3cY7Jg2W1Tirz_KmMGcvYpl3CZ0b1hxfDeKLEh_1BV3fB-THx5rQBld1gJiMD5udBJGURWY8vJN9ya5wZMH-pXn092_6S1cp-f8BbcWJ4sv8DzuDpWehHU4C7uXr12Ww-Zv9yCMC0wNEIST9fgiS2X9RrBLPeX_45fHgUcN6HFJzvolcuyRgHC5Uy_WJ3560Qe9N-tkRhceECJdBZHLeHkKvrlFKAL6ZKwbHqaghEXIDnhsDxY59dIcDxwb_3X/hls/index.m3u8
 #EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Haber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8#all
 #EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
@@ -2002,8 +1906,6 @@ https://helga.iptv2022.com/sh/cnn_turk/tracks-v4a1/mono.ts.m3u8?filter.tracks=a1
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Haber",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8#all
-#EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" tvg-logo="" group-title="📡 Haber",Haber61 TV
-http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Haber",Habertürk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8#all
 #EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Haber",Halk TV
@@ -2042,14 +1944,22 @@ https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8#top50
 https://canli.tgrthaber.com/tgrtbelgesel.m3u8#top50
 #EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="" group-title="📡 Haber",24 TV
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:-1 tvg-id="A News" tvg-name="A News" tvg-logo="" group-title="📡 Haber",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 #EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="" group-title="📡 Haber",Bloomberg HT
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-id="Ekol TV" tvg-name="Ekol TV" tvg-logo="" group-title="📡 Haber",Ekol TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 tvg-id="Gurbet 24 TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EG2T%3C/text%3E%3C/svg%3E' group-title='Haber',Gurbet 24 TV" tvg-logo="" group-title="📡 Haber",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EG2T%3C/text%3E%3C/svg%3E' group-title='Haber',Gurbet 24 TV
 http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
-#EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" tvg-logo="" group-title="📡 Haber",Haber61 TV
-http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Haber Global" tvg-name="Haber Global" tvg-logo="" group-title="📡 Haber",Haber Global
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+#EXTINF:-1 tvg-id="Habertürk TV" tvg-name="Habertürk TV" tvg-logo="" group-title="📡 Haber",Habertürk TV
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+#EXTINF:-1 tvg-id="Ilke TV" tvg-name="Ilke TV" tvg-logo="" group-title="📡 Haber",Ilke TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1 tvg-id="KRT TV" tvg-name="KRT TV" tvg-logo="" group-title="📡 Haber",KRT TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="" group-title="📡 Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv_720p.m3u8
 #EXTINF:-1 tvg-id="TRT 3 / TBMM TV" tvg-name="TRT 3 / TBMM TV" tvg-logo="" group-title="📡 Haber",TRT 3 / TBMM TV
@@ -2058,48 +1968,68 @@ https://tv-trt3.live.trt.com.tr/master.m3u8
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRT Belgesel" tvg-name="TGRT Belgesel" tvg-logo="" group-title="📡 Haber",TGRT Belgesel
 https://canli.tgrthaber.com/tgrtbelgesel.m3u8
+#EXTINF:-1 tvg-id="CNN Turk" tvg-name="CNN Turk" tvg-logo="" group-title="📡 Haber",CNN Turk
+http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" tvg-logo="" group-title="📡 Haber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 tvg-id="Bengütürk TV" tvg-name="Bengütürk TV" tvg-logo="" group-title="📡 Haber",Bengütürk TV
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:-1 tvg-id="CNBC-e" tvg-name="CNBC-e" tvg-logo="" group-title="📡 Haber",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="Ekotürk" tvg-name="Ekotürk" tvg-logo="" group-title="📡 Haber",Ekotürk
+https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="Finans Turk TV" tvg-name="Finans Turk TV" tvg-logo="" group-title="📡 Haber",Finans Turk TV
+https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+#EXTINF:-1 tvg-id="Flash Haber TV" tvg-name="Flash Haber TV" tvg-logo="" group-title="📡 Haber",Flash Haber TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Halk TV" tvg-name="Halk TV" tvg-logo="" group-title="📡 Haber",Halk TV
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 tvg-id="TBMM TV" tvg-name="TBMM TV" tvg-logo="" group-title="📡 Haber",TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 #EXTINF:-1 tvg-id="Tele1" tvg-name="Tele1" tvg-logo="" group-title="📡 Haber",Tele1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
+#EXTINF:-1 tvg-id="TGRT Haber" tvg-name="TGRT Haber" tvg-logo="" group-title="📡 Haber",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="TRT Haber" tvg-name="TRT Haber" tvg-logo="" group-title="📡 Haber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="" group-title="📡 Haber",TurkHaber TV
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="TV100" tvg-name="TV100" tvg-logo="" group-title="📡 Haber",TV100
 https://tv.ensonhaber.com/tv100/tv100.m3u8
+#EXTINF:-1 tvg-id="TVNET" tvg-name="TVNET" tvg-logo="" group-title="📡 Haber",TVNET
+https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TrAHaber.tr" tvg-name="4K TR: A HABER HD (1)" tvg-logo="https://vavoo.to/live2/logo/1064954896" group-title="📡 Haber | Vavoo | Turkey",4K TR: A HABER HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oI0nBwMLVsQul3RmLEfcCRxbZte8bp6uWCpg1mqE9APf1FF74nkLqPfoBvwB_7ny_T7uSVgUvFAnTtmfVAMEpdmD3cI3esYVmE5uFdKTIX633fV3ao1JIpG14bX3Ydh-t9noaMFDS2S98J3eVQNfCXU_Z9U8eOoayz4LFZo7TU0QK63MLsK7oRiWp9ctwPzRju5yAMBOC2qRGnPBXj-07TYpc0SJeTSV0VFQZvawVDJ6gEWtSkne13tGtNGumbTWafEjEHl1_1ob0T6rsm_TM81WbRbBjwH3pT9AK_GBbT2dEd5IBlbPm3p1w3qjDYKX/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/COS-1dTV4Gw05vjojjHqbC8Ocz5xQJ8SmUDg7-yjTiw-okXsv7BustywyefnoUMMaEjQLw6NXql-9mu9wFyNYlw0GsxlB2L1-22OSE6G4Fk3tRejTeJUI4TpNIYEnNSNRCWeAtazMpGkj94iZAukAlhjrvWpE70sseQ4u0d79lNuuJ9QKC7ASkLbwrcYHH9KKvF4HaCW3XBq2IagfJAS2KGK2kv1A5AAhQxR4keIr_aKOr5gz8GtQS9m0FQ6jhofZxNQoenSJ8NX8ke72zzhWDUe7aIcXFo6oafjGeJF4cOwN69h1i9u4AKruXaR19oc/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBloombergHt.tr" tvg-name="4K TR: BLOOMBERG HT HD (1)" tvg-logo="https://vavoo.to/live2/logo/3152079168" group-title="📡 Haber | Vavoo | Turkey",4K TR: BLOOMBERG HT HD (1)
-http://109.205.187.150:8008/sunshine/2LgADEW8rPut0r3f5H2D6trkX-0CA33e5nu2J6PKnC7-anGOoAEDpnje5H7naWe8zjdy2mWPOmUYEeJIJxfbpZF0_0UB-R0vwGVpZJa_EE3sqyj2faycOq3F3RdSphugNqaTw061HKJijlzC2_a80yTARcd38wNQ-v-HGVroTtFcT0BLP1fK2n4Eb8NRQf7s1OY8v4uwDAmgbumhmxIEovxhuaJHjvN7mGxf5FAmQm-Z5_pVJz7PHDa_FrvgsnDYzkiXc5S0LBaUn-YHnRooI71GdmCMIQhdf3GlSz7y1PFA3ej8THOM1L4ijJt8jurw/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/cnkroEDe01KGmdggicfFNkvp9Ss3cOmxqkFF7mbpH4t6ivumC4QnFycpeiy536a6Jvdsa6IeJeTU7BY7XGrFBCT86d8JmB5ZbnYIYdtxh0Kn-JIK47FO633oicEUuR319rC47VNtDhujjCVLD8oJmqjzeg65fVQFZKSOvwaus2eAu7W3sLk-lEoopnznIJz71nimBoIGK00dtpCEvS5wroTrSZIj-tSguaprbVT6hmm7Emvcv7XIzqGjvyavobT0uTlsl4CoKv7kaxH4hFnwqGIP5dO8CWxSjI7m1U_C-lIkjdFdxpb3B-_LEJ0Csu7A/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrCnnTRk.tr" tvg-name="4K TR: CNN T RK HD (1)" tvg-logo="https://vavoo.to/live2/logo/2056768647" group-title="📡 Haber | Vavoo | Turkey",4K TR: CNN T RK HD (1)
-http://109.205.187.150:8008/sunshine/ipSxtJoiIrYZBZUmueglJ3bQy5bwWMuMb5EDXBrliba0nWE9WoZ-1BhluUdEAJa4hfii8IwpPwrcraClRbSnsvj76hRvWgdi8smpfItr3j8DDH52_4to2nci2TMBI7WAKcNPL2G-CPavvdPpRoPDSXr9BpYDbybDtk4jVu8NwroA9l8Cgh1uKVLYuwBuaJYYkwU839CIPwnp5KbrSUPon4gnUNKgcsM_SmbbJYpKztSAduOPIDmAEy0bfqdUW5hLzRMj6OCOfGUZrCFSlYkuyhyAEMnXQr0tngLJIAs94eg_bZUtrcTd7C3ztNZjU-F6/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/r13S4Q2tyFXtj41oSgmengdyR921PChQs7ywLpm845ya9-sjTLb7CFiWBZHlmSw5cd60X-eJMGz0d4AEM7giso0vnyuKAU5i-4FdWjjyCQADtj8b1yy8SHH0G0aC4XWWwUBcGHobncphbmrCwt2TMwebw5cjJ7sup66UjKQgt4ypcFe-g5_3-BCIOWKrDSeAMW97bYa9YjtKSpbTIRKsHx8zHDAk0m1GlzpZzn6ASjppl5V8W-QUePdc-WMB9e4eU07Fs3WWCv-sjIz16W9f4O1dt571--G9Dq8D76CEZGcRiDUTIJmbpsDnikLPogH8/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrHaberGlobal.tr" tvg-name="4K TR: HABER GLOBAL HD (1)" tvg-logo="https://vavoo.to/live2/logo/1196626387" group-title="📡 Haber | Vavoo | Turkey",4K TR: HABER GLOBAL HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/x8YbzUt8nZBZXydkPRtZEGnIqw_NMiWfpVj1VXSRvGHJNjspjgmPV8_22vjihbNNseNZFmkunbwb3M_FaYFIgamqQudweB1rt5Lj9v-UMMZczyPKJGA5JtW1oLdt6pq2aHYHfe4iv62LT4MqU-B8wCw22jS8ha0vMtZoJEA0tVwh-zQRgApYYgMxrO6QHNkrkjg-OeG6T8u15Fo1caTSDd2iGW9E82dhlIhfWqvSILlXnhLZm8LCZy2IJBNbAIwiA_rckGudjmVkeAm56KlOk6jXf2SqMk1byJ43jmPbm6EItRF1HmnmrtyxVIjkcRKy/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/1pavcOvgLQ6L95nRcpIxcHxJ4Q1bJ0eDDr04IGn9461MqRN5qMO2Wb3etolwpkhautHNDFdA0z7AuaJmx5hIYKbNTtV5RixA2j5cAyjEUy5CExjcBMc0h_pMhJ17apCMr1E82NZdnWFajfgX5Epm0CrY3yFkWXwsFN-xANpr5Z2GnxCQGqQZL1lwRyIR7i0-jlA0BnqSvZufM9hfTG_P97NHUr4mnpJBTPqzvSWZ8lwnsBFdotxDJfugBXGuk6JYXzh1jjsRglMdCEg_pVQGgm2YZac3KdAMmoObUp99UygZeO2qUndmjRRJRWtuyW2q/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrHabertRk.tr" tvg-name="4K TR: HABERT RK HD (1)" tvg-logo="https://vavoo.to/live2/logo/4253369376" group-title="📡 Haber | Vavoo | Turkey",4K TR: HABERT RK HD (1)
-http://109.205.187.150:8008/sunshine/M9IUP96Q3npTFEzcGLA4RFUy5ydsB76lLzUluHQ-811JRhbOnSx_ffoytUY_Ji8EqFmOMdnxGSqD_4a2JcR2K2xvuvYWl_M2p1ymbb1tzCE7T3b9cyg-APiBNIDbXVOt8djddUT6eCkNFVyCEmkGfeZRwvQRPEartdee3Lp0HhahWoV7so7GqL9cFIrltN47zlWpcwEIYODBjaTBSvp7_NaqKsfxh8Ia4aVuQf9-ysJj8ptiDUbGYX4bK0FAEJnEQRp0cqXQQvH4IYCUJ7Y4FCS_mpYKdMk4FSAVPGL7YqerkGdqJrjGVTR93d2aE6nC/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/LQTieeeGsuF0iiB5xfGtX_aDrNl-kCHQ1ORX8OAIGpnodMqktIM4g_HohMs9Pq69wAUYSz7_E7qqbo30VnBrnnGRB7YaEJNxZFqVt62chRhc7LB1hdmEVSyyyTADPcOBaWV38UEnwHamk0aum0heXJ56TTca28CLG5eav-F9-njOcpERvhe-K_cfLaeMvozNku01L1A98hTp7A2Z0CBFYQ3wYWfCasfBmxXxmN-aqbOCQfH0L5OpL3v6asRBcJuBZz2qXaK8FSYTKHbdVdYf31pf4TbCyiRAR540QsibPIwUkbLYqWNLeUB1i7ARMKQr/hls/index.m3u8
+#EXTINF:-1 tvg-id="TrHalkTv.tr" tvg-name="4K TR: HALK TV (1)" tvg-logo="https://vavoo.to/live2/logo/1320391955" group-title="📡 Haber | Vavoo | Turkey",4K TR: HALK TV (1)
+http://31.43.191.154:8008/sunshine/s4Vug7y2ZmeP4kwXN1SrchZ9sN9VlV9D76og7eYgRX41DL2FScTPAl70U4V59uCGiiyugdmzZHvGUdGsXoNQL_NKPw_Wr-Zk7QSmqzK7OTOgc0PNbIZww0exi5SVLFpHeoc2AfVEY6H3WwtJqwcEKsjtejkcgGodwkENZKUVWnvn103yD-EmSiziFVKP865yqCvjWgREtoELUYZ8oAWN00vyechItzBmbHOXrg6RO4zBI5iIYmJ1KuDff6NQcoIuNd3k9Nz7rHcQlbcRGZPOkID0y3u8iPhThhF2V9YUPUNZxpqTonDrkOGX3rE_mAFg/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNtv.tr" tvg-name="4K TR: NTV HD (1)" tvg-logo="https://vavoo.to/live2/logo/2073292907" group-title="📡 Haber | Vavoo | Turkey",4K TR: NTV HD (1)
-http://109.205.187.150:8008/sunshine/jDk-GjnVWB7svSsW3_MSMhAjiMzric0dTqCOpjcT5uXsbINXhegAjOuUeEeaLKHUobee_lLRgYvVPMpZOECg8zU69_v7-hqqc9R5cqHw-Q8FJYPvdGy58nhu3R9gJMYHrMPSmeHrfBZqnKXJXI1z4dAIqB2mr4-sE4JljGTEwjfE7C-flQuTojqS-xFU4dpQuhTopsOTBR8gA5jE9zD6XKkgtZGDRwBoy3yAvmWTAmcyLaGN4MjNSviNlAEY7MB-zV1O_vGqZ8PiNHO9e5YaHOhKFD_pXY4NNtruXoXj_YQCDKV26_q7Is2iC9YCGfdL/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/znTBlUtxveBt-ttUgu1bCraujP1tA2EwNBBMPvLd5WcimAD9lb57rtbPyrVLpdWQFyIjY5ige7LnTAEam32QH1bvh6C8Tpn4SyVaiL1zD4WyL8UI8eVuy_Lxva_z970Vdxl9CGLctuxfS1tcJTvuuP_GZHCidmi3TbiHO2uywxCWcbP3K91Tp_4ePFBdhHNqloGJ4p3iT9lTE4L1z1LdhPOWvyQXD1kU9vvsKbNoyOzMV1u5jDQ0zILKgwaJwD_FE_m3_eWXzhWcg2e86o26JgID550GfHVJfzNawpKOpZcz9CJOJEWkHGJs_X3tv2d4/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTgrtHaber.tr" tvg-name="4K TR: TGRT HABER HD (1)" tvg-logo="https://vavoo.to/live2/logo/1907154704" group-title="📡 Haber | Vavoo | Turkey",4K TR: TGRT HABER HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/sIqxwFDAecbQCTSlx3IwFGQv4I-B7-vVLBuL49d26rbXlhw1NKMwzUeZ05A3ss9FyVqDkPyVO_Nc7l1yviMlZIyO8U9hf198g-BVJdWa1aG_pzfHRMLbLmcrrSuu3M6NlcT_BRZev2Esoc5AeN9Kkin_lf-AHp_VPcHom4hWsNfNnBRLuLkuM_vOhmLz8ejAtEVhz4Yj0P2667FecS8mVxq1HwOge_bhHb3Q494ezFRc4b5V8sC3TgeCf6jOHhHPWXq106xjsK4xZAu8aJ4MLLO6STUBPQRP8hR5OZ_VuPqvL-pWHCyR5CT2CFujEiqV/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/3CUJB_kmUfWlShipsc4cdAlOiWrDM_eum5PsAD1-p9DOH6xrpc19arHUtALtROCRbhn_YuuFCKhD5kJBzICOZp9FKEOQQZV4lxHbRalFVMJTXgLEn8FkNEpOTxtXPbNjocXhYRYgLB6e1THjthJL56_1hc22eEefsT5kD6Azf-w147pijjGIPCLhnCnUMkjBtWw7eGamDn96-WvVFdhi3Qzvz3lj0CltuIDrWkgTVcgE_nPYtzIrjmfxnsLlxfqeEB6o5jqID5eDh6fzYwXdYa808XnXyzpyLUAFHq87Z92hpwgLZKXwYR4tJSvOi38t/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtHaber.tr" tvg-name="4K TR: TRT HABER HD (1)" tvg-logo="https://vavoo.to/live2/logo/603651638" group-title="📡 Haber | Vavoo | Turkey",4K TR: TRT HABER HD (1)
-http://109.205.187.150:8008/sunshine/P3ZkSlF3HS5uesBAIMRkJDaxx4_Ttlryc2vh4Wilz-VS9keQq267p4r_oKmwaxsMvYFDYKmNIY8gXe4WKpQ-3-Fqg0LwZiJfBYgpOWe7XDsUj7W05gdpMVzUiRNUFHuQLG3Z4ArRG3Tp_DRwVQMaWy2GzizDCW6cBnVdQxhCdaqtxHapMhfk2UaHz3LdlbstwiG4387cpijqQJ-8_QmZ7Zg0-oxd5gMbhHzWFuQKCQ1Yk_DYT_qiSD833PWi8fjgmdrdRWVfuH9CZKf_0D0Xg30ewkTM8zbqnyNM3d-GM64EvqhBC8KGz59kypjOB5z2/hls/index.m3u8
-#EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER (6)" tvg-logo="https://vavoo.to/live2/logo/1596095882" group-title="📡 Haber | Vavoo | Turkey",A HABER (6)
-http://109.205.187.150:8008/sunshine/wYd2nskV2l5mD00tnagGzs68cC4Ysyj4NNO6OIzFJ9uEJPcpgoqGoXCREMx_qQxHZnLJkHDjhTcC6_zDuTonzsmqQ_oAawmbpRnQp_O2-Yx4eO4SxFx8cu5-oyknZcE4UNOFvl8p1w55-_p-LMSiq_WzSWCLlg3KmhRMQhYyE2bG7MgWybglU9ki3PvOGMT46zwU9kSv3vITkqhMngjhjTHaY2VXSIr24qaHq5d3I-GraS1BM2v4qY0elqw-pPCFqub16igFYo3P3fuMDfEbikhz9eQ8yIHgTJZR6mCgVeY5POIniroC2M80vMjgBT2L/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/LG608iEQ8B6Ja41acdo2pNOAb0Mq5etiLyqwujIpq8fqUA_HFOaSCDV7oVl2zDGl1em6AfbTIOvPHn0ODCUrZwFpm8TtXT1XifHDkCz8HLVWdRm3GebpbJdZCj1WZKxSUNgEkVlzjvSJaZ9yXSqrm1VgLs1O97LA_btWTSD48Yr5-x61gdKLOwklv4mSIo1LBsQDxya7iqkl-tpzspVz_pMt3jtcaHw-cKL3nDaFZHkRhDIcMqf3FLEixoGDcu3etlt_tI1--uOIrel-3MeropJE3tTNXL0qpenrfb4UWfcBX3tOaUchBt3HUxhmZ8w9/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER (7)" tvg-logo="https://vavoo.to/live2/logo/1174108535" group-title="📡 Haber | Vavoo | Turkey",A HABER (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QtsDOOC7qUWscO85oWhJoWiFu0v4j3gE7KjnAlZw8T95H0f4mOgnY7v-3FQhVKcPBXJm8nalFnglIzV_qO4Qx4I1QHK7uvz1rttAtMoyhyraDUneTCEh-pkKgdDdWne5cxbu1ynX28KT1GSxsd-fRJxFFMdYlDzMKTU8KU8gsjiduotduAS8TZZjD2lVysMDGpgdo6YZwv8DYM5xHeDDGqoMYWXROSLEgdl38cdfCQgM_0cNhUR2Laajjmjv7LBiDtv2yLWfbE8wpLXAkxc4YI7zKeI8GYIe_RMjzE-sIJn85R4uH29a4okDIQLLBGUr/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Q57wqSIfA9BUlN2_jTEIre3qH2nd_j8Ojvl5vFi2gfaoH1gfMhlV-KvJQinMCAtpddXXbMnKhg_3L9cvEQi4toeWqRwKaIL7_bl9JJMjMe8V0mypqN5USAceBCPquPmDIUWHmUL8mUwaU9z70RpzXiUBpCta82YRojfXXxVcOygajUIZvgt048oMIOzcXgnVHMf9_241yTnh_lu8MRk0qy9notgpPrT7u47YnBXWPQit-kU3jqsFFm9q1mMH1WYr3PdT4_mfj0nw3532saNg4gn6Jko4attWyFEfwPGUZAo1PcGjcl082RPsVOp_0tmh/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER HD (1)" tvg-logo="https://vavoo.to/live2/logo/535272601" group-title="📡 Haber | Vavoo | Turkey",A HABER HD (1)
-http://109.205.187.150:8008/sunshine/w5RE7q3885s6M9bMBWm_TQLd9_oums4boZ20ZFIP_IGVmIEimS0xYMfDLjuH95Imh8Wb5VN-jkhAO04seO1KjWpJdtrCJ57uREE5vVzrJMYYWxQpqw7TBkvSNplhpxvLa47-irlERev-J9gofwOdN9jC_kWws6KsivT-gAqzAYxgOK8Zs7ChtrjoIYhwkYrdtrazUIKg_ELg8cCUpn-E0Rk3yc-EoIk6BZAx8IL8la2rlnlrxKe2nB1Y3xQSiJRUZAmig5UZkdpvxPod5_6OY9Z-cYZ_ZzCHtK-zuLau5gqfen158Gu-I1yEk03VAaWn/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/Iac_dzayRPbFrHEtqKied46zgctFDzmZEncvafmpAm_G6jzTK27vDNPlDDvGMESFa9c24HG0WFfEpE9vGe3KB6wy0zWxm5LOQdwOpBuoIvjfI3ce34y-ZlFaArm5toNTrFhwoK5VttZBHZp7vhs8Tim5A42gtpw-WU74JBQgmL6faJqVCeqOx67ZeZ3hn4-XZd2lvsYJrLmkcOacAjTYElvMLVa1wh3RiJ4ayMqXrh6j-lPLMbSo-afBHtaIXm9GyYMzAEm4Lx5-4fMfBz4HKBa41jZk8kzNOw3ZCo2LfYQytvAM2ee6fTA-51jAB_KR/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER HEVC (1)" tvg-logo="https://vavoo.to/live2/logo/3766846723" group-title="📡 Haber | Vavoo | Turkey",A HABER HEVC (1)
-http://109.205.187.150:8008/sunshine/4hY5SPMmkGOqONAeRORFBfxzilp8wMEzCEI-0Zoa8yw_IQj22iy7XuZ89dt_WQvHJ0WF6Al90-gCs0SqYx9WmCv0Du8Ag_tHjVOXRovMvx7jRqweQL8_BIS5HVwuoUkg-T_HLcxAgcwmiyXK-J7GxqQNNqXyJOw16z4k-Gb-86vcMAWIBVrr71aPy14LP7DiKLunarKnGyFj3HE7-V8sEjIFmRr_91EBrr8Cah6ZBOfUYf4_YotmlDbnQQmplF9SAAx-atwItN1X3UFXk3PoQzord4DIp1nxzfnnxNuGCEYbMpGroGk9Rb5-nX5Vxofi/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ALXKoX-o3vxQPOFHw3HCIMOCTWM8zILVWayDGRZoHfQpEkdh6g5SInYEYX_pvylvFDdZxHHZd-y7Pj27V1bCsjb1UdJdtEA5Vt2yYnGo8Rwelevq9Bs-B1TiaPTZlVB3Gd27igTgvgwhRXJS39dmDbDdaTI5NnWzriV3rgIDBQSFN0LwZXUoBbqvEOX3gH9L5JZ8UOS9_vxmWPTJ3H9DgXfCxdHMd8JspddrkfPt0yqCvyW5V1Msiaj9nZUkLDJmhFI-epeli86808IRKr3OYigynN-bdCEOJ_5vl0MedW9uSgw9d1q_44pDwShfxY5T/hls/index.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A HABER RAW (1)" tvg-logo="https://vavoo.to/live2/logo/2511732024" group-title="📡 Haber | Vavoo | Turkey",A HABER RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/H8dIwB-XQsQQagmKn1pg2ML_kjpo0RCtn0uFNxoQmOKCbMaPwoUcQEqCD2u2WgROHFdq1fvWw797zOOke2IM_7TlqfPjdYcZYnEJrV9y1t4k1Qlzy65MrUTBE_gsq0QwZXsXCJRLdVOjBWwFWyW6gdrZB4mU_iawKeT9uDYAo6TsvGkGGs1pVo7lngk_edCbinbdlXC1ztIxKKFeIeCBAFMDhylaW3dOH3tJrozfioev60L9Yy7TLneAPurvYJGoM0pT6iDMeCbz9oGyFYevVUjcezPCl5bUZhRiWbyib59QKbSUXyKgieVMel707pHF/hls/index.m3u8
-#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS (6)" tvg-logo="https://vavoo.to/live2/logo/812131629" group-title="📡 Haber | Vavoo | Turkey",A NEWS (6)
-http://109.205.187.150:8008/sunshine/RQFtiTD41bM88e3UzVzqaVg9Hn5JXp8QVFB2jlkvJGHB9A-onElPT4Qi8DDqgprLe6ZqAiWMEHwofmQCumumPiUSsgBlEM99fXmwnOwpJoTDfSbsqlf8lX3fXYpwWTRcoQHYDWvmR-SbZ3s4PndU7b8JrPetLdP1_R5uCyWn7T0TG_1w2Pg4w9Y6ZhyipGknyvXOSDZU_MVQ3VdEmzMPgXShoiYpBbLEsj5CZzr04VPocsMEUm9Qqar5SQxOly1I8qyXoV2X7nrxoYPJgiS3HGfuPbDrKYfVszJGJaaLCFCnOryHemz0WD5y08u4iMQT/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/CltNWRQvyMYNVH22I4OslUs78k9EbSWVw3PCWYgHwOKDHB8no6RQwkQSJZURqSzcJH8GZ_W0BolORdRXz7rjf1hMMjqA27CABLQCeWO_AvFb8FFqO4-JtW617QpTodI2IHvaRlq5QE9rxpOtGj9MTyniY56mvVNQvFjZ3bYiofC72m3JOMpMKCPhQdriwSgg_F3NSJTiTyyQVRq82xnBCsqn44ZYeR_CAjLxbJoyFxCVXDTF-3hUfAfsujbUwOH14NyGqJAcfx_nE8KwsZjwN_hg_UpC0IGC0z2WjFf4f389vTR-0YTS9dLKGFYmXwNl/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS (7)" tvg-logo="https://vavoo.to/live2/logo/1571071214" group-title="📡 Haber | Vavoo | Turkey",A NEWS (7)
-http://109.205.187.150:8008/sunshine/5TsFr5f2BfkG40LCvQ_i_Aepp1kofR19oNXAS9mQJFfr8RxtMgo__ltf19sefVsBuQZ7FwHnSQViSfvLLapHI4yncfpze_InCsRRn22fskOKRiWOp89-03qjaMoq81Ncahyz-Dr97UZZeDLXOzTBH4GD1geh4VNYuEjbzEAl3rFsbep-Eid2rTAp8HhJtC1LU2nP-Yv3sFmB7YZvcKU0ub4tb0wxh51K3GvvUiRYUTRuGYG4wrlgP9ZP1iwcpBwq5Ux0_Z1sdBI7UZIQwtQ98d_CLyjXDAOo1yB_egBTTUU3ZXTS2Azi_EXd8tVzfPx3/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/ZlvyfjVqTELMoyyqBBGfM-NciGnVyZt3abW1WYaCsucPnhAlGYTmjFAKkSnIL1b0vxSEHbceWqj3zUAYmyudJ193j0k2a91H8MF7kff015mP2aou_urxp78Ym4JJrLa0e5S6sNncaOEUDyNob0IYcN0alykVIue2oiLZzfop_VNxBfUZl8tkdGEC7yUItqRDoatGGbnl1cFaIeuS2rN14ZHBKZUkkFNoHDD9AGytitep4rN3xrGry1ZQ8yusDlXBfOZnhy3_LynSB-ytOz_1m38He1cjfcAQ4pe9-ycXjmrinXwoJiSB_7RoXhbOklTa/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS HD (1)" tvg-logo="https://vavoo.to/live2/logo/3878908897" group-title="📡 Haber | Vavoo | Turkey",A NEWS HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BKBE6a9TeZ-fabMeEOUKkyfaFvSeuS0lBeTFchdOaPFAQurQAj-A7BBnl8AVuCx5aIYA24X9pYo9hi7IPrAvK7NCc_NFasKRiqJsphwPODiI3zKfIdqiOQ8HlZ6zQ3AZaU_ZgxssNKE3xovjQmS951DKP_7pUhTBPovUivvoK5k_jblPvdjYhAGzvfF5bBazZn4fCXiJUgliIru98B_0ghEyTJ4-b2RK8JrWT3iaY_69uVyoawpdON1DoFWsC8Di9KsQSKWkl16zhN7GvFnDrV7e13iEXsM1X-V5lgbkmIwjE7MTxLVYSB_wse_ue4Wn/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/8R2jjw5uYBoUorM3tiOIIolpVSMV3b0D3jIqaGVtbbnNpIhK5zFiGGFTnmqw9tXCwvvq4tYr99VcEQP9HR-hjrVS_pCmkb5hg4mY0wBoxiVvYXRugBJY4vf7nQYtkxl6DGVYwB5NjsRzBOpT6gJel4REZXABIIh5rX6WjlKZQISAz0N5RGUjw_VZbfPE_ubg6xWWzScvYm8S6gycSKCbhxRJM6F0ump5uOl8Sv2ra6a08v36cmW-dSlU4RKxRE0K9PFDseKortg9Gxy1p0JKX56oqRkxb3VtuoDXNhON7agIKWfEX9iH9E1XSa2IuioL/hls/index.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A NEWS RAW (1)" tvg-logo="https://vavoo.to/live2/logo/3415462105" group-title="📡 Haber | Vavoo | Turkey",A NEWS RAW (1)
-http://109.205.187.150:8008/sunshine/uTIastWDZDipYrlC7vofbEbHOCJiO2KuekOVFWCHkYIc-PB6Qoi3ep-VSIRkLQQytzwLJYHmdGfZKictim0gxCM4G-6glrxEzQSZ6CivPrPe9ZJzfvYeMiuP5T781t-saK5o_5LUXQYJpsaJnC_nOybbNt1lBpsSlBFsIMXVyFO66QH5jEdpwf6TxyR2Mxgy_UaM8H4zQLXC3KCSrtsAq5spjsiq_ZxC6QzejNpRM1hFbhxa7HYzUTAjqU7QzwTbJEvwj66OW3xxf7-6JuiDk7owCMCRNdVJtl94rars35eY2pJoVbgDDQdbHJf6860c/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/M4E6qprJ7id3hwSNWNgNjdhjpepCozgobDpqwa8DcQ-cd4UwFeEwzYX1o1TX43uq7g9MH331MrkfYeHHKahGbvHwhRc0wA51Mfjv7GHKNwsXJpkhQEQ67fxX_8wZeSIGeKWF-cG7HH6P78r6blJxvE0FUtmaDRAiU1C3DcfWIkvHN6rkm_KyE5rlJrkECXO6fxCntSsgnxgNlHHI6bb1kE02q2sKrJlwMxTD_uqQIza9PoIcdfClLx0353lDc-RhN0KgquVXoCBT8LMLOD3RdVZOn7jBzQhfmDbwAL7xxTJhNF-8DpVTkug2Lt7_lDT2/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: DREAM T RK" tvg-name="4K TR: DREAM T RK" tvg-logo="" group-title="📡 Müzik",4K TR: DREAM T RK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4266683025000000000000
 #EXTINF:-1 tvg-id="4K TR: NUMBER1 TURK HD" tvg-name="4K TR: NUMBER1 TURK HD" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TURK HD
@@ -2148,50 +2078,16 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F433581315000000000000
 #EXTINF:-1 tvg-id="VINTAGE MUSIC" tvg-name="VINTAGE MUSIC" tvg-logo="" group-title="📡 Müzik",VINTAGE MUSIC
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3440401226000000000000
-#EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Müzik",Kral Pop TV
-https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
-#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Müzik",Power TV
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Müzik",TRT Müzik
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" tvg-logo="" group-title="📡 Müzik",Dream Turk
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Müzik",Number 1 TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Müzik",Number 1 Türk
-https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8
-#EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" tvg-logo="" group-title="📡 Müzik",Med Muzik
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Müzik",Number 1 Ask
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="" group-title="📡 Müzik",Number 1 Damar
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Müzik",Number 1 Dance
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Power Dance" tvg-name="Power Dance" tvg-logo="" group-title="📡 Müzik",Power Dance
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Power Love" tvg-name="Power Love" tvg-logo="" group-title="📡 Müzik",Power Love
-https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" tvg-logo="" group-title="📡 Müzik",PowerTurk Akustik
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" tvg-logo="" group-title="📡 Müzik",PowerTurk Slow
-https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" tvg-logo="" group-title="📡 Müzik",PowerTurk Taptaze
-https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="" group-title="📡 Müzik",Trace Urban
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="" group-title="📡 Müzik",MTV Live
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ohQ3TIlBZvZd-675jaz1wrI23Y6upaQeGwc-0izUZf5y1HlakObo5sVjE-Jr7tzwJ8l0zG7hiTtfA00Q4NDQfas-Gfw5ifkJD9OR7uPn1vToNns03TWCBwPURyn79CF0WLywjbZboZbN4tX-knO6MjuvT51uf_tpXeQAxA7xJbuTgigYe_-CFLay8uaxlymOAPrkWdRrqQSsyHx2QmLubkzUmuUoHDO4IPdFG5xepMXCRb5CgOlKgTPq2Tps0an1/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDreamTRk.tr" tvg-name="4K TR: DREAM T RK (1)" tvg-logo="" group-title="📡 Müzik",4K TR: DREAM T RK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/26KlWtEbuCUgEZ4jX4P7wIEETfLzTKIoAuxIE5mR69JKFVn8fCCOud93Ln_dhGi5jcVd5KoEImXNuRLxFDKtJTI7VLvMg_CAbWfuJk4e2uaXlRaUQqtMJTCbeexyNe0XVCe9ZI7M7HNKfk83pU973kP03M-yhfBpQAENA2UHCgnRGdMJ84_jWf0i2oXnNlUpSYUE_mPtZ6QqzjkX-A_cxQncmNn4DXc-KeSInf-ak9O6bUjes8g7YO-CiKxrCD5DidZ4cGrS1niFBzISVE4e-sST454Sw-vATck_Nb8vjYSoZrTGDUv17zbJMdY_TuNa/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pZGbmYhbbXsYIdP8HRfxB2GSmEJYIAzjlmEW1ilUJIQcE2KNCD8rqaF1azNYZjvPDTFgw-stbQsPXUO55G89WJSI4TSzV0buvSLJycx8_HcmVODXgWFo9gd-e4QYv85xSztKgyppRIZr0cb5RSSK7F6ve4NBdZMva8wywfFsxbqUicdRsgQ-woj7fWjmJw9XPbhuhrPDCs7YYG5r4a-nh9kBAadJQgjjighlhenZjS7PZMPrR5PJT2Rw-piKDqJWO7fCqCVdfSlhip0eXNEj3Wsou_YlsecsNx-U0z5_iZxJsqzllJp67YBZ6ehL1OAU/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Turk.tr" tvg-name="4K TR: NUMBER1 TURK HD (1)" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TURK HD (1)
-http://109.205.187.150:8008/sunshine/ijU5I-ggAHdKSgVISTXfyf7ePVZ64lpkkP4DWGVIyAYR8RpyCwr1h5NRo28M8W5QaXDPl4neEgiwuTNGSh6cWY1ZqbLdHWvJi9g8j4wV2xpsta1z1Qt6iQ7WA-gC8VOKPOB0zNMlvIMc5q_7MeXDY3YNeApIiyXROCtLPZqP1hCci_AdI1lgKVAzoaWz9JQu671ovDyhHZq6tgqfmRKPjAAYBNZaPHZq3iRVW8U_U0QzXfdfpv2WhkXaH0_EO8ZKcm8KIuzY8hUEvgLcdhX-dbwP6FJ_z-PtVIKSwoWvRqsze8HcgXNd-LLEV_Acqk-I/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/97hd0FGP4poZM6BERPWU503aKyB8NuncYSEugz6JpehxoXsyq2fUgS54wPG4tiFEEoF7swt1D6bf_OVE1dzE0LUMzwN2HmnGIsAi00swSd_d0ykRLnCYoYl7xPjGjKf2XB7hFDfjRYeLYQhEqlpI50D96OJmij_dAFr7XmF4L5nYM3FtF-rT2b8fMZ4DxrPdhBGc9mnSpvzAIVZxTLeS5al3k-Vcs-KXbbiy97CKY9B3h2RyN07UHQrPTmIixPvBh4-aytK0IWqrCnEO1nG0DAZA8APuJkyzWgxz_GXWS7vSdSyknJKEKcIzSWe9Vbly/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Tv.tr" tvg-name="4K TR: NUMBER1 TV HD (1)" tvg-logo="" group-title="📡 Müzik",4K TR: NUMBER1 TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GzLra-ldCAwFujS0-WzwUHGJ7OQSVBO7H2SZF2KYapB57R70InCZJ0CddhhJfmxkT8FhJRO2l7wtJSTf1tr1ToRbCm_V7l8yEfxW3nS4bATdLwjkqAKekbPbNIUtRqnkfeUwRa2eZliO7ka91IVWC0qOgNUKjiAofT6Bgxw4pxI6M313eIhsRqxTEtJ9PKCrGtvBSy25nMYvpl8JC7P7_n69k0NoUUY3SAMRilsxjZZ0GXmxwxSWC5hB9dZUNbKSz6DYg29Vpe5u1HM4W9kDt-0Ax0aNWo3uxBs30UUNhOKdd2qSG7GlCnSDgP0eYBUP/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/xgf0g4Ga4HeHqCuq3wPuQQfM4QcZiczdRWf59voiE8fyc2kYkX6-3RWvjoqsqWoNXA4b8xRaSVd6WG-O7wUR1mpB63jmC-ooIVSfUSA52nC42DfraqHQMc5f0s7IcjLkBdcZkVG35NI-EEBFpT9CLFBFu7yb90B5Qnma06rU7r9EMJ1xnLgLooHgLkO9g4LIvKgZtWx1ANAWvWK9463Rg-qkKO_S3BY2RoYiHtlQ4_jBoYoI8Dj6I-rCOiqo-Q6BTMEF0ywKAuWXB7xKzCuwsrqqt3fHIioOJCQb8bHVdXeP_5KgO4HiNUC_cVMCeDCA/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrPowerTv.tr" tvg-name="4K TR: POWER TV HD (1)" tvg-logo="" group-title="📡 Müzik",4K TR: POWER TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/FzL-r59gOwhqOdiX2iB9ghhCXKywpIFVhvJma9Igs3qJTUrR0Hl_Cwecy44es-tIGCvD56tbdWK5k-exwe6omEhnH6q9ONlZgxGW4M39mMV6FPxjVRlTVWMmptHPkZy_gLpOn8qOvY3MJHa5aDJWUgzJUMzoDipXa69sUn8QGKMmdOWy_QXoFkraoSAwajmT7FrtRGW5LBi7rV6V1ypKHu2GPtPSuAKBVasIBqkSh7EsSDxzkSVZ0k0siBPYa0LqK3HbxsFvRlPXiy5G7Wa63Wn3Hxy4WXvC4KRfmPboAQ1YjCZaiLz9NV8fKa7QBvdl/hls/index.m3u8
-#EXTINF:-1 tvg-id="BabaRadyoArabesk.tr" tvg-name="BABA RADYO ARABESK (1)" tvg-logo="" group-title="📡 Müzik",BABA RADYO ARABESK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xJ9-o8oWpReQABkYBBgsk5p2rBYVNhpIZtxofeotH2MPXTC0rqVH0glx1qYDZGF6gAgneqfUkEDb1leJXwEnQ-RRsXXZLtjf-vvlFVd6Kv0D3faj5Wmldnf-IUSBtLcJJO1SlntA4ohd_z7D2UqGPRmtUe3ZNb0PC4ULRZDRw2H2Pim2Du0srJ0DSd1TMerVH_10UnlFN3kx5o26CUmXw-uyQLkramHvAQ76C7uFCSY12VxqVTovekaRvo3UOk6E8i6dEm3dWQGVyZr7Y_dqFz0n_kClrAjT7RtrkoEK0JhmZRiv5cb4GsyqHhORUJ3-/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/HXlOaDSfS8Q2hlxRJgpM4Bc6aDlqb6iODhxaAvqKP4cJLU-gqdQVSG28SbScqtCp9eVZeJrfbguK1TZ5acfWdeZXptv5dlEPOeD-lE-AT5jzILnWkHOCB9n6ZczKtkemsF67zGYCMNpIar-3Nx40W4W1n56PZ5rlZNDWLYjmutyV6Aljhs-e6G9R0SXt2fB_ZZ-RO4psf5jIpTQygTSwd8RoputYUh0ZeXqU3RkwqKhluTQNooyaR_kKppjIF656zM4dPWISM4x_2HaY6zXjJnKg2OrMSvJ8kWSJgxuM2eW9Cu9JPWxLBQIGdlooPqBL/hls/index.m3u8
+#EXTINF:-1 tvg-id="AlemRadyo.tr" tvg-name="ALEM RADYO (1)" tvg-logo="" group-title="📡 Müzik",ALEM RADYO (1)
+http://31.43.191.154:8008/sunshine/N3hwmA5iNfE5B1mR9euuM17SCuws1PiieuDf4ui6itSNREjJBa4HFvvI3CNnaOi9x7yErbW5hgoYU_gYhbcVnMcyutwRVey9lvZFRBkSixDr1jXxPb2iQdNEGI3IvcdH52c57GPpeEEUbx8aDpgdEJZONawky0uAr9JlTB_J2jXrdXyYsCvSfIz7_4hGHOZ-CSA4CbVnuP9uaasb7QcPF-mld2LyN1tbdmVmgMK8uwtyGUML4p99cLrLy9jnuhucQBTg3NGyqVeoYoGpf6r-L6wzFF7MMilo_pGH9WHf2fpUWD-YqxG62iUkpv9ouFwq/hls/index.m3u8
 #EXTINF:-1 tvg-id="Dream Türk" tvg-name="Dream Türk" tvg-logo="" group-title="📡 Müzik",Dream Türk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Müzik",Kral Pop TV
@@ -2204,8 +2100,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Müzik",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8#all
-#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Müzik",Number 1 Türk
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8#all
 #EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Müzik",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8#all
 #EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Müzik",Power TV
@@ -2228,12 +2122,14 @@ https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
 https://tvsms.club/tv.php?kanal=damar&file=.m3u8
 #EXTINF:-1 tvg-id="Kral Pop TV" tvg-name="Kral Pop TV" tvg-logo="" group-title="📡 Müzik",Kral Pop TV
 http://dygvideo.dygdigital.com/live/hls/kralpop
+#EXTINF:-1 tvg-id="Med Müzik" tvg-name="Med Müzik" tvg-logo="" group-title="📡 Müzik",Med Müzik
+http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 tvg-id="NR1" tvg-name="NR1" tvg-logo="" group-title="📡 Müzik",NR1
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8
 #EXTINF:-1 tvg-id="NR1 FASHION ONE" tvg-name="NR1 FASHION ONE" tvg-logo="" group-title="📡 Müzik",NR1 FASHION ONE
 http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number 1 Türk" tvg-name="Number 1 Türk" tvg-logo="" group-title="📡 Müzik",Number 1 Türk
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8
+#EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="" group-title="📡 Müzik",Number 1 Damar
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number 1 TV" tvg-name="Number 1 TV" tvg-logo="" group-title="📡 Müzik",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
 #EXTINF:-1 tvg-id="POWER DANCE" tvg-name="POWER DANCE" tvg-logo="" group-title="📡 Müzik",POWER DANCE
@@ -2250,16 +2146,26 @@ https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
 https://tvsms.club/tvz.php?kanal=toppop&file=.m3u8
 #EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Müzik",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8#kultur
+#EXTINF:-1 tvg-id="Dream Türk" tvg-name="Dream Türk" tvg-logo="" group-title="📡 Müzik",Dream Türk
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" tvg-logo="" group-title="📡 Müzik",Number 1 Ask
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" tvg-logo="" group-title="📡 Müzik",Number 1 Dance
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="" group-title="📡 Müzik",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" tvg-logo="" group-title="📡 Müzik",PowerTurk Taptaze
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" tvg-logo="" group-title="📡 Müzik",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TrDreamTRk.tr" tvg-name="4K TR: DREAM T RK (1)" tvg-logo="https://vavoo.to/live2/logo/4266683025" group-title="📡 Müzik | Vavoo | Turkey",4K TR: DREAM T RK (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yQrSzXZGvl6D8QkjLODckV9EpQMdbWdm-PLhUUJsdc69ud-9V6MW_0SzRs3-V1KlQRWbkNNx-RFycNf4JRb96-NafjxFG6tBhAiULrkOb9GK450xEhTLy6Ur_ucIEtlsMMWk-hWP4qh_Bk1FoFDdruhJa94Sj_GdyTENByS0VUqm3zCf4uNuqCxr9RIUpnq82a-F_yk2KzXLPoUvOJuU0cq5NT9XM0WX7ZP4DXgu0xcPIL27eg-4UwDgosDX1MnrzMpiDVfOfOdgnVHlpzOzd9pwsoGQt1lH5fdbQDD2F2vv84ddO_xnODdThMhZBW_T/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MbCXuqo9Oz_AldUUSOCbOKe6FL5766MTXGNHD1ay4i5tSdrw__Al7JHZX1P7_GRSWhmbRE3K4P4ijh5K60c1lqk_9P4_MGop0_BFVR1ihzUfzxOyNiHaDyurH-UShDfFNx1gdw_-OaeIsdqN5qAsQsZ_J2ybcJOdCcmQTuxEcsNWI4tNrSkX9d9pnlGcbcaV1Dk2hLxdybG2z5qNZC028RLRgPaFp-NX8h2jgKI_q_nTNKdra7h1_wgA5cTAR8K6-7BpWb4caspL_IpHM25aF-3Yn52AISHqJ94RDo1KyUrvLjkzekZ7nQEkAmFPbIug/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Turk.tr" tvg-name="4K TR: NUMBER1 TURK HD (1)" tvg-logo="https://vavoo.to/live2/logo/4042887584" group-title="📡 Müzik | Vavoo | Turkey",4K TR: NUMBER1 TURK HD (1)
-http://109.205.187.150:8008/sunshine/uBD7QUEv2IB3S_U0FDpNdLhHJitqgkxbbPc5pAcli2b_LoiGcqEdFu2kK_pnYcSGgyvqxZ1zTs0M-qz3bsFFQC0ZzD558AkmDNN0l4eHQL6lF7ezEh8YUE3XRjnDpmBpVKLOQhxsAktXI27pMYTKgzf0FurWeKpHp8orjowGS3cvvGMuOYHrVWwo7cVl6_7gO3XPYVg8QmO8VTu-qyVHHkJgd1_v5jO7N_2SbQ4oI0aJHSnyYpdQHW7DcHvpSQDe23Ncf4P2J1J9FjedzJbpPq3u-R5kcZfeme3PgtF5aVDSNt-ulA31kTMy__7rxHRG/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ckb1Y7KJKoB-4-RctNzwYtseIIE1Dd0EMiJsCcsRqK683nUDWFPjIBnOp2LdOkcI8yDNGLh9U4Womb8CLRYYAEWumHrwtIkqaWQKZfewynHrVCNBAzANLsQwchJtsd0wIv98Xt03o40dFisW_Njp5E3Z3TssFd2ruILAnFKbqK6y14bRJQr1MCU3paMF3IgeU38p9c7BrhBmGCyC5_d1w2YRDDSEn6se7BnynXnJia6--7PMZKU3myOQWTM4ZPorvl2QdWzr3e9wR6qVVwnZLULWi6MkTQgLhJ-AhN5Y8_OWbNXzOXh3No1ZfsDFN9Lb/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Tv.tr" tvg-name="4K TR: NUMBER1 TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/1526602599" group-title="📡 Müzik | Vavoo | Turkey",4K TR: NUMBER1 TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vRlgJgm90MGNcO8E1KEenIrywYmzi2vW-QTysbzkZedoRfW2zuoUIALG9HiO9HOYGYlZnESAgagw9DOi1NUyJHPL5RtFwQ_DE5L28pU8Uxt8RzRBOjTd1v5Q1wtJtdzKQTB8g_zd_AUBh9l-S3A7vFptJ1PFFHc0TPPopEQ-qGBhyvMpAWD3iy93hcZ_ktoMkG97uwLueB8chjLbCs5JE9Qdq5zUbn5yfy-d7v5f92wT8AxXSp_Yrc8rb7a-mjyQYrBC4agKXmL8WqMKrE_ZsfF0y4zIhlwq19EgVpWRIh2ioB-5UwThSmw7qK0jRn0D/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/L5dgmT1N1hBJx23gifm_r3f7iU9Ic8AKnioO8BGkDzwrNkhrS0mbrCRAY_d-KaBonoElrZfpD9qpE4fsueKILzNLVA4kDrxGZ3l8NTUk3oLCO1f4W2mScTz8Mx-C-7XXPmZ7opP-dNjUFcP0wSlPYHI2AG317Q6D4Q81KhDrnpgA5QNmLV9UvCIyWxVxxo8VYzqh5Bwu8-n5B5F_0Uo3sPgOJQQ1Q-dUmI2wXdvE_EOZr6liPSFzgo2XoLDYP4YdHQC_ywlGlWaVU3sSHAPY_C-zs_TfVpwHMrG0ubVMmjAuD6hPb2RTxWVKC51EnC65/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrPowerTv.tr" tvg-name="4K TR: POWER TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/1307965662" group-title="📡 Müzik | Vavoo | Turkey",4K TR: POWER TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ZL42mhzDegZABcRNcseVYhePUwzye52DJBTMK5vpaaXjTlE_sfERwJA3fMo0vF3nvUOq5xt3u0l6tYoORVWEVmZB_a7MPiObApqny95k8WNTAkTjG4aDc92XSQN6LhimiC2vw2wyYTFPXdmvtvkoKUSQoSXaAmQM5NgU2yO0Wnox8dJlhWYspUve1n4kgLMqEUp9hFc7w-ugOx0l0BUZn8Axvoa2IwpRZqpWy5HRgLY65xMA4egWICe2LjvUSBnpX2fwAEFv9ydF9wcMEY31_lXsgQsJOqcmuGbGBHaMsfBqMui7S0-JrFC1gvAX83zc/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/yP-s_BxkVa41zgNq3O15Ir2s8yaBiPSsnJnmvB3HkQ5Kr6gHQblq4Am4oMJmWPNlw_spGgwjNvRvgwSkpYhc7Cdk5kJ9b3XtkdR0a1vWESbDPep58_MJKqyhMmWrOtYaeej2as8KARBrzXzOJ1V859dWer6WDOPgIHpGrOvH8vHUvwmPn_2DXKbDKMVY542mCGVKGLcy6AEM4L6zYITY2v0GIiysv_ebnIk_jXR_in-oDIFTrGiGP_9beAT_rA3JtWghyeRZuR6Dbo2XVyZ8WhMg3LaBM7RQdoVWDr-u8Vnt02iGOCEQQRjg1sH9q4Rj/hls/index.m3u8
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION" tvg-name="BEIN MOVIES ACTION" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1873478131000000000000
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION 2" tvg-name="BEIN MOVIES ACTION 2" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2
@@ -2296,6 +2202,24 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1337239933000000000000
 #EXTINF:-1 tvg-id="MOVIESMART TURK" tvg-name="MOVIESMART TURK" tvg-logo="" group-title="📡 Sinema",MOVIESMART TURK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3719397522000000000000
+#EXTINF:-1 tvg-id="beINMoviesAction.tr" tvg-name="BEIN MOVIES ACTION (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION (7)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kksiy3GZe9CtdwIC-XIgxVWIx-42zsVC2yVORVxINr6hKRHSzMaDwNrq1CrtuaE-DMeC5BLFNn80dBYGs7JSF4LvZETTZOETJ0Z3EsWFoqPBS40tOaxQikM9IgEEpoOfN_EsvRrMTjsonl4KJd2hVW1zoksSY9XuYI6Uhjge00H2C03J1vBI7qjL2bFXZ0EuMbA31S6NacWU9fNa325v2MXMKT2Qi_LwmBLBBB_CRzuLPq0PVYe3c_c_B0hG0LQ_-oX1rj-gJAF1WGgHYZ8XWgbqTw7oF_Bd2GaSog-aTS654WYVezEVllTqFpyFuKwI/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesAction2.tr" tvg-name="BEIN MOVIES ACTION 2 (6)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2 (6)
+http://109.205.187.150:8008/sunshine/K4n9ccG62-0kYMMnBRmheOqBw4f46YYYmEy9XTvtGlzAiZ9Xb8SuRS81hfOhuVKxZp4msUCUwiGamJL88nQb6_sjFENR8KtYchkjUuGLt3dQhEnl0Ce4EjBiRMe_1pCQd-1u7bv4yyf01OZW6idE9A58XAm9FyyvlL3pFF6NusQKzC8XqbC-D2SEVEHIE2w3EzG9wmeWxtawMfVenwdg-o9hTk5UytbN7fwUfjPkrFcIZHFF-Ww1kkFjvnK5YtzFs688QA2bIzdPs67Wb36gdPh6QZNFdIeXCF_T-8cqAJCwtX1cMGXI1Cq-A1DVDy9f/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesAction2.tr" tvg-name="BEIN MOVIES ACTION 2 (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES ACTION 2 (7)
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NXZswvGx7IcX0-O8NFpPbVy7sK9dF3kU5SDNaP95vwntOTu_JOeI_F7K_7YmNtnTrxWam6YO-oBpYGQeM2H0PdB97_3DzY7lwh-tCt45R2iQMGYi-cKH4zufVzBgLNkFN7UqmYx6xW5cxN9B2UxfhRXAyiTIT4FNdpwPbH2uJHy1QYG2S-rl8lXZAIzGQOJznep_RG_VZ2IWVn_GI7VATBvmhtJJd5H42KzKDgWsROvOmeCk7Jl0Lu7Tu75uVf_crBQ4kDQ_z7UqR5z0u9bgkwmuftHufCODGpHal5w_U8pb8tR3K_u-st5X4xQOzcxE/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesFamily.tr" tvg-name="BEIN MOVIES FAMILY (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES FAMILY (7)
+http://185.244.37.56:8008/sunshine/TotP7XW7345134G9wEoED1N-_hQizew0QKLCDFbLyu5BgexnO_NnQl-LGx_D5NUU7J-0ihwQSxB7-fPmc0_QkPmnbf92fXU77PafwuVXoYldftB7M1Ju3cYQwurpBJqRTpRVXd9Y7jgZ-O78RID24RIJ9VPpz9vY1p_UR6wjqBHbc-waP5eFCfr18bDv-g8Dps-fI3XGVLAobURzhw-TwXTr59Nefd_rBfwIRon0dsQykhH1KqAhI7zwPFBXvyyXXAqZj3reBWZcgngRh467-q9-Fg-41IryjJ_IgXs-H_4oseujYjnTaX2izZfb_RZl/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesPremiere.tr" tvg-name="BEIN MOVIES PREMIERE (6)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES PREMIERE (6)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uxp-UWpgC_32GF79Yj0sEuDkL1Ocg80QnVArwhNzZft4SKuCXNsl2Yv66Yo02JZj_cPDjURfAvF6gnqDlQGoY7eUVPgNHX-grQ_8N-A53h-7ZSv1tfawMBPNHbgiFudkHmcSFs7Wx_2a0YIluPsdcrDwDKaf_nwfMZHSKOhv_uNZ_ArXfiFL5e5psf9JyEXHYv4478Z9ZdgelROlae8Nw8NTsYmrWk4XwXe-6UN1cL2QaRY2vzzieXyk1nLX8eNZ1h3eIy_KZAnwp6CnFkxyDebOZBLGJGfTulrddMNaPtNWsYeVTRkA1VDLs8oZgCK3/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesPremiere.tr" tvg-name="BEIN MOVIES PREMIERE (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES PREMIERE (7)
+http://185.244.37.56:8008/sunshine/jKi1MAOLozVjYgdqySusn5wS-0MF4pZA5cWwb2alRlQKw9cmJwgQ3dtASBlZegs4ET4UGQob4r-mBN19GUiIvVK2SCUAUuOtzcrCzTWbea2w6ak-dX64jEEpZsN3Ggz_5hvsmGh2UD1I0BWcztxAhd026bZs5VwyoTYcGLvMyIbOBJRZ5amWv8UX-5DG-7Ky4SIMQpyZZNLKUI288N3ATHql2gl1QSLTLaU1AMkDn8Kau9x1H66aOsawWZRTC_n3SF2qtkh8W7qD3wIhJN99wBnXFGNvZdk4JxduFOlBqfSA8JMVBzHc8WY8Y7Vgp9Hd/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesPremiere2.tr" tvg-name="BEIN MOVIES PREMIERE 2 (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES PREMIERE 2 (7)
+http://109.205.187.150:8008/sunshine/STZFxf_uX9knydFE40zjc0ivzytvOHjKFzDA2PcFFKke-PZSSKRzPQlXMX46krqfO31iXReCi5CakuMCJsZykuwfPZ_0XpPzu912CL-2su6gbGmK1qnbOe-GJobt4PdN95RgrX_wvIV3ebcaKAztFukSiFt11MOKXpw95VtHnfJqmHoErEM3vlDqkfNXh3OV46DUl8udFcTzsmsP0ViEXfibIhum3bkU16JyMojoQ1vH_HJhkC7DlKgrB_oKmZVbpPtrcoOulTKTOpouIa2xpc4p4JGb-Q03eyNKT0UMjOOqNiJDMjCdOLCqraBFN0jd/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesStars.tr" tvg-name="BEIN MOVIES STARS (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES STARS (7)
+http://109.205.187.150:8008/sunshine/E-gqlKBTRzLIRGh-srOIZZs3o4iC8lXGZJ16siDOrypclI31UgJbRbYuwDBYSUrv_pdZkOBXRKBZycJc0lecagvkrtU8revIA-uyCSYox9cUZJgdF8pc9x9h6vJx9azZIM6GLiTACEqvb0VMmqQw2gmj9-r6IcW_y74BJxWAWNnhfs3Fl4YMT6im329ScO7Enc50pp6Nv3zuo4iNAsDIx9l58CeUpTEbGPQSlo5FTf8jsuVK67GO7hsz_F2D_g-CWq4d8L5sOxdzC1LrNJaaEBktuj4pHhihk9ooZTUYxoTRdQrgPByBacWTp6CT6rSr/hls/index.m3u8
+#EXTINF:-1 tvg-id="beINMoviesTurk.tr" tvg-name="BEIN MOVIES TURK (7)" tvg-logo="" group-title="📡 Sinema",BEIN MOVIES TURK (7)
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0TgyqIsfqh0UbZpSdKQFtuZCJCy5znfm50mO7aK1xIoGoJrlCsTSPcUIgcnIE-CTBojEqQZ1Hw5AyN8P2C_u2fMAFVJWbixiYBBK6AO6_RTjsTTtBDfX5hKFVwZCT1Ug-KEOSu1vK1gX_5usc0UigrrPNCwty03loFGZtUxZhp45kfbgTf4syTaGxTDVZTFoaGv8qcMMs74YqTvu05QOzusTWRhQLxWac4bPH9c-jTQw7gua3kS6U2xOw8zNibuWKjM6TG9OHV1_T4zWYlAuBUA_IkovpjwBgl4r49tQziY9zp93xnFXoUlQPn6ULoSx/hls/index.m3u8
 #EXTINF:-1 tvg-id="Film Screen HD" tvg-name="Film Screen HD" tvg-logo="" group-title="📡 Sinema",Film Screen HD
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8#all
 #EXTINF:-1 tvg-id="Sinema 1" tvg-name="Sinema 1" tvg-logo="" group-title="📡 Sinema",Sinema 1
@@ -2322,8 +2246,6 @@ http://65.108.239.207/sinemaaile/index.m3u8
 http://65.108.239.207/sinema/index.m3u8
 #EXTINF:-1 tvg-id="Tabii" tvg-name="Tabii" tvg-logo="" group-title="📡 Sinema",Tabii
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
-#EXTINF:-1 tvg-id="NetflixMovies.tr" tvg-name="⚜ ⚜ NETFLIX MOVIES ⚜ ⚜ (1)" tvg-logo="https://vavoo.to/live2/logo/3416743954" group-title="📡 Sinema | Vavoo | Turkey",⚜ ⚜ NETFLIX MOVIES ⚜ ⚜ (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/u8ttEMCybEWAP6Tj34iJ1igk0pJGfmsfRFcQZFU1fUpJ3FX5069mwLzaVHuTjskiVgeT-La3VVzSTD54TNoNtltP_vB3xsKPFIrKQQzYZoEEFN4ebOaWBwzBUlkXWzSBQB8Xkcx3lqGrKIucHQzL0B1G6eyaqlghJiaPmtFXKA46GHNnKqaFfhnFAlgJUcqkvZAHxRul2CdRF1pjBrsSa1XUe0Ayr3629WvQ4MB1Qze8OWHmbT5IatZ-CKH-CdJ26_EROJbp5E5mNyJXpH-gWJxT-skxQ9cyTYK8yFcoDE8shyQFD8oC3Bk5jBi_JqJf/hls/index.m3u8
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 1 HD" tvg-name="4K TR: EUROSPORT 1 HD" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 1 HD
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2078862937000000000000
 #EXTINF:-1 tvg-id="4K TR: EUROSPORT 2 HD" tvg-name="4K TR: EUROSPORT 2 HD" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 2 HD
@@ -2594,18 +2516,20 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F639659359000000000000
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3428984703.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F300113394.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FHD" tvg-name="BEIN SPORTS 1 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FHD (1080p 30fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2576216897.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3840475653.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 HD (25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F662179620.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 HD (720p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 HD" tvg-name="BEIN SPORTS 1 HD (1080p 30fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 HD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F593493860.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 2 UHD" tvg-name="BEIN SPORTS 2 UHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 2 UHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3694662475.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 2 FHD" tvg-name="BEIN SPORTS 2 FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 2 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2509466191.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FHD" tvg-name="BEIN SPORTS 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 2 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1447241506.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 2 HD" tvg-name="BEIN SPORTS 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 2 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2851539143.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 2 SD" tvg-name="BEIN SPORTS 2 SD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 2 SD (1080p 25fps)
@@ -2632,7 +2556,7 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2737963486.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 5 SD" tvg-name="BEIN SPORTS 5 SD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 5 SD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3391353734.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5 (576p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 5 (576p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5 (50fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 5 (50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1230448192.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 1 FHD" tvg-name="BEIN SPORTS MAX 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS MAX 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4071474743.m3u8
@@ -2642,47 +2566,47 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F225281423.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 2 FHD" tvg-name="BEIN SPORTS MAX 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS MAX 2 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3407936242.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2 HD" tvg-name="BEIN SPORTS MAX 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS MAX 2 HD (1080p 50fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2 HD" tvg-name="BEIN SPORTS MAX 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS MAX 2 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2212659820.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS HABER RAW" tvg-name="BEIN SPORTS HABER RAW (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS HABER RAW (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1646632825.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS HABER FHD" tvg-name="BEIN SPORTS HABER FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS HABER FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2806079612.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS HABER FHD" tvg-name="BEIN SPORTS HABER FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS HABER FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1197336000.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS HABER HD" tvg-name="BEIN SPORTS HABER HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS HABER HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3989995533.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS FEED 4K" tvg-name="BEIN SPORTS FEED 4K (2160p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED 4K (2160p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2113462398.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FEED FHD (720p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (1080p 30fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FEED FHD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1363827223.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FEED FHD (1080p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FEED FHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2233066433.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS 1 FEED FHD" tvg-name="BEIN SPORTS 1 FEED FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 FEED FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1352421053.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS 1 H265 FHD" tvg-name="BEIN SPORTS 1 H265 FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 H265 FHD (720p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 H265 FHD" tvg-name="BEIN SPORTS 1 H265 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS 1 H265 FHD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2403425031.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (KUTU)" tvg-name="BEIN SPORTS FEED FHD (KUTU) (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED FHD (KUTU) (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F267105889.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (OZEL)" tvg-name="BEIN SPORTS FEED FHD (OZEL) (1080p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED FHD (OZEL) (1080p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (OZEL)" tvg-name="BEIN SPORTS FEED FHD (OZEL) (1080p 30fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED FHD (OZEL) (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1453692314.m3u8
-#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (UYDU)" tvg-name="BEIN SPORTS FEED FHD (UYDU) (720p 25fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED FHD (UYDU) (720p 25fps)
+#EXTINF:-1 tvg-id="BEIN SPORTS FEED FHD (UYDU)" tvg-name="BEIN SPORTS FEED FHD (UYDU) (1080p 30fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED FHD (UYDU) (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1536730627.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS FEED HD" tvg-name="BEIN SPORTS FEED HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",BEIN SPORTS FEED HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F499485497.m3u8
-#EXTINF:-1 tvg-id="S SPORT 1 UHD" tvg-name="S SPORT 1 UHD (720p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 UHD (720p 50fps)
+#EXTINF:-1 tvg-id="S SPORT 1 UHD" tvg-name="S SPORT 1 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 UHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3531762195.m3u8
 #EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 FHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3718336295.m3u8
-#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (720p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 FHD (720p 50fps)
+#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3346549722.m3u8
+#EXTINF:-1 tvg-id="S SPORT 1 FHD" tvg-name="S SPORT 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2123273598.m3u8
-#EXTINF:-1 tvg-id="S SPORT 1 HD" tvg-name="S SPORT 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 HD (720p 25fps)
+#EXTINF:-1 tvg-id="S SPORT 1 HD" tvg-name="S SPORT 1 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 1 HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F919993168.m3u8
-#EXTINF:-1 tvg-id="S SPORT 2 UHD" tvg-name="S SPORT 2 UHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 UHD (1080p 50fps)
+#EXTINF:-1 tvg-id="S SPORT 2 UHD" tvg-name="S SPORT 2 UHD (720p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 UHD (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3943651030.m3u8
 #EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1234604880.m3u8
-#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 HD (1080p 50fps)
+#EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (720p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 HD (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F936908274.m3u8
 #EXTINF:-1 tvg-id="S SPORT 2 HD" tvg-name="S SPORT 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT 2 HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1183409452.m3u8
@@ -2690,7 +2614,7 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4036046219.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 1 HD" tvg-name="S SPORT PLUS 1 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 1 HD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2559756791.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 1" tvg-name="S SPORT PLUS 1 (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 1 (1080p 25fps)
+#EXTINF:-1 tvg-id="S SPORT PLUS 1" tvg-name="S SPORT PLUS 1 (1080p 50fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 1 (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3526620942.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 2 FHD" tvg-name="S SPORT PLUS 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 2 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3276709239.m3u8
@@ -2698,28 +2622,30 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2314183566.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 3 FHD" tvg-name="S SPORT PLUS 3 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 3 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3269372326.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 3" tvg-name="S SPORT PLUS 3" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 3
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2058700447.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 4 HD" tvg-name="S SPORT PLUS 4 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 4 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1507829436.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5 (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 5 (1080p 25fps)
+#EXTINF:-1 tvg-id="S SPORT PLUS 5" tvg-name="S SPORT PLUS 5" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 5
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3760487764.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 7 FHD" tvg-name="S SPORT PLUS 7 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 7 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1218628805.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 8 FHD" tvg-name="S SPORT PLUS 8 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 8 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F472518488.m3u8
-#EXTINF:-1 tvg-id="S SPORT PLUS 10 FHD" tvg-name="S SPORT PLUS 10 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 10 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1024063139.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 9 FHD" tvg-name="S SPORT PLUS 9 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 9 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2781992112.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 UHD" tvg-name="TABII SPOR 1 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 UHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3107708522.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3830691316.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 1 FHD" tvg-name="TABII SPOR 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3665914763.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 1 HD" tvg-name="TABII SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2259480087.m3u8
-#EXTINF:-1 tvg-id="TABII SPOR 1 SD" tvg-name="TABII SPOR 1 SD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 SD (1080p 25fps)
+#EXTINF:-1 tvg-id="TABII SPOR 1 SD" tvg-name="TABII SPOR 1 SD (720p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 1 SD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4022148175.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 2 HD" tvg-name="TABII SPOR 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 2 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2490165372.m3u8
-#EXTINF:-1 tvg-id="TABII SPOR 4 FHD" tvg-name="TABII SPOR 4 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 4 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2307885365.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 3 UHD" tvg-name="TABII SPOR 3 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 3 UHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2546857708.m3u8
+#EXTINF:-1 tvg-id="TABII SPOR 4 UHD" tvg-name="TABII SPOR 4 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 4 UHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4088175397.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 4 HD" tvg-name="TABII SPOR 4 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 4 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1375986171.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 5 UHD" tvg-name="TABII SPOR 5 UHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 5 UHD (1080p 25fps)
@@ -2730,13 +2656,9 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3713708963.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 6 HD" tvg-name="TABII SPOR 6 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TABII SPOR 6 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F270984838.m3u8
-#EXTINF:-1 tvg-id="EXXEN TV" tvg-name="EXXEN TV" tvg-logo="" group-title="📡 Spor",EXXEN TV
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194469526.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 1 FHD" tvg-name="EXXEN SPOR 1 FHD (1080p 30fps)" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1 FHD (1080p 30fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1842018252.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 1 SD" tvg-name="EXXEN SPOR 1 SD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1 SD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2024568982.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 2" tvg-name="EXXEN SPOR 2 (50fps)" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 2 (50fps)
+#EXTINF:-1 tvg-id="EXXEN SPOR 2" tvg-name="EXXEN SPOR 2 (1080p 25fps)" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 2 (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3961480108.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPOR 3 FHD" tvg-name="EXXEN SPOR 3 FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 3 FHD (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3807939453.m3u8
@@ -2760,9 +2682,11 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3654518007.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 1 HD" tvg-name="TIVIBU SPOR 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 1 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3653515858.m3u8
-#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 HD (1080p 50fps)
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 FHD" tvg-name="TIVIBU SPOR 2 FHD" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2502606333.m3u8
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F478254799.m3u8
-#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 HD (1080p 50fps)
+#EXTINF:-1 tvg-id="TIVIBU SPOR 2 HD" tvg-name="TIVIBU SPOR 2 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1465680660.m3u8
 #EXTINF:-1 tvg-id="TIVIBU SPOR 3 FHD" tvg-name="TIVIBU SPOR 3 FHD (1080p 24fps)" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 3 FHD (1080p 24fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F568442751.m3u8
@@ -2778,17 +2702,15 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F163038510.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4137962062.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771511397.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 FHD (1080p 25fps)
+#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F31596047.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 FHD (1080p 25fps)
+#EXTINF:-1 tvg-id="SPOR SMART 1 FHD" tvg-name="SPOR SMART 1 FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3763931520.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1 HEVC" tvg-name="SPOR SMART 1 HEVC (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 HEVC (1080p 25fps)
+#EXTINF:-1 tvg-id="SPOR SMART 1 HEVC" tvg-name="SPOR SMART 1 HEVC (720p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 HEVC (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3445708926.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1 HD" tvg-name="SPOR SMART 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 HD (1080p 25fps)
+#EXTINF:-1 tvg-id="SPOR SMART 1 HD" tvg-name="SPOR SMART 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1313563350.m3u8
-#EXTINF:-1 tvg-id="SPOR SMART 1 SD" tvg-name="SPOR SMART 1 SD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 SD (1080p 25fps)
+#EXTINF:-1 tvg-id="SPOR SMART 1 SD" tvg-name="SPOR SMART 1 SD (720p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 1 SD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F660246670.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 2 FHD" tvg-name="SPOR SMART 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",SPOR SMART 2 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2228088973.m3u8
@@ -2808,25 +2730,25 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3650641237.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ RAW" tvg-name="TRT SPOR YILDIZ RAW (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ RAW (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2689297527.m3u8
-#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (1080p 50fps)
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2081577417.m3u8
-#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (1080p 50fps)
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ FHD" tvg-name="TRT SPOR YILDIZ FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2750507083.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ HEVC" tvg-name="TRT SPOR YILDIZ HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F114501523.m3u8
-#EXTINF:-1 tvg-id="TRT SPOR YILDIZ HD" tvg-name="TRT SPOR YILDIZ HD (1080p 50fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ HD (1080p 50fps)
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ HD" tvg-name="TRT SPOR YILDIZ HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",TRT SPOR YILDIZ HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1423845809.m3u8
 #EXTINF:-1 tvg-id="A SPOR RAW" tvg-name="A SPOR RAW (720p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR RAW (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2777121053.m3u8
 #EXTINF:-1 tvg-id="A SPOR FHD" tvg-name="A SPOR FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1561958971.m3u8
-#EXTINF:-1 tvg-id="A SPOR FHD" tvg-name="A SPOR FHD (720p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR FHD (720p 25fps)
+#EXTINF:-1 tvg-id="A SPOR FHD" tvg-name="A SPOR FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F911836506.m3u8
 #EXTINF:-1 tvg-id="A SPOR HEVC" tvg-name="A SPOR HEVC (720p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR HEVC (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2880529208.m3u8
 #EXTINF:-1 tvg-id="A SPOR HD" tvg-name="A SPOR HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1771137539.m3u8
-#EXTINF:-1 tvg-id="A SPOR HD" tvg-name="A SPOR HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR HD (720p 25fps)
+#EXTINF:-1 tvg-id="A SPOR HD" tvg-name="A SPOR HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",A SPOR HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2556711030.m3u8
 #EXTINF:-1 tvg-id="HT SPOR HD" tvg-name="HT SPOR HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",HT SPOR HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2773338492.m3u8
@@ -2834,24 +2756,22 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1240193403.m3u8
 #EXTINF:-1 tvg-id="EUROSPORT 1 FHD" tvg-name="EUROSPORT 1 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",EUROSPORT 1 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3271328843.m3u8
-#EXTINF:-1 tvg-id="EUROSPORT 1 HD" tvg-name="EUROSPORT 1 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",EUROSPORT 1 HD (1080p 25fps)
+#EXTINF:-1 tvg-id="EUROSPORT 1 HD" tvg-name="EUROSPORT 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Spor",EUROSPORT 1 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2078862937.m3u8
 #EXTINF:-1 tvg-id="EUROSPORT 2 FHD" tvg-name="EUROSPORT 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",EUROSPORT 2 FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2237464219.m3u8
-#EXTINF:-1 tvg-id="EUROSPORT 2 FHD" tvg-name="EUROSPORT 2 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",EUROSPORT 2 FHD (1080p 25fps)
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2307325429.m3u8
 #EXTINF:-1 tvg-id="EUROSPORT 2 HD" tvg-name="EUROSPORT 2 HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",EUROSPORT 2 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4117227962.m3u8
 #EXTINF:-1 tvg-id="NBA TV FHD" tvg-name="NBA TV FHD (720p 60fps)" tvg-logo="" group-title="📡 Spor",NBA TV FHD (720p 60fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2462143546.m3u8
-#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",NBA TV HD (1080p 25fps)
+#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD (720p 60fps)" tvg-logo="" group-title="📡 Spor",NBA TV HD (720p 60fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F545548133.m3u8
-#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",NBA TV HD (1080p 25fps)
+#EXTINF:-1 tvg-id="NBA TV HD" tvg-name="NBA TV HD (720p 60fps)" tvg-logo="" group-title="📡 Spor",NBA TV HD (720p 60fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3513867536.m3u8
 #EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV (720p 60fps)" tvg-logo="" group-title="📡 Spor",NBA TV (720p 60fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2430655089.m3u8
-#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV" tvg-logo="" group-title="📡 Spor",NBA TV
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4247542706.m3u8
+#EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TJK TV FHD (1080p 25fps)
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2322888064.m3u8
 #EXTINF:-1 tvg-id="TJK TV FHD" tvg-name="TJK TV FHD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TJK TV FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2794936913.m3u8
 #EXTINF:-1 tvg-id="TJK TV HD" tvg-name="TJK TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Spor",TJK TV HD (1080p 25fps)
@@ -2866,82 +2786,18 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4240429325.m3u8
 #EXTINF:-1 tvg-id="S SPORT PLUS 6 FHD" tvg-name="S SPORT PLUS 6 FHD" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 6 FHD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4049147693.m3u8
-#EXTINF:-1 tvg-id="TABII SPOR 3 UHD" tvg-name="TABII SPOR 3 UHD" tvg-logo="" group-title="📡 Spor",TABII SPOR 3 UHD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2546857708.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 7 FHD" tvg-name="S SPORT PLUS 7 FHD" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 7 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1218628805.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 8 FHD" tvg-name="S SPORT PLUS 8 FHD" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 8 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F472518488.m3u8
+#EXTINF:-1 tvg-id="S SPORT PLUS 10 FHD" tvg-name="S SPORT PLUS 10 FHD" tvg-logo="" group-title="📡 Spor",S SPORT PLUS 10 FHD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1024063139.m3u8
 #EXTINF:-1 tvg-id="TABII SPOR 3 HD" tvg-name="TABII SPOR 3 HD" tvg-logo="" group-title="📡 Spor",TABII SPOR 3 HD
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1489430754.m3u8
-#EXTINF:-1 tvg-id="TABII SPOR 4 UHD" tvg-name="TABII SPOR 4 UHD" tvg-logo="" group-title="📡 Spor",TABII SPOR 4 UHD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4088175397.m3u8
-#EXTINF:-1 tvg-id="EXXEN SPOR 1 FEED" tvg-name="EXXEN SPOR 1 FEED" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 1 FEED
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1091403912.m3u8
-#EXTINF:-1 tvg-id="TIVIBU SPOR 1" tvg-name="TIVIBU SPOR 1" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 1
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1159899920.m3u8
-#EXTINF:-1 tvg-id="TIVIBU SPOR 2 FHD" tvg-name="TIVIBU SPOR 2 FHD" tvg-logo="" group-title="📡 Spor",TIVIBU SPOR 2 FHD
-http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2502606333.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPOR 2 HD" tvg-name="EXXEN SPOR 2 HD" tvg-logo="" group-title="📡 Spor",EXXEN SPOR 2 HD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3377046146.m3u8
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="" group-title="📡 Spor",HT SPOR
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1395842438.m3u8
-#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Spor",TRT Spor
-https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="TRT Spor Yildiz" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="📡 Spor",TRT Spor Yildiz
-https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Spor",A Spor
-https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
-#EXTINF:-1 tvg-id="HT Spor" tvg-name="HT Spor" tvg-logo="" group-title="📡 Spor",HT Spor
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Spor",FB TV
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0YhXdqsnh-PASlKPi8bteZ9T-S-5QrQxJufIsnKVcynN0xCvj2IltiTDbJqYc0Z0jslSkGT_NNxvKO5m_PcKAX_Ofu-GR37-_MvzQGTeL9A1KqvyXP0QIEHH2tvYpzXwuS80KRHiGtaGYkecLitamoi04jJ3cvIjk747peHAMAfvEzTZztdGOOGA3N1TtDC83_nGRrdmYmiiIr_4u55ewlWTvYenXi7f_hcEn-rw7vceFCU6xc1yvIFqtakQo4vF/hls/index.m3u8
-#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Spor",Ekol Sports
-https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
-#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Spor",TJK TV
-https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 2 Turk" tvg-name="beIN Sports 2 Turk" tvg-logo="" group-title="📡 Spor",beIN Sports 2 Turk
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 3 Turk" tvg-name="beIN Sports 3 Turk" tvg-logo="" group-title="📡 Spor",beIN Sports 3 Turk
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Spor",Tivibu Spor
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-#EXTINF:-1 tvg-id="Türkmen Spor" tvg-name="Türkmen Spor" tvg-logo="" group-title="📡 Spor",Türkmen Spor
-http://alpha.tv.online.tm/hls/ch004_720/index.m3u8
-#EXTINF:-1 tvg-id="Trace Sport Stars" tvg-name="Trace Sport Stars" tvg-logo="" group-title="📡 Spor",Trace Sport Stars
-https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="" group-title="📡 Spor",S Sport 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/i27Vr9jidN-zWRIKhteKiXewt8eJkEKt6FinIW2JFyfTXwQDNvUtc9VuWJlhImNkJ-fToVOmozIDBQBevt9ZOxbRMLCaEsqsHLWd_EULg5iZ4GOcx7zsoJkdryPJyXevxNC6MNCWf_vAX26Z0b6T0OQPjt7jIa5K6feJE9Ta6eoch8x9W9AcvA02hMUtD0-sO9x3XblTH2tctM7AnPXaylj1zj7MBIT-wIBLJ1rUB0OK0PWCp6ARbKE61fAq7SMr/hls/index.m3u8
-#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="" group-title="📡 Spor",S Sport 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qjRq60kj5atociX3E0OTdk49dG9ZPKg81Rd6utZNeeY6GFh_mBiErLp4uE5TuQFJGqylyRMmXQKYclPxI7ZTc_v-C3SSyMgGGjYLtXmJDHuOel85BuNc7lxMPgV2QeO0xoJ-LJFSHDsKRncp1joVr3ZDKm_cdWzPNpFAJ-CRduxROLIBHFdD69EUnoOLwhf0VJ2yWWkvRruBIfDzHQ2BtJ_9-cO2G3x9aSYF2xUGsSVMyS3PFhmKBJ0Y5--rnRRC/hls/index.m3u8
-#EXTINF:-1 tvg-id="İdman TV" tvg-name="İdman TV" tvg-logo="" group-title="📡 Spor",İdman TV
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HfeZcIi4i6W7tjpI2JI5pH3Oql14fYmCLKx2uE7y8W4-JcG3ElQNIH_46hJpTSVI1NlCDMHGpqtw1bOIemmExIN7lE_zqqbulB1RS9-lp5mDyuzHcFKGnLcb68drK5bjOwQhFsgFRHS6NMS2LciFxd4mmLef1-qCVP9gL4gmJXwVwLOTzhNEfA32uEXzGdMKtLGCmPYf-bwebvvBkK1Pxhd5xsJyDtfcHGYBZR7kyeDl3cRZ7CmUZ8X-BcgHepGv/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN Sports 1" tvg-logo="" group-title="📡 Spor",beIN Sports 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ACx29wxA5uiiHpB8XoWNvrSAeSmp3fXfO2xM3BnppTGZlNVKH0_gfGQXr9X6yW9IN2gXj4rE9HO09bRif-eYokyLrXZyD2WxiFNTjJz0EVQfFhO0GL6_R3XQWk5pM4qfuJAwqbQ86PtLKv47_h0hTOG7OJ1EVtNlyTGCipUb5RmQxGT-LyTMZmFFv1sJ8v8qmHcNlT7lY3EzmicGHXJ8Yll1JVuHyc0j-J34tJPLbA2Wg18kNou1i6l7lR8S2BuI/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN Sports 2" tvg-logo="" group-title="📡 Spor",beIN Sports 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/J0mqs_v8X-hRj-HBvuO1laK4Fhaduypih9H6zGbvnf4MADewOCxOKbsXvdVz8NsI4eT3vzAfGi0yk-I02gnkDe-LkmpHUlwjiRPpYUPtjNpNZ-EBshq8sDFnMF6eGfly2bDEyn_Pjv8sM6OoR8amUqPUwwUJQH7uwiJlUwmA1L9kVYlJxTon_tWyKekfgiMwJdWoELgYvweXZ7gblNg9WR0HtKa-ZPGLn_xyamPh7nTvr2X44Zx1mE_uFXinUvNI/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN Sports 3" tvg-logo="" group-title="📡 Spor",beIN Sports 3
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IcW_v7UPt59IUUvzOcBWtRk4F0WFh8ZvYdU7Z8OVFocmUZmLAGi0gd0zcWlye2M9dXymqSD6ef3W22_1R-v_7we4-7Glh-7c4VrbXSBSr_F1S-5jzGP3WrKeWliA1KA7fT4uzDGOIL03-IB5xBRxyI9davgsLwbG8x5ILZpCJkBMmRG94hssAm_PRs12xo5eK9dbDG0DZErh17Zc1v4mqA7AsGEi8q8EzrZO8m8XY6-iQCXLfa8X4KNBhEZyngyt/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 4" tvg-name="beIN Sports 4" tvg-logo="" group-title="📡 Spor",beIN Sports 4
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_Tf0hJWrD6sXlBZ0sj4FjGL7xEjQpfRmMs0nYn6BECzGufmY5SmnVMcG_J47ORIJGl1-YWuX4RyT5-GPbTJr2HOIClu2wrXKBvHtmM6vfoqBax1HeYp9pXbNNvdlCq_XQR_AeQa6uPUQBLZqPkcYXbAyXw1UkAAHCYdfMf_JyCpKVGYGkzfd3bypY6vTuza3PMADQy2kNlHB6u4DbI5OL4p1Aayh4JuElhYhlH4ZFYVWeYO1QtPNklt4A8wONVBH/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports 5" tvg-name="beIN Sports 5" tvg-logo="" group-title="📡 Spor",beIN Sports 5
-http://109.205.187.150:8008/sunshine/gSXHdM2D9H_zmVnXd7OCxXzvgLzdBM4BSxZtVnW5gfgTQnip8W00hnA2XJOI4v0r0vK_K22Nfc9X-5VA3X65QYVogFjFluUeokQ4rEf3JaQ_5VGR-KHJShKbQjIq4D-5ZNF651_W5bZBxq7YyoUA-uqH2Y5QmnW06i-X7ti2E8aUzpMYTzwpt7zG25wqpas5NWP-56wBv2YIxLXRIDIa34-YX9xjQFWtSepQnmScvUUFc7XDdUC5PWjni7U1-49D/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports Max 1" tvg-name="beIN Sports Max 1" tvg-logo="" group-title="📡 Spor",beIN Sports Max 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rsbX-2bbYcXEuC2kiMr4L8u7Mmo-8PEOtVpon4qsnDfmXfc5Uhnf1lEmXIvJXhQCYMjJo6Iwk3n32PabvBdPcgI7gW_6vomAzttzlLEeAYlhAxdv9ig6qtS7AfKpDcurd6CbP0p-5b5JaLZQL_HLvpVYqAonWnUa6UDNCmk0KgUOk5ZbxmmqXb_L7jQ2CwyjYPZB8uie-o5tix2rjpC7iofbnnC4ppv-hNy0f0iIh9dfMgR3u9sr748eDj6yW033/hls/index.m3u8
-#EXTINF:-1 tvg-id="beIN Sports Max 2" tvg-name="beIN Sports Max 2" tvg-logo="" group-title="📡 Spor",beIN Sports Max 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LhX2si01Mq9_Gm007919aLtzkm-ZqTb0NMgrRFaNni__CtimfEop7h_SKaWu-Gq6lqTXtAcBy0RQVWWJ3-iusLEkhaBNZ9yooykhpSdXCwBAFZb6MrtU5i9j6gSDp7HlzRQXvNgy6StLpamDjXZIbvAjbHXnFEYVoDDqUmar98v_wdd3-LWfrFi8Xh7qKBSLmNNyozoW1E-5RMC7Ie7xBC_Yg1YMZaNMcf3W5D011EwfvspIhdIjWuV7JTFHsdQB/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="" group-title="📡 Spor",Tivibu Spor 1
-http://109.205.187.150:8008/sunshine/4i-3mgZT_EwuqvCSNd2xH4TyW9YYTmIFad35Ksa0H-WXVo4poY1T74bhplrqeKvGWcqPYcMQxuBGpRbT_a9cpCGqksEwZPJLKrMEUlwSOP_x-52UKF_919VxnsL84FVkyO-CF1RbJpJqOTv_pSBDMTZV0KClT37oO0AwOizunhNBJ5GRESSULTaDZQdrzS6KzJFGY7-hz4rdTWvT1iVVh4VxzR_y-9FNJCLTcEwiRpDRxNIdaVKVRr4ya0GAJSxL/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="" group-title="📡 Spor",Tivibu Spor 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lBAD1ROd0CWAxcmKfKh-G9gYteZa_vYIbH5eT3AY5KPTuqrgf_naX_PdbOu0dnNTz-PmvYsDuxDjyMUAy5UoW20FyL3UMoxWggukWiXZjIWbNij0RLIQD1MeKh01J6asWRatCGXj2Yv3qz6PsBg1acFiuv-Lw1SjTyu0i5e-02TbCegGW67mWkySwV4snFKRaqmIW-nCfzbIpyZAhFeWwop63aILdVVZbEFS8bYyO6aMjDKuvKaGwWoJYmGxyMew/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="" group-title="📡 Spor",Tivibu Spor 3
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/FC9cCQrbG7vRc7GLzyjoL8QQcZPhSljFFKbe6f2VCZrG4kWbGKM-FSC6SfeCC7eygWr5idKsCXQWdJwJZ0_pKroQ_l3kY0dvWXD6drJ4X-WKOZoLNWi1UV3PksB5IM5nLRhLNnv8Xc51Oix2X3ZsnhCPhKo0JP7k5C0hSHZCyU9IclJqfWfW_bqhVlKtDXD1YT58EGE_8u4C95uAkD27V3FwnnnQqXPddWmgVViv_CHwTx6NEsjYtyOUdkMu9m-c/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" tvg-logo="" group-title="📡 Spor",Tabii Spor
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GLMVRHcGkt64RoCLdUKQM9x5YHaSZaOqiwcamd8hdN5GarutkMb_xozelU94chVpFEnDcASkG3lL8aEWUruez7ufTCw1lWjSKYwHUqnMX8NQx3zW4MVgrGGUFCH4EcdFnyAzzoMt2OPS0dpfJYhTB9T-HIDgRt69EmMhA7bA9d1oeScXQULvW84ob2frBkj1cnU3IK9-Qq4cmjIXGK2rJviNfGWPzabVkxqw-fGe3RdnGM2KKPDYklQ_g5K0dQid/hls/index.m3u8
-#EXTINF:-1 tvg-id="Tabii Spor 1" tvg-name="Tabii Spor 1" tvg-logo="" group-title="📡 Spor",Tabii Spor 1
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YUMRe3xbmt40kiTasEaXwKdrqxKH7IQa0GKGfs0Q0KzMPd3_Pw3A2b2pcUNVMzs8LQXpWr-2PpWWIYfn-GtI-uyFTdQiBIIe898WqiMgV3A24zeBinXl1nS9jwb14bFdKRMDLd2_76DB2imOo4RfqT3cgxav0iNZDlPTFk5NSL5YLEPgW2J2REOl0mhOBQs6I6QanmvSbqRQ5J7SB2dGAJ2O0xmyvrQNq6f6ux8hG_iNfeDkLNsbNmnRyUj2VYvs/hls/index.m3u8
-#EXTINF:-1 tvg-id="Spor Smart 1" tvg-name="Spor Smart 1" tvg-logo="" group-title="📡 Spor",Spor Smart 1
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Z1n9XZg9PNQpQD_Wl89Q37SH_834b_BERFzcr5DkxhDU0_qyaKv1_kxy9Sa5_kMnvvSpLbOx_j0QZHaXXqHsFTV3jP2OSU4Oy9VXZZfk5Tr-7iQTlHRwXnEzDwAG-C_q9HIbfaFaGEk2k6NGqAy6hJv9aKe_jjOiE_8z5B9UP50amIWo29kVLABJGY7W0Flr4qGOSQRY1pLFw5iZAvmzt1HUJukoS7H9HBF4IBMm8pcapbflIyTjdHhUUtw1sWN5/hls/index.m3u8
-#EXTINF:-1 tvg-id="Spor Smart 2" tvg-name="Spor Smart 2" tvg-logo="" group-title="📡 Spor",Spor Smart 2
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0LTD5WypWCDaH2-ZpU4u9GIMj63WYCW32_kX1Uj9K1KRyKvkz92uNUAsE08LCegnQskjfmqeKpN4HCv3ZyqN8uIe2CzWYA_dV2nvzzhHIgJs0kWDCTUpVZ-AuKgyldDT6p3e6avY7pAlXgqjReFZSk7fqbEsCR9yxWRpfvL9l-uqmd1PANlZtGo6wUAaAyfmJIHoZQOT6x1DWnG-_qIwNvNULu-KFYnUO3cmJBq01xmPK5cB0ESUDuMaLdXYj0cQ/hls/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="" group-title="📡 Spor",Eurosport 1
-http://109.205.187.150:8008/sunshine/Ks4Zn1_FdqH8kujB__VjHXvsU6HwRVn5wAxMCHKyFQmqS-ijRJsLPEG0OSbLoRLIWkzEHzOorc_XVskkNZyU_516bcAC_7w3ZFuQW0eRWFi-3pUTegoApJD0FIPL5lLLr0ag1vEX7idGPzO_qYKoVTq0OBhqhIe5M1HXAbk0y8D6K5nQKkLiaFthLnzCP2_s3UaPQ8KcJqVfUG-mnybRgMoLXmsUd8-IfuI0LNz0ajn-rUNNG-d2oT_PJs7UXQcc/hls/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="" group-title="📡 Spor",Eurosport 2
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7CPiRpvcOPbPKVj2t83tW9C0G48quMFgu0bygX5VxZHxgvazo9TYjaqZRACI3JL6lAstWoqbtoBIbJ51x79ShEY0jFd8URBdd5GfrYBtj3k2bq89kBfR-ilxxBHCfnUvUTP9AAzjYAPRwhq9SEmXGlnLZP0WmWljKfVISNU4V7AZ8L4ydpmtTHEMuVKIJzA40wn3iOV8776LaKLPUgc3gC4b4IBsbkmltpg7NXdH_NhkRrf1hx0Tykk-rw3Gmu9J/hls/index.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 1" tvg-name="🟣 Mor Spor 1" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 1
 https://andro.evrenesoglu219.click/checklist/androstreamlivekral.m3u8
 #EXTINF:-1 tvg-id="🟣 Mor Spor 2" tvg-name="🟣 Mor Spor 2" tvg-logo="" group-title="📡 Spor",🟣 Mor Spor 2
@@ -5331,35 +5187,35 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642315_&extensi
 #EXTINF:-1 tvg-id="DSTV: Supersport GOLF" tvg-name="DSTV: Supersport GOLF" tvg-logo="" group-title="📡 Spor",DSTV: Supersport GOLF
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:36:DE:2B&stream=642314_&extension=ts
 #EXTINF:-1 tvg-id="TrASpor.tr" tvg-name="4K TR: A SPOR HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: A SPOR HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wZv1Ikbb2jQ7wULamYPOjEoItsW5JHHiYxTxI4-OKDq03O3Sq27vKIqmC8D2ZvV3nzNFeuQ-THc3ar7zcJnuvn9l-iQOLDAete24AeF0utYrDHNA0r6BZXa9V_TSvv7-bXgOkZ77KT7RT1lj-2rW6wM4uveDrwAub9npRMWCn0GFBJKZYaDACPFSp_QOBi5PtU15yEe7_41tjC6Y94M48KtxzqsQ7qeJR-_xogE-lcIUmXd_P701iirpzYHq1Pu0LEP5KHSUEQbTiasB7U0zyXjzcgAl7H-gBPxaB-6qa8sxbgaQN5UW8yaf1RF88ihm/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/57WzC60v9Shf8eJisTn7HVLItb-kEu6fsU5--nCcVUXhn6Ubcn1JeijxxbO95Jsxx6AsAa78jWQ0W5Se3COZsXN2XDT9NsVXtk9mfehRpVfCF-U69ZlmXhoFXzrDlO-Dt1WzN6J3cxuL_r3JUhzFcbE2OgBXrINfEi7Zs3fwop_O8pazFS6_9tOJ6GFPeGkdbn8fJHRpLHHxEkUKk9MjyFo_LKsZNJ53Mn7OBlqHm9XxPLVqATDtg7aPTF0b68RYbP6nMVOg9dqxhqa806YrrKJDgzVrZ4arVXTiUaih1--wRZsiNsPVJN7lC5JO-euu/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEurosport1.tr" tvg-name="4K TR: EUROSPORT 1 HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 1 HD (1)
-http://109.205.187.150:8008/sunshine/pd5kNp0u2MxVDlx1-WdDlMSqzorQGjgeIRiCA_zHYNNs-0NSArmbKgDI6eZn2ym-sXt0CuxuVV9JznyCpfTAOADjlldqS_EPpYhE8RJCV8H_-VTj_Amp3Q3nDTJ5uDzleSs_36l4xiTFVrxEMEx-xw7QB8083nptSksO3qXS3Ksd4E3KQ3VV8z5ShgpQXdkOKUDE3wGY_t10YTzY1N-5Vwio7KY5otDN7nej52yVr-6mIb6qjEJfMG018TxjPHj2TD7NCjYEVTeUHM8FOPl2sL7WYuzPz8iY6eMPQOWExtZUW5wIqkMmrGdx3ftUiZkb/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/ZUu3V6eshL6bLD19KsBRHd4fAAfPhmtY_ay5JdDyG-EguKEYDUbvMC3HMVuuZtYiWIFm7cKlmFy4YELLBY0FP3Cwu9O89j1w6AjEV-uHwhjLXvrNEviy3dqVNn1sl2gL-lm6IUcesqozVXe1Hf58CqMNZol5kQerCIEcerFkb6l7wm9B1RCQwI2DV9he-5FWrIwwInIk_GmJWixg69a1ndITUFBmvN2BlPXljuvNNCg-qAiPF8-RaeRPhkIamyApZW7YBA78Gfa4T_W7bokolGImZdpqcsXicE3sG10_yq6NgivOomZTUc6FLoHq0tOo/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEurosport2.tr" tvg-name="4K TR: EUROSPORT 2 HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: EUROSPORT 2 HD (1)
-http://109.205.187.150:8008/sunshine/96OHqPuJ9AIIMClZkJY5ocK9XkM6giqeKncH1W5qcPbIPtxif29kJAr01fyiI-SaTzDe7DFoGkwWWj1s4oU3ehApLhAiREwgc1NQINhlbHcpgRqdwfJkPFCeLnJmlu9Uh_bmue7cGdAhkaP318wrF1-kS4PlaQkUVrv6cxLZsqZWfB5eEHpXiJJ3dt6xY2a_Dew9YXneDXJFqiU7tjDuMyJAgXSy4SzyqetfLg9I88BZ6jB4CjGf7oEjQgcK8Bw8Y9twcUvBC8SNJg5vqFTRWhHRHQE82KEA5bQ0J48-JDLPdKECrALp6kcK1o7_z214/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/HTtgADdD8Fr_PfmmuPi1SHb26_iLpSMPVeZf-02MPEPyhauymv1Z4j8bUHFM6CEZ1kW95LbE7zaX6A9diF5g41oVVvX-xjzZ3Vsu7A9bC8FTRMTMGqetKl8JOxICYpCsNKvOPIc3WkqEipAGOwF8g75789KsVwVO1-KCNN74Bx9Dxevl5-ddIpfjLpamJsCQGu1zCu1qD6TxpbVU59D-9bZFoJne1Gd5gsw9cCSE0kRwvMr5OzC9-IUtluhn6L5oH0DpMnNOE7m6uT5tBgu7biax0dYmcnvcwwz7dJdoxpvP7dfveSuTa4YWD-QL_rmu/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNbaTv.tr" tvg-name="4K TR: NBA TV HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: NBA TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7k1sgeJIim5lSral5SdTyAq8El0Uky_85-NMjXccZC6_hUn8rZGxnjdzPD6Sk3FImqqCEgeCGFZ8IJ_YOoVlTAyMdwH_DadhBSN1ySVmj0RNaDt8RQeg--PiQpjAex-U7pRTvVHb-ebWe5P4BN5R-P4CrrWi5GjBLx_ZxkoYqML8bcm4n5DHTNq9x2rXlepJwOx9at4qB2xmqU0YYqg9GfEAHpQh35cMcN-NtonlFVJHSxK95ghKEoAxgr_9xtMKmTW2PhEbXp_M2ff_iGOvRzCLcsUJ-t9ImOnhfoqqAS5cNf0mxwNuYuIIhYU3a460/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/l8oKOrEanv7ZuRn0tHTYX_n6zzdNDmiw7-GC07CNGROa4Pae8ybzjI2iztPOKDHGeO0MPUbtucm9uvnZWufDxlZs-KNlJraWIf1bK37h9fsyH728DeHovN9fyis4DFge4y6U_AT1rw5PosgDUZE4La-D3Uyp7i6JHwd2B_kHeV7iJh7Crp1JxOc3rXLSffO1FsH1d3Bg9qPQAiPih7-ASTmAzjlwyFjRk0cV7_hEUKYbm-9Fi8SkxfcQaShBsV-q0zwD7ubwWYEldyR38-udsa2ansAFp42WKdzD_unEqbeltUdKUxple0pdgw_OI5o0/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSSport.tr" tvg-name="4K TR: S SPORT (1)" tvg-logo="" group-title="📡 Spor",4K TR: S SPORT (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NRIGRtAUDoKboj8egbrRH-mlBfb3Gy95g--Hsb1tDcM35YB5A9MWTO1CXj4ihKuitj8snyavVlKRWC2l56_IPbzXrSWnQIyHH5hQ0p5TVOyU74d5F9lH7WqTrLiQnWQPKNC3u-MMfzsM3Z8QdBAQg2Oo0UG41KhXN2UZRQI_2SHpOC_epMpKOGfR0y1_YkN3O-CNra3J7IgYkmP_DS5LGlzxSOwMjRXSIdse6l3wL54niOIcwKfwrolCXcSG4-LXrQt58AyxJbb1-3mXVIHVBJAzF-MuCHDbNVCSAlobhOAQciPsT9N5UxzpSJWLbvKY/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7XqkuMYs9NkeTXujXREguoy1I46AC1Kv0JRRvG7UPJ78OmEzM3LKI3zjI2EIz5aarFw__RlvWTyyK-NLXvcI5gQBwgn_t2GpHcJbaRtYMM2KIWLhN03qsnp1P8RHKQ84YJA9QRq90De8AoDMUmL83hjLCctH4ER4J4XSZTOxLVm-51pipxr3zQ_l4T98B8wx83os3iQTCZLnuYn0tRUgun0L6UP8K_iQzSBBFekW2GCPfdFtJfNHRe_NmoQgBTWbGhl1N_GoZilpq4xgHdNi96cVYi66H_Y5xWh5eWswU5KZEYC1D_ME3sJBBWON927t/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSSport2.tr" tvg-name="4K TR: S SPORT 2 (1)" tvg-logo="" group-title="📡 Spor",4K TR: S SPORT 2 (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XAwC24vUF8VGIGZMz8icDYUoHps87zjvBCYcC_wMshiSlqZv8McN_Cz7zk3K8lEkaBP2kGSEbMM2oDon6ncZmvYRNdAl-VwzQWkk04M79v-Zrl7gdzaFuYrBvS1z608-ROhF6VkBZzsLeGw-_HGtCqLIKcn02C4zFeIU23FxPEBGl10IFjWnGqnLpp15zJi4-ywOMXNs1EdIfFDcTbDtW1XwHM0i-0xXJvRLB1euK00s3XlZptYuHhjt7rocDAIxHAwTmQntADEwhSsa1oWoFnNDuaMKOwIk0mt80aO8d9aM1R_9cFCCzaYsHBO0uddg/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1XJ8KC2D2RuutTjxLwFRr_BYTqe1bEXMkSNpz1QXDwQo2LXZUrWNirnb6oxkFNZap6tOGFF3fJEZxPGXlfBFmxRe1mJOM1CPW-6FoD8AGPH8Gf12tCUMUajzSuPVkRg_d0PwgWvKwQujtyl2M1BaUot3j7Actq6hG0Ltdb3r23wb6vZ-6UOCoovzuI1Zx2-IyemfhaltYBMoDndMvNL-hjOzKxQuuZhrBPdg5ym9vqnKzgW53B1TmSgTmgkmEH22Fo9q4g8F--MkssA3xnBVyAkLMgTwgYgO88xI1Zqrr1Fqaq3gsGbNm0gp58lvB0Ne/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSporSmart.tr" tvg-name="4K TR: SPOR SMART (1)" tvg-logo="" group-title="📡 Spor",4K TR: SPOR SMART (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fA7RBSGQn7V2uWr4JMqK_gKdCpTnwbr8CsOEDfwlAmURaSYuGQY_ZmW7D8sAkQ1IXhL6DJRhvL9hn9BslR2jsyfw0oFngE10PTy4v1HNrjvWG5j_CClCknNcYKBwtadnfAywWtKKBm68IZXp3omp41HDXURwPObr4NvG8kakowEfHttfEBOIXJLwywgoCQ3TBiEB96cFyeTJQxULJrp6ThklZQxjkydWovTH5IszIWEhAFsVyvP9u0aWhqPhTLToMvSHhMGrxj3t8roEjlZ-_cLSeMCTiOuQcat-IM6whvPdsUUJj0ZUzcv73NA69jPR/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/dgCjMX5bv4SxZu72SQOh0S2a55qimZX8I6zvLY3kvdI-BxyMXpfI6SQVbX4mw3HS88qOs5j16XhADKYdZgyixdodt4FjX_nQWNiy6RJcrZ6pZg6Utb1-kxN8a8xVSF2CdEP6QvOlHx2gJmltsMvOVohza4PpgZaMki_A44p9VfbTJjZpaeC4rOqGgX2vjjCgPM9LJ3GyiAZoioJTxalMmYBLx0d7dDzF9INt1SR_pIy71HASOou53OBl-buAmVZvxOZbKG0dRyhoXwB4OO4JIFtPKnFYy5S4nEosILTJWdnmhg9teNEB4k88LAdgBO3I/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSportsTv.tr" tvg-name="4K TR: SPORTS TV HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: SPORTS TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eKKXQWLXnD1jBEDhqt339fU90a7TyLLCLggb8iqU9ob1ImQJtRPje-fbOATyf3BZZUDCZw-ciTw0WO2xt39QD1BZ7lFojjTMppWeoyqeOGesZHc5lruII5iCy6RRehPN9RwZ7T6lR2A5nU7pQBnygN4IE1qfCDD5FHO71h4UkuTcJt6tZkdvemkFQyrvy6c8HeaVq3T1TZarkpOqu9dAYEdkiQgpyruyozsP2av8oU4HYs0ObNarVRNdzeBaKbNR0Y-jTCEup_7gRLOlkin8d9IRNbhSyCb-TyN3mvd1hdmR2XoLYdl5G6mEEnbV9guf/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/bgVasxNyjYiUDDo8mTfl9CiIeca_WKBwFrxH8eTBYvN_pwwCcMxTWyLVL9jccYnYnpjxjigIlREEe2ubOSlomyEJCvzLNL4pBP-S-MZ7fGqlbWa8qaDwIPOxHvATSTwf9AtfYLanfZSwQk0uiQPUfIicoh4eRsEcxxVExRc4vVQ39pb0jZp4Xc1cJcO9HUGSqxzjzdAUgJXifoH7p9sK1ObYsiEOktmkXJQLjNAK-J0OXANLMD6h1-j9M5XyJ-biEKA_lIUZzLSdLOE9fMfOpbQLvl4p0POrM-sOMDR33q4cVa0UNIBX9IxIWfHP7PZX/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtSpor.tr" tvg-name="4K TR: TRT SPOR HD (1)" tvg-logo="" group-title="📡 Spor",4K TR: TRT SPOR HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/seprreJs826eq4teKMQQI1CC10mCr9-Fuo_1p1iOEXK8BJXizBlyjbBABXhUdYxDlQVAerOE7Q4QFKrcvQpJ6HKJ3g-80HAbP-VGHTKU7btp848v2bTSrTCaMj_cB7girqlZV1RdNJ8M5sfrdH-EIG5iwR-o4cKfs8CPlJTujMLcoM9pkbyfcYF0hkVRfhOPOaMpWV-YusoPYL9cLOd_ErjrmXQOHOdhG_I0k6mBB_JKQFnkHVuEpCXixPVRUf3WWU7VQOQ9W48ilg94JWlpekMp1ToVff-LMZhJYiPjjGEK54-JJUks0kH-N8K9u2pM/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8HAnx0k1Ge-EEx6rmWXAntvXe4VGrCWptUzNeGuyMV145PgMcb4gs6HBAa3QAyT6yQEi6mKvVqFP3WCufeJfrmrpSCGSxVa8F7zzWqkbMTzXIu8zBjz_C8kC79QEQe-zKK_BGbeiy99M-m2QAsli9a6TK25FRI20Dle49-5lA5b8SchXSEZUyq7Xv_Rl8FabOWCjLS8dJTgcyBOD1pPU0WjrJSiN4AJbNxOmMpaj0YFY4r45ktW-LyrUDL6yfi8lFmRnnrYTJbHK2E4r--v6CaX6PNnXwOZCg41D2Y0eiy8kazoju_0xXoRnM7vbGUF9/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtSporYildiz.tr" tvg-name="4K TR: TRT SPOR YILDIZ (1)" tvg-logo="" group-title="📡 Spor",4K TR: TRT SPOR YILDIZ (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/twnb6qGkozhIIQSRSvW4PL440wAlc3esabkSCUw1a9yAucBgsomPFcRX9uDCEy6Nk_xk2vubupBDSECPINaCzQ_m9t6OYaxFU7BnxclHN5gw4ynoREYTIUqHdA6H8g4NupKabvkuOGNzaGVjkYl8hrY6d28H_IZczDM2-7YDJg8iOpu8p2F5JfLUed7hxfSzVXYIBmbegICvzTDMcLguo7GjW1E5VOliDqqMNF3sVMah4n5fHVhIQyxVDIzLz3geQ4QDc8qSmoVYpmn6tpm2IldXo5PxyoaUmw4sYvnn8EdSwMu2n8QRgFwRQ6Z6hU_w/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oTuWA7OymjRaxM_sRI-rjBRav_pCpT_MUEWAjINFjBRMVDKDMd-REJdSnWwGDOFJcp4VFVPcN0i0enHpiPKk80DK2Y1LtWwDipDrRsKVPcgG6f-1yDtTcECeLELMsPa3Joab6hGoepItfVjfgokd88_PJMgoZiax4qV-JYSO5KZ-n-sHBRP2rMbvDOxdukV5B2ofqXV1vj6EBdsVAvfP34urIJCRyHK06OEMXKFt5qAjQGmsnX-wjHMQXQ75EUIEyDbOHEKomI2aFwkSCrRFwz4FeR06VH2CZ88MIKPcUSnX8r1OEkFS-skrWRQHDIgu/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR (7)" tvg-logo="" group-title="📡 Spor",A SPOR (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9mM06e3TjOdjoEFu-AlFCd3dOTWORdP6cxEO-zPSgS0kvIwKSqUad408QlqxxPS_-zZZCa0EjXc2YvuTHfigX2KGBKW46fSqwtdlKAiNh7NNpyKuJMqRbtYbTSmiLLvTVP1KJd6ivj81YFUH00ctPbNVNLsGRR7IDg6vZ3xzGrmB6SKDeTrVqa1-JMmELEDzVuNeziCd4FIHNjTWRqRI56KD-p_joW-_NjQQo6rolls6pmGMK69XHdo7EjBYaGz51pilfFb_cgvye2WSxdRw4s4V9qraEmWlt5kJj9mwZmwKVj4FnwsJ2YF0CX9Vhn5M/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/tOcAOsSYmMrDWxT38VPecvTx7C6pNkzot2c7OuqeJTftXY2Iq8SCHCPXlsDjBGB1E4Z8ahFBBvZdn0GsXvSdCVjJDN002Pj8KSNP6Uv3R12lLud899XW-Jrq469sioB1qTAvYqqylz8dK-JX-vmhlmmCfOXodYFLlxSV88tLFGZFN5JU2aPvmaZySBiJQQooNrGBXlvH21Y-ThnH0UECAnfVtaZwELQpxmKTyVRgYBtzSvlHkp9uUnWOCPzha5nZ1HendOHDPGmbpM2fLNfrblod7YjWdFMXGIlfgnnJNv9P9WemeGxdWww5B61FZ109/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR FHD (1)" tvg-logo="" group-title="📡 Spor",A SPOR FHD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CW6GPXTf9LoPj_99T1t4DJrR5YBViRTEB_n0ll2D6gmQurhEXBlxBJy_satqHHsH7U7aIjnHDrxdTX3iQG-UfzjPlYmv0Mv-wz8leKP0zbgpdSfeIpg1-0aeqpy3mK9Qg0GVJqQ64oq-iboJ56gt_Alx7jStM34dvTLY2ib4DvdIc17Jql3NxLss4hoQgPE3-x6NZAyWSe0rFOawFxqiu4TG8fI5RGgtrVUdybH9NXTrcw9IBMA8gqebqpxC0o1-r-zqBypmXKglk_jt7W6KfJWBjJ95exneQPGTxkj8aIx2T0ZCvxcEtZrL4KLep2WD/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/Z3rP9Rp9f_ZS-Qxl4i-m2RD3FNJRtKuP02mmDbLWgFixXdfkUD7tjFODnwrvk4j656nI0od1gNKofnHEM0tXp_tB-Rmbf4idqYZQ3GMFAimLTyoJHqHFhkf4UQL605c7EviW9jdP8HIwm5e_res22JhnF3mPhHgXD1opeAOg_ZZ8ZS_EBaCdKKVcmqcxSx5U67Q4vd6QBBUZeRK3O4bLYNFvakbwPdPSa95aOwao0euNvNWSCBI4DSF0G4z5dGcxiN6DQNDnDHzm43PpwjzdVYfgTTZ31HWZ5Cd0mZ7UvQnXLcaSobhnwL9F6kpfmKe_/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR HD (1)" tvg-logo="" group-title="📡 Spor",A SPOR HD (1)
-http://109.205.187.150:8008/sunshine/3A1Se3THwFI41r_JO8fYoUYBhG4D9iZWOmv6mlNRcwxBsDOdD8iHqQ_1cABu0N-DLNevymsrRaJIvOje8bGek8phLPvook-dO8u5cIcHYSwo0l59ukVaVUQKIExiTe2XluNRHZI5GYkK6EikE1FwBjfPqKYcEWQxIJF2-1bDGJYnbfMrX6mUpLd-P4I6Tsti9Bs-zhhkC3Syanz8xP9T5A2MRqvTWV41N1UiA2uV-z3hH_b02tlW6HQBAsWEgPGGRSWMj6fSWnAjhF3EuazuN14Kjxepq9TtRLe27FZtZvaf5MFVr7KZ884LlNI64gIc/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/iypWHpRCKY_qhOZOPe0lyV-tT-71-s0fK4NHiM9_eOEsBXzZuhgfP0P0gs8BbqF--KVZO6GO74VrDzdmeT7MvvV2nU3LGLEWttqXMWj2c_8GQ0JbAJvNWbHXW2k8T2QnZJWx0PTzvK9cfraHkLijj1WS1BSKETGW1gzhAh3pk7ZPE9IR6mkM_7BhBrV7Jdi714MWHg7zBO_hcbqsO9DCw7PFe5WQh9wH1eOxYl7Iocc7AV0P73syG9Hdd6xBS7-Bspb_hO-W-S_BStuEMXDVWgh_-dlfhqjYWuE8MUcoCLwhSr99VzPJoiJYWqYr2nDs/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR HEVC (1)" tvg-logo="" group-title="📡 Spor",A SPOR HEVC (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5zGmtKDeHoXuemzltdVLfmo3KZrZqdL74Q7eN0aW-8itYTz08BSylbeQosDokvNv1SYTiD3dK8U3iMn9P_r2pa5nzPmUWSKbQ0zRWPeMViCUqVS1VAOo-T5a_0KJK-EpaybyvPCVNOP78kVlCCxftiGsCruD7f7VBiZkS1UdzgkCQtgwZuoCV6__Ixxla58CtWeJhE0EcikT8ZSpu4RutwzZduqYXAVcX2nT_SKB97bZzGecSuL4UbOVsRt4dSYB1hFMhAWF_wUebJupGVWU7yEprR4I52uXVFCooX4QWhDOAIPiViuQOQ-KJoh8ZBOT/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JV6-37Tqp-85Buq91QY7EBYEpcBQypAOWQju1L4bbdiLjzRaPTZaQKwHq8hks-k8Negt_Xy45QcO43FYyPD9CCWQX72uJfzDmGK88qN4tWpI6-7xOKkbXnnjZXMcjYL90X9M3yvKnAErQqpaZMM-BoYAeU4jQPlde6JrK0Nflb2DSOuPJy0b1AAk23-F8VfS5sapeUbHfhNLLDrJr21Uj-v72tn9bz46b5SQ0dfcY0gfyI0syitSBNtZcME2ISLR9pSyFW3coJFy5u5dMjhAyUnP8ZrZ87OaPc4fYTQD3Lpk1_Lk98hBos1qP-QavNnc/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR RAW (1)" tvg-logo="" group-title="📡 Spor",A SPOR RAW (1)
-http://109.205.187.150:8008/sunshine/UMBgcTWTs2DwzUR_wGwXcFa4A6UIX6TRuDWQOZOZtGeHHtnwmN3dOvN2EDbyhIDv_n3ZnZ4YlIONJ8OVMF2o-4E4TudI3cMhI2Y7bho8aOuVXhMWtAHDlvqtoVO9jr3kh4bgFMP6rw0virdlafWEsKxQbJIaKwtk9znbx6bSkgxm9_z140KBhloG7qyt7E1F5_Pi0NqgGs2YQuBJzbKTrdV4dKhiKuvKIwTwFLtWpq1CUc6JegGVeMdPs0hzyroFIam7LYCxO_8jytEpQyBVmMVNekU0Rk4i6I-jPW8FIGINSGQ5KD7MXTHHB1FYSJhe/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/nZwu9nfKuMCgkkSw4ybran01nfmLOhoBe_TfKgC7EheluCfLRjE9pL0XO_UfGBFlsnJSVhpFmr822CuTqm46bCr0txPIVkWvbGqy5ADTj0VM-Z2XZKviP6y3YQ1koaO-fnvyurrRhBfjMJsN5A_FVPqDFe8jM2nbTJEio5Vg6mkiwyUCMn4hZTEeAgw7JwUBDPGGx-0DpxDZ8-gbJWYW1bgARpew8qDi8JkvW6oTKVKOyHzwEsE_oxbYNmTDekcTrU58_r424zdj53dDml78RpRaZIB5Z2qXFtUklp7rhYwMitBl_WBNX0SRkRmQBm7f/hls/index.m3u8
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="" group-title="📡 Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8#all
 #EXTINF:-1 tvg-id="beIN Sports 1 Turk" tvg-name="beIN Sports 1 Turk" tvg-logo="" group-title="📡 Spor",beIN Sports 1 Turk
@@ -5392,12 +5248,18 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web#top50
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web#haber
 #EXTINF:-1 tvg-id="beIN Sports 1 Turk" tvg-name="beIN Sports 1 Turk" tvg-logo="" group-title="📡 Spor",beIN Sports 1 Turk
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 2 Turk" tvg-name="beIN Sports 2 Turk" tvg-logo="" group-title="📡 Spor",beIN Sports 2 Turk
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="beIN Sports 3 Turk" tvg-name="beIN Sports 3 Turk" tvg-logo="" group-title="📡 Spor",beIN Sports 3 Turk
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-id="Bric ve Satranc TV" tvg-name="Bric ve Satranc TV" tvg-logo="" group-title="📡 Spor",Bric ve Satranc TV
 http://139.162.182.79/live/test/index.m3u8
+#EXTINF:-1 tvg-id="Ekol Sports" tvg-name="Ekol Sports" tvg-logo="" group-title="📡 Spor",Ekol Sports
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1 Turkiye" tvg-name="Eurosport 1 Turkiye" tvg-logo="" group-title="📡 Spor",Eurosport 1 Turkiye
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
-#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Spor",TJK TV
-https://tjktv-live.tjk.org/tjktv_1080p.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" tvg-logo="" group-title="📡 Spor",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="TRT 3 Spor / TBMM TV" tvg-name="TRT 3 Spor / TBMM TV" tvg-logo="" group-title="📡 Spor",TRT 3 Spor / TBMM TV
 https://tv-trt3.live.trt.com.tr/master.m3u8#spor
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="" group-title="📡 Spor",TRT Spor
@@ -5408,36 +5270,40 @@ https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="" group-title="📡 Spor",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HTSpor TV" tvg-name="HTSpor TV" tvg-logo="" group-title="📡 Spor",HTSpor TV
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="TJK TV" tvg-name="TJK TV" tvg-logo="" group-title="📡 Spor",TJK TV
+https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="TrASpor.tr" tvg-name="4K TR: A SPOR HD (1)" tvg-logo="https://vavoo.to/live2/logo/1771137539" group-title="📡 Spor | Vavoo | Turkey",4K TR: A SPOR HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fUiZlL5q_6lZzZHuVUg4oIYaXgeTJibs8m3aGqGHkBxg3s0Hd4Q3vLnPiDP2yWm05XJjASSvumR-ttQ3mFzwNcpwl3w2CzUCjNCE8qN2rau2tL5-vcQ1VxjWA77V1Nu2PfGL6qUrLqxzLnRjdIy_r7apxvibTObNY830XVRWcQFuvO9uoCycJKotq3CeJlZ0eLkbxg9fnupNA_TiTNOfcZT4EXdwH_NuvJs2DSLhei0kxMBPY4lEH0GwC0XroORhBXZ2ovdH8cON3MRcxoJVYqpCAlg8OGLCDctIUeCEwwjr-1D4IuB0Zp14qslmWO8J/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/orVv-ddj4sENL8NMYb6jJA0AaMtJA9z6G49quJT-t7rrnA5xsy-wgajSZn4xIVLKR_hMNPUHZLlvcoJSnhCX2-NaRWIG9pEjAAzKMG1m38CgoW0S139Wt0RtwKHPgXTBGFIQbuVnrSEciRZmCCPkbZDOEQznqGG9rrGoP5x9m71aQEU1c0Nqmy0hLjOVTU2v9TjCQCV-kDpa18qRrA8T3hKAtsIOzJJz70vTbl8zLg1fC95t8txAUIjnhW5PeB0uAfjg0K7L4I-X8RSZbtkHWx0Ys_piPIOxxOxdKELApUzwkEy0P3uMd6TxI_IapnYm/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEurosport1.tr" tvg-name="4K TR: EUROSPORT 1 HD (1)" tvg-logo="https://vavoo.to/live2/logo/2078862937" group-title="📡 Spor | Vavoo | Turkey",4K TR: EUROSPORT 1 HD (1)
-http://109.205.187.150:8008/sunshine/0rSUXMU3rISUZso6S8M-dUPRfm9ekKvJERD0561FSgQ3qNNsuwPB7bRD33aQA2OC5xSNkXWT8aOUrEKzaqyqK2WtULVk-rh8_PrPOKK2zDDALiHjTikU9OXl0KpmD_T6OfA1CQje4xSwQyD5v2KOpEHUlg4q2rok6RTl7shMzHXGRBmWLx8j3KWyDBkNbOy1z0piQXGkXSBSKH_MaxFTar_w0vyJY3-kwXw3oo4PjuiXnP8bv7RM5GZsEDpiM3U64sC1cusZ3LnCC1zOMqbJbvCn1NxwzrIdsE5ngIK46f5J0xLDISqbl66s6hQ-wNy5/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/iIfsuEQbRYv904jC4cY7xUfbybRQneAIgIGBL1M6nNUnZX7GeHtf9s92Uh6urG4E1goOKDAa8uw-bxj666mfkuyF3UBz2NVDZJinBl0UNhAT9t_V7NRRQCt37XJxtEELMI4_XOio0ftTHg32QcfVAXf_yO5prKUuxyrOznBYEQ56HqqoxJC1r7pxzb62ag8rvsdZ6Tb9pArSDRct4bjKioCUUCfu7wgKw_u6E5UmIwI2DYzIHq7fuQMe19D7l62Thrzz7Da8a--WmalFvhB5M4JxQeSsraLMEs_yPtHTwyheKy81zTCbf7d86yWM8LkT/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrEurosport2.tr" tvg-name="4K TR: EUROSPORT 2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/4117227962" group-title="📡 Spor | Vavoo | Turkey",4K TR: EUROSPORT 2 HD (1)
-http://109.205.187.150:8008/sunshine/3A1cAhNZQ6fhDdnz7HiHFMiG7f7azH9FXkrcjmtRPg_ZA2frnhqeb8_9NDzPXKehLdPfooa8UjvXYnuwJ2uEdH0ERYgRZJClgJ8oYANfdPv0Gj0pQDDM_UIwRupLZSjdbP__Mlp1TBjzgOUVVHtvqJp2uYysIDTZ5OJZsEPALVLLC5oMw3xQHeyNM_0ajGBSWMlyg02f8etla_dPn7t0mu_npJzHfObtuiDlCmI8v2OOt43ePngboOHaw5tqSR8B1jh5q6dQDglKxTA5TlFOgn58Uxk9rpV9oDyOdZH9cxkjBrKcWZMNDf00w9nM0uJQ/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/CbCMd69pGgLVey_Vqj9QsqYXIRKWWgHM9WCMzOKnEQTs31E8SLa_JYS6ertg3lQjrvNA5jKhdv6lDbpKkwYX1zgyLoC3-QUcezDWDYFZve2vIi-wdyxUS5wU-TaoHCk5rREsdFgW4cpVcukfJfh_dGyv0c8uUC0ZaaPhbvGwxiM6eG-sdBs-_9GIPVd2qsw9gqdarTxo1RSae4NISAm2vi71xGu-HNJRjHwfYobClezyDXeIBx8q8WsY4D1atmZfSv3a4e4dbL_jWR_1l2cL8J6e10vkNJY12OGRJzrfmOMB4uLbDddwq2pqtOuljd-v/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNbaTv.tr" tvg-name="4K TR: NBA TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/545548133" group-title="📡 Spor | Vavoo | Turkey",4K TR: NBA TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GJiqBzznjO3sQ-S9ZhVYV7qlwcqC6m6PUTCjf9C1TaFguNijiFKcH8cKUiP9jmRFrGYs2K9JCgLOQCqI-DO7xm7OFHgHT6pNETLa3iAaFDv2N8ZDe2uTv2D3mu9DLtMVvTn4PVhWYxrxae3rm0ItyCUJVO6hkeC0CEHziIZUqwiCEDQsLJMoLFT7sFDIpWr_kKQzZFIS97WYg8hdzYrWyBW2r_vySuviTwIwBkzd9NJIAppZCU46Kv3RFzAcg0pSQtzuLsh43dRHttYBak9ZcYi14eDYxRf-I_6X_fS7zmwDAHGDCzhDdhNWcG_taSpk/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/9fpPNYMpzA1kgk-JtAqLtb3V2xOLH3vUhqJPrrwv3Nj3zEboAMbM2ZTEr1dIGUYJFyeUNIun9Xd2MSaum2JdVzwH3CSiSoVNNPQUCqRpNzW_WerHcFXd2s5xdBJ-FmwE_ZaKxVNDG9NF5OluxeFVmwdHxhOjFICA72YkOX0_OV2yqJKJS1RRTj3UR6JgfQivLer482xCaanqnqvdcjVYZz8jG3fu_e_AF3BkJVOeFbhkkwH4OFv7Km_6F76VY0iubttRdD2hX4JTaAQks7i8A1lix-cWeEC4SSKGg3FGbeVVaqZ4i0pdzTqAj66zT5iE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSSport.tr" tvg-name="4K TR: S SPORT (1)" tvg-logo="https://vavoo.to/live2/logo/2123273598" group-title="📡 Spor | Vavoo | Turkey",4K TR: S SPORT (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vkn7Yh6TBA_J5hxzz-YTOOWjG3dGqAvvXlx-YcIzpqp8dnrMUfdZsq7bRZ-8idAvZeCzalXoKkK0WBhcNK-zbhlOP0QlMzOwzvlMxbMd5HLU_xnj8nECCH3eENfy5CDOl18RZGc4AW7vGZIue2P6fBWrqycdQl09xGy9NISUNDjE-XlMUVr9JSZoDcgqjEtR8U5H2qC3joaoTb6dudILP0WXlKZH1_msJhn-ihcB8HoH9YI_3ZU8EI10mP3r-jf6fSfkmXL-b5PeibriHvabPFdNEqOvq0AmBJ5EeThn8yRO0yrwOeIGa-ckdkhSLPJa/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/dQyNaH4oI3JL794RLmCIUWsd9HTVN6xnDMYtvO9XghaJnYVrqY9HAw513_Eff1_CUkxfQfFl9jyYYNoovAvjdtshVZkrGpMD7Ai40jrUr7r4nm6gCcvueorNasRVlThbME1A9GbNuMWONsR7brUIsREmVl8mn7Dul8GAjiI9hrQ05XN2AEdNqmQDOSbixDgCPwp6HZE6J69NBABqGm3bRDEqmrrLeVoubKwHkfoVZUcK85M3KobeU858kBJREqFqOVaSaf3swou9iHmrTYOy9YycSX8k1oGlz55fxdrLz6fd9KyY1m_jjPWKz6EcpcGJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSSport2.tr" tvg-name="4K TR: S SPORT 2 (1)" tvg-logo="https://vavoo.to/live2/logo/936908274" group-title="📡 Spor | Vavoo | Turkey",4K TR: S SPORT 2 (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jaM5d_NT4ZsKlEnkOuMXcJvdT41oty-5vYvyALfI24YCV7xjqZFs041kcRiEY_NeXCaMzQ_JKCSug4EcB2WpVC8XwHjSIUBBfndh6KmNk2mJ9mPkQIzkd9wm-Syub0LVruCZ9Gn5Pk3_mE8tfDNbb9HICkIiEViwokGc-WSGcdyzxe4yWphEVp8UuptnN4biYgZxlXa-axog3gtkReOp79wgJ_ZnVcB2kx9kHhQuXprPGs6f9BGYv_eldouGsb9L0rix6puuftlNsQO-Goz5y6HKWGgBXQRaUxbH_HOlnTIm0Wrskj2Gr6KsjqCOD2fq/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MzZNc0UXJt_qxb5DLxy7jIAaVvJsOEciaRLCDX796Z95W6QvOZLJxSVbsuOU9l8pnVqL8h-w9ritEEpMMQWKBEqOVXvC6IlYWWPwpPuvDK4hokxEQkkDBND6-Rkg6w6Ne__UJx1cFnItylKfXNfyFxXerRam7CQztOMmW-qb-O-wVJDVFSuLi4Vqg5iZqwFhetn_yPCp954i7NebWljaQz4YBN-iMMxmNdqCcZyeYJUa0crh-Qf6c064U5CS6Te08azkyCo_hVdnPTQJZ-CUc9PsfmuI77Kw7kqAGkavBc7ey4hNZ76Nx0CCGvS1qKi1/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSporSmart.tr" tvg-name="4K TR: SPOR SMART (1)" tvg-logo="https://vavoo.to/live2/logo/31596047" group-title="📡 Spor | Vavoo | Turkey",4K TR: SPOR SMART (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VxjI0DcjUZRPkQp0e3F3wD7Aphw6xVSpRnn6pbDnhXH6CkKZhr6kdOuUTQJVDvyAfDg6LRnuYY7seiBinOsqvZxYBwz-qBrBB__-hlQmZdim4MymjEYW6KSVGNmLEY88LnnCoGIEX9BKO4SerwVTPwV1UrOlQbnIEf-tnayeyDFjCxvaP-4mTM2puSjZ4H30iiLtB-n2syB8khD-7QZdgSXFoUL9pXMLNwlUEzh6wyOraHKlnolxzXObvVNntEsoF_7HRYd3STykIqFACY12OW7SzXllURPrjTWdwCoKBlDcv3vojAZyCaq12o-RFQ0G/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/8ZrkGVtwcHyot9bNGGuJDsSXussrvrbyq8mzUWoRLvkZ4HrZ7mcPSJN2pbxYjJ8ULlsZ09Mi_-VYKaaLlL-Y3ttaF69pxrnUglfd_8FT45akf9wHS-45_hwnnhiTkNQua-eG6TzMLILZcXFY7N4JBHXSNC8mmv984IgjUdqJMExe_5Qr7ioTjtBx_i4oT_Ff_QJWVfh4j83dBx4jgL2BMi-HcHQsRDv5KBp_uq6DIF9h_1MwmXwwNmiK7-IpasXxDHuQIa0ha8gO5gNqHP623RTdDUEl8ESll7ghQWuROlHMkNkIxWmd0qhuS4e_Ofu7/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrSportsTv.tr" tvg-name="4K TR: SPORTS TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/2429298798" group-title="📡 Spor | Vavoo | Turkey",4K TR: SPORTS TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lsDmbDOnrdSVZ-qKv9dZEHIbm84OK3IqNI-pYCgyynMflljJx0V5UK5Oi0oCLM-2n7vHvrQLz7HlyAKMExdZyF_bIZUYZv2dQE_ByhAWRZzfxsZnqzQRjYOCnCjDGDMBBtdyjkIMLeVxBlg37o0dlEg1mi3UghAUcn8Yj9a8Q_Ft4-UAuh3P52_ytLds69QS1vb8vUfDAh4b8sebk3qF8GfVfftxtaxKpfO2ZoTJ9J85kk4nJ11D0d_9tG20LTFcUmK6lGvWdBTa21aeDXkF0Z3WyNJABw_tXBj0oA9VrIeA8llUr-kYqO8u57lxORlj/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/FXtMVDraLfCR3Z52ooNYLjYmeOXuZBwAu-aXfr4D0WZFqqa41dTeN-m015bqJYDAeiIYwZ9pOyVuf7HgHOd3R5vvLiTXdmcY57yCSHjgZw1w1G8ixX8rc61qepssCQ8pb1iUdCeXAkGOASUsyRpoSbuYTFQDWwxkk3MZFuzeIT9RD8wMyH1ajN4oKc51qsLGVInzR5KqBACtv3NS5S9oOzokXPYx4WsVSgQVQysMKWQREwPYqtF9eTVL2E9FO1UskqqL7lPyCjxGRpa6lQvTzAvnMe1syX621Dodr3DmUMmSI0dWrVKENl_WfX5B9T47/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtSpor.tr" tvg-name="4K TR: TRT SPOR HD (1)" tvg-logo="https://vavoo.to/live2/logo/2262969938" group-title="📡 Spor | Vavoo | Turkey",4K TR: TRT SPOR HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/v2Jq_sRq3CphVS0xE4zNPtynMLR_oAQJM6LeKGyVXB-iXHrp-pVie4EafJnXvuQlz3erOajXg3yz1yywxnxnBL1b8R7Y1g2YGf9Sd6_Dm1Kpd-lNdkz9gF5D_1I__3mI_hy06fpyPmS1V1SdQi3xDc6z4962Epof5OjrIQ7kArF0kmebueqPKwp2uB77MFUYqNuLDy9kM5KsKxOJseVnwoUfxOU7NsK8TXHjmZOsq4EvIrhxSjx4qPIjdNSdv58KL6oM-G8H0qhsjnPMLizvy1-NgkcOIK_Gwbk1fyOEykuueDXra6WY3qexiXsHkHWe/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4jmREWsH2IssTKRl0XZYxPLwXr7v6HIMvJsi4YzZk2kLRjOCAdoi5utIUhABujng8BXPVup3EXc4SujqQXpDiJbmZunJVK1ksbzlMQ3JsuWyVZP6bCDGFjqfoRs06f-z2yVJviiiyLEk1minHhC_ZwrVKIu-ONcb9N463bxDY6HgYN6M2nHcoADgfTgiY-AaBLF8kKdlP5JLzC6NqQ_2CUTOSU31kXvZWBSGLXBhpIf5CQe3SPabeAIfmM6EV5lDB5I5-RSQ9S_2VpsoGxuzSl96vaM3HO0RLKqzHVBSqzwtMy0k3AJ3Ck7riZxo1mzv/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtSporYildiz.tr" tvg-name="4K TR: TRT SPOR YILDIZ (1)" tvg-logo="https://vavoo.to/live2/logo/2750507083" group-title="📡 Spor | Vavoo | Turkey",4K TR: TRT SPOR YILDIZ (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VKma_7Bjh9o29ePFR_sekGoiWogoXo8EvDmWIRvfVypUqToPbPm6T1wDo_aBOPgZbhx9ZI6dTxmfPf1eWNs7xD_V2VLaYmZjHpQvnDS9d8FHmEHo6nisfQWLtX1LtBDJFGhgbSTBZLpkFTHBTS4ATENQd5W_PHOMr6x-rCuLA47CJOWVwANn-xnYW0TLJ03crT9FRTqD_6vfv1bbyQBI5vhoIQLJPbcd0ZKuorZl_qLwZwd5TK9dBzjDH67J2xXOp0Kzj_McwX1zfZuf9_D8uvy4HqrP_X1SZq83dFGh4Zdat48vOCdnzDMV14GvI4Vu/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/96Qho1_PjKP78yV3QUsfuMueOT-OsGyGuUkUUQZaaf95fZxvSC2PIwQj6ACu7Qs4gYHI4eAduAXcKFRphQf6FZMEWAqYZ5z9LMjktKfGkr9KWyweVH3ZrE9BoG3225VjQYFNT6_fF9iDSEBHt8LnVbhAUGZ7kBwihtdTouqbXxXnHnfE7rwZOUIEUGk8tIKMGIHTyI4GcLv9bev_Udwxhvq9Wkh0z2Pa9WETBwjC2_M49UKVFf2i0A1tf5zn4xg-YocrP1r6f-zzBP50LkeXxWgs57_jTeT6_nmhBGkYOa25C2LKKX9rW8WLIDeJbuj2/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR (7)" tvg-logo="https://vavoo.to/live2/logo/1561958971" group-title="📡 Spor | Vavoo | Turkey",A SPOR (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MUM10OFhJmd5-xWvFfO9qEBWDVExkMs3XXDlsp0v5XkGSx8OtaKeAYX0syeqokiIHXdvsJ1643olh9bcR3tgrfFlrEjSXHIIpQQm3AZTzinwkrKECqKK4-6TFpIvUbCQcPHWmPMZTEDAcW3UBY7hQ5EMfSjIv40cHhbpnqUWIIz1HBifULKNIRnOwl62suvR1YTZr0EQXTgB6PZGQ-aYmKtoh-7gr2lGhWlMzu9cte9Dv_lHq_GZ94vquEq8s-tOPvU8CYaFkisXVLyMkBACgVnOJBSgj82kD9vvCEUnrI1Agz7Qw3qd3uYC8b5DyF6o/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/s4tLCdIUixLRR752EAiFG5KzyCysewNDNQSK8qbniQ8W9GHZ_TqiquVG21If8mGTKkIdUfnVRsQQr7J2-1RHVCcaDhbgBSDPEsLzfIqzRAKChTVZMjr1lIZmI0_9TSoCbDmINVF_9oI83MuGGeqMYl0IDp-httB_O1ywTHps7YdGesYy5HIW_VTD2SgSLuqtR6JXqNsj4tYpBHDOr9NBcHdk7QPyTfM8fbflzjeGcrAswKe_gXfFwbXWHCVTRY4lRbiPQJmzxU37lnBe6uT5VdK28l0qckzn2H3zlmTFmaJe45bL7PTbtFslfw3pEAqG/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR FHD (1)" tvg-logo="https://vavoo.to/live2/logo/911836506" group-title="📡 Spor | Vavoo | Turkey",A SPOR FHD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_n8PPU7B3tQiyJKjxnYM5jdoXDB-lX6o-aKHg0DH-0ut9aoUUN-TmPk59KZSwWdTdWFxiYx0IAYHAvkk5uLm4iTVqvSklMfMgarhsEF9yXGgA0yL4qYwCfB7VAx0E9RF3fXhIAQeC47kIA4oBLHF5lWJNMmuIGlRYdwrDzqHBaLJp2VbcwYOK-T_f2_Ffp823Gcyk4eQLg84OIq5Fn6TDwAORpNh8qGaz83yA-jNImxUpeUiUwZXsbJADjY6hp2nvARZ0kB17zIT3lUExwM2s8FS-GfB4d2LyYp5wHUhO6wt58Yil2QG3ocZNZ6Xs76h/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/Y9nMxoTYQw6owiKesZ5EJzS2H-NWtzYs39N9sOh7ZdwnkJGw91iwVHrwyxqpSEEnARdR3bz5a-jc7c_b-dc53vnKk5_zPINY7JA4FQ8cfmuLFxLX9GEk80RqiyV4dLpPpoDRmfHXr4oeZ6tqxVj4kTD2fiM253AUN0KkBfAQzETlUjtEEUmbywpKQG7qcs0Lhr76Zl8DlLxS1QA2aoUsdCxt8hYj2vRERID-ZINqd1Wb8-mP8j08eUgwDC1l-HuCy9M_GyN1Y-4D-auRV3n198_n_v7rtOlA7FbjZ3f9hILUn5aLVmjZbI20Zt2fzDDC/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR HD (1)" tvg-logo="https://vavoo.to/live2/logo/2556711030" group-title="📡 Spor | Vavoo | Turkey",A SPOR HD (1)
-http://109.205.187.150:8008/sunshine/gWaLMX12DSnaLYhoFv3p-whdIiHPjE3iHNBElyuRus-F5Tr4t9ChWTMRzky6G3Y37Lz-N9iZZWyJ7Pfxy9Bl3JohmUXg2X78nQ4l4CczwHULsNw6s4amLv63WaSaclvRhn57ggQ-f5z1IAgIcjlXGLm_1uyjEgZeSjgGBJVcDpo1xO0wGm7_XqqJv8vuf8oVR1QM2CiZ1WdbBXj9t9eWV6mlaoEqBb2Gg5ftpEH4r3gzE5fXM7OE6uF-MSMI5vXqqj6ZanSlRCQCTP96BTcbzG6g8dkaHcNLt1MBF1rbdEIoOrfSvgoYPSOA5q8DMo7S/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/bpQ6C8of_DVp1shaKi-dnlTPImXXgV1HdEN2u7AxGWNznMcFZhqXjO5q49Jjrj7czllOPf7hnjhrOGJ3msf2eXfitb4zraI1q0HZlLxCRbk3LzdT8CgJaeMVMD_bFk049iN9MdJjPCd7NBQ-3hHM7AoYg_6oHLL1nOUiK53fiG5qxzMGVrAi970wCAAxqfr6tj6cGRZUDSl6P5I3HmToSlOO89M58eN_wrM2MSB0I4Tn_25pu8OyNWsCZ4QPMN2KVWTI1UK-Ebx-VAUIAHTsqGDX_aHqxteOPicy8JM8DMjir9RfqUQwwXYssSKAO58i/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR HEVC (1)" tvg-logo="https://vavoo.to/live2/logo/2880529208" group-title="📡 Spor | Vavoo | Turkey",A SPOR HEVC (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0CpsJv4HlamAXoPXMxOst0FKYSZyIlXlTOx1wvFt2nFpSAbB9qkXB302X4II3pIg0QOABasK3LrVFXMvVuRxWy_IhBVgIxiivNew5oYzIETCti2oJuzF6cOkTqIej4oeKR0cKqSmMkBQ3MVxdcn8Z0-9oGMe_mjQ39Jl2ENu65kKvpYSEYsjwxuiCf67OYTeoK1P3bEpTyCtSPnDZ75N45Kh0k2NlVBvm8SPT_A_Crbjdq_0sGXis90rTc-WauE3qvch9BblWH4XF6DT6e_5u4KUwiNV9ez1TYowqqqW_-oATjDCs33v_5seVOBvRuUn/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/GpPUPUp9MVYgQGsOkk4OStM0wEDbwDbuZ6NO-ry2TcM9r19WrCeuD_gs7Hxhg93nZwcZGYhn2opE9cb1arzKE9wLmnEzaLsDhgyYwnx2cwo3--yw6CJ0CB_CmSO2-2Me81TWS2PluVZgydik5wVzDK_1GVs3DqTeCASTHEhW6lX73EAYGTueTTQOIqpjSnUiCOSv-SYnNldwpsKgbqAknGmWzJXFkV5YbiNKnOP3ukV0hnva5u9aJJ1p0cNNtfrqGp4_ZCiNGTRFxbnKkQ4t17Hv9VhEiXA4eGJH08DspJlACBQLZJz8yMvgYcX3gYS4/hls/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A SPOR RAW (1)" tvg-logo="https://vavoo.to/live2/logo/2777121053" group-title="📡 Spor | Vavoo | Turkey",A SPOR RAW (1)
-http://109.205.187.150:8008/sunshine/4rwS8qro0wx3tMKKRM0qLTLDQT1Y1p8V9GmZI9qSqdjWE-L0iLRa6vS2Fq1ElkGazgG8qzXKdtCdnTPULNzJF36e_bOQzo_9Acx4hnAZmi5fF00lfRQQq41Qm-60brJH1NfK1cZj7SJhprgSZ4sjavTEPtFWRPwIpem1cpw0x8fEBpAY61ZltLPG8ZjIF-x9zxR232AugXlxONrnZdz3Ya-G1POrmB_i1Xv8d9X1OLqzKJBZAYTvueFLV69ESBlbOwmGXgssy7Q8o2u0HNGcG4mj_L0cpE_inr2TziewHzfzqU8nmvzWCljPUJ9e_G3l/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/qJ8wSiuGMt2JxyHjM8pqJGjxCGw7yCIuiBwCShmwTcNHnc89QwbVXXd6L07jOz8RNsu8_0mc6e6GETXXKqWwzB2PFWY0hmxxt1CI706xnGdbXVOWeeo3RLvU1a5djD4ThtQ5k17DF_5zh0bJ9gK9eaZOyIvblPJy8zRg_QUcrC1xLSQkXMRVkmGOZUf1WQv4yMg3_EELCElpHTjZuXN6we-S0dn5-G8nrdwouJiL0sTeqR0o2xFoS-Rd1Yhbl1M9BjogDMPAZXBsUoh4FBrS8m4iVKNkgu3nF_wgIvIS491wGclbJTLG6lB9AevfA3q6/hls/index.m3u8
 #EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Ulusal",360
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F865410951000000000000
 #EXTINF:-1 tvg-id="360 RAW" tvg-name="360 RAW" tvg-logo="" group-title="📡 Ulusal",360 RAW
@@ -5656,7 +5522,7 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F879588960.m3u8
 #EXTINF:-1 tvg-id="SHOW TV RAW" tvg-name="SHOW TV RAW (1080p 50fps)" tvg-logo="" group-title="📡 Ulusal",SHOW TV RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3317405854.m3u8
-#EXTINF:-1 tvg-id="STAR TV 4K" tvg-name="STAR TV 4K (2160p 25fps)" tvg-logo="" group-title="📡 Ulusal",STAR TV 4K (2160p 25fps)
+#EXTINF:-1 tvg-id="STAR TV 4K" tvg-name="STAR TV 4K (1080p 50fps)" tvg-logo="" group-title="📡 Ulusal",STAR TV 4K (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2192971293.m3u8
 #EXTINF:-1 tvg-id="STAR TV RAW" tvg-name="STAR TV RAW (1080p 50fps)" tvg-logo="" group-title="📡 Ulusal",STAR TV RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3954790015.m3u8
@@ -5664,9 +5530,9 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1762199258.m3u8
 #EXTINF:-1 tvg-id="TRT 1 RAW" tvg-name="TRT 1 RAW (1080p 50fps)" tvg-logo="" group-title="📡 Ulusal",TRT 1 RAW (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2346924541.m3u8
-#EXTINF:-1 tvg-id="TV8 4K" tvg-name="TV8 4K (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 4K (720p 25fps)
+#EXTINF:-1 tvg-id="TV8 4K" tvg-name="TV8 4K (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 4K (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2693299013.m3u8
-#EXTINF:-1 tvg-id="TV8 RAW" tvg-name="TV8 RAW (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 RAW (720p 25fps)
+#EXTINF:-1 tvg-id="TV8 RAW" tvg-name="TV8 RAW (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 RAW (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1991010324.m3u8
 #EXTINF:-1 tvg-id="TV8.5 4K" tvg-name="TV8.5 4K (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8.5 4K (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1886743624.m3u8
@@ -5686,9 +5552,9 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1130441933.m3u8
 #EXTINF:-1 tvg-id="NOW HEVC" tvg-name="NOW HEVC (2160p 25fps)" tvg-logo="" group-title="📡 Ulusal",NOW HEVC (2160p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1170183149.m3u8
-#EXTINF:-1 tvg-id="NOW FHD" tvg-name="NOW FHD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",NOW FHD (720p 25fps)
+#EXTINF:-1 tvg-id="NOW FHD" tvg-name="NOW FHD (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",NOW FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F919108696.m3u8
-#EXTINF:-1 tvg-id="NOW HD" tvg-name="NOW HD (720p 50fps)" tvg-logo="" group-title="📡 Ulusal",NOW HD (720p 50fps)
+#EXTINF:-1 tvg-id="NOW HD" tvg-name="NOW HD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",NOW HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F161305206.m3u8
 #EXTINF:-1 tvg-id="SHOW TV HEVC" tvg-name="SHOW TV HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Ulusal",SHOW TV HEVC (1080p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3537232978.m3u8
@@ -5700,136 +5566,94 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1134124382.m3u8
 #EXTINF:-1 tvg-id="STAR TV FHD" tvg-name="STAR TV FHD (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",STAR TV FHD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F138632579.m3u8
-#EXTINF:-1 tvg-id="STAR TV HD" tvg-name="STAR TV HD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",STAR TV HD (720p 25fps)
+#EXTINF:-1 tvg-id="STAR TV HD" tvg-name="STAR TV HD (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",STAR TV HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F2720556692.m3u8
-#EXTINF:-1 tvg-id="TRT 1 HEVC" tvg-name="TRT 1 HEVC (1080p 50fps)" tvg-logo="" group-title="📡 Ulusal",TRT 1 HEVC (1080p 50fps)
+#EXTINF:-1 tvg-id="TRT 1 HEVC" tvg-name="TRT 1 HEVC (720p 50fps)" tvg-logo="" group-title="📡 Ulusal",TRT 1 HEVC (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F194373112.m3u8
 #EXTINF:-1 tvg-id="TRT 1 FHD" tvg-name="TRT 1 FHD (720p 50fps)" tvg-logo="" group-title="📡 Ulusal",TRT 1 FHD (720p 50fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F406666682.m3u8
-#EXTINF:-1 tvg-id="TRT 1 HD" tvg-name="TRT 1 HD (720p 50fps)" tvg-logo="" group-title="📡 Ulusal",TRT 1 HD (720p 50fps)
+#EXTINF:-1 tvg-id="TRT 1 HD" tvg-name="TRT 1 HD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TRT 1 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1221669131.m3u8
-#EXTINF:-1 tvg-id="TV8 FHD" tvg-name="TV8 FHD (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 FHD (1080p 25fps)
+#EXTINF:-1 tvg-id="TV8 FHD" tvg-name="TV8 FHD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3849481299.m3u8
 #EXTINF:-1 tvg-id="TV8 HD" tvg-name="TV8 HD (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8 HD (1080p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1702470161.m3u8
 #EXTINF:-1 tvg-id="TV8.5 FHD" tvg-name="TV8.5 FHD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8.5 FHD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1908265816.m3u8
-#EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD (1080p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8.5 HD (1080p 25fps)
+#EXTINF:-1 tvg-id="TV8.5 HD" tvg-name="TV8.5 HD (720p 25fps)" tvg-logo="" group-title="📡 Ulusal",TV8.5 HD (720p 25fps)
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3472698776.m3u8
-#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="" group-title="📡 Ulusal",TRT 1
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="" group-title="📡 Ulusal",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
-#EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="" group-title="📡 Ulusal",Kanal D
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="" group-title="📡 Ulusal",Show TV
-https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
-#EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="" group-title="📡 Ulusal",Star TV
-https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web&ce=3
-#EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="" group-title="📡 Ulusal",NOW
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" tvg-logo="" group-title="📡 Ulusal",TV8
-https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web&ce=3
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" tvg-logo="" group-title="📡 Ulusal",TV8,5
-https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
-#EXTINF:-1 tvg-id="Beyaz TV" tvg-name="Beyaz TV" tvg-logo="" group-title="📡 Ulusal",Beyaz TV
-https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
-#EXTINF:-1 tvg-id="Teve2" tvg-name="Teve2" tvg-logo="" group-title="📡 Ulusal",Teve2
-https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
-#EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Ulusal",360
-https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" tvg-logo="" group-title="📡 Ulusal",TRT 2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Ulusal",TRT Türk
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Ulusal",TRT Avaz
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Ulusal",TRT Kurdî
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT Arabi" tvg-name="TRT Arabi" tvg-logo="" group-title="📡 Ulusal",TRT Arabi
-https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TV4" tvg-name="TV4" tvg-logo="" group-title="📡 Ulusal",TV4
-https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="TV264" tvg-name="TV264" tvg-logo="" group-title="📡 Ulusal",TV264
-https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Ulusal",ATV Alanya
-https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 (7)" tvg-logo="" group-title="📡 Ulusal",360 (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Zr9_KQCOy3emiksvAwkHYzRI3hDZotcSdmTupw7tapHO_UAlJdDfzyyxMtf83um_EA4Aq0ECi5UC2bWpur0oymR8gSUch1A_2BfU84oc5tJyAo-Nw8LpuUTVvfJmtRW_iK6EzafmPXLs0x5PlWzEBk2tlTEL9X3YgKK7B7uMwhf7pFer81zZ0ANwejHwpBA1QQqg77ZfXKxQ3uVPT8aSgSRpk8eZjec0TrK_Oe87PQrM83mhw9teWx6eN3fg2QiqSHi6vEZj3MAANu-D-SXPmOaVDdtAFT5gHXqKa-Om5BjEx-YyYWoIJeT38C3j43KT/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/86AgfsQkq2UEbvwSV9veiXnJW_Cs69wKtuv0IR_hN4pUE2amZhDjZCAqapsIeyhxuV_G3TEEWpy1W41BgzRt8id0-KbiQmq6BHopXS10o7w0ZK9hfl7iFEkq7rNHM6i4lugczq_tuwgZhiQQMI8sDBqAzBds1Izb4UikxmzuV7YgRDYneM4k42bYJDkDhy_69EiusL6pPHktyusRZt77JADA8LOgzORtYNaPlsTkevtjWezl28-8ccYHm9UHrqDofggB1JWCTdaEzkF7gmco2pff3IAbd9nrbs6u5RAfCeSNtaqGwMgHVOuPiYMwJbiV/hls/index.m3u8
 #EXTINF:-1 tvg-id="360Plus.tr" tvg-name="360 PLUS (7)" tvg-logo="" group-title="📡 Ulusal",360 PLUS (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7ksSEsHv0lOuvLYlKCNNI7TI7FpEspoWs-v2ggb7AFl-hwrVeWzUFGt9VOhYboiTr3jrikJ_mlmChxjrLZ-AU37WSLOjXmGJpGBjvSW3ubz13FvFv-lNEiaoIUnM5tm9Awr4fKSyvqgyQxWqcs6Xj-SWK50b6SDQSfjSJNd0VkUhdDPwcPDoEoJNRFUwLYW95PGLXdeHawLDUoWtdJt2iDSTpgpilZAg5BbdVoQbLtYBP80S0G2d-6iE0GFJlm3EppL69ufe7DKEN2Tij3TtCPEgHOp_7R81YCEdVVse4S8s7er8Z7oXU4n3td-e4r8q/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3Cs8VBjgAPzG85Fv6zYMb9Zrh5Mb4m4kHNaAGD81y81NzqT4jpoF0mHD-tgrT6ev2kYRkDTeV5H1AxKZsvFI_WTKI-sAc9MM3jw61ODtGkcYg3Mge6rLxZ1UqInztxYsdZXQ_hEpRf5dXyCx61Rw0oOd-NTnGfcbMRXna28IQwda8MpJDxJXlIQm_oD7g9ldy76bhUxKLwc3brYCm8LQQLgbo5egJyFNK-I9DSoeRxT-sZj8OF-PxugtXlIxl8c-CWi3cxQoJIOHf38bkDjtRaxIMyB7RmAFQX78vork_yknE7MK-sSkpH60W-s21MjU/hls/index.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 RAW (1)" tvg-logo="" group-title="📡 Ulusal",360 RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uvRuSewrHj_PgJKCUkbt29W3Sz_DnF7VHlCW3Imbjc3ghf4wCen3PtTqssKSsHSRse2PaIPp54z6dO6pzxzMX2MUPeQHvIdaQP75BrfhVdAe4WNrcjZbMd9lbVYuVVf_40cI6yk2SsSHLe6yT_ddknUf5iMs3VIBEI_BmTpSNEKgr5GLqxHvNlSSvg2Z2RhOqkHWX7WD1xIN1VOlsF8aZGO332NCiltBvM2aqZWsruIeNiNj3uU2KycCmmQNPK3goLUo4GHq841vgKUKj43XbWCzjIaAu981A3IWG2Sl-W64PFnjI4ZIv3qs2vQneJjE/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-_Ks-pETPKTlSbREoowHYSbDPHrxkXFXYq_A-N74Jdntg0-Q8piQLVls6z9Wmy3BLO9pWKdCxqQwibQHDkdoH-X1vh2tLnSGnPU-0CoSR3op7N4VmQ6Gf2xjU-tvd8XBOMM1zwphjZg4YUiIEIe3Wyo8N0ITvioL5I0jf9CFHxavqlpx8SIuQEhQNaVvTgPjJFCOAFIcjiC56y5YVUKAK6C2m_mpF9s3vKGSJX8Ddr7p97srdcGT4H9T-6p5dqVt-Z4j6yDtfXTT8LZcR2X17qP21nMC7nnHF_76lRIZMr9e_bBartn914yaGOudx8w7/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tr360.tr" tvg-name="4K TR: 360 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: 360 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ldd5w4Ocae17xGz9yHPRHTDGkjpEHuYUpvJvGaqCg9J0CGdRmkfI-_CurB5eEtgxANO4XUvvjpZV3tr4J1KY50mIlkccW6-RWXO3QBsb7vGoww_5Ra_-GeStoiydSwfGJd6R1m_kEAJaDwbPuB3Io6bUhYu6FXB739PXjeVmWbHndHDKR4L2lnmpKARf2nzQR26JS9g4RinkuMQvSjeNqqsvVhlYswtuYRdUEOv4vPn5QsDg1VAAmxnV9czKZWUtZvGcggsck2bx6YsncIc_suAXOFY-B5udVura0-ERsfUtCKAi5fdUuHvKIxdnJUFd/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CrmPbtdEWl-0lYOleyypZpT3pi-KES4cmn0hCr_Nd-Sgcj8fReiDkoZxmtDg0q837Qhs-qBlk8W-zhtK8VRbNyz2VbCV2RPFecxAHUASzyDmnXJ2zEiYCn8hvfviGOT8QOadGjARR5Po3Adx9bzEKgq8Lw9b_k2gVsDGGvNsRO7XEBsJ8JE97Slf_lP91WpYVOlHL5G19N9nd3nkIOs0gZ92X4weB8inUbp4vXs_oQsmtywWwJ5pHXC6rnuO0gXsuwubOsa9XCBZ4ilkUZRfTekpIKQ2XwXz8Kw-mfixdnqBExfjEk02bssdov6e4Kl-/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrA2.tr" tvg-name="4K TR: A2 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: A2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mVs6zlHwqCChsdmHw3nRzkfCDMlyJheoWNjOBobNrebsKlezLW94W_AX_T0pMfSDkDvA8hbBjjIAqe1LMEGkabdWJVGLICSYrooFT6TFDoT_dbqLys94vw1HSYRPi8dQjHJJBbUov0tJ4PjfkJA34N4YLGgXlBl0t63E89mpDbCYW8bzZOR7fChwdFy87fo361-jwCdt658zVlNarGmFiY3z1MqxKpGifn9-jNIFw-ltdGTAb8WY-LraxId5d-ATRHpX7TMsA6d_QCVHWpuq5sqoqTI5WA9lEgce99N3-2I8FUgaupI0JvLGNZYXij-2/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/kjhLmhUli2wsdltC7pHl_kkixs_V6RN9u_jq17fSbVUYPFV3aNvdlLcsE4lHspp7lQ25LbE5i0JhWgc1CKyER7sGe_UyjHNJX16P_xdEbjIze8OQ1g1bM0ZXGfnFJysu1ZcB3wSzVamjOoo-W-_N6k6Sy7vlk2oukygjaG3dePsYM1ERYD66V_n9fzNgNESVUeRtGXQpPSirHjvwhx-5EHwwDmlyOFzLTiIMQ_lCYDg3Bbgp-eJ8y6EPNHpyXlF8y0AEIL3HR0k0S87S6by399of1HkSG4mhfhEUQOkDFemPGSSO-ySgPWoj6GQtqIsX/hls/index.m3u8
 #EXTINF:-1 tvg-id="atv.tr" tvg-name="4K TR: ATV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: ATV HD (1)
-http://109.205.187.150:8008/sunshine/P3WKOy0ghm3B1VkOrDUfU4PzmLdqpiDcK24Xa7g-pHXxW-KsDof64TvF7jr0RjydLH5qCZzJA3DDYGo37q9sJWz60H8mBboj2jedMq4ZO8_vpKzD7DRzo1FJEIjTpx-7htkQMkJCl3iVxbRUEwNe8yds87HkGiGg6Va4sx34ZUFNfZqqM4Eb5aS53_dvBxXpW8MLWwGRHmqTQ3P4UFgozrJr269oxmfvumYGTQ9nCXRUz9vmM1ioc4ijwD5twtzpvdIg7AYLB8_ZYXzv-dS7vZ051Vl5J9kUajOYRCMSxyLv3e-xQ3onIEcMYPwaWodC/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/DeKhtob-qoCDJ_PhjQAtODq1vd8DXp_e1OiVtB83vF8QbJuG6TVp2QBeJEPF-Lj4B4uQu-SQK0WWPRbvs4vAlmVPnUmnb0hbjftyL74KiYe4BI4VnSDS1NnMys4LhJfFrMG1qsWs6Ruv0ov5LFj_D_Mbdqjw2zXfwyLshJp9LDBxV4EaWzLUCetbebbti5x3MlTCn7wewCBQo5l85N8aWbic3mgiZcaJL2ftc_-IVsx-HqX6eXXeyurBv0DuD8K_zonmliQ4MGrphYI9Nt9uoaEPkZBJ0HGotG4T8_KQbRg4BrNBFTbhwMD-D4Gb5hBq/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBeyazTv.tr" tvg-name="4K TR: BEYAZ TV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: BEYAZ TV HD (1)
-http://109.205.187.150:8008/sunshine/mdW7xMKcX_JWEDEjtCpb-X2qpQIDRAxSJn1fVtixQqyOK9oqqN1UyDOuHnuRoyfdOBl_tnzUeHGruaZuKmGNH8Y2oDzGeg4zdk6llS7Y1CZoKa6DGGmyHbxEdJQ6SM2_dM0hf8JBLbQmHigNF8PhvSjXI3k6uwftEYQUtZVJZuZ-fq6UaLcu5D3l_3qYtgFrPpEM8TBcES1eOaS4poNq9p7I7Lu17xZG1VhEh77Yx4U1I0sEhtjEO71b7TY__8UMjiKLYDGcgvr3hZbtx7d-5OagqA23XxiKkmijodk7NryxBJBEp2SGjNm_3HKqXUaT/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/d9JdUcs7BFKZWU5Ss5JqOd6HmmGLfxV-17aeVBlC4UoJqg3O2eHVsJ0LOgEeG_lM4RAUXWQHjCtCJSk6G6C3jhvo0Iv-MYKu8BNgHGCIvCruH86EV2L3cS-3_cbieyG8D6hKvzqKAFP4MMGiB3tOeKO-mE3rMzLelbxTD2_-5ZT7UPsosCnlkl3Z8yMw8ivpfVyWynt9-NEpLOAmKAHNZ7YUU8bctpsy5K7uGit7PfZv8Dbku2rVleCiRs4T6ZHkIhynWvQqk-LEqfL3v6oKFSnOcfBvzjA_p6bJHYaN0KsrnZVgBMWRvnQ9Z6Et89M7/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFlashTv.tr" tvg-name="4K TR: FLASH TV (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: FLASH TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vFQZJOe2osIwrfKReKisRwvlvcEaly2uAnA23B4DLrKi6c_Wt-rtkyp5vJAhmOLsVF9k6nzRHTXnaR0pSUkEks0jN069UDdawUq3gupc78S8nD3o9vS0VWdsjc0Jcsn4e0cBndiz7GL8RYA6dhJjyw7IBtJhqlO8XCWBZQF21fGTFblhpPZYymPzPY3x6NcXZZtvE2j31ZZIQ0m3rnYlvNkk2qfmQ_d6FhsTc5GhCSBQXS00y_Z6Cov1EoSbFphCPbA8Agdy8D-NqBQC8lJrJA4cgckDVh5fk_jCNzfdc9Qe81Q-5dk4BzjMl7PuWyCG/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Db2LQdCPYmGNd4ZgwcvdervzTkh50kdy-uPzdhAfPEI2RK51KyMhDNO-IZ5mheh_ASGJVHOn0J_xq0RmXhzpkCmGf_LK-LfAwPJO2AdW4uB87JeT-Bf1IB8CYtJwIyjYQ7XWqSBmmwXTsdZK7_kEPN5sRCfaQWQ4b5keodhV3Bye8DtsozT28gZ8G0ObxenNfypuaA0kO4QDGbI5CEJS-wXknvbTLRAgTNxYH3jwh8Cl-8r9P1xN7yl0WLLFvgdQHL4V-eoExQy3LYOqd1Syvq0hRAcUVlJPJGow76m2dnJgJxVFejoKzHtw1RJtxVo-/hls/index.m3u8
 #EXTINF:-1 tvg-id="kanald.tr" tvg-name="4K TR: KANAL D HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: KANAL D HD (1)
-http://109.205.187.150:8008/sunshine/qFrX1I27ObGVjPIExGTSvrmm6UuzdyQ1Gq9dvUt_U1lmlR6RoQVch1xcz7ELDwNuIv_uVSjpGDffQP-a05flsOF_EUFxco3VRaoSDnyXk21vVBSy_hLmDRmQ0bMkpAXa36eHf5Ub3aaFRyLvE7D5oPyWq6CeyWlbR9BXLfhXWgGb-htXIOmZXMBQ_uywWvlQX6ETVyHWM1fgvijRbTrqSx1UW15urcB4CTMSy0NSZKBJEBXgVsV7-PjZVEYbFXa6kSeGBTuMc10mW5pvM-wspvOjg4gZ4i2-zQyTnIwUqiMolqSmiKylNS2-zE-S3X6f/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/dIObxA6b5n7vMm0Ul2t1N3Z1Vdkh6QB3teIWI73XsigzUgjG-lXtFvlpBO6SueTtVwr16dvqCFULhWgR7ISzs2r2TMjxAuzharTcHoQ2GuJudtHTRhBTnEjtNBZiwUfuXu5yJsL8aZtdJBihXm3PW0gTcArHBtNCg0b0euxvqtme17S63-ni0WQw5mL-TuB7eaTUwada2TuLFFWeGrBYO25a1q6159N-dHFS03yh8UZyi3T5Z3XZT8vx6_GQA0QE_FMC6-sFq59F6Cw8z7ulDrOFEgbN6PAUQ1onqlvKyJF3EBzC8MK6phv_KR20EhC-/hls/index.m3u8
 #EXTINF:-1 tvg-id="now.tr" tvg-name="4K TR: NOW HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: NOW HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/EKKOGXCf2tJQC68PBC4Nx8mzgG9sz2RES6OjDcp3KX-Z5BKX7_aBNv6fD6CC_qE3gt-gwVa4MjviskrhIPB2N_SKt2HrMZoQg7KslNNAcbcMFJ7TLIR59FtELgHYvDTYxXNkh10qINoD8rPYHJQk4lYn700wd_1DKaoO6g0nwV80wLeJbuQMmAC1KQ1FNSdjz1sU-B-uAVKlB1SelQxVkAo9x2WJKNzdjdqMsmpi92BonaniG7Ql7Tx_zgmqPt5eRx2ZPFg96e38IuJrDDkSqOKzviXalSlUjidwabOuIWN8h-WbL_yKfuhH7hwVawSN/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IWqB0C_Xwnz4XQwjmheNEhEZRhLgAY5_euR_2VootYdpnl0hLG-FO74ZkirkY_SbWXQfk9zr4EbEAf8IC5YXXoOK4V_dovqYW9lAOhk5FtUI4jvbM8WRICUTeZAiTEdxRM3gdlaxpCJ3W0ki2ZvNWC9TZrseJW-FNktlf0x_hgpZQH8hThrS-5aX4IbxKiG3TXXfAAcSgc5HYhThsNq_rwlizFgdg4kyTwcyOKQokeVYx30s1HuQCOC17hQCDdrcKC4cKczLDmdUul84Gxnztq25dllljiskfRBGeJGAqHjcCMppWiwsTMCxzvN1wtFF/hls/index.m3u8
 #EXTINF:-1 tvg-id="showtv.tr" tvg-name="4K TR: SHOW TV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: SHOW TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/wBaOnqwIxGNPr_CWT4RqZL4_P2uxzrnZX5jNy7ddcCdzRpimTmBIfRj9y4lILSU-mJGg0iSn8K_OLW7EzdtTbxJNIUf7txM-P-wEG2ZKUjX96_B7gimpEp4wHkbIMLinnBS2MCFdlPq2TIlRirGZKj4azukwY59l9_4iio24qb207d-flv-lwg1vXTSFgITtvHVlqSXro4Zb1ebpJ3KJ4WSmiAx3vgp925NsT7kteVyie64Y8PzAgMrtT2LTq8UHcsbsDa2qRzQmFllT1crNsoZIT4_HXthC4ns0piKTMA1Pxr-qD2Bvugycx60j_qMA/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mLlzZ-NvQmY74NpgoXwSOxmEhfpGCtZlltxDD97IuMzmnotcCJxOZGshry-UcSncSJKMabd16XCXOAZmx1fOOEVU-7tNnynknK4MMfLip7TegZGyRFpawvgeNMPCYi5pYdsCvVXwCdseiVgN5VAzoP98X7NUpQSwAm9ArLonEKUgK_phsCshiMyBjf9j38XXf2vQkGtcwrFgAP2CAHUo3KvDZZiZ8sAvlmsmhEu3_APagGsbp7scbQzmYBEAq5LgJaQJ1YOUTzkZZw-pUs0Y56X55gu1whGYiyqUYCGIUpyVnJaNImHepAGQ4ziscTXI/hls/index.m3u8
 #EXTINF:-1 tvg-id="startv.tr" tvg-name="4K TR: STAR TV HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: STAR TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lQVu6HK1cJ7N_kUHnw9QtV7ro8gWaRKxt8W6PjONwnfFGqXDVFDBIuGTQK85DD-aybSA786GVdHZdYG0fuZNr8yFRsrcd9fHF1fX6Ydaa0SDHfFcscebKvye83L7W0W5L3khJmM3U0yOIdJjAZnZTwqeNcuWx5NR4DLd4PNnHsfLQ7cOPVjuVIgO64V0uizWVNF0LPiVxWG8g7DW1uP_mByAj0RvVScBvP3dQL0h8YQdpK0TXQMfHDPbq7Yj4fVrCSjro8uYbpTKEL53re8ZdSc-8GVJvagKTrpTa7S6pN_Ssl970jEpUEhcaAlt--sY/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/DMZgKHYcFV0pJc_FWIpgqC7ECRrptddzHuy6ZOD6QJY3KH47VAUzYKXh7IJt7wqIlbkYnGqZxE6U6BwFI9i1DhUtd1WNBZ1blxRiYGZMzlWlesNCORoBnwJ_Dp__cTQ6vJIzUjIh3UW5SNuyovs8w3uXKpBoBykicz4Tx77EGV1voG7kYKzmSEe4FXFwh3RMf5GmL_J2r6gG_5Dw329tpPD7d7msh1u7rhc4yfLOFYIUBFCYkhkx9wJRFPeTAAXO8o0_sGnFEwsf6Zxo7MPEeKtYoWiNdvUbkSDF8rqGC3YsolmZbChdwUPxY5eCKBpp/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTeve2.tr" tvg-name="4K TR: TEVE2 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TEVE2 HD (1)
-http://109.205.187.150:8008/sunshine/3k2cUjtDbj5GS5u--CvHj3JO0K_7F8dpFKe-EoZXPaLgUVVJaZkdC9LvgKVJe0F_cL11oR4YMsZaWFclQuiNqdr8hCCCLx3pTnzUTHOzD1qLSXl4m4o824eHskS8S7g_jX9MEtd3aK8x06-2EMNuPnHrrp8l04ZVVzInCkPCyBTz1qab7j1zAA4tdhj08GAjTi2Lt30iwzBy7bTn7xiPydU2WBhUL-YB1AlTTyvhrg6uH6QzXTXETU3-kuC2FHiAA-OyOHR5BZJpIwa1HT7DsrJjzZCdSQh279nPJM5na6GUlcUjsy_3J4HmQT6dp3BJ/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/bB1qTuwepXfaCik5jUxRh6_HOnzjjqDrJxqcelXk0XKmrEp-OoYOjfRixLARuPadbf24ZOyQSfmTqBXPicaliye8xt5XAyg_cJ4t952r3MbLaWgtZyMJmPahI2hz-Gze4FvnZuZRNWucX0lGSMHhM0SZB8HycfjyFm9TfmakxztDkyeqPrr7niqbDNgmYLl7H71ptcGmAhPSu-8pfYHsR5DVbs-Dk2TPleKWi1AwFNacFumcLPCs3uUU_2MeEN-QEy3IaN1CDyVFUitAxvC06Qe3N7V4qBDyMQnAdaUQ0Nf5_h4laqgKIKb0ci41rCwl/hls/index.m3u8
 #EXTINF:-1 tvg-id="trt1.tr" tvg-name="4K TR: TRT 1 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT 1 HD (1)
-http://109.205.187.150:8008/sunshine/JCmJeMfY8l59bpILU7WsAKPAP2ylavfMYTQlddccb1EbpdP9J8w_l7eOjNWf-rB7pgSoRDdXaOqFdXoelDjtOeNMarfN2yI5bhtLSWH5mIOka_6Ls6OYlu2bR0Guaxy_7DsVrRVy_LxJmNKhnfOsTgRjmB7UPMnJ9JEcnBTs0vuZk6cXsiPynxYRzD66btD2bgN8y_uDQmd0L3j9CaZqNe6hwVJWJwlxrtbcyCdO2BJFocetb7Q1_YEr65OB94myMKqdxWpFLdWuaeNYYWk284PnrKSpSSUDnLDeYajVwwGtMHivJaSSNqjA5ci1Nkzb/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/zb6ZB-BoBezU8QUDOZeAx8ORpISGPqOvrDn14zHZXxMWNe55PZ1DQDrKSsvcbYUb5Knu0TX7Nkc6qRimcAodVNeV5cERVdwwunyDAaAtIoKIdSFuEPGg_SXc3tP9qDPfUTfaK2WRoU0OhGzWwouu8bjc3z6BnozI0LHOz_0PyWkuZ2I_KI142NLIXZyaZMTPdlWH5Bm7RQgnoafl2HJs7315OhkPK0auVYySXCyAgvHYaSs-m9Wa5zYVvwH994nRILIRe3qx19icp1xK2i22ZJovxbYCWvfkU1HHFnTPF8FpcLTkMES5rw2_o7kJzf-A/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrt2.tr" tvg-name="4K TR: TRT 2 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT 2 HD (1)
-http://109.205.187.150:8008/sunshine/tjaXpM9XODH5JvbQIPkcqOJf5iHSNOsRkdt_XoBXqqUYM0pATlROacvbcrLtfq3VPbg9wS_sYMS691_7QyF-dKRq-MniXHbL_hstI9M65wY8fce3meVePDQkl-upcwYE2II4MRkCQMfG45TaFjWo4gkfcddvXEnspeJErmEOMQaN8gbTaT5lwbAJUc_vj2e2HVhU2MSf9ZG-DSeVLrA4oyUVD_QO4fgSheIUHOC66NXxu3bYGiFAmil15XTpGneplRSXTfcUNuCe16W0FcdbxsH94pIfZTEnWnhJLTzMk_QxVOdTdewGwOGTJdtcif4B/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/uCv9bWOUQuSRKcxh-cnpip14RTqHzJIfSjdj_KF8ZkDB999OjsNri4sNjphkcovuAm0je9Llt-CoyqGZpo8P5H0Qu-r3ton4HKaNLd_qPeXXb3Gh9ne1PDTpLvOQkq0hoNJ5U9Gu4V_2gdrgoGgrD37J8QbS6xj2IaXr5zsum5egfhTroAXXaEoRROElTI_1mtEejS-5q66ulGW_ptsjk-s9HweVMNTX5AkwBf3opEgPtfU6fC5k48SomAj3I1y7es3Ara0dAXB1gVd0s2q4lPKK-qEFoMd6fBCtdF1LUKEQcN48346AgqE2dTFA8OO4/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrt3.tr" tvg-name="4K TR: TRT 3 (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT 3 (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ripnh7DMuhgTefZzHBLFFxOrSwP6PLlNG86VVs5gyc__6J5xuAB6OgD3QYOG_Z1MMz3brwTuIxpNEipGz7ulZd4MMM8HtU4iKwN8d7x182CUmDjjkAXHc3fPehSrHAUiqDOAkcHb3xS8CC3FmGV4QkqF1_UC-ELoJG5Bg-Olzh8-Q1cEBuiPu8Xx4ueYofMWPkNFL-ZWdm-bNaiUhRIpAe6I6UxqB5Rt3b0X7nsTAXK6bRFP8sB2gH5Q8Pq8wKBQybl7UY1l9wQJxkdP8gNGd7bQNOVKEzhI2_M-qR1AuxvPM8W3MywCveZycNTD8-tP/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/IcqbwHafbacF7b1zkAMLrRxmQ80plJF47DKfYmv-Lwa1V9T-s5QIoPUp-k2xdOfzZDHO48aLnvxtLR8QtaLNF8J-Gi0m1Wegn2pqV7oqF9PYcITaLDEkejSwBg_3Q6wW1L3K9GdgrRCgx2a5yhnMyQHYZEFHraeOc2nM7yNkBHPhpk0IQnpbuc-wJBxkco4KAL7GD5tSHmsAGuZt6cTTJ3FkUbdPB2JBhecK37x0Aq1Wl9pVYLIEyEeq9xfxCfxkCp_ECZ5ijAKrK2dPrPndOuzWq57F2Wpm9DICg7kFjmjQD0VaEQ5kK3yotYNSX3pi/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtAvaz.tr" tvg-name="4K TR: TRT AVAZ (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT AVAZ (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5iXxAacVHn7zB4z8K1prDxseDW3tcaSoskLpDQv4DOks5hPCc_flJdBu1WVTiahADyoGNbmZ1wwY7Dt2-uVCiznSorZaTI-nXi1Yw3LWXHTq5zO1egfjbRzhHFRTNQyJXR-PriSerOzowVCWSEaxsOcxlmilHKbCWDc9ybre7DlKXqmLOWcForkauIq4xdKfoJRIVDXfnuNLe_RzvjE7FLjapHIWq7YYgkVthcilX0S1vMOMZh8XoiHlGLOh6gtTeAQD35Q8vyqlP1XAqYA77pjA7K4Kx0VEprQbVKKHvNRpmSkmM5xahRuHUn_-Q8Jw/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vgHTkub1bqnbN1EN6QSyC_AtsNWe2bt4VwB_OdNzfY_CdBKF56tD5AORHVVviUGRTT6QQ5aOcmkdD2uvzjmBu8grnpVp1iiahBBfafaHKSgXW9cumPsQwO29RKF3kHm8ozqmDegGiPMPE7SghE8vSNLg5yQmLyfMuQfy-gXzDch4gklYLCXl3Sz0Yofz8NAsOxYPvvI6R55WK5PI_V5ZJ9MalPEUijgB5w5TWvlRHNIkltt3pEsUF4M3gVfdKUPudeBV8vOrLN42Lg3Jdz2XajSV275o9NMasBOmkN_vSu4R-viAQaH9ouaXiIoiCuDo/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtKurd.tr" tvg-name="4K TR: TRT KURD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT KURD (1)
-http://109.205.187.150:8008/sunshine/I_8TbXr7XD7X_1i3-GbhZ7_TMvQsqvcEHOCdYqhp7Hk-TTO8Uwe4d_Df5O652QcmYVVEe5KtJEfNkyHizOpfw1OCQ05yyYBLT5_iu33i-DJmaUJji72ml_N9hDkC75xvJ40tL5g_XRpt0u_qu3Rm3_6ovsOzkXrepaM-n7z2LR-gbLxC6jKcBJjRMOLraG9ASsDKW4wdcIYn2PmqUKqLa_6Lurxt_IM6QvqQvD53_j8-J-7UGtCZyk8p2MKhdS_uAV0jcRdvKgTLj54_gbJPgQ4dQUvB8HO2RUpfH7hkppuuYyhJ3a11HgdPKtLC1gPw/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/CgZVDhDLezSAfVBMkVY4f4lHZs4hZifb_Juy3mdtMBqUTZ5i3if6xctLq9qdKBOHFQwh9_5U8Ahmca2tUsUz_1vpJQ1KglCTZzt3NEX0QjRO5SCQ4UKiQvJ6BRMdNoSFfcnJbbQ5GLn2PzxcRChhKHVQaNMV8cYlckiUPN4Z6XbvkPLRZ7YH-maENidO_S1U-M5MGsJJxAOjki3Yy7t7LrVYfX_CDAMj_dI6fgWaD4v8JsHEu3hC4qMQ-C9UVIvEvH7FUlV3K5fJ7CF9NspoP7bJP0IGdEpjPjSvDvuiT3Vx7vREqXZkySrpKelNxWwf/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtMZK.tr" tvg-name="4K TR: TRT M Z K (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT M Z K (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/unjI-xug4bBXitUw1CNhU78OGZFhiA5oemuDxqogFPc7x_phJP9uvMGjSFp5z64GpBUgzgBcieBfZYGcQn9X61yNrXujGDPZmK8ynl3_VW5x7Or9qKEJnTCKqCzTBU0Wcwqogy8ccWmAkJ2NZ8xVAPVMnvI0t-VR9-4lhhrIZGJv0B2jbBCOEGsg0myRrKmefnYuIxtZ1pURVz8RzrnNZIEbvRVHlX35ibZ4tnhw76MEZC9sg9zps9ZUxE37bQX9WCaMfyku6OvwoqGEpbgnBSEyl_X6-n5N6IfBC0tg6xmVu1oFDjxVgwBqAE5r4Shb/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/uRZao7e-hDFae92HpUjXK8jdG754voJI_761oazLiOaeqwoW-5SgFNbM8TMUNkuSDfTcKTzD8JmWNErM2_tOatasjWMzOU5sgjhVwbkuYoMj9gvaTpT3bsNrMvAgRSHJGeSDxQQNOOxb57m20N5vUzDrPgU6UKjBS4bvXxZffoUV84FljwYi9LvRwKpz6NH4sXS4w8DasBZgBbS_Ha_euqwKrSKAhvo9NC71zfs5BM_6QF9gtXQml3IhlS_djDPzUWTFKEpIC6a9I3qZTWgOugt568pRSHeFunrTVvZy5ORMKS8veYqxZ1ZcQZ5O-5op/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtOcuk.tr" tvg-name="4K TR: TRT OCUK HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT OCUK HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/L2-83dd6opJ6dTH50linMsyrDxdFgLeBQmdjMgJ87OlI8FcgdBr4wMQHETiX8PAZYDkVcY3o4m9JNdzJRzFpQUND--7cVhqH7RSeqBABP8BctqkQE_RA6TZ7JxzaRHqyotmazvlCfBvl5mU2vi-u-1ykDyd1-CAOo0kfnpNs0P5xmm6y-QnTWRSp0D6teWMnTzIWQq8yWfQE6zTjzzfzKCgWhBqnqDmg4ec-14QfRqpCHLK4xjIKFPMSBR4K1Wn0ZNhwMC2e5Qup0q2zRnp72h-wJZrUKEyT03ciOt_O0Ayw9AwjMfd9d6rjC_oFj8Y0/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gUMFTyXfsqq3SMc0jVdnRr6bDSbrIV0G-yerEZPhXURoMGGWXYg2woXS_JIGQcgKaLa2sUu2u9kSgowvCTzQHRxQDMUtAo5cYdT2Pt7T7Ng7ScPtb0mR3TtxCA1DZglAL7wH-DvNkEldWLyH2KFmyvadogpsqeUDmOHPC6NRd6Jj6VfXYaXSdOn5Gb_AqAK6C-f1LZjfX-5FW2Dv0qUqxHZwzNpfVNidiDmHKKdoh8qkZDZNGtOxq8DHPVk0106JAkgsqLy-CmfY51z2QvFLo80zKq7b3EjuEPT68dUqppe71y8r_34sLWgoRf6QZ2N1/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtTRk.tr" tvg-name="4K TR: TRT T RK (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TRT T RK (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TmbzoLNqsmw8VDhLFzRvjeVnCcq_zVvCMYtUF02ZcY3NGHo9vLfa_rE_aRZ3iglPzk0K1U7KjDQPh744Z6qKqrn2JNH-dE4R3YtkmLArFZKVgW1Um96k_Nd3TjN-Q2DD7FkLsb2mBkQSNE9oZCcl4W26wPy2BdT1e-x7vCFwyXTLEzNo_F68VItsEoD4ym2f7WtLVmPzuZMwLTFEWibHhs_M4GTsXYs60Hd7oztxwINELG1gR3j9yUqvI9P-SYjXfZnzqn5w7WvKBtNcIMRsIwQRqcWHyuMPhPFxvPURU-oDDTtRsYqM2i0Ba46TQ8Rb/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mu0AtPfKmrRM-6Uhh6KMMBy9OB4F9GfNCoR5Bd0Ga9klq6B9YWl8OpOR_qjWUkYrNxA0ijHr7NGAlaOEeTuEWQiqjCxWV4dPVBBnLyiwybCN8v6eQ6OIXzkTGeWmQd7wqdM-wToDPN3VyY45X4IFMeglwlfCJI1-i5Dn1qtk4eO22HqWBzgR1VMRDF31knnSS61ysk1VeW8d77qP9zhkslBO9jQfHPtwGjttBwR18qHAod5xFHjNBsN59bu0S401GWy25FYHt1NC7FUv3_5g82kOv4Ii4Mp-OcVA3QQGbyinFzr74m2zcGkLbLgLJ2Ot/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8 HD (1)
-http://109.205.187.150:8008/sunshine/KqSGIQaWYS57sGN9acUSlcXuSafvU7SgI_RaGRljsyxWOEsJShuGVd1eNs0VVyzQEggzKsJfTHb_hbMJP5FzWNqUj4IY_7Xm2BgcJvApRZ3zei925YM49L7J_JM6TwdO2VK3AqygORskL5GHAVvhEgyTwJzM9ilutQtTPlzQiWi6_hRSrGfdbrquQOae7JHoJ7YxeaOo6wgeCb84Ri59NnZf0yqezi7R36EqjVMfWiCmTbE-gsJU8I_y5U98lRoYNI_DaaBRJv-J1vp8xfegkrtVsb-d3S4txdBz0eoTk2e_M9RQ_F7LcQkWoh6SpS4k/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/CCRKSJbZtsZ5NWgdZYPZ3MHSVjmZGdg2-kFkDzsWYesC6B8xMskQw-4qo3ItylfMinlz8GiPT6OKRi7a-JelA3o0zMm5vQesD3jGhY4pLKW4JOLfLDtaY6Te6Na8kE1KQLqaL2Gd354tE3674sxNbfBXkuuWY__RF4hqDJl_aIQdYTA31Xrp8Q7dxY9M4buD6Vhv1JqUXmBLOSR7wMi9PzhNgAA-EZprIhido_h4X8O-Exy9U4bZV_cF0lQsRxwSn0C720G-LZA3v03OjeDZk3ZuLV2WwNXxfJQdvaySoGgcOoty_9cBrTPFLHnr-aCq/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="" group-title="📡 Ulusal",4K TR: TV8,5 HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5trSCzwILPFbO5BtU46H-spvZwVlfv-tQbZuHGX6hMySvAHJ-txGXW4Ns6DIgjtYHKMapqxnSazo4_hBS1eEF8OnEbwomJdp1tgbHAsaSPFXyol_xNhgvq8QfjT-a1XbQbVPEln-gA5pkhs2T4Xue72r6337qwUdMmwFlJorkTr-zIqJ-lNUBfLTSWJrH-QikCc04uZnwDCosQwbkmL9yyF8TsA0XK9HdkirYnU0vKYaM_SXRgtc2EU--efrozE00I4YKalQMu9yi-UadKzAG6fXl54FQikSUlGeEKwRCTi8uNmqVARPtazC6JJ625zp/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/I3OHEKwtOKaFrQEcAKyZ-ofULqqAdXnKnENY2e8xFMriIZ06ExeMc1-5V4bonbzC_sZa9PktstQbwytnWLv-oHHMwc6Y11YIhfoN51wMNe-9NDmuH1hKbV8IAxkn9PQjKzKTeqxOrCiCcPcjFVr0T6qR4XL1prxzv1-gyc49HMi6MsutEwZIdqzuLWDaLhsGhVGrPHPU4CLU2aR_CkpnZ-n0FWQ1aqWATcHm8vz-CZKefnr9Zp_0gZiA_lldR8pRL8i0g_slNbgBiZFPTegM0U9i9vSevZQRgGXSWPcFQEcNwOTKn9a-zn-S5es426tU/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2.tr" tvg-name="A2 (7)" tvg-logo="" group-title="📡 Ulusal",A2 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4AHqqAfnahAfIp1cESYP2bRzgahGsbQcMSwqaC5IxN7Vbvhx9ENO7zVJkQw7Bw8XzNbALcN0JsPmnOOfD2AjdTvSmYqMyPBo6VLeDNRb4H_lENvEiKsJTP0LeTabMVfIP4T1VPc2rXUvlkLej77ci8iD1a5KEohpT52bZTPf8YAW2cSJMSOafxeMgRz9SDsTW-RYME7ReCZB0cnHVcFz64ccPtJJqnVwn1QQz6ImHZ28OhZ_lyqmlEIJ_2Lellz4Jjxq8Z7Ax7Fo7bfu8wAsiJfOkhrKYsaWpbTF3mpqnzKldW5eyU8aLClIgU9FEPDd/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/whwK5J2bJxSGXXJnMkCqEqhrtxaOoBdcE9mYDsVmcPQB0UnQPdLYnC0nyi04mDE40NGHG9hi-LKjMxN5pwDSmUpb3wjw1VtBnxSdSKubFuolgb9cobwnmSk6U323ZuF6Lsw5L5c5m7fB7dtVVA3QTsfuSQOs5TV1DeA-RNjb9iOOK2OKUihU9cKlspD61Nbtf4KhT3SRaWcX53fNDpR3J4TRjYeAozFJKkjuyab_uB88MWZPtv6mbs3pZdDfjMORcM-2AU9nfI0cbHwy2Sai_a9Y4Fvx6nJfaIgnVo8puAwNeL6bxb6m5KHSs3HhY3TM/hls/index.m3u8
 #EXTINF:-1 tvg-id="a2tv.tr" tvg-name="A2 HD (1)" tvg-logo="" group-title="📡 Ulusal",A2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iwOyXFzoMI8xabojYUGvYGwM2o88tBQ1mkPykm4W1qyY18H6YwNhcI8T5QuFQXKnqE71NupOsj8KUZCSUf-uuAZVYoBoxcveSbAGqaeWu5rLVq4v8BQR2eEHKepgWbVTqW8ojT0C1_0kGFz9yoy2i-UkK-5S4y7Ngy2rjqesAVYvjRK3fi0liAcD9q-qQXJaNhxSCyeCxoJ6CIGFAhjbg9BDQ5bGhcR5f40N04eOKtAGqhNF3h4-ApzeNNsamy7JI7cxz697wE7-e4VP22233DGjruFqtseNXcVdQDPGlhabGKGdborwv1RmdNEQC7bS/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/BZCeSU0GZRUN0h_4hqXpr5TPQppd1uIpLoAtdrDdD-v42fGNs_yoHlVLA6Qom9y5CULneYFcTayLxBeNFJBWAkCvrcZsj4Jch-Ey1Q3E_6ind5VNHK4MczAc5haK3VACfmI5E1apGZmrdLc9WU-4u_jGBODEGst9YfeJeNDLHin4oppq21o20VrpTLxByOdP2xXWjsLWAHLIx7wPIUB3ctcdIAftquznTjmOzolGHfQUBHQvDhLTbEggPaQQtancoJ0aLGH5LNDC2uI3JwyeLjOZxupYtQ9VNS6_DZnU7QTUilvM09zB5e9zphKzrH37/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2Hevc.tr" tvg-name="A2 HEVC (1)" tvg-logo="" group-title="📡 Ulusal",A2 HEVC (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qy-FSN7RIK-nHlCDUFAYTAmuv-J_cSDYNonNl3Oi7rSshbP0QbQAcPnnVANpcjYxafjbjVheRmMKrKkZAEHeH4sQf9Q2sweUrwxJJWpq6lu93i7BZPvJbXIW2eEAR2NM7rjU7geGJuTQv8HpV5tkDaA_8fn5JUazUGw0aXXOYEnRJPdiz0I9YVdaMaOKSoAlXyZfxlVTT66tHUl7XFH0WXYfLXVBfT9_SooDbs_5aWnmPvrmjDHJaKUcCg3KwYP3Kqv2DTVv9fwPWikVZUNIZRhsmW-dQrR_ilDXhs5Sh8sjf3tYeqwi8IREMqNqCaZV/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/dk0porrfinKXiVf8xWxhGYFCtootwZMaRVl-2SViLLQyZJt3dstH24ASOhtShXnTvPwkMJmNbVfY-8tXNbzpmt5n6g-VVoQoCSgF_W4CEBQOPjnDRtMfbn18wlwlnVp43iK9gif8sOEe-oJH9RjGMIfRkrmPq4Xp16FRAy_6zUgyP-8i16bLAXneysnziW5bZJ5ygWXf1SbsPNVzLKRL4tXwiDTlP6viGcpvHDDy99KZqqU5RDNb0S8iVUBlcfquWHIXARi8KbRtZN0Zl3oTBHAYlUvPz5ddIK7R6AjQdA7ikOBxA7ZjkoNlyVgyGvcB/hls/index.m3u8
 #EXTINF:-1 tvg-id="a2tv.tr" tvg-name="A2 RAW (1)" tvg-logo="" group-title="📡 Ulusal",A2 RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KCPWBivWCWJ4ndEpDO0U5Qlgh_28IW8VIFjp3NEFrhsekO8gxAFVe22NVr09VOAdw4x4GTaxMbo8WqLMJZYroJJOff5KP7YKFNyqoAPz_PrnxNNt8VlDZ9HM8oUX-n9MPTAks2sMxGqympFNhEagCacxfdA-slHasatMPxRi9riizR_MhVVY4_zlLPxH4m0ZVsSXibJ58CAvkcormkvFAG5PaeQR_nE-nNawovEJ_8MbU11QKgtQqFt_1Tt80aWqAFexZjoTQfHZV98xkhRSWlqc1T6Aeo54BJDSkD5qGs-tkxCRp-p9T-8RtYKbrjy5/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/LUATWdKYtiXxp8EBcb59X1nFpn8zki4BcEQghinJcv-DrHsO1WwZjxIa7JzXcW_zM0cS5UlAB2O_H8CahA1INcotb60iTLy-ofBpNxsEFy5Xsw3x5bUL2rBx7ooOIjI19BUPllk6Xoqkyrxkxc5msWvPlHPZiT9kfHNtQ-jugMGfA_eh2P3yV1cmc1Nu9EyFStM8zPjDbH6naab9zqH5fbz7Ca6YjNGmSPHNtLA10yvoaBRmBbid4TRnYKo5GYo6BLo6x6Mz4QqahUNDuwQvyIyqRWUc0Ltqpe6OVElCDf85lbPCAEneMg704WYRshGY/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2 TV SD (1)" tvg-logo="" group-title="📡 Ulusal",A2 TV SD (1)
-http://109.205.187.150:8008/sunshine/aX_PMi0phpbAqJdyW1RvbJMhFasGSyJThmbXFYBQGGOEZsQ1WitVFcIlqeirxwjW6uJD1ntPdMAINL_tqCtL3A24HKAsEji02iisZrocMOI7lBUL-VhITwMHc5Cb7sBKWaIqZbn8QWohuOENheAI8_uEOO96UK6ApFiDMAu2LAZ7fT72pQCgILgv8GeJrPmHBX9XIJI4oxpBPWGr7LDbA9j9uyFuxZzUlrV7JVn6-0lJ131gzD1MQzcInuIC912ZJGvdJJvybyb-Xkrtv-PIIbzdQwDHmZ4KUluwfttFWYM_-Zqwf5oea8cIyh87wJB5/hls/index.m3u8
-#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV (6)" tvg-logo="" group-title="📡 Ulusal",ATV (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Wdmm_61Rs7W4j8Wq26Wls5cr8SIzs1qFUCAYK6QOMuxEdPFXpEHmFKM8IEcoFLcUrQe2PS-O86e5MDyr2zwyqsPAjMLsCpZ3l6oNOIlzN9mo8s5_B4B4XJbMwhK-U87wrOgE4NlW9Jgpn6v-w_wOSTSoSbSDSnaCCYmWQ2KKqQD6P-l1wCczt5IYY1CtLrnM7jFSDoMtXO5qHo963maCCqPBb8Y_dpYxs0B2KyUcVHL7P41hxagAzhrF8qCeD9faTFS0jp_Y9M4l7WFWtNDbB_FFyMC_TwfmcvHWu3JUP4XoG9siK_HqsdB4SO-gCGdl/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/mrNJP4ng4oL-79T1vywJmeQevEKEhfjJWVWH-B850UsrJ1tMRW9ed5vXr_Upznsq_7poHfQkpklkBH3zUWoObsM6F2CcelIWnkxKlPpvcH161ovG2FUWSQAQ2yl_u2bZPVZk-OW93lIwX5J_BKnZEgnK_Iv71g5_uUCnv_e2ffMQ-cUunKydl_7rFz4R_7HzUbUrKRfoeLHI9iQALwKCfUNeJF-Hku8VLzJkFRyOUmbeNaqKtSVgAX5qW3x7GmrFPVOAIzt8vbjm9TgFu45RRYodoX4LyGfOFTabLFcid1LT6HvfLreCJ7pVrzLSA_Cq/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV (7)" tvg-logo="" group-title="📡 Ulusal",ATV (7)
-http://109.205.187.150:8008/sunshine/YF9NrtbCUPjBI1TFHEwo3VWRC63Sd6EfsgDa4rwgo_NiWWSf0zoU07mX6l1LE9uwtKyuGF45LgOUAILdIokEAWop2M6EJlf-6HYBeEvnwMYgOvCwhlRvJcutuG3am3Wq3doe9c6dzAk6dHuf9uU3turg3CwEoTbvcPJcbYMgArosljQeBTbOqGDgdsG_cuNSDUxw4DefZ7-Pyt9igdyYfytaEghHrh1Y0tFojxkEVS6JaXrttSXvvM7PeDT-AyeBWckAIzid8NXZFKl9s2LJyXvRsk5zY-VmnSFxn_8v36AjK3li5b-DDOR4eRz7vwqe/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/lS_ZoWlTPkHB86_xjjidGbYWFwsHDoAr24x4HRj-Fo92hII2fN1z9JwL1l5DsGuFb0lMXZ2wPx7zGcUXzNpEU7F0SeaLzIAvtNvKhUE91nS43WLcgkt-9HB1bX5NerosMtdmGoW_Q57Q9W9MqcEaMNk0ljVfFcHqimEvqgKxmYPEODFHOQdVFFuXBXkccsJmw-5JkCeU-xtHrYd09kENX_rOOsJ3UgBjw_mCWuR941uYSi1pmExjv1dFxHay8i_ckq42gcXklkMhGqGPkNE-XbttaH_9ZVpI8d3iFLnYJyihzTB8lQhbZqzWQuUgDLhh/hls/index.m3u8
 #EXTINF:-1 tvg-id="atv.tr" tvg-name="ATV EUROPA (1)" tvg-logo="" group-title="📡 Ulusal",ATV EUROPA (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rcMiKjvaP_XOuDqcIsuE-qv6s5OHWbpVc5VUbCUlzRMZtixnAXpWs912dGT5SkZFM4JzXF0mEmlWah-N8M27__wl5OmdjDvM6jMO-nvv7yVH8V5pRH0_1ss_A5jWq4I7kaGr1nuYeyU8j7PqtprzVyCw6yFfpG5qQVHRIRt1nsaK-D9wxcFKVbVSJyHGx3Nj2MSW8cDJYQqDZqOMTAVDP2ZblTieyyhgVFCG9FAzA8yHrfSXFUAKktLYJ_1nflFoz9d_BBUyMGmoGjMYa-GqNEZkSL0d6ksBAM6lv258xnaSkwsgSlino6Hex2q4kUNB/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/z3DPoYMDw5dG5DY3tT_TkQrDo22kvAl1sJzib8S-R3C2nDUdI8lgSRpTo94QY4TTW9BqcO6JdQ8imGahVawAkqSD0zV8PizXe5uyMzw-6ZvxW5V6ASHK-wlmNXYYPxK49bo2kEztFm4zO0b_w2BQOHqbOE-RObXidj9vU4LYLaWC1fn5fybNl_P1Z_CiozmCst_bxGbDFKF66q6oVeyutvddzLLdf_17XGe6rE__L2pUS1nh2Bue7HGHf9sSYJh6_tC47-vBh8ErOI7qbYj6k8RlXsx-RZl9tRL2On-ZcV5c3dJNzO3x9l4ZLb0ZcZQg/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV FHD (1)" tvg-logo="" group-title="📡 Ulusal",ATV FHD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MWd0hCnvM-0NQpmklZnSKyKdEBGyFlZSTstsCoC86hIk0id4uieMAnF1CTndjOpXc9-OG3rphOOivuZyafgLXpt7ub2MwkLtSj1JVdUjy4Z_ul5PGliknVmeQH1l3y3-wFdGUrsP50wIej12x-pUl48T6-yW9pi-65zVT4_IwvI7iEiioI-Rg4y05OXEeDqFFlRsMBqG5-hSQE28gJT3e0dF_zSQVXes27mEibX5-QFrfMHZWTONeIDThYdCp8tdXe4oBQjeJs9Mvusy6ClqYM1Kmy_MkmPgfGz26z_fCkR09rmKtYrdhWnHekvYFOIg/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/6ahiN3VFSwEPFDziYIcxIf7GYHor6udX9JS8PM25DNnrfz6sGpAkC_0aiBuDkxVp8Wd7-8JFG88YVQxNp-wl-dI9SWgITaB7WUNho1KEMzx85_xXiMaqBKsu_xVvuy-jEcrcTn5RcUC3qHLsvVXLmgW3IDX6U4lq3TsIeVoLUB2D-QeCKD_ufSgy0TRFaMaevMBFtHrCKMEojt1ky7rN8Z9lZbPxCfkg714mgcwPs_09Ef19-PrWTFCWflIIoWUDcdAE8vV63jiBnBzFqEfiIwzIUBhH0lvE2wWPF28yGHnuzi6myoaV0UbE2VWANWDc/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD (1)" tvg-logo="" group-title="📡 Ulusal",ATV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NIw_pye7JsakpYPdY-D8zv4oBJxYgq6RiEZ0D-xJOUh6wrA7fHfX7r3gv9Udg4yGA8nMUPsWLo9xOkEbXAVUSnhLqeKEbTFhc2RFdMYrP-JrXaouND1Bg19nIpgFeUqr9XCGOJmasaLje6lqj-kaWAMd70Up9ZdGdy6khUSYJuuiMT0deD-mXF5r5Wrk889zHDFRpM_hE8wIMUq-Y34mPaEQ56jcuXGFkxcqDBA-zgcRIS_S0lzxX6rrCb9Vxw0hz1aXIyknUATPco2hJZVFXNB0RhXJqztaHyEAIQyLRnQ9RDUGGFzPOPe4Ue09JgGk/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XtPde_vCKRK8gcIv6FdH6OeqrIWRq_9UruTq_ZsKjC3yDOyOm7B4r949-IF31KN_qWSDtaKRI7h7eIl1kcUrnesGHlDtrXKpjd0UMsIBEKOAQN505zQb9qfH6IaRi-3beZ5wqY2Z3KvobysdtsRYuQKokFWxWSYcGtKdlPQjDAD3XCtU4nGqBUqWAQyBj48_lBdY2HbKUzD_mrUV9MkmiQ5nwvufMdicwn7DpfQba64rdWb9F3pqYVz8PyYIbmQfQwpglKwevWtr0ze3107_HPqNb7lyNzybQ2NTjHeR51n0goFBnDNkAASn9JncDG8j/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD (H265) (1)" tvg-logo="" group-title="📡 Ulusal",ATV HD (H265) (1)
-http://109.205.187.150:8008/sunshine/X1ZrtXTaR4rCiJfurtK1asKERJSLoyekJF9lqWYaGUt7Iq8htV3Orl1cMMCCAYLzPWinVTj1Ns1ySrepNFP4KgYRK7roLJM5O5RhHqYEHliau2rnjvaE6ArtqS3so5METFJjQNKsk1xTxO1A8L3vjGUQe4XM4uPmNratnpMgIlkpMa5Sunwb5GZG77hirCpRLSx65oirAFHl8Lxoco0r2sR6ifJQ4ph6Xa9FUXBB2Iqqn2GmUSa-f1TUGbvd3dhRm86Yv44DGTzjdz2KbjjKOn46hVfPV5Q48zN8gMo7Y_-XiYbkjigrHUtjVErJDHHG/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/BNEDPcqfG6z1864vqlZn-HV0_O0vAcwU016DuVh_uQ2w1QTrgvXl1OhYQfAU1CWXJovWScnaotPd0QXIrVkGGoyKz2CHCMlQ1hCQGe9kI6NL6jLzsFcX-NNZrM_ebathLp_15PrdnB5gX45hysEiaZ5mMAopQJYFg7KW6qfQv0jABf_EplBazEos7vEc4iy04sEP-xS0qzXE_hLASu_rlX5TFnAw-LcgTlOhbujyOeu6igs4_0kmA4uP3AiHO71J2ANh95f6Q1YUv9CiB0R74fqUaZiOAIJhCmk24D8xBowIwHVC0JKmCZXaB0-SMp5Y/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HEVC (1)" tvg-logo="" group-title="📡 Ulusal",ATV HEVC (1)
-http://109.205.187.150:8008/sunshine/AlAaLotqkdB12O9AvOgBgZ9xXg0Lb5yaLPxspSWiCZBD_KdGhIPVr8-fbpVdRjJFX5xebwvyUfXktgVDhVXC9LgUDqFIlZMozgcYIi0YukTkjyR0K-d8U0oEbK3SHZfe1V0o3chhgX4WAoSm48k7zM5T2Wu1ze179ap_5at1KANra385oHy-jz53-_bvgNkAi9T3pN9uJDYGn3BsUGX8nOqLZCGBRV2Nqz4ohI5wYDgTcZxeKJvX6GWC7YL1UWrlGmOziA_cZ7mwwNDsG3d9q80ih1BOflnRvT8iL6KIc39nAzv15_3h4W-2ribl8hW1/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/By0ykV5bhznm29b8-ut_jTRENuEiJ0i-KdNnMzDaenLLXGSwsLTgkMIsWEmTQpaJiToE3Mh4QFEersij8MuPrATokwETCCzDTse3Dl6H_bvMdP0tqK3m_2Bmt7Lv3W6dokeVEvjtH_Dc-A2gifmQWI5dFr2sJcVqeOxrjE-lCnjA1CDdCcH8HNt1-YJWz9KZdmVeRkLPUlEFXRel7cTuKLK_yPSGurOeH9dZLHTnEkyyfMWI7g7YLIBKp7It4ctPnae4NTlkPKJ-Ual82dQC-HCqesn0lnAJCFol8C6G_-2_ugtFAEesU7bXTU_-GBWH/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV RAW (1)" tvg-logo="" group-title="📡 Ulusal",ATV RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MaMIu8doUvmH2RXEj1B-dRC-qIEZsVT_4uXbMY61ptkhmZoBi5zKR5NGyY2CzCTXwVu-Wq_aDPi1jl7iq86A6NNBV0d_eoTkI-XsHkzCuJGKQngYr61tw1nE_y4v3z3mB7KOut8SI_ViGYjxBtCoRIW4Qw5Y-whzfn-wdPyIVOctplh8OXOrBXahQwfczp3sTiB6jERmM7zrJov4ThHiiPhuAXd94SL8UsmWNYnLy5V5LLLfm0TasyCY59aSopliiZagQF3EVt1OZqcSSNXDm06tc8TvUSG0boJVovAULHrxR7S9WGSHknDYSoxghZkL/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-I5gH473I_73GPa4fm60es_SszjHcCEsWU5vcx1oCYSMLcYI1-dEM2YFKChfX57ZtACRKj_sBnI4WWyoSMqaMiZrKRdLQWVPjozaiayd54HWQSfiLS5DoBEQ9YqsyhLbZsZp73twUxtlPYHRr8y6GUIftfj54sDsbK_Xy9o22cvJuhPNNYDPiM3_4eE22QrBlRXcZ1juKwU11maHTHhIIp2brRjxhqUNmpfbQhDDR7yRYvjGdxAWKnhnMgaeFrS6dLzkBD-XzNbsmBzA6xnXV0likGgNE-Iks1v5eroTxL1aCWKpWWQLCZgv5Kps246v/hls/index.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV SD (1)" tvg-logo="" group-title="📡 Ulusal",ATV SD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Rg1msLb8cIIteMD2PLqzshxYkvS5eFrOdBIgUg_zMzdWTzsPRAVZTHwjAhQDPCB3gRaBNG5yqWoLIAJmMVQ1yWqtKrWyS3DgFE-pS8oEQgqO-dFCe26AEvWnvbjvjgjUC2mjEI0meQod-cZuIchJbOy9TosFDsIng5HC0jQ9OQ7z-dcATxrzQJo_aOv3am6ZyJfZZaZL9cDqfvw_RuRlOnfV7tu8kuceANS0CAOyNQ44mlP9qpGkErIlyoGHlKRdfb4bmZQNs0U3dAvs_yvuck78fBkDncRbUtELCJXdQyUIF7yscEWFHdFaJXXXaNtH/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-gs8vE_72wzgBXYJrl0Cf1Na7Z96KDnmhgSFnlojmuJkCAYXLaQm70amkAuXhjRtJ19FvckuHj-ZAhYs5VfJs2ombq16krh6iSUSMchiNthcea6IAJnnLffd-UurWVrKGqxRpzGYz7FHtWFu6P9_hfrC1fnbFAZMFH4Yk5X29bLXHfU697ZSUZvV74_Dky1SD_2gUpHQe9vSdqFEfG1xD5vF3cOpkrqtTaYtmi67-rLa8yAdKMNuD_qTfx25VsARvf97851OKBee6ZRi2_tX2BZwMgyXNl33FrxUX2gdhx7DcG1Xos2OO6zXS7FZ28F6/hls/index.m3u8
 #EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="" group-title="📡 Ulusal",360
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8#all
 #EXTINF:-1 tvg-id="A2" tvg-name="A2" tvg-logo="" group-title="📡 Ulusal",A2
@@ -5864,6 +5688,8 @@ https://tv-e-okul00.medya.trt.com.tr/master.m3u8#all
 https://tv-e-okul02.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-id="TRT EBA Ortaokul" tvg-name="TRT EBA Ortaokul" tvg-logo="" group-title="📡 Ulusal",TRT EBA Ortaokul
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8#all
+#EXTINF:-1 tvg-id="TRT Genc" tvg-name="TRT Genc" tvg-logo="" group-title="📡 Ulusal",TRT Genc
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Ulusal",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Ulusal",TRT Türk
@@ -5894,62 +5720,72 @@ https://turkmedya-live.ercdn.net/tv360/tv360.m3u8#top50
 https://tv-trt2.medya.trt.com.tr/master.m3u8#top50
 #EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" tvg-logo="" group-title="📡 Ulusal",ATV Alanya
 https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" tvg-logo="" group-title="📡 Ulusal",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Avaz" tvg-name="TRT Avaz" tvg-logo="" group-title="📡 Ulusal",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Genc" tvg-name="TRT Genc" tvg-logo="" group-title="📡 Ulusal",TRT Genc
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Kurdî" tvg-name="TRT Kurdî" tvg-logo="" group-title="📡 Ulusal",TRT Kurdî
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Türk" tvg-name="TRT Türk" tvg-logo="" group-title="📡 Ulusal",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 (7)" tvg-logo="https://vavoo.to/live2/logo/1651455199" group-title="📡 Ulusal | Vavoo | Turkey",360 (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KqZQbYnfYHxYyRxAWZNoeqblp2eSjU0O4k1ircIjyDSYt4D2yTTKtI3IvvfDaaOP2Iprw-6Ndq89Y_mjqkUr3GkwxO7O1uV6sd705som-IpdgW-oopy4rUjHrF6rZt-qAVP_t0UFxvX3uMfvD4szcGKtMXD7r8MCA3rf8CwjBEplVDZBxX6iAy_NWbCngxOpJyuKxLM1kQ-Nkh4FHMRLnUH9z_OlcfreBbnyazR2UPpG4kDS5ouaXQJL-CYJuGTg0lUlDYFm8BNLBGWShNHSyFZu6_I8F8RwbrrtVH5HII53n_6hPP85TepQLfE7ijvL/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/U-2Hs3tISfF6ggNq3AP0M2Ye8PDu1F5MhL3Wqbv-SgH2VBpDaw03D7lX7vjVVqwdQtW4EQJWlE5X2wAmNs5CjO_D4-S1tzXOQiN62-dmjteTJML5fKyc0VcJkUTiqXLtwdEs69He0epSkr1FMuwb4HIToWfQCwcS2svT17ABAIVFyBFZDFNvNwOqxY5kBBQY_wTsfrdfdsm4uscQzpMsDQ3nKkP9AjLBOhvGISY7hUwKmK7hqdaihuJXscdHZuJpG7YZ8IpItH96RgopdWT8_Ie5co6Gxo_dMcyJAifrvp3uzAax6hSpL75mE7cPOjVg/hls/index.m3u8
 #EXTINF:-1 tvg-id="360Plus.tr" tvg-name="360 PLUS (7)" tvg-logo="https://vavoo.to/live2/logo/1893598000" group-title="📡 Ulusal | Vavoo | Turkey",360 PLUS (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/96fdRR6te0RZDRshZfprVKxnhcvZsihFWQi77CBaDYTUfDmvMRvifmbuy3hDe2x_SQGwDDB9Fyb0q6i-WTrwWqpZbp3C-po9pOYLhwARiHr08OzI43uLGDkSuJBGnPb46I0U0KSGjdDA5AVlpq3B23y3jBKLFT69d3hS9mJZPH5K3KeOOnQ1YYkZOyQEKBXnH9aAGdmq7Kne-R5Px8sa4nQY5vmpQjz0LSWOD_4Ol6bbA0q6y1TgUgZzfcmwnMWPiedTH7YICEDwoTjXYnORc6_SjZH94FIakBNLpSyETahIthpOKoMKaXqd9v-McQyH/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JYXlRFl3uCeFbUhnvyN8-SKmgc8D3Kj6grgigCeKVnBl2KBlJrf25wN9CHCT0d9ueAppBXVcLHI26I7INh0FOZAmcWHga6yatWYlIfog-iWjYvqHrXvv1py1lZIlvMJUDf0StCpRRTJA-nxsNlDddYnmwtU13rpzXzvaTNVcJllHdRq0pvRIT3Cl9q3EMJv7f8FL9jyccNehO_FcuXoY157PgGtW45kcZl8VxnI4h6sypBFLm31bTzVHl2TozbDHxD7S8sjtBVxclV-uQ5arqPtt-ZJmQ0PMHmPvuQ7uAFFzV_dxaV6YcVGgQrS82fKy/hls/index.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 RAW (1)" tvg-logo="https://vavoo.to/live2/logo/1702645191" group-title="📡 Ulusal | Vavoo | Turkey",360 RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UBGBR3rMz3vka8AVIGPgs6-1r6qsHxsiGgBsWBOApyZkAkoEgimXpYCyZorHhIoBTKA4WDV3SOpcROdqOSM_b0vxNKGKk4oNMm_swZ-dyvY54egPTeH3zWBEqh6bdmvUuhfSts9px4jrPyjyeXBzAIaZgthX1L0_xyojw6QCIfs2fFjkOEc_5dig6SY3pja1VSwPceVcMKFvjH7wjSD0pGJfR-g3pDDPbsbspyZhv_j6cnYkKmizXu_FltLkc8nXykncPtFxnK1mUaAXCSRwfJXLww1bXC7GA9SYi8hyoDiUp8yfHKfpYMzu3iXiFwcC/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mhFHLzl2Re_GZnDEaIZnA1J9NrY2R30X0CnJMyj9LAVfNnKeg5z-LFSjhZ-WFyc1PUsL_ZOaaPUzarUoSrFSvlQN4IlW0XZ2UMU8oVI9Um2bnysskjodfxxfkbIRCR_DEDhSTHq5zcbGyhmJ55ePLZp4qLF0Rnq5VyQipzpU0EPfCs7XUm_Yab1zqnvSEUT5mL5ga5j-PcVe6k8ZIFFNOD4A6ZMIcT8Uq3cI3sjfWWn4MKN63oXMLKnXKE1IYF0gIjpJCCYLn8LEt2coAic4Rb6Pqh0H0Vo09zGAl6Od1r0XTGtpJQeNujG8tCVxrD1D/hls/index.m3u8
 #EXTINF:-1 tvg-id="Tr360.tr" tvg-name="4K TR: 360 HD (1)" tvg-logo="https://vavoo.to/live2/logo/473300573" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: 360 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NLQOOEszhFalGXGQn4rG7g4gV-Mwh4MpT4Ly5Q1fngFMTp3e0eK1E0j554PDeBCIthQtSa_H9IwRY72sGzdAhw1fRhi6NIXJJKu_zy2gxtOB2RhehdU7RaTCALAAWwhBXjIFOpsPweWgOXtuae5CSeEgpwYXu6gq8JUoQ93cXo-_a5CvlWz8Q8UpYN8ez9S8fSosDEE7P3qYvP92eGFkQgDTUhQJnQ-bfwIk86KGjMDGi19S1osZJWnpju-qa5VsAcFELYWUkEpP9lL0Kk_XJz0N1r5Gup3rylT7rjiHSwCSQEMQk1b4mjGCIZbHUQyv/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oJqrhqFH6Q2WIsxPbvUNV6ezEmjJdsPBxAlcWxYqB72fqp_noEemaGv_elTM7cJ5_cncmIDaykHdRPEdSYn7zyH8afDrByRvXkXOx5W8rhDGGirkFM8kE8xq_9Wm2r5yobn3epqG0EZU4NnkwLhSTIEfxG2u5ZDrUxK70gQMT0J_fgBTqQpCfrOqAZ-B3fGMCdQscbF41toKQe8mnM_pW74FvnbyQGY0xSIpWyq2S-SusvDaTT2nm0iK8TpaFkwx_TYaAU4Bt1xhWKxUbxb4V3mndK3QsWRrJR9R8l0aMr9mM0d5oYHaUPVvT8O7IXn2/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrA2.tr" tvg-name="4K TR: A2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/2019055277" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: A2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lmFKzdKn9zGt4hmW49pYiXLq9e1M_9Q5yUnIwqdmHtNuK1c4x1ZIaMMQ6yiTVao-bWtY9T5roqXspnktR-KiW9gzxvcmwJHFLda-nynugrXpW2Q45bZNVd3156-_Wn31yW1RMX8fnvZbPXVxlpHpNt2KjANtGqzvem3MRTVpCBcj6p9E1wHUOJtpkR3KHwfCzkVS1NiloHOZ8ru4v6_sYfIeI6FuiuD_rl0LSN_E4ctm5L-NHYN3U2tHOc249OkuiADpDvVm1mP_zutPboLbzoFOALTwqG0D_rmNhS7tmCuYUUhO3ZW3OnKC1N5M5rev/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/WdBMD1aj2XN7XiUY8_GO1ACRl4mbDvWIZCUSLN62hk-H7Uxe6kRqqI4l5alHp7eCvtqtb9K4YKAn4aCgOJv8B9ggwTD4uGe-E4IUlifCWJUMShxv-dhS6LeD82kVux47-ED2n_ot_l7d1d257ND3f-REhxlO6jmnUE7ClE_jKUQ_0bsG2ldoLSTrnZgFrCHWyTNdwfI2EbX4nO2SIk0MM-gKhKA8j9Vn8K60FNeik0Qkj9aCGNQ4V1CADQI-2IjUdZ3YhjyI9zaOTIBaVrtTQVqusgwbSHh9sTtuRVYaIZOl89-PXTxCNoNxBtZVGkwn/hls/index.m3u8
 #EXTINF:-1 tvg-id="atv.tr" tvg-name="4K TR: ATV HD (1)" tvg-logo="https://vavoo.to/live2/logo/2325261286" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: ATV HD (1)
-http://109.205.187.150:8008/sunshine/3nUU3ClS9mYDDThRDTF3CzxOPD4TUsymxHQsHt3Ou3lgnTbgfrP01AwGXh3dDiCcfcjcLbjJKJSXT8LuNDgtYiNKE5vatpDA6eNx5fSXjLPr3xv6jVHb81rjabmdVi_4XpeRsBlbGSdLJBlPGSyjdVlLRTesopJRg1qh83dIf5eknEbQdAxI_dYO9m2pybjifAKGDr-XRQuTy0AhXOaQE68ljW9eDj7UQEEiyCkxKCmb7GRLgGA7O5wnH8iMnliPp7oWz3GobHyTQZR2ssPVgIV_MqhLSpHXFtG3Ofzk1WPB9OJU9buZWuM3fFWYeN5H/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/FaDsFsJTji7vLKP22nmGSDArxEsDeNO3vJWFOvr3yzHccAfpCl611fIV1WCfOaxhoJPxPVjWFWPXw79xzqXT9N_5nsUMQNNEj6hiL_Cz5Sr_hfK849_nd5vkx7AFus0uFt3PQfMJsOTpShLyusL0EarerHsvSV9QnoIrxr465pQBeD8xq-HQCThGRD9njykFA2QTWQauwywQkqIVIYbyQ09Wwv6qgwYezgkkqyVm-OJHF5byxjMmHxl9pws9TeyhHU-NoPOpZtl80tSk24-FhHa3cjdGkNDPvPJLA1BP-7lTkeTsDpReDuvZHH2ImXrI/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBeyazTv.tr" tvg-name="4K TR: BEYAZ TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/805689873" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: BEYAZ TV HD (1)
-http://109.205.187.150:8008/sunshine/UOPAG6ojjLv8RGHUVjpd3Q_wY1nZvtVW3othCoAlosjYqXdxBSlOwDkeLXL5blLYqfdW7SmN05SZdioCSvLULGQzmZnWBmUYhzRnINyL9lfHbH8NrUD-muuxRChh97wild5q2Igcdf30tm1P1MAUxp-2XBu3OEkLcjSwy4GWFCZHge1IZTsULI2nwX7bZiIfQsr_56ue5FDPOscD75BR4P8qD7OVpfUoJCxXYAzvGrHqPkG1gnhOFfvwzNV4Nc0TpGJQCluqA_hwuACp-AT2G-edXWgoIRJiIChsCpNXRRpSEjCK-5aZ2VpERrzD81yM/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/sfPcudHimom0TVb1P6VRKcCGNtp0ZEnLDV_zpRXnsKJEFuu6kGGElGC9uGZa-ZsG0nlZ44UVlM5eQYPQDWlvQwD5Ej1aM5TUgi46txohMrog5E0qTevrEWutMlwkMn4OOUtTtYT9ZjtPXwL93huK1xPOkJAdZAD0HJKdTZwr9EHXDgIJL0gciw7RtFvFdCXjt_OoEzaQ7PYmhfWy9yjjnblIF2Iss4jM36T4P1LSe6ely4eAPZazkMcHHvR3EDKdjyl8247gQKSH3DFiDk3et_GRR45XDPeRpNlpMt3NMuVNc66Psco67q7tlbYlRiqI/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrFlashTv.tr" tvg-name="4K TR: FLASH TV (1)" tvg-logo="https://vavoo.to/live2/logo/2687017841" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: FLASH TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/yhDOoCQNEKs89YXzQZ8MSltJBxzJKYo0dcln0IrPLyxo2L2tRK3BgKs9m9jO0LVRf9I71ZJ-stuE8lOjP916L8ugodPXlGPABdTIk6AM0z58cVyOt9cAVWkgoTAWXxgbTRT2Ypf6mfQZjkvmUkujKY9XYvbL6ybP-bzsBQ5ikvjSvLFpcIpEdfQ35eQxNfi-4JO8AnPe8TKtY4bF9FS8zvg905dsye8o8_vGcLTtOkF05oT2B3YK8PBnh7urVIbG39y4oeZVUKJ1QopQsZd8sYH-e_-GlxXfXq8ESGOVpyPaloOf0QLAm5-VzhdMom-c/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/7LP79eG5cNRBSOnOlqdYIAx0xDaEq6FpgkJNMZcq9JyAD7Fe4H7pKTAWS8cJJAzZnoDV450H1AqYck9P9HYynTv6Dt5CB0vPaApVuglIiIvHzYwrwQ264COvTvDvNLOdf8hI37ikZOxA-JdYyW_-ygUYCGpEZATMhRHXE4mCecMqrg6Fif4nDuu0_9YSB6zXflKfXHSbhvFOT4lMYN3cQIPRZiBbJVvKRQjfNwbUS91806lamTl-YiEOuVkVQKTuFXSZhTMHDkQljKWJT96qsUc7p4kDnb3FmtQnVpwwOLwgYF7ePNVEMNC9FHM9KOqx/hls/index.m3u8
 #EXTINF:-1 tvg-id="kanald.tr" tvg-name="4K TR: KANAL D HD (1)" tvg-logo="https://vavoo.to/live2/logo/1677679684" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: KANAL D HD (1)
-http://109.205.187.150:8008/sunshine/qY83IWU1qVqmr-W38l8sk2HZc1MVLI3ssTrRwnXcdlMoVBy9r_u66xdrSldglG9cKkrBAO6xzbJYCIH-862-M7Cp5Eo_N2QQbgMRoaxQttnYFw1e-15BPDfBJTXvix_tfxYeI0VhVkJMdHuDPMWd0yVtfHbU_kctcjuWaYmftPdPtHx2GeRvsue61vylrOKFA-_dg5QpJA-0-CCMzcw0orlQUv9LkWUvUcZvVw1DaErlZS5tWttzWfLzfpKCRY3ELX8imEw8PliQwd700lNrCwbZXusBOnu8Sslb4-bS6DMF5Qb0c1WADrg7Ndsb-ccW/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/1NPTAgHGAlg3y1N6KXuiry4hxRB3ttosozmGz1I3HznK-75RGzlguTM8nTWTEtmcK3oquRZI0oyxDR0U1rEqM0FCOZsYRkpZ-2JKDKwrC9DyTcQ8NG3-6xltFVGJYHsVr5agSZb3x5leaU15Zg65nJBHBfPEh5X43iNp4CMhokrZ1GSeZN0bzL2Dadwby14DdXj20f5ixL4yssrE8hIh4MM1og-cAMn1Qd5dZZelggH6M4YmswVg30BP6jCZkNbCbXADBHNIFv0IvI7SjIFWS3WWmeV5PUmrh_EGKfBhdMtJJBOk8qIuLVowc4VfG-dz/hls/index.m3u8
 #EXTINF:-1 tvg-id="now.tr" tvg-name="4K TR: NOW HD (1)" tvg-logo="https://vavoo.to/live2/logo/2578197593" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: NOW HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Nw2ECNztSkMUaddH2s9Tyj8qqa1u9BQE9vOred7fjtNybVPJe7lfRdsc9ah5JUTgtbmQ66bdY8IUoeRXBiNX6avpgrwD2jueJtnWmOnBDVqS8XlS4LwI0P0G8l0DBeYHk8VF5kUJK4KWCSu-z3rWP_jZLkJ1Okwy2cu3OPwOPwfyJq1zLPuRyFbQs3FpacwiECOfUKiG2bZzZxCav0hgtBXAiUmItA_72pVgF8rVLqQZoSo8CiNORSswTzmCDfI48Cb0nyq_J-v_YWqVdQR9v4lVfJFqXcFcIRklbJZnbVjqJUxxhWWUlWHteW8p7HYw/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IPTQVL3EJixDnEcvC4LwBkO0tCl9NnZSQi7IaqhNr_L7jT8zqhCncDpNlp8u2d0A9W-IKsFj830ICc_TCury7URqe9LIv2sCj-AtHNFaHtULgx9EEmA7ViGmTJJX3Jqqk94m9WlJqXfcSf0jSKqDtV03qz5SD0Y9B9FmBzlGuk8Eh0kKKT0THXiTY6co9X9nAtwyAloXUvQ1nndwgj2XIbrxP5EvXbi_oIrMxtlh7f6JW5OF3NuDNVyZ6enFXiNT44Uy5XAbiTuXgpm5JVPjyStk2WV8cRrQZ0ZC-GAJaWhhiwfEfhSCKJfagkjGTLwH/hls/index.m3u8
 #EXTINF:-1 tvg-id="showtv.tr" tvg-name="4K TR: SHOW TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/879588960" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: SHOW TV HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/urH4-cX0pVWtzxMLlzEmhdZeyvJqrQkjOnrZ5d4I20hDLAXCj_KqPQ2zihxTl6KpF-aROgNhJgZm618g6qXHRLZ3vVd9WqH8I_RcdTQiuv_3pre7RTREGJGnDBK0LLxZKUA0t-ON9AWE56gvR2vVlNcZ8ZGr49RYDelh6OILDnXsZplwI1Z-ApLqStdawCp07zQuAbDQP4bf2KI76OLHpk6uV1mA5NR0q9E1bY5X1h-KSnQMGakIkoD_5cNycZELkAAFwz3EqSRtkNXI_AMoj3BT5aQp1am0-S-EbV4JKZouK2Dpf5rtWC8MwOUhwiVU/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/NleyS-Pm_wAQX6AjgfeZnDWmOOsS3kmqkBJM3wvJYq8g6aGlhQ4lw8tY4ShySqWj2AQ5pJeiWO6KxeqEgTT6Lq8pwdpHjKraaE_2DsTWYWwt3dULy1rFQS_GCYnJ9C2XF088Xava_67F28H7vN4XVrsptUZi4P90c9nKSpVDWhmpRsWhiSm08pBsbpLB-khfmI9_LsM5MMYq3GIpnXJLlixmkBQPPKF7JMgKWQfHCnjuJE4dVAqjwbM_bePW8pA7BJbEB9AtqevL8m8EM20g0TuqBn1RsD9LbIIJzS257hHC9xW60mzmXzqnC2STWsfF/hls/index.m3u8
 #EXTINF:-1 tvg-id="startv.tr" tvg-name="4K TR: STAR TV HD (1)" tvg-logo="https://vavoo.to/live2/logo/2192971293" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: STAR TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WWiQFiGkm8TgHgVC5HL9A7YYAMpWpaCQ1o2kAEyBGevYCU_asmRD6KQDOiI5g70gG-F_zmQBp0kHp3aU7jF772oMsZ1AlwIa2IBf0QoOwJzikCtJobzJNsCIKAoo6NzihTC5V-yBnNlC8qU8G5B2lXIomjqpjpmpn3mwPehQaLRvPgoumnuv-LalEMJembhIGlN36STVvqQ6t9RAvxj3yQYas_Jb7XQd8lWxv7ZK812Boi1g63tMf6w7sGmtOmjaqW1lo59WDeX_xKWxeLjGNLfH3c8RH76oOh_7fGIb6HEyX37dINbEgCqUWR6wdaGW/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JFNJbWpDQHFJI342ZXlYbN0Vy_6V8kR4xBfYptOKKyvEJqJxXc38XOfEgKihO7j1Playiw-neSYOv0S8ZL68aPfkRrTY9WC2ykHNJMnFVgGTQyS3fmCLxMqoIks-3x28N6lmJO_UtJU3l80TUS4crc9y8IwkbCNpSMaaYhFlMbwzpp1XXtTSYfG8oh7g5uUDlXOaRfxzygSxBqa6AvdSCbLXy4ZQURFwH4QAKfLpvRKevCcuJiHT7--Xbl_QpelK2S9dulXyxIF881COx0hy-8FcaRCKwWbH69BS7KkzmWlunDsjewcU2IFr6riD1ciJ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTeve2.tr" tvg-name="4K TR: TEVE2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/1917502631" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TEVE2 HD (1)
-http://109.205.187.150:8008/sunshine/Lq2geQuO_E33HNe_o6LXpv5GanxXisEIII8K1_f_tUeoAF6Gq_-G0o6pU0nE4ud7p3fCj9k_BIp0BBHhwPCzw8I4deWGMZCjdMYqX3KSzz0CwXW96pmKcfr-HjuVxWLI_D8OMAQSmtENrgtOb0KeKd44aOArNgk5e686PVcD4uVP2lFVhR_lSQK7xNP2wi62j6YD_Dvfj8ty8cT02MJERr-Hsa-SLeD_8mWUzsOoWmerFcN7jVWDj_v35t6KtyjH9ddPfpJW-iZpd8TBeWbQFIWoWJed3G8TZLw-S8ftAnZOpB1sUjnB-yPzNxu4vfP7/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/41ETifkyAW106Jy52rQdl7tpeeBuzxPplORsq3a3DFxtp_CuPUjA87g3fof343ygiol48b19KNqsYDq-dEWAvk9JqCg2BiSUx2WNd8zvGDXzqZ20J-u-ppQylCw1bIXe9vHlYN3jYED47OSQwsCM0bu8tgoIpItMv0ItuzhWlrUKkLkZRgymqCMiXr5f_J0KBL4vMtC695mIZrZFWTWCgg5Xrtpuh8m711Zb2K1bA9AsQeVdP76ecZsjEpsRLtucQal1KEd6RSkOS245OQodLyUo3XoykNE3XLoYZG5xdPPcakHXADAs_N_KO37vyUjP/hls/index.m3u8
 #EXTINF:-1 tvg-id="trt1.tr" tvg-name="4K TR: TRT 1 HD (1)" tvg-logo="https://vavoo.to/live2/logo/1762199258" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT 1 HD (1)
-http://109.205.187.150:8008/sunshine/KdigZwP4vjBafGj3lFrJ4bBCnSAmU7DyzuwqEp1QBagzHwabwADJsoyrFZ1GiXV2ggFGJXB4QrYqasO6k_5RhNpdVmDJTuno1vMMy1yqyJqQ2dMscXm0VYmqNHzL78VPL0dmp_PKubJh1xDvvvr6VWpuy_Fka3Ng1ZPOplN4Xftfl8N7OoBaLx_km42IQRB-Ek3c6IstBjMVpZBW0iSDj5GQTFN-NHda7kLubuXYQ6MBgCVbOBIOy3JCH4YvmOYslPJEsqN0B3VZTS-4ftCTM1iV1p1w4ZAehjfJ6isw-viXuZmAUkZT1iPDfQ5O7bNe/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/egGriec72lNSzNAL6W6Gyk6PCnz8_42m810BXwruYdGLdtLKUnyNx3TAHILPiBIZJaYYtzmM9pZHwDuHVJMI6BMW5yWgXaxg05p_n2ypQrSK5u-JEb7wqrZuBHJXcENbIuuhicdiesyqfB0Uuub36UJW6jCwmyoG99HJRaZi8YgXGTmV4Wu-vUTP_ZcrfWu8--QxR0iqCetZk49QHZ6at_zutbLpWjyNk_FMRJm5isfS737WHDr5MwAF0AbXhUady9UHyl89667z24HIvzHc1nrebXZSCaCYkqbQXzbbFecz1mSIDZPtkL4lMRDpwt-C/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrt2.tr" tvg-name="4K TR: TRT 2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/3884319033" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT 2 HD (1)
-http://109.205.187.150:8008/sunshine/fQfW0d5ShEFbt1EmbFeOkb-UPr-Riqmu2Gz51GwUcPJdtht3AQ7hhys95BFmIirbILt_Payp6C309ojMUxnqLla1l1gwluvA7hnYEVaUbzcNfOiufottVkpHHsuF7ktKP66TKgjq2LSHJS5msiISIEYlttBP3EZliZtXdqH6gidWHSqWWoW-Hv4UI5vNmaLigc2Ej_I3GhVQAWexZVKnDIsCcsX5-5gnWcVHeNAW-PgQgu_d-E-XJFvZqft4F197OqEygePPNYBLBpK_tlRNzDWoMWWO1tkv8zqnxJRE-RhNzD_k2Bp2jfCU1bkIGeTJ/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/N50X0CcNR9MVYlI-9fSbBCNNp5xNguMK3NvQWdmudO2d0Y-FJiyXXsBxTFIizB8DeaYvDZGk7YgZ6GZPi1bGtC-ajh8Xsf_UhgGTzi4J99cd8F1VLybE7-Y9m7kzCdFrV7aBDdBufa6IdMZc5k0a8fyoFh5dp29Q01HFt48KPfvSpHHDmdOPt2oYgRYy2ytYqU1fb4-Gd7w13fs4BAF2vlRn2JuspYgeg-jhe1O7eX2VtNerDDLd_GjHIlK3vPixfng6M1jP6QNzTYjyb5iKnejLTQaZHjphxl1fu4C9-hVAOAMz7Y1jXlDu4SiFHgA8/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrt3.tr" tvg-name="4K TR: TRT 3 (1)" tvg-logo="https://vavoo.to/live2/logo/4187403512" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT 3 (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3n5qypX3fN2szob-imwotY8jratwvWe5cKonXwSvkJvHMM4uxilwXpcwMKCoerbw4TQWqe8VQqfb1ylG6IWyBSra0LhtD7bcRsJtVnbyj-I22QNQif6hMLzP5SEyYnW7VPgd-VUXI1Idj2YJi0pxEje14U5UcJ0Dz66FOp0ktYa7JykcaMKZ9vi2vHBnSkfSrHCx65WNL5xU_8tldVzMOFj2kKi24VXXwFujhY1ENPlbvOimBY8ZNC-kmsSjoAqczLeGqyW8Wcvxmc8BUFOnvcvmh9dd5rJ_hTHfW2LyVN0mtNABDH1sGTN214b_9lmu/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/mPxFbsG3eqH5vLYn3BvdQb60VF8MqDqYuXBclaieOkEL2EG_i-tpokKWWTK7p0Hz2Oo7FoH4xf1ID8Bj2r7UN8XCpUkF6sjTYiO8lIjTq2lm9CX1EPWZf5HYpvMV_-VPUSu9ipQAZ8ufkkHUuGAblaSp-4-dvthl0BcEOaYQDZjmknfsUuvZ_287ekChYF4tgKbVjX3HbXbcW5bJ7LNlrzjw3QLek6FP2Uj5jbzB90qNy-EZCT6bprat7P7jIqC16sRm6N9Kkh6RvF2zc1MIWRVbFweogxOXsZSoBNPsuiAcaeBqIfsG5x4jZPwvK8zE/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtAvaz.tr" tvg-name="4K TR: TRT AVAZ (1)" tvg-logo="https://vavoo.to/live2/logo/2990410352" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT AVAZ (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LvQutF2X5CKlW5sgBZDLVVKbmKrgXZEPYX4M05KtisxOaJXDQVk-LdIJW_eSXE2Z2H0ep1bfxW-D5l4EJvKDHq6xjChDv8yF4DYusflGuAzdIjc7E8yNDFg2CQ00vuah160gCIok2S1J027Xbfnl7kBwLAhZcmfIVJgi81bL3rtypx_hjt8u88LE0mLq1ZUivLFoec6k3NkiRSbAkOU6WRTMfGKvWe0D-nNhzwjY-4Ep6y4KXh3PvwzyXRVJUexE1h6eVnYTGcJuuOJAxQSYNOt94owORSWL6vS7wwkuCqlDYQugB79k-HxL1IlKNFB5/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/b17uxFPsyj5XKvsF7u5sJbKkKhpXBoS2z3F8iFs_1JzqcLkbOOwDIILoGVk5nCPP37hYjfw7sT9RNRC-G16sVTwKOtKj6Rp68_wEZVNyJI_OolOrlqlefgfo8ETKem7OxiGCFM8rA9pMM11xV-PFZLqNNdza21um6Ja25TiaIKFCMKjGNr8rQ0TZqRl3ZHUvEokqCoh3d5Ha1XEOOvrO7SKBc8NXr6lQvUzxkgUkh9Mhm-xWQpOoN5QYO6NQ80Egf47Z-DKIRnctpwCnXWtbWm1rJbc-GG8WBSTN23b45aAYqSE2lrn9m0cAAMTl9Bhf/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtKurd.tr" tvg-name="4K TR: TRT KURD (1)" tvg-logo="https://vavoo.to/live2/logo/1216632307" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT KURD (1)
-http://109.205.187.150:8008/sunshine/VHN3Y_8k2Dn-BT5jdyYTBTbpCfCgGz2hH0Q5f7EOtdbmAMTYJ95Y3P-V2hJ-WjswDNX0bw7E-5UBwxLw9kxNusFeYYQhuSXkl3c5eOw1-1ScmGIBmUvOczgbIga5Y7O0pIQ6y9zxesfA6jsopGLPbQ3xUbua1nzgN5BdMwPgFOdNkL3-b01PdWUKs18O4kybukiHBN2fLe__HoCPPlEZov2JU1fL_MU7YgbE6cbR2wi4dtQ4P9LYjDVMsQwQySU7VzC3yvUzNH2U-iJ95HEplI4qYb232_XU63stCwatDwjQ5KklLDYVuh6KPKu3ol1M/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/-5hfQikH_NdpnGxvEeMlMqPKZfTDrBQr2ldg13tdOsPGjWiSUODRvbW7dt4jixtis6VrsGpk6DOHAdwuXnyYjGKwfxCLklCNn0MtBmNGHFSvR_DdKe8L36ZfCeKmaalKFAzpGN4SoyMByEIka6G381Cre7brmaGwM6SCnIazRa100qZe8DEgyKM5uIioz2QRUc6l0zUnjOGMguyFo5XUSQ5bL0SbuAWH6FXl4PQC2Z59LAEwxpa-6UGh5PH2R_u0hzTdT2JvvCtwdJePz0SJr3B81ssK1W9gqlfUGKCl991y9IsPP4cZm8iSR0tswm8N/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtMZK.tr" tvg-name="4K TR: TRT M Z K (1)" tvg-logo="https://vavoo.to/live2/logo/970382162" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT M Z K (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qyX0zIdomH_H5br5R__3tmmr02vNK1ka5_crnkXBr0Wb_BcUe7KO8xSSUImdmST5vHj8_XjFTA8KT6-eNz2KCC91aJ9COPtpo_r9Vo0ZkkWaUQTqXHfN8O1B2dKz5pomACa7scjx1ldxijhZ_9hCpzAKW--l2qW7FrZ4YjzNdTuQ7nXMkjRFZinJsZzz5C4zW2R5LVv5LFDqAC-OSTPzs6YuPOYLX-_HJQVL-DX17ha1KePfXboxPtgLxhsHO5PDYFGdAfy8wp5oT0yEtBBtiQySu_4fXQdiLs9kaWmaytXzLiuD0EXzU6WCMh6JXYWg/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Jh0o-zUo6ykJWJGxl64Qrurz-TZsq0S7ucIZs3YRzOIYzrvTQ9vqFtkDK5n2RBGOcovKZgxWGc7miBqq26wbP_FJyRyo6-hIzxil2xS1IApIQTbXJshU6FWdoEmKeg6wDAQwXDmpqRgqAdDAANqaH6wHro5XRu1Wywj6S_lfPS-uIMlPa9t18uOovemzElCKXHHkKhcorcD3wxMvHyHZ_Gt_-vJw0K9QbE-xeLOKoDc7idepudPh8-F-lU2mZiRIhhokh6dAixFugZxV1eJsygetlmY443AaX-YOgABs-UvIlEQircwKibq8I5QbY_tQ/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtOcuk.tr" tvg-name="4K TR: TRT OCUK HD (1)" tvg-logo="https://vavoo.to/live2/logo/3029180506" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT OCUK HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/04qozKqxWEoHIqGN0Z_efEYzyDy5fB6tHE29T7G3o6fzDlnjWskgtM7ZpYMLHotbffetAjYDHvWsjlsbKNXyJOAvg3AShlwdDSzJvCP1F_4LuY6vqf0zbWmvKQDXuQwBeCJf-37sNrvVDp_Suawtc3pQtb-OXzRIOKNNHZtCF_FoxgewOfYkc3nnvsm-LT_MbnEG7VwTha86lsHZgPTNMy_jakZhhL9cnBDYGN6yBXmoCmTDjrV0LbyK1PDjIHW5QAM3k0Kq-gvRv-XPjGdGbX5IYtGLIKe7fN_wSTFWLpJ8tW5Nc2JEebJqEMZ0j6sh/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4SRZURAvE_cwoJmxN0oVQ9-0lliHEiv3hotDGen3wUaagb69RD1BIMP9DHN_-JV14V1sS44-RYuEgf2MgnPO4VhU-Mx_pnftncluq2HGw8eJBZMkjhqTNmfzHFRZNS_JFJFN0BfhRos-ZxIstbhYgKyhSYH84YZs_FMwCr6b781biuyqoGwKfT4Nuke_Rwqjv9p28adueJFoK6Gx9oTuIbSJ7xkuDI828JrWp0OpP240EB2MCQQz5PrAUnx9zie1IE93RO17UKVYymzgGr4SWch7jd80a0BxSaQfbgzBS_na_PhU31AMiQjX8bUK4a91/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTrtTRk.tr" tvg-name="4K TR: TRT T RK (1)" tvg-logo="https://vavoo.to/live2/logo/3508477481" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TRT T RK (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GugMKRaj21cC_yeYIPrzxqSL1Mq9XretY2nFSwyrmAj3OhfjPGibx5fGbt5ZHNIpOHJ1pLKW7DY6wNmhmTFaElJGhp6oHAwzYB43gViIxVemDTMtpKfP4D7nOAefX5SKIvncq9GN6h_BblLLoVuN1QUgGdQPC-Si2QPhbZILFPN0ap6eSJ84Uk5PQSNJOFAzJs8O71NTL0QDMnyXVPpERRLdGWwP01qEYbox022jUNkMZ0lID8eSkVYTrtPy4W0-lUt_ewmA6LXniBvrJWGsH0LRcVjv3QIkOpeaxxgTmFxxopwQCIr87Ulhfb-DLV6f/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/S_6i2QUtNJrCkS6a87g3AuiIrPmKEh6wZa-zjBe8JemNNseYuXcBdt1pk0oTIu1MEy0XIoVEq4obumNQPXQChFUlpL8kKhijuaKHm8Gg0Nu7Bd7BpuI0PIPdvMJ2P8xyf1p8S8RurOPZWyjNZE3Ydewu05ov2b_Uac5EeLBnlAFPcGobfJgNGz9Mo2XxOTlS_xj1XkAkHVuZtPOBZ7nsFMxJAIYE1AgV2tRWgRu4iFzwq_4khPwqETWs6pGYQiFczcWZs4wBuKOwxcXnOG-inyKmVR84ieEWQ0LqMZJ9Oj9q60TVlm_NARiCv5QLr6SV/hls/index.m3u8
 #EXTINF:-1 tvg-id="tv8.tr" tvg-name="4K TR: TV8 HD (1)" tvg-logo="https://vavoo.to/live2/logo/2693299013" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TV8 HD (1)
-http://109.205.187.150:8008/sunshine/9TdsWkb9XqPgPGouL3wxxG73iCkRdqm3Q2bvZye_ZE-lwImqahVSvNLQwAjeVJ_EAyAYaQ-Q7hEhxkAE4snT-vMGzFx4UOva70mlVKoVW8KF6I7bt9TTI2z2ZMi_UX2PnjzLpvwx2UglbWHUJUJCGEp0UmWcUzjVo727Hh4BYpyyQeYCiNHcFx3J2CLmHbno0e0nom6GA6u7lgJCMADkIhDllafSK4il9KQ_eB3oespEFfZnbYDKwhf0hFef1fxRwkA0h7yIh96sjnx9nmfBakH0R0MhAAjP9ZfldHOCrjHP3TmiaDCcPPTW0zB8TmTK/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/aRNHoy-ndGr2UY0FTq4MiGaKlJuWUofMHS8GdwVv6RvA7QtzaNSoozc944mvHgmxKLLOu8r9m6UlM0zGR7Kzqen9lJjyvja16Omo1ZCDoSGuWPYYbtWECoBp1o6DYQtQgKBWG6bgGNk85iO2HysSxU_148j_uUfuNDyNznB9UamlL7iK8oHmpo3Y2G6KdJ421EnAy7hhU7AeP4RCKJNqFPurVZO7KeuwIZ1tLTra4ZAlg2udP3Yh7XqA4fBwAd6jK8xNWipewN4A6z5IZQsNDG1XxAOs95mktM4Ystcq5NVjRSr4ydbz9Qwt-GLUVBXy/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrTv85.tr" tvg-name="4K TR: TV8,5 HD (1)" tvg-logo="https://vavoo.to/live2/logo/1886743624" group-title="📡 Ulusal | Vavoo | Turkey",4K TR: TV8,5 HD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hUAkkbLoYt6pKcd2r2Op5bkPZqgt6AQUYyiRLD_VREnKsPVMwcXK_3wUNdfNy-LsG86FjSt73WSbgpaLyF4tep56hEuy5W-NugmwdOreDrs3MRce6FECg7oH6kvEUEPcfjSOJL5NUMY7gmu5XXSlJNBuIzeRSV6IfTxIoZH-9GaJBZikr1ouHSVXLYDmvSD_1e2mDHgPEnPyGrzjfdrbfd27fWw30tr3lCaRuOVEYQ90fjeIMzu3h93giWnqbotSK6w1OnNPOXdBXetC1PIsJMWfSqa-Myvgm6P3pP0nLVavySBGACqIQ0ccWuL77gbH/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/sO6vkDU7q0Y51HQ1SUMPyEVR_7MBnv8tJ_ifJ9ioSu1dXAcZgzb11BBPf4oGyVDqKPqqxLIft7hRN3-SpZhBKPg85IoXfvMQGTybWdZfvYEjV1qmluG-SrpGiujHAVCevGQmdMywP-OxcGIg0XFMDjLUVwWvYmoQMloLZp22ckbmVoxYqEXAZmB1GTBcGX0zw0FeS4KBuqZ59KrPFWAHLbFx0qNfNEZOJxGdGfb8qWHcyylMfkoRfaBQqYBvYXEQCXp3pG4FMstJzhOmBbPF2S2v27UvhtJfDwn_zlDObb-W41xGRYaJBWii6I2ehixj/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2.tr" tvg-name="A2 (7)" tvg-logo="https://vavoo.to/live2/logo/1735806851" group-title="📡 Ulusal | Vavoo | Turkey",A2 (7)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LMQUW5dXDi3jK0ka_2bWnfSmGBYg1TamXgfP7TmsOqRyQO8-QeFJbAMp6KAWy7W5t_WIB1grSY-MxD8Y6ghJBmeAq-uP4YdVb44lqDMILLsmhu9iU8pDMYFss-vItVzMPcxOZe38g1E4tLPY1ZXnMoTrvVUWn-HAmwlw0u1obWB5016D5FPEK4aujsrPpJDwPPlyVqIr0Kq0D0s_FQpdzAeFA6JHJN7ElARAZW02BhhFsBSSPkvYrHoZ7EFLDXsDNIwSFR4pmwcEy_ESK3ssTz83bTu03nbWJgmGNw1Jd_nEuLqfyrE-oajL9YUlR5Dx/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0KQxmlAuz5fomvZ10c56M4dw2aOdvYByRM4r2BVLkXQ3_ItVauRiYUbuekN3UzxpuzBe_XpWmWVU2worm524E1ruLmzuXSK-ZGqlXPbnl_gnfKgJMrwnaFGPlyAkWBr7lknup0w4d5ee6L7UJj0O2oCP09R8SO4lnaGSrlTiQt295B70oa-TtYJqB8q-kPhdrG4RBjq7UpP9VGY4w-O89tEXtRuxpSWaMC5H4paTyWOod-zmTzZPxGJI61sRldoBwn4G7SCSkEa3Qipax60sPNRNFwJ2cpxV-QH0C6Hme9lmzODcV3nGHZuS2f6SgAtn/hls/index.m3u8
 #EXTINF:-1 tvg-id="a2tv.tr" tvg-name="A2 HD (1)" tvg-logo="https://vavoo.to/live2/logo/867875861" group-title="📡 Ulusal | Vavoo | Turkey",A2 HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OsvtucvhZ185p1mIZ8nzqX4oowwuznDn9gWGrksAFdKpClexOiHV9OBvPFHPpz4IjKLtPQmg1iaWQguJgS5iqE7fb0xTCcZvVxlmiV_LwGq59aE1Lft6ThKH2LoMvULOCYzoQaW_F1vK0v3A1ph9pIHTQaArcmxpJLBjKySnpg8xvxpPDH96yiIH-fuBZdkriyc_F7fwWi4zVXcye-rpVyiN3-qQfOOJAwU4AoR1be_nYc0RiJ8cL7nleRd7JfYmeMM7gNKZH9lqfMP5Mu0VjWODfKG6ri-0Q-Fh0XdjIg03IDpNH_94nB8AzOn5rA6l/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/r9xWDFVnLiqyCoWJ2BMIxIqSdj4-YUpJr26Y0sootIw8mwNiclesSUGM0YoerK2-8oP1qQv5iRhBT9JL_IcfNFFDKZ_40Ok2y2N5LMbMFcGgPhtTf6ZYXFInBIi9wWsfjtEEFTkT_eSzN56YK9gKELNPLWDSP2jy3u_3MX4upFt7ZOwOUJ0812631owUlNia3wKygO7fhhtjzCFEqxeYnJx7tBlXXqd_bq_aKKNeF1H9SwDCZZ6tG_B5cxavVyixC1SYVYkBnVJOpEppER-oCd_AFDrdJ-HpZT_yVxJA6PEf3N3YVXLkBcYvojF_w390/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2Hevc.tr" tvg-name="A2 HEVC (1)" tvg-logo="https://vavoo.to/live2/logo/1289576145" group-title="📡 Ulusal | Vavoo | Turkey",A2 HEVC (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/8ZQirFQQ6GNJy1C08Nvowl69oCVd0qGutiFRM4j1TfX3w-FNltXYprhwNtpSzX8QspKuOs-6UehqkF0d8Crx2HqmzXFta_Rv3PbYtriSTtyQPTiZ9N2UwTFYvCO9GWRweIcdGdrS0OS8IBN2bo-fBW6Yd_AYgPybpJRi8_hw7CzymzdNT4tt3AN9ic-BamBsp2abZ1ZsmBP3jNX_Owa5hSDDlBQMRm9GpJHySbOsQOFHUJyWPHLZPji5sX1OzEO6Ml7AOxqVa83qharegP5tozjfGOwCW8bcyzCDuzpIqPiEbrtyt_q_aEnhhJpLpzVA/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/DYtIX31kZnNKw71jR_-DMnGxB8jwQh0tsXKJFskHW0Pp9lOf5_FzlpNHR3aUAIWLzhyGmWQAl6vAU6AsAzt-ducY04RA56_wWtQsMoPdWRVgXRhFMII9vvtdmEFw4lr8DFNpC1ziIOtkSGTU_H-0vPyT4uFEAZZ9JjzBuMmKeUGc85efgYrzi3mSzoV3LJ2KA96yM-5cDxXcGFSfLbPqlMXsMHvlpNFN1AIdEZdvQmBJgz1-z7Jg6Pb7lpiSlpjw5LOJo9gZJuBSlMtMhZFTpDw-7yMCIImmjrEKzsi3GuUkHaMREXHt2HGNRFDeAjFb/hls/index.m3u8
 #EXTINF:-1 tvg-id="a2tv.tr" tvg-name="A2 RAW (1)" tvg-logo="https://vavoo.to/live2/logo/1905749779" group-title="📡 Ulusal | Vavoo | Turkey",A2 RAW (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/a9m3tmsf-9kNwBZ7uLgTN7uvoRX7ZEWE5UBGPQ1M20LOvQeUhyIj4KOdOpRRWcmbnlUdOqmpTjwhGfjxD7hL_ae8uo3q4qM5eIBNBpnF1Q30NfJZmUMbkLiQsuzya7HQn0qij3S_-EB7j4IeIiphd6BNYXvEhg49smGFjtRt5kuKUndEcAt5s4jMPYv_fMnFJHJeX1KYPO8b_5Va7GVHBsxNrvR_eQd8dMg-N_Dgk71Aekga7X0Ao3Nxgjk-qVqk_ywIjtGSm422maDz-6e6ra74TAZkgqMFwrSmGc0UOkehBUU0Ls-Wmod8dOPbu_8w/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/CDet20LcuobHaRWWemdM7P-46nh-9eLdKvrz0Sudn3buIbIRwIqQG84hxz47heG8dPVM13AHbboaDQrSVncyjw0BRR8rudvKrMyGR6zU57FjAmsAwgOAhLebtJryL_A8GTpR_XXnkNGFVdlk_Dn0wHN2E6civejKFW0ys1vJXJ9cu431lzz-TLUF7rSNFBELTvRIu15Miwn-2pFGUtSR0UIOn1LaJeJkm6FEvZDkRmCYkd7hMWO8VuEnBnh8w9Y2H37mH7ZuLSDvMl3krlAtXuxYKRkH5hAgA8RTq42Wm8kSZLFWW97yMWditnjfvx3F/hls/index.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2 TV SD (1)" tvg-logo="https://vavoo.to/live2/logo/1835847966" group-title="📡 Ulusal | Vavoo | Turkey",A2 TV SD (1)
-http://109.205.187.150:8008/sunshine/-qbFSAZSznq_kmBLr2_f1QJkTcm-e0igPcHBF9voYrxZ1apWvtMdyR1cCBOxVAM1wU-BSNkC6fG9CIGmR4vzuOJvaQ3YB7wokRFyJpIpPllV47iB_3ttk4adBHFyLLhR5iNSjq65OyLR4OCUm04xCfDKEeMsZbUy_bmWzue1WjLPUr5Mt4Mh2mVJMpcwCo1BnbRYnjxtNZevRwQklowE1xnfPg2rxZECHlLt7MPif_RbRHM17ZgIWU-YbzmqS-_4JVwwuK4MAdy8A3Ps05DY2o6CdFdMlDoA34O-G2k7guiW4Cse5Q7fm8CJiYawKqrt/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/YBmEzfjiERql8DvEDMOBSMk3BdwR3J-toMPrgwzIrksXe2p_vIlm8P7KCjICvj4a4eAFV7xVYUCkQmYzYsl423eIIgcGDPFLDrI4CORP1LlQWZl96_iubmiHnK5lgzmPJ9zzKDHOqKeh20dz1zBy09QUHq4ySICMBJE4-VkXftd0QpO5HTsEan5M8SSwG82c42AO52AuJ2ivoQdtOnv6ccymVdz10jCtE79d5gyxk8lAMvhnr2w5ZcgvCwVJGKp2YXudcY7CbCDWxVB7w8xeH1Rc7wRhzi58RSy-P19PlX1SPQmkPnZQWnDQyMc9AD5_/hls/index.m3u8
 #EXTINF:-1 tvg-id="AKSARAY KANAL 68" tvg-name="AKSARAY KANAL 68" tvg-logo="" group-title="📡 Yerel",AKSARAY KANAL 68
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F955806672000000000000
 #EXTINF:-1 tvg-id="ANTALYA KANAL V" tvg-name="ANTALYA KANAL V" tvg-logo="" group-title="📡 Yerel",ANTALYA KANAL V
@@ -6004,14 +5840,14 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2378683302000000000000
 #EXTINF:-1 tvg-id="YENI KOCAELI TV" tvg-name="YENI KOCAELI TV" tvg-logo="" group-title="📡 Yerel",YENI KOCAELI TV
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F758663570000000000000
-#EXTINF:-1 tvg-id="AdanaTv.tr" tvg-name="ADANA TV (1)" tvg-logo="" group-title="📡 Yerel",ADANA TV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VKOkLC3hO4m2efTiMsYrfjGxDKK91BnXhHQirWkDqR3I7gGhTd9iJcDsSiBZugR4XCK2GHz4Ll9gZUfi-kpTmSG4YKelH1zvZxG3ABv9ILMJHcHoBjWyn2oGmkLwoiVxdVkarJ4vZrGQNFtoH7e2o7H406uPmRMzra0NRS0YXiWx-Bm-E02mZBwYOzjxiIEetk9JPf-zjeyfGcoQzAs644G6OcwtufzC5vTGVAqV1or6sFvC0V4K2dSzfLwTggg6VEUXJvKlRNFBP-r0tKF4uHp-K8dn70V01FZKvPa5Tq7DOQj5fUDcYRINjI_UJuTX/hls/index.m3u8
 #EXTINF:-1 tvg-id="AksarayKanal68.tr" tvg-name="AKSARAY KANAL 68 (1)" tvg-logo="" group-title="📡 Yerel",AKSARAY KANAL 68 (1)
-http://109.205.187.150:8008/sunshine/SWu8cRvoNi26pxAjknGNWyO69o-a2OcI0Qtv8CghapQ01_NEvFtOLpXqRJWzpmlnoZOfvCI-hoAxONB-8bjtM3mwTqMnyae5d3vxAw5BqmQ09APjut3lclAOxm7gfyyDIEsBKV9i5SGciAN87jaYJGTmHnOs0vbdoQW6lh9Y6JLvVuYe80v1dOr3UmyNnEkX4BG1YbBdGnzXn2ayElRos7qY7hg9jcwkl6U658k046Ve47qW2Gp_fVpL1S6BrQm_yg1EBUCLviDWIoN_OwVOPPvSCI9Bh8VkkDH3Q4nDvZXbTfgw6L1t89aP8VxF6Neg/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/amVumpEAhc4j-D88SctOHZavCjzvwBUuXMxV8kjZorozeYaxtJuTHJr5c0_fiP4dmJQa_EvheU1pFSFxJeEct4SVdVpOil6nRUVMn_k4FuA3QgkDK3vVl2oY3cqIlY9uEKdJBY_QuBIYwuSARBaOtYVUXtHnZKUe0S7qaUFa339CmXihyS5kiQ-ReiMrwgO0ricEiESxUB4Rng4N8KZ-nyyFy75p5EMMUYrV45YC6eMQqJiavLArdSj5CpBAMfbSEZ1fzHgzptg6SVUX0nor1si44VgDZ7smMvK4txVd3kD4GpzpQJXT0JezgCS7SDtz/hls/index.m3u8
 #EXTINF:-1 tvg-id="AntalyaKanalV.tr" tvg-name="ANTALYA KANAL V (1)" tvg-logo="" group-title="📡 Yerel",ANTALYA KANAL V (1)
-http://109.205.187.150:8008/sunshine/Kmk6JAyciDXzldc0K9-HWvlitUGHhOZh64PCPzPJby_DIl_rEmtEyUkHMMg6wm-Y7LQyEehx9obIKrMex70aiG4Fs7ecsZuo5Kdahdp-1LD7ExdkwlpxrkxjGY-K0ze0vX9DWxom2eQQgSCiB2Zbw38IdVVM6W2--WJKt683kyUjZbPQd5WTTcQy-b7AqFtjLnvPujYMhdsxz5UcOKxuINeyRW_dLioyB_s3uVXJoZ37wfUCcwHQ-VN4Mo6acCQglDySN6ouxoyOdxweQFRuGdLILqlq72ubLrsGq-sVwSvRjYBWwG8kwLJWNYFLXYjc/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/LR6GtpIQkbiXhVtLy9M26rWLZWdYUWAyM35sKYvMAyP2CvAi8b5d4pOwnFfxkXWS0mqFB-lQtTFBygVJ7L8Gfx3Yv-iOCgU4bmAWmLNZzqLnuEgxcX1Zh_UExBM12coqtpz1Hz_xQnpWSIMXeUS7Khxw6cwfpq1gRFvEir_zUuIbtpgh6BVGQmKpQhzGnV1Z7OXbE125zVbzmh8ECDMMosi-MZJf0rtl6v2U8SzWwjyFhfpsUZzgTGM0xWlFYWx7MBQ40VhXeRR9THea6gQ8xEcMtZk2dxc-J7iieqhH80CpDZGzuH02trkKaAGQQrHZ/hls/index.m3u8
+#EXTINF:-1 tvg-id="AsTvBursa.tr" tvg-name="AS TV BURSA (6)" tvg-logo="" group-title="📡 Yerel",AS TV BURSA (6)
+http://185.244.37.56:8008/sunshine/mXCQyIH-knuueHToGlUNYAOEup1jPIl7LmwhZz1Dx9EEVNOMPG9MH-_B-a6mYnklOlqsl-1oK59xoy_tryj1T3d84D6kNSnKcdGAE5KzFjqTo7Dj-kSGsYsqaVuvaPewztcM0_DZJ4pBAkEcB45fbhOIOptap1XrC6PSiU0Ym9NJ9KGg-R0LNa99r16EI1r_AgLQCYL3mKmC_pRe3MReE2_YTvtu5pwEm_OCCuKIMrgSBF9K9NMJcOL99zTCVMQSxau3NewSNZfcGpDBswZjKjijhLCjX1yvYysKprBWRUEkzPZnyoyh3iAWtGUXTeMy/hls/index.m3u8
 #EXTINF:-1 tvg-id="AsTvBursa.tr" tvg-name="AS TV BURSA (7)" tvg-logo="" group-title="📡 Yerel",AS TV BURSA (7)
-http://109.205.187.150:8008/sunshine/p3zgGPyx_8NzmvI7DqhH-2eeUesoOHtDZbttGcIn2Gunn4ztwcisP3o2kNLGIaFUYa0ddLMVCNnOI08NvLFU57t5WA6j2VgkXVxJFvyGhN6nonXwZjOyVCi2qpNOL_lJXs3pLYXlzVbRlS1Dxe09FQ5rBJRdwzlgAD7uuGZJPYvE9VP62LTOLX08CX2UWSv5tR9Ix0Cdz68pm8dK0mLOq8AsxGacdgP9NRfpTtxKKT3iAfMlS_UQlE-SXxvvrqQ59no9YUXEF-L4yJAtq0qO-nMAUaMj-ukBs34VTlTkgDVne4q7jjPwk1nW4dTfYLRc/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/pDF8yXnZVahzwXcAbljGkkQrtR2DsbU5Sn7FeKQIdXwhobfzKYokPmgT0OwolysYTupi7d3JC5S70Sa6DbdrsQRu2quV2fclg3icDtl2azW2myGO7KNWMpORjaSAQr7y2CCEaPdceL4uZogKLCeqvjozXTV92F4JcVy2DhHZjuqoEY_7LxXMxW57PKhI89PIZi44SybN3g-EV9GLfdIUfR5DUA2xLAH52xsOB9pKOI-Xh5myrm5ZA-nNxZe7ZzihoUCb_TkEeBDTCVyEHRqc4b_QK7cYSU4Nm9AOYTVeZ8QO-WVuiCEaP_gKKNVywEQj/hls/index.m3u8
 #EXTINF:-1 tvg-id="ETV Kayseri" tvg-name="ETV Kayseri" tvg-logo="" group-title="📡 Yerel",ETV Kayseri
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Kanal 12" tvg-name="Kanal 12" tvg-logo="" group-title="📡 Yerel",Kanal 12
@@ -6044,18 +5880,28 @@ https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Trabzon Buyuksehir Belediyesi TV" tvg-name="Trabzon Buyuksehir Belediyesi TV" tvg-logo="" group-title="📡 Yerel",Trabzon Buyuksehir Belediyesi TV
 https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8#all
+#EXTINF:-1 tvg-id="A Para" tvg-name="A Para" tvg-logo="" group-title="📡 Yerel",A Para
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="A VİVA TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAVT%3C/text%3E%3C/svg%3E' group-title='Yerel',A VİVA TV" tvg-logo="" group-title="📡 Yerel",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAVT%3C/text%3E%3C/svg%3E' group-title='Yerel',A VİVA TV
 https://tvsms.club/tv.php?kanal=vivatv&file=.m3u8
 #EXTINF:-1 tvg-id="Agro TV" tvg-name="Agro TV" tvg-logo="" group-title="📡 Yerel",Agro TV
 https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+#EXTINF:-1 tvg-id="AKSU TV" tvg-name="AKSU TV" tvg-logo="" group-title="📡 Yerel",AKSU TV
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" tvg-logo="" group-title="📡 Yerel",Altas TV
 https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="ARAS TV" tvg-name="ARAS TV" tvg-logo="" group-title="📡 Yerel",ARAS TV
-https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" tvg-logo="" group-title="📡 Yerel",Anadolu Net TV
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" tvg-logo="" group-title="📡 Yerel",Aras TV
+http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ARMA TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E' group-title='Yerel',ARMA TV" tvg-logo="" group-title="📡 Yerel",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E' group-title='Yerel',ARMA TV
 https://tvsms.club/tvz.php?kanal=arma&file=.m3u8
+#EXTINF:-1 tvg-id="AS TV" tvg-name="AS TV" tvg-logo="" group-title="📡 Yerel",AS TV
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="BELEMTÜRK" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EBEL%3C/text%3E%3C/svg%3E' group-title='Yerel',BELEMTÜRK" tvg-logo="" group-title="📡 Yerel",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EBEL%3C/text%3E%3C/svg%3E' group-title='Yerel',BELEMTÜRK
 https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8
+#EXTINF:-1 tvg-id="Bi Kanal" tvg-name="Bi Kanal" tvg-logo="" group-title="📡 Yerel",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-id="Bodrum Kent TV" tvg-name="Bodrum Kent TV" tvg-logo="" group-title="📡 Yerel",Bodrum Kent TV
 https://edge1.socialsmart.tv/bodrumkenttv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="BRTV" tvg-name="BRTV" tvg-logo="" group-title="📡 Yerel",BRTV
@@ -6064,10 +5910,14 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Çay TV" tvg-name="Çay TV" tvg-logo="" group-title="📡 Yerel",Çay TV
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" tvg-logo="" group-title="📡 Yerel",Deniz Postasi TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 tvg-id="DİM TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EDT%3C/text%3E%3C/svg%3E' group-title='Yerel',DİM TV" tvg-logo="" group-title="📡 Yerel",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EDT%3C/text%3E%3C/svg%3E' group-title='Yerel',DİM TV
 https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/chunks.m3u8
 #EXTINF:-1 tvg-id="Diyar TV" tvg-name="Diyar TV" tvg-logo="" group-title="📡 Yerel",Diyar TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
+#EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" tvg-logo="" group-title="📡 Yerel",Edessa TV
+https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Erciyes TV" tvg-name="Erciyes TV" tvg-logo="" group-title="📡 Yerel",Erciyes TV
 https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
 #EXTINF:-1 tvg-id="ERTV" tvg-name="ERTV" tvg-logo="" group-title="📡 Yerel",ERTV
@@ -6166,6 +6016,8 @@ https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="OBB TV" tvg-name="OBB TV" tvg-logo="" group-title="📡 Yerel",OBB TV
 https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
+#EXTINF:-1 tvg-id="OLAY TURK" tvg-name="OLAY TURK" tvg-logo="" group-title="📡 Yerel",OLAY TURK
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="On4 TV" tvg-name="On4 TV" tvg-logo="" group-title="📡 Yerel",On4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Ordu Bel TV" tvg-name="%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EOBT%3C/text%3E%3C/svg%3E' group-title='Yerel',Ordu Bel TV" tvg-logo="" group-title="📡 Yerel",%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EOBT%3C/text%3E%3C/svg%3E' group-title='Yerel',Ordu Bel TV
@@ -6276,44 +6128,22 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3979837190000000000000
 #EXTINF:-1 tvg-id="TRT DIYANET COCUK" tvg-name="TRT DIYANET COCUK" tvg-logo="" group-title="📡 Çocuk",TRT DIYANET COCUK
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1101849390000000000000
-#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Çocuk",Cartoon Network
-http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="minikaGO" tvg-name="minikaGO" tvg-logo="" group-title="📡 Çocuk",minikaGO
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="minika Çocuk" tvg-name="minika Çocuk" tvg-logo="" group-title="📡 Çocuk",minika Çocuk
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="BabyTV Turkiye" tvg-name="BabyTV Turkiye" tvg-logo="" group-title="📡 Çocuk",BabyTV Turkiye
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HHXLP57nD2AdEy2zOkXAffINE-EICB5Uep_4aMuh3ok83pyl9wjWFqtIAf5UdWr-XTQ0R8RLuqmdQmdSnmVZ-J-0__TgTpOxky9t48jIWXatbTwjfsZSFYWZhjbVklDkOlpictf5cNuYlJHwYvqmN1Gf9Mu66D-CmuF1CI5dhoqPdBgBtukunnO0rSMK-9pG4QerYTpoWf-SacHG1uGgcogwVGsn6p9IiQv2cF6kMFfJmgZYKmq-XFD8Y1re1vZC/hls/index.m3u8
-#EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Diyanet Çocuk
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Çocuk",Zarok TV
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Çocuk",Disney Jr.
-http://109.205.187.150:8008/sunshine/ki0SN0QTpHZd8v6VdAd4XZO1SrsLgMeSr9RKtSRCxdS4H__pC9FT1ULwFx5ZVCOl6ICGvmUz9bFlk8JurRN3dKHxfKBXIxcf4NZdie6KTjgIQ8-Cr2-CyC1UOTZx7ifShgQlSdW2qNrwfj3RffcpRqD74Cac0G930ORHPD-Btkw42Ti0b8itUdyuSrCHnQiqpLMLGSkww_xddz_hxCGrFsaCFLTILL_S0CDtuEe-RI8ZG6O25YlNxapsj27itdje/hls/index.m3u8
-#EXTINF:-1 tvg-id="Cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="📡 Çocuk",Cartoonito
-http://109.205.187.150:8008/sunshine/TAHGKGOys8brHQYl36XO-RJgDX1Kv9ojsXPGfapcyPIh0ywE4FnUENBy5uoiZowczqhySo3LBiSLwvJsbRa3WYofiCS3rNpT-v6az3ALCzMqW5APJdxpNwnbrJFSoFw5YDt2LYSTpWbSxiHVQuvtuZExdr5RGFwfYmdV7VziUaGvJo1W1NGRS_kssfpa2GoyXlmZeuraSeIVPdbBqUoO9DFsdxfiNHDEA8t2cCPDl-7q9Lc2OYiU_rCDqA9ywGYQ/hls/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="📡 Çocuk",Nickelodeon
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9NnQAhjsiONHPLLMShKMeMv5znd-x-S-SJvABtaJXF4GI9cMVatsBIMnuRVEC5VQqZh2AnCKZ_P3fJa2DN5FgnW32cVlt6rnQEUJ_tEzpHRhNrABkc7zScFs-WxohiG_kPAVD3FDb_YOe_UyvL-UT034zApf-r507iPBParl_oQEBKaRW1uCxEo3nPZdGN8WqwMOqelANPfiXKqzgteF1S7sTWMZHBO-ydTuLpXTHXqrnPmXRyCx1Qr44lV3-G9U/hls/index.m3u8
-#EXTINF:-1 tvg-id="Da Vinci" tvg-name="Da Vinci" tvg-logo="" group-title="📡 Çocuk",Da Vinci
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Lrx-a959Spv3U2tIpz_9E41VsnGkZ3OhlnspVEKPPGh6y87OHz8UuODuJ5FdBevrdsKAqk6Ez-0J-x4cLTNUYBjdkB1mw2Ex3HDI-J7obvY5RWfzDIlZPbGzCAlR78SevJDvooUtjcKdUt2OEooD7zNUk6N3_7O8vDZYKZPeLIea7olIdQxfCWR9JXano2nJOXqLLlyi9FHGis98xdQT8BU5CZGzFaO1NKwhS7rFp-lxD6OCNoGkimIjEbwg0ayU/hls/index.m3u8
-#EXTINF:-1 tvg-id="Çocuk Smart" tvg-name="Çocuk Smart" tvg-logo="" group-title="📡 Çocuk",Çocuk Smart
-http://109.205.187.150:8008/sunshine/VCdZO6tOcp9nIAk347yAiErowtWzCkiolifGWeCQp6TMXqDcx4jfnLt8-XNoFJezhBbbbNM--XcZpqJCaUUtbiww-ZmjgZYQgD-ZefYefALTuAfuu8Rt-cGxX42cgxinOq-eBRhTgF0IT00idVyUMZCOUQ7g9-aWhM9RkP4Dq2u2X1mLzyvi1sz2XA7z2uYu4lzdu6iHn0dXS_NvA-CS-WKYO1S6grzqRwnVPaSEhwYx2pBiGdLKATnztbRNLKkU/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBabytv.tr" tvg-name="4K TR: BABYTV (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: BABYTV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/B0sul4rRM_7Zw-22ddLOSywaTD-r_8qj0LNBTvOBoPg68YaDus4Ghvoj-1-GEKu3Ie6FXosB-DTmD3AQL5qRZtJIyuA1i_9MbkIqo-H4v5b43XwgrbDaXJ_7jg3FNqF3vDu74m_sWIRswzISflN2Jo6wJrBxz3HCWSvJgOFkAzMs4lBtoOd92wl52XBjtg38wqE9p9yHar1ecAWA4xcg3I4D9mE5V16glRQct3i0_z-hFiImMoHSqOdg58Z9ezUL4zFaUcfZ5t5SKem3ab0R77RtSb74aDPzIehU9cxwm8V-iJ1qkVSTiVH_Rh9IpTcu/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/onD63UXxBgJ03qyKdSHAWpD0A5cAB1SZtiDhyIXuub7231RRS0x38zK97XfHQ74AUCqS4_MLTkcula3MvUlYHktKCXSBf5M1Fqqon-dbnQatSn3EMfFmfGvx3PNtdRuVRdQvBE15H9VT-ePwiWikCU3VP0IHrr-Z7L9F_y4vjg1v-o6-GYZ2aLqx_mO5ehFhuqPRwgFiZAZfg0rLIUoPjEre1BjQQmv8D5vzCSlALAxx1FzCh5sBGUst4sDyArkOsnxXvaWoUrJdqWBh0eVaVyCANWkOYDDKITJOmLysxgomBtMZ98gngt0cUUpj9h41/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBoomerang.tr" tvg-name="4K TR: BOOMERANG (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: BOOMERANG (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/d0xrwr8YpKT4_gCx4rxjvi3I_8sUh_GQ5VPkSWYKz1yZy0Mq93XaI_7d8VW9EzFHbPXtEWzo7Tng1e4mFI-MIebrQr6XR3xp3qFTC6k2fdC65pI0TlcSTzc2f55Qq5wBlZTUl5MOr81QNWBt1ayYUPj8nmy7vjJdkEDUU4caXNaiZajbWc2bWHlACqjsexfNfDV2ChDNZmELfRnUxnxEaQKeKIiuyBMji0YrFTjpqij_-x2qFNnH-3vkfowT2fiGXBminM1TjwJryQB6bBnV-txlWh0i6ffsoxHVHcd1VpiKJhATKSJL1Dx7V0HLD4bU/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JJ3yCyjAOykm1_nnfYqXxvvQrRAdvzj25vz5EGSNQKH0CZyzyPZszqZ0UV6akaHWwSxPltxzjlQhLZ8QyyvO8UhrQ5riSAgc0rxsaCZ9r8OvP01y_1l7x_4en33zdE0iXqyL9xxUiE_DvEmrm1rnUgE5kMS-NIMN9FoC54vIla0EPEF0dy1uaiiH3LIZlz23wxhiCs_SJMCvXNIUs0O39Mkot4p2l9PCQi-ksUJVaDhFqCuQUs-hWOOdzT1ZkcxYfQHdgMyvSwyFAMyh84i3l_9TTifSkklDJGt4S2uElbUhKOTxT0oh4uLjOcUMZ8WG/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrCartoonNetwork.tr" tvg-name="4K TR: CARTOON NETWORK (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: CARTOON NETWORK (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rQEKgsB4L1UKWqML78dcbqgKwVtYX33WPy9snDd-hr_fEvooz9NZ0siPtLe8aqq__g2Yy7wnJtlBErv7_WQdK-y2yquf_8IXejcfjRcJMHCR5aW8rJV63aTtGGq49sXLDpOktC7uUKHLHlKZGMscyfem_35xyOyCHLjnc3bN-Z6NFwjr_Uhnlrc-bFOg02JoqD-NeegsnOY_8XlS_-Tp-VR4nQ6MdbyqrhBEPbSMQ9rfoUnTaMU4ogzkcAJZWnk8jdxZxYAd87RMa5nl0tgAtDCtbR15oWyQn2YP5MmHcmjiWUCpRPLrCcpHpespp3XX/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nGXg92L8QXoM7aCJrcMXu2SjjleLYIhPkoxfm4-qowwceTaZgLHGEgW28s78RuX4An3SIBQ46CEumm9ArP9vyEP8019GWjTFQPTEKf9BCXVZfMFBc9oPlR5ikqULoxTAFdneP9a2BzwWdIETg163RlMmFX-U5H1EF9mBFQBNSDOfV7BpAqNjSEMEinJeoax7SNsY2fJaAE1UMcfuIZKMgaGJq_wWZfkNHdGYEOlfS2OCxlpkuiviNJ7pF_XLWEv1lFlvqJfJCZM3HrC09IbRfABbUymWqzYHwE7vsO1-TJSy0OQxLJobScI8kLsxLvRM/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDisneyJunior.tr" tvg-name="4K TR: DISNEY JUNIOR (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: DISNEY JUNIOR (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/go5TXfw1xjEQIWMEVVtDBzxROZ3akDEZyzwU915wU3UQY7WDao7XZOQlVLeAw1vGQ8VAPuKBENoVea875pWR9nTkwu5ZmwXi4-_ZMGRELnE4USa6GYkFE6Y8pHsxo_ZiHbkLQXWMFTihZUEiUIpNG4Ur2bp-Tjqge_1AetgyLoDWxnCN_7XCDCZNhHkgTVUMmSxIhZOdawRu9naEkTlF7h8Su-JHRj8NNGrKck9owmM86msICoVr30iCni7lN5UdgSCnfBxau2kzWMTsP5z_e2VSMmf8WxCmouFcMrg8syQHPEWroaW8xfRaMkkwwUVx/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/-RElCxlYetgZ734emt0QsbTBJMTcabFiMjdZ24lV55dk10P4HGi10AO9vezB4LuJZHt3yhWcANIkzbx32Icrc1UqShaJ6axSr3pAHw0wnC4-T-kyAx3-7GBoPkrVOoHd-XKUOBHuHeGW3yeJDOiOHvz5qxVrIdleoJjkD5KesOgPhI2wq6OuewIMjnf3FjqcaN19pEORhYP-GzjzjUHBkX7OLsmJWi7V9JdZsDAr3p-icKHQHOnX2JmTka-7gmYYS0Zoiho68Z3KWTMxopDxuQ9DB5kCELErFxsdpi4ohIPbRbQfH5kW3wNZPD-AucoO/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNicktoons.tr" tvg-name="4K TR: NICKTOONS (1)" tvg-logo="" group-title="📡 Çocuk",4K TR: NICKTOONS (1)
-http://109.205.187.150:8008/sunshine/ds2cB06CF9LqpeRNmXiHQnoJjkgN1nUuqO9-OW0PQDc481Wr-NlpB_8BFIItbvt9-PfL7py7I96lCnnnQmiJf_lAsN29LHv7zZPNCq4Pjy9OXIdUcXUYNEpCJPIUgUqo7noymwRGLNasNJExyonykmd7r2hCuhIgSa6cJHeLdYr8xi6L7cr9OjNUMxDVt8uTkzW5X10tP8PlKdo-DGwgujXyVoXr5yvzxtcCfa-OSE5LJTFv-4g4dJk7OO1IkNnot_N0fyoQWffaIR98fQCdtOSIQno4SW5Jlrc4aNWxrGJtUec831mwL-vNIRYlhzsb/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/WdIx02sW7NNylPgwTGuSL82bX3fuWQm4ScSWflCn9UxOTHzinCyRxybWrgjLWzjSko_M57Fh3YtzE_S0nWxo3XFBSvoUfknbAhOHfskV1eQ5YMeTKk-0q3WM7Zjy_owHCetkWVJAcUcxFrZKWKnkUv46TdKpAQxmPA0i3lma-YvlFjVLZ04q2wUaG6ong2I4YL4usRHKHTXUQZs7u1pNLKh_M1eF_Mn_5mV2yYRCQSdM2NdhlKUfu4Nfw5K8ycohm9lL7XFkE8GLNEFPdnXM8IKGi2l_l4P_RIds072Mp_l8YsmRS7DbdERPS1Wg_Ytf/hls/index.m3u8
+#EXTINF:-1 tvg-id="BabyTv.tr" tvg-name="BABY TV (6)" tvg-logo="" group-title="📡 Çocuk",BABY TV (6)
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/j7osHoKrsnmlYUu94KrRuwVb_XzY4UENE0owCOJauTf95HjX3-dWW3sblj4gMxrT0pptpzg9MHp3t_hObLLPeQabMtkg4TC8DFuYAGvHJG9TUJ2vn9PAdOc40qIesbZRJC_BVdSas4tKyGmqTQwNsO8B-WRl9ivMWqiz7mHDPx6fVJwMjKsjvGgheWP2def_pDj8KBB7ajbg-Y0g30NXS-TNZRlf6_EbZk65BnW2l1mqOe9ZEZ6NctSlhQNtcCet3ewLqlwlhDer9VGVq9Sq6F8gavYPGrtMnDvGFoZ9jBmMLpYlgY4Nfgx5F8VZiUe7/hls/index.m3u8
 #EXTINF:-1 tvg-id="BabyTv.tr" tvg-name="BABY TV (7)" tvg-logo="" group-title="📡 Çocuk",BABY TV (7)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LXmk08UBzPljfGa_BicmBwiMB07lFUfXU4JseSmgAy14LxR2gcfZQXBPTw3rv8kze25DB_5PopM7RHYSdSMedyuNGMEix33a_7WZLpswWGthZyGr2GAbitdZRCPHiFxYx74cBDuen1O1s--9UvpUgdmsRbz-ZQjmADSCW8whNRZjqSwyFYUwSuEqGbGxTcG4AQoNfs6HhmNAMo6bVR9M9cF5yrtMsHbp5A-LrvKWW4U12xVX9zB6NF-A2ZjrKWTYQePiImIonkhTFm9RmpI71mhMl5XwYaZmmKkBS3SDonaBuEIJzN9xBufnHhhWAUuy/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/iDi_19YYGyqt1Yp1c7PxDS8-41Ts0mWPXa5YrGeHZZDcw-rgVWPxBl4B7JDxBJUo_NyXvXYrMLWWQ5VqbReytvrjUh7fefZSdpFDjn0S9ZNC5xLpL0fYAcn_wfycJuiKf-vysAe3MYPUcbPcH0WDEGKy8aHFRp5VnZCqZdUszmT6ywwPCCPyRNWFiLFrx2aevq1nv-q1d7YLZB4uJOAkT91Cqc4NWLkdjDQnfMWQw_O_SSAHXCXNNMZ9Y8vUVadaD9ULUGrXv637Jy1wXwI9mblbF_ORmDcHZ1c5i_oj-aaPCb3nhJZdJyJSNPp32LZf/hls/index.m3u8
 #EXTINF:-1 tvg-id="BabyTv.tr" tvg-name="BABY TV HD (1)" tvg-logo="" group-title="📡 Çocuk",BABY TV HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TjRH4AcpNuJxPO4m98SMxQJxblWX_tkEXYuOhwdtabSK92lRH5NYjTpa7v81Ri_u3kJMw3uGh9BtyYth6cV3xvuot-1FH0lMLEeYXhB2_v4k4UOV1iWEwdvD3Fd0V9IygEghVMEfYyBhKNPBBRTv9RUTlPPKq4PqooJJWfs9r8j_zAKz5S7IJ4RbIhqa9HVvPqe4ANo0xdWels7ZRt2DpSoa0wZN6f2JMvB17-znEew8ZuFw-4CnhUAJsrWHdeGD9DukBclPEDTF86Vd3x1T88xcH-U4rj7uG6OEEFMGst7AAEGwxxtff89KeoyVLEJe/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/YFZw9cyhftlNF_sXYDQv6V4ipb2fBQBG1wDm1vBsNQ492wyfxOJ85QWjtXyLIkXmQWkU9G02cibtFQl2vsvNzty4VXjD4QioiFLUv0FFtOlHVR1D5wv4HCjL4wpV1lsi-Ofg3-39QXiG7mGNq4rD_ItSNfH-eg-1J55z4KxdsOb6McMbUGN98kxCA-Sgy4NGvziMzsP4hXDBNmV2VLg3lA5z3iK6r0l0-82PHvlPbwlDNB4xjzg3n592cVQeh-6GV3mj9QC4TgsGu-Xybsl4n_xxXbwKxAl_SPbvgzFQc9HR2Ejd6n93eFaCJ3FwBJeI/hls/index.m3u8
 #EXTINF:-1 tvg-id="Baby TV" tvg-name="Baby TV" tvg-logo="" group-title="📡 Çocuk",Baby TV
 https://saran-live.ercdn.net/babytv/index.m3u8#all
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Çocuk",Cartoon Network
@@ -6344,8 +6174,22 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8#top50
 https://saran-live.ercdn.net/babytv/index.m3u8#top50
 #EXTINF:-1 tvg-id="Baby TV" tvg-name="Baby TV" tvg-logo="" group-title="📡 Çocuk",Baby TV
 https://saran-live.ercdn.net/babytv/index.m3u8
+#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="" group-title="📡 Çocuk",Cartoon Network
+http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="" group-title="📡 Çocuk",Disney Jr.
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
+#EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="" group-title="📡 Çocuk",Spacetoon Turkey
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" tvg-logo="" group-title="📡 Çocuk",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Minika Çocuk" tvg-name="Minika Çocuk" tvg-logo="" group-title="📡 Çocuk",Minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+#EXTINF:-1 tvg-id="Minika Go" tvg-name="Minika Go" tvg-logo="" group-title="📡 Çocuk",Minika Go
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="TRT Çocuk" tvg-name="TRT Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT Diyanet Çocuk" tvg-name="TRT Diyanet Çocuk" tvg-logo="" group-title="📡 Çocuk",TRT Diyanet Çocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT EBA İlkokul" tvg-name="TRT EBA İlkokul" tvg-logo="" group-title="📡 Çocuk",TRT EBA İlkokul
 https://tv-e-okul00.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT EBA Lise" tvg-name="TRT EBA Lise" tvg-logo="" group-title="📡 Çocuk",TRT EBA Lise
@@ -6353,15 +6197,15 @@ https://tv-e-okul02.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT EBA Ortaokul" tvg-name="TRT EBA Ortaokul" tvg-logo="" group-title="📡 Çocuk",TRT EBA Ortaokul
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TrBabytv.tr" tvg-name="4K TR: BABYTV (1)" tvg-logo="https://vavoo.to/live2/logo/1758313456" group-title="📡 Çocuk | Vavoo | Turkey",4K TR: BABYTV (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dD95FMI4KuU8FR0rGXtsdwOG0krTWAMz75Vy-XU3b9_x9-s30UkVAxpEaTNROgqk6XEGeATzRWOGXMqcD0y97vTtMMO-9zd4G404OBmldhe9eWV9aMYDT8v6lMEnS6i3Rlv1VoT0efq0ZImgcDL62w7wgGLoMGQFp35z9Yrq7TJSOzEZSXbxZpf57deIYUh3gVgjpyJQv8-fa9P5Ps2KejfFaaxEOifvPe28Au8cgdUOi7lBHKZnIDV-tdfnK6mWyZ3jtolHLp9kRKbhvisy49q8tElfXqE6MJnaoJuBUcBR3F2RGMnM-GNT026EVyuH/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dhq26oI44ZZ9U4qYLnpVz0xJvaTs1uZKjeRSJDFekEn4kgwbkFF00kTnCUiwZGRiJApRuubSijQajYmdp4urAdIWzQeW8fB43OUxMQTjZKud6Ejxh9aadZsxopKKlAymC9ePa32P_BkZlKyiHvSRAqz-A4a5MdH2HkL-BQMBjL0CE3tzwsEPcqk7HDh1pqSbRi2sLkfHfWsUW9w_YBiJ8HL8yQooKNpZpmQyaVyd3hFgBTm5sxRqEinXiqPVM7wabtCC3z_dkxJxbd6Z0Q7sR5WNE9Do9EtqTVsBx7-nDhwow0DzHAKrM8dqntQcQ4Ub/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrBoomerang.tr" tvg-name="4K TR: BOOMERANG (1)" tvg-logo="https://vavoo.to/live2/logo/3510107618" group-title="📡 Çocuk | Vavoo | Turkey",4K TR: BOOMERANG (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UxqCQJCndFfr-iTyN6WbewsySwmPcz4aKV4elV3_9cNFihGvpB7f-TZXbzQceOcuzcJC4EE5BAqVKvVmSO6jsRILi7SWDgSo1dD8-eJHop8qffYZN_NruYFtXXQAkLXYm-ZVs-9waiLrcZbW7v5B-uZ8Kc9kG5j19mzXVexOtnQOTJHyi5DAzw31wbzB2EnSaY7I4NlWvZviRG-gPTTaDpd1UYOdSEZGjSzQKTuPxMfAGZAuhfGwXAsQQTEmR5hhxUOYs6th6Veqh1LIITEDNlD9IKCFvO_h9v4DFI8E7eTKjBTYl9FYUUTwtTZnUYOf/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Hv8ew3J_MFvnpUDf-ie9TAOCCWnc1NT1LiS01ciqDSC-kkRCx4JCw5qTHyT8p7Y-u4nLAyFNET_vJhpCDD_eYRtLV9quWoYaBs9WIOksubeC7ZONsIVyfxr83U39ixQ_4Oh8Asr2cwltZO9cG1I3BzGqFX024kDvkuKV_YYOHtUdkoKeZ4ATMrolCDkPeeQA5QbQDH97nB3eV-GS3urjGy2owBXdd1Bl4MFfCSV6Lekp4Fv0-mmFIbkU4LDzuyH0T5tbWeU6LgKjq0FLOie8LmbXPNY6HL3Vs6SmUx8MKe0bA6DnMo5HaY8zILtu6hTq/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrCartoonNetwork.tr" tvg-name="4K TR: CARTOON NETWORK (1)" tvg-logo="https://vavoo.to/live2/logo/3278185898" group-title="📡 Çocuk | Vavoo | Turkey",4K TR: CARTOON NETWORK (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IaUmF6A-X8UGbJOUVaruRnNqyJ5BmCtx0HamWzI1ZPclhTByzu2NDG1R-efTbwfDeUnUExGheCSXMvoTF-QEmT6RJZzuykdPXnfswz7Rqj-cDxpOkEsO4pNXWqLMte9AXKPGdLUP0_WF6tj6WhCCxGbYUQe_GH0y3q5DQjDuraHEtGSZsGMt5pxpNoDRWZgAGjLLAfZDOMbWBIAAG7jLxU5x_tuS9dRI_-UyAlOiseRoBnfO597K1r5t6IHoHbUheKVV722hprt1IBBIhrXt9q_VXRp5QH9HotDkahEpQeHfmdLg4ENt9caQHKuSMPNM/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/phVVwm70Cr2l9E4AfPH1N1F2nCstlch0lRX1dIMAM4sda02hKDIJTkAoXTu9FbOjmvdABAiMbSrvp8tJ33Z0Y1YxczeyZgntkKQ7TrPu-fP3LsLSGCWyKqyVVDcAuO7H5i7rcSv-NNpyRInBecGYo0yTStO-pYsreMnyHtfUUOZ0mhascRTzw9H4BnISDS0CcJcZb4oxEtLUfHCx_Rd18l_R4rsgArrx4N8iK4F33c2ibir4E8epGdU5KfG6Tq767jwJRvSzKVwvQWdVTSnebQ2Rms9VJWrrXmP4v98Hn9O2BFQWP4MpXNi4g7q4D9qC/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrDisneyJunior.tr" tvg-name="4K TR: DISNEY JUNIOR (1)" tvg-logo="https://vavoo.to/live2/logo/649228722" group-title="📡 Çocuk | Vavoo | Turkey",4K TR: DISNEY JUNIOR (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tmHQ8efX-gDQlO6TxazZHtbS3GcJHQ2qLQPO-rw-564fpmG6iT-BZMasnQKW_w5j-r6v9e9A7LVfTVHhexAxRiylNkqFmz0MahyI6Ekg5QjOehP4oR-_OW_--G-mvL4OgI0Z5Lzz4YS1jjAzqw7FSvHXXkx5peBAIhFXBl_Qe4bKkUmKCz0gHzbQEQsfrVpg9qpkX3sqXzPICklUdwCdV3tJ7m_DhLajNpLkcfGUh4eMkZPP50ViyZp6ga_pL1MHxTXc8_KAI9tSd4y857UVFamIxSIU91BZB6ArqS7-bq_4Ea8ffPRBPJetJkq3bKOn/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/UCPofCD_vAKlpWQ_t4YfvoKdA_SR5FbdtEqW65t2j2ec1wjEcIHFR14JKUXYzosNBvsVAdaLyfgelQbAmE8yhLjICQAA3QGIdmE6pOaHIQzHoGhXRt9gR-VNvDjFiNlLfDQ2PSRS1soIED-tuJS4EcuQRPZxxd_M3pCoAq9TIENv8AhjJ3w_Fsj7lvsU9uWEMEEKTaYhenC6ElEcCU9nkAhQ1Q9zC_MHmDVUpjBhxPsM3Os8TpPKpe9bhmeF2RfOhGRV6c5bSXKHFKnQULNjbyj7R_dmVuDsjKStMk3jOqoTX-4XfqmXdTUXvt5I1N9e/hls/index.m3u8
 #EXTINF:-1 tvg-id="TrNicktoons.tr" tvg-name="4K TR: NICKTOONS (1)" tvg-logo="https://vavoo.to/live2/logo/988691374" group-title="📡 Çocuk | Vavoo | Turkey",4K TR: NICKTOONS (1)
-http://109.205.187.150:8008/sunshine/L0Yq662JUUpzN-UW-poopDfJX0zvcS9iJsVoOqf1vuXNi6iPMfC0i2bdUk9aqiCb2N8FIK_Dkz4FCp-O6jtM581IAZ4xvko76CyaTSTVNkyWznrpkD4RzQ0rWpbqWFKtMbjm1M4szkK_3K2JU-Q55EyLu7cHDVJ-kgL9AjwXTBOwjQok7mw-4IzWYQ08mPw7sSv5mrr3N6wRYrsJ-y_hV_BQQTXSLyjD9w-zuKpZkqk74lXTZDmra0RJJY5mRcXqfr5_R3C4bx9XI-0ggWxKLm0dn_LwW9pt2JfCxwUNUb6k69NbKyw0e8VHJyLDj8y6/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/a1JM44CZUR2mv_GKA4zJZZig_Ihx75beMkE8a2sdMXdnhafi26pjYjUbunBiMW4WGzl7v-x8hEBZG4jxzWhp7LmrmG8n7U4k6yAFtPK1dY5mLvlpyi2iZ84B8voYkKyk0Ff2sMKFu8iRQ9dVcq2zF6x_OYbWzY-IiP_4dYz8EOqZTIlTlbtkFeUlNgHKFQ0pi5LdOeD5souYmv-vi7HvMDEUjvil4fy4myiMD0AQDVF5dO0SP5FKTp1vMfoUA4VtyKxHiel6TK3EcSYwubjIWsLbzHSNNLM43sK7QPLmHx4YNw6BkWICA-0OfRniqkhm/hls/index.m3u8
 #EXTINF:-1 tvg-id="Yayın" tvg-name="Yayın" tvg-logo="" group-title="📡 Diğer | APK | VavooStream | Uygulama",Yayın
 http://schemas.xmlsoap.org/soap/envelope/
 #EXTINF:-1 tvg-id="Yayın" tvg-name="Yayın" tvg-logo="" group-title="📡 Diğer | APK | VavooStream | Uygulama",Yayın
