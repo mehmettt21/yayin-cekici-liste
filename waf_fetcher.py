@@ -84,8 +84,30 @@ _KANALLAR = ()
 
 
 def get(url, sn=25, log=None):
-    """(ok, metin, kanal-adı) — merdiven-sırayla; 200-olmayanlar-denilir."""
+    """(ok, metin, kanal-adı) — v121-MOTOR: cache → çok-tur-merdiven
+    (2-tur·jitter-backoff·sağlık-kaydı) → eski-tek-tur-fallback."""
     global _KANALLAR
+    try:
+        import motor as _m
+        _c = _m.cache_oku(url)
+        if _c:
+            if log:
+                log("  ⚙️ [motor-cache] %s" % url[:70])
+            return True, _c, "motor-cache"
+
+        def _corsproxy_get(url, sn):
+            r = urlopen(Request("https://corsproxy.io/?url=" + _urlquote(url, safe=""),
+                                headers={"User-Agent": UA}), timeout=sn)
+            return r.status, r.read(3_000_000).decode("utf-8", "replace")
+
+        _gates = (("curl_cffi", _curl_get), ("cloudscraper", _scraper_get),
+                  ("jina-render", _jina_get),
+                  ("allorigins", _allorigins_get), ("codetabs", _codetabs_get),
+                  ("corsproxy", _corsproxy_get), ("urllib", _urllib_get))
+        return _m.cok_dene(url, _gates, sn, log=log, turlar=2)
+    except ImportError:
+        pass
+
     def _corsproxy_get(url, sn):
         r = urlopen(Request("https://corsproxy.io/?url=" + _urlquote(url, safe=""),
                             headers={"User-Agent": UA}), timeout=sn)
