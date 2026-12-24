@@ -227,6 +227,7 @@ def _yukle(ad, dosya):
 yc = _yukle("yc", "yayin_cekici.py")
 gy = _yukle("gy", "github_yayinci.py")
 ba = _yukle("ba", "bot_ajans.py")
+motor = _yukle("motor", "motor.py")  # v121 SAĞLAM-MOTOR
 
 
 def kaynak_ekle(url):
@@ -971,12 +972,42 @@ def hizli_tur(url):
     # ── v108d ORTAK-ARŞİV-FAZI (helper: süpür+merge+yaz) ──
     eklenen = _arsiv_faz_ve_yaz(url, eklenen)
     if not eklenen:
-        print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
-              " turlar yeniden deneyecek.", flush=True)
-        ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama', 'hızlı-turu', time.time() - _t0t,
-                    '0-kanal — kaynak-kayıtlı, saatlik-turlar-deneyecek', 'uyari')
-        ajans_yaz('hizli')
-        return
+        # v121-SAĞLAM-RETRY: kesin-ölü-(404/401)-OLAYAN-kaynağı motor-2.tur-jitter'la
+        # BİR-KEZ-daha-dene — saatlik-turu-beklemeden-iyi-çekim (0-kanal-azalır)
+        try:
+            _nlr = json.load(open(os.path.join(ROOT, "nedenler.json"),
+                                  encoding="utf-8"))
+        except Exception:
+            _nlr = {}
+        _ol = str(_nlr.get(url.lower()) or "")
+        if "HTTP-404" not in _ol and "kimlik-ölü" not in _ol:
+            print("🔁 SAĞLAM-RETRY: motor-ikinci-deneme — %s" % url[:64],
+                  flush=True)
+            ajan_kaydet('⚙️', 'Kapı-Motoru', 'sağlam-retry',
+                        'hızlı-turu-2.deneme', 0, 'ikinci-deneme-başlıyor', 'calisiyor')
+
+            def _is2():
+                tar = yc.Tarayici([url], cikti_klasor="/tmp/cikti",
+                                  log_fn=_log_pref("retry"))
+                _e2, _ = tar.tara()
+                return _e2
+
+            _ok2, _s2, _e2 = guvenli_cek("retry", _is2, 100)
+            if _ok2 and isinstance(_e2, list) and _e2:
+                _urlset2 = {e["url"] for e in m3u_oku("tum.m3u")}
+                eklenen = [e for e in _e2 if e.get("url") not in _urlset2]
+                print("🔁 SAĞLAM-RETRY: +%s kanal kurtarıldı (%s)" % (
+                    len(eklenen), url[:56]), flush=True)
+                ajan_kaydet('⚙️', 'Kapı-Motoru', 'sağlam-retry-kurtarma',
+                            'hızlı-turu-2.deneme', _s2,
+                            '+%s-kanal-kurtarıldı' % len(eklenen), 'ok')
+        if not eklenen:
+            print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
+                  " turlar yeniden deneyecek.", flush=True)
+            ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama', 'hızlı-turu', time.time() - _t0t,
+                        '0-kanal — kaynak-kayıtlı, saatlik-turlar-deneyecek', 'uyari')
+            ajans_yaz('hizli')
+            return
     eski_tum = m3u_oku("tum.m3u")
     urlset = {e["url"] for e in eski_tum}
     eklenen = [e for e in eklenen if e.get("url") not in urlset]
@@ -2799,6 +2830,7 @@ TUM_AJANLAR = [
     ("🧮", "Ölü-Sayacı", "ana-ölü-envanteri (olu_yayin.json)"),
     ("🎬", "Kalite-Aracı", "4K/1080/720-UltraHD-liste-yazıcı"),
     ("📊", "Kalite-Denetcisi", "kalite-dosyaları-sağlığı"),
+    ("⚙️", "Kapı-Motoru", "retry+backoff+cache+sağlık (v121-sağlam-motor)"),
     ("📦", "APK-URL-Ajanı", ".apk-paketi-içinden-yayın-hasadı (dex/gizli-katman)"),
     ("🛰", "Vavoo-URL-Ajanı", "VavooStream-APK açık-API (catalog+resolve)"),
     ("📺", "TR-Liste-Ajanı", "gunluk-canlilik-testli-TR-direkt-liste (beIN/ulasal/haber)"),
@@ -2809,6 +2841,15 @@ TUM_AJANLAR = [
 def ajans_yaz(tur_tipi):
     """v111c: 20-ajanın-TAMAMI her-turda-yazar — bu-turda-görevi-olmayanlar
     'hazir'-durumuyla (ASLA 'beklemede' değil, kullanıcı-kuralı)."""
+    # v121-MOTOR-hook: her-tur-sonu sağlık-raporu (tüm-tur-tipleri-buraya-uğrar)
+    try:
+        _ms = motor.saglik_yaz(ROOT, log=print)
+        ajan_kaydet('⚙️', 'Kapı-Motoru', 'retry+backoff+cache+sağlık',
+                    'motor-raporu', 0,
+                    '%d-domain · %d-sağlıklı · cache+jitter-aktif'
+                    % (_ms.get("domain", 0), _ms.get("saglikli", 0)), 'ok')
+    except Exception as _me:
+        print("⚠ motor-sağlık:", _me, flush=True)
     try:
         _kayit = list(AJANS[-60:])  # v119b: 42-ajan-hepsi-sigacak (30-erken-kayitlari-atyordu)
         _var = {x.get("ad") for x in _kayit}
