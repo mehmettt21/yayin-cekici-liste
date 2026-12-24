@@ -89,13 +89,13 @@ jobs:
         env:
           VERI_TOKEN: ${{ secrets.VERI_TOKEN }}
         run: |
-          git config user.name "yayin-botu"
-          git config user.email "bot@yayincekici.local"
           if [ ! -d /tmp/veri/.git ]; then
             git clone --depth 1 https://x-access-token:${VERI_TOKEN}@github.com/mehmettt21/yayin-cekici-eski.git /tmp/veri || exit 1
           fi
           rsync -a --exclude '.git' --exclude '.github' ./ /tmp/veri/
           cd /tmp/veri
+          git config user.name "yayin-botu"
+          git config user.email "bot@yayincekici.local"
           git add -A
           git diff --cached --quiet || git commit -m "veri turu $(date -u +%FT%TZ)"
           git push
