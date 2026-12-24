@@ -1,0 +1,10 @@
+# v120g: veri-dosyaları ARTIK public-repoya girmez (PRIVAT yayin-cekici-eski'de)
+*.m3u
+*.json
+istekler/
+pages/
+app/
+vip/
+admin.html
+index.html
+cikti/

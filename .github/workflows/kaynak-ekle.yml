@@ -1,0 +1,102 @@
+name: Kaynak ekle ve tazele (PRIVAT-veri)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Eklenecek site/liste linki (bos birakilirsa sadece tazeleme)'
+        required: false
+        default: ''
+      sil:
+        description: 'Silinecek kaynak linki (kanallari listeden cikarilir)'
+        required: false
+        default: ''
+      vod:
+        description: '"1" ise film/dizi katalogu tam yenilenir'
+        required: false
+        default: ''
+      arsiv:
+        description: '"1" ise tum kaynaklarin arsivi supurulur (Arsiv-Ajani)'
+        required: false
+        default: ''
+      httpmod:
+        description: '"0" ise HTTP-modu KAPALI (panel-switchten gelir)'
+        required: false
+        default: ''
+      hizli:
+        description: '"1" ise sadece kuyruk+ciktilar yenilenir (hizli-guncelleme ~1dk, tarama-yok)'
+        required: false
+        default: ''
+  schedule:
+    - cron: '0 * * * *'
+
+permissions:
+  contents: read
+
+# EKLEME=ANINDA: yeni istek geldiğinde bekleyen saatlik-tur iptal edilir, hızlı
+# tur hemen başlar. Veri-KAYBI YOK: istek-dosyaları PRIVAT-repoda kalıcı.
+concurrency:
+  group: tarama
+  cancel-in-progress: true
+
+jobs:
+  tazele:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Bagimliliklar
+        run: pip install --quiet requests cloudscraper curl_cffi undetected-chromedriver playwright
+
+      - name: Playwright chromium kur (WAF-siteleri icin)
+        run: python -m playwright install --with-deps chromium || echo "pw-kur-eksik (uc-fallback)"
+
+      - name: Chrome kur (Tarayici-Ajani icin — WAF-siteleri)
+        run: |
+          wget -q -O /tmp/chrome.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb || true
+          if [ -f /tmp/chrome.deb ]; then sudo dpkg -i /tmp/chrome.deb || sudo apt-get -f install -y; fi
+          google-chrome --version || echo "chrome-yok (merdiven-devam)"
+
+      - name: GIZLI-VERI-pull (ozel-repodan-taze-veri+istek-kuyrugu)
+        env:
+          VERI_TOKEN: ${{ secrets.VERI_TOKEN }}
+        run: |
+          rm -rf /tmp/veri
+          git clone --depth 1 https://x-access-token:${VERI_TOKEN}@github.com/mehmettt21/yayin-cekici-eski.git /tmp/veri || echo "⚠ veri-klon-olmadi (ilk-tur — bozuk-token?)"
+          if [ -d /tmp/veri/.git ]; then
+            rsync -a --exclude '.git' --exclude '.github' --exclude '*.py' --exclude '.gitignore' --exclude 'README.md' --exclude 'KULLANIM.md' --exclude 'cekici_kapisi.js' /tmp/veri/ ./
+            echo "📥 PRIVAT-veri-pull OK ($(ls /tmp/veri | wc -l) dosya)"
+          fi
+
+      - name: Tarama turu
+        env:
+          KAYNAK_SIL: ${{ github.event.inputs.sil }}
+          VOD_ZORLA: ${{ github.event.inputs.vod }}
+          DIGI_U: ${{ secrets.DIGI_U }}
+          DIGI_P: ${{ secrets.DIGI_P }}
+          ARSIV: ${{ github.event.inputs.arsiv }}
+          HTTP_MODU: ${{ github.event.inputs.httpmod }}
+          HIZLI: ${{ github.event.inputs.hizli }}
+        run: python actions_tur.py "${{ github.event.inputs.url }}"
+
+      - name: GIZLI-VERI-push (ozel-repoya-yayinla — public-repo-TEMİZ-kalir)
+        if: always()
+        env:
+          VERI_TOKEN: ${{ secrets.VERI_TOKEN }}
+        run: |
+          git config user.name "yayin-botu"
+          git config user.email "bot@yayincekici.local"
+          if [ ! -d /tmp/veri/.git ]; then
+            git clone --depth 1 https://x-access-token:${VERI_TOKEN}@github.com/mehmettt21/yayin-cekici-eski.git /tmp/veri || exit 1
+          fi
+          rsync -a --exclude '.git' --exclude '.github' ./ /tmp/veri/
+          cd /tmp/veri
+          git add -A
+          git diff --cached --quiet || git commit -m "veri turu $(date -u +%FT%TZ)"
+          git push
+          echo "🔒 PRIVAT-repo-guncellendi — public-repoda-liste-YOK"
