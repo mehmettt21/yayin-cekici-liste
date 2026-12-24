@@ -87,7 +87,7 @@ def decode(body):
     return body.decode("utf-8", "replace")
 
 
-def fetch(opener, url, data=None, headers=None, timeout=15):
+def _fetch_tek(opener, url, data=None, headers=None, timeout=15):
     h = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "tr,en;q=0.8"}
     if headers:
         h.update(headers)
@@ -109,6 +109,27 @@ def fetch(opener, url, data=None, headers=None, timeout=15):
         return e.code, dict(e.headers or {}), body
     except Exception as e:
         return 0, {}, str(e).encode()
+
+
+def fetch(opener, url, data=None, headers=None, timeout=15):
+    """v121-MOTOR: tek-fetch + geçici-hata-(0/429/5xx)-için-1-retry-(jitter-
+    backoff) + sağlık-kaydı. POST'lar-dahil-TÜM-stratejiler-sağlamlaşır."""
+    st, hd, body = _fetch_tek(opener, url, data, headers, timeout)
+    if st in (0, 429, 500, 502, 503, 504):
+        try:
+            import motor as _m
+            _m.durum_kaydet(url, False)
+        except Exception:
+            pass
+        import random as _rd
+        time.sleep(0.7 + _rd.random() * 0.9)
+        st, hd, body = _fetch_tek(opener, url, data, headers, timeout)
+    try:
+        import motor as _m
+        _m.durum_kaydet(url, 200 <= st < 400)
+    except Exception:
+        pass
+    return st, hd, body
 
 
 def make_opener():
