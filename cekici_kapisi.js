@@ -80,8 +80,10 @@ export default {
 
     // ── dosya-okuma (GET) — panel/admin/vip/her-dosya ──────────
     let yol = decodeURIComponent(u.pathname).replace(/^\/+/, '');
+    if (yol.startsWith('f/')) yol = yol.slice(2);   // v120g2: /f/önek-sıyır (GET-kolu-bug-fix)
     if (u.pathname === '/panel') yol = 'index.html';
     if (u.pathname === '/admin') yol = 'admin.html';
+    if (yol === 'vip' || yol === 'vip/') yol = 'vip/index.html';
     if (!yol) yol = 'index.html';
     if (yol.includes('..')) return jso({ hata: 'kotu-yol' }, null, 400);
     const r = await api('/repos/' + repo + '/contents/' + encodeURI(yol) + '?ref=main', {
