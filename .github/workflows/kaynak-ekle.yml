@@ -92,7 +92,8 @@ jobs:
           if [ ! -d /tmp/veri/.git ]; then
             git clone --depth 1 https://x-access-token:${VERI_TOKEN}@github.com/mehmettt21/yayin-cekici-eski.git /tmp/veri || exit 1
           fi
-          rsync -a --exclude '.git' --exclude '.github' ./ /tmp/veri/
+          rsync -a --exclude '.git' --exclude '.github' --exclude '.gitignore' --exclude 'README.md' --exclude 'KULLANIM.md' ./ /tmp/veri/
+          rm -f /tmp/veri/.gitignore
           cd /tmp/veri
           git config user.name "yayin-botu"
           git config user.email "bot@yayincekici.local"
