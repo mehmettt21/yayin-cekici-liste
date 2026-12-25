@@ -1,4 +1,4 @@
-name: Kaynak ekle ve tazele (PRIVAT-veri)
+name: Kaynak ekle ve tazele (PRIVAT-veri · OTOPİLOT)
 
 on:
   workflow_dispatch:
@@ -27,11 +27,18 @@ on:
         description: '"1" ise sadece kuyruk+ciktilar yenilenir (hizli-guncelleme ~1dk, tarama-yok)'
         required: false
         default: ''
+      retry:
+        description: 'IC-KULLANIM: otomatik-yeniden-deneme-zinciri'
+        required: false
+        default: ''
   schedule:
-    - cron: '0 * * * *'
+    # OTOPİLOT (kullanıcı-dokunuşu-YOK):
+    - cron: '0 * * * *'     # saat-başı TAM-TUR (saat 04:00'te + ARŞİV-süpürme otomatik)
+    - cron: '30 * * * *'    # yarım-saatte HIZLI-güncelleme (kuyruk+çıktılar ~4dk)
 
 permissions:
   contents: read
+  actions: write
 
 # EKLEME=ANINDA: yeni istek geldiğinde bekleyen saatlik-tur iptal edilir, hızlı
 # tur hemen başlar. Veri-KAYBI YOK: istek-dosyaları PRIVAT-repoda kalıcı.
@@ -73,16 +80,24 @@ jobs:
             echo "📥 PRIVAT-veri-pull OK ($(ls /tmp/veri | wc -l) dosya)"
           fi
 
-      - name: Tarama turu
+      - name: Tarama turu (OTOPİLOT-planlayıcı-dahil)
         env:
           KAYNAK_SIL: ${{ github.event.inputs.sil }}
-          VOD_ZORLA: ${{ github.event.inputs.vod }}
           DIGI_U: ${{ secrets.DIGI_U }}
           DIGI_P: ${{ secrets.DIGI_P }}
-          ARSIV: ${{ github.event.inputs.arsiv }}
-          HTTP_MODU: ${{ github.event.inputs.httpmod }}
-          HIZLI: ${{ github.event.inputs.hizli }}
-        run: python actions_tur.py "${{ github.event.inputs.url }}"
+        run: |
+          # ── OTOPİLOT: elle-girilmemişse takvime-göre-mod-seç ──
+          _M=$(date -u +%M); _H=$(date -u +%H)
+          _HZ="${{ github.event.inputs.hizli }}"
+          _AR="${{ github.event.inputs.arsiv }}"
+          _VD="${{ github.event.inputs.vod }}"
+          _HM="${{ github.event.inputs.httpmod }}"
+          if [ -z "$_HZ" ] && [ "$_M" = "30" ]; then _HZ=1; fi
+          if [ -z "$_AR" ] && [ "$_H" = "04" ]; then _AR=1; fi
+          # saat-başı-tam-turlarda VOD-otomatik (actions_tur içi hour%3 mantığı)
+          export HIZLI="$_HZ" ARSIV="$_AR" VOD_ZORLA="$_VD" HTTP_MODU="$_HM"
+          echo "⏰ OTOPİLOT-plan: M=$_M H=$_H → HIZLI=$_HZ ARSIV=$_AR VOD=$_VD"
+          python actions_tur.py "${{ github.event.inputs.url }}"
 
       - name: GIZLI-VERI-push (ozel-repoya-yayinla — public-repo-TEMİZ-kalir)
         if: always()
@@ -101,3 +116,16 @@ jobs:
           git diff --cached --quiet || git commit -m "veri turu $(date -u +%FT%TZ)"
           git push
           echo "🔒 PRIVAT-repo-guncellendi — public-repoda-liste-YOK"
+
+      - name: OTOMATIK-yeniden-dene (hata-olursa-tek-kere)
+        if: failure() && github.event.inputs.retry != '1'
+        env:
+          GH_T: ${{ github.token }}
+        run: |
+          sleep 45
+          curl -s -X POST \
+            -H "Authorization: Bearer $GH_T" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/kaynak-ekle.yml/dispatches \
+            -d '{"ref":"main","inputs":{"url":"","sil":"","vod":"","arsiv":"","httpmod":"","hizli":"","retry":"1"}}' \
+            -o /dev/null -w "otomatik-retry-dispatch: HTTP-%{http_code}\n" || true
