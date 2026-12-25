@@ -25,18 +25,22 @@ export default {
     const cok = ((req.headers.get('Cookie') || '').match(/(?:^|;\s*)mpk=([^;]+)/) || [])[1] || '';
     // v122: PATH-ANAHTAR — /<VERI_ANAHTAR>/get.php şeklinde-yol-içinde-anahtar
     // (Xtream-API-appleri host'a-path-koyar; cookie/query-KULLANAMAZ)
-    let pathK = '';
-    if (env.VERI_ANAHTAR && u.pathname.startsWith('/' + env.VERI_ANAHTAR + '/')) {
-      pathK = env.VERI_ANAHTAR;
-      u.pathname = u.pathname.slice(env.VERI_ANAHTAR.length + 1);
-      if (!u.pathname.startsWith('/')) u.pathname = '/' + u.pathname;
-    }
     // v122d: KISA-KOD alias — /KISA_KOD/get.m3u gibi-KISA-linkler (secret'ta-tanımlı)
-    if (env.KISA_KOD && u.pathname.startsWith('/' + env.KISA_KOD + '/')) {
-      pathK = env.VERI_ANAHTAR;
-      u.pathname = u.pathname.slice(env.KISA_KOD.length + 1);
-      if (!u.pathname.startsWith('/')) u.pathname = '/' + u.pathname;
-    }
+    // v122e: segment-PATH-İN-HERHANGİ-BİR-YERİNDE-olabilir (app-ön-ekleri-toleranslı)
+    const _strip = (ad) => {
+      const i = u.pathname.indexOf('/' + ad + '/');
+      if (i >= 0) {
+        u.pathname = u.pathname.slice(i + ad.length + 1);
+        if (!u.pathname.startsWith('/')) u.pathname = '/' + u.pathname;
+        return true;
+      }
+      return false;
+    };
+    let pathK = '';
+    if (env.VERI_ANAHTAR && _strip(env.VERI_ANAHTAR)) pathK = env.VERI_ANAHTAR;
+    else if (env.KISA_KOD && _strip(env.KISA_KOD)) pathK = env.VERI_ANAHTAR;
+    // v122e: .m3u_plus-uzantısı → .m3u (Xtream-alışkanlığı; get.m3u_plus dahil)
+    if (/\.m3u_plus$/i.test(u.pathname)) u.pathname = u.pathname.replace(/\.m3u_plus$/i, '.m3u');
     const okKey = (k && k === env.VERI_ANAHTAR) || (cok && cok === env.VERI_ANAHTAR) || (pathK && pathK === env.VERI_ANAHTAR);
     if (!okKey) return jso({ hata: 'kapi-kilitli — k=ANAHTAR gerekli' }, null, 403);
     const AUTH = { 'Set-Cookie': 'mpk=' + env.VERI_ANAHTAR + '; Path=/; Max-Age=31536000; SameSite=Lax' };
@@ -110,7 +114,7 @@ export default {
     const govde = await r.arrayBuffer();
     const alt = yol.toLowerCase();
     const MIME = {
-      '.html': 'text/html; charset=utf-8', '.m3u': 'audio/x-mpegurl', '.m3u8': 'audio/x-mpegurl',
+      '.html': 'text/html; charset=utf-8', '.m3u': 'audio/x-mpegurl', '.m3u8': 'audio/x-mpegurl', '.m3u_plus': 'audio/x-mpegurl',
       '.json': 'application/json', '.php': 'text/plain; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
       '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg',
       '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json', '.webp': 'image/webp',
