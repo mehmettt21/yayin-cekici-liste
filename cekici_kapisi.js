@@ -23,7 +23,15 @@ export default {
 
     const k = u.searchParams.get('k') || '';
     const cok = ((req.headers.get('Cookie') || '').match(/(?:^|;\s*)mpk=([^;]+)/) || [])[1] || '';
-    const okKey = (k && k === env.VERI_ANAHTAR) || (cok && cok === env.VERI_ANAHTAR);
+    // v122: PATH-ANAHTAR — /<VERI_ANAHTAR>/get.php şeklinde-yol-içinde-anahtar
+    // (Xtream-API-appleri host'a-path-koyar; cookie/query-KULLANAMAZ)
+    let pathK = '';
+    if (env.VERI_ANAHTAR && u.pathname.startsWith('/' + env.VERI_ANAHTAR + '/')) {
+      pathK = env.VERI_ANAHTAR;
+      u.pathname = u.pathname.slice(env.VERI_ANAHTAR.length + 1);
+      if (!u.pathname.startsWith('/')) u.pathname = '/' + u.pathname;
+    }
+    const okKey = (k && k === env.VERI_ANAHTAR) || (cok && cok === env.VERI_ANAHTAR) || (pathK && pathK === env.VERI_ANAHTAR);
     if (!okKey) return jso({ hata: 'kapi-kilitli — k=ANAHTAR gerekli' }, null, 403);
     const AUTH = { 'Set-Cookie': 'mpk=' + env.VERI_ANAHTAR + '; Path=/; Max-Age=31536000; SameSite=Lax' };
 
@@ -83,6 +91,9 @@ export default {
     if (yol.startsWith('f/')) yol = yol.slice(2);   // v120g2: /f/önek-sıyır (GET-kolu-bug-fix)
     if (u.pathname === '/panel') yol = 'index.html';
     if (u.pathname === '/admin') yol = 'admin.html';
+    // v122: Xtream-API-appleri-için-kök-rotalar (statik-emülasyon-dosyaları)
+    if (u.pathname === '/get.php' || u.pathname === '/get.m3u') yol = 'get.php';
+    if (u.pathname === '/player_api.php') yol = 'player_api.php';
     if (yol === 'vip' || yol === 'vip/') yol = 'vip/index.html';
     if (!yol) yol = 'index.html';
     if (yol.includes('..')) return jso({ hata: 'kotu-yol' }, null, 400);
