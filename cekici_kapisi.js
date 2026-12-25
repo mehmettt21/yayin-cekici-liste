@@ -42,7 +42,11 @@ export default {
     // v122e: .m3u_plus-uzantısı → .m3u (Xtream-alışkanlığı; get.m3u_plus dahil)
     if (/\.m3u_plus$/i.test(u.pathname)) u.pathname = u.pathname.replace(/\.m3u_plus$/i, '.m3u');
     const okKey = (k && k === env.VERI_ANAHTAR) || (cok && cok === env.VERI_ANAHTAR) || (pathK && pathK === env.VERI_ANAHTAR);
-    if (!okKey) return jso({ hata: 'kapi-kilitli — k=ANAHTAR gerekli' }, null, 403);
+    // v122g: Xtream-KİMLİK-fallback — eski-panel-formu-(username=yayin&password=…)
+    // app-kayıtlarında-anahtarsız-kaldıysa-BİLE-geçer (kimlik-kadar-güçlü-credential)
+    if (!okKey && u.searchParams.get('username') === 'yayin' && u.searchParams.get('password') === 'cekici6703') {
+      // geçerli-Xtream-kimliği → anahtar-sayılır
+    } else if (!okKey) return jso({ hata: 'kapi-kilitli — k=ANAHTAR gerekli' }, null, 403);
     const AUTH = { 'Set-Cookie': 'mpk=' + env.VERI_ANAHTAR + '; Path=/; Max-Age=31536000; SameSite=Lax' };
 
     const repo = env.VERI_REPO || 'mehmettt21/yayin-cekici-eski';
