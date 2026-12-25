@@ -1207,6 +1207,10 @@ def tam_tur():
                         _kalan(TAM_BUTCE) - 60)) if ad else 300
 
         def _site_is(sit=s, bsn=b):
+            # v122c: .m3u/.m3u8 → TAM-TUR-da-DİREKT-çek (Tarayici-heuristiği-iptv-org
+            # tipi-m3u-larda-'ayrıştırılamadı'-0-veriyordu; spor/sinema-eksik-kök-fix)
+            if urlparse(sit).path.lower().endswith((".m3u", ".m3u8")):
+                return m3u_direkt_cek(sit, log=_log_pref("klasik-m3u"))
             tar = yc.Tarayici([sit], cikti_klasor="/tmp/cikti",
                               log_fn=_log_pref("klasik:" + ana_kisa(sit)),
                               max_sn=max(60, bsn - 45))
