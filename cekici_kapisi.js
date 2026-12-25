@@ -31,6 +31,12 @@ export default {
       u.pathname = u.pathname.slice(env.VERI_ANAHTAR.length + 1);
       if (!u.pathname.startsWith('/')) u.pathname = '/' + u.pathname;
     }
+    // v122d: KISA-KOD alias — /KISA_KOD/get.m3u gibi-KISA-linkler (secret'ta-tanımlı)
+    if (env.KISA_KOD && u.pathname.startsWith('/' + env.KISA_KOD + '/')) {
+      pathK = env.VERI_ANAHTAR;
+      u.pathname = u.pathname.slice(env.KISA_KOD.length + 1);
+      if (!u.pathname.startsWith('/')) u.pathname = '/' + u.pathname;
+    }
     const okKey = (k && k === env.VERI_ANAHTAR) || (cok && cok === env.VERI_ANAHTAR) || (pathK && pathK === env.VERI_ANAHTAR);
     if (!okKey) return jso({ hata: 'kapi-kilitli — k=ANAHTAR gerekli' }, null, 403);
     const AUTH = { 'Set-Cookie': 'mpk=' + env.VERI_ANAHTAR + '; Path=/; Max-Age=31536000; SameSite=Lax' };
