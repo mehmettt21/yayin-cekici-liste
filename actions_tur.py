@@ -934,6 +934,17 @@ def hizli_tur(url):
         ajans_yaz('hizli')
         return
     kaynak_ekle(url)
+    # v123 ORİJİN-AJANI: asıl-orijinal-kaynağı-bul → orijin.json + bot-havuzu
+    try:
+        from orijin_ajani import orijin_bul, kaydet as _okaydet, havuza_ekle
+        _t0o = time.time()
+        _or = orijin_bul(url, log=lambda m: print("  🔎", m, flush=True))
+        _okaydet('.', _or)
+        havuza_ekle(_or, log=lambda m: print("  🌱", m, flush=True))
+        ajan_kaydet('🔎', 'ORİJİN-Ajanı', 'asıl-kaynak-iz sürücü', 'hızlı-turu',
+                    time.time() - _t0o, 'orijin=' + str(_or.get('orijin_domain'))[:44], 'ok')
+    except Exception as _e:
+        print("orijin-ajani-atlandı:", _e, flush=True)
     print("⚡ HIZLI TUR — kaynak:", url, flush=True)
     _t0t = time.time()
 
