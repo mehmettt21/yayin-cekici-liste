@@ -120,9 +120,8 @@ def orijin_bul(url, log=None, sn=14):
         tur = "xtream-panel"
     orijin = son
     guven = "orta"
-    if dom and dom not in dom0 and dom != dom0:
-        orijin = "https://" + dom + "/"
-        guven = "yuksek"   # akışlar-farklı-gerçek-hosttan-geliyor
+    if dom and dom != dom0:
+        guven = "yuksek"   # akışlar-farklı-gerçek-hosttan-geliyor (iz sürüldü)
     elif son != ic:
         guven = "yuksek"
     sonuc = {
@@ -131,6 +130,10 @@ def orijin_bul(url, log=None, sn=14):
         "araci_domain": dom0, "tur": tur, "zincir": zincir[-4:], "guven": guven,
         "zaman": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }
+    if dom and dom != dom0:
+        sonuc["akis_orijin"] = "https://" + dom + "/"          # kanal-akışlarının-DOĞDUĞU-asıl-host
+        sonuc["akis_ornek"] = (ornek or "")[:200] if dom else "" # örnek-gerçek-akış
+        L("🎯 AKIŞ-ORİJİNİ: %s (besleme-kaynağı: %s)" % (dom, sonuc['orijin'][:70]))
     L("🎯 ORİJİN: %s (güven: %s)" % (sonuc["orijin"][:80], guven))
     return sonuc
 
