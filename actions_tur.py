@@ -359,12 +359,18 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
         try:
             ist = json.load(open(d, encoding="utf-8"))
         except Exception:
-            os.remove(d)
+            try:
+                os.remove(d)
+            except OSError:
+                pass
             continue
         u = (ist.get("url") or "").strip()
         tur = ist.get("tur") or ("sil" if os.path.basename(d).startswith("sil-") else "ekle")
         if not u and tur not in ("kimlik", "dosya"):
-            os.remove(d)
+            try:
+                os.remove(d)
+            except OSError:
+                pass
             continue
         if tur == "sil":
             kaynak_sil(u)
@@ -373,7 +379,10 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
                     purge_cb(u)
                 except Exception:
                     pass
-            os.remove(d)
+            try:
+                os.remove(d)
+            except OSError:
+                pass
             continue
         if tur == "dosya":
             ham = ist.get("kanallar") or []
@@ -392,7 +401,10 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
             ent = ent + yeni
             print("📁 Dosya-istek: %s → %d kanal (cihazdan-paket-ici-cekim)"
                   % (str(ist.get("dosya") or "?")[:40], len(yeni)), flush=True)
-            os.remove(d)
+            try:
+                os.remove(d)
+            except OSError:
+                pass
             continue
         if tur == "kimlik":
             ok, temiz = kimlik_dogrula(ist)
@@ -407,10 +419,24 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
             else:
                 print("⚠ Kimlik isteği geçersiz (kullanıcı 3-20 [A-Za-z0-9_], "
                       "şifre 3-20, bağlantı 1-25) — uygulanmadı", flush=True)
-            os.remove(d)
+            try:
+                os.remove(d)
+            except OSError:
+                pass
             continue
         deneme = int(ist.get("deneme") or 0) + 1
         kaynak_ekle(u)
+        # v123 ORİJİN-AJANI — panel-eklenen-HER-kaynakta (tam_tur-yolunda-da):
+        try:
+            from orijin_ajani import orijin_bul, kaydet as _okaydet, havuza_ekle
+            _t0o = time.time()
+            _or = orijin_bul(u, log=lambda m: print("  🔎", m, flush=True))
+            _okaydet('.', _or)
+            havuza_ekle(_or, log=lambda m: print("  🌱", m, flush=True))
+            ajan_kaydet('🔎', 'ORİJİN-Ajanı', 'asıl-kaynak-iz sürücü', 'istek-işleme',
+                        time.time() - _t0o, 'orijin=' + str(_or.get('orijin_domain'))[:44], 'ok')
+        except Exception as _e:
+            print("orijin-ajani-atlandı:", _e, flush=True)
 
         # v120: M3U-DİREKT-GARANTİSİ — .m3u/.m3u8-eklentisi-DOĞRUDAN çekilir
         # (heuristik-YOK): TÜM-kanallar 'Dosya | '-önekli → TR-filtre-GEÇER
@@ -427,7 +453,10 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
                                    "sonuc": "+%d kanal (m3u-direkt)" % len(yeni),
                                    "neden": "son-tarama-başarılı — panel-güncel"})
                 _istek_tuket(u)
-                os.remove(d)
+                try:
+                    os.remove(d)
+                except OSError:
+                    pass
                 print("⚡ m3u-direkt: +%d kanal (%s)" % (len(yeni), u[:60]),
                       flush=True)
                 continue
