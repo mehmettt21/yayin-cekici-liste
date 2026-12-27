@@ -115,7 +115,20 @@ export default {
       headers: Object.assign({}, GH, { 'Accept': 'application/vnd.github.raw' })
     });
     if (r.status !== 200) return jso({ hata: 'dosya-yok', yol: yol }, AUTH, 404);
+    // v123 HIZ-ÖNBELLEĞİ — GH-contents-API ~0.5-1.5s/istek yavaş; izolate-içi
+    // cache: m3u/json-45sn · html/js/css-10dk → sayfa-açılış/sekme-ağır-lığı-SON
+    const _DC = globalThis.__dCache = globalThis.__dCache || new Map();
+    const _cttl = /\.(m3u|json|php)$/i.test(yol) ? 45000 : 600000;
+    const _hit = _DC.get(yol);
+    if (_hit && Date.now() - _hit.t < _cttl) {
+      const mime0 = MIME[(yol.toLowerCase().match(/\.[a-z0-9]+$/) || [''])[0]] || 'application/octet-stream';
+      return new Response(_hit.b, { headers: Object.assign({ 'Content-Type': mime0, 'Cache-Control': 'no-store', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'HIT' }, AUTH) });
+    }
     const govde = await r.arrayBuffer();
+    if (govde.byteLength < 9 * 1024 * 1024) {
+      if (_DC.size > 40) _DC.clear();
+      _DC.set(yol, { t: Date.now(), b: govde });
+    }
     const alt = yol.toLowerCase();
     const MIME = {
       '.html': 'text/html; charset=utf-8', '.m3u': 'audio/x-mpegurl', '.m3u8': 'audio/x-mpegurl', '.m3u_plus': 'audio/x-mpegurl',
