@@ -1,4 +1,4 @@
-name: Kaynak ekle ve tazele (PRIVAT-veri · OTOPİLOT)
+name: Kaynak ekle ve tazele (PRIVAT-veri · OTOPİLOT-MAX)
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
         required: false
         default: ''
       sil:
-        description: 'Silinecek kaynak linki (kanallari listeden cikarilir)'
+        description: 'Silinecek kaynak linki'
         required: false
         default: ''
       vod:
@@ -20,28 +20,28 @@ on:
         required: false
         default: ''
       httpmod:
-        description: '"0" ise HTTP-modu KAPALI (panel-switchten gelir)'
+        description: '"0" ise HTTP-modu KAPALI'
         required: false
         default: ''
       hizli:
-        description: '"1" ise sadece kuyruk+ciktilar yenilenir (hizli-guncelleme ~1dk, tarama-yok)'
+        description: '"1" ise sadece kuyruk+ciktilar yenilenir (hizli ~4dk)'
         required: false
         default: ''
       retry:
-        description: 'IC-KULLANIM: otomatik-yeniden-deneme-zinciri'
+        description: 'IC-KULLANIM: otomatik-yeniden-deneme-kademesi (1|2)'
         required: false
         default: ''
   schedule:
-    # OTOPİLOT (kullanıcı-dokunuşu-YOK):
-    - cron: '0 * * * *'     # saat-başı TAM-TUR (saat 04:00'te + ARŞİV-süpürme otomatik)
-    - cron: '30 * * * *'    # yarım-saatte HIZLI-güncelleme (kuyruk+çıktılar ~4dk)
+    # OTOPİLOT-MAX (kullanıcı-dokunuşu-YOK — hiçbir-şey-kaçmasın):
+    - cron: '0 * * * *'         # saat-başı TAM-TUR (tüm-kaynaklar) + 04:00/16:00 OTOMATİK-ARŞİV
+    - cron: '15,30,45 * * * *'  # 15-dk'da-bir HIZLI (kuyruk+çıktılar ~4dk; tam-tur-sürerken-KENDİNİ-ATLAR)
 
 permissions:
   contents: read
   actions: write
 
-# EKLEME=ANINDA: yeni istek geldiğinde bekleyen saatlik-tur iptal edilir, hızlı
-# tur hemen başlar. Veri-KAYBI YOK: istek-dosyaları PRIVAT-repoda kalıcı.
+# TEK-grup: iki-tur-aynı-anda-push-atıp-veriyi-Eskiştirmez. Hızlı-tur-tam-turu
+# iptal-ETMEZ (aşağıdaki-koruma-kendini-atlar); tam-tur-hızlıyı-iptal-edebilir (hızlı-ucuz).
 concurrency:
   group: tarama
   cancel-in-progress: true
@@ -80,11 +80,12 @@ jobs:
             echo "📥 PRIVAT-veri-pull OK ($(ls /tmp/veri | wc -l) dosya)"
           fi
 
-      - name: Tarama turu (OTOPİLOT-planlayıcı-dahil)
+      - name: Tarama turu (OTOPİLOT-MAX-planlayıcı + çakışma-koruması)
         env:
           KAYNAK_SIL: ${{ github.event.inputs.sil }}
           DIGI_U: ${{ secrets.DIGI_U }}
           DIGI_P: ${{ secrets.DIGI_P }}
+          GH_T: ${{ github.token }}
         run: |
           # ── OTOPİLOT: elle-girilmemişse takvime-göre-mod-seç ──
           _M=$(date -u +%M); _H=$(date -u +%H)
@@ -92,12 +93,23 @@ jobs:
           _AR="${{ github.event.inputs.arsiv }}"
           _VD="${{ github.event.inputs.vod }}"
           _HM="${{ github.event.inputs.httpmod }}"
-          if [ -z "$_HZ" ] && [ "$_M" = "30" ]; then _HZ=1; fi
-          if [ -z "$_AR" ] && [ "$_H" = "04" ]; then _AR=1; fi
-          # saat-başı-tam-turlarda VOD-otomatik (actions_tur içi hour%3 mantığı)
+          _URL="${{ github.event.inputs.url }}"
+          if [ -z "$_HZ" ] && { [ "$_M" = "15" ] || [ "$_M" = "30" ] || [ "$_M" = "45" ]; }; then _HZ=1; fi
+          if [ -z "$_AR" ] && { [ "$_H" = "04" ] || [ "$_H" = "16" ]; }; then _AR=1; fi
+          echo "⏰ OTOPİLOT-MAX-plan: M=$_M H=$_H → HIZLI=$_HZ ARSIV=$_AR VOD=$_VD"
+          # ── ÇAKIŞMA-KORUMASI: planlı-hızlı-tur, sürmekte-olan-BAŞKA-tur-varken
+          #    kendini-atlar → tam-turlar-HİÇ-iptal-olmaz (hiçbir-şey-kaçmaz)
+          if [ "$_HZ" = "1" ] && [ -z "$_URL" ]; then
+            _IP=$(curl -s -H "Authorization: Bearer $GH_T" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/runs?status=in_progress&per_page=20" \
+              | python3 -c "import sys,json;d=json.load(sys.stdin);print(len([r for r in d.get('workflow_runs',[]) if r['id'] != ${{ github.run_id }}]))" || echo 0)
+            if [ "${_IP:-0}" -gt 0 ]; then
+              echo "🛡 Sürmekte-olan-tur-var — planlı-hızlı-tur-atlandı (tam-tur-korundu; sonraki-15dk-dolacak)"
+              exit 0
+            fi
+          fi
           export HIZLI="$_HZ" ARSIV="$_AR" VOD_ZORLA="$_VD" HTTP_MODU="$_HM"
-          echo "⏰ OTOPİLOT-plan: M=$_M H=$_H → HIZLI=$_HZ ARSIV=$_AR VOD=$_VD"
-          python actions_tur.py "${{ github.event.inputs.url }}"
+          python actions_tur.py "$_URL"
 
       - name: GIZLI-VERI-push (ozel-repoya-yayinla — public-repo-TEMİZ-kalir)
         if: always()
@@ -117,8 +129,8 @@ jobs:
           git push
           echo "🔒 PRIVAT-repo-guncellendi — public-repoda-liste-YOK"
 
-      - name: OTOMATIK-yeniden-dene (hata-olursa-tek-kere)
-        if: failure() && github.event.inputs.retry != '1'
+      - name: OTOMATIK-yeniden-dene (kademe-1)
+        if: failure() && github.event.inputs.retry != '1' && github.event.inputs.retry != '2'
         env:
           GH_T: ${{ github.token }}
         run: |
@@ -127,5 +139,18 @@ jobs:
             -H "Authorization: Bearer $GH_T" \
             -H "Accept: application/vnd.github+json" \
             https://api.github.com/repos/${{ github.repository }}/actions/workflows/kaynak-ekle.yml/dispatches \
-            -d '{"ref":"main","inputs":{"url":"","sil":"","vod":"","arsiv":"","httpmod":"","hizli":"","retry":"1"}}' \
-            -o /dev/null -w "otomatik-retry-dispatch: HTTP-%{http_code}\n" || true
+            -d '{"ref":"main","inputs":{"url":"${{ github.event.inputs.url }}","sil":"${{ github.event.inputs.sil }}","vod":"${{ github.event.inputs.vod }}","arsiv":"${{ github.event.inputs.arsiv }}","httpmod":"${{ github.event.inputs.httpmod }}","hizli":"${{ github.event.inputs.hizli }}","retry":"1"}}' \
+            -o /dev/null -w "otomatik-retry-1-dispatch: HTTP-%{http_code}\n" || true
+
+      - name: OTOMATIK-yeniden-dene (kademe-2 — son)
+        if: failure() && github.event.inputs.retry == '1'
+        env:
+          GH_T: ${{ github.token }}
+        run: |
+          sleep 120
+          curl -s -X POST \
+            -H "Authorization: Bearer $GH_T" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/kaynak-ekle.yml/dispatches \
+            -d '{"ref":"main","inputs":{"url":"${{ github.event.inputs.url }}","sil":"${{ github.event.inputs.sil }}","vod":"${{ github.event.inputs.vod }}","arsiv":"${{ github.event.inputs.arsiv }}","httpmod":"${{ github.event.inputs.httpmod }}","hizli":"${{ github.event.inputs.hizli }}","retry":"2"}}' \
+            -o /dev/null -w "otomatik-retry-2-dispatch: HTTP-%{http_code}\n" || true
