@@ -756,6 +756,16 @@ def cikti_tazele(tr_ent):
                 f.write(icerik)
         print("✔ hepsi.m3u + VOD-append get.php/liste.m3u + kaynak_durum.json",
               flush=True)
+        # v123d: SPOR-SİNEMA-AJANI — özel-liste-(sadece-aktif·benzer-elenmiş·ölü-yok)
+        try:
+            from sporsinema import uret
+            _t0ss = time.time()
+            _ss = uret(ROOT, log=lambda m: print("  ⚽", m, flush=True))
+            ajan_kaydet('⚽', 'SPOR-SİNEMA-Ajanı', 'aktif-spor/sinema-listeci',
+                        'çıktı-tazeleme', time.time() - _t0ss,
+                        'kanal=%s' % (_ss or {}).get('kanal', '?'), 'ok')
+        except Exception as _e:
+            print("⚠ spor-sinema-ajani-atlandı:", _e, flush=True)
     except Exception as e:
         print("⚠ cikti tazeleme atlandı:", type(e).__name__, e, flush=True)
 
