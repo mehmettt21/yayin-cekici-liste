@@ -494,6 +494,26 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
             _istek_sonuc_ekle({"url": u, "sonuc": "+%d kanal" % len(yeni)})
             os.remove(d)  # işlendi — kuyruktan düş
         else:
+            # v123e KÖK-AJANI — 'ölü'-sanılan-kaynağın-KÖKÜNE-in (kullanıcı-aktif-diyor)
+            try:
+                from kok_ajani import kok_coz
+                _kk = kok_coz(u, log=_log_pref("kok"), sn=12)
+                if _kk:
+                    _us = {e.get("url") for e in ent}
+                    _yeni = [x for x in _kk if x.get("url") not in _us]
+                    ent = ent + _yeni
+                    _istek_sonuc_ekle({"url": u,
+                                       "sonuc": "+%d kanal (KÖK-ajani)" % len(_yeni),
+                                       "neden": "kök/manifest/repo-derin-çözüm — kaynak-dirildi"})
+                    try:
+                        os.remove(d)
+                    except OSError:
+                        pass
+                    print("🕳 KÖK-AJANI: +%d kanal (%s)" % (len(_yeni), u[:60]),
+                          flush=True)
+                    continue
+            except Exception as _ke:
+                print("kok-ajani-atlandı:", _ke, flush=True)
             _sn = _sn_oku()
             _istek_sonuc_ekle({"url": u,
                                "sonuc": "0 kanal (deneme %d/3)" % deneme,
@@ -513,13 +533,17 @@ def istekleri_isle(ent, butce_sn=150, purge_cb=None):
                 except Exception:
                     pass
             if deneme >= 3:
-                print("⚠ İstek 3 denemede sonuç vermedi — kuyruktan düşüyor: %s"
-                      % u[:70], flush=True)
+                # v123e: KALICI-RED-YOK — kullanıcı-istegi: hiçbir-link-terk-edilmez;
+                # deneme-sıfırlanır, kuyrukta-kalır → her-tur/arşiv-taze-şansla-dener
+                ist["deneme"] = 0
+                with open(d, "w", encoding="utf-8") as f:
+                    json.dump(ist, f, ensure_ascii=False)
                 _istek_sonuc_ekle({"url": u,
-                                   "sonuc": "3 denemede sonuç vermedi — KALICI RED",
+                                   "sonuc": "kuyrukta-taze-deneme (KALICI-RED-kaldırıldı)",
                                    "neden": (_sn_oku() or "yayın bulunamadı") +
-                                            " · bu linki YENIDEN eklersen sıfır-denemeyle tarama yeniden başlar"})
-                os.remove(d)
+                                            " · KÖK-AJANI+arşiv-her-tur-yeniden-dener"})
+                print("↺ İstek 3-deneme-doldu — KALICI-RED-YOK, kuyrukta-kalıyor: %s"
+                      % u[:70], flush=True)
             else:
                 ist["deneme"] = deneme
                 with open(d, "w", encoding="utf-8") as f:
@@ -1052,6 +1076,21 @@ def hizli_tur(url):
                             'hızlı-turu-2.deneme', _s2,
                             '+%s-kanal-kurtarıldı' % len(eklenen), 'ok')
         if not eklenen:
+            # v123e KÖK-AJANI — hızlı-tur-öncesi-son-derin-şans
+            try:
+                from kok_ajani import kok_coz
+                _kq = kok_coz(url, log=_log_pref("kok"), sn=12)
+                if _kq:
+                    _us3 = {e["url"] for e in m3u_oku("tum.m3u")}
+                    eklenen = [e for e in _kq if e.get("url") not in _us3]
+                    print("🕳 KÖK-AJANI: +%s kanal kurtarıldı (%s)" % (
+                        len(eklenen), url[:56]), flush=True)
+                    ajan_kaydet('🕳', 'KÖK-Ajanı', 'hızlı-tur-kök-kurtarma',
+                                'manifest/repo/m3u-derin', 0,
+                                '+%s-kanal' % len(eklenen), 'ok')
+            except Exception as _ke3:
+                print("kok-ajani-atlandı:", _ke3, flush=True)
+        if not eklenen:
             print("ℹ Bu kaynak şimdilik 0 kanal verdi — kaynak kayıtlı; saatlik"
                   " turlar yeniden deneyecek.", flush=True)
             ajan_kaydet('🔍', 'Keşif-Ajanı', 'Kaynak-tarama', 'hızlı-turu', time.time() - _t0t,
@@ -1537,6 +1576,49 @@ def tam_tur():
                         '0-hedef — tüm-kaynaklar-zaten-yayın-verdi', 'ok')
     except Exception as _ave:
         print('⚠ av-ekibi atlandı:', _ave, flush=True)
+
+    # ── v123e KÖK-AJANI: 'ölü'-sanılan-HER-kaynağın-köküne-in (6/tur-döner) ──
+    try:
+        from kok_ajani import kok_coz as _kok_coz
+        _kt0 = time.time()
+        _khedef = []
+        for s in siteler:
+            _ana, _ad = klasik_esle(s)
+            _ok, _su, _r = sonuc.get("klasik:" + (_ad or s), (False, 0, None))
+            if not (_ok and isinstance(_r, list) and _r):
+                _khedef.append(s)
+        if _khedef:
+            _kyu = int(time.time() // 1800)
+            _ksec = []
+            for _i in range(min(6, len(_khedef))):
+                _c = _khedef[(_kyu * 6 + _i) % len(_khedef)]
+                if _c not in _ksec:
+                    _ksec.append(_c)
+            print("🕳 KÖK-AJANI hedefleri: %s" % [ana_kisa(x) for x in _ksec], flush=True)
+            from concurrent.futures import ThreadPoolExecutor as _KTPE
+            with _KTPE(max_workers=4) as _kex:
+                _kres = list(_kex.map(
+                    lambda uu: _kok_coz(uu, log=_log_pref("kok:" + ana_kisa(uu)), sn=14),
+                    _ksec))
+            _kkazanc = 0
+            for _u2, _lst in zip(_ksec, _kres):
+                if _lst:
+                    _us = {e.get("url") for e in ent}
+                    _yn = [x for x in _lst if x.get("url") not in _us]
+                    for x in _yn:
+                        x.setdefault("kaynak", _u2)
+                    ent = ent + _yn
+                    _kkazanc += len(_yn)
+                    print("🕳 %s → +%d kanal (KÖK)" % (ana_kisa(_u2), len(_yn)), flush=True)
+            ajan_kaydet('🕳', 'KÖK-Ajanı', 'ölü-sanılan-kaynağın-kökü/arşivi',
+                        'stremio/nuvio/cloudstream/m3u-derin-kademeleri', time.time() - _kt0,
+                        'hedef:%d → kazanç:%d-kanal' % (len(_ksec), _kkazanc),
+                        'ok' if _kkazanc else 'hazir')
+        else:
+            ajan_kaydet('🕳', 'KÖK-Ajanı', 'kök-çözüm', 'stremio/nuvio/m3u', 0,
+                        '0-hedef — tüm-kaynaklar-yayın-verdi', 'ok')
+    except Exception as _ke2:
+        print('⚠ kök-ajani atlandı:', _ke2, flush=True)
 
     ok, sure, r = sonuc.get("ntv", (False, 0, "yok"))
     if ok and isinstance(r, list) and r:
